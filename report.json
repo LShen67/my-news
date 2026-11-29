@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-11-29T22:19+00:00",
+ "updated": "2026-11-29T22:41+00:00",
  "sections": [
   {
    "name": "1. Credit market update",
@@ -74,12 +74,12 @@
        "tag": "Monzo"
       },
       {
-       "title": "Italy puts Revolut under supervision after mobsters move millions",
-       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMzRDaVF3ZDVKUFRxVFcwSmwzVHQzYzZMQnRBbkIySGpZWEljX3Q1UUpsSVJ3MmFmcXVIRTNvSE9iWXpGbjVwVnZ0aUFjdzBDX1pVdjlCQ0c1YXlRUU9nSkNfOXk0YV84OXR5UHctWE5jUEhCSGxKcmRSdFEzWjlzTlNzTDBfaXRaODZwcVVGR0dTTUdwSk84N0NMVTg1ZGI3cXNKSXlnNmZycURX?oc=5",
-       "source": "The Telegraph",
+       "title": "EXCLUSIVE: Italian court places Revolut unit under supervision over money-laundering failings",
+       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSU8ybmo1bVRKX3BseGRZODRWaUNpNm9kMlI4cDlydXhCbmU2SjBibjM1cVJpRmFxM3FvazZBRm5qMXd3REdGM0l3dU9Pd1hTeUlISnA3Z19IWTRiZHgxZGtVN3MwRE1yN09NZ0JUOXVXQ2NDNDZyMFg2TEYyZS1FU2hQVkJnV0M5UWZhZ2JjQVhiWVNuX1R6WnhnaElGdUFJSHowTmJpMTlwU3VVZGJ6V0JZTmd6LXFEOC1NNjU2WUtfZ0hk?oc=5",
+       "source": "Reuters",
        "summary": "",
        "time": "2026-11-16T08:00:00+00:00",
-       "outlets": 2,
+       "outlets": 4,
        "tag": "Revolut"
       },
       {
@@ -352,10 +352,10 @@
       }
      ],
      "video": {
-      "title": "Muniz penalty, Kluivert winner | Fulham 1-2 Bournemouth | Premier League Highlights",
-      "link": "https://www.youtube.com/watch?v=d6R2f9Qq8QM",
-      "time": "2026-11-29T22:00:20+00:00",
-      "channel": "Fulham FC"
+      "title": "Kluivert winner AND red card! 🟥 | Fulham 1-2 Bournemouth | Premier League highlights",
+      "link": "https://www.youtube.com/watch?v=5gAkmjRjitw",
+      "time": "2026-11-29T16:43:55+00:00",
+      "channel": "Sky Sports Premier League"
      },
      "name": "Fulham (men's team)",
      "type": "feed"
@@ -384,6 +384,14 @@
     {
      "items": [
       {
+       "title": "Britain's FTSE 100 posts biggest weekly gain in eight months as miners, banks rally",
+       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSFRCSGhuNWlueUFObDgwZDBGenpUODhVdkhrQWtra2lxOWdNVldJZXNLVnRQNldMVTdaTmtRNUNjM3hndjJRYmtUNXE5c2p1TmMyaVVZY1M1a2dSX1Bfbm00ck8zamF0SkVUc0p2ZkM0Z0pfVVIyU0VzeU5vYklZRkxDUnBxZ3cwbktSQmROQVVacnlWekpNY3hLS2IyampaZEJPMFJ0X2dIQQ?oc=5",
+       "source": "Reuters",
+       "summary": "",
+       "time": "2026-11-27T17:16:14+00:00",
+       "outlets": 6
+      },
+      {
        "title": "Why are investors rushing into FTSE 100 stocks instead of AI?",
        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWXJiTmgxUFJZLUlpZENnRkp2aFBnSG5hbkNxNFpUc3FBUlBfWWctTTQ0UW16d3I5VzlrbTVSUDJEdGJ4UGlXbWtRNmF2LWZkd0dkWWRFbEtJQzdtTzRrazRpQzJzcERsQnJDNG9nWFE1RjNjWklmODg0X1lpLWRCamlOMzFWUQ?oc=5",
        "source": "Yahoo Finance UK",
@@ -392,20 +400,12 @@
        "outlets": 2
       },
       {
-       "title": "FTSE 100 Records Biggest Weekly Gain in Eight Months as Banks and Mining Stocks Rally",
-       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeTdBMWRMcGNobzZZU3A3bWZjQ0RjaFc4MWs1ZFYyc25fZy1NWUdtVklHaXhYbXg1SEQtdFRwS0hfeE1lUVd4UW8zb2RTYmt1UFhGZndxXzRyYl92NEl5OGxNRzNLSmZmWkh6N1hQRnl5eWp2UU1IYWU5aFY3SWJwLW1oR3doNmxWUlJhSmZJZTRPdDZwclYyN1BPZ1JEcVlNTHFxTndHNkc5cUFNd2tXamZpUQ?oc=5",
-       "source": "Share Talk",
+       "title": "Is this the next FTSE 100 stock to move to the US?",
+       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1UV2N0Q1lmUk5CVHN6MVhLblhfYk1fbEJQXzN1V0NEQTVWVHVUZFBJUDUzbmFwdzQybWJOdWt1d09Qb0lGMXE2VTcwWEpDeFl2TERXZGxodVRSWnNOWjFNM2c3eWhKS2lXM3hvN0pmOGh6Ty1vOXYxQ0pHT01fdw?oc=5",
+       "source": "Yahoo Finance UK",
        "summary": "",
-       "time": "2026-11-27T18:32:18+00:00",
+       "time": "2026-11-28T19:00:53+00:00",
        "outlets": 2
-      },
-      {
-       "title": "FTSE 100 today: Stocks climb as miners lead on metals rebound; Entain gains",
-       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdmhSeTM2bXlDaEsybHhOemYtZnlhVmFaVk5USTVHRFdmZlBLU3ozQzBMUnFMNWZtLURIbERrNjFXZzdfd0RZZXRJUHF2akVtaTFRS3R3ZTFWYXQzZW5ZN3VrT3NWM0ZWRWFuempRSGgyR3lQQ2xIdjVrUV9NcURLMDhJcUtIcW9ESkplWEJKejlrdF8waE9hdGxiaGVPRDNRcExmajBHVkRlRlplVnFFUXZvSFA4UQ?oc=5",
-       "source": "Investing.com UK",
-       "summary": "",
-       "time": "2026-11-27T08:17:00+00:00",
-       "outlets": 1
       }
      ],
      "name": "Markets",
