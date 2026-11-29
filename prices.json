@@ -1,10 +1,11 @@
 {
- "updated": "2026-11-29T20:21+00:00",
+ "updated": "2026-11-29T20:33+00:00",
  "rows": [
   {
    "code": "VUSA",
    "name": "Vanguard S&P 500",
    "source": "alphavantage",
+   "account": "Main",
    "price_p": 10520.0,
    "change_pct": 0.51,
    "date": "2026-11-27",
@@ -34,6 +35,7 @@
    "code": "VERG",
    "name": "Vanguard Developed Europe ex UK",
    "source": "alphavantage",
+   "account": "Main",
    "price_p": 5036.0,
    "change_pct": 0.8,
    "date": "2026-11-27",
@@ -63,6 +65,7 @@
    "code": "VJPN",
    "name": "Vanguard Japan",
    "source": "alphavantage",
+   "account": "Main",
    "price_p": 3699.5,
    "change_pct": 1.88,
    "date": "2026-11-27",
@@ -92,6 +95,7 @@
    "code": "VFEM",
    "name": "Vanguard Emerging Markets",
    "source": "alphavantage",
+   "account": "Main",
    "price_p": 5679.5,
    "change_pct": 1.81,
    "date": "2026-11-27",
@@ -121,6 +125,7 @@
    "code": "VAPX",
    "name": "Vanguard Asia Pacific ex Japan",
    "source": "alphavantage",
+   "account": "Main",
    "price_p": 2894.75,
    "change_pct": 3.39,
    "date": "2026-11-27",
@@ -150,6 +155,7 @@
    "code": "VUKE",
    "name": "Vanguard FTSE 100",
    "source": "alphavantage",
+   "account": "Main",
    "price_p": 4654.5,
    "change_pct": 0.86,
    "date": "2026-11-27",
@@ -179,12 +185,13 @@
    "code": "VAGS",
    "name": "Vanguard Global Aggregate Bond (GBP hedged)",
    "source": "alphavantage",
+   "account": "Main",
    "price_p": 2582.0,
    "change_pct": -0.1,
    "date": "2026-11-27",
    "fresh": true,
    "since": 0.0,
-   "region": "Global bonds",
+   "region": "Bonds",
    "sectors": null,
    "asset": "Bonds",
    "perf": {
@@ -198,6 +205,7 @@
    "code": "SGLP",
    "name": "Invesco Physical Gold ETC",
    "source": "alphavantage",
+   "account": "Main",
    "price_p": 26620.0,
    "change_pct": 1.63,
    "date": "2026-11-27",
@@ -217,6 +225,7 @@
    "code": "BHZK8B0",
    "name": "Fidelity Index Europe ex UK P Acc",
    "source": "ft_fund",
+   "account": "Main",
    "price_p": 288.15,
    "change_pct": 0.7,
    "date": "2026-11-27",
@@ -246,6 +255,7 @@
    "code": "BHZK8D2",
    "name": "Fidelity Index Emerging Markets P Acc",
    "source": "ft_fund",
+   "account": "Main",
    "price_p": 251.89,
    "change_pct": 1.88,
    "date": "2026-11-27",
@@ -275,6 +285,7 @@
    "code": "BJS8SH1",
    "name": "Fidelity Index US P Acc",
    "source": "ft_fund",
+   "account": "Main",
    "price_p": 602.78,
    "change_pct": 0.72,
    "date": "2026-11-27",
@@ -304,6 +315,7 @@
    "code": "B0CNGN1",
    "name": "L&G UK Index Trust I Acc",
    "source": "ft_fund",
+   "account": "Main",
    "price_p": 578.7,
    "change_pct": 0.92,
    "date": "2026-11-27",
@@ -333,6 +345,7 @@
    "code": "Class 7",
    "name": "Fidelity FutureWise Target 2055",
    "source": "estimate",
+   "account": "Main",
    "price_p": 344.5,
    "change_pct": 0.78,
    "date": "2026-11-27",
@@ -369,131 +382,410 @@
     "1y": 7.83
    },
    "weight": 19.11
+  },
+  {
+   "code": "J-BRCE",
+   "name": "BlackRock Continental European D Acc",
+   "source": "ft_fund",
+   "account": "Junior ISA",
+   "price_p": 4488.24,
+   "change_pct": 0.9,
+   "date": "2026-11-27",
+   "fresh": true,
+   "since": 0.0,
+   "region": "Europe ex UK",
+   "sectors": {
+    "Industrials": 45.81,
+    "Technology": 18.91,
+    "Financial Services": 13.11,
+    "Basic Materials": 9.49,
+    "Healthcare": 6.14,
+    "Consumer Cyclical": 6.08,
+    "Other": 0.0,
+    "Consumer Defensive": 0.0,
+    "Utilities": 0.0,
+    "Real Estate": 0.0
+   },
+   "perf": {
+    "1m": -1.35,
+    "3m": -9.95,
+    "1y": -4.12
+   }
+  },
+  {
+   "code": "J-FIEM",
+   "name": "Fidelity Index Emerging Markets P Acc",
+   "source": "ft_fund",
+   "account": "Junior ISA",
+   "price_p": 251.89,
+   "change_pct": 1.88,
+   "date": "2026-11-27",
+   "fresh": true,
+   "since": 0.0,
+   "region": "Emerging markets",
+   "sectors": {
+    "Technology": 42.59,
+    "Financial Services": 18.88,
+    "Consumer Cyclical": 7.31,
+    "Industrials": 5.96,
+    "Communication Services": 5.76,
+    "Basic Materials": 5.64,
+    "Energy": 3.47,
+    "Healthcare": 2.83,
+    "Other": 2.68,
+    "Consumer Defensive": 2.4
+   },
+   "perf": {
+    "1m": -6.21,
+    "3m": -12.67,
+    "1y": 7.73
+   }
+  },
+  {
+   "code": "J-FUQA",
+   "name": "Fidelity US Quality Income ETF (FUQA)",
+   "source": "ft_etf",
+   "account": "Junior ISA",
+   "price_p": 1240.5,
+   "change_pct": 0.08,
+   "date": "2026-11-27",
+   "fresh": true,
+   "since": 0.0,
+   "region": "United States",
+   "sectors": {
+    "Technology": 34.73,
+    "Financial Services": 13.13,
+    "Healthcare": 11.52,
+    "Consumer Cyclical": 9.48,
+    "Communication Services": 8.51,
+    "Industrials": 7.93,
+    "Consumer Defensive": 4.42,
+    "Other": 4.16,
+    "Energy": 3.58,
+    "Basic Materials": 2.22
+   },
+   "perf": {
+    "1m": -2.46,
+    "3m": -0.46,
+    "1y": 9.94
+   }
+  },
+  {
+   "code": "J-FSAP",
+   "name": "First State Asia Pacific Leaders B Acc",
+   "source": "ft_fund",
+   "account": "Junior ISA",
+   "price_p": 1234.5,
+   "change_pct": 1.3,
+   "date": "2026-11-27",
+   "fresh": true,
+   "since": 0.0,
+   "region": "Asia Pacific ex Japan",
+   "sectors": {
+    "Technology": 44.59,
+    "Financial Services": 22.09,
+    "Consumer Cyclical": 10.51,
+    "Industrials": 9.1,
+    "Communication Services": 6.72,
+    "Healthcare": 5.9,
+    "Real Estate": 0.0,
+    "Consumer Defensive": 0.0,
+    "Utilities": 0.0
+   },
+   "perf": {
+    "1m": -2.57,
+    "3m": -8.22,
+    "1y": 9.87
+   }
+  },
+  {
+   "code": "J-IVHY",
+   "name": "Invesco High Yield (UK) Z Acc",
+   "source": "ft_fund",
+   "account": "Junior ISA",
+   "price_p": 404.42,
+   "change_pct": 0.06,
+   "date": "2026-11-27",
+   "fresh": true,
+   "since": 0.0,
+   "region": "Bonds",
+   "sectors": null,
+   "asset": "Bonds",
+   "perf": {
+    "1m": 0.47,
+    "3m": -3.01,
+    "1y": 1.15
+   }
+  },
+  {
+   "code": "J-ISF",
+   "name": "iShares Core FTSE 100 Dist (ISF)",
+   "source": "ft_etf",
+   "account": "Junior ISA",
+   "price_p": 1045.0,
+   "change_pct": 0.71,
+   "date": "2026-11-27",
+   "fresh": true,
+   "since": 0.0,
+   "region": "United Kingdom",
+   "sectors": {
+    "Financial Services": 22.55,
+    "Consumer Defensive": 14.85,
+    "Industrials": 14.13,
+    "Healthcare": 13.3,
+    "Energy": 12.01,
+    "Basic Materials": 6.49,
+    "Consumer Cyclical": 5.01,
+    "Utilities": 4.98,
+    "Communication Services": 2.44,
+    "Other": 2.04
+   },
+   "perf": {
+    "1m": -1.14,
+    "3m": -1.99,
+    "1y": 12.85
+   }
+  },
+  {
+   "code": "J-IUSA",
+   "name": "iShares Core S&P 500 Dist (IUSA)",
+   "source": "alphavantage",
+   "account": "Junior ISA",
+   "price_p": 5542.25,
+   "change_pct": 0.78,
+   "date": "2026-11-27",
+   "fresh": true,
+   "since": 0.0,
+   "region": "United States",
+   "sectors": {
+    "Technology": 38.25,
+    "Financial Services": 11.99,
+    "Healthcare": 10.25,
+    "Consumer Cyclical": 9.2,
+    "Communication Services": 8.42,
+    "Industrials": 7.61,
+    "Consumer Defensive": 4.88,
+    "Energy": 3.91,
+    "Other": 3.39,
+    "Utilities": 2.09
+   },
+   "perf": {
+    "1m": -3.72,
+    "3m": -2.8,
+    "1y": 7.35
+   }
+  },
+  {
+   "code": "J-CUKX",
+   "name": "iShares Core FTSE 100 Acc (CUKX)",
+   "source": "ft_etf",
+   "account": "Junior ISA",
+   "price_p": 22155.0,
+   "change_pct": 0.75,
+   "date": "2026-11-27",
+   "fresh": true,
+   "since": 0.0,
+   "region": "United Kingdom",
+   "sectors": {
+    "Financial Services": 22.55,
+    "Consumer Defensive": 14.85,
+    "Industrials": 14.13,
+    "Healthcare": 13.3,
+    "Energy": 12.01,
+    "Basic Materials": 6.49,
+    "Consumer Cyclical": 5.01,
+    "Utilities": 4.97,
+    "Communication Services": 2.43,
+    "Other": 2.04
+   },
+   "perf": {
+    "1m": -1.15,
+    "3m": -1.98,
+    "1y": 12.82
+   }
+  },
+  {
+   "code": "J-JPHY",
+   "name": "JPM Global High Yield Bond C Acc",
+   "source": "ft_fund",
+   "account": "Junior ISA",
+   "price_p": 174.0,
+   "change_pct": 0.06,
+   "date": "2026-11-27",
+   "fresh": true,
+   "since": 0.0,
+   "region": "Bonds",
+   "sectors": null,
+   "asset": "Bonds",
+   "perf": {
+    "1m": -0.4,
+    "3m": -2.47,
+    "1y": 1.05
+   }
+  },
+  {
+   "code": "J-LGSB",
+   "name": "L&G Strategic Bond I Inc",
+   "source": "ft_fund",
+   "account": "Junior ISA",
+   "price_p": 51.75,
+   "change_pct": 0.17,
+   "date": "2026-11-27",
+   "fresh": true,
+   "since": 0.0,
+   "region": "Bonds",
+   "sectors": null,
+   "asset": "Bonds",
+   "perf": {}
+  },
+  {
+   "code": "J-PMPE",
+   "name": "Premier Miton Pan European Property C Acc",
+   "source": "ft_fund",
+   "account": "Junior ISA",
+   "price_p": 119.8,
+   "change_pct": 0.59,
+   "date": "2026-11-27",
+   "fresh": true,
+   "since": 0.0,
+   "region": "Europe incl. UK (property)",
+   "sectors": null,
+   "asset": "Property",
+   "perf": {
+    "1m": 3.39,
+    "3m": -4.41,
+    "1y": 0.68
+   }
   }
  ],
- "portfolio_change_pct": 1.05,
- "regions": [
+ "accounts": [
   {
-   "name": "United States",
-   "weight": 50.38,
-   "day": 0.71,
-   "1y": 8.05
-  },
-  {
-   "name": "Europe ex UK",
-   "weight": 15.03,
-   "day": 0.75,
-   "1y": 7.88
-  },
-  {
-   "name": "Emerging markets",
-   "weight": 14.53,
-   "day": 1.68,
-   "1y": 5.64
-  },
-  {
-   "name": "Japan",
-   "weight": 6.43,
-   "day": 1.72,
-   "1y": 10.8
-  },
-  {
-   "name": "United Kingdom",
-   "weight": 5.54,
-   "day": 0.88,
-   "1y": 12.46
-  },
-  {
-   "name": "Asia Pacific ex Japan",
-   "weight": 4.81,
-   "day": 3.16,
-   "1y": 21.02
-  },
-  {
-   "name": "Gold",
-   "weight": 2.02,
-   "day": 1.63,
-   "1y": -15.36
-  },
-  {
-   "name": "Global bonds",
-   "weight": 1.21,
-   "day": -0.1,
-   "1y": -0.08
-  },
-  {
-   "name": "Cash",
-   "weight": 0.04,
-   "day": 0.78,
-   "1y": 7.83
+   "name": "Main",
+   "holdings": 13,
+   "day": 1.05,
+   "1m": -3.59,
+   "3m": -5.45,
+   "1y": 7.92,
+   "since": 0.0,
+   "since_date": "2026-11-29",
+   "regions": [
+    {
+     "name": "United States",
+     "weight": 50.38,
+     "day": 0.71,
+     "1y": 8.05
+    },
+    {
+     "name": "Europe ex UK",
+     "weight": 15.03,
+     "day": 0.75,
+     "1y": 7.88
+    },
+    {
+     "name": "Emerging markets",
+     "weight": 14.53,
+     "day": 1.68,
+     "1y": 5.64
+    },
+    {
+     "name": "Japan",
+     "weight": 6.43,
+     "day": 1.72,
+     "1y": 10.8
+    },
+    {
+     "name": "United Kingdom",
+     "weight": 5.54,
+     "day": 0.88,
+     "1y": 12.46
+    },
+    {
+     "name": "Asia Pacific ex Japan",
+     "weight": 4.81,
+     "day": 3.16,
+     "1y": 21.02
+    },
+    {
+     "name": "Gold",
+     "weight": 2.02,
+     "day": 1.63,
+     "1y": -15.36
+    },
+    {
+     "name": "Bonds",
+     "weight": 1.21,
+     "day": -0.1,
+     "1y": -0.08
+    },
+    {
+     "name": "Cash",
+     "weight": 0.04,
+     "day": 0.78,
+     "1y": 7.83
+    }
+   ],
+   "sectors": [
+    {
+     "name": "Technology",
+     "weight": 30.55
+    },
+    {
+     "name": "Financial Services",
+     "weight": 16.12
+    },
+    {
+     "name": "Industrials",
+     "weight": 10.54
+    },
+    {
+     "name": "Healthcare",
+     "weight": 8.47
+    },
+    {
+     "name": "Consumer Cyclical",
+     "weight": 7.92
+    },
+    {
+     "name": "Communication Services",
+     "weight": 6.95
+    },
+    {
+     "name": "Consumer Defensive",
+     "weight": 4.78
+    },
+    {
+     "name": "Energy",
+     "weight": 3.22
+    },
+    {
+     "name": "Other",
+     "weight": 3.2
+    },
+    {
+     "name": "Basic Materials",
+     "weight": 2.68
+    },
+    {
+     "name": "Gold",
+     "weight": 2.02
+    },
+    {
+     "name": "Utilities",
+     "weight": 1.92
+    },
+    {
+     "name": "Bonds",
+     "weight": 1.21
+    },
+    {
+     "name": "Real Estate",
+     "weight": 0.38
+    },
+    {
+     "name": "Cash",
+     "weight": 0.04
+    }
+   ]
   }
- ],
- "sectors": [
-  {
-   "name": "Technology",
-   "weight": 30.55
-  },
-  {
-   "name": "Financial Services",
-   "weight": 16.12
-  },
-  {
-   "name": "Industrials",
-   "weight": 10.54
-  },
-  {
-   "name": "Healthcare",
-   "weight": 8.47
-  },
-  {
-   "name": "Consumer Cyclical",
-   "weight": 7.92
-  },
-  {
-   "name": "Communication Services",
-   "weight": 6.95
-  },
-  {
-   "name": "Consumer Defensive",
-   "weight": 4.78
-  },
-  {
-   "name": "Energy",
-   "weight": 3.22
-  },
-  {
-   "name": "Other",
-   "weight": 3.2
-  },
-  {
-   "name": "Basic Materials",
-   "weight": 2.68
-  },
-  {
-   "name": "Gold",
-   "weight": 2.02
-  },
-  {
-   "name": "Utilities",
-   "weight": 1.92
-  },
-  {
-   "name": "Bonds",
-   "weight": 1.21
-  },
-  {
-   "name": "Real Estate",
-   "weight": 0.38
-  },
-  {
-   "name": "Cash",
-   "weight": 0.04
-  }
- ],
- "portfolio_since": 0.0,
- "since_date": "2026-11-29",
- "portfolio_1m": -3.59,
- "portfolio_3m": -5.45,
- "portfolio_1y": 7.92,
- "portfolio_holdings": 13
+ ]
 }
