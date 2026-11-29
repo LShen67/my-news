@@ -8,6 +8,7 @@ Set the optional GEMINI_MODEL variable to pin a model; otherwise the newest Flas
 import json
 import os
 import re
+import time
 import urllib.error
 import urllib.request
 
@@ -32,10 +33,9 @@ def call(method, path, body=None):
         return json.load(r)
 
 
-def pick_model():
-    """Newest stable Flash model that supports generateContent (unless GEMINI_MODEL is set)."""
-    if os.environ.get("GEMINI_MODEL"):
-        return os.environ["GEMINI_MODEL"]
+def pick_models():
+    """Flash models that support generateContent, newest first (GEMINI_MODEL, if set, goes first)."""
+    pinned = [os.environ["GEMINI_MODEL"]] if os.environ.get("GEMINI_MODEL") else []
     names, token = [], None
     while True:
         page = call("GET", "/models?pageSize=100" + ("&pageToken=" + token if token else ""))
@@ -47,9 +47,8 @@ def pick_model():
         token = page.get("nextPageToken")
         if not token:
             break
-    if not names:
-        raise SystemExit("No Gemini Flash model found for this key.")
-    return max(names, key=lambda n: tuple(int(x) for x in re.search(r"\d+(?:\.\d+)?", n).group().split(".")))
+    names.sort(key=lambda n: tuple(int(x) for x in re.search(r"\d+(?:\.\d+)?", n).group().split(".")), reverse=True)
+    return pinned + [n for n in names if n not in pinned]
 
 
 def briefing(model, topic, items):
@@ -72,28 +71,50 @@ def briefing(model, topic, items):
     return bullets or None
 
 
+def summarise(models, topic, items):
+    """Try each model in turn; retry briefly when Google is busy (429/503) or slow."""
+    for model in models:
+        for attempt in range(3):
+            try:
+                return model, briefing(model, topic, items)
+            except urllib.error.HTTPError as e:
+                if e.code in (429, 500, 503, 504):
+                    print("  %s busy (%d), attempt %d" % (model, e.code, attempt + 1))
+                    time.sleep(5 * (attempt + 1))
+                    continue
+                print("  %s error %d: %s" % (model, e.code, e.read()[:200]))
+                break  # other errors: try the next model
+            except Exception as e:  # timeouts, network problems
+                print("  %s failed: %s" % (model, type(e).__name__))
+                time.sleep(5 * (attempt + 1))
+    return None, None
+
+
 def main():
     if not KEY:
         print("No GEMINI_API_KEY secret set; skipping AI summaries.")
         return
-    model = pick_model()
-    print("Using", model)
+    models = pick_models()
+    print("Models to try:", ", ".join(models[:4]))
     report = json.load(open("report.json", encoding="utf-8"))
+    used = set()
     for sec in report["sections"]:
         for b in sec["blocks"]:
             items = b.get("items") or []
             if b.get("type") in ("feed", "search", "companies") and items:
-                try:
-                    b["ai_summary"] = briefing(model, b["name"], items)
-                except urllib.error.HTTPError as e:
-                    print("Gemini error on", b["name"], e.code, e.read()[:200])
-                except urllib.error.URLError as e:
-                    print("Network error on", b["name"], e.reason)
-                print(b["name"], "->", len(b.get("ai_summary") or []), "bullets")
-    report["ai_model"] = model
+                model, bullets = summarise(models, b["name"], items)
+                if bullets:
+                    b["ai_summary"] = bullets
+                    used.add(model)
+                    models = [model] + [m for m in models if m != model]  # stick with what works
+                print(b["name"], "->", len(bullets or []), "bullets", "(%s)" % model if model else "")
+    report["ai_model"] = ", ".join(sorted(used))
     with open("report.json", "w", encoding="utf-8") as f:
         json.dump(report, f, indent=1, ensure_ascii=False)
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except Exception as e:  # never stop the report being published
+        print("AI summaries skipped:", type(e).__name__, e)
