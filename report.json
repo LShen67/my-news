@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-11-29T21:23+00:00",
+ "updated": "2026-11-29T21:29+00:00",
  "sections": [
   {
    "name": "1. Credit market update",
@@ -79,7 +79,7 @@
        "source": "Reuters",
        "summary": "",
        "time": "2026-11-16T08:00:00+00:00",
-       "outlets": 6,
+       "outlets": 3,
        "tag": "Revolut"
       },
       {
@@ -99,18 +99,9 @@
        "time": "2026-11-23T18:27:40+00:00",
        "outlets": 1,
        "tag": "Vanquis"
-      },
-      {
-       "title": "NewDay Funding assigns final ratings to 2026-2 notes, existing UK card-backed series affirmed",
-       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQN1UxTmhEUmhwQzJTbmdpR0xrQTZxYnY0R29WRXQ3YXlEQUdvbG9ydnlMR19NbFRDbDgtMThONy15bURJTVI4MTl3WFl0Q0lVbE5XVXRVcURTeTU4ODBLblRhZlg2ZS1rWktGRU1KOTNnc0RqZUd6aUlrM2Y2bjRfbkpoWVpiZUpxQW5pUFRoQnVKZ28?oc=5",
-       "source": "Traders Union",
-       "summary": "",
-       "time": "2026-11-19T14:22:43+00:00",
-       "outlets": 1,
-       "tag": "NewDay"
       }
      ],
-     "note": "No news in the last 14 days for: Abound, Fluro, 118 118 Money, Capital One UK, Upcredit, Carmoola",
+     "note": "No news in the last 14 days for: Abound, Fluro, 118 118 Money, Capital One UK, Upcredit, Carmoola, NewDay",
      "name": "Lenders",
      "type": "companies"
     },
@@ -195,7 +186,7 @@
        "source": "Open Banking Expo",
        "summary": "",
        "time": "2026-11-27T13:22:42+00:00",
-       "outlets": 3
+       "outlets": 5
       },
       {
        "title": "FCA sets out next steps on Open Finance as regulatory plans gather pace",
@@ -206,11 +197,11 @@
        "outlets": 1
       },
       {
-       "title": "Truelayer and Papa John’s transact AI-powered agentic Pay by Bank payment",
-       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNU0tUSV9TRlljdFhXMzZ0WGIxYXFBNlkyVG8tUUIyWkhkT1pENGJ2a0xqbndJRWxJX0xpWWJ4X3FrTTAtM1RiZE5DZFhwcDBfTjdSZm9sQjd0NHZmdHNrR1o1em1aYTVtX1dMRkVmcDFPdU1qc1N1Yy03SmJwWXRqeVpQdEd5V3EtWWY4WnlSVjRjN3lNbGk0T0kyT0EtdF9SSEFXY3NSckwzSlFXbGdoSmd3SEc5UQ?oc=5",
-       "source": "Finextra Research",
+       "title": "Pay by Bank Grows Up: 6 Things Businesses Should Know About Commercial VRPs in 2026",
+       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNV2thS29KZXBIN1BvUVYwcVBpTUdXbUVoNEQwRzAyYTZSUmNyM2Z5TWZmTUl1UWx1eEZ2a0V0WFQyMFZBazVVaTNTZGtFRXZhLVJkcktHVUszZ25maHV5bFNNTFdTUTltaFhsN0RZaGo5UEo4VTRPQ0FhNHc0akc0VGEtRTQybktPd1lDR1lSM1F3RDFmNXVybWlJWldEUDFQOFVyS0huQnNVV0N0cHRPVGhaTDJ6d2JFNXZudEhYei05M2s?oc=5",
+       "source": "Startup Stash",
        "summary": "",
-       "time": "2026-11-27T10:37:28+00:00",
+       "time": "2026-11-25T19:51:01+00:00",
        "outlets": 1
       }
      ],
@@ -244,19 +235,19 @@
        "outlets": 1
       },
       {
+       "title": "Westminster council green‑lights Beatles attraction at 3 Savile Row for 2027",
+       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQLXBmOC1DTlFfMkE3V0ZndnRwRjRNLVFnN0xVbHo2amluRFJkMk9SX0d0cGNjdUtpcEIxa09TMG5ycVRMWExMUkFQSDJrQ2JaN3RUaGpQWk50S3pEenpjVk5CbFBOTlQ5djJfaHpnQTZRQ1A5Y0tRNkh0M2otTTFEQlhvWXRFZm1CZUtLajBGZw?oc=5",
+       "source": "AOL.co.uk",
+       "summary": "",
+       "time": "2026-11-25T12:06:51+00:00",
+       "outlets": 2
+      },
+      {
        "title": "Westminster Council plans £58mn of cuts",
        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMXNUUXFDNEVaSndVRVROQ2JRdFpFb0pRMEg3OXhkWmNxd2I3RkpodlhuUnJYR2VFSXNlVnB6QVB4T1lETjlzY3VuUkd1WWF6dzE4MWVldzNJMU9XQXQxUDQ3UGFfbFM5dlNqRWdFSGlZa1VvTGhZRVd4Tzhrb0pKRTNR?oc=5",
        "source": "The Fitzrovia News",
        "summary": "",
        "time": "2026-11-23T10:20:20+00:00",
-       "outlets": 1
-      },
-      {
-       "title": "18-storey Paddington science hub gets council approval despite 'significant cost to environment'",
-       "link": "https://www.mylondon.news/news/health/18-storey-paddington-science-hub-34977505",
-       "source": "MyLondon",
-       "summary": "The scheme will need final approval from the Greater London Authority after Westminster City Council gave its own green light against officer recommendations",
-       "time": "2026-11-28T16:30:00+00:00",
        "outlets": 1
       }
      ],
@@ -299,20 +290,12 @@
     {
      "items": [
       {
-       "title": "F1 Qatar GP: Kimi Antonelli takes 10th win of season over luckless George Russell",
-       "link": "https://www.motorsport.com/f1/news/f1-qatar-gp-report/10879106/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-       "source": "Motorsport.com",
-       "summary": "Kimi Antonelli has snared his 10th season victory of the F1 season in Qatar, defeating an ailing Mercedes team-mate George Russell as Max Verstappen claimed second in the…",
-       "time": "2026-11-29T17:45:22+00:00",
-       "outlets": 2
-      },
-      {
-       "title": "Russell beats champion Antonelli to Qatar pole",
-       "link": "https://www.bbc.co.uk/sport/formula1/articles/ckz74rr521xpo?at_medium=RSS&at_campaign=rss",
-       "source": "BBC Sport",
-       "summary": "George Russell leads Kimi Antonelli to a one-two as Mercedes dominated qualifying at the Qatar Grand Prix.",
-       "time": "2026-11-28T19:17:57+00:00",
-       "outlets": 2
+       "title": "Qatar Grand Prix: F1 world champion Kimi Antonelli wins 10th race of season – as it happened",
+       "link": "https://www.theguardian.com/sport/live/2026/nov/29/qatar-grand-prix-formula-one-race-updates-live",
+       "source": "The Guardian",
+       "summary": "Kimi Antonelli eased to victory in Lusail after George Russell’s run off bad luck continued The warm-up lap is under way – the start is imminent; a vital one given how passing…",
+       "time": "2026-11-29T17:55:49+00:00",
+       "outlets": 4
       },
       {
        "title": "George Russell cools Max Verstappen feud by admitting: ‘It was quite amusing’",
@@ -321,6 +304,14 @@
        "summary": "‘I don’t want to have poor relationships with people’ Dutchman said Mercedes driver was ‘below my level’ George Russell has insisted he has no interest in continuing his feud with…",
        "time": "2026-11-26T18:35:23+00:00",
        "outlets": 2
+      },
+      {
+       "title": "Antonelli wins in Qatar despite offering victory to Russell",
+       "link": "https://www.bbc.co.uk/sport/formula1/articles/c3pw4v8z9p2yo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Sport",
+       "summary": "Kimi Antonelli beats George Russell in a private Mercedes battle for victory in the Qatar after the Briton was delayed by car damage.",
+       "time": "2026-11-29T18:40:36+00:00",
+       "outlets": 1
       }
      ],
      "video": {
@@ -379,20 +370,20 @@
     {
      "items": [
       {
+       "title": "Why are investors rushing into FTSE 100 stocks instead of AI?",
+       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWXJiTmgxUFJZLUlpZENnRkp2aFBnSG5hbkNxNFpUc3FBUlBfWWctTTQ0UW16d3I5VzlrbTVSUDJEdGJ4UGlXbWtRNmF2LWZkd0dkWWRFbEtJQzdtTzRrazRpQzJzcERsQnJDNG9nWFE1RjNjWklmODg0X1lpLWRCamlOMzFWUQ?oc=5",
+       "source": "Yahoo Finance UK",
+       "summary": "",
+       "time": "2026-11-29T11:07:11+00:00",
+       "outlets": 2
+      },
+      {
        "title": "FTSE 100 Records Biggest Weekly Gain in Eight Months as Banks and Mining Stocks Rally",
        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeTdBMWRMcGNobzZZU3A3bWZjQ0RjaFc4MWs1ZFYyc25fZy1NWUdtVklHaXhYbXg1SEQtdFRwS0hfeE1lUVd4UW8zb2RTYmt1UFhGZndxXzRyYl92NEl5OGxNRzNLSmZmWkh6N1hQRnl5eWp2UU1IYWU5aFY3SWJwLW1oR3doNmxWUlJhSmZJZTRPdDZwclYyN1BPZ1JEcVlNTHFxTndHNkc5cUFNd2tXamZpUQ?oc=5",
        "source": "Share Talk",
        "summary": "",
        "time": "2026-11-27T18:32:18+00:00",
        "outlets": 2
-      },
-      {
-       "title": "Why are investors rushing into FTSE 100 stocks instead of AI?",
-       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWXJiTmgxUFJZLUlpZENnRkp2aFBnSG5hbkNxNFpUc3FBUlBfWWctTTQ0UW16d3I5VzlrbTVSUDJEdGJ4UGlXbWtRNmF2LWZkd0dkWWRFbEtJQzdtTzRrazRpQzJzcERsQnJDNG9nWFE1RjNjWklmODg0X1lpLWRCamlOMzFWUQ?oc=5",
-       "source": "Yahoo Finance UK",
-       "summary": "",
-       "time": "2026-11-29T11:07:11+00:00",
-       "outlets": 1
       },
       {
        "title": "FTSE 100 today: Stocks climb as miners lead on metals rebound; Entain gains",
