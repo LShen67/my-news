@@ -42,6 +42,9 @@
   .etf .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; padding-left: 10px; }
   .tbl-scroll { overflow-x: auto; }
   .minis { margin-top: 14px; }
+  .grp td { font-weight: 600; }
+  .sub td:first-child { padding-left: 14px; }
+  .acc-title + .tbl-scroll { margin-bottom: 16px; }
   .acc + .acc { margin-top: 28px; padding-top: 14px; border-top: 3px solid #111111; }
   .acc-title { font-family: "Fredoka", "Avenir Next", sans-serif; font-size: 20px; font-weight: 600; margin: 0 0 6px; }
   .mini { margin-top: 10px; }
@@ -242,53 +245,54 @@
     var pf = r.perf || {};
     var price = r.price_p === null || r.price_p === undefined ? '–' :
       '£' + commas((r.price_p / 100).toFixed(r.price_p < 1000 ? 4 : 2));
-    return '<tr><td>' + esc(r.name) + '<span class="etf-name">' + price + ' · ' + esc(r.code.replace(/^J-/, '')) + ' · ' + SRC[r.source] +
+    return '<tr><td>' + esc(r.name) + '<span class="etf-name">' + esc(r.account || '') + (r.liquidity ? ' (' + esc(r.liquidity.toLowerCase()) + ')' : '') +
+      ' · ' + price + ' · ' + esc(r.code.replace(/^J-/, '')) + ' · ' + SRC[r.source] +
       (r.date ? ' · ' + day(r.date) : '') + (r.fresh ? '' : ' · not refreshed') + '</span></td>' +
       (hasW ? '<td class="num">' + (r.weight === undefined ? '' : r.weight.toFixed(1) + '%') + '</td>' : '') +
       pctCell(r.change_pct) + pctCell(pf['1m']) + pctCell(pf['3m']) + pctCell(pf['1y']) + pctCell(r.since) + '</tr>';
   }
-  function accountBlock(title, acc, rows) {
-    var hasW = !!acc;
-    var since = acc && acc.since_date ? day(acc.since_date) : 'start';
-    var h = '<h4 class="acc-title">' + esc(title) + '</h4><div class="tbl-scroll"><table class="etf"><tr><th>Holding</th>' + (hasW ? '<th class="num">Weight</th>' : '') +
-      '<th class="num">Day</th><th class="num">1M</th><th class="num">3M</th><th class="num">1Y</th><th class="num">Since ' + since + '</th></tr>';
-    if (acc) {
-      h += '<tr class="pf-row"><td><b>' + esc(title) + '</b><span class="etf-name">' + acc.holdings + ' holdings</span></td><td class="num">100%</td>' +
-        pctCell(acc.day) + pctCell(acc['1m']) + pctCell(acc['3m']) + pctCell(acc['1y']) + pctCell(acc.since) + '</tr>';
-    }
-    var list = rows.slice(0);
-    if (hasW) { list.sort(function (x, y) { return (y.weight || 0) - (x.weight || 0); }); }  // biggest holding first
-    for (var i = 0; i < list.length; i++) { h += priceRow(list[i], hasW); }
-    h += '</table></div>';
-    if (acc && acc.regions && acc.regions.length) {
-      var rg = '<div class="mini"><h4>' + esc(title) + ' by region</h4><table class="etf"><tr><th>Region</th><th class="num">Weight</th><th class="num">Day</th><th class="num">1Y</th></tr>';
-      for (var a = 0; a < acc.regions.length; a++) {
-        var g = acc.regions[a];
-        rg += '<tr><td>' + esc(g.name) + '</td><td class="num">' + g.weight.toFixed(1) + '%</td>' + pctCell(g.day) + pctCell(g['1y']) + '</tr>';
-      }
-      var sc = '<div class="mini"><h4>' + esc(title) + ' by sector</h4><table class="etf"><tr><th>Sector</th><th class="num">Weight</th></tr>';
-      for (var c2 = 0; c2 < acc.sectors.length; c2++) {
-        var x = acc.sectors[c2];
-        if (x.weight < 0.05) { continue; }
-        sc += '<tr><td>' + esc(x.name) + '</td><td class="num">' + x.weight.toFixed(1) + '%</td></tr>';
-      }
-      h += '<div class="minis">' + rg + '</table></div>' + sc + '</table></div></div>';
-    }
-    return '<div class="acc">' + h + '</div>';
+  function heads(first, since) {
+    return '<tr><th>' + first + '</th><th class="num">Weight</th><th class="num">Day</th><th class="num">1M</th><th class="num">3M</th><th class="num">1Y</th><th class="num">Since ' + since + '</th></tr>';
   }
   function showPrices(data) {
     var box = $('pricesBox');
     if (!box) { return; }
-    var names = ['Main', 'Junior ISA'], titles = { 'Main': 'My portfolio', 'Junior ISA': 'Junior ISA' };
-    var accs = {};
-    for (var k = 0; k < (data.accounts || []).length; k++) { accs[data.accounts[k].name] = data.accounts[k]; }
+    var since = data.since_date ? day(data.since_date) : 'start';
+    var hasW = !!(data.groups && data.groups.length);
     var h = '';
-    for (var n = 0; n < names.length; n++) {
-      var rows = [];
-      for (var i = 0; i < data.rows.length; i++) { if ((data.rows[i].account || 'Main') === names[n]) { rows.push(data.rows[i]); } }
-      if (rows.length) { h += accountBlock(titles[names[n]], accs[names[n]], rows); }
+    if (hasW) {
+      h += '<h4 class="acc-title">Summary</h4><div class="tbl-scroll"><table class="etf">' + heads('Group', since);
+      for (var g = 0; g < data.groups.length; g++) {
+        var x = data.groups[g];
+        var cls = g === 0 ? ' class="pf-row"' : (x.name === 'Liquid' || x.name === 'Long-term' ? ' class="grp"' : ' class="sub"');
+        var label = x.name === 'Liquid' ? 'Liquid (Investment ISA)' : x.name === 'Long-term' ? 'Long-term (Pension + Junior ISA)' : x.name;
+        h += '<tr' + cls + '><td>' + (g === 0 ? '<b>' + esc(label) + '</b>' : esc(label)) + '<span class="etf-name">' + x.holdings + ' holdings</span></td>' +
+          '<td class="num">' + x.weight.toFixed(1) + '%</td>' + pctCell(x.day) + pctCell(x['1m']) + pctCell(x['3m']) + pctCell(x['1y']) + pctCell(x.since) + '</tr>';
+      }
+      h += '</table></div>';
     }
-    box.innerHTML = h + '<p class="note">Day = latest daily change. 1M / 3M / 1Y = total return (FT Markets; FutureWise from Class 9, IUSA from VUSA). Since = cumulative change from the prices when tracking began. Portfolio figures assume today\'s holdings throughout. Weight = share of that account by value (no £ amounts shown). Regions follow each fund\'s investment area; FutureWise is split by its underlying funds (factsheet, 30 Sep 2026). Sectors are looked through to each fund\'s holdings (FT Markets); bonds, gold and property are shown as their own lines. Market = London-listed ETF/ETC (Alpha Vantage, delayed); Fund = daily price (FT Markets); Estimate = last real price moved by Class 9. Refreshed every 12 hours; updated ' + ago(data.updated) + '.</p>';
+    var list = data.rows.slice(0);
+    if (hasW) { list.sort(function (a, b) { return (b.weight || 0) - (a.weight || 0); }); }  // biggest holding first
+    h += '<h4 class="acc-title">Holdings</h4><div class="tbl-scroll"><table class="etf">' +
+      (hasW ? heads('Holding', since) : heads('Holding', since).replace('<th class="num">Weight</th>', ''));
+    for (var i = 0; i < list.length; i++) { h += priceRow(list[i], hasW); }
+    h += '</table></div>';
+    if (data.regions && data.regions.length) {
+      var rg = '<div class="mini"><h4>By region</h4><table class="etf"><tr><th>Region</th><th class="num">Weight</th><th class="num">Day</th><th class="num">1Y</th></tr>';
+      for (var a = 0; a < data.regions.length; a++) {
+        var q = data.regions[a];
+        if (q.weight < 0.05) { continue; }
+        rg += '<tr><td>' + esc(q.name) + '</td><td class="num">' + q.weight.toFixed(1) + '%</td>' + pctCell(q.day) + pctCell(q['1y']) + '</tr>';
+      }
+      var sc = '<div class="mini"><h4>By sector</h4><table class="etf"><tr><th>Sector</th><th class="num">Weight</th></tr>';
+      for (var c2 = 0; c2 < data.sectors.length; c2++) {
+        var z = data.sectors[c2];
+        if (z.weight < 0.05) { continue; }
+        sc += '<tr><td>' + esc(z.name) + '</td><td class="num">' + z.weight.toFixed(1) + '%</td></tr>';
+      }
+      h += '<div class="minis">' + rg + '</table></div>' + sc + '</table></div></div>';
+    }
+    box.innerHTML = h + '<p class="note">Weights are shares of the whole portfolio (Investment ISA, Pension and Junior ISA together); no £ amounts are shown. Liquid = Investment ISA; Long-term = Pension and Junior ISA. Day = latest daily change. 1M / 3M / 1Y = total return (FT Markets; FutureWise from Class 9, IUSA from VUSA). Since = cumulative change from the prices when tracking began. Group figures assume today\'s holdings throughout. Regions follow each fund\'s investment area; FutureWise is split by its underlying funds (factsheet, 30 Sep 2026). Sectors are looked through to each fund\'s holdings (FT Markets); bonds, gold and property are their own lines. Market = London-listed ETF/ETC price (Alpha Vantage or FT, delayed); Fund = daily fund price (FT Markets); Estimate = last real price moved by Class 9. Refreshed every 12 hours; updated ' + ago(data.updated) + '.</p>';
   }
   function loadPrices() {
     var xhr = new XMLHttpRequest();

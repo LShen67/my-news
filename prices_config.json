@@ -8,7 +8,7 @@
       "unit": "GBP",
       "ft": "etfs/VUSA:LSE:GBP",
       "region": "United States",
-      "account": "Main"
+      "account": "Investment ISA"
     },
     {
       "code": "VERG",
@@ -18,7 +18,7 @@
       "unit": "GBP",
       "ft": "etfs/VERG:LSE:GBP",
       "region": "Europe ex UK",
-      "account": "Main"
+      "account": "Investment ISA"
     },
     {
       "code": "VJPN",
@@ -28,7 +28,7 @@
       "unit": "GBP",
       "ft": "etfs/VJPN:LSE:GBP",
       "region": "Japan",
-      "account": "Main"
+      "account": "Investment ISA"
     },
     {
       "code": "VFEM",
@@ -38,7 +38,7 @@
       "unit": "GBP",
       "ft": "etfs/VFEM:LSE:GBP",
       "region": "Emerging markets",
-      "account": "Main"
+      "account": "Investment ISA"
     },
     {
       "code": "VAPX",
@@ -48,7 +48,7 @@
       "unit": "GBP",
       "ft": "etfs/VAPX:LSE:GBP",
       "region": "Asia Pacific ex Japan",
-      "account": "Main"
+      "account": "Investment ISA"
     },
     {
       "code": "VUKE",
@@ -58,7 +58,7 @@
       "unit": "GBP",
       "ft": "etfs/VUKE:LSE:GBP",
       "region": "United Kingdom",
-      "account": "Main"
+      "account": "Investment ISA"
     },
     {
       "code": "VAGS",
@@ -69,7 +69,7 @@
       "ft": "etfs/VAGS:LSE:GBP",
       "region": "Bonds",
       "asset": "Bonds",
-      "account": "Main"
+      "account": "Investment ISA"
     },
     {
       "code": "SGLP",
@@ -80,7 +80,7 @@
       "ft": "etfs/SGLP:LSE:GBX",
       "region": "Gold",
       "asset": "Gold",
-      "account": "Main"
+      "account": "Pension"
     },
     {
       "code": "BHZK8B0",
@@ -89,7 +89,7 @@
       "symbol": "GB00BHZK8B07:GBX",
       "ft": "funds/GB00BHZK8B07:GBX",
       "region": "Europe ex UK",
-      "account": "Main"
+      "account": "Pension"
     },
     {
       "code": "BHZK8D2",
@@ -98,7 +98,7 @@
       "symbol": "GB00BHZK8D21:GBX",
       "ft": "funds/GB00BHZK8D21:GBX",
       "region": "Emerging markets",
-      "account": "Main"
+      "account": "Pension"
     },
     {
       "code": "BJS8SH1",
@@ -107,7 +107,7 @@
       "symbol": "GB00BJS8SH10:GBP",
       "ft": "funds/GB00BJS8SH10:GBP",
       "region": "United States",
-      "account": "Main"
+      "account": "Pension"
     },
     {
       "code": "B0CNGN1",
@@ -116,7 +116,7 @@
       "symbol": "GB00B0CNGN12:GBP",
       "ft": "funds/GB00B0CNGN12:GBP",
       "region": "United Kingdom",
-      "account": "Main"
+      "account": "Pension"
     },
     {
       "code": "Class 7",
@@ -149,7 +149,7 @@
           "Asia Pacific ex Japan": "VAPX"
         }
       },
-      "account": "Main"
+      "account": "Pension"
     },
     {
       "code": "J-BRCE",
@@ -289,13 +289,20 @@
   },
   "accounts": [
     {
-      "name": "Main",
-      "units_env": "PORTFOLIO_UNITS"
+      "name": "Investment ISA",
+      "liquidity": "Liquid"
+    },
+    {
+      "name": "Pension",
+      "liquidity": "Long-term"
     },
     {
       "name": "Junior ISA",
-      "units_env": "JISA_UNITS",
-      "since_date": "2026-11-29"
+      "liquidity": "Long-term"
     }
+  ],
+  "units_env": [
+    "PORTFOLIO_UNITS",
+    "JISA_UNITS"
   ]
 }
