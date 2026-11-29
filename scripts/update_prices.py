@@ -47,6 +47,27 @@ def ft_fund(symbol):
     return price, unit, float(c.group(1)) if c else None, date
 
 
+def ft_performance(path):
+    """Trailing total returns (1 month, 3 months, 1 year) from the holding's FT Markets performance page."""
+    kind, symbol = path.split("/", 1)
+    page = fetch("https://markets.ft.com/data/%s/tearsheet/performance?s=%s" % (kind, urllib.parse.quote(symbol, safe=":")))
+    seg = page[page.find("Trailing total returns"):][:6000]
+    rows = [[html.unescape(re.sub("<[^>]+>", "", c)).strip() for c in re.findall(r"(?s)<t[dh][^>]*>(.*?)</t[dh]>", r)]
+            for r in re.findall(r"(?s)<tr[^>]*>(.*?)</tr>", seg)]
+    if len(rows) < 2:
+        raise RuntimeError("no performance table")
+    head, vals = rows[0], rows[1]
+    out = {}
+    for label, key in (("1 month", "1m"), ("3 months", "3m"), ("1 year", "1y")):
+        if label in head:
+            v = vals[head.index(label)].replace("%", "").replace("+", "")
+            try:
+                out[key] = float(v)
+            except ValueError:
+                pass
+    return out
+
+
 def main():
     cfg = json.load(open("prices_config.json", encoding="utf-8"))
     old = {}
@@ -86,6 +107,19 @@ def main():
             print("Couldn't refresh", h["code"], "-", type(e).__name__, e)
             prev = old.get(h["code"], {})
             row.update(price_p=prev.get("price_p"), change_pct=prev.get("change_pct"), date=prev.get("date"), fresh=False)
+        base = (cfg.get("baseline") or {}).get("prices_p", {}).get(h["code"])
+        if base and row.get("price_p"):
+            row["since"] = round((row["price_p"] / base - 1) * 100, 2)  # cumulative change since tracking began
+        prev_perf = old.get(h["code"], {}).get("perf")
+        if h.get("ft") and (datetime.now(timezone.utc).hour < 12 or not prev_perf or os.environ.get("FORCE_PERF")):
+            try:
+                row["perf"] = ft_performance(h["ft"])
+                time.sleep(3)
+            except Exception as e:
+                print("Couldn't get performance for", h["code"], "-", type(e).__name__)
+                row["perf"] = prev_perf
+        else:
+            row["perf"] = prev_perf
         rows.append(row)
         print(row)
     out = {"updated": datetime.now(timezone.utc).isoformat(timespec="minutes"), "rows": rows}
@@ -108,6 +142,15 @@ def main():
                 if r["code"] in vals:
                     r["weight"] = round(vals[r["code"]] / total * 100, 2)
             out["portfolio_change_pct"] = round((total / before - 1) * 100, 2)
+            bases = (cfg.get("baseline") or {}).get("prices_p", {})
+            if all(c in bases for c in vals):
+                base_total = sum(units[c] * bases[c] / 100 for c in vals)
+                out["portfolio_since"] = round((total / base_total - 1) * 100, 2)
+                out["since_date"] = cfg["baseline"]["date"]
+            for key in ("1m", "3m", "1y"):  # same units held throughout (ignores buys/sells)
+                parts = [(v, (next(r for r in rows if r["code"] == c).get("perf") or {}).get(key)) for c, v in vals.items()]
+                if all(p is not None for _, p in parts):
+                    out["portfolio_" + key] = round((total / sum(v / (1 + p / 100) for v, p in parts) - 1) * 100, 2)
             out["portfolio_holdings"] = len(vals)
             print("Portfolio day change %.2f%% across %d holdings" % (out["portfolio_change_pct"], len(vals)))
     with open("prices.json", "w", encoding="utf-8") as f:

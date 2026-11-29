@@ -5,80 +5,92 @@
       "name": "Vanguard S&P 500",
       "source": "alphavantage",
       "symbol": "VUSA.LON",
-      "unit": "GBP"
+      "unit": "GBP",
+      "ft": "etfs/VUSA:LSE:GBP"
     },
     {
       "code": "VERG",
       "name": "Vanguard Developed Europe ex UK",
       "source": "alphavantage",
       "symbol": "VERG.LON",
-      "unit": "GBP"
+      "unit": "GBP",
+      "ft": "etfs/VERG:LSE:GBP"
     },
     {
       "code": "VJPN",
       "name": "Vanguard Japan",
       "source": "alphavantage",
       "symbol": "VJPN.LON",
-      "unit": "GBP"
+      "unit": "GBP",
+      "ft": "etfs/VJPN:LSE:GBP"
     },
     {
       "code": "VFEM",
       "name": "Vanguard Emerging Markets",
       "source": "alphavantage",
       "symbol": "VFEM.LON",
-      "unit": "GBP"
+      "unit": "GBP",
+      "ft": "etfs/VFEM:LSE:GBP"
     },
     {
       "code": "VAPX",
       "name": "Vanguard Asia Pacific ex Japan",
       "source": "alphavantage",
       "symbol": "VAPX.LON",
-      "unit": "GBP"
+      "unit": "GBP",
+      "ft": "etfs/VAPX:LSE:GBP"
     },
     {
       "code": "VUKE",
       "name": "Vanguard FTSE 100",
       "source": "alphavantage",
       "symbol": "VUKE.LON",
-      "unit": "GBP"
+      "unit": "GBP",
+      "ft": "etfs/VUKE:LSE:GBP"
     },
     {
       "code": "VAGS",
       "name": "Vanguard Global Aggregate Bond (GBP hedged)",
       "source": "alphavantage",
       "symbol": "VAGS.LON",
-      "unit": "GBP"
+      "unit": "GBP",
+      "ft": "etfs/VAGS:LSE:GBP"
     },
     {
       "code": "SGLP",
       "name": "Invesco Physical Gold ETC",
       "source": "alphavantage",
       "symbol": "SGLP.LON",
-      "unit": "GBX"
+      "unit": "GBX",
+      "ft": "etfs/SGLP:LSE:GBX"
     },
     {
       "code": "BHZK8B0",
       "name": "Fidelity Index Europe ex UK P Acc",
       "source": "ft_fund",
-      "symbol": "GB00BHZK8B07:GBX"
+      "symbol": "GB00BHZK8B07:GBX",
+      "ft": "funds/GB00BHZK8B07:GBX"
     },
     {
       "code": "BHZK8D2",
       "name": "Fidelity Index Emerging Markets P Acc",
       "source": "ft_fund",
-      "symbol": "GB00BHZK8D21:GBX"
+      "symbol": "GB00BHZK8D21:GBX",
+      "ft": "funds/GB00BHZK8D21:GBX"
     },
     {
       "code": "BJS8SH1",
       "name": "Fidelity Index US P Acc",
       "source": "ft_fund",
-      "symbol": "GB00BJS8SH10:GBP"
+      "symbol": "GB00BJS8SH10:GBP",
+      "ft": "funds/GB00BJS8SH10:GBP"
     },
     {
       "code": "B0CNGN1",
       "name": "L&G UK Index Trust I Acc",
       "source": "ft_fund",
-      "symbol": "GB00B0CNGN12:GBP"
+      "symbol": "GB00B0CNGN12:GBP",
+      "ft": "funds/GB00B0CNGN12:GBP"
     },
     {
       "code": "Class 7",
@@ -88,7 +100,27 @@
       "base_date": "2026-11-29",
       "base_proxy_date": "2026-11-27",
       "proxy": "GB00BK815G54:GBP",
-      "proxy_name": "Class 9"
+      "proxy_name": "Class 9",
+      "ft": "funds/GB00BK815G54:GBP"
     }
-  ]
+  ],
+  "baseline": {
+    "date": "2026-11-29",
+    "note": "Prices at the close on Fri 27 Nov 2026 (latest when tracking started)",
+    "prices_p": {
+      "VUSA": 10520.0,
+      "VERG": 5036.0,
+      "VJPN": 3699.5,
+      "VFEM": 5679.5,
+      "VAPX": 2894.75,
+      "VUKE": 4654.5,
+      "VAGS": 2582.0,
+      "SGLP": 26620.0,
+      "BHZK8B0": 288.15,
+      "BHZK8D2": 251.89,
+      "BJS8SH1": 602.78,
+      "B0CNGN1": 578.7,
+      "Class 7": 344.5
+    }
+  }
 }
