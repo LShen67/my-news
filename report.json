@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-11-29T16:42+00:00",
+ "updated": "2026-11-29T16:51+00:00",
  "sections": [
   {
    "name": "1. Credit market update",
@@ -29,6 +29,13 @@
        "time": "2026-11-27T09:58:05+00:00"
       },
       {
+       "title": "FCA PS26/24: Financial promotions rules for consumer credit: feedback to CP26/15 and final rules",
+       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTGF1aVpJM2tNSFo2eU1iY3JXZXR1UEtZal9FZTllZHZpU08tdzdVNDl5Sl9YQW1qU3o5X3ZVNFIzUnczclh2U3NCMjJGWVFVclBjWUtiME0zNHFzRU1iSXJEZWdOQWN3WEpsQkJYWmtueWQ5T24zY2hFTzBmWlBCR1VsakhiV0NWVFphX19GdEdkaEtsc1VDTjNDbzIwZ2NfZHNVX1UzbV9aaDFURTIzODdlR2NmOEV5QTJaZnFCOGNPTjhGUVVDNWRLUGp2UzFuXzVOaA?oc=5",
+       "source": "Global Regulation Tomorrow",
+       "summary": "",
+       "time": "2026-11-23T19:52:07+00:00"
+      },
+      {
        "title": "Reg Wrap: State Street on BaFin’s radar",
        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9rVnZXbm1NVXBMdV82cHZ6Z2NxQS1nTWJYbmVtYUZ0eFBfOGF1YkZkdEl0WkREUkJBNFVNYmdSRC1jMjVWRUVpcUFkUlQwQnhVZjJjak41bEtRdDkzZVBqUjZjcFg1a0l2RFBzRFNZOFMwdmxSbWQ4SDVR?oc=5",
        "source": "TheBanker.com",
@@ -41,13 +48,6 @@
        "source": "Credit Connect",
        "summary": "",
        "time": "2026-11-19T09:06:46+00:00"
-      },
-      {
-       "title": "FCA Evaluation Paper 26/1: An evaluation of credit card persistent debt remedies introduced in 2018",
-       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPLU9tZjVFZVZHT2VReGV0RnlaNHktdmZmREIxSGYxQW16WFJPbVJSMEEwUlVtNVBfNXUwVWRNbEVKY2N5OHFzMHVidkZsMTVwZS10dnA5cTVRSmpqX3p3SWM1SDljTUZwLVRmeGNacWlJNUd3ek1qN2dNUkxSV1NwN2NJbGJrSHVCdnF1R0czdmpkZ0x4NFVkZzVmV3l5SFNpR1p3N051S2U3NXRpYV9ETy1lcE4yUGpOWHh4U19HeDhPb1hTcWVudEV2MW9ndjNLQmdvU08zZnFpdw?oc=5",
-       "source": "Global Regulation Tomorrow",
-       "summary": "",
-       "time": "2026-11-18T14:58:37+00:00"
       }
      ],
      "name": "FCA: consumer credit",
@@ -64,11 +64,11 @@
        "tag": "Zopa"
       },
       {
-       "title": "Receive up to £10,000 this Christmas with Zopa",
-       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9GeVhuOGxvZ2RVT3RQY0xFbGRXZWxlWDVfLWNfZnhVcXBFQTRUMHNsVWFNYmRxRi1RNlNyYUMwX0poY2FwdWdWYWN1ajRiaWlOQnRQT09odmExX1NyTlFBYmV5b1VReGpiRGZ3RWtVbnFxXzNSd1A0ZnV5ZjIxdw?oc=5",
-       "source": "Moneyfacts",
+       "title": "Zopa - 2026 Funding Rounds & List of Investors",
+       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeG9lQng0OWx2ODFtX25LRDF2MEVwSFBaekM3M1ZqbnBMM0ExcFo4Y0wtemx1TFBhTTA1U1RrVzJSU1ZVMzIyWXcwLWJ2QzFCWkpWQ2E0SVBZLTYzQ25TMGU4VnQwcWRDYV9jbG8tcENqNGRRaXIxdkVpdVk0QVQ0U240WlBWZXo0ZnFPWFdwSi1MQmlqekhPbnZieTRjNl9NRHZkeW93?oc=5",
+       "source": "Tracxn",
        "summary": "",
-       "time": "2026-11-19T08:00:00+00:00",
+       "time": "2026-11-22T04:18:39+00:00",
        "tag": "Zopa"
       },
       {
@@ -188,7 +188,7 @@
        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOamVwRmJYZ1UxVDB1ZXBZOUNtRE5vdmRka2VGWnZMeFMzYlEzM21ER1BCNUNCU3NxS2hZX3ZNckpLVS1xZlFDQlVtVk03M2xOOHFZZUhKeGRDTWh3cnJvb29GUlNiYUxJSjhnWmdMQm80ZElfS2liMmkzNXN2YVFIS0o2eGdWaVJQakRzYktpRUJ4aHBsMEd0QTdaU2ZNOXJWSXJPeGpORUZtWGpBNmx3YlVnOXpqQXdEdkQyaFYzYklCdE1FLU9JS25HUC0tQjBQRElJ?oc=5",
        "source": "London Evening Standard",
        "summary": "",
-       "time": "2026-11-29T05:29:35+00:00"
+       "time": "2026-11-28T16:08:05+00:00"
       },
       {
        "title": "Beatles attraction at former Apple Corps HQ where the band played final public concert approved by London’s Westminster City Council",
@@ -220,6 +220,26 @@
       }
      ],
      "name": "Westminster",
+     "type": "search"
+    },
+    {
+     "items": [
+      {
+       "title": "Nottingham Housing Hero is recognised for championing tenants’ voices",
+       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUUdoNzRSZDZ3VVdQcTRSd2xEWWJpTU4ydnd2eFZCbGpNLXZtdlVuR1BMcFVGbzJ4VVFvTjd1R0NzQVRqVkd1clRjYkk1dmVnU0NTRkhEZE9TN1ZhbTBVUmVBdml6SFVNMFM3ckhEUHdyQ0JnMkRId0dWNHd3N0l0V3hjVWpQTWNsMEhQNTl3TmJpYjFFdXVnbERVZUlhenU2cDhlZ3FVRQ?oc=5",
+       "source": "My Nottingham News",
+       "summary": "",
+       "time": "2026-11-20T15:45:50+00:00"
+      },
+      {
+       "title": "Could the law be changed to force landlords to turn HMOs into normal homes?",
+       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORHJhYnNIeGRwUjJNYU9GRER5bXVYREpvT0l1Q29GSWhxNnFsMnYybGVyekhxR2Rta0VFaURnNDIybmY5ZlViZTdDVGJEWDBRSzFtUmc4OWs1N3pLMkZNWjNvXzBOMWVCRXl3MEhQajd1TGtVZUdFQTloc2drd2hzajJvVFUyeWdHYkh6bjZ5SkhVRVHSAZgBQVVfeXFMTkZ1RUtxN3JvWXRqTC1jUGQ1NWZBeWpRYXBocGVuVzVJUURDT3JmTkFnMGx5d0pBT1J4VEpmNHN1eHU5YjNBTFpfeHQzc00yaUZUeHlLUmJEU2JJWVZsOTJOalpFMmVUc0NpdUtKTFctdk1Zd2NuQUFScnBGMzlnbDZKLUJ1LW8wRXFXdE8taW84dXVIamI1T1g?oc=5",
+       "source": "Nottingham Post",
+       "summary": "",
+       "time": "2026-11-11T08:00:00+00:00"
+      }
+     ],
+     "name": "Nottingham: landlord news",
      "type": "search"
     },
     {
@@ -276,6 +296,13 @@
     },
     {
      "items": [
+      {
+       "title": "Rose delights in 'remarkable' winning run - Rose",
+       "link": "https://www.bbc.co.uk/sport/football/videos/c39w9yzx1dj7o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Sport",
+       "summary": "Bournemouth head coach Marco Rose highlights the \"quality\" and \"togetherness\" of his side in their sixth successive victory in the Premier League, this time defeating Fulham at…",
+       "time": "2026-11-29T16:48:06+00:00"
+      },
       {
        "title": "Fulham performance 'not our best' - Arbeloa",
        "link": "https://www.bbc.co.uk/sport/football/videos/cmwy5p9r2k9yo?at_medium=RSS&at_campaign=rss",

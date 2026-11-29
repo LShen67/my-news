@@ -108,6 +108,10 @@ def keep_relevant(items, must=None, exclude=None, must_cs=None):
 
 def block_search(b):
     items = keep_relevant(google(b["q"], b["max_age_days"]), b.get("title_must"), b.get("exclude"))
+    if b.get("title_any"):
+        items = [i for i in items if any(k in i["title"].lower() for k in b["title_any"])]
+    if b.get("title_or_source_must"):
+        items = [i for i in items if any(k in (i["title"] + " " + i["source"]).lower() for k in b["title_or_source_must"])]
     return {"items": recent(items, b["max_age_days"])[: b["limit"]]}
 
 

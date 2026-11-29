@@ -172,6 +172,33 @@
           ]
         },
         {
+          "name": "Nottingham: landlord news",
+          "type": "search",
+          "max_age_days": 30,
+          "limit": 5,
+          "q": "\"Nottingham\" (landlord OR landlords OR \"selective licensing\" OR HMO OR \"private rented\" OR tenants) council",
+          "title_any": [
+            "landlord",
+            "licensing",
+            "hmo",
+            "rented",
+            "tenant",
+            "letting",
+            "renters"
+          ],
+          "exclude": [
+            "wolverhampton",
+            "mansfield",
+            "derby",
+            "leicester",
+            "sheffield",
+            "the times wants"
+          ],
+          "title_or_source_must": [
+            "nottingham"
+          ]
+        },
+        {
           "name": "Property sold: Maunsel Street & Nottingham One",
           "type": "sales",
           "url": "https://lshen67.github.io/Family-board/sales.json",
