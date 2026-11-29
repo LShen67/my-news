@@ -381,6 +381,37 @@ HANDLERS = {"feed": block_feed, "search": block_search, "companies": block_compa
             "swap": block_swap, "prices": block_prices, "etfs": block_etfs, "manual_prices": block_manual_prices, "sales": block_sales, "price": block_price}
 
 
+HISTORY_FILE = "seen_history.json"  # headlines shown on each UK day, to flag stories that are new today
+
+
+def mark_new(out):
+    """Flag stories that did not appear in any report from the previous 3 UK days (same link or same story)."""
+    from zoneinfo import ZoneInfo
+    today = NOW.astimezone(ZoneInfo("Europe/London")).date()
+    try:
+        hist = json.load(open(HISTORY_FILE, encoding="utf-8"))
+    except Exception:
+        hist = {}
+    earlier = [d for d in hist if d < today.isoformat() and d >= (today - timedelta(days=3)).isoformat()]
+    links = set(l for d in earlier for l in hist[d].get("links", []))
+    words = [headline_words(t) for d in earlier for t in hist[d].get("titles", [])]
+    shown = {"links": [], "titles": []}
+    for sec in out["sections"]:
+        for b in sec["blocks"]:
+            for i in b.get("items") or []:
+                if not i.get("title"):
+                    continue
+                if earlier:  # nothing to compare with on the very first day
+                    w = headline_words(i["title"])
+                    i["new"] = i.get("link") not in links and not any(same_story(w, x) for x in words)
+                shown["links"].append(i.get("link"))
+                shown["titles"].append(i["title"])
+    hist[today.isoformat()] = shown  # the latest build of the day is what "yesterday" means tomorrow
+    hist = {d: v for d, v in hist.items() if d >= (today - timedelta(days=7)).isoformat()}
+    with open(HISTORY_FILE, "w", encoding="utf-8") as f:
+        json.dump(hist, f, indent=1, ensure_ascii=False, sort_keys=True)
+
+
 def main():
     cfg = json.load(open("report_config.json", encoding="utf-8"))
     out = {"title": cfg["title"], "updated": NOW.isoformat(timespec="minutes"), "sections": []}
@@ -398,6 +429,7 @@ def main():
             print(b["name"], "->", len(data.get("items", [])) if "items" in data else
                   {k: v for k, v in data.items() if k not in ("name", "type")})
         out["sections"].append(s)
+    mark_new(out)
     with open("report.json", "w", encoding="utf-8") as f:
         json.dump(out, f, indent=1, ensure_ascii=False)
 

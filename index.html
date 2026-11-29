@@ -23,6 +23,7 @@
   .item { display: block; padding: 6px 0; }
   .item-link { display: block; }
   .item + .item { border-top: 1px dotted #CCCCCC; }
+  .new { display: inline-block; font-size: 12px; font-weight: 700; background: #111111; color: #ffffff; border-radius: 4px; padding: 0 5px; margin-right: 6px; }
   .tag { display: inline-block; font-size: 13px; font-weight: 600; border: 1px solid #888888; border-radius: 4px; padding: 0 5px; margin-right: 6px; }
   .title { font-weight: 600; font-size: 17px; }
   .meta { display: block; font-size: 13px; color: #666666; margin-top: 1px; }
@@ -83,6 +84,7 @@
     .pf-row td { border-color: var(--ink); }
     .etf th, .etf-name { color: var(--soft); }
     .tag { background: var(--tagbg); border: 0; color: var(--accent); }
+    .new { background: var(--accent); color: var(--bg, #ffffff); }
     .item-link:hover .title { text-decoration: underline; }
     .ai-link { color: var(--accent); text-decoration: none; }
     .ai-link:hover { text-decoration: underline; }
@@ -158,6 +160,7 @@
         ctl = askAI(it);
       }
       h += '<div class="item"><a class="item-link" href="' + esc(it.link) + '" target="_blank" rel="noopener">' +
+        (it['new'] ? '<span class="new">NEW</span>' : '') +
         (it.tag ? '<span class="tag">' + esc(it.tag) + '</span>' : '') +
         '<span class="title">' + esc(it.title) + '</span></a>' +
         '<span class="meta">' + esc(it.source) + (it.time ? ' · ' + ago(it.time) : '') + (ctl ? ' · ' + ctl : '') + '</span>' + box + '</div>';
