@@ -22,9 +22,6 @@
   h3 { font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; color: #555555; margin: 0 0 4px; }
   .item { display: block; padding: 6px 0; }
   .item-link { display: block; }
-  .ai-mini { font-size: 12px; padding: 2px 8px; margin: 4px 0 2px; }
-  a.ai-btn { display: inline-block; text-decoration: none; }
-  .ai-ask { opacity: 0.85; }
   .item + .item { border-top: 1px dotted #CCCCCC; }
   .tag { display: inline-block; font-size: 13px; font-weight: 600; border: 1px solid #888888; border-radius: 4px; padding: 0 5px; margin-right: 6px; }
   .title { font-weight: 600; font-size: 17px; }
@@ -33,11 +30,12 @@
   .figure { font-family: "Fredoka", "Avenir Next", sans-serif; font-size: 44px; font-weight: 600; line-height: 1.1; }
   .chg { font-size: 16px; margin-left: 8px; }
   .up { color: #A3261B; } .down { color: #1F7A45; }
-  .ai-btn { font: inherit; font-size: 14px; font-weight: 600; background: #FFFFFF; color: #111111; border: 1px solid #111111; border-radius: 6px; padding: 4px 10px; margin: 2px 0 6px; cursor: pointer; }
-  .ai { border-left: 3px solid #111111; padding: 2px 0 2px 10px; margin: 0 0 8px; }
-  .ai ul { margin: 0; padding-left: 18px; }
-  .ai li { font-size: 15px; margin: 3px 0; }
-  .ai-note { font-size: 12px; color: #666666; margin: 4px 0 0; }
+  .ai-link { font: inherit; font-size: 13px; font-weight: 600; background: none; border: 0; padding: 0; margin: 0; color: #111111; text-decoration: underline; cursor: pointer; }
+  .h3-link { float: right; text-transform: none; letter-spacing: 0; }
+  .ai { border-left: 2px solid #111111; padding: 0 0 0 8px; margin: 4px 0 2px; }
+  .ai ul { margin: 0; padding-left: 16px; }
+  .ai li { font-size: 14px; line-height: 1.35; margin: 2px 0; }
+  .ai-note { font-size: 11px; color: #666666; margin: 2px 0 0; }
   footer { font-size: 13px; color: #666666; padding: 18px 0 28px; }
   footer a, .note a { text-decoration: underline; }
 
@@ -57,8 +55,9 @@
     .item + .item { border-color: var(--line); }
     .tag { background: var(--tagbg); border: 0; color: var(--accent); }
     .item-link:hover .title { text-decoration: underline; }
-    .ai-btn { background: var(--tagbg); color: var(--accent); border: 0; }
-    .ai-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    .ai-link { color: var(--accent); text-decoration: none; }
+    .ai-link:hover { text-decoration: underline; }
+    .ai-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 3px; }
     .ai { border-color: var(--accent); }
     .ai-note { color: var(--soft); }
     .item-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
@@ -96,34 +95,47 @@
   var REQUEST_URL = 'https://github.com/LShen67/my-news/issues/new';
   function who(m) { return /claude/i.test(m || '') ? 'Claude' : 'Gemini'; }
 
+  function aiBox(id, bullets, note) {
+    var h = '<div class="ai" id="' + id + '" style="display:none"><ul>';
+    for (var k = 0; k < bullets.length; k++) { h += '<li>' + esc(bullets[k]) + '</li>'; }
+    return h + '</ul><p class="ai-note">' + esc(note) + '</p></div>';
+  }
+  function aiToggle(id) {
+    return '<button class="ai-link" type="button" data-target="' + id + '" data-label="Summary" aria-expanded="false">' + (MODERN ? '✨ ' : '') + 'Summary</button>';
+  }
+
   function items(list) {
     var h = '';
     for (var i = 0; i < list.length; i++) {
-      var it = list[i];
-      h += '<div class="item"><a class="item-link" href="' + esc(it.link) + '" target="_blank" rel="noopener">' +
-        (it.tag ? '<span class="tag">' + esc(it.tag) + '</span>' : '') +
-        '<span class="title">' + esc(it.title) + '</span>' +
-        '<span class="meta">' + esc(it.source) + (it.time ? ' · ' + ago(it.time) : '') + '</span></a>';
+      var it = list[i], box = '', ctl;
       if (it.ai && it.ai.length) {
         var sid = 'ai' + (aiCount++);
-        h += '<button class="ai-btn ai-mini" type="button" data-target="' + sid + '" data-label="AI summary" aria-expanded="false">' + (MODERN ? '✨ ' : '') + 'AI summary</button>' +
-          '<div class="ai" id="' + sid + '" style="display:none"><ul>';
-        for (var k = 0; k < it.ai.length; k++) { h += '<li>' + esc(it.ai[k]) + '</li>'; }
-        h += '</ul><p class="ai-note">AI summary by ' + who(it.ai_by) + ', ' + (it.ai_via === 'article' ? 'from the article' : 'from a web search for this story') + '. Check the article before relying on it.</p></div>';
+        ctl = aiToggle(sid);
+        box = aiBox(sid, it.ai, 'AI · ' + who(it.ai_by) + ' · ' + (it.ai_via === 'article' ? 'from the article' : 'from a web search') + ' · may contain errors');
       } else {
         // Not summarised yet: ask for one via a GitHub issue (only the repo owner's requests run)
-        h += '<a class="ai-btn ai-mini ai-ask" target="_blank" rel="noopener" href="' + esc(REQUEST_URL +
+        ctl = '<a class="ai-link" target="_blank" rel="noopener" href="' + esc(REQUEST_URL +
           '?title=' + encodeURIComponent('Summarise: ' + it.title) +
           '&body=' + encodeURIComponent(it.link + '\n\nTap "Create" to request an AI summary of this story. It will appear on the report in a minute or two.')) +
-          '">' + (MODERN ? '✨ ' : '') + 'Get AI summary</a>';
+          '">' + (MODERN ? '✨ ' : '') + 'Summarise</a>';
       }
-      h += '</div>';
+      h += '<div class="item"><a class="item-link" href="' + esc(it.link) + '" target="_blank" rel="noopener">' +
+        (it.tag ? '<span class="tag">' + esc(it.tag) + '</span>' : '') +
+        '<span class="title">' + esc(it.title) + '</span></a>' +
+        '<span class="meta">' + esc(it.source) + (it.time ? ' · ' + ago(it.time) : '') + ' · ' + ctl + '</span>' + box + '</div>';
     }
     return h;
   }
 
   function block(b) {
-    var h = '<div class="block"><h3>' + esc(b.name) + '</h3>';
+    var secBox = '';
+    var h = '<div class="block"><h3>' + esc(b.name);
+    if (b.ai_summary && b.ai_summary.length && !b.error) {
+      var bid = 'ai' + (aiCount++);
+      h += ' ' + aiToggle(bid).replace('class="ai-link"', 'class="ai-link h3-link"');
+      secBox = aiBox(bid, b.ai_summary, 'AI · ' + who(b.ai_by) + ' · from the headlines below · may contain errors');
+    }
+    h += '</h3>' + secBox;
     if (b.error) { return h + '<p class="empty">' + esc(b.error) + '</p></div>'; }
     if (b.type === 'swap') {
       h += '<p><span class="figure">' + b.rate.toFixed(2) + '%</span>' +
@@ -145,13 +157,6 @@
           '<p class="note"><a href="' + esc(b.link) + '" target="_blank" rel="noopener">Open the product page</a></p>';
       }
     } else {
-      if (b.ai_summary && b.ai_summary.length) {
-        var sid = 'ai' + (aiCount++);
-        h += '<button class="ai-btn" type="button" data-target="' + sid + '" data-label="Section summary" aria-expanded="false">' + (MODERN ? '✨ ' : '') + 'Section summary</button>' +
-          '<div class="ai" id="' + sid + '" style="display:none"><ul>';
-        for (var k = 0; k < b.ai_summary.length; k++) { h += '<li>' + esc(b.ai_summary[k]) + '</li>'; }
-        h += '</ul><p class="ai-note">Written by ' + who(b.ai_by) + ' from the headlines below. Check the articles before relying on it.</p></div>';
-      }
       if (!b.items || !b.items.length) { h += '<p class="empty">No new stories.</p>'; } else { h += items(b.items); }
       if (b.note && b.note.indexOf('none') === -1) { h += '<p class="note">' + esc(b.note) + '</p>'; }
     }
@@ -192,8 +197,8 @@
     var open = box.style.display === 'none';
     box.style.display = open ? 'block' : 'none';
     el.setAttribute('aria-expanded', open ? 'true' : 'false');
-    var label = el.getAttribute('data-label') || 'AI summary';
-    el.innerHTML = (MODERN ? '✨ ' : '') + (open ? 'Hide ' + (label.indexOf('AI') === 0 ? label : label.toLowerCase()) : label);
+    var label = el.getAttribute('data-label') || 'Summary';
+    el.innerHTML = (MODERN ? '✨ ' : '') + (open ? 'Hide' : label);
   };
 
   if (!MODERN) {
