@@ -11,13 +11,14 @@ jobs:
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
-      - run: pip install openpyxl
+      - run: pip install openpyxl anthropic
       - run: python scripts/build_report.py
       - name: AI summaries
         run: python scripts/summarise.py
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       - name: Commit if changed
         run: |
           git config user.name "my-news-bot"

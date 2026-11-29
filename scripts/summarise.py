@@ -13,6 +13,8 @@ import time
 import urllib.error
 import urllib.request
 
+import claude_backup
+
 API = "https://generativelanguage.googleapis.com/v1beta"
 KEY = os.environ.get("GEMINI_API_KEY", "")
 INSTRUCTIONS = (
@@ -50,6 +52,16 @@ def pick_models():
             break
     names.sort(key=lambda n: tuple(int(x) for x in re.search(r"\d+(?:\.\d+)?", n).group().split(".")), reverse=True)
     return pinned + [n for n in names if n not in pinned]
+
+
+def headline_lines(items):
+    lines = []
+    for i in items:
+        line = "- %s%s (%s)" % ("[%s] " % i["tag"] if i.get("tag") else "", i["title"], i.get("source", ""))
+        if i.get("summary"):
+            line += ": " + i["summary"]
+        lines.append(line)
+    return lines
 
 
 def briefing(model, topic, items):
@@ -91,6 +103,25 @@ def summarise(models, topic, items, fn=None):
                 time.sleep(5 * (attempt + 1))
     return None, None
 
+
+
+def with_backup(state, gemini_fn, claude_fn):
+    """Use Gemini while it works; after it fails (busy, out of quota), switch to Claude for the rest of the run."""
+    if not state["gemini_dead"]:
+        model, result = gemini_fn()
+        if model:
+            state["fails"] = 0
+            return model, result
+        state["fails"] += 1
+        if state["fails"] >= 2:
+            state["gemini_dead"] = True
+            print("  Gemini keeps failing; switching to Claude" if claude_backup.available() else "  Gemini keeps failing")
+    if claude_backup.available():
+        try:
+            return claude_backup.MODEL, claude_fn()
+        except Exception as e:
+            print("  Claude failed:", type(e).__name__, str(e)[:200])
+    return None, None
 
 
 ARTICLE_INSTRUCTIONS = (
@@ -144,37 +175,48 @@ def article_summary(model, _title, item):
 
 
 def main():
-    if not KEY:
-        print("No GEMINI_API_KEY secret set; skipping AI summaries.")
-        return
-    models = pick_models()
-    print("Models to try:", ", ".join(models[:4]))
-    # Find one model that answers right now, then use only that one for the whole run
-    for m in models:
+    state = {"gemini_dead": True, "fails": 0}
+    models = []
+    if KEY:
         try:
-            call("POST", "/models/%s:generateContent" % m,
-                 {"contents": [{"role": "user", "parts": [{"text": "Reply OK"}]}],
-                  "generationConfig": {"maxOutputTokens": 50}})
-            models = [m]
-            print("Using", m)
-            break
+            models = pick_models()
+            print("Gemini models to try:", ", ".join(models[:4]))
         except Exception as e:
-            print("  %s not available now (%s)" % (m, getattr(e, "code", type(e).__name__)))
-    else:
-        print("No Gemini model is answering; skipping AI summaries today.")
-        return
+            print("Couldn't list Gemini models:", getattr(e, "code", type(e).__name__))
+        # Find one model that answers right now, then use only that one for the whole run
+        for m in models:
+            try:
+                call("POST", "/models/%s:generateContent" % m,
+                     {"contents": [{"role": "user", "parts": [{"text": "Reply OK"}]}],
+                      "generationConfig": {"maxOutputTokens": 50}})
+                models = [m]
+                state["gemini_dead"] = False
+                print("Using", m)
+                break
+            except Exception as e:
+                print("  %s not available now (%s)" % (m, getattr(e, "code", type(e).__name__)))
+    if state["gemini_dead"]:
+        if not claude_backup.available():
+            print("No Gemini model is answering and no Claude key; skipping AI summaries today.")
+            return
+        print("Gemini unavailable; using Claude (%s) for today's summaries" % claude_backup.MODEL)
+
     report = json.load(open("report.json", encoding="utf-8"))
     used = set()
     for sec in report["sections"]:
         for b in sec["blocks"]:
             items = b.get("items") or []
             if b.get("type") in ("feed", "search", "companies") and items:
-                model, bullets = summarise(models, b["name"], items)
+                model, bullets = with_backup(
+                    state,
+                    lambda: summarise(models, b["name"], items),
+                    lambda: claude_backup.briefing(INSTRUCTIONS, b["name"], headline_lines(items)))
                 if bullets:
                     b["ai_summary"] = bullets
+                    b["ai_by"] = model
                     used.add(model)
-                    models = [model] + [m for m in models if m != model]  # stick with what works
                 print(b["name"], "->", len(bullets or []), "bullets", "(%s)" % model if model else "")
+
     # Per-story summaries, cached by link so each story is only summarised once
     cache = json.load(open(CACHE, encoding="utf-8")) if os.path.exists(CACHE) else {}
     done = new = 0
@@ -185,16 +227,24 @@ def main():
             for item in b.get("items") or []:
                 key = item["link"]
                 if key not in cache and new < MAX_NEW:
-                    model, result = summarise(models, item["title"], item, fn=article_summary)
+                    gemini_before = not state["gemini_dead"]
+                    model, result = with_backup(
+                        state,
+                        lambda: summarise(models, item["title"], item, fn=article_summary),
+                        lambda: claude_backup.article(ARTICLE_INSTRUCTIONS, item, article_text(item["link"])))
                     if model:  # only remember real answers, so busy days are retried tomorrow
+                        if result:
+                            result["by"] = model
                         cache[key] = {"result": result, "date": report["updated"][:10]}
                         used.add(model)
                         new += 1
-                    time.sleep(7)  # stay well inside free-tier per-minute limits
+                    if gemini_before:
+                        time.sleep(7)  # stay well inside Gemini's free-tier per-minute limits
                 res = cache.get(key, {}).get("result")
                 if res:
                     item["ai"] = res["bullets"]
                     item["ai_via"] = res["via"]
+                    item["ai_by"] = res.get("by", "")
                     done += 1
     keep = set(i["link"] for sec in report["sections"] for b in sec["blocks"] for i in (b.get("items") or []) if "link" in i)
     cache = {k: v for k, v in cache.items() if k in keep}  # forget stories no longer shown

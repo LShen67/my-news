@@ -70,7 +70,7 @@
     <p class="sub" id="updated">Loading…</p>
   </header>
   <main id="report"></main>
-  <footer>Sources: FCA and BBC Sport RSS feeds, Google News search, Bank of England yield curves (OIS spot curve), HM Land Registry Price Paid Data (© Crown copyright, OGL v3.0) with EPC room counts. Headlines link to the original articles. AI summaries are written by Google Gemini from the headlines. Updated every morning.</footer>
+  <footer>Sources: FCA and BBC Sport RSS feeds, Google News search, Bank of England yield curves (OIS spot curve), HM Land Registry Price Paid Data (© Crown copyright, OGL v3.0) with EPC room counts. Headlines link to the original articles. AI summaries are written by Google Gemini, or by Claude when Gemini is unavailable. Updated every morning.</footer>
 </div>
 <script>
 (function () {
@@ -91,6 +91,8 @@
   function money(n) { return '£' + String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
   function bp(v) { return v === null || v === undefined ? '' : (v > 0 ? '▲ +' : v < 0 ? '▼ ' : '') + v + ' bp'; }
 
+  function who(m) { return /claude/i.test(m || '') ? 'Claude' : 'Gemini'; }
+
   function items(list) {
     var h = '';
     for (var i = 0; i < list.length; i++) {
@@ -104,7 +106,7 @@
         h += '<button class="ai-btn ai-mini" type="button" data-target="' + sid + '" data-label="AI summary" aria-expanded="false">' + (MODERN ? '✨ ' : '') + 'AI summary</button>' +
           '<div class="ai" id="' + sid + '" style="display:none"><ul>';
         for (var k = 0; k < it.ai.length; k++) { h += '<li>' + esc(it.ai[k]) + '</li>'; }
-        h += '</ul><p class="ai-note">AI summary by Gemini, ' + (it.ai_via === 'article' ? 'from the article' : 'from a web search for this story') + '. Check the article before relying on it.</p></div>';
+        h += '</ul><p class="ai-note">AI summary by ' + who(it.ai_by) + ', ' + (it.ai_via === 'article' ? 'from the article' : 'from a web search for this story') + '. Check the article before relying on it.</p></div>';
       }
       h += '</div>';
     }
@@ -139,7 +141,7 @@
         h += '<button class="ai-btn" type="button" data-target="' + sid + '" data-label="Section summary" aria-expanded="false">' + (MODERN ? '✨ ' : '') + 'Section summary</button>' +
           '<div class="ai" id="' + sid + '" style="display:none"><ul>';
         for (var k = 0; k < b.ai_summary.length; k++) { h += '<li>' + esc(b.ai_summary[k]) + '</li>'; }
-        h += '</ul><p class="ai-note">AI-written from the headlines below. Check the articles before relying on it.</p></div>';
+        h += '</ul><p class="ai-note">Written by ' + who(b.ai_by) + ' from the headlines below. Check the articles before relying on it.</p></div>';
       }
       if (!b.items || !b.items.length) { h += '<p class="empty">No new stories.</p>'; } else { h += items(b.items); }
       if (b.note && b.note.indexOf('none') === -1) { h += '<p class="note">' + esc(b.note) + '</p>'; }
