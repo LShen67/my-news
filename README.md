@@ -14,3 +14,9 @@ A personal daily report: <https://lshen67.github.io/my-news/>
 - `.github/workflows/news.yml`: runs every morning at 06:37 UTC.
 - `scripts/summarise.py`: adds a short AI summary to each news box using Google Gemini (needs the `GEMINI_API_KEY` repository secret from Google AI Studio; skipped without it; optional `GEMINI_MODEL` variable pins a model). If Gemini is unavailable or out of quota, `scripts/claude_backup.py` takes over using the Claude API (needs the `ANTHROPIC_API_KEY` secret). The page shows a "Section summary" button per box (made each morning). Story summaries are made on request: "Get AI summary" opens a pre-filled GitHub issue; when the repo owner submits it, `summary-request.yml` runs `scripts/summarise_one.py`, replies with the summary, closes the issue and adds it to the report (cached in `summaries_cache.json`).
 - `index.html`: the page (works on modern browsers and the Kindle browser).
+
+## How the portfolio figures work
+- Weights are shares of the whole portfolio (Investment ISA, Pension and Junior ISA together); no £ amounts are shown. Liquid = Investment ISA; Long-term = Pension and Junior ISA.
+- Day = latest daily change. 3M / 1Y = total return from FT Markets (FutureWise Class 7 uses Class 9; IUSA uses VUSA). Since (Summary only) = change from the prices on 29 Nov 2026. Group figures assume today's holdings throughout.
+- Regions follow each fund's investment area; FutureWise is split by its underlying funds (factsheet, 30 Sep 2026). Sectors are looked through to each fund's holdings (FT Markets) and shown as weights only; bonds, gold and property are their own lines. A region's change is the value-weighted change of the holdings in it, not an index return.
+- Prices: London-listed ETFs/ETCs from Alpha Vantage or FT (delayed); funds use the daily fund price (FT Markets); FutureWise Class 7 is an estimate (last real price moved by Class 9). Refreshed every 12 hours.
