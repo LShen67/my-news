@@ -502,6 +502,12 @@
             "inflation",
             "pound",
             "index"
+          ],
+          "exclude": [
+            "charts, data",
+            "stock price, news",
+            "quote & history",
+            "live chart"
           ]
         }
       ]

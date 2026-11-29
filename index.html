@@ -153,7 +153,7 @@
       for (var f = 0; f < b.funds.length; f++) {
         var fd = b.funds[f];
         h += '<tr><td>' + esc(fd.name) + (fd.sedol ? '<span class="etf-name">SEDOL ' + esc(fd.sedol) + '</span>' : '') + '</td>' +
-          '<td class="num">' + money2(fd.price_p / 100) + '</td></tr>';
+          '<td class="num">' + fd.price_p.toFixed(2).replace(/\B(?=(\d{3})+(?!\d))/g, ',') + 'p</td></tr>';
       }
       h += '</table><p class="note">As at ' + day(b.as_of) + '. ' + esc(b.note) + '</p>';
     } else if (b.type === 'etfs') {
