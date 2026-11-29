@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T20:56+00:00",
+ "updated": "2026-11-29T22:28+00:00",
  "rows": [
   {
    "code": "VUSA",
@@ -697,13 +697,52 @@
    "weight": 0.09
   }
  ],
+ "watch": [
+  {
+   "code": "QFIN",
+   "name": "Qfin Holdings (Qifu Technology)",
+   "price": 4.82,
+   "currency": "USD",
+   "change_pct": 13.03,
+   "date": "2026-11-27",
+   "fresh": true
+  },
+  {
+   "code": "COF",
+   "name": "Capital One Financial",
+   "price": 184.93,
+   "currency": "USD",
+   "change_pct": 1.32,
+   "date": "2026-11-27",
+   "fresh": true
+  }
+ ],
+ "fx": [
+  {
+   "code": "USD",
+   "label": "US dollar (ECB rate)",
+   "symbol": "$",
+   "rate": 1.3122,
+   "change_pct": 0.14,
+   "date": "2026-11-27",
+   "fresh": true
+  },
+  {
+   "code": "CNY",
+   "label": "Chinese yuan (ECB rate)",
+   "symbol": "\u00a5",
+   "rate": 8.7316,
+   "change_pct": 0.05,
+   "date": "2026-11-27",
+   "fresh": true
+  }
+ ],
  "groups": [
   {
    "name": "Whole portfolio",
    "holdings": 24,
    "weight": 100.0,
    "day": 1.03,
-   "1m": -3.44,
    "3m": -5.35,
    "1y": 7.91,
    "since": 0.0
@@ -713,7 +752,6 @@
    "holdings": 7,
    "weight": 29.03,
    "day": 1.41,
-   "1m": -3.64,
    "3m": -6.74,
    "1y": 9.18,
    "since": 0.0
@@ -723,7 +761,6 @@
    "holdings": 17,
    "weight": 70.97,
    "day": 0.87,
-   "1m": -3.37,
    "3m": -4.77,
    "1y": 7.39,
    "since": 0.0
@@ -733,7 +770,6 @@
    "holdings": 7,
    "weight": 29.03,
    "day": 1.41,
-   "1m": -3.64,
    "3m": -6.74,
    "1y": 9.18,
    "since": 0.0
@@ -743,7 +779,6 @@
    "holdings": 6,
    "weight": 63.29,
    "day": 0.89,
-   "1m": -3.57,
    "3m": -4.84,
    "1y": 7.35,
    "since": 0.0
@@ -753,7 +788,6 @@
    "holdings": 11,
    "weight": 7.68,
    "day": 0.76,
-   "1m": -1.67,
    "3m": -4.19,
    "1y": 7.72,
    "since": 0.0
@@ -765,7 +799,6 @@
    "name": "United States",
    "weight": 47.69,
    "day": 0.71,
-   "1m": -3.45,
    "3m": -2.59,
    "1y": 8.04,
    "since": 0.0
@@ -774,7 +807,6 @@
    "name": "Europe ex UK",
    "weight": 14.96,
    "day": 0.76,
-   "1m": -0.43,
    "3m": -5.81,
    "1y": 6.92,
    "since": 0.0
@@ -783,7 +815,6 @@
    "name": "Emerging markets",
    "weight": 13.68,
    "day": 1.69,
-   "1m": -5.08,
    "3m": -9.98,
    "1y": 5.68,
    "since": 0.0
@@ -792,7 +823,6 @@
    "name": "United Kingdom",
    "weight": 8.98,
    "day": 0.81,
-   "1m": -1.13,
    "3m": -2.18,
    "1y": 12.63,
    "since": 0.0
@@ -801,7 +831,6 @@
    "name": "Japan",
    "weight": 5.94,
    "day": 1.72,
-   "1m": -4.88,
    "3m": -5.11,
    "1y": 10.8,
    "since": 0.0
@@ -810,7 +839,6 @@
    "name": "Asia Pacific ex Japan",
    "weight": 4.95,
    "day": 2.96,
-   "1m": -8.0,
    "3m": -15.19,
    "1y": 19.76,
    "since": 0.0
@@ -819,7 +847,6 @@
    "name": "Gold",
    "weight": 1.87,
    "day": 1.63,
-   "1m": -11.5,
    "3m": -21.63,
    "1y": -15.36,
    "since": 0.0
@@ -828,7 +855,6 @@
    "name": "Bonds",
    "weight": 1.82,
    "day": -0.03,
-   "1m": 0.72,
    "3m": -1.05,
    "1y": 0.36,
    "since": 0.0
@@ -837,7 +863,6 @@
    "name": "Europe incl. UK (property)",
    "weight": 0.09,
    "day": 0.59,
-   "1m": 3.39,
    "3m": -4.41,
    "1y": 0.68,
    "since": 0.0
@@ -846,7 +871,6 @@
    "name": "Cash",
    "weight": 0.04,
    "day": 0.78,
-   "1m": -3.45,
    "3m": -4.01,
    "1y": 7.83,
    "since": 0.0
@@ -857,7 +881,6 @@
    "name": "Technology",
    "weight": 29.2,
    "day": 1.06,
-   "1m": -3.92,
    "3m": -5.21,
    "1y": 8.26,
    "since": 0.0
@@ -866,7 +889,6 @@
    "name": "Financial Services",
    "weight": 16.23,
    "day": 1.14,
-   "1m": -3.27,
    "3m": -5.81,
    "1y": 9.08,
    "since": 0.0
@@ -875,7 +897,6 @@
    "name": "Industrials",
    "weight": 10.94,
    "day": 1.04,
-   "1m": -2.84,
    "3m": -5.16,
    "1y": 8.51,
    "since": 0.0
@@ -884,7 +905,6 @@
    "name": "Healthcare",
    "weight": 8.57,
    "day": 0.87,
-   "1m": -2.71,
    "3m": -4.04,
    "1y": 8.69,
    "since": 0.0
@@ -893,7 +913,6 @@
    "name": "Consumer Cyclical",
    "weight": 7.76,
    "day": 1.02,
-   "1m": -3.45,
    "3m": -4.75,
    "1y": 8.34,
    "since": 0.0
@@ -902,7 +921,6 @@
    "name": "Communication Services",
    "weight": 6.66,
    "day": 0.95,
-   "1m": -3.64,
    "3m": -4.14,
    "1y": 8.24,
    "since": 0.0
@@ -911,7 +929,6 @@
    "name": "Consumer Defensive",
    "weight": 5.07,
    "day": 0.91,
-   "1m": -2.64,
    "3m": -4.03,
    "1y": 9.3,
    "since": 0.0
@@ -920,7 +937,6 @@
    "name": "Energy",
    "weight": 3.5,
    "day": 0.89,
-   "1m": -2.74,
    "3m": -3.83,
    "1y": 8.99,
    "since": 0.0
@@ -929,7 +945,6 @@
    "name": "Other",
    "weight": 3.08,
    "day": 1.05,
-   "1m": -3.37,
    "3m": -5.12,
    "1y": 8.66,
    "since": 0.0
@@ -938,7 +953,6 @@
    "name": "Basic Materials",
    "weight": 2.85,
    "day": 1.45,
-   "1m": -3.53,
    "3m": -7.83,
    "1y": 9.63,
    "since": 0.0
@@ -947,7 +961,6 @@
    "name": "Utilities",
    "weight": 1.99,
    "day": 0.74,
-   "1m": -1.96,
    "3m": -3.45,
    "1y": 8.97,
    "since": 0.0
@@ -956,7 +969,6 @@
    "name": "Gold",
    "weight": 1.87,
    "day": 1.63,
-   "1m": -11.5,
    "3m": -21.63,
    "1y": -15.36,
    "since": 0.0
@@ -965,7 +977,6 @@
    "name": "Bonds",
    "weight": 1.82,
    "day": -0.03,
-   "1m": 0.72,
    "3m": -1.05,
    "1y": 0.36,
    "since": 0.0
@@ -974,7 +985,6 @@
    "name": "Real Estate",
    "weight": 0.36,
    "day": 2.51,
-   "1m": -6.98,
    "3m": -11.44,
    "1y": 16.25,
    "since": 0.0
@@ -983,7 +993,6 @@
    "name": "Property",
    "weight": 0.09,
    "day": 0.59,
-   "1m": 3.39,
    "3m": -4.41,
    "1y": 0.68,
    "since": 0.0
@@ -992,7 +1001,6 @@
    "name": "Cash",
    "weight": 0.04,
    "day": 0.78,
-   "1m": -3.45,
    "3m": -4.01,
    "1y": 7.83,
    "since": 0.0
