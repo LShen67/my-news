@@ -1,77 +1,77 @@
 {
- "updated": "2026-11-29T19:27+00:00",
+ "updated": "2026-11-29T19:30+00:00",
  "rows": [
   {
    "code": "VUSA",
    "name": "Vanguard S&P 500",
    "source": "alphavantage",
-   "price_p": null,
-   "change_pct": null,
-   "date": null,
-   "fresh": false
+   "price_p": 10520.0,
+   "change_pct": 0.51,
+   "date": "2026-11-27",
+   "fresh": true
   },
   {
    "code": "VERG",
    "name": "Vanguard Developed Europe ex UK",
    "source": "alphavantage",
-   "price_p": null,
-   "change_pct": null,
-   "date": null,
-   "fresh": false
+   "price_p": 5036.0,
+   "change_pct": 0.8,
+   "date": "2026-11-27",
+   "fresh": true
   },
   {
    "code": "VJPN",
    "name": "Vanguard Japan",
    "source": "alphavantage",
-   "price_p": null,
-   "change_pct": null,
-   "date": null,
-   "fresh": false
+   "price_p": 3699.5,
+   "change_pct": 1.88,
+   "date": "2026-11-27",
+   "fresh": true
   },
   {
    "code": "VFEM",
    "name": "Vanguard Emerging Markets",
    "source": "alphavantage",
-   "price_p": null,
-   "change_pct": null,
-   "date": null,
-   "fresh": false
+   "price_p": 5679.5,
+   "change_pct": 1.81,
+   "date": "2026-11-27",
+   "fresh": true
   },
   {
    "code": "VAPX",
    "name": "Vanguard Asia Pacific ex Japan",
    "source": "alphavantage",
-   "price_p": null,
-   "change_pct": null,
-   "date": null,
-   "fresh": false
+   "price_p": 2894.75,
+   "change_pct": 3.39,
+   "date": "2026-11-27",
+   "fresh": true
   },
   {
    "code": "VUKE",
    "name": "Vanguard FTSE 100",
    "source": "alphavantage",
-   "price_p": null,
-   "change_pct": null,
-   "date": null,
-   "fresh": false
+   "price_p": 4654.5,
+   "change_pct": 0.86,
+   "date": "2026-11-27",
+   "fresh": true
   },
   {
    "code": "VAGS",
    "name": "Vanguard Global Aggregate Bond (GBP hedged)",
    "source": "alphavantage",
-   "price_p": null,
-   "change_pct": null,
-   "date": null,
-   "fresh": false
+   "price_p": 2582.0,
+   "change_pct": -0.1,
+   "date": "2026-11-27",
+   "fresh": true
   },
   {
    "code": "SGLP",
    "name": "Invesco Physical Gold ETC",
    "source": "alphavantage",
-   "price_p": null,
-   "change_pct": null,
-   "date": null,
-   "fresh": false
+   "price_p": 26620.0,
+   "change_pct": 1.63,
+   "date": "2026-11-27",
+   "fresh": true
   },
   {
    "code": "BHZK8B0",
