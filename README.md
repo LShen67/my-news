@@ -10,4 +10,5 @@ A personal daily report: <https://lshen67.github.io/my-news/>
 - `report_config.json`: what goes in each section (search terms, feeds, how many stories, how many days back).
 - `scripts/build_report.py`: builds `report.json`.
 - `.github/workflows/news.yml`: runs every morning at 06:37 UTC.
+- `scripts/summarise.py`: adds a short AI summary to each news box using the Claude API (needs the `ANTHROPIC_API_KEY` repository secret; skipped without it). The page shows it behind an "AI summary" button.
 - `index.html`: the page (works on modern browsers and the Kindle browser).
