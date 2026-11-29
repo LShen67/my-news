@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-11-29T20:14+00:00",
+ "updated": "2026-11-29T20:49+00:00",
  "sections": [
   {
    "name": "1. Credit market update",
@@ -117,12 +117,55 @@
     {
      "items": [
       {
+       "title": "ClearScore selects Tembo to provide mortgage advice through new in-app service",
+       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQVBEVEZkSHdMWHFKRGtCTXZVaGY2N2RzaGZKcTQtUkhlaDdzRnpzRmZlQk9FWi1CRGFsRzloOEhQVmd3T1lnY0V5OXZhdDhMUkIxRlFnSzUwUVFxWkY0REIyRnFpdmVOaGt2cndacW1GeWFWUjNEWUF4SVZQV080eTFqZWxsaUt4b3FncmcxZm9tc0JXNzAxY1FfNFZqQ1JGblpqWVJrT2J0WFFrazZJTjN3MnhkcEdm?oc=5",
+       "source": "The Intermediary",
+       "summary": "",
+       "time": "2026-11-26T14:23:42+00:00",
+       "outlets": 2,
+       "tag": "ClearScore"
+      },
+      {
+       "title": "Lassie launches on MoneySuperMarket in exclusive price comparison partnership",
+       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdHdqNV9GZ2QxV0kwdk5VM2FDd21Lb202T0pZT216dVZETkZjbklwd2RNTnlTM21aWWpGUENKcUhWTW5pNXprdzdqR1lIc2lPelloUnBvd054STkydlVteGlGanBzMkVxb2VqeEF6dy14SWZZcDdXM25GN0dySTN4UTNrWHFnWXJ0Y2FpcEhncEkwV2FhVElNYWpiRVlHdzlwNkdzcnZPV0ZUY05feXBuVjJR?oc=5",
+       "source": "Pet Gazette",
+       "summary": "",
+       "time": "2026-11-24T17:14:16+00:00",
+       "outlets": 1,
+       "tag": "MONY Group"
+      },
+      {
+       "title": "Experian H1 FY27 slides: strong growth, AI gains offset by mortgage drag",
+       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMzVzcjcwZVlkazdwaTNJc1owXzNiYWF5TVFGa1FuRjZlQlZCbjI2LTQ0SjhxSXkyRUpKQ3VENFpaUnFyN1dndlhkUXgweTVCUGdJWTJnU3RlU2labzEycTJmTTRWV3dnLTZMQXFUcjNBUzJqTlBFd1hseVRFTnNHYlQ1ZHhRQWpmcGdtaFhweXdUSXhWMmVzd3BJYjI4NVJvakY5SzJ0OVpCOEExMlVkY05CLWh1WG1ha00xYnVhdDE5ekpkbGc?oc=5",
+       "source": "Investing.com",
+       "summary": "",
+       "time": "2026-11-18T11:17:37+00:00",
+       "outlets": 1,
+       "tag": "Experian"
+      },
+      {
+       "title": "Compare the Market’s move into temporary cover tests UK appetite for flexible motor insurance",
+       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOHhlUThPRm9lN05NUzgxZ2dpTDB4U0x2QjNkUi1WV194WF9mSjRuMDFTbFRNMjJIS3E0S04ybjdaNDdXWHU1emxKUEtZeFVwQzNJZmtpbHoyb3JwaWdja2huVDFtSnk4Ui1oeFhXaWlSY2FJRkpkQmh2czRZcmRNVmFhZTljeGJG?oc=5",
+       "source": "Yahoo Finance",
+       "summary": "",
+       "time": "2026-11-23T16:40:05+00:00",
+       "outlets": 1,
+       "tag": "Compare the Market"
+      }
+     ],
+     "note": "No news in the last 14 days for: none",
+     "name": "Price comparison & credit marketplaces",
+     "type": "companies"
+    },
+    {
+     "items": [
+      {
        "title": "Experian launches Cashflow Data Bureau to support UK lending decisions",
        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTHFPYWg1Tjl1bGkxY1NINzRjM1dXQ19QZVRaSU5OdW9LRmItY05WY2Z6WlRSdVVpVUw0ODIycDdwaTdFc0Z5Ukw2RkZWc3VGMzAtUlRIejdPZS1pTW95ZUczTXRFUGtTQTZTOVJHNDVDUklwQWt1NUhhOXhYcElMNGxCblFoWTZNNEZDTy1ldGlXSHBXLW9BYzVjdHI1Y19vS3dzUkJpYnpOMlRa?oc=5",
        "source": "Open Banking Expo",
        "summary": "",
        "time": "2026-11-24T16:02:25+00:00",
-       "outlets": 4
+       "outlets": 3
       },
       {
        "title": "More Than Half of UK Consumers Unaware They Have Recently Been Targeted by Digital Fraud, TransUnion Finds",
@@ -167,7 +210,7 @@
        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOamVwRmJYZ1UxVDB1ZXBZOUNtRE5vdmRka2VGWnZMeFMzYlEzM21ER1BCNUNCU3NxS2hZX3ZNckpLVS1xZlFDQlVtVk03M2xOOHFZZUhKeGRDTWh3cnJvb29GUlNiYUxJSjhnWmdMQm80ZElfS2liMmkzNXN2YVFIS0o2eGdWaVJQakRzYktpRUJ4aHBsMEd0QTdaU2ZNOXJWSXJPeGpORUZtWGpBNmx3YlVnOXpqQXdEdkQyaFYzYklCdE1FLU9JS25HUC0tQjBQRElJ?oc=5",
        "source": "London Evening Standard",
        "summary": "",
-       "time": "2026-11-29T08:32:54+00:00",
+       "time": "2026-11-28T16:08:05+00:00",
        "outlets": 1
       },
       {
@@ -262,19 +305,19 @@
     {
      "items": [
       {
-       "title": "Bournemouth continue incredible run with win at Fulham",
-       "link": "https://www.bbc.co.uk/sport/football/videos/c6808dzdny75o?at_medium=RSS&at_campaign=rss",
-       "source": "BBC Sport",
-       "summary": "Bournemouth extend their Premier League win streak to six games following tight affair against Fulham, with substitute Justin Kluivert scoring the winner before seeing red.",
-       "time": "2026-11-29T20:00:05+00:00",
-       "outlets": 1
-      },
-      {
        "title": "Brillliant Bournemouth make it 11 wins in a row after Kluivert strikes at Fulham",
        "link": "https://www.theguardian.com/football/2026/nov/29/fulham-bournemouth-premier-league-match-report",
        "source": "The Guardian",
        "summary": "Marco Rose knows his Bournemouth side will get “no trophy” for being Europe’s most in-form side after they extended their winning run to 11 in all competitions with victory at…",
        "time": "2026-11-29T16:17:21+00:00",
+       "outlets": 1
+      },
+      {
+       "title": "Manchester City 1-1 Fulham: Premier League – as it happened",
+       "link": "https://www.theguardian.com/football/live/2026/nov/21/manchester-city-v-fulham-premier-league-live",
+       "source": "The Guardian",
+       "summary": "Elliot Anderson cancelled out Rodrigo Muniz’s opener to rescue a point for hosts who were a long way from their best against spirited visitors Read Will Unwin’s match report from…",
+       "time": "2026-11-21T15:05:28+00:00",
        "outlets": 1
       }
      ],
