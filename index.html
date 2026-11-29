@@ -23,6 +23,8 @@
   .item { display: block; padding: 6px 0; }
   .item-link { display: block; }
   .ai-mini { font-size: 12px; padding: 2px 8px; margin: 4px 0 2px; }
+  a.ai-btn { display: inline-block; text-decoration: none; }
+  .ai-ask { opacity: 0.85; }
   .item + .item { border-top: 1px dotted #CCCCCC; }
   .tag { display: inline-block; font-size: 13px; font-weight: 600; border: 1px solid #888888; border-radius: 4px; padding: 0 5px; margin-right: 6px; }
   .title { font-weight: 600; font-size: 17px; }
@@ -70,7 +72,7 @@
     <p class="sub" id="updated">Loading…</p>
   </header>
   <main id="report"></main>
-  <footer>Sources: FCA and BBC Sport RSS feeds, Google News search, Bank of England yield curves (OIS spot curve), HM Land Registry Price Paid Data (© Crown copyright, OGL v3.0) with EPC room counts. Headlines link to the original articles. AI summaries are written by Google Gemini, or by Claude when Gemini is unavailable. Updated every morning.</footer>
+  <footer>Sources: FCA and BBC Sport RSS feeds, Google News search, Bank of England yield curves (OIS spot curve), HM Land Registry Price Paid Data (© Crown copyright, OGL v3.0) with EPC room counts. Headlines link to the original articles. AI summaries are written by Google Gemini, or by Claude when Gemini is unavailable. Story summaries are made when you ask (via GitHub). Updated every morning.</footer>
 </div>
 <script>
 (function () {
@@ -91,6 +93,7 @@
   function money(n) { return '£' + String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
   function bp(v) { return v === null || v === undefined ? '' : (v > 0 ? '▲ +' : v < 0 ? '▼ ' : '') + v + ' bp'; }
 
+  var REQUEST_URL = 'https://github.com/LShen67/my-news/issues/new';
   function who(m) { return /claude/i.test(m || '') ? 'Claude' : 'Gemini'; }
 
   function items(list) {
@@ -107,6 +110,12 @@
           '<div class="ai" id="' + sid + '" style="display:none"><ul>';
         for (var k = 0; k < it.ai.length; k++) { h += '<li>' + esc(it.ai[k]) + '</li>'; }
         h += '</ul><p class="ai-note">AI summary by ' + who(it.ai_by) + ', ' + (it.ai_via === 'article' ? 'from the article' : 'from a web search for this story') + '. Check the article before relying on it.</p></div>';
+      } else {
+        // Not summarised yet: ask for one via a GitHub issue (only the repo owner's requests run)
+        h += '<a class="ai-btn ai-mini ai-ask" target="_blank" rel="noopener" href="' + esc(REQUEST_URL +
+          '?title=' + encodeURIComponent('Summarise: ' + it.title) +
+          '&body=' + encodeURIComponent(it.link + '\n\nTap "Create" to request an AI summary of this story. It will appear on the report in a minute or two.')) +
+          '">' + (MODERN ? '✨ ' : '') + 'Get AI summary</a>';
       }
       h += '</div>';
     }

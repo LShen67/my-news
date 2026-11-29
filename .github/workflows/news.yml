@@ -3,6 +3,7 @@ on:
   schedule:
     - cron: "37 6 * * *"   # every morning at 06:37 UTC
   workflow_dispatch:
+concurrency: report-json
 permissions:
   contents: write
 jobs:

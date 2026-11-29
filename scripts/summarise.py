@@ -174,7 +174,8 @@ def article_summary(model, _title, item):
     return {"bullets": bullets, "via": "article" if text else "search"} if bullets else None
 
 
-def main():
+def setup():
+    """Pick a Gemini model that answers now; otherwise plan to use Claude. Returns (state, models) or None."""
     state = {"gemini_dead": True, "fails": 0}
     models = []
     if KEY:
@@ -183,8 +184,7 @@ def main():
             print("Gemini models to try:", ", ".join(models[:4]))
         except Exception as e:
             print("Couldn't list Gemini models:", getattr(e, "code", type(e).__name__))
-        # Find one model that answers right now, then use only that one for the whole run
-        for m in models:
+        for m in models:  # find one model that answers right now, then use only that one
             try:
                 call("POST", "/models/%s:generateContent" % m,
                      {"contents": [{"role": "user", "parts": [{"text": "Reply OK"}]}],
@@ -197,16 +197,40 @@ def main():
                 print("  %s not available now (%s)" % (m, getattr(e, "code", type(e).__name__)))
     if state["gemini_dead"]:
         if not claude_backup.available():
-            print("No Gemini model is answering and no Claude key; skipping AI summaries today.")
-            return
-        print("Gemini unavailable; using Claude (%s) for today's summaries" % claude_backup.MODEL)
+            print("No Gemini model is answering and no Claude key.")
+            return None
+        print("Gemini unavailable; using Claude (%s)" % claude_backup.MODEL)
+    return state, models
 
+
+def story_summary(state, models, item):
+    """One story's summary (Gemini, or Claude as backup). Returns (model, result)."""
+    model, result = with_backup(
+        state,
+        lambda: summarise(models, item["title"], item, fn=article_summary),
+        lambda: claude_backup.article(ARTICLE_INSTRUCTIONS, item, article_text(item["link"])))
+    if result:
+        result["by"] = model
+    return model, result
+
+
+def main():
+    # Story summaries are made on demand (see summarise_one.py); set AUTO_STORY_SUMMARIES=1 to make them all daily.
+    auto_stories = os.environ.get("AUTO_STORY_SUMMARIES") == "1"
+    ready = setup()
+    if ready is None:
+        print("Skipping new AI summaries today (cached story summaries are still shown).")
+        state, models = {"gemini_dead": True, "fails": 0}, []
+        can_call = False
+    else:
+        state, models = ready
+        can_call = True
     report = json.load(open("report.json", encoding="utf-8"))
     used = set()
     for sec in report["sections"]:
         for b in sec["blocks"]:
             items = b.get("items") or []
-            if b.get("type") in ("feed", "search", "companies") and items:
+            if can_call and b.get("type") in ("feed", "search", "companies") and items:
                 model, bullets = with_backup(
                     state,
                     lambda: summarise(models, b["name"], items),
@@ -226,15 +250,10 @@ def main():
                 continue
             for item in b.get("items") or []:
                 key = item["link"]
-                if key not in cache and new < MAX_NEW:
+                if auto_stories and can_call and key not in cache and new < MAX_NEW:
                     gemini_before = not state["gemini_dead"]
-                    model, result = with_backup(
-                        state,
-                        lambda: summarise(models, item["title"], item, fn=article_summary),
-                        lambda: claude_backup.article(ARTICLE_INSTRUCTIONS, item, article_text(item["link"])))
+                    model, result = story_summary(state, models, item)
                     if model:  # only remember real answers, so busy days are retried tomorrow
-                        if result:
-                            result["by"] = model
                         cache[key] = {"result": result, "date": report["updated"][:10]}
                         used.add(model)
                         new += 1

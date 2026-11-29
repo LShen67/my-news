@@ -1,0 +1,32 @@
+name: AI summary on request
+on:
+  issues:
+    types: [opened, reopened]
+permissions:
+  contents: write
+  issues: write
+concurrency: report-json
+jobs:
+  summarise:
+    # Only the repository owner can request summaries (keeps your AI credits safe)
+    if: github.event.issue.user.login == github.repository_owner && startsWith(github.event.issue.title, 'Summarise:')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install anthropic
+      - run: python scripts/summarise_one.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      - name: Commit if changed
+        run: |
+          git config user.name "my-news-bot"
+          git config user.email "my-news-bot@users.noreply.github.com"
+          git add report.json summaries_cache.json
+          git diff --cached --quiet && exit 0
+          git commit -m "AI summary on request"
+          git pull --rebase origin main
+          git push
