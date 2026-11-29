@@ -1,0 +1,219 @@
+{
+  "title": "Consumer credit market report",
+  "sections": [
+    {
+      "name": "1. Credit market update",
+      "blocks": [
+        {
+          "name": "FCA: consumer credit",
+          "type": "feed",
+          "max_age_days": 14,
+          "limit": 6,
+          "feeds": [
+            "https://www.fca.org.uk/news/rss.xml"
+          ],
+          "keywords": [
+            "credit",
+            "lend",
+            "loan",
+            "borrow",
+            "debt",
+            "bnpl",
+            "buy now",
+            "motor finance",
+            "consumer duty",
+            "affordab",
+            "overdraft",
+            "interest"
+          ],
+          "also_search": [
+            "FCA \"consumer credit\""
+          ]
+        },
+        {
+          "name": "Lenders",
+          "type": "companies",
+          "max_age_days": 14,
+          "per_company": 2,
+          "companies": [
+            {
+              "name": "Zopa",
+              "q": "\"Zopa\" bank OR loans",
+              "title_must": [
+                "zopa"
+              ]
+            },
+            {
+              "name": "Lendable",
+              "q": "\"Lendable\"",
+              "title_must": [
+                "lendable",
+                "zable"
+              ]
+            },
+            {
+              "name": "Abound",
+              "q": "\"Abound\" loans OR lender OR fintech",
+              "title_must_cs": [
+                "Abound"
+              ],
+              "exclude": [
+                "challenges abound",
+                "fears abound",
+                "risks abound",
+                "questions abound",
+                "abound in",
+                "summit"
+              ]
+            },
+            {
+              "name": "Fluro",
+              "q": "\"Fluro\" loans OR lender",
+              "title_must": [
+                "fluro"
+              ]
+            },
+            {
+              "name": "Monzo",
+              "q": "\"Monzo\"",
+              "title_must": [
+                "monzo"
+              ]
+            },
+            {
+              "name": "118 118 Money",
+              "q": "\"118 118 Money\" OR \"118 Money\"",
+              "title_must": [
+                "118"
+              ]
+            },
+            {
+              "name": "Capital One UK",
+              "q": "\"Capital One\" UK",
+              "title_must": [
+                "capital one"
+              ],
+              "exclude": [
+                "$",
+                "venture",
+                "miles",
+                "quicksilver",
+                "savor",
+                "discover",
+                "points guy",
+                "american express",
+                "form 4",
+                "(nyse",
+                "shares",
+                "stock",
+                "berkshire",
+                "stake",
+                "earnings"
+              ]
+            },
+            {
+              "name": "Upcredit",
+              "q": "\"Upcredit\"",
+              "title_must": [
+                "upcredit"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Credit bureaus",
+          "type": "search",
+          "max_age_days": 14,
+          "limit": 5,
+          "q": "Experian OR Equifax OR TransUnion UK credit",
+          "title_must": [
+            "experian",
+            "equifax",
+            "transunion"
+          ],
+          "exclude": [
+            "stock",
+            "forecast",
+            "shares",
+            "(lse:",
+            "(nyse:",
+            "analyst",
+            "price target",
+            "dividend",
+            "canada",
+            "ontario",
+            "b.c.",
+            "toronto",
+            "australia",
+            "india",
+            "earnings",
+            "(tru)",
+            "(efx)",
+            "up 6%"
+          ]
+        },
+        {
+          "name": "2-year swap rate",
+          "type": "swap"
+        }
+      ]
+    },
+    {
+      "name": "2. Local news and house market",
+      "blocks": [
+        {
+          "name": "Westminster",
+          "type": "search",
+          "max_age_days": 7,
+          "limit": 6,
+          "q": "\"Westminster City Council\" OR \"Westminster Council\"",
+          "title_must": [
+            "westminster"
+          ]
+        },
+        {
+          "name": "Property sold: Maunsel Street & Nottingham One",
+          "type": "sales",
+          "url": "https://lshen67.github.io/Family-board/sales.json",
+          "days": 30
+        }
+      ]
+    },
+    {
+      "name": "3. Always-on hobbies",
+      "blocks": [
+        {
+          "name": "Formula 1",
+          "type": "feed",
+          "max_age_days": 7,
+          "limit": 5,
+          "feeds": [
+            "https://feeds.bbci.co.uk/sport/formula1/rss.xml"
+          ]
+        },
+        {
+          "name": "Fulham (men's team)",
+          "type": "feed",
+          "max_age_days": 7,
+          "limit": 5,
+          "feeds": [
+            "https://feeds.bbci.co.uk/sport/football/teams/fulham/rss.xml"
+          ],
+          "exclude": [
+            "women"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "4. Short-term interests",
+      "blocks": [
+        {
+          "name": "Reiss: price watch",
+          "type": "price",
+          "url": "https://www.reiss.com/style/sv089064/y60981"
+        }
+      ]
+    }
+  ]
+}

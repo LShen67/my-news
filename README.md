@@ -1,10 +1,13 @@
-# My News
+# Consumer credit market report
 
-A simple personal headline page: <https://lshen67.github.io/my-news/>
+A personal daily report: <https://lshen67.github.io/my-news/>
 
-- `feeds.json`: the topics and the RSS feeds for each. Edit to add or remove topics.
-- `scripts/update_news.py`: collects the newest headlines (5 per topic, de-duplicated) into `news.json`.
-- `.github/workflows/news.yml`: runs every hour at :23.
-- `index.html`: the page. Works on modern browsers (colours, columns, dark mode) and on old ones such as the Kindle browser (plain, one column).
+1. **Credit market update**: FCA consumer credit news; Zopa, Lendable, Abound, Fluro, Monzo, 118 118 Money, Capital One UK, Upcredit; credit bureaus; 2-year SONIA rate (Bank of England OIS spot curve).
+2. **Local news and house market**: Westminster news; new sales at Maunsel Street and Nottingham One (from the Family board's Land Registry check).
+3. **Always-on hobbies**: Formula 1, Fulham (men).
+4. **Short-term interests**: Reiss price watch (Reiss blocks automated checks, so this only links to the product).
 
-Headlines and links come from the publishers' public RSS feeds (BBC News, The Guardian); each story links to the original article.
+- `report_config.json`: what goes in each section (search terms, feeds, how many stories, how many days back).
+- `scripts/build_report.py`: builds `report.json`.
+- `.github/workflows/news.yml`: runs every morning at 06:37 UTC.
+- `index.html`: the page (works on modern browsers and the Kindle browser).

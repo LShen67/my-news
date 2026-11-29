@@ -1,0 +1,193 @@
+#!/usr/bin/env python3
+"""Build report.json for the consumer credit market report from report_config.json.
+
+Sources: publishers' RSS feeds (FCA, BBC Sport), Google News search RSS, the Bank of
+England OIS spot curve (2-year rate) and the Family board's Land Registry sales file.
+"""
+import html
+import io
+import json
+import os
+import re
+import urllib.parse
+import urllib.request
+import xml.etree.ElementTree as ET
+import zipfile
+from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
+
+UA = "my-news/1.0 (personal report)"
+NOW = datetime.now(timezone.utc)
+
+
+def fetch(url, timeout=40):
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return r.read()
+
+
+def clean(text, limit=None):
+    text = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", text or ""))).strip()
+    if limit and len(text) > limit:
+        text = text[:limit].rsplit(" ", 1)[0] + "…"
+    return text
+
+
+def rss(url):
+    root = ET.fromstring(fetch(url))
+    out = []
+    for it in root.iter("item"):
+        title = clean(it.findtext("title"))
+        link = (it.findtext("link") or "").strip()
+        src = it.find("source")
+        source = clean(src.text) if src is not None and src.text else (
+            "BBC Sport" if "bbc" in url else "FCA" if "fca.org.uk" in url else "")
+        if source and title.endswith(" - " + source):
+            title = title[: -len(source) - 3]
+        try:
+            dt = parsedate_to_datetime(it.findtext("pubDate")).astimezone(timezone.utc)
+        except Exception:
+            dt = None
+        if title and link:
+            out.append({"title": title, "link": link, "source": source,
+                        "summary": clean(it.findtext("description"), 180) if "news.google" not in url else "",
+                        "time": dt.isoformat() if dt else None})
+    return out
+
+
+def google(q, days=None):
+    if days:
+        q = "%s when:%dd" % (q, days)  # ask Google News for recent stories only
+    return rss("https://news.google.com/rss/search?" + urllib.parse.urlencode(
+        {"q": q, "hl": "en-GB", "gl": "GB", "ceid": "GB:en"}))
+
+
+def recent(items, days):
+    cutoff = NOW - timedelta(days=days)
+    keep = [i for i in items if i["time"] and datetime.fromisoformat(i["time"]) >= cutoff]
+    keep.sort(key=lambda i: i["time"], reverse=True)
+    out = []
+    for i in keep:
+        words = set(w for w in re.findall(r"[a-z0-9]+", i["title"].lower()) if len(w) > 3)
+        dup = False
+        for o in out:  # skip near-duplicates (same story from another outlet)
+            ow = o["_w"]
+            if words and ow and len(words & ow) / float(len(words | ow)) >= 0.4:
+                dup = True
+                break
+        if not dup:
+            i["_w"] = words
+            out.append(i)
+    for o in out:
+        o.pop("_w", None)
+    return out
+
+
+def block_feed(b):
+    items = []
+    for f in b["feeds"]:
+        items += rss(f)
+    if b.get("keywords"):
+        items = [i for i in items if any(k in (i["title"] + " " + i["summary"]).lower() for k in b["keywords"])]
+    for q in b.get("also_search", []):
+        items += google(q, b["max_age_days"])
+    if b.get("exclude"):
+        items = [i for i in items if not any(x in i["title"].lower() for x in b["exclude"])]
+    return {"items": recent(items, b["max_age_days"])[: b["limit"]]}
+
+
+def keep_relevant(items, must=None, exclude=None, must_cs=None):
+    if must:
+        items = [i for i in items if any(m in i["title"].lower() for m in must)]
+    if must_cs:  # case-sensitive, e.g. the company "Abound" but not the word "abound"
+        items = [i for i in items if any(re.search(r"\b%s\b" % re.escape(m), i["title"]) for m in must_cs)]
+    if exclude:
+        items = [i for i in items if not any(x in i["title"].lower() for x in exclude)]
+    return items
+
+
+def block_search(b):
+    items = keep_relevant(google(b["q"], b["max_age_days"]), b.get("title_must"), b.get("exclude"))
+    return {"items": recent(items, b["max_age_days"])[: b["limit"]]}
+
+
+def block_companies(b):
+    items = []
+    for c in b["companies"]:
+        for i in recent(keep_relevant(google(c["q"], b["max_age_days"]), c.get("title_must"), c.get("exclude"), c.get("title_must_cs")), b["max_age_days"])[: b["per_company"]]:
+            i["tag"] = c["name"]
+            items.append(i)
+    return {"items": items, "note": "No news in the last %d days for: %s" % (
+        b["max_age_days"], ", ".join(c["name"] for c in b["companies"]
+                                      if not any(i["tag"] == c["name"] for i in items)) or "none")}
+
+
+def block_swap(b):
+    """2-year rate from the Bank of England's UK OIS (SONIA) spot curve."""
+    import openpyxl
+    z = zipfile.ZipFile(io.BytesIO(fetch(
+        "https://www.bankofengland.co.uk/-/media/boe/files/statistics/yield-curves/latest-yield-curve-data.zip", 90)))
+    name = [n for n in z.namelist() if n.startswith("OIS daily")][0]
+    ws = openpyxl.load_workbook(io.BytesIO(z.read(name)), read_only=True, data_only=True)["4. spot curve"]
+    rows = list(ws.iter_rows(values_only=True))
+    years = next(r for r in rows if r and r[0] == "years:")
+    col = [i for i, v in enumerate(years) if isinstance(v, (int, float)) and abs(v - 2) < 1e-6][0]
+    pts = [(r[0].date().isoformat(), float(r[col])) for r in rows
+           if r and isinstance(r[0], datetime) and isinstance(r[col], (int, float))]
+    pts.sort()
+    last = pts[-1]
+    prev = pts[-2] if len(pts) > 1 else None
+    first = pts[0]
+    return {"rate": round(last[1], 3), "date": last[0],
+            "change_day_bp": round((last[1] - prev[1]) * 100, 1) if prev else None,
+            "change_month_bp": round((last[1] - first[1]) * 100, 1), "month_start": first[0],
+            "source": "Bank of England UK OIS (SONIA) spot curve, 2-year point",
+            "link": "https://www.bankofengland.co.uk/statistics/yield-curves"}
+
+
+def block_sales(b):
+    data = json.loads(fetch(b["url"]))
+    cutoff = (NOW - timedelta(days=b["days"])).date().isoformat()
+    ups = [u for u in data.get("updates", []) if u["found"] >= cutoff]
+    ups.sort(key=lambda u: u["found"], reverse=True)
+    return {"items": ups, "checked": data.get("checked")}
+
+
+def block_price(b):
+    """Read the price from the product page if the shop allows it; never work around a block."""
+    try:
+        page = fetch(b["url"]).decode("utf-8", "replace")
+    except urllib.error.HTTPError as e:
+        return {"status": "blocked", "code": e.code, "link": b["url"]}
+    prices = re.findall(r'"price"\s*:\s*"?(\d+(?:\.\d+)?)', page)
+    was = re.findall(r'(?:was|original|list)[Pp]rice"?\s*:\s*"?(\d+(?:\.\d+)?)', page)
+    return {"status": "ok", "price": float(prices[0]) if prices else None,
+            "was": float(was[0]) if was else None, "link": b["url"]}
+
+
+HANDLERS = {"feed": block_feed, "search": block_search, "companies": block_companies,
+            "swap": block_swap, "sales": block_sales, "price": block_price}
+
+
+def main():
+    cfg = json.load(open("report_config.json", encoding="utf-8"))
+    out = {"title": cfg["title"], "updated": NOW.isoformat(timespec="minutes"), "sections": []}
+    for sec in cfg["sections"]:
+        s = {"name": sec["name"], "blocks": []}
+        for b in sec["blocks"]:
+            try:
+                data = HANDLERS[b["type"]](b)
+            except Exception as e:  # one failing source shouldn't break the report
+                print("Failed:", b["name"], type(e).__name__, e)
+                data = {"error": "Couldn't load this today."}
+            data.update({"name": b["name"], "type": b["type"]})
+            s["blocks"].append(data)
+            print(b["name"], "->", len(data.get("items", [])) if "items" in data else
+                  {k: v for k, v in data.items() if k not in ("name", "type")})
+        out["sections"].append(s)
+    with open("report.json", "w", encoding="utf-8") as f:
+        json.dump(out, f, indent=1, ensure_ascii=False)
+
+
+if __name__ == "__main__":
+    main()

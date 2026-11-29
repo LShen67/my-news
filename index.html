@@ -4,52 +4,50 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="My News">
-<title>My News</title>
+<meta name="apple-mobile-web-app-title" content="Credit report">
+<title>Credit Market Daily</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-  /*
-    Two layers, like the Family board:
-    1. Basic styles work on old browsers (Kindle): plain black on white, one column.
-    2. The @supports block adds colours, columns and a dark theme for modern browsers.
-  */
+  /* Basic layer works on old browsers (Kindle); the @supports layer adds colour, columns and dark mode. */
   html, body { margin: 0; padding: 0; }
   body { background: #FFFFFF; color: #111111; font-family: "Inter", "Helvetica Neue", Arial, sans-serif; font-size: 18px; line-height: 1.4; }
   a { color: inherit; text-decoration: none; }
   .wrap { padding: 16px; }
-  header { border-bottom: 3px solid #111111; padding-bottom: 10px; margin-bottom: 6px; }
-  h1 { font-family: "Fredoka", "Avenir Next", sans-serif; font-size: 40px; font-weight: 600; margin: 0; line-height: 1.1; }
-  .sub { font-size: 16px; color: #555555; margin-top: 4px; }
-  section { padding: 12px 0; border-bottom: 1px solid #BBBBBB; }
-  h2 { font-family: "Fredoka", "Avenir Next", sans-serif; font-size: 20px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin: 0 0 6px; }
-  .item { display: block; padding: 7px 0; }
+  header { border-bottom: 3px solid #111111; padding-bottom: 10px; }
+  h1 { font-family: "Fredoka", "Avenir Next", sans-serif; font-size: 36px; font-weight: 600; margin: 0; line-height: 1.1; }
+  .sub { font-size: 15px; color: #555555; margin-top: 4px; }
+  h2 { font-family: "Fredoka", "Avenir Next", sans-serif; font-size: 24px; font-weight: 600; margin: 22px 0 8px; }
+  .block { padding: 10px 0; border-top: 1px solid #BBBBBB; }
+  h3 { font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; color: #555555; margin: 0 0 4px; }
+  .item { display: block; padding: 6px 0; }
   .item + .item { border-top: 1px dotted #CCCCCC; }
-  .title, .meta { display: block; }
-  .title { font-weight: 600; font-size: 19px; }
-  .meta { font-size: 14px; color: #666666; margin-top: 2px; }
-  .summary { font-size: 15px; color: #333333; margin-top: 2px; }
-  .item .summary { display: none; }
-  .item.first .summary { display: block; }
-  .empty { color: #666666; font-size: 15px; }
-  footer { font-size: 13px; color: #666666; padding: 14px 0 24px; }
-  footer a { text-decoration: underline; }
+  .tag { display: inline-block; font-size: 13px; font-weight: 600; border: 1px solid #888888; border-radius: 4px; padding: 0 5px; margin-right: 6px; }
+  .title { font-weight: 600; font-size: 17px; }
+  .meta { display: block; font-size: 13px; color: #666666; margin-top: 1px; }
+  .note, .empty { font-size: 14px; color: #666666; margin: 4px 0 0; }
+  .figure { font-family: "Fredoka", "Avenir Next", sans-serif; font-size: 44px; font-weight: 600; line-height: 1.1; }
+  .chg { font-size: 16px; margin-left: 8px; }
+  .up { color: #A3261B; } .down { color: #1F7A45; }
+  footer { font-size: 13px; color: #666666; padding: 18px 0 28px; }
+  footer a, .note a { text-decoration: underline; }
 
   @supports (display: grid) {
-    :root { --bg: #F3F1EC; --card: #FFFFFF; --ink: #1C1F26; --soft: #646B78; --line: #E3E0D8; --accent: #B4442F; }
+    :root { --bg: #F2F3F5; --card: #FFFFFF; --ink: #16213A; --soft: #61697A; --line: #E2E5EA; --accent: #1E5BC6; --tagbg: #E8EEFA; }
     @media (prefers-color-scheme: dark) {
-      :root { --bg: #14161B; --card: #1D2028; --ink: #E7E9EE; --soft: #9AA1AE; --line: #2C303A; --accent: #F08A6E; color-scheme: dark; }
+      :root { --bg: #11151D; --card: #1A202B; --ink: #E6EAF2; --soft: #98A1B3; --line: #2A3140; --accent: #7EA6F5; --tagbg: #24314B; color-scheme: dark; }
+      .up { color: #F28B82; } .down { color: #6FCF97; }
     }
     body { background: var(--bg); color: var(--ink); }
-    .wrap { max-width: 1200px; margin: 0 auto; padding: 24px max(16px, env(safe-area-inset-left)); }
-    header { border-color: var(--ink); display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
-    .sub, .meta, .empty, footer { color: var(--soft); }
-    .summary { color: var(--soft); }
-    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; align-items: start; }
-    section { background: var(--card); border: 0; border-radius: 14px; padding: 16px 18px; }
+    .wrap { max-width: 1180px; margin: 0 auto; padding: 24px max(16px, env(safe-area-inset-left)); }
+    header { border-color: var(--ink); display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px; }
+    .sub, .meta, .note, .empty, footer, h3 { color: var(--soft); }
     h2 { color: var(--accent); }
+    .blocks { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 14px; align-items: start; }
+    .block { background: var(--card); border: 0; border-radius: 14px; padding: 14px 16px; }
     .item + .item { border-color: var(--line); }
-    .item:hover .title, .item:focus .title { text-decoration: underline; }
+    .tag { background: var(--tagbg); border: 0; color: var(--accent); }
+    .item:hover .title { text-decoration: underline; }
     .item:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
   }
 </style>
@@ -57,79 +55,102 @@
 <body>
 <div class="wrap">
   <header>
-    <h1>My News</h1>
-    <p class="sub" id="updated">Loading headlines…</p>
+    <h1 id="title">Consumer credit market report</h1>
+    <p class="sub" id="updated">Loading…</p>
   </header>
-  <main id="grid" class="grid"></main>
-  <footer>Headlines from <a href="https://www.bbc.co.uk/news">BBC News</a> and <a href="https://www.theguardian.com/">The Guardian</a> RSS feeds. Each story links to the original article. Refreshed every hour.</footer>
+  <main id="report"></main>
+  <footer>Sources: FCA and BBC Sport RSS feeds, Google News search, Bank of England yield curves (OIS spot curve), HM Land Registry Price Paid Data (© Crown copyright, OGL v3.0) with EPC room counts. Headlines link to the original articles. Updated every morning.</footer>
 </div>
 <script>
 (function () {
   'use strict';
   var MODERN = !!(window.CSS && CSS.supports && CSS.supports('display', 'grid'));
   var DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
-  var MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
-
+  var MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
   function $(id) { return document.getElementById(id); }
-  function esc(s) { return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
-
-  // ISO time (UTC) without relying on old browsers' date parsing
-  function parseIso(s) {
-    var m = /^(\d{4})-(\d\d)-(\d\d)T(\d\d):(\d\d)/.exec(s || '');
-    return m ? Date.UTC(+m[1], +m[2] - 1, +m[3], +m[4], +m[5]) : null;
+  function esc(s) { return String(s === undefined || s === null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+  function parseIso(s) { var m = /^(\d{4})-(\d\d)-(\d\d)(?:T(\d\d):(\d\d))?/.exec(s || ''); return m ? Date.UTC(+m[1], +m[2] - 1, +m[3], +(m[4] || 0), +(m[5] || 0)) : null; }
+  function day(s) { var t = parseIso(s); if (!t) { return ''; } var d = new Date(t); return d.getUTCDate() + ' ' + MON[d.getUTCMonth()]; }
+  function ago(s) {
+    var t = parseIso(s); if (!t) { return ''; }
+    var h = Math.round((new Date().getTime() - t) / 3600000);
+    if (h < 1) { return 'just now'; } if (h < 24) { return h + ' hr ago'; }
+    var d = Math.round(h / 24); return d === 1 ? 'yesterday' : day(s);
   }
-  function ago(t) {
-    if (!t) { return ''; }
-    var mins = Math.round((new Date().getTime() - t) / 60000);
-    if (mins < 60) { return Math.max(mins, 1) + ' min ago'; }
-    var h = Math.round(mins / 60);
-    if (h < 24) { return h + ' hr ago'; }
-    var d = Math.round(h / 24);
-    return d + (d === 1 ? ' day ago' : ' days ago');
+  function money(n) { return '£' + String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
+  function bp(v) { return v === null || v === undefined ? '' : (v > 0 ? '▲ +' : v < 0 ? '▼ ' : '') + v + ' bp'; }
+
+  function items(list) {
+    var h = '';
+    for (var i = 0; i < list.length; i++) {
+      var it = list[i];
+      h += '<a class="item" href="' + esc(it.link) + '" target="_blank" rel="noopener">' +
+        (it.tag ? '<span class="tag">' + esc(it.tag) + '</span>' : '') +
+        '<span class="title">' + esc(it.title) + '</span>' +
+        '<span class="meta">' + esc(it.source) + (it.time ? ' · ' + ago(it.time) : '') + '</span></a>';
+    }
+    return h;
+  }
+
+  function block(b) {
+    var h = '<div class="block"><h3>' + esc(b.name) + '</h3>';
+    if (b.error) { return h + '<p class="empty">' + esc(b.error) + '</p></div>'; }
+    if (b.type === 'swap') {
+      h += '<p><span class="figure">' + b.rate.toFixed(2) + '%</span>' +
+        '<span class="chg ' + (b.change_day_bp > 0 ? 'up' : b.change_day_bp < 0 ? 'down' : '') + '">' + bp(b.change_day_bp) + ' on the day</span></p>' +
+        '<p class="note">' + day(b.date) + ' close · ' + bp(b.change_month_bp) + ' since ' + day(b.month_start) + '<br>2-year point of the <a href="' + esc(b.link) + '" target="_blank" rel="noopener">Bank of England SONIA (OIS) curve</a>, published a day or two after the close.</p>';
+    } else if (b.type === 'sales') {
+      if (!b.items.length) { h += '<p class="empty">No new sales recorded in the last 30 days. Land Registry publishes monthly.</p>'; }
+      for (var i = 0; i < b.items.length; i++) {
+        var u = b.items[i];
+        h += '<div class="item"><span class="tag">' + esc(u.place.split(',')[0]) + '</span><span class="title">' + esc(u.address.split(',')[0]) + ' · ' + money(u.price) + '</span>' +
+          '<span class="meta">Sold ' + day(u.sold) + ' ' + u.sold.slice(0, 4) + (u.rooms ? ' · ' + u.rooms + ' rooms' : '') + (u.area ? ' · ' + u.area + ' m²' : '') + ' · found ' + day(u.found) + '</span></div>';
+      }
+    } else if (b.type === 'price') {
+      if (b.status === 'blocked') {
+        h += '<p class="empty">Reiss blocks automatic price checks, so this can\'t be watched for you. ' +
+          '<a href="' + esc(b.link) + '" target="_blank" rel="noopener">Open the product page</a></p>';
+      } else if (b.price) {
+        h += '<p><span class="figure">£' + b.price + '</span>' + (b.was && b.was > b.price ? '<span class="chg down">was £' + b.was + ' · on sale</span>' : '') + '</p>' +
+          '<p class="note"><a href="' + esc(b.link) + '" target="_blank" rel="noopener">Open the product page</a></p>';
+      }
+    } else {
+      if (!b.items || !b.items.length) { h += '<p class="empty">No new stories.</p>'; } else { h += items(b.items); }
+      if (b.note && b.note.indexOf('none') === -1) { h += '<p class="note">' + esc(b.note) + '</p>'; }
+    }
+    return h + '</div>';
   }
 
   function show(data) {
-    var html = '';
+    var h = '';
     for (var i = 0; i < data.sections.length; i++) {
-      var sec = data.sections[i];
-      html += '<section><h2>' + esc(sec.name) + '</h2>';
-      if (!sec.items.length) { html += '<p class="empty">No new stories.</p>'; }
-      for (var j = 0; j < sec.items.length; j++) {
-        var it = sec.items[j];
-        html += '<a class="item' + (j === 0 ? ' first' : '') + '" href="' + esc(it.link) + '" target="_blank" rel="noopener">' +
-          '<span class="title">' + esc(it.title) + '</span>' +
-          (it.summary ? '<span class="summary">' + esc(it.summary) + '</span>' : '') +
-          '<span class="meta">' + esc(it.source) + (it.time ? ' · ' + ago(parseIso(it.time)) : '') + '</span></a>';
-      }
-      html += '</section>';
+      var s = data.sections[i];
+      h += '<h2>' + esc(s.name) + '</h2><div class="blocks">';
+      for (var j = 0; j < s.blocks.length; j++) { h += block(s.blocks[j]); }
+      h += '</div>';
     }
-    $('grid').innerHTML = html;
+    $('report').innerHTML = h;
     var now = new Date();
-    $('updated').innerHTML = DAYS[now.getDay()] + ' ' + now.getDate() + ' ' + MONTHS[now.getMonth()] + ' · updated ' + ago(parseIso(data.updated));
+    $('updated').innerHTML = DAYS[now.getDay()] + ' ' + now.getDate() + ' ' + MON[now.getMonth()] + ' · report built ' + ago(data.updated);
   }
 
   function load() {
     var xhr = new XMLHttpRequest();
-    xhr.open('GET', 'news.json?t=' + new Date().getTime(), true);
+    xhr.open('GET', 'report.json?t=' + new Date().getTime(), true);
     xhr.onreadystatechange = function () {
       if (xhr.readyState !== 4) { return; }
-      if (xhr.status === 200) {
-        try { show(JSON.parse(xhr.responseText)); } catch (e) { $('updated').innerHTML = 'Could not read the headlines.'; }
-      } else {
-        $('updated').innerHTML = 'Headlines unavailable. Trying again soon.';
-      }
+      if (xhr.status === 200) { try { show(JSON.parse(xhr.responseText)); return; } catch (e) {} }
+      $('updated').innerHTML = 'Report unavailable. Trying again soon.';
     };
     xhr.send();
   }
 
-  // Older wide-viewport browsers (Kindle) shrink the page; scale it back up.
   if (!MODERN) {
     var w = document.documentElement.clientWidth || window.innerWidth || 0;
     if (w > 860) { document.body.style.zoom = (w / 760).toFixed(2); }
   }
-
   load();
-  setInterval(load, 20 * 60 * 1000);
+  setInterval(load, 30 * 60 * 1000);
 })();
 </script>
 </body>
