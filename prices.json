@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T19:44+00:00",
+ "updated": "2026-11-29T19:54+00:00",
  "rows": [
   {
    "code": "VUSA",
@@ -9,6 +9,12 @@
    "change_pct": 0.51,
    "date": "2026-11-27",
    "fresh": true,
+   "since": 0.0,
+   "perf": {
+    "1m": -3.72,
+    "3m": -2.8,
+    "1y": 7.35
+   },
    "weight": 7.0
   },
   {
@@ -19,6 +25,12 @@
    "change_pct": 0.8,
    "date": "2026-11-27",
    "fresh": true,
+   "since": 0.0,
+   "perf": {
+    "1m": 0.67,
+    "3m": -5.67,
+    "1y": 7.93
+   },
    "weight": 5.71
   },
   {
@@ -29,6 +41,12 @@
    "change_pct": 1.88,
    "date": "2026-11-27",
    "fresh": true,
+   "since": 0.0,
+   "perf": {
+    "1m": -5.13,
+    "3m": -5.3,
+    "1y": 11.33
+   },
    "weight": 5.48
   },
   {
@@ -39,6 +57,12 @@
    "change_pct": 1.81,
    "date": "2026-11-27",
    "fresh": true,
+   "since": 0.0,
+   "perf": {
+    "1m": -4.15,
+    "3m": -8.47,
+    "1y": 2.02
+   },
    "weight": 5.17
   },
   {
@@ -49,6 +73,12 @@
    "change_pct": 3.39,
    "date": "2026-11-27",
    "fresh": true,
+   "since": 0.0,
+   "perf": {
+    "1m": -9.05,
+    "3m": -16.92,
+    "1y": 22.45
+   },
    "weight": 4.39
   },
   {
@@ -59,6 +89,12 @@
    "change_pct": 0.86,
    "date": "2026-11-27",
    "fresh": true,
+   "since": 0.0,
+   "perf": {
+    "1m": -0.44,
+    "3m": -1.97,
+    "1y": 12.86
+   },
    "weight": 2.47
   },
   {
@@ -69,6 +105,12 @@
    "change_pct": -0.1,
    "date": "2026-11-27",
    "fresh": true,
+   "since": 0.0,
+   "perf": {
+    "1m": 1.09,
+    "3m": 0.03,
+    "1y": -0.08
+   },
    "weight": 1.21
   },
   {
@@ -79,6 +121,12 @@
    "change_pct": 1.63,
    "date": "2026-11-27",
    "fresh": true,
+   "since": 0.0,
+   "perf": {
+    "1m": -11.5,
+    "3m": -21.63,
+    "1y": -15.36
+   },
    "weight": 2.02
   },
   {
@@ -89,6 +137,12 @@
    "change_pct": 0.7,
    "date": "2026-11-27",
    "fresh": true,
+   "since": 0.0,
+   "perf": {
+    "1m": -0.24,
+    "3m": -5.73,
+    "1y": 7.86
+   },
    "weight": 7.25
   },
   {
@@ -99,6 +153,12 @@
    "change_pct": 1.88,
    "date": "2026-11-27",
    "fresh": true,
+   "since": 0.0,
+   "perf": {
+    "1m": -6.21,
+    "3m": -12.67,
+    "1y": 7.73
+   },
    "weight": 7.09
   },
   {
@@ -109,6 +169,12 @@
    "change_pct": 0.72,
    "date": "2026-11-27",
    "fresh": true,
+   "since": 0.0,
+   "perf": {
+    "1m": -3.39,
+    "3m": -1.94,
+    "1y": 8.31
+   },
    "weight": 30.61
   },
   {
@@ -119,6 +185,12 @@
    "change_pct": 0.92,
    "date": "2026-11-27",
    "fresh": true,
+   "since": 0.0,
+   "perf": {
+    "1m": -1.21,
+    "3m": -2.25,
+    "1y": 13.23
+   },
    "weight": 2.47
   },
   {
@@ -132,9 +204,20 @@
    "base_price_p": 344.5,
    "applied_date": "2026-11-27",
    "note": "estimate from Class 9, real price 344.50p on 2026-11-29",
+   "since": 0.0,
+   "perf": {
+    "1m": -3.45,
+    "3m": -4.01,
+    "1y": 7.83
+   },
    "weight": 19.11
   }
  ],
  "portfolio_change_pct": 1.05,
+ "portfolio_since": 0.0,
+ "since_date": "2026-11-29",
+ "portfolio_1m": -3.59,
+ "portfolio_3m": -5.45,
+ "portfolio_1y": 7.92,
  "portfolio_holdings": 13
 }
