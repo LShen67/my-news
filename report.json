@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-11-29T21:29+00:00",
+ "updated": "2026-11-29T22:19+00:00",
  "sections": [
   {
    "name": "1. Credit market update",
@@ -9,10 +9,18 @@
      "items": [
       {
        "title": "Helping more people break the cycle of persistent credit card debt",
-       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ3l4ZGR2ZXlZaktHRlhSblBjWF9mY095eFVuOGRvSjR3LUxIZ0VSbm5OYjZOYmd1b0RNZVZoc09iMDc4TzZqMVlVQUdIOE9pOWlGaWFFX3plLTRUM2FpUVozUTVEZUJkT0s2WnlBOC1mNGxCdUg0VmtsbHNPNjl3ZDMtUjdXN21GVDZoVURna3h2d1NOVEpTQQ?oc=5",
-       "source": "Financial Conduct Authority | FCA",
-       "summary": "",
-       "time": "2026-11-18T08:00:00+00:00",
+       "link": "https://www.fca.org.uk/news/blogs/helping-more-people-break-cycle-persistent-credit-card-debt",
+       "source": "FCA",
+       "summary": "Credit cards are a useful financial tool for many – offering flexibility and helping people manage spending and cash flow.But if customers only make low repayments over a long…",
+       "time": "2026-11-18T10:01:00+00:00",
+       "outlets": 2
+      },
+      {
+       "title": "Motor finance compensation scheme calculation",
+       "link": "https://www.fca.org.uk/news/statements/motor-finance-compensation-scheme-calculation",
+       "source": "FCA",
+       "summary": "While preparing our response to the legal challenges to our motor finance redress scheme, we identified some errors in how we categorised a small group of loan agreements. This…",
+       "time": "2026-11-26T07:03:00+00:00",
        "outlets": 1
       },
       {
@@ -21,14 +29,6 @@
        "source": "MoneySavingExpert",
        "summary": "",
        "time": "2026-11-23T00:00:00+00:00",
-       "outlets": 1
-      },
-      {
-       "title": "FCA Evaluation Paper 26/1: An evaluation of credit card persistent debt remedies introduced in 2018",
-       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPLU9tZjVFZVZHT2VReGV0RnlaNHktdmZmREIxSGYxQW16WFJPbVJSMEEwUlVtNVBfNXUwVWRNbEVKY2N5OHFzMHVidkZsMTVwZS10dnA5cTVRSmpqX3p3SWM1SDljTUZwLVRmeGNacWlJNUd3ek1qN2dNUkxSV1NwN2NJbGJrSHVCdnF1R0czdmpkZ0x4NFVkZzVmV3l5SFNpR1p3N051S2U3NXRpYV9ETy1lcE4yUGpOWHh4U19HeDhPb1hTcWVudEV2MW9ndjNLQmdvU08zZnFpdw?oc=5",
-       "source": "Global Regulation Tomorrow",
-       "summary": "",
-       "time": "2026-11-18T14:58:37+00:00",
        "outlets": 1
       }
      ],
@@ -74,12 +74,12 @@
        "tag": "Monzo"
       },
       {
-       "title": "EXCLUSIVE: Italian court places Revolut unit under supervision over money-laundering failings",
-       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSU8ybmo1bVRKX3BseGRZODRWaUNpNm9kMlI4cDlydXhCbmU2SjBibjM1cVJpRmFxM3FvazZBRm5qMXd3REdGM0l3dU9Pd1hTeUlISnA3Z19IWTRiZHgxZGtVN3MwRE1yN09NZ0JUOXVXQ2NDNDZyMFg2TEYyZS1FU2hQVkJnV0M5UWZhZ2JjQVhiWVNuX1R6WnhnaElGdUFJSHowTmJpMTlwU3VVZGJ6V0JZTmd6LXFEOC1NNjU2WUtfZ0hk?oc=5",
-       "source": "Reuters",
+       "title": "Italy puts Revolut under supervision after mobsters move millions",
+       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMzRDaVF3ZDVKUFRxVFcwSmwzVHQzYzZMQnRBbkIySGpZWEljX3Q1UUpsSVJ3MmFmcXVIRTNvSE9iWXpGbjVwVnZ0aUFjdzBDX1pVdjlCQ0c1YXlRUU9nSkNfOXk0YV84OXR5UHctWE5jUEhCSGxKcmRSdFEzWjlzTlNzTDBfaXRaODZwcVVGR0dTTUdwSk84N0NMVTg1ZGI3cXNKSXlnNmZycURX?oc=5",
+       "source": "The Telegraph",
        "summary": "",
        "time": "2026-11-16T08:00:00+00:00",
-       "outlets": 3,
+       "outlets": 2,
        "tag": "Revolut"
       },
       {
@@ -99,9 +99,18 @@
        "time": "2026-11-23T18:27:40+00:00",
        "outlets": 1,
        "tag": "Vanquis"
+      },
+      {
+       "title": "NewDay Funding assigns final ratings to 2026-2 notes, existing UK card-backed series affirmed",
+       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQN1UxTmhEUmhwQzJTbmdpR0xrQTZxYnY0R29WRXQ3YXlEQUdvbG9ydnlMR19NbFRDbDgtMThONy15bURJTVI4MTl3WFl0Q0lVbE5XVXRVcURTeTU4ODBLblRhZlg2ZS1rWktGRU1KOTNnc0RqZUd6aUlrM2Y2bjRfbkpoWVpiZUpxQW5pUFRoQnVKZ28?oc=5",
+       "source": "Traders Union",
+       "summary": "",
+       "time": "2026-11-19T14:22:43+00:00",
+       "outlets": 1,
+       "tag": "NewDay"
       }
      ],
-     "note": "No news in the last 14 days for: Abound, Fluro, 118 118 Money, Capital One UK, Upcredit, Carmoola, NewDay",
+     "note": "No news in the last 14 days for: Abound, Fluro, 118 118 Money, Capital One UK, Upcredit, Carmoola",
      "name": "Lenders",
      "type": "companies"
     },
@@ -159,19 +168,19 @@
        "outlets": 4
       },
       {
+       "title": "More Than Half of UK Consumers Unaware They Have Recently Been Targeted by Digital Fraud, TransUnion Finds",
+       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRDY1TFhPUEpSZlZQV3dBN1dHWnF6OFBlaVJ1TUxMQndndkZuUzlDV09BS1JyTTF5dl9mSFZiUUVIMGpCeElzaW0wVWY1WWVzX3lRY0VNLTNsYzB2bXFMc3dZY3VoRXl1cFRPdXZEU3oxT1JvMzVzdzFiVFp3NlJXRDFUczRINGxEc0o5cm04bm1IUEk1aUdMQXF0ZlBVcTNxenA2V3R4clVleDkzNXlBLW5aUFYwSEFYOVhpMg?oc=5",
+       "source": "Financial IT",
+       "summary": "",
+       "time": "2026-11-19T08:00:00+00:00",
+       "outlets": 1
+      },
+      {
        "title": "FTT Fintech Festival 2026: Equifax UK's Stephen Adams on Fraud Prevention",
        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZWlTRWZ3cURCTTFyd1NuVkNKY1Y1MHBzdUdfSjI1emM5SXhEQTFvVmlSZjBDZ3pILXhsMGlGNk1md2NoMktxcElqTXVWdHJTSmdRQzhNMDZyeVVSLUtsSFg3QUZvSG9PcEpMVjJzU3cwU1Y3QVR1Y0dOcFF1aGZhWG1VOTJWZWo5QmctMUdzZ0ZsVmpRRHdidVkxM3pTUQ?oc=5",
        "source": "FF News",
        "summary": "",
        "time": "2026-11-17T14:48:10+00:00",
-       "outlets": 1
-      },
-      {
-       "title": "Experian faces fresh AI disruption questions as Deutsche Bank highlights Credit Karma warning",
-       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbnRNdkVvZ0JQazBUNThOYkMzV2tiOVZjUDJONU14bmEwams1NEhwN1BObUpjLTk4c0dXb3BldDlhYlZxZG5CTHM0bDRPbFByRWZaa3VZalpIcVBSYUVpdjZoUE9lOG1uTkJRT25YS0VDQjU1ME1RWmRKTEl1bThXSVdBc1gwWGhmcVdZ?oc=5",
-       "source": "Yahoo Finance UK",
-       "summary": "",
-       "time": "2026-11-23T15:30:00+00:00",
        "outlets": 1
       }
      ],
@@ -342,7 +351,12 @@
        "outlets": 1
       }
      ],
-     "video": null,
+     "video": {
+      "title": "Muniz penalty, Kluivert winner | Fulham 1-2 Bournemouth | Premier League Highlights",
+      "link": "https://www.youtube.com/watch?v=d6R2f9Qq8QM",
+      "time": "2026-11-29T22:00:20+00:00",
+      "channel": "Fulham FC"
+     },
      "name": "Fulham (men's team)",
      "type": "feed"
     }
