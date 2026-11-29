@@ -106,6 +106,32 @@ def trust(source):
     return 0.3
 
 
+STOPWORDS = set("with from that this have will into over after amid about more than what when their they them your "
+                "just been were also could would should says said year years week first last make makes new news".split())
+SHOWN = []  # headline word-sets of stories already placed in the report, so no story appears twice
+
+
+def headline_words(title):
+    """Distinctive words of a headline: lower case, no possessive 's, no plural s, no common filler words."""
+    t = re.sub(r"['\u2019]s\b", "", title.lower())
+    out = set()
+    for w in re.findall(r"[a-z0-9]+", t):
+        if len(w) <= 3 or w in STOPWORDS:
+            continue
+        if w.endswith("s") and len(w) > 4 and not w.endswith("ss"):
+            w = w[:-1]
+        out.add(w)
+    return out
+
+
+def same_story(a, b):
+    """Two headlines tell the same story if they share most of their distinctive words."""
+    if not a or not b:
+        return False
+    shared = len(a & b)
+    return shared / float(len(a | b)) >= 0.4 or (shared >= 4 and shared / float(min(len(a), len(b))) >= 0.6)
+
+
 def recent(items, days, keywords=None):
     """Group near-duplicate stories, then rank by trust, popularity, relevance and freshness.
 
@@ -116,16 +142,18 @@ def recent(items, days, keywords=None):
     cutoff = NOW - timedelta(days=days)
     keep = [i for i in items if i["time"] and datetime.fromisoformat(i["time"]) >= cutoff]
     keep.sort(key=lambda i: i["time"], reverse=True)
+    keep = [i for i in keep if not any(same_story(headline_words(i["title"]), w) for w in SHOWN)]  # already in an earlier box
     clusters = []
     for i in keep:
-        words = set(w for w in re.findall(r"[a-z0-9]+", i["title"].lower()) if len(w) > 3)
+        words = headline_words(i["title"])
         for c in clusters:  # same story from another outlet?
-            if words and c["words"] and len(words & c["words"]) / float(len(words | c["words"])) >= 0.4:
+            if any(same_story(words, w) for w in c["words"]):
                 c["items"].append(i)
+                c["words"].append(words)
                 c["sources"].add((i.get("source") or "").lower())
                 break
         else:
-            clusters.append({"words": words, "items": [i], "sources": {(i.get("source") or "").lower()}})
+            clusters.append({"words": [words], "items": [i], "sources": {(i.get("source") or "").lower()}})
     kw = [k.lower() for k in (keywords or [])]
     ranked = []
     for c in clusters:
@@ -250,6 +278,7 @@ def block_companies(b):
         for i in recent(found, b["max_age_days"], (c.get("title_must") or []) + (c.get("title_must_cs") or []) + b.get("rank_keywords", []))[: c.get("max", b["per_company"])]:
             i["tag"] = c["name"]
             items.append(i)
+            SHOWN.append(headline_words(i["title"]))
     return {"items": items, "note": "No news in the last %d days for: %s" % (
         b["max_age_days"], ", ".join(c["name"] for c in b["companies"]
                                       if not any(i["tag"] == c["name"] for i in items)) or "none")}
@@ -348,6 +377,7 @@ def main():
                 print("Failed:", b["name"], type(e).__name__, e)
                 data = {"error": "Couldn't load this today."}
             data.update({"name": b["name"], "type": b["type"]})
+            SHOWN.extend(headline_words(i["title"]) for i in data.get("items") or [] if i.get("title"))
             s["blocks"].append(data)
             print(b["name"], "->", len(data.get("items", [])) if "items" in data else
                   {k: v for k, v in data.items() if k not in ("name", "type")})
