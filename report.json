@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-11-29T22:57+00:00",
+ "updated": "2026-11-29T23:11+00:00",
  "sections": [
   {
    "name": "1. Credit market update",
@@ -74,12 +74,12 @@
        "tag": "Monzo"
       },
       {
-       "title": "Italy puts Revolut under supervision after mobsters move millions",
-       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMzRDaVF3ZDVKUFRxVFcwSmwzVHQzYzZMQnRBbkIySGpZWEljX3Q1UUpsSVJ3MmFmcXVIRTNvSE9iWXpGbjVwVnZ0aUFjdzBDX1pVdjlCQ0c1YXlRUU9nSkNfOXk0YV84OXR5UHctWE5jUEhCSGxKcmRSdFEzWjlzTlNzTDBfaXRaODZwcVVGR0dTTUdwSk84N0NMVTg1ZGI3cXNKSXlnNmZycURX?oc=5",
-       "source": "The Telegraph",
+       "title": "EXCLUSIVE: Italian court places Revolut unit under supervision over money-laundering failings",
+       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSU8ybmo1bVRKX3BseGRZODRWaUNpNm9kMlI4cDlydXhCbmU2SjBibjM1cVJpRmFxM3FvazZBRm5qMXd3REdGM0l3dU9Pd1hTeUlISnA3Z19IWTRiZHgxZGtVN3MwRE1yN09NZ0JUOXVXQ2NDNDZyMFg2TEYyZS1FU2hQVkJnV0M5UWZhZ2JjQVhiWVNuX1R6WnhnaElGdUFJSHowTmJpMTlwU3VVZGJ6V0JZTmd6LXFEOC1NNjU2WUtfZ0hk?oc=5",
+       "source": "Reuters",
        "summary": "",
        "time": "2026-11-16T08:00:00+00:00",
-       "outlets": 2,
+       "outlets": 3,
        "tag": "Revolut"
       },
       {
@@ -135,11 +135,11 @@
        "tag": "MONY Group"
       },
       {
-       "title": "Experian Research: Why Business Context is the Missing Link for AI Success",
-       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZjAyYkJVMVdUc2Q2OUVORFlMdUxPWURscjdFczU2NDFUZUNnRUdKTGllM3Z1aGFfVHdzMnBwdDNNUzlsWlA1Um1CS2VsOUNzWm5SUmU1eDd3MzNGcmxhQXJSTEhQblotNmFQQzFmRmRhdjlMNF8wRi04Vi1JSWsza2dxOExaN0wxbzcyUDJR?oc=5",
-       "source": "FF News",
+       "title": "Experian H1 FY27 slides: strong growth, AI gains offset by mortgage drag",
+       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMzVzcjcwZVlkazdwaTNJc1owXzNiYWF5TVFGa1FuRjZlQlZCbjI2LTQ0SjhxSXkyRUpKQ3VENFpaUnFyN1dndlhkUXgweTVCUGdJWTJnU3RlU2labzEycTJmTTRWV3dnLTZMQXFUcjNBUzJqTlBFd1hseVRFTnNHYlQ1ZHhRQWpmcGdtaFhweXdUSXhWMmVzd3BJYjI4NVJvakY5SzJ0OVpCOEExMlVkY05CLWh1WG1ha00xYnVhdDE5ekpkbGc?oc=5",
+       "source": "Investing.com",
        "summary": "",
-       "time": "2026-11-23T11:17:16+00:00",
+       "time": "2026-11-18T11:17:37+00:00",
        "outlets": 1,
        "tag": "Experian"
       },
@@ -165,15 +165,7 @@
        "source": "Open Banking Expo",
        "summary": "",
        "time": "2026-11-24T16:02:25+00:00",
-       "outlets": 3
-      },
-      {
-       "title": "More Than Half of UK Consumers Unaware They Have Recently Been Targeted by Digital Fraud, TransUnion Finds",
-       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRDY1TFhPUEpSZlZQV3dBN1dHWnF6OFBlaVJ1TUxMQndndkZuUzlDV09BS1JyTTF5dl9mSFZiUUVIMGpCeElzaW0wVWY1WWVzX3lRY0VNLTNsYzB2bXFMc3dZY3VoRXl1cFRPdXZEU3oxT1JvMzVzdzFiVFp3NlJXRDFUczRINGxEc0o5cm04bm1IUEk1aUdMQXF0ZlBVcTNxenA2V3R4clVleDkzNXlBLW5aUFYwSEFYOVhpMg?oc=5",
-       "source": "Financial IT",
-       "summary": "",
-       "time": "2026-11-19T08:00:00+00:00",
-       "outlets": 1
+       "outlets": 4
       },
       {
        "title": "FTT Fintech Festival 2026: Equifax UK's Stephen Adams on Fraud Prevention",
@@ -181,6 +173,14 @@
        "source": "FF News",
        "summary": "",
        "time": "2026-11-17T14:48:10+00:00",
+       "outlets": 1
+      },
+      {
+       "title": "Experian faces fresh AI disruption questions as Deutsche Bank highlights Credit Karma warning",
+       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbnRNdkVvZ0JQazBUNThOYkMzV2tiOVZjUDJONU14bmEwams1NEhwN1BObUpjLTk4c0dXb3BldDlhYlZxZG5CTHM0bDRPbFByRWZaa3VZalpIcVBSYUVpdjZoUE9lOG1uTkJRT25YS0VDQjU1ME1RWmRKTEl1bThXSVdBc1gwWGhmcVdZ?oc=5",
+       "source": "Yahoo Finance UK",
+       "summary": "",
+       "time": "2026-11-23T15:30:00+00:00",
        "outlets": 1
       }
      ],
@@ -366,11 +366,94 @@
    "name": "4. Short-term interests",
    "blocks": [
     {
-     "status": "blocked",
-     "code": 403,
-     "link": "https://www.reiss.com/style/sv089064/y60981",
-     "name": "Reiss: price watch",
-     "type": "price"
+     "updated": "2026-11-29T23:11+00:00",
+     "items": [
+      {
+       "id": "smeg-klf03",
+       "name": "Smeg KLF03 1.7L kettle (new, any colour)",
+       "rule": "below",
+       "target": 105,
+       "regular": null,
+       "note": null,
+       "link": "https://pricespy.co.uk/product.php?p=4566568",
+       "best": {
+        "retailer": "Harvey Norman",
+        "price": 119.0,
+        "was": null,
+        "delivery": "free delivery",
+        "link": "https://pricespy.co.uk/go-to-shop/42207/offer/45477581160597?client_id=1551",
+        "detail": "Smeg 50's Style 1.7L Electric Kettle | KLF03CHMUK | Champagne"
+       },
+       "hits": [],
+       "blocked": [],
+       "errors": [],
+       "checked": "2026-11-29T23:11+00:00",
+       "alerted_price": null
+      },
+      {
+       "id": "brompton-p-line",
+       "name": "Brompton P Line folding bike (non-electric, via Cyclescheme)",
+       "rule": "below",
+       "target": 2000,
+       "regular": null,
+       "note": "Cyclescheme certificate ready by 20 Feb 2027 - deals before then are the priority. Only Cyclescheme retailers are checked (Brompton direct, Condor Cycles); used bikes can't be watched automatically.",
+       "link": "https://www.condorcycles.com/collections/brompton-p-line-bikes",
+       "best": {
+        "retailer": "Condor Cycles",
+        "price": 2399.0,
+        "was": null,
+        "delivery": "delivery not stated - check at checkout",
+        "link": "https://www.condorcycles.com/products/brompton-p-line-v2-folding-bike-4-speed",
+        "detail": "Brompton P Line V2 Folding Bike - 4-Speed"
+       },
+       "hits": [],
+       "blocked": [],
+       "errors": [],
+       "checked": "2026-11-29T23:11+00:00",
+       "alerted_price": null
+      },
+      {
+       "id": "reiss-dayton",
+       "name": "Reiss Dayton tailored cotton V-neck, small (navy 3-pack was £78)",
+       "rule": "promotion",
+       "target": null,
+       "regular": 78,
+       "note": null,
+       "link": "https://www.reiss.com/style/sv089064/y60981",
+       "best": null,
+       "hits": [],
+       "blocked": [
+        "Reiss"
+       ],
+       "errors": [],
+       "checked": "2026-11-29T23:11+00:00",
+       "alerted_price": null
+      },
+      {
+       "id": "paul-james-high-v",
+       "name": "Paul James ultra-fine cotton high V-neck, small",
+       "rule": "promotion",
+       "target": null,
+       "regular": 60,
+       "note": null,
+       "link": "https://pauljamesknitwear.com/products/mens-cotton-high-v-neck-knitted-t-shirt",
+       "best": {
+        "retailer": "Paul James Knitwear",
+        "price": 60.0,
+        "was": null,
+        "delivery": "delivery not stated - check at checkout",
+        "link": "https://pauljamesknitwear.com/products/mens-cotton-high-v-neck-knitted-t-shirt?variant=45256427634942",
+        "detail": "Mens Ultra Fine Cotton High V Neck Knitted T-Shirt (Blue Melange / S)"
+       },
+       "hits": [],
+       "blocked": [],
+       "errors": [],
+       "checked": "2026-11-29T23:11+00:00",
+       "alerted_price": null
+      }
+     ],
+     "name": "Price watch",
+     "type": "watchlist"
     }
    ]
   },
@@ -384,6 +467,14 @@
     {
      "items": [
       {
+       "title": "Britain's FTSE 100 posts biggest weekly gain in eight months as miners, banks rally",
+       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSFRCSGhuNWlueUFObDgwZDBGenpUODhVdkhrQWtra2lxOWdNVldJZXNLVnRQNldMVTdaTmtRNUNjM3hndjJRYmtUNXE5c2p1TmMyaVVZY1M1a2dSX1Bfbm00ck8zamF0SkVUc0p2ZkM0Z0pfVVIyU0VzeU5vYklZRkxDUnBxZ3cwbktSQmROQVVacnlWekpNY3hLS2IyampaZEJPMFJ0X2dIQQ?oc=5",
+       "source": "Reuters",
+       "summary": "",
+       "time": "2026-11-27T17:16:14+00:00",
+       "outlets": 6
+      },
+      {
        "title": "Why are investors rushing into FTSE 100 stocks instead of AI?",
        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWXJiTmgxUFJZLUlpZENnRkp2aFBnSG5hbkNxNFpUc3FBUlBfWWctTTQ0UW16d3I5VzlrbTVSUDJEdGJ4UGlXbWtRNmF2LWZkd0dkWWRFbEtJQzdtTzRrazRpQzJzcERsQnJDNG9nWFE1RjNjWklmODg0X1lpLWRCamlOMzFWUQ?oc=5",
        "source": "Yahoo Finance UK",
@@ -392,20 +483,12 @@
        "outlets": 2
       },
       {
-       "title": "FTSE 100 Records Biggest Weekly Gain in Eight Months as Banks and Mining Stocks Rally",
-       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeTdBMWRMcGNobzZZU3A3bWZjQ0RjaFc4MWs1ZFYyc25fZy1NWUdtVklHaXhYbXg1SEQtdFRwS0hfeE1lUVd4UW8zb2RTYmt1UFhGZndxXzRyYl92NEl5OGxNRzNLSmZmWkh6N1hQRnl5eWp2UU1IYWU5aFY3SWJwLW1oR3doNmxWUlJhSmZJZTRPdDZwclYyN1BPZ1JEcVlNTHFxTndHNkc5cUFNd2tXamZpUQ?oc=5",
-       "source": "Share Talk",
+       "title": "Is this the next FTSE 100 stock to move to the US?",
+       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1UV2N0Q1lmUk5CVHN6MVhLblhfYk1fbEJQXzN1V0NEQTVWVHVUZFBJUDUzbmFwdzQybWJOdWt1d09Qb0lGMXE2VTcwWEpDeFl2TERXZGxodVRSWnNOWjFNM2c3eWhKS2lXM3hvN0pmOGh6Ty1vOXYxQ0pHT01fdw?oc=5",
+       "source": "Yahoo Finance UK",
        "summary": "",
-       "time": "2026-11-27T18:32:18+00:00",
+       "time": "2026-11-28T19:00:53+00:00",
        "outlets": 2
-      },
-      {
-       "title": "FTSE 100 today: Stocks climb as miners lead on metals rebound; Entain gains",
-       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdmhSeTM2bXlDaEsybHhOemYtZnlhVmFaVk5USTVHRFdmZlBLU3ozQzBMUnFMNWZtLURIbERrNjFXZzdfd0RZZXRJUHF2akVtaTFRS3R3ZTFWYXQzZW5ZN3VrT3NWM0ZWRWFuempRSGgyR3lQQ2xIdjVrUV9NcURLMDhJcUtIcW9ESkplWEJKejlrdF8waE9hdGxiaGVPRDNRcExmajBHVkRlRlplVnFFUXZvSFA4UQ?oc=5",
-       "source": "Investing.com UK",
-       "summary": "",
-       "time": "2026-11-27T08:17:00+00:00",
-       "outlets": 1
       }
      ],
      "name": "Markets",

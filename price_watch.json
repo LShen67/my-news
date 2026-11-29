@@ -1,0 +1,88 @@
+{
+ "updated": "2026-11-29T23:11+00:00",
+ "items": [
+  {
+   "id": "smeg-klf03",
+   "name": "Smeg KLF03 1.7L kettle (new, any colour)",
+   "rule": "below",
+   "target": 105,
+   "regular": null,
+   "note": null,
+   "link": "https://pricespy.co.uk/product.php?p=4566568",
+   "best": {
+    "retailer": "Harvey Norman",
+    "price": 119.0,
+    "was": null,
+    "delivery": "free delivery",
+    "link": "https://pricespy.co.uk/go-to-shop/42207/offer/45477581160597?client_id=1551",
+    "detail": "Smeg 50's Style 1.7L Electric Kettle | KLF03CHMUK | Champagne"
+   },
+   "hits": [],
+   "blocked": [],
+   "errors": [],
+   "checked": "2026-11-29T23:11+00:00",
+   "alerted_price": null
+  },
+  {
+   "id": "brompton-p-line",
+   "name": "Brompton P Line folding bike (non-electric, via Cyclescheme)",
+   "rule": "below",
+   "target": 2000,
+   "regular": null,
+   "note": "Cyclescheme certificate ready by 20 Feb 2027 - deals before then are the priority. Only Cyclescheme retailers are checked (Brompton direct, Condor Cycles); used bikes can't be watched automatically.",
+   "link": "https://www.condorcycles.com/collections/brompton-p-line-bikes",
+   "best": {
+    "retailer": "Condor Cycles",
+    "price": 2399.0,
+    "was": null,
+    "delivery": "delivery not stated - check at checkout",
+    "link": "https://www.condorcycles.com/products/brompton-p-line-v2-folding-bike-4-speed",
+    "detail": "Brompton P Line V2 Folding Bike - 4-Speed"
+   },
+   "hits": [],
+   "blocked": [],
+   "errors": [],
+   "checked": "2026-11-29T23:11+00:00",
+   "alerted_price": null
+  },
+  {
+   "id": "reiss-dayton",
+   "name": "Reiss Dayton tailored cotton V-neck, small (navy 3-pack was £78)",
+   "rule": "promotion",
+   "target": null,
+   "regular": 78,
+   "note": null,
+   "link": "https://www.reiss.com/style/sv089064/y60981",
+   "best": null,
+   "hits": [],
+   "blocked": [
+    "Reiss"
+   ],
+   "errors": [],
+   "checked": "2026-11-29T23:11+00:00",
+   "alerted_price": null
+  },
+  {
+   "id": "paul-james-high-v",
+   "name": "Paul James ultra-fine cotton high V-neck, small",
+   "rule": "promotion",
+   "target": null,
+   "regular": 60,
+   "note": null,
+   "link": "https://pauljamesknitwear.com/products/mens-cotton-high-v-neck-knitted-t-shirt",
+   "best": {
+    "retailer": "Paul James Knitwear",
+    "price": 60.0,
+    "was": null,
+    "delivery": "delivery not stated - check at checkout",
+    "link": "https://pauljamesknitwear.com/products/mens-cotton-high-v-neck-knitted-t-shirt?variant=45256427634942",
+    "detail": "Mens Ultra Fine Cotton High V Neck Knitted T-Shirt (Blue Melange / S)"
+   },
+   "hits": [],
+   "blocked": [],
+   "errors": [],
+   "checked": "2026-11-29T23:11+00:00",
+   "alerted_price": null
+  }
+ ]
+}
