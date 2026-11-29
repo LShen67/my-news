@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T22:49+00:00",
+ "updated": "2026-11-29T23:39+00:00",
  "rows": [
   {
    "code": "VUSA",
@@ -737,6 +737,13 @@
    "fresh": true
   }
  ],
+ "benchmark": {
+  "name": "FTSE All-World (VWRL)",
+  "day": 1.06,
+  "3m": -4.67,
+  "1y": 7.75,
+  "date": "2026-11-27"
+ },
  "groups": [
   {
    "name": "Whole portfolio",
