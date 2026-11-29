@@ -21,6 +21,8 @@
   .block { padding: 10px 0; border-top: 1px solid #BBBBBB; }
   h3 { font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; color: #555555; margin: 0 0 4px; }
   .item { display: block; padding: 6px 0; }
+  .item-link { display: block; }
+  .ai-mini { font-size: 12px; padding: 2px 8px; margin: 4px 0 2px; }
   .item + .item { border-top: 1px dotted #CCCCCC; }
   .tag { display: inline-block; font-size: 13px; font-weight: 600; border: 1px solid #888888; border-radius: 4px; padding: 0 5px; margin-right: 6px; }
   .title { font-weight: 600; font-size: 17px; }
@@ -52,12 +54,12 @@
     .block { background: var(--card); border: 0; border-radius: 14px; padding: 14px 16px; }
     .item + .item { border-color: var(--line); }
     .tag { background: var(--tagbg); border: 0; color: var(--accent); }
-    .item:hover .title { text-decoration: underline; }
+    .item-link:hover .title { text-decoration: underline; }
     .ai-btn { background: var(--tagbg); color: var(--accent); border: 0; }
     .ai-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
     .ai { border-color: var(--accent); }
     .ai-note { color: var(--soft); }
-    .item:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+    .item-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
   }
 </style>
 </head>
@@ -93,10 +95,18 @@
     var h = '';
     for (var i = 0; i < list.length; i++) {
       var it = list[i];
-      h += '<a class="item" href="' + esc(it.link) + '" target="_blank" rel="noopener">' +
+      h += '<div class="item"><a class="item-link" href="' + esc(it.link) + '" target="_blank" rel="noopener">' +
         (it.tag ? '<span class="tag">' + esc(it.tag) + '</span>' : '') +
         '<span class="title">' + esc(it.title) + '</span>' +
         '<span class="meta">' + esc(it.source) + (it.time ? ' · ' + ago(it.time) : '') + '</span></a>';
+      if (it.ai && it.ai.length) {
+        var sid = 'ai' + (aiCount++);
+        h += '<button class="ai-btn ai-mini" type="button" data-target="' + sid + '" data-label="AI summary" aria-expanded="false">' + (MODERN ? '✨ ' : '') + 'AI summary</button>' +
+          '<div class="ai" id="' + sid + '" style="display:none"><ul>';
+        for (var k = 0; k < it.ai.length; k++) { h += '<li>' + esc(it.ai[k]) + '</li>'; }
+        h += '</ul><p class="ai-note">AI summary by Gemini, ' + (it.ai_via === 'article' ? 'from the article' : 'from a web search for this story') + '. Check the article before relying on it.</p></div>';
+      }
+      h += '</div>';
     }
     return h;
   }
@@ -126,7 +136,7 @@
     } else {
       if (b.ai_summary && b.ai_summary.length) {
         var sid = 'ai' + (aiCount++);
-        h += '<button class="ai-btn" type="button" data-target="' + sid + '" aria-expanded="false">' + (MODERN ? '✨ ' : '') + 'AI summary</button>' +
+        h += '<button class="ai-btn" type="button" data-target="' + sid + '" data-label="Section summary" aria-expanded="false">' + (MODERN ? '✨ ' : '') + 'Section summary</button>' +
           '<div class="ai" id="' + sid + '" style="display:none"><ul>';
         for (var k = 0; k < b.ai_summary.length; k++) { h += '<li>' + esc(b.ai_summary[k]) + '</li>'; }
         h += '</ul><p class="ai-note">AI-written from the headlines below. Check the articles before relying on it.</p></div>';
@@ -171,7 +181,8 @@
     var open = box.style.display === 'none';
     box.style.display = open ? 'block' : 'none';
     el.setAttribute('aria-expanded', open ? 'true' : 'false');
-    el.innerHTML = (MODERN ? '✨ ' : '') + (open ? 'Hide AI summary' : 'AI summary');
+    var label = el.getAttribute('data-label') || 'AI summary';
+    el.innerHTML = (MODERN ? '✨ ' : '') + (open ? 'Hide ' + label.charAt(0).toLowerCase() + label.slice(1) : label);
   };
 
   if (!MODERN) {

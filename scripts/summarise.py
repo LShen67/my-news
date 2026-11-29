@@ -5,6 +5,7 @@ Needs the GEMINI_API_KEY repository secret (from Google AI Studio). Without it, 
 is left as is. The summary is based only on the headlines and snippets collected for that box.
 Set the optional GEMINI_MODEL variable to pin a model; otherwise the newest Flash model is used.
 """
+import html
 import json
 import os
 import re
@@ -71,12 +72,13 @@ def briefing(model, topic, items):
     return bullets or None
 
 
-def summarise(models, topic, items):
+def summarise(models, topic, items, fn=None):
     """Try each model in turn; retry briefly when Google is busy (429/503) or slow."""
+    fn = fn or briefing
     for model in models:
         for attempt in range(3):
             try:
-                return model, briefing(model, topic, items)
+                return model, fn(model, topic, items)
             except urllib.error.HTTPError as e:
                 if e.code in (429, 500, 503, 504):
                     print("  %s busy (%d), attempt %d" % (model, e.code, attempt + 1))
@@ -88,6 +90,56 @@ def summarise(models, topic, items):
                 print("  %s failed: %s" % (model, type(e).__name__))
                 time.sleep(5 * (attempt + 1))
     return None, None
+
+
+
+ARTICLE_INSTRUCTIONS = (
+    "Summarise one news story for a busy reader in London who works in UK consumer lending. "
+    "Write 2 or 3 bullet points, each one plain sentence of at most 30 words: what happened, "
+    "the key numbers or names, and why it matters if that is clear. Use only the article text "
+    "or search results you are given; do not guess. If you cannot find the story, reply with "
+    "exactly: NOT FOUND. Plain text only: start each bullet with '- ', no headings, no bold."
+)
+CACHE = "summaries_cache.json"
+
+
+def article_text(url):
+    """Readable paragraphs from a publisher's page (direct links only), or ''."""
+    if "news.google.com" in url:
+        return ""
+    req = urllib.request.Request(url, headers={"User-Agent": "my-news/1.0 (personal report)"})
+    try:
+        page = urllib.request.urlopen(req, timeout=30).read().decode("utf-8", "replace")
+    except Exception:
+        return ""
+    paras = [re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", p))).strip()
+             for p in re.findall(r"(?s)<p[^>]*>(.*?)</p>", page)]
+    text = " ".join(p for p in paras if len(p) > 40)
+    return text[:8000]
+
+
+def article_summary(model, _title, item):
+    """Summarise one story: from its page when we can read it, otherwise via Google Search grounding."""
+    text = article_text(item["link"])
+    if text:
+        body = {"contents": [{"role": "user", "parts": [{"text": "Headline: %s\nSource: %s\n\nArticle text:\n%s"
+                                                          % (item["title"], item.get("source", ""), text)}]}]}
+    else:
+        body = {"contents": [{"role": "user", "parts": [{"text":
+                    "Find this news story with Google Search and summarise it.\nHeadline: %s\nSource: %s\nPublished: %s"
+                    % (item["title"], item.get("source", ""), (item.get("time") or "")[:10])}]}],
+                "tools": [{"google_search": {}}]}
+    body["systemInstruction"] = {"parts": [{"text": ARTICLE_INSTRUCTIONS}]}
+    body["generationConfig"] = {"maxOutputTokens": 2048, "temperature": 0.2}
+    data = call("POST", "/models/%s:generateContent" % model, body)
+    cands = data.get("candidates") or []
+    if not cands:
+        return None
+    out = "".join(p.get("text", "") for p in cands[0].get("content", {}).get("parts", []))
+    if "NOT FOUND" in out:
+        return None
+    bullets = [l.strip()[2:].strip() for l in out.splitlines() if l.strip()[:2] in ("- ", "* ")]
+    return {"bullets": bullets, "via": "article" if text else "search"} if bullets else None
 
 
 def main():
@@ -108,6 +160,32 @@ def main():
                     used.add(model)
                     models = [model] + [m for m in models if m != model]  # stick with what works
                 print(b["name"], "->", len(bullets or []), "bullets", "(%s)" % model if model else "")
+    # Per-story summaries, cached by link so each story is only summarised once
+    cache = json.load(open(CACHE, encoding="utf-8")) if os.path.exists(CACHE) else {}
+    done = new = 0
+    for sec in report["sections"]:
+        for b in sec["blocks"]:
+            if b.get("type") not in ("feed", "search", "companies"):
+                continue
+            for item in b.get("items") or []:
+                key = item["link"]
+                if key not in cache:
+                    model, result = summarise(models, item["title"], item, fn=article_summary)
+                    if model:  # only remember real answers, so busy days are retried tomorrow
+                        cache[key] = {"result": result, "date": report["updated"][:10]}
+                        used.add(model)
+                        new += 1
+                    time.sleep(4)  # stay well inside free-tier rate limits
+                res = cache.get(key, {}).get("result")
+                if res:
+                    item["ai"] = res["bullets"]
+                    item["ai_via"] = res["via"]
+                    done += 1
+    keep = set(i["link"] for sec in report["sections"] for b in sec["blocks"] for i in (b.get("items") or []) if "link" in i)
+    cache = {k: v for k, v in cache.items() if k in keep}  # forget stories no longer shown
+    with open(CACHE, "w", encoding="utf-8") as f:
+        json.dump(cache, f, indent=1, ensure_ascii=False)
+    print("Story summaries: %d shown, %d newly made" % (done, new))
     report["ai_model"] = ", ".join(sorted(used))
     with open("report.json", "w", encoding="utf-8") as f:
         json.dump(report, f, indent=1, ensure_ascii=False)
