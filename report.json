@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-11-29T17:56+00:00",
+ "updated": "2026-11-29T18:08+00:00",
  "sections": [
   {
    "name": "1. Credit market update",
@@ -29,13 +29,6 @@
        "time": "2026-11-27T09:58:05+00:00"
       },
       {
-       "title": "FCA PS26/24: Financial promotions rules for consumer credit: feedback to CP26/15 and final rules",
-       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTGF1aVpJM2tNSFo2eU1iY3JXZXR1UEtZal9FZTllZHZpU08tdzdVNDl5Sl9YQW1qU3o5X3ZVNFIzUnczclh2U3NCMjJGWVFVclBjWUtiME0zNHFzRU1iSXJEZWdOQWN3WEpsQkJYWmtueWQ5T24zY2hFTzBmWlBCR1VsakhiV0NWVFphX19GdEdkaEtsc1VDTjNDbzIwZ2NfZHNVX1UzbV9aaDFURTIzODdlR2NmOEV5QTJaZnFCOGNPTjhGUVVDNWRLUGp2UzFuXzVOaA?oc=5",
-       "source": "Global Regulation Tomorrow",
-       "summary": "",
-       "time": "2026-11-23T19:52:07+00:00"
-      },
-      {
        "title": "Reg Wrap: State Street on BaFin’s radar",
        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9rVnZXbm1NVXBMdV82cHZ6Z2NxQS1nTWJYbmVtYUZ0eFBfOGF1YkZkdEl0WkREUkJBNFVNYmdSRC1jMjVWRUVpcUFkUlQwQnhVZjJjak41bEtRdDkzZVBqUjZjcFg1a0l2RFBzRFNZOFMwdmxSbWQ4SDVR?oc=5",
        "source": "TheBanker.com",
@@ -48,6 +41,13 @@
        "source": "Credit Connect",
        "summary": "",
        "time": "2026-11-19T09:06:46+00:00"
+      },
+      {
+       "title": "FCA Evaluation Paper 26/1: An evaluation of credit card persistent debt remedies introduced in 2018",
+       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPLU9tZjVFZVZHT2VReGV0RnlaNHktdmZmREIxSGYxQW16WFJPbVJSMEEwUlVtNVBfNXUwVWRNbEVKY2N5OHFzMHVidkZsMTVwZS10dnA5cTVRSmpqX3p3SWM1SDljTUZwLVRmeGNacWlJNUd3ek1qN2dNUkxSV1NwN2NJbGJrSHVCdnF1R0czdmpkZ0x4NFVkZzVmV3l5SFNpR1p3N051S2U3NXRpYV9ETy1lcE4yUGpOWHh4U19HeDhPb1hTcWVudEV2MW9ndjNLQmdvU08zZnFpdw?oc=5",
+       "source": "Global Regulation Tomorrow",
+       "summary": "",
+       "time": "2026-11-18T14:58:37+00:00"
       }
      ],
      "name": "FCA: consumer credit",
@@ -179,11 +179,11 @@
        "time": "2026-11-18T10:17:26+00:00"
       },
       {
-       "title": "FTT Fintech Festival 2026: Equifax UK's Stephen Adams on Fraud Prevention",
-       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZWlTRWZ3cURCTTFyd1NuVkNKY1Y1MHBzdUdfSjI1emM5SXhEQTFvVmlSZjBDZ3pILXhsMGlGNk1md2NoMktxcElqTXVWdHJTSmdRQzhNMDZyeVVSLUtsSFg3QUZvSG9PcEpMVjJzU3cwU1Y3QVR1Y0dOcFF1aGZhWG1VOTJWZWo5QmctMUdzZ0ZsVmpRRHdidVkxM3pTUQ?oc=5",
-       "source": "FF News",
+       "title": "ii view: AI gives boost to Experian's profit margin",
+       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRFVxSWQ4ZC1KZnE3aDR6TkRWbVo2Q2Jaa0hYcHRCZzUxd3dOM1BxaDd4WnNoQ2p3bHlvbFVoRXJ4VjNWUGFoLVdTanZEaVRnWmhmMU9DaVdCM0t5OGhTdnp4WmpFc0RmdmpmZ3lLazgtazVpVFZkQVR4Ukp2bTd0TEZ1T0hWbFhSZExJSUt2Zi1wb0dqQko4VzNzd3Y?oc=5",
+       "source": "Interactive Investor",
        "summary": "",
-       "time": "2026-11-17T14:48:10+00:00"
+       "time": "2026-11-18T08:00:00+00:00"
       }
      ],
      "name": "Credit bureaus",
