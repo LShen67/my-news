@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-11-29T19:00+00:00",
+ "updated": "2026-11-29T19:12+00:00",
  "sections": [
   {
    "name": "1. Credit market update",
@@ -29,6 +29,13 @@
        "time": "2026-11-27T09:58:05+00:00"
       },
       {
+       "title": "Digital regulators looking at agentic commerce",
+       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONEI1cENEWEU3cFEzbU9UUXpmdHAtelFybmVoRWZ0M1hvWTdlX3F1SWVYTmhyeGZrNkxQU2k3SmY5RFZndVRBVExSNThNUzg5V0JFNWdJVGVLdF9oSkc3Xy1TaVNTU29vU2Yyemp3dnZvU2ZmZXVndU9ub1FFZklOVDV2c0NJRmZYUDVHV3pZNWh1d2ZUSUFqc21ncXRSemlIcThzTg?oc=5",
+       "source": "Lewis Silkin",
+       "summary": "",
+       "time": "2026-11-27T03:18:06+00:00"
+      },
+      {
        "title": "Car finance compensation payments explained",
        "link": "https://www.bbc.co.uk/news/articles/c2l9vvj097lo?at_medium=RSS&at_campaign=rss",
        "source": "BBC News",
@@ -36,25 +43,18 @@
        "time": "2026-11-26T09:39:50+00:00"
       },
       {
-       "title": "Reg Wrap: State Street on BaFin’s radar",
-       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9rVnZXbm1NVXBMdV82cHZ6Z2NxQS1nTWJYbmVtYUZ0eFBfOGF1YkZkdEl0WkREUkJBNFVNYmdSRC1jMjVWRUVpcUFkUlQwQnhVZjJjak41bEtRdDkzZVBqUjZjcFg1a0l2RFBzRFNZOFMwdmxSbWQ4SDVR?oc=5",
-       "source": "TheBanker.com",
+       "title": "UK FCA and PRA Consult on Further Reforms to Senior Managers and Certification Regime",
+       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVTU5QmJoSXRsS2l4X0p5VWQzZWxvelRvMlFHU3dOaWV5ckV4VXdRT3FRUmJIcEU4Qi0yYUxVZHpwTko3My1wR0xyYlRITWs1X0w3VnhBTFNPbHQ1Rm1seGM2VU1LZ1hOajhuekNIWkpiaGt0aTZfUVFoTElkMjk5dDF3M2JKNFBRejB1ZTB1TlJHeVdlRl9XRHhPc0YyLWVLelhRU1FESHZrVjEtYkJIVUdR0gG3AUFVX3lxTE1LbzhnUWlWbUZnUkQzTUphM0ZWQlRQbTVmVm1ZMDVMaXBlNFhrRGtJb2xjRlRLcEgxUXgxT29abWJDUUxWd3pMSVUxcE1tQnRkaFNyY3UwUHY5MkdTWjdGWk4xVXFwWkxJb3JhUDNaV2g4RFBuSENTd25Vb1kxYTdUQWlIdUNBN1ZfUm5TbEVzMVFwblhQTFdpS3dvVXpWakdhdEFMdi1zVUl5WGYyelR1VmpDMGZnNA?oc=5",
+       "source": "The National Law Review",
        "summary": "",
-       "time": "2026-11-23T13:15:17+00:00"
+       "time": "2026-11-25T19:17:04+00:00"
       },
       {
-       "title": "Made a car finance mis-selling complaint? Lenders must soon tell many if they're NOT due a payout",
-       "link": "https://www.moneysavingexpert.com/news/2026/11/car-finance-not-due-payout/",
-       "source": "MoneySavingExpert",
+       "title": "Retail financial services firms: what the 2026 Regulatory Initiatives Grid means for your business",
+       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSVV3NzF6bjFnOVN6bWtUM2lfR3lKLXQ2bTlrWmJPdC1EWjBfeE1rSkZ6ekZzdlZvN3ZoeVJjVEdRdk5xa2ozbUpaLXpLcW4yMm1sMWxGSzN0LXpVX29lLVRzOUJXT2dOWkdncnVoNkJ6T2IzM1Z6aExrVloxSzA4b0NsaWJCclNMTG1ka2Z0ZXJMREJiQzgycGFJcVI5VDRoVzBlMTh3RWZJUFVxMzBsZFRZSU81LVFCaTAyajlZVFpTM0VZZldObkRpSm4tRmVfYzRMQ3RoQllONkZuYUE?oc=5",
+       "source": "TLT LLP",
        "summary": "",
-       "time": "2026-11-23T00:00:00+00:00"
-      },
-      {
-       "title": "Should AI be judging our credit worthiness?",
-       "link": "https://www.bbc.co.uk/news/articles/c6d94pzk9vleo?at_medium=RSS&at_campaign=rss",
-       "source": "BBC News",
-       "summary": "Would AI be a good judge of whether you should get a mortgage, car loan or mobile phone contract?",
-       "time": "2026-11-20T07:32:19+00:00"
+       "time": "2026-11-25T11:39:43+00:00"
       }
      ],
      "name": "Regulation & consumer credit",
@@ -109,9 +109,49 @@
        "summary": "",
        "time": "2026-11-27T07:43:32+00:00",
        "tag": "Monzo"
+      },
+      {
+       "title": "Revolut’s 20% Avios Transfer Bonus Ends Tonight in Spain, UK and Ireland",
+       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUEZqZVl5UGxRYnZrbFpPMG9SS3Y0RjFxV1Y1YzlZZ1JXV2dqWEUwXzl1cVBzVnBCSFdPai0zUVNWVm9qRE9pOHBtTDl2dUJfUFB2eGZXUG5kT3NpRTFxUF9EWU5nbmg5UTl5RC1Sc2ZaMnE2UTRrc3F5bzJPaDhuWGdYYWlOZnpsWE9BZkppeXdMcTNrejg1YWl1UmxSM3FCT1ZueExUMzY3enpIMzhlVmpB?oc=5",
+       "source": "Rus Tourism News",
+       "summary": "",
+       "time": "2026-11-29T12:30:29+00:00",
+       "tag": "Revolut"
+      },
+      {
+       "title": "ECB Touts Digital Euro Privacy as Revolut Launches Euro Stablecoin EURR, Forbes",
+       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRVV4RTNaSERNYjFCeG1oN19KWm53M0pLbmZTdjFyVVlLZXhkall0UnNnb0RmREdWQnQ1U0R4ZzRUSU1MUFl4X1dqcUV1SzJzbXpEenFnd2dKbFl6cE90VlI0MkwzYUVsMDlkU192YXZsSnNZLUlNSEk2RG9GM2M0NFU3aHNGbG9ZdXNTOXVBS1Vlck44cVd5akFMaw?oc=5",
+       "source": "CoinMarketCap",
+       "summary": "",
+       "time": "2026-11-28T11:20:49+00:00",
+       "tag": "Revolut"
+      },
+      {
+       "title": "Funding Circle Holdings plc (FCH) Reports Treasury Shares After Buyback",
+       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSzE3VUJpNG5tSjdUaVpQQzZrMVlSeWpBVXNYczhlSVFDcFJvV0xRT0kzM1F1cGpDVGZFaE50a3dfY0ZiTlhPLXlCSjVtNFJQOWFiYy1YTnF4MDhlRlJDU2RBemd0UWEyM2JsNUJ0S0NvLWZuRzB4bXFZV205Ui1pUXBzc2w2ejlSVGVYV21YMTVfaDdhWFVDcTUyVmFrX3c2THVDM0ZIYlBxeXA2SWpWdlBEYVVJc3paNHJIanppcUFjYllmcUJJc1dTRQ?oc=5",
+       "source": "TradingView",
+       "summary": "",
+       "time": "2026-11-16T08:00:00+00:00",
+       "tag": "Funding Circle"
+      },
+      {
+       "title": "Vanquis Banking Group outlook cut to stable by Fitch as profit pressure builds",
+       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdjdUMllUYWFLS2pVNnpIblVaVmxrWUVJeldzRkNsbXFOTURUWW5fWjFNVkJSOU5hV3NSdzg4Y2Q5U2p3Y1RkQXJ1cHROcm4wWWd3WVhkNFNRM21FNEduY1ZscjlxRVFMRVZqUWVLeHJOYlJKTTQtWTJaZk9kLTFrNFBIeUZfendmU3prTVVXUFVqdTJtVG5GTWxuRQ?oc=5",
+       "source": "Traders Union",
+       "summary": "",
+       "time": "2026-11-23T18:27:40+00:00",
+       "tag": "Vanquis"
+      },
+      {
+       "title": "NewDay Funding assigns final ratings to 2026-2 notes, existing UK card-backed series affirmed",
+       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQN1UxTmhEUmhwQzJTbmdpR0xrQTZxYnY0R29WRXQ3YXlEQUdvbG9ydnlMR19NbFRDbDgtMThONy15bURJTVI4MTl3WFl0Q0lVbE5XVXRVcURTeTU4ODBLblRhZlg2ZS1rWktGRU1KOTNnc0RqZUd6aUlrM2Y2bjRfbkpoWVpiZUpxQW5pUFRoQnVKZ28?oc=5",
+       "source": "Traders Union",
+       "summary": "",
+       "time": "2026-11-19T14:22:43+00:00",
+       "tag": "NewDay"
       }
      ],
-     "note": "No news in the last 14 days for: Abound, Fluro, 118 118 Money, Capital One UK, Upcredit, Revolut, Carmoola, Funding Circle, Vanquis, NewDay",
+     "note": "No news in the last 14 days for: Abound, Fluro, 118 118 Money, Capital One UK, Upcredit, Carmoola",
      "name": "Lenders",
      "type": "companies"
     },
@@ -132,13 +172,6 @@
        "time": "2026-11-23T15:30:00+00:00"
       },
       {
-       "title": "More Than Half of UK Consumers Unaware They Have Recently Been Targeted by Digital Fraud, TransUnion Finds",
-       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRDY1TFhPUEpSZlZQV3dBN1dHWnF6OFBlaVJ1TUxMQndndkZuUzlDV09BS1JyTTF5dl9mSFZiUUVIMGpCeElzaW0wVWY1WWVzX3lRY0VNLTNsYzB2bXFMc3dZY3VoRXl1cFRPdXZEU3oxT1JvMzVzdzFiVFp3NlJXRDFUczRINGxEc0o5cm04bm1IUEk1aUdMQXF0ZlBVcTNxenA2V3R4clVleDkzNXlBLW5aUFYwSEFYOVhpMg?oc=5",
-       "source": "Financial IT",
-       "summary": "",
-       "time": "2026-11-19T08:00:00+00:00"
-      },
-      {
        "title": "Experian’s profit rises 11% as AI-driven productivity gains lift margin",
        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWU14QjY3ZWVLODQ1VWZnaGtHbmtnS3pKcTFyV3Y0aGxkM2NsVjFLMl90LU1HQ1U2MFBJbFVQbEx6ckMwSVA5TUE4NnJiU1FHbm5iNTQxVnNYQWplc0xWYTVFQW5MRGU5alBNVmlRM3I2S1hrc05nV3h3S3JBVDVGeVEwV3J1ZVNyNGZEU180X3h3UVJsQ1VVeE1paU1hSFhNdW9IOFp0Qnp6dC1qWkdqRHFjRUprOHM?oc=5",
        "source": "Scottish Financial News",
@@ -146,11 +179,18 @@
        "time": "2026-11-18T10:17:26+00:00"
       },
       {
-       "title": "FTT Fintech Festival 2026: Equifax UK's Stephen Adams on Fraud Prevention",
-       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZWlTRWZ3cURCTTFyd1NuVkNKY1Y1MHBzdUdfSjI1emM5SXhEQTFvVmlSZjBDZ3pILXhsMGlGNk1md2NoMktxcElqTXVWdHJTSmdRQzhNMDZyeVVSLUtsSFg3QUZvSG9PcEpMVjJzU3cwU1Y3QVR1Y0dOcFF1aGZhWG1VOTJWZWo5QmctMUdzZ0ZsVmpRRHdidVkxM3pTUQ?oc=5",
-       "source": "FF News",
+       "title": "ii view: AI gives boost to Experian's profit margin",
+       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRFVxSWQ4ZC1KZnE3aDR6TkRWbVo2Q2Jaa0hYcHRCZzUxd3dOM1BxaDd4WnNoQ2p3bHlvbFVoRXJ4VjNWUGFoLVdTanZEaVRnWmhmMU9DaVdCM0t5OGhTdnp4WmpFc0RmdmpmZ3lLazgtazVpVFZkQVR4Ukp2bTd0TEZ1T0hWbFhSZExJSUt2Zi1wb0dqQko4VzNzd3Y?oc=5",
+       "source": "Interactive Investor",
        "summary": "",
-       "time": "2026-11-17T14:48:10+00:00"
+       "time": "2026-11-18T08:00:00+00:00"
+      },
+      {
+       "title": "Experian posts new share buyback programme as interim profit climbs",
+       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTmpINUJLcFV4eEo4d2ZWa2swS1pLTnBIaS1QZlJORXc5bWxMcmZ0SXVMd0xpZjNfT1lMbVJGdEpNazhZakw1eVBJMFRzanFDZENvZndCOGl0azk3cHlPVVkyR3BMbHYtUFlGVksxbnhxRTZtZGg1NERzNE1VTGhuMElCUW5vXzhuQmVhRGQ2N3N6Q1dLSGlROXdfMTFSYy1vMm9KWlhIVmpVaVVRZzgxeWRNekFjdw?oc=5",
+       "source": "London South East",
+       "summary": "",
+       "time": "2026-11-18T08:00:00+00:00"
       }
      ],
      "name": "Credit bureaus",
@@ -175,11 +215,46 @@
     {
      "items": [
       {
+       "title": "Sadiq Khan backs Regent Street pedestrianisation and attacks Westminster over delays",
+       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOamVwRmJYZ1UxVDB1ZXBZOUNtRE5vdmRka2VGWnZMeFMzYlEzM21ER1BCNUNCU3NxS2hZX3ZNckpLVS1xZlFDQlVtVk03M2xOOHFZZUhKeGRDTWh3cnJvb29GUlNiYUxJSjhnWmdMQm80ZElfS2liMmkzNXN2YVFIS0o2eGdWaVJQakRzYktpRUJ4aHBsMEd0QTdaU2ZNOXJWSXJPeGpORUZtWGpBNmx3YlVnOXpqQXdEdkQyaFYzYklCdE1FLU9JS25HUC0tQjBQRElJ?oc=5",
+       "source": "London Evening Standard",
+       "summary": "",
+       "time": "2026-11-29T08:32:54+00:00"
+      },
+      {
        "title": "18-storey Paddington science hub gets council approval despite 'significant cost to environment'",
        "link": "https://www.mylondon.news/news/health/18-storey-paddington-science-hub-34977505",
        "source": "MyLondon",
        "summary": "The scheme will need final approval from the Greater London Authority after Westminster City Council gave its own green light against officer recommendations",
        "time": "2026-11-28T16:30:00+00:00"
+      },
+      {
+       "title": "Beatles attraction at former Apple Corps HQ where the band played final public concert approved by London’s Westminster City Council",
+       "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNNktJTFpkbzFTSHh2dWt3Z2hZb24xNUw0dVdkcEtyX1I1S21KRHI4blRRMHBRM19nXzBTMVZiM2p3TFNwNm9xenpxN3R3RnU5TEVST2NDOV9fVzRBS3dJTXk0SzdSUWxOQ2VUMEVUTGcxSm9UWU5HSWtRaHNWY2J1cVFnUlV1ZDBhMEVrTHhUUjRRS2hnSVdfX3ZvT293dUhJdVlJdXlYWk9GeTFFYkJyVGFXZEpWLWFrOVRxNkF6TUZXdVZyMndDUUhRQjkyUGNJZndTWW1PNGp3QmdSdXY2YnFSM0NpM1FYOVN2OV9ILU5NYml0RTRNdDlBNGlOWmJs?oc=5",
+       "source": "Music Business Worldwide",
+       "summary": "",
+       "time": "2026-11-25T13:01:20+00:00"
+      },
+      {
+       "title": "Westminster council green‑lights Beatles attraction at 3 Savile Row for 2027",
+       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQLXBmOC1DTlFfMkE3V0ZndnRwRjRNLVFnN0xVbHo2amluRFJkMk9SX0d0cGNjdUtpcEIxa09TMG5ycVRMWExMUkFQSDJrQ2JaN3RUaGpQWk50S3pEenpjVk5CbFBOTlQ5djJfaHpnQTZRQ1A5Y0tRNkh0M2otTTFEQlhvWXRFZm1CZUtLajBGZw?oc=5",
+       "source": "AOL.co.uk",
+       "summary": "",
+       "time": "2026-11-25T12:06:51+00:00"
+      },
+      {
+       "title": "Westminster Council has approved a Beatles attraction at 3 Savile Row, but no band may play live on the rooftop where the Beatles gave their last concert in 1969",
+       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNXFHUFZOa25Ybmx5T3NrcTZfU0hyT1JkemhiQ0NPNWY0dHpWU0VwWmZCajlVR2F6SEJ5RjFoYVJxRzVZcUY3ZGRHSjZQc0JnTEtSb19nQnFwSjhkSzRydDFOVTJpRmVYcE1ucmR2OW1UVm5tczhnTUVWMHdZcjB3cQ?oc=5",
+       "source": "British Heritage Travel",
+       "summary": "",
+       "time": "2026-11-25T08:30:00+00:00"
+      },
+      {
+       "title": "Westminster Council plans £58mn of cuts",
+       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMXNUUXFDNEVaSndVRVROQ2JRdFpFb0pRMEg3OXhkWmNxd2I3RkpodlhuUnJYR2VFSXNlVnB6QVB4T1lETjlzY3VuUkd1WWF6dzE4MWVldzNJMU9XQXQxUDQ3UGFfbFM5dlNqRWdFSGlZa1VvTGhZRVd4Tzhrb0pKRTNR?oc=5",
+       "source": "The Fitzrovia News",
+       "summary": "",
+       "time": "2026-11-23T10:20:20+00:00"
       }
      ],
      "name": "Westminster",
@@ -219,6 +294,13 @@
     {
      "items": [
       {
+       "title": "Max Verstappen reveals Red Bull damage at Qatar GP: 'Half my car was full of holes'",
+       "link": "https://www.motorsport.com/f1/news/max-verstappen-reveals-red-bull-damage-at-qatar-gp-half-my-car-was-full-of-holes/10879198/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+       "source": "Motorsport.com",
+       "summary": "Four-time Formula 1 champion Max Verstappen explained \"half of my car on the left-hand side was full of holes\" after his Red Bull team-mate Isack Hadjar went off in front of him…",
+       "time": "2026-11-29T19:07:03+00:00"
+      },
+      {
        "title": "Lewis Hamilton opens up on toll of F1 season, jokes \"I don't know how I'm still doing this\"",
        "link": "https://www.motorsport.com/f1/news/lewis-hamilton-opens-up-on-toll-of-f1-season-jokes-i-dont-know-how-im-still-doing-this/10879191/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
        "source": "Motorsport.com",
@@ -231,13 +313,6 @@
        "source": "BBC Sport",
        "summary": "Kimi Antonelli beats George Russell in a private Mercedes battle for victory in the Qatar after the Briton was delayed by car damage.",
        "time": "2026-11-29T18:40:36+00:00"
-      },
-      {
-       "title": "Lando Norris proposes Qatar GP changes to increase overtaking opportunities",
-       "link": "https://www.motorsport.com/f1/news/lando-norris-proposes-qatar-gp-changes-to-increase-overtaking-opportunities/10879178/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-       "source": "Motorsport.com",
-       "summary": "2025 Formula 1 champion Lando Norris has suggested some changes to increase overtaking opportunities at the Losail International Circuit, arguing it needs slow-speed corners and a…",
-       "time": "2026-11-29T18:35:49+00:00"
       },
       {
        "title": "Qatar Grand Prix: F1 world champion Kimi Antonelli wins 10th race of season – as it happened",
@@ -274,13 +349,6 @@
        "time": "2026-11-29T16:17:21+00:00"
       },
       {
-       "title": "Ruthless Bournemouth make it 11 in a row with Fulham victory",
-       "link": "https://www.skysports.com/football/fulham-vs-bournemouth/report/559558",
-       "source": "Sky Sports",
-       "summary": "Bournemouth's incredible winning run extended to 11 games in all competitions as Marco Rose's inspired substitutions led them to a 2-1 win over Fulham.",
-       "time": "2026-11-29T16:00:00+00:00"
-      },
-      {
        "title": "Have Fulham signed one of the bargains of the season?",
        "link": "https://www.bbc.co.uk/sport/football/videos/cxr5g8gqp0vpo?at_medium=RSS&at_campaign=rss",
        "source": "BBC Sport",
@@ -309,6 +377,123 @@
      "link": "https://www.reiss.com/style/sv089064/y60981",
      "name": "Reiss: price watch",
      "type": "price"
+    }
+   ]
+  },
+  {
+   "name": "5. Financial story",
+   "blocks": [
+    {
+     "rows": [
+      {
+       "ticker": "VUSA",
+       "name": "S&P 500",
+       "price": 105.2,
+       "change": 0.53,
+       "change_pct": "0.5064",
+       "date": "2026-11-27"
+      },
+      {
+       "ticker": "VERG",
+       "name": "Developed Europe ex UK",
+       "price": 50.36,
+       "change": 0.4,
+       "change_pct": "0.8006",
+       "date": "2026-11-27"
+      },
+      {
+       "ticker": "VJPN",
+       "name": "Japan",
+       "price": 36.99,
+       "change": 0.682,
+       "change_pct": "1.8795",
+       "date": "2026-11-27"
+      },
+      {
+       "ticker": "VFEM",
+       "name": "Emerging Markets",
+       "price": 56.8,
+       "change": 1.01,
+       "change_pct": "1.8105",
+       "date": "2026-11-27"
+      },
+      {
+       "ticker": "VAPX",
+       "name": "Asia Pacific ex Japan",
+       "price": 28.95,
+       "change": 0.95,
+       "change_pct": "3.3932",
+       "date": "2026-11-27"
+      },
+      {
+       "ticker": "VUKE",
+       "name": "FTSE 100",
+       "price": 46.55,
+       "change": 0.395,
+       "change_pct": "0.8559",
+       "date": "2026-11-27"
+      },
+      {
+       "ticker": "VAGS",
+       "name": "Global Aggregate Bond (GBP hedged)",
+       "price": 25.82,
+       "change": -0.025,
+       "change_pct": "-0.0967",
+       "date": "2026-11-27"
+      }
+     ],
+     "source": "Alpha Vantage (delayed)",
+     "link": "https://www.alphavantage.co/",
+     "name": "Vanguard ETFs (London, £ per unit)",
+     "type": "etfs"
+    },
+    {
+     "items": [
+      {
+       "title": "FTSE 100 (^FTSE) Charts, Data & News - Yahoo Finance",
+       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81cmhHUy1XNXl6dXVnS1J0VWdNYmJ3dmE2OFlkMjlWb3ZwVjA3dEN1M0JFMmNQNjlqRzlHYXRJT0x1eEhGRmphd3VXWi1LUzg1dlhXRE53?oc=5",
+       "source": "Yahoo! Finance Canada",
+       "summary": "",
+       "time": "2026-11-29T11:35:58+00:00"
+      },
+      {
+       "title": "European stocks recover some AI losses; FTSE 100 gains 3.4% on week as euro nears 19-month low",
+       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeHVrQ2ZJcE1UWnJGcTB5UXhNQVRTSkJkQnUtNy1WLWpZNTgxampFZ180b2x1RVJMUGhiNG1Gam5rN0hCSTZlSmlYS1cxUWYwTXkzdm1ESWl2STM1NGo5b1V3QUpfb0Y2d3pPR1JmbkJZN0U2VEt6Vmx2d0xEQl9ZNVpONDVLNDFiNGd4YmV1Wjg?oc=5",
+       "source": "CEO Economy",
+       "summary": "",
+       "time": "2026-11-29T10:53:00+00:00"
+      },
+      {
+       "title": "Poundland closure 'big loss' for former mining town",
+       "link": "https://www.bbc.co.uk/news/videos/ckvg20jj2r1po?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News",
+       "summary": "Shoppers and staff reflect on the possible closure of the Poundland store in Camborne.",
+       "time": "2026-11-28T12:07:08+00:00"
+      },
+      {
+       "title": "Burnham urged to act now to save London stock market as FTSE 100 catering giant defects to New York and foreign bidders plot £26bn tobacco takeover",
+       "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPYXFIU1J4UHFBM2Zhc3B5YWhDYXdlZDROZnRLSjltVHJrYU5URlZCejZSdUN3MUFndkdtQnJBZG96SmxiWG85OHdJNDRmcl91SmRmdUw3TGJzN0U2WmFqaUpfVzBSaGsyeGJxUWpsS2tpODFSM0pZRXZwaXBVR1QzaTN1OVFpTlpJeFlMcG5LWEVlLVp5Y1BkRGp3aWJmaUdyUTV0Uml4THlzVDA1WVBKYTVRR1lNY3M5RXNJV1Y0UURPWnpLcjFvUHhETEllY0V2bnpaUTZ3RUJEc253WU9Qd0JDdno5UU5EMU5Ec0JFM1NMOTl3dTFJZndGRFFua3RTVHpIVDJSVlhoUEt4eThVZUFjSGpLc3hDb3RaYtIBogJBVV95cUxPZ3M2bEpULXlPMkpyNUdja0M0X3A1TlV0ckdlcTIwT0JXYWVlZmlfc2JucTBYSzlmT3oxbkZGbHpPbEY3MkVZV2VCckxjZ293YS1rTFFhN2tCcnRsRXVWNUx4Z3dvaXBxVnB1ci1BRjRoTklTbk1RWEpJYWd1MWhqNlUxZVRuWllVSmpaV0FzMWF0R1VEM3lWN0VzZ0xkMndCZk5wcVp4VjFjcGpxM0FTS0YtbFNOQWZOa1BTeEh4SkFZb2xYelN2SXIzTkcwQjVhQXpWOHdkWkNwWGJiLTFZZjd4amJDS2dKS2pEX2hEVkpfUWJQTTdLaTF1VDZxVy1mYWJKVTlGN2VCaXhDR2c4eFVnZHdqRDhRMnVkSlhUTWg1Zw?oc=5",
+       "source": "This is Money",
+       "summary": "",
+       "time": "2026-11-28T10:39:09+00:00"
+      },
+      {
+       "title": "FTSE 100 closes at 10,698.81 as mining shares lead weekly gain",
+       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNN2xQNXFjRi02dzZrVEtRQnpKQXUxc2oxejhjQlhDUGxOOHgwTUhDNGMzdHZsR3NlTndHdFFzMENoalpqNGpHSHNfaHNOdVNrSFphTmtlVjUwamRDNW1oSmRHRkFGNFJHVUFxZVVfOE9tSzdjMFd6YkVmSmpsQ2lwQy1sTWpQVzRWOEpUR1FYSjlmUzlTTUtIZGF4UnJYSkZ6?oc=5",
+       "source": "JournalArta",
+       "summary": "",
+       "time": "2026-11-28T00:06:53+00:00"
+      },
+      {
+       "title": "FTSE 100 today: Stocks climb as miners lead on metals rebound; Entain gains",
+       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOM0NhX0oxN2haeXo3YWxVaWExWTNIeHZHRmZ2TjdlM0xFNlBXWW85X0s4d25KUmV3bW1BMEE1V0pfeDdfRmNlLWNZcGs1Slh3RjRueVBVU3pXTXY1T0JhT1U4enFfUkw3OXpDR2Q0dkZ0MXcwQzVXTFVoRzN4bHZmUFNmWUs2OS1PdUtheVBTWXh3YS1lSElRSHZ3bkRLcjBSM0Noem1MUXQwVFF3ejFaZTR2Q1B0djg?oc=5",
+       "source": "Investing.com",
+       "summary": "",
+       "time": "2026-11-27T18:32:54+00:00"
+      }
+     ],
+     "name": "Markets",
+     "type": "feed"
     }
    ]
   }
