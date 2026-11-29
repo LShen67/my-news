@@ -440,11 +440,19 @@
        "change": -0.025,
        "change_pct": "-0.0967",
        "date": "2026-11-27"
+      },
+      {
+       "ticker": "SGLP",
+       "name": "Invesco Physical Gold ETC",
+       "price": 266.2,
+       "change": 4.27,
+       "change_pct": "1.63",
+       "date": "2026-11-27"
       }
      ],
      "source": "Alpha Vantage (delayed)",
      "link": "https://www.alphavantage.co/",
-     "name": "Vanguard ETFs (London, £ per unit)",
+     "name": "ETFs (London, £ per unit)",
      "type": "etfs"
     },
     {
@@ -470,11 +478,6 @@
        "name": "Fidelity Index US P Acc",
        "sedol": "BJS8SH1",
        "price_p": 602.78
-      },
-      {
-       "name": "Invesco Physical Gold (secured notes)",
-       "sedol": "B4PYKC6",
-       "price_p": 26605.0
       },
       {
        "name": "L&G UK Index Trust I Acc",

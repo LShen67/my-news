@@ -392,7 +392,7 @@
       "name": "5. Financial story",
       "blocks": [
         {
-          "name": "Vanguard ETFs (London, £ per unit)",
+          "name": "ETFs (London, £ per unit)",
           "type": "etfs",
           "tickers": [
             {
@@ -422,6 +422,10 @@
             {
               "t": "VAGS",
               "name": "Global Aggregate Bond (GBP hedged)"
+            },
+            {
+              "t": "SGLP",
+              "name": "Invesco Physical Gold ETC"
             }
           ]
         },
@@ -448,11 +452,6 @@
               "name": "Fidelity Index US P Acc",
               "sedol": "BJS8SH1",
               "price_p": 602.78
-            },
-            {
-              "name": "Invesco Physical Gold (secured notes)",
-              "sedol": "B4PYKC6",
-              "price_p": 26605.0
             },
             {
               "name": "L&G UK Index Trust I Acc",
