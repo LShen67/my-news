@@ -10,12 +10,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: pip install openpyxl anthropic
+      - run: pip install openpyxl
       - run: python scripts/build_report.py
       - name: AI summaries
         run: python scripts/summarise.py
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
       - name: Commit if changed
         run: |
           git config user.name "my-news-bot"
