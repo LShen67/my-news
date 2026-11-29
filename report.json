@@ -284,7 +284,14 @@
        "link": "https://www.bbc.co.uk/sport/formula1/articles/cm4gn96zpv81o?at_medium=RSS&at_campaign=rss",
        "source": "BBC Sport",
        "summary": "George Russell admits his race performances have been \"pretty rubbish\" and he \"needs to try and convert\" his Qatar Grand Prix pole position into victory.",
-       "time": "2026-11-28T22:13:20+00:00"
+       "time": "2026-11-28T22:13:20+00:00",
+       "ai": [
+        "Mercedes driver George Russell secured pole position at the Qatar Grand Prix, beating his teammate Kimi Antonelli by 0.128 seconds.",
+        "This is Russell's first pole position since late September after admitting his recent Sunday race performances have been poor.",
+        "Russell is seeking to convert his qualifying success into a race victory following a two-month winless streak."
+       ],
+       "ai_via": "article",
+       "ai_by": "gemini-3.5-flash"
       },
       {
        "title": "F1: Chequered Flag",
