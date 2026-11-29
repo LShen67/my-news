@@ -96,6 +96,7 @@
     var d = Math.round(h / 24); return d === 1 ? 'yesterday' : day(s);
   }
   function money(n) { return '£' + String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
+  function money2(n) { return '£' + n.toFixed(2).replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
   function bp(v) { return v === null || v === undefined ? '' : (v > 0 ? '▲ +' : v < 0 ? '▼ ' : '') + v + ' bp'; }
 
   var REQUEST_URL = 'https://github.com/LShen67/my-news/issues/new';
@@ -147,9 +148,14 @@
       h += '<p><span class="figure">' + b.rate.toFixed(2) + '%</span>' +
         '<span class="chg ' + (b.change_day_bp > 0 ? 'up' : b.change_day_bp < 0 ? 'down' : '') + '">' + bp(b.change_day_bp) + ' on the day</span></p>' +
         '<p class="note">' + day(b.date) + ' close · ' + bp(b.change_month_bp) + ' since ' + day(b.month_start) + '<br>2-year point of the <a href="' + esc(b.link) + '" target="_blank" rel="noopener">Bank of England SONIA (OIS) curve</a>, published a day or two after the close.</p>';
-    } else if (b.type === 'manual_price') {
-      h += '<p><span class="figure">' + b.price_p.toFixed(2) + 'p</span><span class="chg">£' + (b.price_p / 100).toFixed(4) + ' per unit</span></p>' +
-        '<p class="note">Unit price as at ' + day(b.as_of) + '. ' + esc(b.note) + '</p>';
+    } else if (b.type === 'manual_prices') {
+      h += '<table class="etf"><tr><th>Fund</th><th class="num">Price</th></tr>';
+      for (var f = 0; f < b.funds.length; f++) {
+        var fd = b.funds[f];
+        h += '<tr><td>' + esc(fd.name) + (fd.sedol ? '<span class="etf-name">SEDOL ' + esc(fd.sedol) + '</span>' : '') + '</td>' +
+          '<td class="num">' + money2(fd.price_p / 100) + '</td></tr>';
+      }
+      h += '</table><p class="note">As at ' + day(b.as_of) + '. ' + esc(b.note) + '</p>';
     } else if (b.type === 'etfs') {
       h += '<table class="etf"><tr><th>ETF</th><th class="num">£</th><th class="num">Day</th></tr>';
       for (var e = 0; e < b.rows.length; e++) {

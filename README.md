@@ -6,7 +6,7 @@ A personal daily report: <https://lshen67.github.io/my-news/>
 2. **Local news and house market**: Westminster news; Nottingham landlord news (licensing, HMOs, private renting); new sales at Maunsel Street and Nottingham One (from the Family board's Land Registry check).
 3. **Always-on hobbies**: Formula 1, Fulham (men).
 4. **Short-term interests**: Reiss price watch (Reiss blocks automated checks, so this only links to the product).
-5. **Financial story**: London prices (£ per unit) and day change for VUSA, VERG, VJPN, VFEM, VAPX, VUKE, VAGS from Alpha Vantage (needs the free `ALPHAVANTAGE_API_KEY` secret), plus markets news.
+5. **Financial story**: London prices (£ per unit) and day change for VUSA, VERG, VJPN, VFEM, VAPX, VUKE, VAGS from Alpha Vantage (needs the free `ALPHAVANTAGE_API_KEY` secret), plus hand-entered prices for funds with no free price feed (Fidelity, L&G, Invesco gold) and markets news. Quantities and values are deliberately not stored here, because the site is public.
 
 - `report_config.json`: what goes in each section (search terms, feeds, how many stories, how many days back).
 - `scripts/build_report.py`: builds `report.json`.

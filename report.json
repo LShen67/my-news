@@ -448,11 +448,41 @@
      "type": "etfs"
     },
     {
-     "name": "Fidelity FutureWise Target 2055 (Class 7)",
-     "type": "manual_price",
-     "price_p": 344.5,
+     "name": "Funds (prices entered by hand)",
+     "type": "manual_prices",
      "as_of": "2026-11-29",
-     "note": "Workplace pension fund, not listed on an exchange. Price entered by hand; ask to update it."
+     "funds": [
+      {
+       "name": "Fidelity FutureWise Target 2055 (Class 7)",
+       "price_p": 344.5
+      },
+      {
+       "name": "Fidelity Index Europe ex UK P Acc",
+       "sedol": "BHZK8B0",
+       "price_p": 288.15
+      },
+      {
+       "name": "Fidelity Index Emerging Markets P Acc",
+       "sedol": "BHZK8D2",
+       "price_p": 251.89
+      },
+      {
+       "name": "Fidelity Index US P Acc",
+       "sedol": "BJS8SH1",
+       "price_p": 602.78
+      },
+      {
+       "name": "Invesco Physical Gold (secured notes)",
+       "sedol": "B4PYKC6",
+       "price_p": 26605.0
+      },
+      {
+       "name": "L&G UK Index Trust I Acc",
+       "sedol": "B0CNGN1",
+       "price_p": 578.7
+      }
+     ],
+     "note": "Unit or bid prices typed in by hand; ask to update them."
     },
     {
      "items": [
