@@ -5,6 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Credit report">
+<meta name="theme-color" content="#1E5BC6">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
 <title>Credit Market Daily</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -23,6 +27,10 @@
   .item { display: block; padding: 6px 0; }
   .item-link { display: block; }
   .item + .item { border-top: 1px dotted #CCCCCC; }
+  .short, .sec-nav, .glance, .more-btn { display: none; }
+  .info { display: inline; }
+  .info summary { cursor: pointer; display: inline; list-style: none; }
+  .info summary::-webkit-details-marker { display: none; }
   .ask { font-size: 12px; color: #666666; text-decoration: none; white-space: nowrap; }
   .day-nav { font-size: 13px; margin: 4px 0 0; }
   .day-nav a { margin-right: 12px; }
@@ -98,18 +106,44 @@
     .ai { border-color: var(--accent); }
     .ai-note { color: var(--soft); }
     .item-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+    .info summary { color: var(--accent); }
+    /* Phone layout (e.g. Pixel 7): section buttons, at-a-glance strip, folded boxes, short labels */
+    @media (max-width: 700px) {
+      .wrap { padding-top: 12px; }
+      h1 { font-size: 28px; }
+      h1 .long, .etf .long { display: none; }
+      h1 .short, .etf .short { display: inline; }
+      .sec-nav { display: flex; gap: 6px; overflow-x: auto; position: sticky; top: 0; z-index: 5; background: var(--bg);
+                 margin: 0 -16px; padding: 8px 16px; scrollbar-width: none; }
+      .sec-nav::-webkit-scrollbar { display: none; }
+      .sec-nav a { flex: 0 0 auto; padding: 9px 14px; border-radius: 999px; background: var(--card); color: var(--accent); font-size: 14px; font-weight: 600; }
+      h2 { scroll-margin-top: 64px; }
+      .glance { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 10px 0 4px; }
+      .glance a { display: block; background: var(--card); border-radius: 12px; padding: 10px 12px; min-height: 48px; }
+      .glance b { display: block; font-size: 19px; font-weight: 600; }
+      .glance span { display: block; font-size: 12px; color: var(--soft); }
+      .block:not(.open) .extra { display: none; }
+      .more-btn { display: block; margin: 0 0 -4px auto; padding: 8px 2px; border: 0; background: none;
+                  color: var(--accent); font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; }
+      .block.open .more-btn { display: none; }
+      .ask { display: inline-block; padding: 12px 10px; margin: -12px -10px; }
+      .etf { font-size: 14px; }
+      .etf .num { padding-left: 6px; }
+    }
   }
 </style>
 </head>
 <body>
 <div class="wrap">
   <header>
-    <h1 id="title">Consumer credit market report</h1>
+    <h1 id="title"><span class="long">Consumer credit market report</span><span class="short">Credit report</span></h1>
     <p class="sub" id="updated">Loading…</p>
     <p class="day-nav" id="dayNav"></p>
   </header>
+  <nav class="sec-nav" id="secNav" aria-label="Sections"></nav>
+  <div class="glance" id="glance"></div>
   <main id="report"></main>
-  <footer>Sources: FCA, Bank of England, BBC, MoneySavingExpert, The Guardian, Sky Sports, Autosport, Motorsport.com, MyLondon, Evening Standard, Nottingham Post, Landlord Today and Property Industry Eye feeds, plus Google News search, Bank of England yield curves (OIS spot curve), HM Land Registry Price Paid Data (© Crown copyright, OGL v3.0) with EPC room counts. Headlines link to the original articles. AI summaries are written by Google Gemini, or by Claude when Gemini is unavailable. Story summaries are made when you ask (via GitHub). Updated every morning.</footer>
+  <footer>Sources: FCA, Bank of England, BBC, MoneySavingExpert, The Guardian, Sky Sports, Autosport, Motorsport.com, MyLondon, Evening Standard, Nottingham Post, Landlord Today and Property Industry Eye feeds, plus Google News search, Bank of England yield curves (OIS spot curve), HM Land Registry Price Paid Data (© Crown copyright, OGL v3.0) with EPC room counts. Headlines link to the original articles. AI summaries are written by Google Gemini, or by Claude when Gemini is unavailable. Tap ✦ Claude under a story for a 3-bullet summary in Claude. Updated every morning.</footer>
 </div>
 <script>
 (function () {
@@ -153,7 +187,7 @@
   }
 
   function items(list) {
-    var h = '';
+    var h = '', hidden = 0;
     for (var i = 0; i < list.length; i++) {
       var it = list[i], box = '', ctl;
       if (it.ai && it.ai.length) {
@@ -163,12 +197,15 @@
       } else {
         ctl = askAI(it);
       }
-      h += '<div class="item"><a class="item-link" href="' + esc(it.link) + '" target="_blank" rel="noopener">' +
+      var extra = i >= 2 && !it['new'];  // on phones only the top 2 (and any NEW) show until "+ more" is tapped
+      if (extra) { hidden++; }
+      h += '<div class="item' + (extra ? ' extra' : '') + '"><a class="item-link" href="' + esc(it.link) + '" target="_blank" rel="noopener">' +
         (it['new'] ? '<span class="new">NEW</span>' : '') +
         (it.tag ? '<span class="tag">' + esc(it.tag) + '</span>' : '') +
         '<span class="title">' + esc(it.title) + '</span></a>' +
         '<span class="meta">' + esc(it.source) + (it.time ? ' · ' + ago(it.time) : '') + (ctl ? ' · ' + ctl : '') + '</span>' + box + '</div>';
     }
+    if (hidden) { h += '<button class="more-btn" type="button" data-more="1">Show ' + hidden + ' more ▾</button>'; }
     return h;
   }
 
@@ -195,7 +232,7 @@
       }
       h += '</table><p class="note">As at ' + day(b.as_of) + '. ' + esc(b.note) + '</p>';
     } else if (b.type === 'prices') {
-      h = h.replace('<div class="block">', '<div class="block wide">');
+      h = '<div class="block wide">';  // its own sub-headings follow, so no box title
       h += '<div id="pricesBox"><p class="empty">Loading prices…</p></div>';
     } else if (b.type === 'etfs') {
       h += '<table class="etf"><tr><th>ETF</th><th class="num">£</th><th class="num">Day</th></tr>';
@@ -219,23 +256,23 @@
       var wi = b.items || [];
       for (var n = 0; n < wi.length; n++) {
         var x = wi[n], o = x.best, isHit = x.hits && x.hits.length;
-        var goal = x.rule === 'below' ? 'Target: under £' + String(x.target).replace(/\B(?=(\d{3})+(?!\d))/g, ',') : 'Target: on promotion (usually £' + x.regular + ')';
+        var goal = x.rule === 'below' ? 'Under £' + String(x.target).replace(/\B(?=(\d{3})+(?!\d))/g, ',') : 'On promotion (usually £' + x.regular + ')';
         h += '<div class="item"><span class="title">' + (isHit ? '<span class="new">TARGET HIT</span>' : '') + esc(x.name) + '</span><span class="meta">' + goal;
         if (isHit) { o = x.hits[0]; }
         if (o && o.price !== null && o.price !== undefined) {
-          h += ' · ' + (isHit ? 'now ' : 'best now ') + '<b>£' + o.price.toFixed(2) + '</b>' + (o.was ? ' (was £' + o.was.toFixed(2) + ')' : '') +
+          h += ' · ' + (isHit ? 'now ' : 'now ') + '<b>£' + o.price.toFixed(2) + '</b>' + (o.was ? ' (was £' + o.was.toFixed(2) + ')' : '') +
             ' at <a href="' + esc(o.link) + '" target="_blank" rel="noopener">' + esc(o.retailer) + '</a> · ' + esc(o.delivery);
         } else if (o && o.detail) {
           h += ' · ' + esc(o.retailer) + ': ' + esc(o.detail);
         }
         if (x.blocked && x.blocked.length) {
-          h += ' · ' + esc(x.blocked.join(', ')) + ' blocks automatic price checks, so this can\'t be watched for you · <a href="' + esc(x.link || '') + '" target="_blank" rel="noopener">Open the product page</a>';
+          h += ' · ' + esc(x.blocked.join(', ')) + ' blocks automatic checks · <a href="' + esc(x.link || '') + '" target="_blank" rel="noopener">Open product</a>';
         }
         if (x.errors && x.errors.length && !(o && o.price)) { h += ' · couldn\'t check today'; }
-        if (x.note) { h += '<br>' + esc(x.note); }
+        if (x.note) { h += ' <details class="info"><summary aria-label="More about this watch">ⓘ</summary>' + esc(x.note) + '</details>'; }
         h += '</span></div>';
       }
-      h += '<p class="note">Checked daily; when a target is hit you also get a GitHub notification ("Price alert" issue). Updated ' + ago(b.updated) + '.</p>';
+      h += '<p class="note">Checked daily · a hit also sends a GitHub alert · updated ' + ago(b.updated) + '</p>';
     } else {
       if (b.video) {
         h += '<a class="video" href="' + esc(b.video.link) + '" target="_blank" rel="noopener"><span class="video-play">▶</span>' +
@@ -248,16 +285,42 @@
   }
 
   var aiCount = 0;
+  function shortName(n) {
+    var t = n.replace(/^\d+\.\s*/, '');
+    if (/credit/i.test(t)) { return 'Credit'; } if (/local/i.test(t)) { return 'Local'; } if (/hobb/i.test(t)) { return 'Hobbies'; }
+    if (/short-term|interest/i.test(t)) { return 'Watch'; } if (/financ/i.test(t)) { return 'Money'; }
+    return t.split(' ')[0];
+  }
+  function glanceCard(id, href, big, label) {
+    return '<a href="' + href + '" id="' + id + '"><b>' + big + '</b><span>' + label + '</span></a>';
+  }
   function show(data) {
     aiCount = 0;
-    var h = '';
+    var h = '', nav = '', swap = null, newCount = 0, watch = null, watchSec = '', moneySec = '';
     for (var i = 0; i < data.sections.length; i++) {
       var s = data.sections[i];
-      h += '<h2>' + esc(s.name) + '</h2><div class="blocks">';
-      for (var j = 0; j < s.blocks.length; j++) { h += block(s.blocks[j]); }
+      h += '<h2 id="sec' + i + '">' + esc(s.name) + '</h2><div class="blocks">';
+      nav += '<a href="#sec' + i + '">' + esc(shortName(s.name)) + '</a>';
+      for (var j = 0; j < s.blocks.length; j++) {
+        var bl = s.blocks[j];
+        h += block(bl);
+        if (bl.type === 'swap' && !bl.error) { swap = bl; }
+        if (bl.type === 'watchlist' && !bl.error) { watch = bl; watchSec = '#sec' + i; }
+        if (bl.type === 'prices') { moneySec = '#sec' + i; }
+        for (var k = 0; bl.items && bl.items.length && k < bl.items.length; k++) { if (bl.items[k]['new']) { newCount++; } }
+      }
       h += '</div>';
     }
     $('report').innerHTML = h;
+    $('secNav').innerHTML = nav;
+    // At a glance (phones): key numbers without scrolling
+    var hits = 0;
+    if (watch) { for (var w = 0; w < (watch.items || []).length; w++) { if (watch.items[w].hits && watch.items[w].hits.length) { hits++; } } }
+    $('glance').innerHTML =
+      (swap ? glanceCard('glSwap', '#sec0', swap.rate.toFixed(2) + '%', '2-yr swap · ' + bp(swap.change_day_bp)) : '') +
+      glanceCard('glPf', moneySec || '#', '…', 'Portfolio today') +
+      glanceCard('glNew', '#sec0', String(newCount), newCount === 1 ? 'new story' : 'new stories') +
+      (watch ? glanceCard('glWatch', watchSec, hits ? hits + ' hit' : 'None', 'Price alerts') : '');
     if (VIEW_DATE) {
       $('updated').innerHTML = 'News from ' + day(VIEW_DATE) + ' · report built ' + ago(data.updated);
     } else {
@@ -277,7 +340,7 @@
   function heads(first, since, cols, hasW) {
     var t = '<tr><th>' + first + '</th>' + (hasW === false ? '' : '<th class="num">Weight</th>');
     if (cols !== 'weight') { t += '<th class="num">Day</th><th class="num">3M</th><th class="num">1Y</th>'; }
-    if (cols === 'full') { t += '<th class="num">Since ' + since + '</th>'; }
+    if (cols === 'full') { t += '<th class="num">Since<span class="long"> ' + since + '</span></th>'; }
     return t + '</tr>';
   }
   function cells(day, pf, since, cols) {
@@ -290,8 +353,21 @@
       (hasW ? '<td class="num">' + (r.weight === undefined ? '' : pct0(r.weight)) + '</td>' : '') +
       cells(r.change_pct, r.perf || {}, r.since, 'returns') + '</tr>';
   }
+  // Phone-only short labels for the money tables (the long label shows on wider screens)
+  var SHORT = { 'United States': 'US', 'United Kingdom': 'UK', 'Europe ex UK': 'Europe ex UK', 'Emerging markets': 'Emerging',
+    'Asia Pacific ex Japan': 'Asia Pac ex JP', 'Europe incl. UK (property)': 'Eur. property', 'Technology & communications': 'Tech & comms',
+    'Industrials & materials': 'Industrials', 'Other (gold, bonds, property, cash)': 'Other', 'Energy & utilities': 'Energy & utils',
+    'Investment ISA (liquid)': 'Investment ISA', 'Long-term (Pension + Junior ISA)': 'Long-term', 'Whole portfolio': 'Whole portfolio' };
+  function lbl(t) {
+    var sh = SHORT[t];
+    return sh && sh !== t ? '<span class="long">' + esc(t) + '</span><span class="short">' + esc(sh) + '</span>' : esc(t);
+  }
   function showPrices(data) {
     var box = $('pricesBox');
+    if (data.groups && data.groups.length && $('glPf')) {
+      var d0 = data.groups[0].day;
+      $('glPf').innerHTML = '<b class="' + (d0 > 0 ? 'down' : d0 < 0 ? 'up' : '') + '">' + (d0 > 0 ? '+' : '') + d0.toFixed(1) + '%</b><span>Portfolio today</span>';
+    }
     if (!box) { return; }
     var since = data.since_date ? day(data.since_date) : 'start';
     var hasW = !!(data.groups && data.groups.length);
@@ -323,7 +399,7 @@
         shown.push(x);
         var cls = g === 0 ? ' class="pf-row"' : (x.name === 'Liquid' || x.name === 'Long-term' ? ' class="grp"' : ' class="acct"');
         var label = x.name === 'Liquid' ? 'Investment ISA (liquid)' : x.name === 'Long-term' ? 'Long-term (Pension + Junior ISA)' : x.name;
-        h += '<tr' + cls + '><td>' + esc(label) + '</td><td class="num">' + pct0(x.weight) + '</td>' + cells(x.day, x, x.since, 'full') + '</tr>';
+        h += '<tr' + cls + '><td>' + lbl(label) + '</td><td class="num">' + pct0(x.weight) + '</td>' + cells(x.day, x, x.since, 'full') + '</tr>';
       }
       h += '</table></div>';
     }
@@ -333,7 +409,7 @@
       for (var a = 0; a < rowsIn.length; a++) {
         var q = rowsIn[a];
         if (q.weight < 0.05) { continue; }
-        t += '<tr><td>' + esc(q.name) + '</td><td class="num">' + pct0(q.weight) + '</td>' + cells(q.day, q, q.since, cols) + '</tr>';
+        t += '<tr><td>' + lbl(q.name) + '</td><td class="num">' + pct0(q.weight) + '</td>' + cells(q.day, q, q.since, cols) + '</tr>';
       }
       return t + '</table></div>';
     }
@@ -342,8 +418,11 @@
     var list = data.rows.slice(0);
     if (hasW) { list.sort(function (a, b) { return (b.weight || 0) - (a.weight || 0); }); }  // biggest holding first
     h += '<h4 class="acc-title">Holdings in detail</h4><div class="tbl-scroll"><table class="etf">' + heads('Holding', since, 'returns', hasW);
-    for (var i = 0; i < list.length; i++) { h += priceRow(list[i], hasW); }
-    h += '</table></div>';
+    for (var i = 0; i < list.length; i++) {
+      var row = priceRow(list[i], hasW);
+      h += i >= 6 ? row.replace('<tr>', '<tr class="extra">') : row;  // phones: top 6 holdings until "Show more"
+    }
+    h += '</table></div>' + (list.length > 6 ? '<button class="more-btn" type="button" data-more="1">Show ' + (list.length - 6) + ' more holdings ▾</button>' : '');
     box.innerHTML = h + '<p class="note">Weights are shares of the whole portfolio; no £ amounts are shown. 3M / 1Y are total returns (FT Markets). Shares: FT Markets, delayed. Exchange rates: European Central Bank reference rates (once a day). Updated ' + ago(data.updated) + '.</p>';
   }
   function loadPrices() {
@@ -387,6 +466,12 @@
   // Show or hide a box's AI summary
   $('report').onclick = function (e) {
     var el = (e || window.event).target || (e || window.event).srcElement;
+    if (el && el.getAttribute && el.getAttribute('data-more')) {  // unfold a box on phones
+      var bx = el.parentNode;
+      while (bx && !/\bblock\b/.test(bx.className)) { bx = bx.parentNode; }
+      if (bx) { bx.className += ' open'; }
+      return;
+    }
     if (!el || !el.getAttribute || !el.getAttribute('data-target')) { return; }
     var box = $(el.getAttribute('data-target'));
     var open = box.style.display === 'none';

@@ -24,7 +24,7 @@ def fetch(url, timeout=40):
 
 def delivery_text(amount):
     if amount is None:
-        return "delivery not stated - check at checkout"
+        return "delivery: see checkout"
     return "free delivery" if amount == 0 else "+£%.2f delivery" % amount
 
 
