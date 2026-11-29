@@ -118,7 +118,12 @@ def block_search(b):
 def block_companies(b):
     items = []
     for c in b["companies"]:
-        for i in recent(keep_relevant(google(c["q"], b["max_age_days"]), c.get("title_must"), c.get("exclude"), c.get("title_must_cs")), b["max_age_days"])[: b["per_company"]]:
+        found = keep_relevant(google(c["q"], b["max_age_days"]), c.get("title_must"),
+                              (c.get("exclude") or []) + b.get("exclude_all", []), c.get("title_must_cs"))
+        found = [i for i in found if not any(x in i["source"].lower() for x in b.get("exclude_sources", []))]
+        if c.get("title_any"):
+            found = [i for i in found if any(re.search(r"\b%s\b" % re.escape(k), i["title"].lower()) for k in c["title_any"])]
+        for i in recent(found, b["max_age_days"])[: b["per_company"]]:
             i["tag"] = c["name"]
             items.append(i)
     return {"items": items, "note": "No news in the last %d days for: %s" % (

@@ -109,6 +109,15 @@
                 "berkshire",
                 "stake",
                 "earnings"
+              ],
+              "title_any": [
+                "uk",
+                "britain",
+                "british",
+                "fca",
+                "ombudsman",
+                "london",
+                "nottingham"
               ]
             },
             {
@@ -117,7 +126,70 @@
               "title_must": [
                 "upcredit"
               ]
+            },
+            {
+              "name": "Revolut",
+              "q": "\"Revolut\" UK",
+              "title_must": [
+                "revolut"
+              ]
+            },
+            {
+              "name": "Carmoola",
+              "q": "\"Carmoola\"",
+              "title_must": [
+                "carmoola"
+              ]
+            },
+            {
+              "name": "Funding Circle",
+              "q": "\"Funding Circle\"",
+              "title_must": [
+                "funding circle"
+              ]
+            },
+            {
+              "name": "Vanquis",
+              "q": "\"Vanquis\"",
+              "title_must": [
+                "vanquis"
+              ]
+            },
+            {
+              "name": "NewDay",
+              "q": "\"NewDay\" cards OR lender OR credit",
+              "title_must_cs": [
+                "NewDay"
+              ]
             }
+          ],
+          "exclude_all": [
+            "routing number",
+            "seasonal returns",
+            "investors missed",
+            "stock forecast",
+            "price target",
+            "share price",
+            "chart",
+            "newday usa",
+            "funding rounds & list",
+            "swift codes",
+            "own shares",
+            "in wednesday",
+            "in monday",
+            "in tuesday",
+            "in thursday",
+            "in friday",
+            "'s session",
+            "shares rise",
+            "shares fall",
+            "holding(s) in company"
+          ],
+          "exclude_sources": [
+            "simply wall st",
+            "tracxn",
+            "marketbeat",
+            "kalkine"
           ]
         },
         {
