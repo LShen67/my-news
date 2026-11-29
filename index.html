@@ -249,10 +249,10 @@
       ' · ' + price + ' · ' + esc(r.code.replace(/^J-/, '')) + ' · ' + SRC[r.source] +
       (r.date ? ' · ' + day(r.date) : '') + (r.fresh ? '' : ' · not refreshed') + '</span></td>' +
       (hasW ? '<td class="num">' + (r.weight === undefined ? '' : r.weight.toFixed(1) + '%') + '</td>' : '') +
-      pctCell(r.change_pct) + pctCell(pf['1m']) + pctCell(pf['3m']) + pctCell(pf['1y']) + pctCell(r.since) + '</tr>';
+      pctCell(r.change_pct) + pctCell(pf['3m']) + pctCell(pf['1y']) + pctCell(r.since) + '</tr>';
   }
   function heads(first, since) {
-    return '<tr><th>' + first + '</th><th class="num">Weight</th><th class="num">Day</th><th class="num">1M</th><th class="num">3M</th><th class="num">1Y</th><th class="num">Since ' + since + '</th></tr>';
+    return '<tr><th>' + first + '</th><th class="num">Weight</th><th class="num">Day</th><th class="num">3M</th><th class="num">1Y</th><th class="num">Since ' + since + '</th></tr>';
   }
   function showPrices(data) {
     var box = $('pricesBox');
@@ -267,7 +267,7 @@
         var cls = g === 0 ? ' class="pf-row"' : (x.name === 'Liquid' || x.name === 'Long-term' ? ' class="grp"' : ' class="sub"');
         var label = x.name === 'Liquid' ? 'Liquid (Investment ISA)' : x.name === 'Long-term' ? 'Long-term (Pension + Junior ISA)' : x.name;
         h += '<tr' + cls + '><td>' + (g === 0 ? '<b>' + esc(label) + '</b>' : esc(label)) + '<span class="etf-name">' + x.holdings + ' holdings</span></td>' +
-          '<td class="num">' + x.weight.toFixed(1) + '%</td>' + pctCell(x.day) + pctCell(x['1m']) + pctCell(x['3m']) + pctCell(x['1y']) + pctCell(x.since) + '</tr>';
+          '<td class="num">' + x.weight.toFixed(1) + '%</td>' + pctCell(x.day) + pctCell(x['3m']) + pctCell(x['1y']) + pctCell(x.since) + '</tr>';
       }
       h += '</table></div>';
     }
@@ -278,7 +278,7 @@
         var q = rowsIn[a];
         if (q.weight < 0.05) { continue; }
         t += '<tr><td>' + esc(q.name) + '</td><td class="num">' + q.weight.toFixed(1) + '%</td>' +
-          pctCell(q.day) + pctCell(q['1m']) + pctCell(q['3m']) + pctCell(q['1y']) + pctCell(q.since) + '</tr>';
+          pctCell(q.day) + pctCell(q['3m']) + pctCell(q['1y']) + pctCell(q.since) + '</tr>';
       }
       return t + '</table></div>';
     }
@@ -290,7 +290,7 @@
       (hasW ? heads('Holding', since) : heads('Holding', since).replace('<th class="num">Weight</th>', ''));
     for (var i = 0; i < list.length; i++) { h += priceRow(list[i], hasW); }
     h += '</table></div>';
-    box.innerHTML = h + '<p class="note">Weights are shares of the whole portfolio (Investment ISA, Pension and Junior ISA together); no £ amounts are shown. Liquid = Investment ISA; Long-term = Pension and Junior ISA. Day = latest daily change. 1M / 3M / 1Y = total return (FT Markets; FutureWise from Class 9, IUSA from VUSA). Since = cumulative change from the prices when tracking began. Group figures assume today\'s holdings throughout. Regions follow each fund\'s investment area; FutureWise is split by its underlying funds (factsheet, 30 Sep 2026). Sectors are looked through to each fund\'s holdings (FT Markets); bonds, gold and property are their own lines. A region\'s or sector\'s change is the value-weighted change of the holdings (or parts of holdings) in it, so it shows how your money in that area moved, not an index return. Market = London-listed ETF/ETC price (Alpha Vantage or FT, delayed); Fund = daily fund price (FT Markets); Estimate = last real price moved by Class 9. Refreshed every 12 hours; updated ' + ago(data.updated) + '.</p>';
+    box.innerHTML = h + '<p class="note">Weights are shares of the whole portfolio (Investment ISA, Pension and Junior ISA together); no £ amounts are shown. Liquid = Investment ISA; Long-term = Pension and Junior ISA. Day = latest daily change. 3M / 1Y = total return (FT Markets; FutureWise from Class 9, IUSA from VUSA). Since = cumulative change from the prices when tracking began. Group figures assume today\'s holdings throughout. Regions follow each fund\'s investment area; FutureWise is split by its underlying funds (factsheet, 30 Sep 2026). Sectors are looked through to each fund\'s holdings (FT Markets); bonds, gold and property are their own lines. A region\'s or sector\'s change is the value-weighted change of the holdings (or parts of holdings) in it, so it shows how your money in that area moved, not an index return. Market = London-listed ETF/ETC price (Alpha Vantage or FT, delayed); Fund = daily fund price (FT Markets); Estimate = last real price moved by Class 9. Refreshed every 12 hours; updated ' + ago(data.updated) + '.</p>';
   }
   function loadPrices() {
     var xhr = new XMLHttpRequest();

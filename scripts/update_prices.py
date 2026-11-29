@@ -48,7 +48,7 @@ def ft_fund(symbol, kind="funds"):
 
 
 def ft_performance(path):
-    """Trailing total returns (1 month, 3 months, 1 year) from the holding's FT Markets performance page."""
+    """Trailing total returns (3 months, 1 year) from the holding's FT Markets performance page."""
     kind, symbol = path.split("/", 1)
     page = fetch("https://markets.ft.com/data/%s/tearsheet/performance?s=%s" % (kind, urllib.parse.quote(symbol, safe=":")))
     seg = page[page.find("Trailing total returns"):][:6000]
@@ -58,7 +58,7 @@ def ft_performance(path):
         raise RuntimeError("no performance table")
     head, vals = rows[0], rows[1]
     out = {}
-    for label, key in (("1 month", "1m"), ("3 months", "3m"), ("1 year", "1y")):
+    for label, key in (("3 months", "3m"), ("1 year", "1y")):
         if label in head:
             v = vals[head.index(label)].replace("%", "").replace("+", "")
             try:
@@ -199,7 +199,7 @@ def main():
 
             res = {"name": name, "holdings": len(group), "weight": round(v / total * 100, 2),
                    "day": change(lambda r: r.get("change_pct") or 0)}
-            for key in ("1m", "3m", "1y"):  # same units held throughout (ignores buys/sells)
+            for key in ("3m", "1y"):  # same units held throughout (ignores buys/sells)
                 res[key] = change(lambda r, k=key: (r.get("perf") or {}).get(k))
             if all(r["code"] in bases for r in group):
                 res["since"] = round((v / sum(units[r["code"]] * bases[r["code"]] / 100 for r in group) - 1) * 100, 2)
@@ -213,10 +213,9 @@ def main():
         out["groups"] = [g for g in groups if g]
         out["since_date"] = cfg["baseline"]["date"]
 
-        # Whole portfolio by region and by sector, with each slice's Day / 1M / 3M / 1Y / since change.
+        # Whole portfolio by region and by sector, with each slice's Day / 3M / 1Y / since change.
         # A slice's change is the value-weighted change of the holdings (or parts of holdings) in it.
         PERIODS = {"day": lambda r: r.get("change_pct") or 0,
-                   "1m": lambda r: (r.get("perf") or {}).get("1m"),
                    "3m": lambda r: (r.get("perf") or {}).get("3m"),
                    "1y": lambda r: (r.get("perf") or {}).get("1y"),
                    "since": lambda r: r.get("since")}
