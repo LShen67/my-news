@@ -227,6 +227,92 @@
           ]
         },
         {
+          "name": "Price comparison & credit marketplaces",
+          "type": "companies",
+          "max_age_days": 14,
+          "per_company": 1,
+          "exclude_all": [
+            "routing number",
+            "seasonal returns",
+            "investors missed",
+            "stock forecast",
+            "price target",
+            "share price",
+            "chart",
+            "newday usa",
+            "funding rounds & list",
+            "swift codes",
+            "own shares",
+            "in wednesday",
+            "in monday",
+            "in tuesday",
+            "in thursday",
+            "in friday",
+            "'s session",
+            "shares rise",
+            "shares fall",
+            "holding(s) in company"
+          ],
+          "exclude_sources": [
+            "simply wall st",
+            "tracxn",
+            "marketbeat",
+            "kalkine"
+          ],
+          "rank_keywords": [
+            "marketplace",
+            "comparison",
+            "credit score",
+            "loan",
+            "card",
+            "mortgage",
+            "insurance",
+            "customers",
+            "app",
+            "fca",
+            "launch",
+            "results",
+            "acquisition"
+          ],
+          "companies": [
+            {
+              "name": "ClearScore",
+              "q": "\"ClearScore\"",
+              "title_must": [
+                "clearscore"
+              ],
+              "max": 1
+            },
+            {
+              "name": "MONY Group",
+              "q": "\"MONY Group\" OR MoneySuperMarket",
+              "title_must": [
+                "mony group",
+                "moneysupermarket",
+                "money supermarket"
+              ],
+              "max": 1
+            },
+            {
+              "name": "Experian",
+              "q": "Experian marketplace OR \"Experian\" comparison OR \"Experian\" credit score app",
+              "title_must": [
+                "experian"
+              ],
+              "max": 1
+            },
+            {
+              "name": "Compare the Market",
+              "q": "\"Compare the Market\" OR comparethemarket",
+              "title_must": [
+                "compare the market",
+                "comparethemarket"
+              ],
+              "max": 1
+            }
+          ]
+        },
+        {
           "name": "Credit bureaus",
           "type": "feed",
           "max_age_days": 14,
