@@ -68,6 +68,25 @@ def ft_performance(path):
     return out
 
 
+def ft_sectors(path):
+    """Sector weightings (% of net assets) from the holding's FT Markets holdings page; {} if not published."""
+    kind, symbol = path.split("/", 1)
+    page = fetch("https://markets.ft.com/data/%s/tearsheet/holdings?s=%s" % (kind, urllib.parse.quote(symbol, safe=":")))
+    i = page.find('id="sectors-panel"')
+    tb = re.search(r"(?s)<tbody>(.*?)</tbody>", page[i:i + 20000]) if i >= 0 else None
+    if not tb:
+        return {}
+    out = {}
+    for r in re.findall(r"(?s)<tr[^>]*>(.*?)</tr>", tb.group(1)):
+        cells = [html.unescape(re.sub("<[^>]+>", "", c)).strip() for c in re.findall(r"(?s)<td[^>]*>(.*?)</td>", r)]
+        if len(cells) > 1:
+            try:
+                out[cells[0]] = float(cells[1].replace("%", "").replace(",", ""))
+            except ValueError:
+                pass
+    return out if sum(out.values()) > 50 else {}  # empty/placeholder tables mean "not published"
+
+
 def main():
     cfg = json.load(open("prices_config.json", encoding="utf-8"))
     old = {}
@@ -110,6 +129,19 @@ def main():
         base = (cfg.get("baseline") or {}).get("prices_p", {}).get(h["code"])
         if base and row.get("price_p"):
             row["since"] = round((row["price_p"] / base - 1) * 100, 2)  # cumulative change since tracking began
+        row["region"] = h.get("region")
+        prev_sec = old.get(h["code"], {}).get("sectors")
+        if h.get("ft") and not h.get("asset") and (datetime.now(timezone.utc).hour < 12 or not prev_sec or os.environ.get("FORCE_PERF")):
+            try:
+                row["sectors"] = ft_sectors(h["ft"]) or prev_sec
+                time.sleep(3)
+            except Exception as e:
+                print("Couldn't get sectors for", h["code"], "-", type(e).__name__)
+                row["sectors"] = prev_sec
+        else:
+            row["sectors"] = prev_sec
+        if h.get("asset"):
+            row["asset"] = h["asset"]
         prev_perf = old.get(h["code"], {}).get("perf")
         if h.get("ft") and (datetime.now(timezone.utc).hour < 12 or not prev_perf or os.environ.get("FORCE_PERF")):
             try:
@@ -142,6 +174,32 @@ def main():
                 if r["code"] in vals:
                     r["weight"] = round(vals[r["code"]] / total * 100, 2)
             out["portfolio_change_pct"] = round((total / before - 1) * 100, 2)
+            # Portfolio by region and by sector (weights only, no £)
+            reg, sec = {}, {}
+            for r in rows:
+                if r["code"] not in vals:
+                    continue
+                w = vals[r["code"]] / total * 100
+                g = reg.setdefault(r.get("region") or "Other", {"weight": 0.0, "v": 0.0, "before": 0.0, "before_1y": 0.0, "has_1y": True})
+                g["weight"] += w
+                g["v"] += vals[r["code"]]
+                g["before"] += vals[r["code"]] / (1 + (r.get("change_pct") or 0) / 100)
+                y = (r.get("perf") or {}).get("1y")
+                if y is None:
+                    g["has_1y"] = False
+                else:
+                    g["before_1y"] += vals[r["code"]] / (1 + y / 100)
+                if r.get("asset") or not r.get("sectors"):
+                    sec[r.get("asset") or "Not broken down"] = sec.get(r.get("asset") or "Not broken down", 0) + w
+                else:
+                    tot_s = sum(r["sectors"].values())
+                    for name, pct in r["sectors"].items():
+                        sec[name] = sec.get(name, 0) + w * pct / tot_s
+            out["regions"] = sorted([{"name": k, "weight": round(g["weight"], 2),
+                                      "day": round((g["v"] / g["before"] - 1) * 100, 2),
+                                      "1y": round((g["v"] / g["before_1y"] - 1) * 100, 2) if g["has_1y"] else None}
+                                     for k, g in reg.items()], key=lambda x: -x["weight"])
+            out["sectors"] = sorted([{"name": k, "weight": round(v, 2)} for k, v in sec.items()], key=lambda x: -x["weight"])
             bases = (cfg.get("baseline") or {}).get("prices_p", {})
             if all(c in bases for c in vals):
                 base_total = sum(units[c] * bases[c] / 100 for c in vals)

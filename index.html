@@ -41,6 +41,9 @@
   .etf td { padding: 5px 0; border-top: 1px dotted #CCCCCC; vertical-align: top; }
   .etf .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; padding-left: 10px; }
   .tbl-scroll { overflow-x: auto; }
+  .minis { margin-top: 14px; }
+  .mini { margin-top: 10px; }
+  .mini h4 { font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin: 0 0 4px; }
   .pf-row td { font-weight: 600; border-top: 2px solid #111111; border-bottom: 2px solid #111111; }
   .etf th.num { white-space: nowrap; }
   .etf-name { display: block; font-size: 12px; color: #666666; }
@@ -66,6 +69,8 @@
     .block { background: var(--card); border: 0; border-radius: 14px; padding: 14px 16px; }
     .item + .item, .etf td { border-color: var(--line); }
     .block.wide { grid-column: 1 / -1; }
+    .minis { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
+    .mini h4 { color: var(--soft); }
     .video { border-color: var(--line); }
     .video-play { color: #E0322B; }
     .video:hover .title { text-decoration: underline; }
@@ -254,7 +259,21 @@
         (hasW ? '<td class="num">' + (r.weight === undefined ? '' : r.weight.toFixed(1) + '%') + '</td>' : '') +
         pctCell(r.change_pct) + pctCell(pf['1m']) + pctCell(pf['3m']) + pctCell(pf['1y']) + pctCell(r.since) + '</tr>';
     }
-    box.innerHTML = h + '</table></div><p class="note">Day = latest daily change. 1M / 3M / 1Y = total return (FT Markets; for FutureWise, from Class 9). Since ' + since + ' = cumulative change from the prices when tracking began. Portfolio figures assume today\'s holdings throughout. Weight = share of my portfolio by value (no £ amounts shown). Market = London-listed ETF/ETC (Alpha Vantage, delayed); Fund = daily fund price (FT Markets); Estimate = last real price moved by Class 9. Refreshed every 12 hours; updated ' + ago(data.updated) + '.</p>';
+    h += '</table></div>';
+    if (data.regions && data.regions.length) {
+      var rg = '<div class="mini"><h4>By region</h4><table class="etf"><tr><th>Region</th><th class="num">Weight</th><th class="num">Day</th><th class="num">1Y</th></tr>';
+      for (var a = 0; a < data.regions.length; a++) {
+        var g = data.regions[a];
+        rg += '<tr><td>' + esc(g.name) + '</td><td class="num">' + g.weight.toFixed(1) + '%</td>' + pctCell(g.day) + pctCell(g['1y']) + '</tr>';
+      }
+      var sc = '<div class="mini"><h4>By sector</h4><table class="etf"><tr><th>Sector</th><th class="num">Weight</th></tr>';
+      for (var c2 = 0; c2 < data.sectors.length; c2++) {
+        var x = data.sectors[c2];
+        sc += '<tr><td>' + esc(x.name) + '</td><td class="num">' + x.weight.toFixed(1) + '%</td></tr>';
+      }
+      h += '<div class="minis">' + rg + '</table></div>' + sc + '</table></div></div>';
+    }
+    box.innerHTML = h + '<p class="note">Regions follow each fund\'s investment area; sectors are looked through to each fund\'s holdings (FT Markets), with bonds, gold and the FutureWise multi-asset fund shown as their own lines. Day = latest daily change. 1M / 3M / 1Y = total return (FT Markets; for FutureWise, from Class 9). Since ' + since + ' = cumulative change from the prices when tracking began. Portfolio figures assume today\'s holdings throughout. Weight = share of my portfolio by value (no £ amounts shown). Market = London-listed ETF/ETC (Alpha Vantage, delayed); Fund = daily fund price (FT Markets); Estimate = last real price moved by Class 9. Refreshed every 12 hours; updated ' + ago(data.updated) + '.</p>';
   }
   function loadPrices() {
     var xhr = new XMLHttpRequest();
