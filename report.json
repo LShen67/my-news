@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-11-29T16:41+00:00",
+ "updated": "2026-11-29T16:42+00:00",
  "sections": [
   {
    "name": "1. Credit market update",
@@ -29,13 +29,6 @@
        "time": "2026-11-27T09:58:05+00:00"
       },
       {
-       "title": "FCA PS26/24: Financial promotions rules for consumer credit: feedback to CP26/15 and final rules",
-       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTGF1aVpJM2tNSFo2eU1iY3JXZXR1UEtZal9FZTllZHZpU08tdzdVNDl5Sl9YQW1qU3o5X3ZVNFIzUnczclh2U3NCMjJGWVFVclBjWUtiME0zNHFzRU1iSXJEZWdOQWN3WEpsQkJYWmtueWQ5T24zY2hFTzBmWlBCR1VsakhiV0NWVFphX19GdEdkaEtsc1VDTjNDbzIwZ2NfZHNVX1UzbV9aaDFURTIzODdlR2NmOEV5QTJaZnFCOGNPTjhGUVVDNWRLUGp2UzFuXzVOaA?oc=5",
-       "source": "Global Regulation Tomorrow",
-       "summary": "",
-       "time": "2026-11-23T19:52:07+00:00"
-      },
-      {
        "title": "Reg Wrap: State Street on BaFin’s radar",
        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9rVnZXbm1NVXBMdV82cHZ6Z2NxQS1nTWJYbmVtYUZ0eFBfOGF1YkZkdEl0WkREUkJBNFVNYmdSRC1jMjVWRUVpcUFkUlQwQnhVZjJjak41bEtRdDkzZVBqUjZjcFg1a0l2RFBzRFNZOFMwdmxSbWQ4SDVR?oc=5",
        "source": "TheBanker.com",
@@ -48,6 +41,13 @@
        "source": "Credit Connect",
        "summary": "",
        "time": "2026-11-19T09:06:46+00:00"
+      },
+      {
+       "title": "FCA Evaluation Paper 26/1: An evaluation of credit card persistent debt remedies introduced in 2018",
+       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPLU9tZjVFZVZHT2VReGV0RnlaNHktdmZmREIxSGYxQW16WFJPbVJSMEEwUlVtNVBfNXUwVWRNbEVKY2N5OHFzMHVidkZsMTVwZS10dnA5cTVRSmpqX3p3SWM1SDljTUZwLVRmeGNacWlJNUd3ek1qN2dNUkxSV1NwN2NJbGJrSHVCdnF1R0czdmpkZ0x4NFVkZzVmV3l5SFNpR1p3N051S2U3NXRpYV9ETy1lcE4yUGpOWHh4U19HeDhPb1hTcWVudEV2MW9ndjNLQmdvU08zZnFpdw?oc=5",
+       "source": "Global Regulation Tomorrow",
+       "summary": "",
+       "time": "2026-11-18T14:58:37+00:00"
       }
      ],
      "name": "FCA: consumer credit",
@@ -64,11 +64,11 @@
        "tag": "Zopa"
       },
       {
-       "title": "Zopa - 2026 Funding Rounds & List of Investors",
-       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeG9lQng0OWx2ODFtX25LRDF2MEVwSFBaekM3M1ZqbnBMM0ExcFo4Y0wtemx1TFBhTTA1U1RrVzJSU1ZVMzIyWXcwLWJ2QzFCWkpWQ2E0SVBZLTYzQ25TMGU4VnQwcWRDYV9jbG8tcENqNGRRaXIxdkVpdVk0QVQ0U240WlBWZXo0ZnFPWFdwSi1MQmlqekhPbnZieTRjNl9NRHZkeW93?oc=5",
-       "source": "Tracxn",
+       "title": "Receive up to £10,000 this Christmas with Zopa",
+       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9GeVhuOGxvZ2RVT3RQY0xFbGRXZWxlWDVfLWNfZnhVcXBFQTRUMHNsVWFNYmRxRi1RNlNyYUMwX0poY2FwdWdWYWN1ajRiaWlOQnRQT09odmExX1NyTlFBYmV5b1VReGpiRGZ3RWtVbnFxXzNSd1A0ZnV5ZjIxdw?oc=5",
+       "source": "Moneyfacts",
        "summary": "",
-       "time": "2026-11-22T04:18:39+00:00",
+       "time": "2026-11-19T08:00:00+00:00",
        "tag": "Zopa"
       },
       {
@@ -104,19 +104,19 @@
        "tag": "Monzo"
       },
       {
-       "title": "Banks becoming ‘default shock absorber’ for online fraud, warns Capital One",
-       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSVVGLUlxTnl6b2o4Q1M3LTNSY3VIM1lkdmJfMFhTVWRkSTVOMHo3M0R0RHBwTVEzSUhOc1hxVmxWYmVkRzhsSmNfdGVrQlp1Y0praXhZTEpQYlhNdFNGbk9ZQWNJLVJ1dnVKZGkyYzVuemJFTmVfZnBXZWlmTVJsS1hLNWIya2phY29lNVJ0NkEtY2JnMkdnYW5waVhYT2NFOGx3RTB4SnNubzR1eXo4?oc=5",
-       "source": "Open Banking Expo",
+       "title": "Capital One Routing Number: ACH, Wire and SWIFT Codes",
+       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9PbURxa2hmVmU1Wng5TTRSS0dObDRIa3J5ZG5JSjFWZTNiRGRydkN4WUFDckxzb3lTOXotMVZJcC1va3hxNVlrMzEtdTc2SnpXVEI5VDIyZzhtcmpyQjNuZV9mMm0?oc=5",
+       "source": "OneSafe",
        "summary": "",
-       "time": "2026-11-16T08:00:00+00:00",
+       "time": "2026-11-29T14:01:10+00:00",
        "tag": "Capital One UK"
       },
       {
-       "title": "Berkshire trims Bank of America, Capital One stakes, adds to Delta investment",
-       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbWt3YmVhdEtvNXZ6dl9LMFdtTWpkYVRHdVBaUDkwc1RMdmJFVERjcV85S0hKMURIdExwRDlrbUV6MlU2VDhNWGJwcnpOc0JzTnZHOTVKcW9ELWM2elE0TWc0NXdlSVQ2a2tTNkN6SXoyQjBJQW5sWGVhQnMtc2l1UDJxZTRJVVZKS3hsV2N3?oc=5",
-       "source": "Yahoo Finance UK",
+       "title": "What Capital One Financial Investors Missed Before The Fall",
+       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQamtlMkp2WS1Gczl0cUZJLW1Ba3hHZHgzeGNfOE5SOXRVcE5NMUxOVXpwV3NNTC1YVzNmZTFySzZwZ2VYaHdCS1BRQWtKSkE3QWRFM2NJbWVBdXFiNGMwZmNIQTRGelJmNjVNTG0xa29WR3NiZktIT2VhWlNjS3RrV0VwRkc0a3E3aDhPQlFXbUNLV0FwaGtCQkotamQ0NjFjV01tU2haNVgtQ0ZoRy1xSlozS2ZnbmdfTXEwS2ZpS1B0eVJFTEFvZVJUMWVlRnJTc1VIemZuR0hrZVViWnI0a0YxQUbSAeoBQVVfeXFMTXNvMGhPb295Y2dCaXV4T2lBVTE0TWcwcmhHUDFDbEtRV3NocGhSUFpiOGtoazZMWXB4SF9USzNtUVNSeEk1MjNwWGZrUDA4aDhaTDFpSUVsQnhUUFBNLUY5YWpvb3ZFbWFPR1A3X0ROYkY4NUJVOGk1ZHdnc2ZyVlRDNWY3dkFPbnp6Umhid3BkYjQwQ3M4Nmgxa3F2QkI3UnM1d0w4U1NIV3BnN3QyMGtVVVpLdWc0bGgxSDNndFhjYWNQVlNWY3dMVE83ZmViWFpyX0kzNFh2bHhxS1BWR1pvZDdpZ3J3NG9B?oc=5",
+       "source": "Simply Wall St",
        "summary": "",
-       "time": "2026-11-16T08:00:00+00:00",
+       "time": "2026-11-23T04:24:56+00:00",
        "tag": "Capital One UK"
       }
      ],
@@ -126,13 +126,6 @@
     },
     {
      "items": [
-      {
-       "title": "TransUnion (TRU) Up 6% Since Last Earnings Report: Can It Continue?",
-       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVk91amJ4WndFeHVKcWFiYkFzNWdLVndHVEdRU1VGOUxLUUJSMnFkdTZFNmh4alpjUUswZUpTUTFCNko0d0dfekpVWWpDOF92UlROb0VlanNxOURucmhmNmtiNldvYjA0NmZscWUzdlZSWWFWbzNERE45bFQ0bW9ZQ1BQMXJFRmRuRmNleUJ6S1dZOTU2Z2dZ?oc=5",
-       "source": "Yahoo Finance",
-       "summary": "",
-       "time": "2026-11-26T15:30:18+00:00"
-      },
       {
        "title": "Experian launches Cashflow Data Bureau to support UK lending decisions",
        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTHFPYWg1Tjl1bGkxY1NINzRjM1dXQ19QZVRaSU5OdW9LRmItY05WY2Z6WlRSdVVpVUw0ODIycDdwaTdFc0Z5Ukw2RkZWc3VGMzAtUlRIejdPZS1pTW95ZUczTXRFUGtTQTZTOVJHNDVDUklwQWt1NUhhOXhYcElMNGxCblFoWTZNNEZDTy1ldGlXSHBXLW9BYzVjdHI1Y19vS3dzUkJpYnpOMlRa?oc=5",
@@ -160,6 +153,13 @@
        "source": "Scottish Financial News",
        "summary": "",
        "time": "2026-11-18T10:17:26+00:00"
+      },
+      {
+       "title": "FTT Fintech Festival 2026: Equifax UK's Stephen Adams on Fraud Prevention",
+       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZWlTRWZ3cURCTTFyd1NuVkNKY1Y1MHBzdUdfSjI1emM5SXhEQTFvVmlSZjBDZ3pILXhsMGlGNk1md2NoMktxcElqTXVWdHJTSmdRQzhNMDZyeVVSLUtsSFg3QUZvSG9PcEpMVjJzU3cwU1Y3QVR1Y0dOcFF1aGZhWG1VOTJWZWo5QmctMUdzZ0ZsVmpRRHdidVkxM3pTUQ?oc=5",
+       "source": "FF News",
+       "summary": "",
+       "time": "2026-11-17T14:48:10+00:00"
       }
      ],
      "name": "Credit bureaus",
@@ -276,6 +276,13 @@
     },
     {
      "items": [
+      {
+       "title": "Fulham performance 'not our best' - Arbeloa",
+       "link": "https://www.bbc.co.uk/sport/football/videos/cmwy5p9r2k9yo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Sport",
+       "summary": "Fulham head coach Alvaro Arbeloa admits his side \"made mistakes\" in their narrow defeat against in-form Bournemouth, crediting the opposition for making the game difficult.",
+       "time": "2026-11-29T16:41:41+00:00"
+      },
       {
        "title": "Have Fulham signed one of the bargains of the season?",
        "link": "https://www.bbc.co.uk/sport/football/videos/cxr5g8gqp0vpo?at_medium=RSS&at_campaign=rss",
