@@ -8,7 +8,7 @@
           "name": "Regulation & consumer credit",
           "type": "feed",
           "max_age_days": 14,
-          "limit": 5,
+          "limit": 3,
           "feeds": [
             "https://www.fca.org.uk/news/rss.xml",
             "https://www.bankofengland.co.uk/rss/news",
@@ -43,14 +43,15 @@
           "name": "Lenders",
           "type": "companies",
           "max_age_days": 14,
-          "per_company": 2,
+          "per_company": 1,
           "companies": [
             {
               "name": "Zopa",
               "q": "\"Zopa\" bank OR loans",
               "title_must": [
                 "zopa"
-              ]
+              ],
+              "max": 1
             },
             {
               "name": "Lendable",
@@ -58,7 +59,8 @@
               "title_must": [
                 "lendable",
                 "zable"
-              ]
+              ],
+              "max": 2
             },
             {
               "name": "Abound",
@@ -73,28 +75,32 @@
                 "questions abound",
                 "abound in",
                 "summit"
-              ]
+              ],
+              "max": 1
             },
             {
               "name": "Fluro",
               "q": "\"Fluro\" loans OR lender",
               "title_must": [
                 "fluro"
-              ]
+              ],
+              "max": 2
             },
             {
               "name": "Monzo",
               "q": "\"Monzo\"",
               "title_must": [
                 "monzo"
-              ]
+              ],
+              "max": 1
             },
             {
               "name": "118 118 Money",
               "q": "\"118 118 Money\" OR \"118 Money\"",
               "title_must": [
                 "118"
-              ]
+              ],
+              "max": 1
             },
             {
               "name": "Capital One UK",
@@ -127,49 +133,56 @@
                 "ombudsman",
                 "london",
                 "nottingham"
-              ]
+              ],
+              "max": 2
             },
             {
               "name": "Upcredit",
               "q": "\"Upcredit\"",
               "title_must": [
                 "upcredit"
-              ]
+              ],
+              "max": 1
             },
             {
               "name": "Revolut",
               "q": "\"Revolut\" UK",
               "title_must": [
                 "revolut"
-              ]
+              ],
+              "max": 1
             },
             {
               "name": "Carmoola",
               "q": "\"Carmoola\"",
               "title_must": [
                 "carmoola"
-              ]
+              ],
+              "max": 1
             },
             {
               "name": "Funding Circle",
               "q": "\"Funding Circle\"",
               "title_must": [
                 "funding circle"
-              ]
+              ],
+              "max": 1
             },
             {
               "name": "Vanquis",
               "q": "\"Vanquis\"",
               "title_must": [
                 "vanquis"
-              ]
+              ],
+              "max": 1
             },
             {
               "name": "NewDay",
               "q": "\"NewDay\" cards OR lender OR credit",
               "title_must_cs": [
                 "NewDay"
-              ]
+              ],
+              "max": 1
             }
           ],
           "exclude_all": [
