@@ -40,6 +40,8 @@
   .etf th { font-size: 12px; text-transform: uppercase; letter-spacing: 1px; color: #666666; text-align: left; font-weight: 600; padding: 2px 0; }
   .etf td { padding: 5px 0; border-top: 1px dotted #CCCCCC; vertical-align: top; }
   .etf .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; padding-left: 10px; }
+  .pf { font-size: 15px; font-weight: 600; margin: 0 0 8px; }
+  .pf-num { font-family: "Fredoka", "Avenir Next", sans-serif; font-size: 30px; margin-left: 8px; }
   .etf-name { display: block; font-size: 12px; color: #666666; }
   footer { font-size: 13px; color: #666666; padding: 18px 0 28px; }
   footer a, .note a { text-decoration: underline; }
@@ -212,17 +214,25 @@
   function showPrices(data) {
     var box = $('pricesBox');
     if (!box) { return; }
-    var h = '<table class="etf"><tr><th>Holding</th><th class="num">Price</th><th class="num">Day</th></tr>';
+    var hasW = false;
+    for (var w = 0; w < data.rows.length; w++) { if (data.rows[w].weight !== undefined) { hasW = true; } }
+    var h = '';
+    if (data.portfolio_change_pct !== undefined) {
+      var pc = data.portfolio_change_pct;
+      h += '<p class="pf">My portfolio today <span class="pf-num ' + (pc > 0 ? 'down' : pc < 0 ? 'up' : '') + '">' + (pc > 0 ? '+' : '') + pc.toFixed(2) + '%</span></p>';
+    }
+    h += '<table class="etf"><tr><th>Holding</th>' + (hasW ? '<th class="num">Weight</th>' : '') + '<th class="num">Price</th><th class="num">Day</th></tr>';
     for (var i = 0; i < data.rows.length; i++) {
       var r = data.rows[i], pct = r.change_pct;
       var price = r.price_p === null || r.price_p === undefined ? '–' :
         '£' + commas((r.price_p / 100).toFixed(r.price_p < 1000 ? 4 : 2));
       h += '<tr><td>' + esc(r.name) + '<span class="etf-name">' + esc(r.code) + ' · ' + SRC[r.source] +
         (r.date ? ' · ' + day(r.date) : '') + (r.fresh ? '' : ' · not refreshed') + '</span></td>' +
+        (hasW ? '<td class="num">' + (r.weight === undefined ? '' : r.weight.toFixed(1) + '%') + '</td>' : '') +
         '<td class="num">' + price + '</td>' +
         '<td class="num ' + (pct > 0 ? 'down' : pct < 0 ? 'up' : '') + '">' + (pct === null || pct === undefined ? '' : (pct > 0 ? '+' : '') + pct.toFixed(2) + '%') + '</td></tr>';
     }
-    box.innerHTML = h + '</table><p class="note">Market = London-listed ETF/ETC price (Alpha Vantage, delayed). Fund = latest daily fund price (FT Markets). Estimate = your last real price moved by another share class's daily % change. Manual = price entered by hand. Refreshed every 12 hours; updated ' + ago(data.updated) + '.</p>';
+    box.innerHTML = h + '</table><p class="note">Market = London-listed ETF/ETC price (Alpha Vantage, delayed). Fund = latest daily fund price (FT Markets). Estimate = your last real price moved by the daily % change of another share class of the same fund. Manual = price entered by hand. Weight = share of my portfolio by value (no £ amounts shown). Refreshed every 12 hours; updated ' + ago(data.updated) + '.</p>';
   }
   function loadPrices() {
     var xhr = new XMLHttpRequest();

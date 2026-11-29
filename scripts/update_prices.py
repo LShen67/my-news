@@ -88,8 +88,30 @@ def main():
             row.update(price_p=prev.get("price_p"), change_pct=prev.get("change_pct"), date=prev.get("date"), fresh=False)
         rows.append(row)
         print(row)
+    out = {"updated": datetime.now(timezone.utc).isoformat(timespec="minutes"), "rows": rows}
+
+    # Portfolio weights and day change. Unit counts come from the PORTFOLIO_UNITS secret and are
+    # never written to the repository; only % weights and the overall % change are published.
+    try:
+        units = json.loads(os.environ.get("PORTFOLIO_UNITS") or "{}")
+    except ValueError:
+        units = {}
+        print("PORTFOLIO_UNITS is not valid JSON")
+    if units:
+        vals = {r["code"]: units[r["code"]] * r["price_p"] / 100
+                for r in rows if r["code"] in units and r.get("price_p")}
+        total = sum(vals.values())
+        if total:
+            before = sum(v / (1 + (next(r for r in rows if r["code"] == c).get("change_pct") or 0) / 100)
+                         for c, v in vals.items())
+            for r in rows:
+                if r["code"] in vals:
+                    r["weight"] = round(vals[r["code"]] / total * 100, 2)
+            out["portfolio_change_pct"] = round((total / before - 1) * 100, 2)
+            out["portfolio_holdings"] = len(vals)
+            print("Portfolio day change %.2f%% across %d holdings" % (out["portfolio_change_pct"], len(vals)))
     with open("prices.json", "w", encoding="utf-8") as f:
-        json.dump({"updated": datetime.now(timezone.utc).isoformat(timespec="minutes"), "rows": rows}, f, indent=1)
+        json.dump(out, f, indent=1)
 
 
 if __name__ == "__main__":
