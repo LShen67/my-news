@@ -2,7 +2,7 @@
 
 A personal daily report: <https://lshen67.github.io/my-news/>
 
-1. **Credit market update**: FCA consumer credit news; Zopa, Lendable, Abound, Fluro, Monzo, 118 118 Money, Capital One UK, Upcredit, Revolut, Carmoola, Funding Circle, Vanquis, NewDay; price comparison and credit marketplaces (ClearScore, MONY Group, Experian, Compare the Market); credit bureaus; 2-year SONIA rate (Bank of England OIS spot curve).
+1. **Credit market update**: FCA consumer credit news; Zopa, Lendable, Abound, Fluro, Monzo, 118 118 Money, Capital One UK, Upcredit, Revolut, Carmoola, Funding Circle, Vanquis, NewDay; price comparison and credit marketplaces (ClearScore, MONY Group, Experian, Compare the Market); credit bureaus; open banking (open finance, pay by bank, VRPs); 2-year SONIA rate (Bank of England OIS spot curve).
 2. **Local news and house market**: Westminster news; Nottingham landlord news (licensing, HMOs, private renting); new sales at Maunsel Street and Nottingham One (from the Family board's Land Registry check).
 3. **Always-on hobbies**: Formula 1, Fulham (men).
 4. **Short-term interests**: Reiss price watch (Reiss blocks automated checks, so this only links to the product).

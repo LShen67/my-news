@@ -367,6 +367,75 @@
           ]
         },
         {
+          "name": "Open banking",
+          "type": "feed",
+          "max_age_days": 14,
+          "limit": 3,
+          "feeds": [
+            "https://www.fca.org.uk/news/rss.xml",
+            "https://www.moneysavingexpert.com/news/feeds/news.rss",
+            "https://feeds.bbci.co.uk/news/business/rss.xml"
+          ],
+          "keywords": [
+            "open banking",
+            "open finance",
+            "pay by bank",
+            "pay-by-bank",
+            "variable recurring",
+            "vrp",
+            "smart data",
+            "open banking limited",
+            "openbanking"
+          ],
+          "title_must": [
+            "open banking",
+            "open finance",
+            "pay by bank",
+            "pay-by-bank",
+            "variable recurring",
+            "vrp",
+            "smart data",
+            "open banking limited",
+            "openbanking"
+          ],
+          "also_search": [
+            "\"open banking\" UK",
+            "\"open finance\" OR \"pay by bank\" OR \"variable recurring payments\" UK"
+          ],
+          "exclude": [
+            "stock",
+            "share price",
+            "forecast",
+            "india",
+            "australia",
+            "nigeria",
+            "brazil",
+            "canada",
+            "market size",
+            "cagr"
+          ],
+          "max_per_source": 2,
+          "rank_keywords": [
+            "open banking",
+            "open finance",
+            "pay by bank",
+            "pay-by-bank",
+            "variable recurring",
+            "vrp",
+            "smart data",
+            "open banking limited",
+            "openbanking",
+            "fca",
+            "consumer credit",
+            "lending",
+            "affordability",
+            "credit",
+            "jroc",
+            "ofs",
+            "data (use and access)"
+          ]
+        },
+        {
           "name": "2-year swap rate",
           "type": "swap"
         }
