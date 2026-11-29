@@ -190,7 +190,7 @@ def main():
                         cache[key] = {"result": result, "date": report["updated"][:10]}
                         used.add(model)
                         new += 1
-                    time.sleep(4)  # stay well inside free-tier rate limits
+                    time.sleep(7)  # stay well inside free-tier per-minute limits
                 res = cache.get(key, {}).get("result")
                 if res:
                     item["ai"] = res["bullets"]
