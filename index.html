@@ -133,7 +133,7 @@
     return '<button class="ai-link" type="button" data-target="' + id + '" data-label="Summary" aria-expanded="false">' + (MODERN ? '✨ ' : '') + 'Summary</button>';
   }
 
-  // "Ask AI": open the story in Perplexity or ChatGPT with a ready-made prompt for a 3-bullet summary.
+  // "Ask AI": open the story in Claude or ChatGPT with a ready-made prompt for a 3-bullet summary.
   // Runs on your own free account in that app; no API key or quota from this site is used.
   function askAI(it) {
     if (!MODERN) { return ''; }  // the old Kindle browser can't hand off to these apps
@@ -142,7 +142,7 @@
       'Give the source link after each bullet. ' + (direct ? 'If the link does not open, search' : 'Search') + ' the web for the headline from this outlet.\n' +
       'Headline: ' + it.title + '\nOutlet: ' + it.source + (it.time ? ', ' + day(it.time.slice(0, 10)) : '') + (direct ? '\nLink: ' + it.link : '');
     var e = encodeURIComponent(q);
-    return 'Ask AI: <a class="ai-link" target="_blank" rel="noopener" href="https://www.perplexity.ai/search?q=' + e + '">Perplexity</a> · ' +
+    return 'Ask AI: <a class="ai-link" target="_blank" rel="noopener" href="https://claude.ai/new?q=' + e + '">Claude</a> · ' +
       '<a class="ai-link" target="_blank" rel="noopener" href="https://chatgpt.com/?hints=search&amp;q=' + e + '">ChatGPT</a>';
   }
 
