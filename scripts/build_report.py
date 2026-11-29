@@ -372,13 +372,18 @@ def block_manual_prices(b):
     return {"funds": b["funds"], "as_of": b["as_of"], "note": b.get("note", "")}
 
 
+def block_watchlist(b):
+    """Today's results from scripts/price_watch.py (run just before this script)."""
+    return json.load(open("price_watch.json", encoding="utf-8"))
+
+
 def block_prices(b):
     """Filled in on the page from prices.json (updated every 12 hours by prices.yml)."""
     return {}
 
 
 HANDLERS = {"feed": block_feed, "search": block_search, "companies": block_companies,
-            "swap": block_swap, "prices": block_prices, "etfs": block_etfs, "manual_prices": block_manual_prices, "sales": block_sales, "price": block_price}
+            "swap": block_swap, "prices": block_prices, "etfs": block_etfs, "manual_prices": block_manual_prices, "sales": block_sales, "price": block_price, "watchlist": block_watchlist}
 
 
 HISTORY_FILE = "seen_history.json"  # headlines shown on each UK day, to flag stories that are new today

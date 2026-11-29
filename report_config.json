@@ -673,9 +673,8 @@
       "name": "4. Short-term interests",
       "blocks": [
         {
-          "name": "Reiss: price watch",
-          "type": "price",
-          "url": "https://www.reiss.com/style/sv089064/y60981"
+          "name": "Price watch",
+          "type": "watchlist"
         }
       ]
     },

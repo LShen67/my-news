@@ -1,0 +1,45 @@
+{
+  "items": [
+    {
+      "id": "smeg-klf03",
+      "name": "Smeg KLF03 1.7L kettle (new, any colour)",
+      "rule": "below",
+      "target": 105,
+      "sources": [
+        {"type": "pricespy", "url": "https://pricespy.co.uk/product.php?p=4566568", "condition": "New",
+         "exclude": ["descal", "filter", "spare", "replacement", "base only", "lid only", "toaster"]}
+      ]
+    },
+    {
+      "id": "brompton-p-line",
+      "name": "Brompton P Line folding bike (non-electric, via Cyclescheme)",
+      "rule": "below",
+      "target": 2000,
+      "note": "Cyclescheme certificate ready by 20 Feb 2027 - deals before then are the priority. Only Cyclescheme retailers are checked (Brompton direct, Condor Cycles); used bikes can't be watched automatically.",
+      "sources": [
+        {"type": "shopify_collection", "retailer": "Condor Cycles", "url": "https://www.condorcycles.com/collections/brompton-p-line-bikes",
+         "must": ["p-line", "p line"], "exclude": ["electric"]},
+        {"type": "page_price", "retailer": "Brompton", "url": "https://www.brompton.com/p/1845/p-line-4-speed-v2-uk"},
+        {"type": "page_price", "retailer": "Brompton", "url": "https://www.brompton.com/p/1848/p-line-12-speed-v2-uk"}
+      ]
+    },
+    {
+      "id": "reiss-dayton",
+      "name": "Reiss Dayton tailored cotton V-neck, small (navy 3-pack was £78)",
+      "rule": "promotion",
+      "regular": 78,
+      "sources": [
+        {"type": "page_price", "retailer": "Reiss", "url": "https://www.reiss.com/style/sv089064/y60981"}
+      ]
+    },
+    {
+      "id": "paul-james-high-v",
+      "name": "Paul James ultra-fine cotton high V-neck, small",
+      "rule": "promotion",
+      "regular": 60,
+      "sources": [
+        {"type": "shopify_product", "retailer": "Paul James Knitwear", "url": "https://pauljamesknitwear.com/products/mens-cotton-high-v-neck-knitted-t-shirt", "size": "S"}
+      ]
+    }
+  ]
+}

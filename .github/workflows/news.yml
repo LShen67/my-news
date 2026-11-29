@@ -6,6 +6,7 @@ on:
 concurrency: report-json
 permissions:
   contents: write
+  issues: write
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -13,6 +14,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: pip install openpyxl anthropic
+      - name: Price watch (opens a 'Price alert' issue when a target is hit)
+        run: python scripts/price_watch.py || true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - run: python scripts/build_report.py
       - name: AI summaries
         run: python scripts/summarise.py
@@ -24,7 +29,7 @@ jobs:
         run: |
           git config user.name "my-news-bot"
           git config user.email "my-news-bot@users.noreply.github.com"
-          git add report.json summaries_cache.json seen_history.json
+          git add report.json summaries_cache.json seen_history.json price_watch.json
           git diff --cached --quiet && exit 0
           git commit -m "Daily report"
           git pull --rebase origin main

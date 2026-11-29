@@ -210,14 +210,28 @@
         h += '<div class="item"><span class="tag">' + esc(u.place.split(',')[0]) + '</span><span class="title">' + esc(u.address.split(',')[0]) + ' · ' + money(u.price) + '</span>' +
           '<span class="meta">Sold ' + day(u.sold) + ' ' + u.sold.slice(0, 4) + (u.rooms ? ' · ' + u.rooms + ' rooms' : '') + (u.area ? ' · ' + u.area + ' m²' : '') + ' · found ' + day(u.found) + '</span></div>';
       }
-    } else if (b.type === 'price') {
-      if (b.status === 'blocked') {
-        h += '<p class="empty">Reiss blocks automatic price checks, so this can\'t be watched for you. ' +
-          '<a href="' + esc(b.link) + '" target="_blank" rel="noopener">Open the product page</a></p>';
-      } else if (b.price) {
-        h += '<p><span class="figure">£' + b.price + '</span>' + (b.was && b.was > b.price ? '<span class="chg down">was £' + b.was + ' · on sale</span>' : '') + '</p>' +
-          '<p class="note"><a href="' + esc(b.link) + '" target="_blank" rel="noopener">Open the product page</a></p>';
+    } else if (b.type === 'watchlist') {
+      // Daily price watch (scripts/price_watch.py); a hit also opens a "Price alert" issue on GitHub
+      var wi = b.items || [];
+      for (var n = 0; n < wi.length; n++) {
+        var x = wi[n], o = x.best, isHit = x.hits && x.hits.length;
+        var goal = x.rule === 'below' ? 'Target: under £' + String(x.target).replace(/\B(?=(\d{3})+(?!\d))/g, ',') : 'Target: on promotion (usually £' + x.regular + ')';
+        h += '<div class="item"><span class="title">' + (isHit ? '<span class="new">TARGET HIT</span>' : '') + esc(x.name) + '</span><span class="meta">' + goal;
+        if (isHit) { o = x.hits[0]; }
+        if (o && o.price !== null && o.price !== undefined) {
+          h += ' · ' + (isHit ? 'now ' : 'best now ') + '<b>£' + o.price.toFixed(2) + '</b>' + (o.was ? ' (was £' + o.was.toFixed(2) + ')' : '') +
+            ' at <a href="' + esc(o.link) + '" target="_blank" rel="noopener">' + esc(o.retailer) + '</a> · ' + esc(o.delivery);
+        } else if (o && o.detail) {
+          h += ' · ' + esc(o.retailer) + ': ' + esc(o.detail);
+        }
+        if (x.blocked && x.blocked.length) {
+          h += ' · ' + esc(x.blocked.join(', ')) + ' blocks automatic price checks, so this can\'t be watched for you · <a href="' + esc(x.link || '') + '" target="_blank" rel="noopener">Open the product page</a>';
+        }
+        if (x.errors && x.errors.length && !(o && o.price)) { h += ' · couldn\'t check today'; }
+        if (x.note) { h += '<br>' + esc(x.note); }
+        h += '</span></div>';
       }
+      h += '<p class="note">Checked daily; when a target is hit you also get a GitHub notification ("Price alert" issue). Updated ' + ago(b.updated) + '.</p>';
     } else {
       if (b.video) {
         h += '<a class="video" href="' + esc(b.video.link) + '" target="_blank" rel="noopener"><span class="video-play">▶</span>' +
