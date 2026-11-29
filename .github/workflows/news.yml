@@ -26,6 +26,11 @@ jobs:
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       - run: python scripts/archive_report.py
+      - name: Morning phone notification (scheduled run only)
+        if: github.event_name == 'schedule'
+        run: python scripts/notify.py || true
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
       - name: Commit if changed
         run: |
           git config user.name "my-news-bot"

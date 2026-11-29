@@ -31,6 +31,12 @@
   .info { display: inline; }
   .info summary { cursor: pointer; display: inline; list-style: none; }
   .info summary::-webkit-details-marker { display: none; }
+  .read .title { color: #777777; font-weight: 500; }
+  .tips { margin: 12px 0 0; padding: 10px 12px; border: 1px solid #BBBBBB; font-size: 15px; }
+  .tips p { margin: 2px 0; }
+  .tips b { font-weight: 600; }
+  .tips a { text-decoration: underline; font-size: 12px; }
+  .next { display: block; font-size: 14px; margin: 0 0 6px; }
   .ask { font-size: 12px; color: #666666; text-decoration: none; white-space: nowrap; }
   .day-nav { font-size: 13px; margin: 4px 0 0; }
   .day-nav a { margin-right: 12px; }
@@ -107,6 +113,13 @@
     .ai-note { color: var(--soft); }
     .item-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
     .info summary { color: var(--accent); }
+    .read .title { color: var(--soft); }
+    .tips { background: var(--card); border: 0; border-radius: 14px; padding: 12px 16px; }
+    .tips b { color: var(--accent); }
+    .tips a { color: var(--soft); }
+    .next { color: var(--soft); }
+    .next b { color: var(--ink); font-weight: 600; }
+    .recap .blocks { grid-template-columns: 1fr; }
     /* Phone layout (e.g. Pixel 7): section buttons, at-a-glance strip, folded boxes, short labels */
     @media (max-width: 700px) {
       .wrap { padding-top: 12px; }
@@ -142,6 +155,7 @@
   </header>
   <nav class="sec-nav" id="secNav" aria-label="Sections"></nav>
   <div class="glance" id="glance"></div>
+  <div class="tips" id="tips" style="display:none"></div>
   <main id="report"></main>
   <footer>Sources: FCA, Bank of England, BBC, MoneySavingExpert, The Guardian, Sky Sports, Autosport, Motorsport.com, MyLondon, Evening Standard, Nottingham Post, Landlord Today and Property Industry Eye feeds, plus Google News search, Bank of England yield curves (OIS spot curve), HM Land Registry Price Paid Data (© Crown copyright, OGL v3.0) with EPC room counts. Headlines link to the original articles. AI summaries are written by Google Gemini, or by Claude when Gemini is unavailable. Tap ✦ Claude under a story for a 3-bullet summary in Claude. Updated every morning.</footer>
 </div>
@@ -186,6 +200,26 @@
     return '<a class="ask" target="_blank" rel="noopener" title="Ask Claude for a 3-bullet summary" href="https://claude.ai/new?q=' + encodeURIComponent(q) + '">✦ Claude</a>';
   }
 
+  // Stories you've opened are greyed out (stored only in this browser)
+  var READ = {};
+  try { READ = JSON.parse(localStorage.getItem('mynews.read') || '{}') || {}; } catch (e) { READ = {}; }
+  function markRead(link) {
+    try {
+      READ[link] = new Date().getTime();
+      var keys = [], cut = new Date().getTime() - 14 * 86400000;
+      for (var k in READ) { if (READ.hasOwnProperty(k)) { if (READ[k] < cut) { delete READ[k]; } else { keys.push(k); } } }
+      localStorage.setItem('mynews.read', JSON.stringify(READ));
+    } catch (e) {}
+  }
+  // "Next: …" line for F1 and Fulham, in this device's local time
+  function nextLine(n) {
+    if (!n || !n.time) { return ''; }
+    var t = parseIso(n.time); if (!t) { return ''; }
+    var d = new Date(t), mins = d.getMinutes();
+    var when = DAYS[d.getDay()].slice(0, 3) + ' ' + d.getDate() + ' ' + MON[d.getMonth()] + ', ' + d.getHours() + ':' + (mins < 10 ? '0' : '') + mins;
+    return '<span class="next">Next: <b>' + esc(n.what) + '</b> · ' + when + (n.where ? ' · ' + esc(n.where) : '') + '</span>';
+  }
+
   function items(list) {
     var h = '', hidden = 0;
     for (var i = 0; i < list.length; i++) {
@@ -199,7 +233,7 @@
       }
       var extra = i >= 2 && !it['new'];  // on phones only the top 2 (and any NEW) show until "+ more" is tapped
       if (extra) { hidden++; }
-      h += '<div class="item' + (extra ? ' extra' : '') + '"><a class="item-link" href="' + esc(it.link) + '" target="_blank" rel="noopener">' +
+      h += '<div class="item' + (extra ? ' extra' : '') + (READ[it.link] ? ' read' : '') + '"><a class="item-link" href="' + esc(it.link) + '" target="_blank" rel="noopener">' +
         (it['new'] ? '<span class="new">NEW</span>' : '') +
         (it.tag ? '<span class="tag">' + esc(it.tag) + '</span>' : '') +
         '<span class="title">' + esc(it.title) + '</span></a>' +
@@ -274,6 +308,7 @@
       }
       h += '<p class="note">Checked daily · a hit also sends a GitHub alert · updated ' + ago(b.updated) + '</p>';
     } else {
+      h += nextLine(b.next);
       if (b.video) {
         h += '<a class="video" href="' + esc(b.video.link) + '" target="_blank" rel="noopener"><span class="video-play">▶</span>' +
           '<span class="video-text"><span class="title">' + esc(b.video.title) + '</span><span class="meta">' + esc(b.video.channel) + ' on YouTube · ' + ago(b.video.time) + '</span></span></a>';
@@ -311,8 +346,22 @@
       }
       h += '</div>';
     }
+    // Sunday: week in review at the top
+    if (data.recap && data.recap.items && data.recap.items.length) {
+      var rc = data.recap, pw = rc.portfolio_week;
+      h = '<div class="recap"><h2 id="secR">Week in review</h2><div class="blocks"><div class="block"><h3>Biggest stories of the week</h3>' +
+        items(rc.items) + (pw !== undefined ? '<p class="note">Portfolio over the week: <b class="' + (pw > 0 ? 'down' : pw < 0 ? 'up' : '') + '">' +
+        (pw > 0 ? '+' : '') + pw.toFixed(1) + '%</b> (' + rc.portfolio_days + ' trading days)</p>' : '') + '</div></div></div>' + h;
+      nav = '<a href="#secR">Week</a>' + nav;
+    }
     $('report').innerHTML = h;
     $('secNav').innerHTML = nav;
+    var tp = data.tips, tb = $('tips');
+    if (tp && (tp.claude || tp.ai)) {
+      tb.innerHTML = (tp.claude ? '<p><b>✦ Claude tip</b> ' + esc(tp.claude.tip) + ' <a href="' + esc(tp.claude.source) + '" target="_blank" rel="noopener">source</a></p>' : '') +
+        (tp.ai ? '<p><b>AI tip</b> ' + esc(tp.ai.tip) + ' <a href="' + esc(tp.ai.source) + '" target="_blank" rel="noopener">source</a></p>' : '');
+      tb.style.display = 'block';
+    } else { tb.style.display = 'none'; }
     // At a glance (phones): key numbers without scrolling
     var hits = 0;
     if (watch) { for (var w = 0; w < (watch.items || []).length; w++) { if (watch.items[w].hits && watch.items[w].hits.length) { hits++; } } }
@@ -325,7 +374,8 @@
       $('updated').innerHTML = 'News from ' + day(VIEW_DATE) + ' · report built ' + ago(data.updated);
     } else {
       var now = new Date();
-      $('updated').innerHTML = DAYS[now.getDay()] + ' ' + now.getDate() + ' ' + MON[now.getMonth()] + ' · report built ' + ago(data.updated);
+      $('updated').innerHTML = DAYS[now.getDay()] + ' ' + now.getDate() + ' ' + MON[now.getMonth()] + ' · report built ' + ago(data.updated) +
+        (navigator.onLine === false ? ' · offline copy' : '');
     }
   }
 
@@ -466,6 +516,12 @@
   // Show or hide a box's AI summary
   $('report').onclick = function (e) {
     var el = (e || window.event).target || (e || window.event).srcElement;
+    var lk = el;
+    while (lk && lk !== this && !(lk.className && /\bitem-link\b/.test(lk.className))) { lk = lk.parentNode; }
+    if (lk && lk !== this && lk.getAttribute) {
+      markRead(lk.getAttribute('href'));
+      var itemEl = lk.parentNode; if (itemEl && !/\bread\b/.test(itemEl.className)) { itemEl.className += ' read'; }
+    }
     if (el && el.getAttribute && el.getAttribute('data-more')) {  // unfold a box on phones
       var bx = el.parentNode;
       while (bx && !/\bblock\b/.test(bx.className)) { bx = bx.parentNode; }
@@ -485,6 +541,7 @@
     var w = document.documentElement.clientWidth || window.innerWidth || 0;
     if (w > 860) { document.body.style.zoom = (w / 760).toFixed(2); }
   }
+  if (MODERN && 'serviceWorker' in navigator) { try { navigator.serviceWorker.register('sw.js'); } catch (e) {} }
   load();
   dayNav();
   if (!VIEW_DATE) { setInterval(load, 30 * 60 * 1000); }

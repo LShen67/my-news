@@ -436,6 +436,82 @@
           ]
         },
         {
+          "name": "AI in lending & fintech",
+          "type": "feed",
+          "max_age_days": 7,
+          "limit": 3,
+          "feeds": [
+            "https://www.fca.org.uk/news/rss.xml",
+            "https://www.bankofengland.co.uk/rss/news"
+          ],
+          "keywords": [
+            "artificial intelligence",
+            " ai ",
+            "ai-",
+            "machine learning",
+            "genai",
+            "generative"
+          ],
+          "also_search": [
+            "AI lending OR \"credit scoring\" OR fintech UK",
+            "\"artificial intelligence\" FCA OR bank OR lender UK",
+            "agentic AI payments OR banking UK"
+          ],
+          "title_words": [
+            "ai",
+            "artificial intelligence",
+            "machine learning",
+            "genai",
+            "generative ai",
+            "agentic",
+            "llm",
+            "chatgpt",
+            "claude",
+            "gemini"
+          ],
+          "title_topic": [
+            "lend",
+            "loan",
+            "credit",
+            "bank",
+            "fintech",
+            "payment",
+            "fca",
+            "financ",
+            "insur",
+            "mortgage",
+            "fraud",
+            "regulat",
+            "money",
+            "pay"
+          ],
+          "exclude": [
+            "stock",
+            "shares",
+            "share price",
+            "price target",
+            "forecast",
+            "market size",
+            "cagr",
+            "crypto",
+            "bitcoin",
+            "nvidia",
+            "india",
+            "nigeria",
+            "australia"
+          ],
+          "max_per_source": 1,
+          "rank_keywords": [
+            "fca",
+            "uk",
+            "lending",
+            "credit",
+            "bank",
+            "regulat",
+            "consumer"
+          ]
+        },
+        {
           "name": "2-year swap rate",
           "type": "swap"
         }
@@ -594,6 +670,9 @@
               "f1 academy",
               "sprint"
             ]
+          },
+          "next": {
+            "type": "f1"
           }
         },
         {
@@ -665,7 +744,11 @@
                 "pl2"
               ]
             }
-          ]
+          ],
+          "next": {
+            "type": "epl",
+            "team": "Fulham"
+          }
         }
       ]
     },

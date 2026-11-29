@@ -245,8 +245,17 @@ def block_feed(b):
         items += found
     if b.get("exclude"):
         items = [i for i in items if not any(x in i["title"].lower() for x in b["exclude"])]
+    if b.get("title_words"):  # whole words, e.g. "AI" but not "said"
+        items = [i for i in items if any(re.search(r"\b%s\b" % re.escape(w), i["title"].lower()) for w in b["title_words"])]
+    if b.get("title_topic"):
+        items = [i for i in items if any(k in i["title"].lower() for k in b["title_topic"])]
     out = {"items": cap_per_source(recent(items, b["max_age_days"], b.get("rank_keywords") or b.get("keywords")),
                                    b["limit"], b.get("max_per_source", 99))}
+    if b.get("next"):
+        try:
+            out["next"] = next_event(b["next"])
+        except Exception as e:
+            print("  next event failed:", type(e).__name__)
     if b.get("youtube"):  # one channel, or a list tried in order of preference
         for y in (b["youtube"] if isinstance(b["youtube"], list) else [b["youtube"]]):
             try:
@@ -386,6 +395,85 @@ HANDLERS = {"feed": block_feed, "search": block_search, "companies": block_compa
             "swap": block_swap, "prices": block_prices, "etfs": block_etfs, "manual_prices": block_manual_prices, "sales": block_sales, "price": block_price, "watchlist": block_watchlist}
 
 
+def next_event(n):
+    """Next F1 race (Jolpica F1 API) or next Premier League match for a team (fixturedownload.com)."""
+    if n["type"] == "f1":
+        r = json.loads(fetch("https://api.jolpi.ca/ergast/f1/current/next.json"))["MRData"]["RaceTable"]["Races"]
+        if not r:
+            return None
+        r = r[0]
+        return {"what": r["raceName"], "where": r["Circuit"]["Location"]["locality"],
+                "time": "%sT%s" % (r["date"], r.get("time", "12:00:00Z")[:5]) + "Z" if r.get("time") else r["date"]}
+    season = NOW.year if NOW.month >= 7 else NOW.year - 1
+    games = json.loads(fetch("https://fixturedownload.com/feed/json/epl-%d" % season))
+    team = n["team"]
+    upcoming = sorted((g for g in games if team in (g["HomeTeam"], g["AwayTeam"])
+                       and datetime.fromisoformat(g["DateUtc"].replace(" ", "T").replace("Z", "+00:00")) > NOW),
+                      key=lambda g: g["DateUtc"])
+    if not upcoming:
+        return None
+    g = upcoming[0]
+    home = g["HomeTeam"] == team
+    return {"what": ("%s (H)" if home else "%s (A)") % (g["AwayTeam"] if home else g["HomeTeam"]),
+            "where": g["Location"], "time": g["DateUtc"].replace(" ", "T")}
+
+
+def todays_tips():
+    """One Claude tip and one general AI tip, a different pair each day (tips.json)."""
+    try:
+        t = json.load(open("tips.json", encoding="utf-8"))
+    except Exception:
+        return None
+    n = (NOW.date() - datetime(2026, 1, 1).date()).days
+    return {k: t[k][n % len(t[k])] for k in ("claude", "ai") if t.get(k)}
+
+
+def weekly_recap():
+    """Sundays: the week's biggest stories (most outlets, most days seen) from the daily archive."""
+    from zoneinfo import ZoneInfo
+    today = NOW.astimezone(ZoneInfo("Europe/London")).date()
+    if today.weekday() != 6:
+        return None
+    clusters = []
+    for k in range(1, 8):
+        d = (today - timedelta(days=k)).isoformat()
+        try:
+            rep = json.load(open("archive/%s.json" % d, encoding="utf-8"))
+        except Exception:
+            continue
+        for sec in rep["sections"]:
+            if sec["name"].startswith(("4.", "5.")):
+                continue
+            for b in sec["blocks"]:
+                for i in b.get("items") or []:
+                    if not i.get("title"):
+                        continue
+                    w = headline_words(i["title"])
+                    for c in clusters:
+                        if same_story(w, c["words"]):
+                            c["days"].add(d)
+                            c["outlets"] = max(c["outlets"], int(i.get("outlets") or 1))
+                            break
+                    else:
+                        clusters.append({"words": w, "item": dict(i, box=b["name"]), "days": {d}, "outlets": int(i.get("outlets") or 1)})
+    if not clusters:
+        return None
+    clusters.sort(key=lambda c: (c["outlets"] + len(c["days"]), c["item"].get("time") or ""), reverse=True)
+    out = {"items": [c["item"] for c in clusters[:5]]}
+    try:  # portfolio change over the last 7 days, compounded from the daily changes (pf_history.json)
+        hist = json.load(open("pf_history.json", encoding="utf-8"))
+        days = [v for d, v in hist.items() if d > (today - timedelta(days=7)).isoformat()]
+        if days:
+            g = 1.0
+            for v in days:
+                g *= 1 + v / 100.0
+            out["portfolio_week"] = round((g - 1) * 100, 2)
+            out["portfolio_days"] = len(days)
+    except Exception:
+        pass
+    return out
+
+
 HISTORY_FILE = "seen_history.json"  # headlines shown on each UK day, to flag stories that are new today
 
 
@@ -435,6 +523,11 @@ def main():
                   {k: v for k, v in data.items() if k not in ("name", "type")})
         out["sections"].append(s)
     mark_new(out)
+    out["tips"] = todays_tips()
+    try:
+        out["recap"] = weekly_recap()
+    except Exception as e:
+        print("Recap failed:", type(e).__name__, e)
     with open("report.json", "w", encoding="utf-8") as f:
         json.dump(out, f, indent=1, ensure_ascii=False)
 

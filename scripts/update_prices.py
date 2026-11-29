@@ -244,6 +244,18 @@ def main():
         for a in cfg.get("accounts", []):
             groups.append(summarise(a["name"], [r for r in mine if r["account"] == a["name"]]))
         out["groups"] = [g for g in groups if g]
+        # Daily whole-portfolio change by market date, for the Sunday "week in review" (no £ values)
+        try:
+            dates = [r.get("date") for r in mine if r.get("date")]
+            mdate = max(set(dates), key=dates.count) if dates else None
+            hist = json.load(open("pf_history.json", encoding="utf-8")) if os.path.exists("pf_history.json") else {}
+            if mdate and out["groups"] and out["groups"][0].get("day") is not None:
+                hist[mdate] = out["groups"][0]["day"]
+            hist = dict(sorted(hist.items())[-60:])
+            with open("pf_history.json", "w", encoding="utf-8") as f:
+                json.dump(hist, f, indent=1)
+        except Exception as e:
+            print("pf_history failed:", type(e).__name__)
         out["since_date"] = cfg["baseline"]["date"]
 
         # Whole portfolio by region and by sector, with each slice's Day / 3M / 1Y / since change.
