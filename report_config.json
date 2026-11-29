@@ -387,6 +387,87 @@
           "url": "https://www.reiss.com/style/sv089064/y60981"
         }
       ]
+    },
+    {
+      "name": "5. Financial story",
+      "blocks": [
+        {
+          "name": "Vanguard ETFs (London, £ per unit)",
+          "type": "etfs",
+          "tickers": [
+            {
+              "t": "VUSA",
+              "name": "S&P 500"
+            },
+            {
+              "t": "VERG",
+              "name": "Developed Europe ex UK"
+            },
+            {
+              "t": "VJPN",
+              "name": "Japan"
+            },
+            {
+              "t": "VFEM",
+              "name": "Emerging Markets"
+            },
+            {
+              "t": "VAPX",
+              "name": "Asia Pacific ex Japan"
+            },
+            {
+              "t": "VUKE",
+              "name": "FTSE 100"
+            },
+            {
+              "t": "VAGS",
+              "name": "Global Aggregate Bond (GBP hedged)"
+            }
+          ]
+        },
+        {
+          "name": "Markets",
+          "type": "feed",
+          "max_age_days": 3,
+          "limit": 6,
+          "max_per_source": 2,
+          "feeds": [
+            "https://feeds.bbci.co.uk/news/business/rss.xml"
+          ],
+          "keywords": [
+            "ftse",
+            "stock market",
+            "shares",
+            "markets",
+            "s&p",
+            "wall street",
+            "bond",
+            "gilt",
+            "interest rate",
+            "inflation",
+            "pound",
+            "dollar",
+            "stocks"
+          ],
+          "also_search": [
+            "FTSE 100 OR \"S&P 500\" OR gilts markets"
+          ],
+          "title_any": [
+            "ftse",
+            "stocks",
+            "shares",
+            "markets",
+            "s&p",
+            "wall street",
+            "bond",
+            "gilt",
+            "rates",
+            "inflation",
+            "pound",
+            "index"
+          ]
+        }
+      ]
     }
   ]
 }

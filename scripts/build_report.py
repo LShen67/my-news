@@ -227,8 +227,32 @@ def block_price(b):
             "was": float(was[0]) if was else None, "link": b["url"]}
 
 
+def block_etfs(b):
+    """Latest London price per unit (GBP) and day change, from Alpha Vantage (free key, ~25 requests/day)."""
+    key = os.environ.get("ALPHAVANTAGE_API_KEY")
+    if not key:
+        return {"error": "Add the ALPHAVANTAGE_API_KEY secret to show ETF prices."}
+    rows = []
+    for t in b["tickers"]:
+        url = "https://www.alphavantage.co/query?" + urllib.parse.urlencode(
+            {"function": "GLOBAL_QUOTE", "symbol": t["t"] + ".LON", "apikey": key})
+        try:
+            q = json.loads(fetch(url)).get("Global Quote") or {}
+        except Exception as e:
+            print("  quote failed:", t["t"], type(e).__name__)
+            q = {}
+        price = q.get("05. price")
+        rows.append({"ticker": t["t"], "name": t["name"],
+                     "price": round(float(price), 2) if price else None,
+                     "change": round(float(q["09. change"]), 3) if q.get("09. change") else None,
+                     "change_pct": q.get("10. change percent", "").rstrip("%") or None,
+                     "date": q.get("07. latest trading day")})
+        time.sleep(13)  # free tier allows about 5 requests a minute
+    return {"rows": rows, "source": "Alpha Vantage (delayed)", "link": "https://www.alphavantage.co/"}
+
+
 HANDLERS = {"feed": block_feed, "search": block_search, "companies": block_companies,
-            "swap": block_swap, "sales": block_sales, "price": block_price}
+            "swap": block_swap, "etfs": block_etfs, "sales": block_sales, "price": block_price}
 
 
 def main():

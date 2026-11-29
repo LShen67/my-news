@@ -36,6 +36,11 @@
   .ai ul { margin: 0; padding-left: 16px; }
   .ai li { font-size: 14px; line-height: 1.35; margin: 2px 0; }
   .ai-note { font-size: 11px; color: #666666; margin: 2px 0 0; }
+  .etf { width: 100%; border-collapse: collapse; font-size: 15px; }
+  .etf th { font-size: 12px; text-transform: uppercase; letter-spacing: 1px; color: #666666; text-align: left; font-weight: 600; padding: 2px 0; }
+  .etf td { padding: 5px 0; border-top: 1px dotted #CCCCCC; vertical-align: top; }
+  .etf .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; padding-left: 10px; }
+  .etf-name { display: block; font-size: 12px; color: #666666; }
   footer { font-size: 13px; color: #666666; padding: 18px 0 28px; }
   footer a, .note a { text-decoration: underline; }
 
@@ -52,7 +57,8 @@
     h2 { color: var(--accent); }
     .blocks { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 14px; align-items: start; }
     .block { background: var(--card); border: 0; border-radius: 14px; padding: 14px 16px; }
-    .item + .item { border-color: var(--line); }
+    .item + .item, .etf td { border-color: var(--line); }
+    .etf th, .etf-name { color: var(--soft); }
     .tag { background: var(--tagbg); border: 0; color: var(--accent); }
     .item-link:hover .title { text-decoration: underline; }
     .ai-link { color: var(--accent); text-decoration: none; }
@@ -141,6 +147,16 @@
       h += '<p><span class="figure">' + b.rate.toFixed(2) + '%</span>' +
         '<span class="chg ' + (b.change_day_bp > 0 ? 'up' : b.change_day_bp < 0 ? 'down' : '') + '">' + bp(b.change_day_bp) + ' on the day</span></p>' +
         '<p class="note">' + day(b.date) + ' close · ' + bp(b.change_month_bp) + ' since ' + day(b.month_start) + '<br>2-year point of the <a href="' + esc(b.link) + '" target="_blank" rel="noopener">Bank of England SONIA (OIS) curve</a>, published a day or two after the close.</p>';
+    } else if (b.type === 'etfs') {
+      h += '<table class="etf"><tr><th>ETF</th><th class="num">£</th><th class="num">Day</th></tr>';
+      for (var e = 0; e < b.rows.length; e++) {
+        var r = b.rows[e], pct = r.change_pct === null ? null : parseFloat(r.change_pct);
+        h += '<tr><td><b>' + esc(r.ticker) + '</b><span class="etf-name">' + esc(r.name) + '</span></td>' +
+          '<td class="num">' + (r.price === null ? '–' : r.price.toFixed(2)) + '</td>' +
+          '<td class="num ' + (pct > 0 ? 'down' : pct < 0 ? 'up' : '') + '">' + (pct === null ? '' : (pct > 0 ? '+' : '') + pct.toFixed(2) + '%') + '</td></tr>';
+      }
+      var d0 = b.rows.length ? b.rows[0].date : '';
+      h += '</table><p class="note">Price per unit on the London Stock Exchange' + (d0 ? ', close or latest on ' + day(d0) : '') + '. ' + esc(b.source) + '.</p>';
     } else if (b.type === 'sales') {
       if (!b.items.length) { h += '<p class="empty">No new sales recorded in the last 30 days. Land Registry publishes monthly.</p>'; }
       for (var i = 0; i < b.items.length; i++) {
