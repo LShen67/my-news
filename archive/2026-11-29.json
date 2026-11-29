@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-11-29T23:40+00:00",
+ "updated": "2026-11-29T23:42+00:00",
  "sections": [
   {
    "name": "1. Credit market update",
@@ -74,12 +74,12 @@
        "tag": "Monzo"
       },
       {
-       "title": "EXCLUSIVE: Italian court places Revolut unit under supervision over money-laundering failings",
-       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSU8ybmo1bVRKX3BseGRZODRWaUNpNm9kMlI4cDlydXhCbmU2SjBibjM1cVJpRmFxM3FvazZBRm5qMXd3REdGM0l3dU9Pd1hTeUlISnA3Z19IWTRiZHgxZGtVN3MwRE1yN09NZ0JUOXVXQ2NDNDZyMFg2TEYyZS1FU2hQVkJnV0M5UWZhZ2JjQVhiWVNuX1R6WnhnaElGdUFJSHowTmJpMTlwU3VVZGJ6V0JZTmd6LXFEOC1NNjU2WUtfZ0hk?oc=5",
-       "source": "Reuters",
+       "title": "Italy puts Revolut under supervision after mobsters move millions",
+       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMzRDaVF3ZDVKUFRxVFcwSmwzVHQzYzZMQnRBbkIySGpZWEljX3Q1UUpsSVJ3MmFmcXVIRTNvSE9iWXpGbjVwVnZ0aUFjdzBDX1pVdjlCQ0c1YXlRUU9nSkNfOXk0YV84OXR5UHctWE5jUEhCSGxKcmRSdFEzWjlzTlNzTDBfaXRaODZwcVVGR0dTTUdwSk84N0NMVTg1ZGI3cXNKSXlnNmZycURX?oc=5",
+       "source": "The Telegraph",
        "summary": "",
        "time": "2026-11-16T08:00:00+00:00",
-       "outlets": 3,
+       "outlets": 2,
        "tag": "Revolut"
       },
       {
@@ -220,20 +220,20 @@
     {
      "items": [
       {
-       "title": "AI agent orders pizza with no bank card in UK first",
-       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWVk2bmR2aWFwM0hjZFZIWWItNU1BZlA2ZVVmd0U2cDRtSUpMb2JoTWp0SFp3T1lIZEFIT29vRGpUeE5BS2JjZnF3OHlwTWZGNWFtUlk3WDlLMEF2Vk5xUS1NNmpIaVBLSVdtYTIxWkpkbEZ1R2NPbzctWmoyemNjSFBQTQ?oc=5",
-       "source": "The Independent",
-       "summary": "",
-       "time": "2026-11-28T10:26:00+00:00",
-       "outlets": 2
-      },
-      {
        "title": "Check the firm before you invest, FCA warns, as AI scams rise",
        "link": "https://www.fca.org.uk/news/press-releases/check-firm-you-invest-fca-warns-ai-scams-rise",
        "source": "FCA",
        "summary": "A third (33%) of UK adults say they have seen an investment promotion in the past year that they believe used artificial intelligence (AI), new research from the FCA shows.…",
        "time": "2026-11-26T09:16:00+00:00",
        "outlets": 2
+      },
+      {
+       "title": "AI agent orders pizza with no bank card in UK first",
+       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWVk2bmR2aWFwM0hjZFZIWWItNU1BZlA2ZVVmd0U2cDRtSUpMb2JoTWp0SFp3T1lIZEFIT29vRGpUeE5BS2JjZnF3OHlwTWZGNWFtUlk3WDlLMEF2Vk5xUS1NNmpIaVBLSVdtYTIxWkpkbEZ1R2NPbzctWmoyemNjSFBQTQ?oc=5",
+       "source": "The Independent",
+       "summary": "",
+       "time": "2026-11-28T10:26:00+00:00",
+       "outlets": 1
       },
       {
        "title": "UK Banking Customers Want FCA Oversight of AI, Research Finds",
@@ -297,7 +297,7 @@
        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOamVwRmJYZ1UxVDB1ZXBZOUNtRE5vdmRka2VGWnZMeFMzYlEzM21ER1BCNUNCU3NxS2hZX3ZNckpLVS1xZlFDQlVtVk03M2xOOHFZZUhKeGRDTWh3cnJvb29GUlNiYUxJSjhnWmdMQm80ZElfS2liMmkzNXN2YVFIS0o2eGdWaVJQakRzYktpRUJ4aHBsMEd0QTdaU2ZNOXJWSXJPeGpORUZtWGpBNmx3YlVnOXpqQXdEdkQyaFYzYklCdE1FLU9JS25HUC0tQjBQRElJ?oc=5",
        "source": "London Evening Standard",
        "summary": "",
-       "time": "2026-11-28T16:08:05+00:00",
+       "time": "2026-11-29T14:39:49+00:00",
        "outlets": 1
       },
       {
@@ -433,7 +433,7 @@
    "name": "4. Short-term interests",
    "blocks": [
     {
-     "updated": "2026-11-29T23:39+00:00",
+     "updated": "2026-11-29T23:42+00:00",
      "items": [
       {
        "id": "smeg-klf03",
@@ -454,7 +454,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-11-29T23:39+00:00",
+       "checked": "2026-11-29T23:42+00:00",
        "alerted_price": null
       },
       {
@@ -476,7 +476,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-11-29T23:39+00:00",
+       "checked": "2026-11-29T23:42+00:00",
        "alerted_price": null
       },
       {
@@ -493,7 +493,7 @@
         "Reiss"
        ],
        "errors": [],
-       "checked": "2026-11-29T23:39+00:00",
+       "checked": "2026-11-29T23:42+00:00",
        "alerted_price": null
       },
       {
@@ -515,7 +515,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-11-29T23:39+00:00",
+       "checked": "2026-11-29T23:42+00:00",
        "alerted_price": null
       }
      ],
@@ -534,11 +534,19 @@
     {
      "items": [
       {
-       "title": "FTSE 100 Records Biggest Weekly Gain in Eight Months as Banks and Mining Stocks Rally",
-       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeTdBMWRMcGNobzZZU3A3bWZjQ0RjaFc4MWs1ZFYyc25fZy1NWUdtVklHaXhYbXg1SEQtdFRwS0hfeE1lUVd4UW8zb2RTYmt1UFhGZndxXzRyYl92NEl5OGxNRzNLSmZmWkh6N1hQRnl5eWp2UU1IYWU5aFY3SWJwLW1oR3doNmxWUlJhSmZJZTRPdDZwclYyN1BPZ1JEcVlNTHFxTndHNkc5cUFNd2tXamZpUQ?oc=5",
-       "source": "Share Talk",
+       "title": "Britain's FTSE 100 posts biggest weekly gain in eight months as miners, banks rally",
+       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSFRCSGhuNWlueUFObDgwZDBGenpUODhVdkhrQWtra2lxOWdNVldJZXNLVnRQNldMVTdaTmtRNUNjM3hndjJRYmtUNXE5c2p1TmMyaVVZY1M1a2dSX1Bfbm00ck8zamF0SkVUc0p2ZkM0Z0pfVVIyU0VzeU5vYklZRkxDUnBxZ3cwbktSQmROQVVacnlWekpNY3hLS2IyampaZEJPMFJ0X2dIQQ?oc=5",
+       "source": "Reuters",
        "summary": "",
-       "time": "2026-11-27T18:32:18+00:00",
+       "time": "2026-11-27T17:16:14+00:00",
+       "outlets": 6
+      },
+      {
+       "title": "Is this the next FTSE 100 stock to move to the US?",
+       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1UV2N0Q1lmUk5CVHN6MVhLblhfYk1fbEJQXzN1V0NEQTVWVHVUZFBJUDUzbmFwdzQybWJOdWt1d09Qb0lGMXE2VTcwWEpDeFl2TERXZGxodVRSWnNOWjFNM2c3eWhKS2lXM3hvN0pmOGh6Ty1vOXYxQ0pHT01fdw?oc=5",
+       "source": "Yahoo Finance UK",
+       "summary": "",
+       "time": "2026-11-28T19:00:53+00:00",
        "outlets": 2
       },
       {
@@ -548,14 +556,6 @@
        "summary": "",
        "time": "2026-11-29T11:07:11+00:00",
        "outlets": 1
-      },
-      {
-       "title": "FTSE 100 today: Stocks climb as miners lead on metals rebound; Entain gains",
-       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdmhSeTM2bXlDaEsybHhOemYtZnlhVmFaVk5USTVHRFdmZlBLU3ozQzBMUnFMNWZtLURIbERrNjFXZzdfd0RZZXRJUHF2akVtaTFRS3R3ZTFWYXQzZW5ZN3VrT3NWM0ZWRWFuempRSGgyR3lQQ2xIdjVrUV9NcURLMDhJcUtIcW9ESkplWEJKejlrdF8waE9hdGxiaGVPRDNRcExmajBHVkRlRlplVnFFUXZvSFA4UQ?oc=5",
-       "source": "Investing.com UK",
-       "summary": "",
-       "time": "2026-11-27T08:17:00+00:00",
-       "outlets": 1
       }
      ],
      "name": "Markets",
@@ -564,7 +564,16 @@
    ]
   }
  ],
- "tips": null,
+ "tips": {
+  "claude": {
+   "tip": "Use an incognito chat for one-off questions you don't want kept in your chat history or Claude's memory. Incognito chats are not used for training.",
+   "source": "https://support.claude.com/en/articles/12260368-use-incognito-chats"
+  },
+  "ai": {
+   "tip": "Deepfake videos can show tell-tale signs such as slightly off lip-sync, odd lighting or skin tone, and blurring. Still, judge the request, not just the face.",
+   "source": "https://www.which.co.uk/consumer-rights/advice/how-to-spot-and-avoid-ai-scams-aaDn52A8nDhR"
+  }
+ },
  "recap": null,
  "ai_model": ""
 }
