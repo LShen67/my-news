@@ -34,6 +34,21 @@ def clean(text, limit=None):
     return text
 
 
+def parse_date(text):
+    """RSS dates: the standard 'Fri, 27 Nov 2026 09:34:00 GMT', or the FCA's 'Friday, November 27, 2026 - 09:34' (UK time)."""
+    text = (text or "").strip()
+    try:
+        return parsedate_to_datetime(text).astimezone(timezone.utc)
+    except Exception:
+        pass
+    try:
+        from zoneinfo import ZoneInfo
+        local = datetime.strptime(text, "%A, %B %d, %Y - %H:%M").replace(tzinfo=ZoneInfo("Europe/London"))
+        return local.astimezone(timezone.utc)
+    except Exception:
+        return None
+
+
 def rss(url):
     root = ET.fromstring(fetch(url))
     channel = clean(root.findtext("channel/title") or "")
@@ -45,10 +60,7 @@ def rss(url):
         source = clean(src.text) if src is not None and src.text else source_name(url, channel)
         if source and title.endswith(" - " + source):
             title = title[: -len(source) - 3]
-        try:
-            dt = parsedate_to_datetime(it.findtext("pubDate")).astimezone(timezone.utc)
-        except Exception:
-            dt = None
+        dt = parse_date(it.findtext("pubDate"))
         if title and link:
             out.append({"title": title, "link": link, "source": source,
                         "summary": clean(it.findtext("description"), 180) if "news.google" not in url else "",
