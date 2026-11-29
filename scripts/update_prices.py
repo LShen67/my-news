@@ -299,6 +299,15 @@ def main():
             return sorted(out_rows, key=lambda x: -x["weight"])
 
         out["regions"] = table(reg)
+        groups_cfg = cfg.get("sector_groups")
+        if groups_cfg:  # condense the fund sectors into a few broad groups
+            lookup = {n: g for g, names in groups_cfg.items() for n in names}
+            merged = {}
+            for name, b in sec.items():
+                m = merged.setdefault(lookup.get(name, list(groups_cfg)[-1]), {"v": 0.0, "parts": []})
+                m["v"] += b["v"]
+                m["parts"] += b["parts"]
+            sec = merged
         out["sectors"] = table(sec)
         print("Whole portfolio: day %s%% across %d holdings" % (out["groups"][0]["day"], len(mine)))
     with open("prices.json", "w", encoding="utf-8") as f:

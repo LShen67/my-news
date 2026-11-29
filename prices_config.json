@@ -328,5 +328,38 @@
       "label": "Chinese yuan (ECB rate)",
       "symbol": "¥"
     }
-  ]
+  ],
+  "sector_groups": {
+    "Technology & communications": [
+      "Technology",
+      "Communication Services"
+    ],
+    "Financials": [
+      "Financial Services"
+    ],
+    "Industrials & materials": [
+      "Industrials",
+      "Basic Materials"
+    ],
+    "Consumer": [
+      "Consumer Cyclical",
+      "Consumer Defensive"
+    ],
+    "Healthcare": [
+      "Healthcare"
+    ],
+    "Energy & utilities": [
+      "Energy",
+      "Utilities"
+    ],
+    "Other (gold, bonds, property, cash)": [
+      "Gold",
+      "Bonds",
+      "Real Estate",
+      "Property",
+      "Cash",
+      "Other",
+      "Not broken down"
+    ]
+  }
 }
