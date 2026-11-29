@@ -156,6 +156,8 @@
           '<td class="num">' + fd.price_p.toFixed(2).replace(/\B(?=(\d{3})+(?!\d))/g, ',') + 'p</td></tr>';
       }
       h += '</table><p class="note">As at ' + day(b.as_of) + '. ' + esc(b.note) + '</p>';
+    } else if (b.type === 'prices') {
+      h += '<div id="pricesBox"><p class="empty">Loading prices…</p></div>';
     } else if (b.type === 'etfs') {
       h += '<table class="etf"><tr><th>ETF</th><th class="num">£</th><th class="num">Day</th></tr>';
       for (var e = 0; e < b.rows.length; e++) {
@@ -203,12 +205,39 @@
     $('updated').innerHTML = DAYS[now.getDay()] + ' ' + now.getDate() + ' ' + MON[now.getMonth()] + ' · report built ' + ago(data.updated);
   }
 
+  // ETF & fund prices come from prices.json (refreshed every 12 hours)
+  var SRC = { alphavantage: 'Market', ft_fund: 'Fund', manual: 'Manual' };
+  function showPrices(data) {
+    var box = $('pricesBox');
+    if (!box) { return; }
+    var h = '<table class="etf"><tr><th>Holding</th><th class="num">Price</th><th class="num">Day</th></tr>';
+    for (var i = 0; i < data.rows.length; i++) {
+      var r = data.rows[i], pct = r.change_pct;
+      var price = r.price_p === null || r.price_p === undefined ? '–' :
+        '£' + (r.price_p / 100).toFixed(r.price_p < 1000 ? 4 : 2).replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+      h += '<tr><td>' + esc(r.name) + '<span class="etf-name">' + esc(r.code) + ' · ' + SRC[r.source] +
+        (r.date ? ' · ' + day(r.date) : '') + (r.fresh ? '' : ' · not refreshed') + '</span></td>' +
+        '<td class="num">' + price + '</td>' +
+        '<td class="num ' + (pct > 0 ? 'down' : pct < 0 ? 'up' : '') + '">' + (pct === null || pct === undefined ? '' : (pct > 0 ? '+' : '') + pct.toFixed(2) + '%') + '</td></tr>';
+    }
+    box.innerHTML = h + '</table><p class="note">Market = London-listed ETF/ETC price (Alpha Vantage, delayed). Fund = latest daily fund price (FT Markets). Manual = price entered by hand. Refreshed every 12 hours; updated ' + ago(data.updated) + '.</p>';
+  }
+  function loadPrices() {
+    var xhr = new XMLHttpRequest();
+    xhr.open('GET', 'prices.json?t=' + new Date().getTime(), true);
+    xhr.onreadystatechange = function () {
+      if (xhr.readyState !== 4) { return; }
+      if (xhr.status === 200) { try { showPrices(JSON.parse(xhr.responseText)); } catch (e) {} }
+    };
+    xhr.send();
+  }
+
   function load() {
     var xhr = new XMLHttpRequest();
     xhr.open('GET', 'report.json?t=' + new Date().getTime(), true);
     xhr.onreadystatechange = function () {
       if (xhr.readyState !== 4) { return; }
-      if (xhr.status === 200) { try { show(JSON.parse(xhr.responseText)); return; } catch (e) {} }
+      if (xhr.status === 200) { try { show(JSON.parse(xhr.responseText)); loadPrices(); return; } catch (e) {} }
       $('updated').innerHTML = 'Report unavailable. Trying again soon.';
     };
     xhr.send();

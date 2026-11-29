@@ -1,0 +1,26 @@
+name: Update ETF and fund prices
+on:
+  schedule:
+    - cron: "13 7,19 * * *"   # every 12 hours (07:13 and 19:13 UTC)
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: report-json
+jobs:
+  prices:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python scripts/update_prices.py
+        env:
+          ALPHAVANTAGE_API_KEY: ${{ secrets.ALPHAVANTAGE_API_KEY }}
+      - name: Commit if changed
+        run: |
+          git config user.name "my-news-bot"
+          git config user.email "my-news-bot@users.noreply.github.com"
+          git add prices.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Update prices"
+          git pull --rebase origin main
+          git push

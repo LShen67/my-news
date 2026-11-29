@@ -392,74 +392,8 @@
       "name": "5. Financial story",
       "blocks": [
         {
-          "name": "ETFs (London, £ per unit)",
-          "type": "etfs",
-          "tickers": [
-            {
-              "t": "VUSA",
-              "name": "S&P 500"
-            },
-            {
-              "t": "VERG",
-              "name": "Developed Europe ex UK"
-            },
-            {
-              "t": "VJPN",
-              "name": "Japan"
-            },
-            {
-              "t": "VFEM",
-              "name": "Emerging Markets"
-            },
-            {
-              "t": "VAPX",
-              "name": "Asia Pacific ex Japan"
-            },
-            {
-              "t": "VUKE",
-              "name": "FTSE 100"
-            },
-            {
-              "t": "VAGS",
-              "name": "Global Aggregate Bond (GBP hedged)"
-            },
-            {
-              "t": "SGLP",
-              "name": "Invesco Physical Gold ETC"
-            }
-          ]
-        },
-        {
-          "name": "Funds (prices entered by hand)",
-          "type": "manual_prices",
-          "as_of": "2026-11-29",
-          "funds": [
-            {
-              "name": "Fidelity FutureWise Target 2055 (Class 7)",
-              "price_p": 344.5
-            },
-            {
-              "name": "Fidelity Index Europe ex UK P Acc",
-              "sedol": "BHZK8B0",
-              "price_p": 288.15
-            },
-            {
-              "name": "Fidelity Index Emerging Markets P Acc",
-              "sedol": "BHZK8D2",
-              "price_p": 251.89
-            },
-            {
-              "name": "Fidelity Index US P Acc",
-              "sedol": "BJS8SH1",
-              "price_p": 602.78
-            },
-            {
-              "name": "L&G UK Index Trust I Acc",
-              "sedol": "B0CNGN1",
-              "price_p": 578.7
-            }
-          ],
-          "note": "Unit or bid prices typed in by hand; ask to update them."
+          "name": "ETFs & funds",
+          "type": "prices"
         },
         {
           "name": "Markets",

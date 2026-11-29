@@ -1,0 +1,122 @@
+{
+ "updated": "2026-11-29T19:27+00:00",
+ "rows": [
+  {
+   "code": "VUSA",
+   "name": "Vanguard S&P 500",
+   "source": "alphavantage",
+   "price_p": null,
+   "change_pct": null,
+   "date": null,
+   "fresh": false
+  },
+  {
+   "code": "VERG",
+   "name": "Vanguard Developed Europe ex UK",
+   "source": "alphavantage",
+   "price_p": null,
+   "change_pct": null,
+   "date": null,
+   "fresh": false
+  },
+  {
+   "code": "VJPN",
+   "name": "Vanguard Japan",
+   "source": "alphavantage",
+   "price_p": null,
+   "change_pct": null,
+   "date": null,
+   "fresh": false
+  },
+  {
+   "code": "VFEM",
+   "name": "Vanguard Emerging Markets",
+   "source": "alphavantage",
+   "price_p": null,
+   "change_pct": null,
+   "date": null,
+   "fresh": false
+  },
+  {
+   "code": "VAPX",
+   "name": "Vanguard Asia Pacific ex Japan",
+   "source": "alphavantage",
+   "price_p": null,
+   "change_pct": null,
+   "date": null,
+   "fresh": false
+  },
+  {
+   "code": "VUKE",
+   "name": "Vanguard FTSE 100",
+   "source": "alphavantage",
+   "price_p": null,
+   "change_pct": null,
+   "date": null,
+   "fresh": false
+  },
+  {
+   "code": "VAGS",
+   "name": "Vanguard Global Aggregate Bond (GBP hedged)",
+   "source": "alphavantage",
+   "price_p": null,
+   "change_pct": null,
+   "date": null,
+   "fresh": false
+  },
+  {
+   "code": "SGLP",
+   "name": "Invesco Physical Gold ETC",
+   "source": "alphavantage",
+   "price_p": null,
+   "change_pct": null,
+   "date": null,
+   "fresh": false
+  },
+  {
+   "code": "BHZK8B0",
+   "name": "Fidelity Index Europe ex UK P Acc",
+   "source": "ft_fund",
+   "price_p": 288.15,
+   "change_pct": 0.7,
+   "date": "2026-11-27",
+   "fresh": true
+  },
+  {
+   "code": "BHZK8D2",
+   "name": "Fidelity Index Emerging Markets P Acc",
+   "source": "ft_fund",
+   "price_p": 251.89,
+   "change_pct": 1.88,
+   "date": "2026-11-27",
+   "fresh": true
+  },
+  {
+   "code": "BJS8SH1",
+   "name": "Fidelity Index US P Acc",
+   "source": "ft_fund",
+   "price_p": 602.78,
+   "change_pct": 0.72,
+   "date": "2026-11-27",
+   "fresh": true
+  },
+  {
+   "code": "B0CNGN1",
+   "name": "L&G UK Index Trust I Acc",
+   "source": "ft_fund",
+   "price_p": 578.7,
+   "change_pct": 0.92,
+   "date": "2026-11-27",
+   "fresh": true
+  },
+  {
+   "code": "Class 7",
+   "name": "Fidelity FutureWise Target 2055",
+   "source": "manual",
+   "price_p": 344.5,
+   "change_pct": null,
+   "date": "2026-11-29",
+   "fresh": true
+  }
+ ]
+}

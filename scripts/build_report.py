@@ -256,8 +256,13 @@ def block_manual_prices(b):
     return {"funds": b["funds"], "as_of": b["as_of"], "note": b.get("note", "")}
 
 
+def block_prices(b):
+    """Filled in on the page from prices.json (updated every 12 hours by prices.yml)."""
+    return {}
+
+
 HANDLERS = {"feed": block_feed, "search": block_search, "companies": block_companies,
-            "swap": block_swap, "etfs": block_etfs, "manual_prices": block_manual_prices, "sales": block_sales, "price": block_price}
+            "swap": block_swap, "prices": block_prices, "etfs": block_etfs, "manual_prices": block_manual_prices, "sales": block_sales, "price": block_price}
 
 
 def main():
