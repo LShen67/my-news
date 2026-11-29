@@ -157,6 +157,25 @@ def cap_per_source(items, limit, per_source):
     return out
 
 
+def youtube_highlight(y):
+    """Newest matching video from an official YouTube channel's public feed, within y['days'] days."""
+    xml = fetch("https://www.youtube.com/feeds/videos.xml?channel_id=" + y["channel"]).decode("utf-8", "replace")
+    cutoff = NOW - timedelta(days=y.get("days", 6))
+    found = []
+    for e in re.findall(r"(?s)<entry>(.*?)</entry>", xml):
+        title = html.unescape(re.search(r"<title>(.*?)</title>", e, re.S).group(1)).strip()
+        low = title.lower()
+        when = datetime.fromisoformat(re.search(r"<published>(.*?)</published>", e).group(1))
+        vid = re.search(r"<yt:videoId>(.*?)</yt:videoId>", e).group(1)
+        if when < cutoff or not any(m in low for m in y["must"]) or any(x in low for x in y.get("exclude", [])):
+            continue
+        penalty = 1 if any(x in low for x in y.get("prefer_not", [])) else 0
+        found.append((penalty, -when.timestamp(), {"title": title, "link": "https://www.youtube.com/watch?v=" + vid,
+                                                    "time": when.isoformat(), "channel": y["channel_name"]}))
+    found.sort(key=lambda f: (f[0], f[1]))
+    return found[0][2] if found else None
+
+
 def block_feed(b):
     items = []
     for f in b["feeds"]:
@@ -185,8 +204,14 @@ def block_feed(b):
         items += found
     if b.get("exclude"):
         items = [i for i in items if not any(x in i["title"].lower() for x in b["exclude"])]
-    return {"items": cap_per_source(recent(items, b["max_age_days"], b.get("rank_keywords") or b.get("keywords")),
-                                    b["limit"], b.get("max_per_source", 99))}
+    out = {"items": cap_per_source(recent(items, b["max_age_days"], b.get("rank_keywords") or b.get("keywords")),
+                                   b["limit"], b.get("max_per_source", 99))}
+    if b.get("youtube"):
+        try:
+            out["video"] = youtube_highlight(b["youtube"])
+        except Exception as e:
+            print("  YouTube feed failed:", type(e).__name__)
+    return out
 
 
 def keep_relevant(items, must=None, exclude=None, must_cs=None):

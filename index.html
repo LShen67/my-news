@@ -44,6 +44,10 @@
   .pf-row td { font-weight: 600; border-top: 2px solid #111111; border-bottom: 2px solid #111111; }
   .etf th.num { white-space: nowrap; }
   .etf-name { display: block; font-size: 12px; color: #666666; }
+  .video { display: table; width: 100%; padding: 6px 0 8px; border-bottom: 1px dotted #CCCCCC; margin-bottom: 2px; }
+  .video-play { display: table-cell; width: 34px; vertical-align: middle; font-size: 22px; }
+  .video-text { display: table-cell; vertical-align: middle; }
+  .video .title { font-size: 16px; }
   footer { font-size: 13px; color: #666666; padding: 18px 0 28px; }
   footer a, .note a { text-decoration: underline; }
 
@@ -62,6 +66,9 @@
     .block { background: var(--card); border: 0; border-radius: 14px; padding: 14px 16px; }
     .item + .item, .etf td { border-color: var(--line); }
     .block.wide { grid-column: 1 / -1; }
+    .video { border-color: var(--line); }
+    .video-play { color: #E0322B; }
+    .video:hover .title { text-decoration: underline; }
     .pf-row td { border-color: var(--ink); }
     .etf th, .etf-name { color: var(--soft); }
     .tag { background: var(--tagbg); border: 0; color: var(--accent); }
@@ -190,6 +197,10 @@
           '<p class="note"><a href="' + esc(b.link) + '" target="_blank" rel="noopener">Open the product page</a></p>';
       }
     } else {
+      if (b.video) {
+        h += '<a class="video" href="' + esc(b.video.link) + '" target="_blank" rel="noopener"><span class="video-play">▶</span>' +
+          '<span class="video-text"><span class="title">' + esc(b.video.title) + '</span><span class="meta">' + esc(b.video.channel) + ' on YouTube · ' + ago(b.video.time) + '</span></span></a>';
+      }
       if (!b.items || !b.items.length) { h += '<p class="empty">No new stories.</p>'; } else { h += items(b.items); }
       if (b.note && b.note.indexOf('none') === -1) { h += '<p class="note">' + esc(b.note) + '</p>'; }
     }

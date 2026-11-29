@@ -391,7 +391,21 @@
             "antonelli",
             "leclerc",
             "piastri"
-          ]
+          ],
+          "youtube": {
+            "channel": "UCB_qr75-ydFVKSF9Dmo6izg",
+            "channel_name": "FORMULA 1",
+            "days": 6,
+            "must": [
+              "race highlights"
+            ],
+            "exclude": [
+              "f2 ",
+              "f3 ",
+              "f1 academy",
+              "sprint"
+            ]
+          }
         },
         {
           "name": "Fulham (men's team)",
@@ -422,7 +436,24 @@
             "premier league",
             "silva",
             "manager"
-          ]
+          ],
+          "youtube": {
+            "channel": "UC2VLfz92cTT8jHIFOecC-LA",
+            "channel_name": "Fulham FC",
+            "days": 6,
+            "must": [
+              "highlights"
+            ],
+            "prefer_not": [
+              "extended"
+            ],
+            "exclude": [
+              "u21",
+              "u18",
+              "women",
+              "pl2"
+            ]
+          }
         }
       ]
     },
