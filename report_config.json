@@ -293,7 +293,7 @@
           "name": "Westminster",
           "type": "feed",
           "max_age_days": 7,
-          "limit": 6,
+          "limit": 3,
           "title_must": [
             "westminster"
           ],
@@ -317,13 +317,25 @@
           "also_search": [
             "\"Westminster City Council\" OR \"Westminster Council\""
           ],
-          "max_per_source": 2
+          "max_per_source": 2,
+          "rank_keywords": [
+            "westminster",
+            "council",
+            "pimlico",
+            "victoria",
+            "soho",
+            "mayfair",
+            "marylebone",
+            "residents",
+            "planning",
+            "street"
+          ]
         },
         {
           "name": "Nottingham: landlord news",
           "type": "feed",
           "max_age_days": 30,
-          "limit": 5,
+          "limit": 3,
           "title_any": [
             "landlord",
             "licensing",
@@ -364,7 +376,16 @@
           "also_search": [
             "\"Nottingham\" (landlord OR landlords OR \"selective licensing\" OR HMO OR \"private rented\" OR tenants) council"
           ],
-          "max_per_source": 2
+          "max_per_source": 2,
+          "rank_keywords": [
+            "nottingham",
+            "landlord",
+            "licensing",
+            "hmo",
+            "tenant",
+            "rent",
+            "council"
+          ]
         },
         {
           "name": "Property sold: Maunsel Street & Nottingham One",
