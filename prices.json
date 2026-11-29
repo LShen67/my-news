@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T22:28+00:00",
+ "updated": "2026-11-29T22:49+00:00",
  "rows": [
   {
    "code": "VUSA",
@@ -878,15 +878,15 @@
  ],
  "sectors": [
   {
-   "name": "Technology",
-   "weight": 29.2,
-   "day": 1.06,
-   "3m": -5.21,
+   "name": "Technology & communications",
+   "weight": 35.85,
+   "day": 1.04,
+   "3m": -5.01,
    "1y": 8.26,
    "since": 0.0
   },
   {
-   "name": "Financial Services",
+   "name": "Financials",
    "weight": 16.23,
    "day": 1.14,
    "3m": -5.81,
@@ -894,11 +894,19 @@
    "since": 0.0
   },
   {
-   "name": "Industrials",
-   "weight": 10.94,
-   "day": 1.04,
-   "3m": -5.16,
-   "1y": 8.51,
+   "name": "Industrials & materials",
+   "weight": 13.79,
+   "day": 1.12,
+   "3m": -5.73,
+   "1y": 8.74,
+   "since": 0.0
+  },
+  {
+   "name": "Consumer",
+   "weight": 12.82,
+   "day": 0.98,
+   "3m": -4.47,
+   "1y": 8.72,
    "since": 0.0
   },
   {
@@ -910,99 +918,19 @@
    "since": 0.0
   },
   {
-   "name": "Consumer Cyclical",
-   "weight": 7.76,
-   "day": 1.02,
-   "3m": -4.75,
-   "1y": 8.34,
+   "name": "Other (gold, bonds, property, cash)",
+   "weight": 7.24,
+   "day": 0.99,
+   "3m": -9.4,
+   "1y": -0.46,
    "since": 0.0
   },
   {
-   "name": "Communication Services",
-   "weight": 6.66,
-   "day": 0.95,
-   "3m": -4.14,
-   "1y": 8.24,
-   "since": 0.0
-  },
-  {
-   "name": "Consumer Defensive",
-   "weight": 5.07,
-   "day": 0.91,
-   "3m": -4.03,
-   "1y": 9.3,
-   "since": 0.0
-  },
-  {
-   "name": "Energy",
-   "weight": 3.5,
-   "day": 0.89,
-   "3m": -3.83,
-   "1y": 8.99,
-   "since": 0.0
-  },
-  {
-   "name": "Other",
-   "weight": 3.08,
-   "day": 1.05,
-   "3m": -5.12,
-   "1y": 8.66,
-   "since": 0.0
-  },
-  {
-   "name": "Basic Materials",
-   "weight": 2.85,
-   "day": 1.45,
-   "3m": -7.83,
-   "1y": 9.63,
-   "since": 0.0
-  },
-  {
-   "name": "Utilities",
-   "weight": 1.99,
-   "day": 0.74,
-   "3m": -3.45,
-   "1y": 8.97,
-   "since": 0.0
-  },
-  {
-   "name": "Gold",
-   "weight": 1.87,
-   "day": 1.63,
-   "3m": -21.63,
-   "1y": -15.36,
-   "since": 0.0
-  },
-  {
-   "name": "Bonds",
-   "weight": 1.82,
-   "day": -0.03,
-   "3m": -1.05,
-   "1y": 0.36,
-   "since": 0.0
-  },
-  {
-   "name": "Real Estate",
-   "weight": 0.36,
-   "day": 2.51,
-   "3m": -11.44,
-   "1y": 16.25,
-   "since": 0.0
-  },
-  {
-   "name": "Property",
-   "weight": 0.09,
-   "day": 0.59,
-   "3m": -4.41,
-   "1y": 0.68,
-   "since": 0.0
-  },
-  {
-   "name": "Cash",
-   "weight": 0.04,
-   "day": 0.78,
-   "3m": -4.01,
-   "1y": 7.83,
+   "name": "Energy & utilities",
+   "weight": 5.49,
+   "day": 0.84,
+   "3m": -3.69,
+   "1y": 8.98,
    "since": 0.0
   }
  ]
