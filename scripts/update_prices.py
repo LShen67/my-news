@@ -35,8 +35,8 @@ def alphavantage(symbol):
     return float(q["05. price"]), float(q["10. change percent"].rstrip("%")), q.get("07. latest trading day")
 
 
-def ft_fund(symbol):
-    page = fetch("https://markets.ft.com/data/funds/tearsheet/summary?s=" + urllib.parse.quote(symbol, safe=":"))
+def ft_fund(symbol, kind="funds"):
+    page = fetch("https://markets.ft.com/data/%s/tearsheet/summary?s=" % kind + urllib.parse.quote(symbol, safe=":"))
     m = re.search(r'Price \((\w+)\)</span><span class="mod-ui-data-list__value">([\d,\.]+)</span>', page)
     if not m:
         raise RuntimeError("no price on page")
@@ -94,15 +94,21 @@ def main():
         old = {r["code"]: r for r in json.load(open("prices.json", encoding="utf-8")).get("rows", [])}
     rows = []
     for h in cfg["holdings"]:
-        row = {"code": h["code"], "name": h["name"], "source": h["source"]}
+        row = {"code": h["code"], "name": h["name"], "source": h["source"], "account": h.get("account", "Main")}
         try:
             if h["source"] == "alphavantage":
                 price, pct, date = alphavantage(h["symbol"])
-                pence = price if h.get("unit") == "GBX" else price * 100
+                if h.get("unit") == "GBX":
+                    pence = price
+                elif h.get("unit") == "GBP":
+                    pence = price * 100
+                else:  # work out pence vs pounds from the price you gave
+                    ref = h.get("ref_p") or price * 100
+                    pence = price if abs(price - ref) < abs(price * 100 - ref) else price * 100
                 row.update(price_p=round(pence, 2), change_pct=round(pct, 2), date=date, fresh=True)
                 time.sleep(13)  # free tier: about 5 requests a minute
-            elif h["source"] == "ft_fund":
-                price, unit, pct, date = ft_fund(h["symbol"])
+            elif h["source"] in ("ft_fund", "ft_etf"):
+                price, unit, pct, date = ft_fund(h["symbol"], "etfs" if h["source"] == "ft_etf" else "funds")
                 pence = price if unit == "GBX" else price * 100
                 row.update(price_p=round(pence, 2), change_pct=pct, date=date, fresh=True)
                 time.sleep(3)
@@ -156,84 +162,88 @@ def main():
             row["perf"] = prev_perf
         rows.append(row)
         print(row)
-    out = {"updated": datetime.now(timezone.utc).isoformat(timespec="minutes"), "rows": rows}
+    out = {"updated": datetime.now(timezone.utc).isoformat(timespec="minutes"), "rows": rows, "accounts": []}
 
-    # Portfolio weights and day change. Unit counts come from the PORTFOLIO_UNITS secret and are
-    # never written to the repository; only % weights and the overall % change are published.
-    try:
-        units = json.loads(os.environ.get("PORTFOLIO_UNITS") or "{}")
-    except ValueError:
-        units = {}
-        print("PORTFOLIO_UNITS is not valid JSON")
-    if units:
-        vals = {r["code"]: units[r["code"]] * r["price_p"] / 100
-                for r in rows if r["code"] in units and r.get("price_p")}
+    # Per account: weights, day change, 1M/3M/1Y, change since tracking began, regions and sectors.
+    # Unit counts come from secrets and are never written to the repository; only % figures are published.
+    by_code = {r["code"]: r for r in rows}
+    for acc in cfg.get("accounts", [{"name": "Main", "units_env": "PORTFOLIO_UNITS"}]):
+        try:
+            units = json.loads(os.environ.get(acc["units_env"]) or "{}")
+        except ValueError:
+            units = {}
+            print(acc["units_env"], "is not valid JSON")
+        if not units:
+            continue
+        mine = [r for r in rows if r["account"] == acc["name"] and r["code"] in units and r.get("price_p")]
+        vals = {r["code"]: units[r["code"]] * r["price_p"] / 100 for r in mine}
         total = sum(vals.values())
-        if total:
-            before = sum(v / (1 + (next(r for r in rows if r["code"] == c).get("change_pct") or 0) / 100)
-                         for c, v in vals.items())
-            for r in rows:
-                if r["code"] in vals:
-                    r["weight"] = round(vals[r["code"]] / total * 100, 2)
-            out["portfolio_change_pct"] = round((total / before - 1) * 100, 2)
-            # Portfolio by region and by sector (weights only, no £)
-            reg, sec = {}, {}
-            by_code = {r["code"]: r for r in rows}
+        if not total:
+            continue
+        summary = {"name": acc["name"], "holdings": len(vals)}
+        for r in mine:
+            r["weight"] = round(vals[r["code"]] / total * 100, 2)
 
-            def add_region(name, w, v, r):
-                g = reg.setdefault(name, {"weight": 0.0, "v": 0.0, "before": 0.0, "before_1y": 0.0, "has_1y": True})
-                g["weight"] += w
-                g["v"] += v
-                g["before"] += v / (1 + (r.get("change_pct") or 0) / 100)
-                y = (r.get("perf") or {}).get("1y")
-                if y is None:
-                    g["has_1y"] = False
-                else:
-                    g["before_1y"] += v / (1 + y / 100)
+        def period_change(get):
+            parts = [(vals[r["code"]], get(r)) for r in mine]
+            if any(p is None for _, p in parts):
+                return None
+            return round((total / sum(v / (1 + p / 100) for v, p in parts) - 1) * 100, 2)
 
-            def add_sectors(sectors, w):
-                tot_s = sum(sectors.values())
-                for name, pct in sectors.items():
-                    sec[name] = sec.get(name, 0) + w * pct / tot_s
+        summary["day"] = period_change(lambda r: r.get("change_pct") or 0)
+        for key in ("1m", "3m", "1y"):  # same units held throughout (ignores buys/sells)
+            summary[key] = period_change(lambda r, k=key: (r.get("perf") or {}).get(k))
+        bases = (cfg.get("baseline") or {}).get("prices_p", {})
+        if all(c in bases for c in vals):
+            summary["since"] = round((total / sum(units[c] * bases[c] / 100 for c in vals) - 1) * 100, 2)
+            summary["since_date"] = acc.get("since_date") or cfg["baseline"]["date"]
 
-            for r in rows:
-                if r["code"] not in vals:
-                    continue
-                w = vals[r["code"]] / total * 100
-                lt = r.get("lookthrough")
-                if lt:
-                    # Split a fund-of-funds by its underlying holdings (from its factsheet)
-                    share = sum(lt["regions"].values())
-                    for name, pct in lt["regions"].items():
-                        part = pct / share
-                        add_region(name, w * part, vals[r["code"]] * part, r)
-                        proxy = by_code.get(lt.get("sector_proxies", {}).get(name, ""), {})
-                        if proxy.get("sectors"):
-                            add_sectors(proxy["sectors"], w * part)  # sector mix of a similar index fund
-                        else:
-                            sec[name if name == "Cash" else "Not broken down"] = sec.get(name if name == "Cash" else "Not broken down", 0) + w * part
-                    continue
-                add_region(r.get("region") or "Other", w, vals[r["code"]], r)
-                if r.get("asset") or not r.get("sectors"):
-                    sec[r.get("asset") or "Not broken down"] = sec.get(r.get("asset") or "Not broken down", 0) + w
-                else:
-                    add_sectors(r["sectors"], w)
-            out["regions"] = sorted([{"name": k, "weight": round(g["weight"], 2),
+        reg, sec = {}, {}
+
+        def add_region(name, w, v, r):
+            g = reg.setdefault(name, {"weight": 0.0, "v": 0.0, "before": 0.0, "before_1y": 0.0, "has_1y": True})
+            g["weight"] += w
+            g["v"] += v
+            g["before"] += v / (1 + (r.get("change_pct") or 0) / 100)
+            y = (r.get("perf") or {}).get("1y")
+            if y is None:
+                g["has_1y"] = False
+            else:
+                g["before_1y"] += v / (1 + y / 100)
+
+        def add_sectors(sectors, w):
+            tot_s = sum(sectors.values())
+            for name, pct in sectors.items():
+                sec[name] = sec.get(name, 0) + w * pct / tot_s
+
+        for r in mine:
+            w = vals[r["code"]] / total * 100
+            lt = r.get("lookthrough")
+            if lt:  # split a fund-of-funds by its underlying holdings (from its factsheet)
+                share = sum(lt["regions"].values())
+                for name, pct in lt["regions"].items():
+                    part = pct / share
+                    add_region(name, w * part, vals[r["code"]] * part, r)
+                    proxy = by_code.get(lt.get("sector_proxies", {}).get(name, ""), {})
+                    if proxy.get("sectors"):
+                        add_sectors(proxy["sectors"], w * part)  # sector mix of a similar index fund
+                    else:
+                        k = "Cash" if name == "Cash" else "Not broken down"
+                        sec[k] = sec.get(k, 0) + w * part
+                continue
+            add_region(r.get("region") or "Other", w, vals[r["code"]], r)
+            if r.get("asset") or not r.get("sectors"):
+                k = r.get("asset") or "Not broken down"
+                sec[k] = sec.get(k, 0) + w
+            else:
+                add_sectors(r["sectors"], w)
+        summary["regions"] = sorted([{"name": k, "weight": round(g["weight"], 2),
                                       "day": round((g["v"] / g["before"] - 1) * 100, 2),
                                       "1y": round((g["v"] / g["before_1y"] - 1) * 100, 2) if g["has_1y"] else None}
                                      for k, g in reg.items()], key=lambda x: -x["weight"])
-            out["sectors"] = sorted([{"name": k, "weight": round(v, 2)} for k, v in sec.items()], key=lambda x: -x["weight"])
-            bases = (cfg.get("baseline") or {}).get("prices_p", {})
-            if all(c in bases for c in vals):
-                base_total = sum(units[c] * bases[c] / 100 for c in vals)
-                out["portfolio_since"] = round((total / base_total - 1) * 100, 2)
-                out["since_date"] = cfg["baseline"]["date"]
-            for key in ("1m", "3m", "1y"):  # same units held throughout (ignores buys/sells)
-                parts = [(v, (next(r for r in rows if r["code"] == c).get("perf") or {}).get(key)) for c, v in vals.items()]
-                if all(p is not None for _, p in parts):
-                    out["portfolio_" + key] = round((total / sum(v / (1 + p / 100) for v, p in parts) - 1) * 100, 2)
-            out["portfolio_holdings"] = len(vals)
-            print("Portfolio day change %.2f%% across %d holdings" % (out["portfolio_change_pct"], len(vals)))
+        summary["sectors"] = sorted([{"name": k, "weight": round(v, 2)} for k, v in sec.items()], key=lambda x: -x["weight"])
+        out["accounts"].append(summary)
+        print("%s: day %s%% across %d holdings" % (acc["name"], summary["day"], len(vals)))
     with open("prices.json", "w", encoding="utf-8") as f:
         json.dump(out, f, indent=1)
 

@@ -9,13 +9,14 @@ concurrency: report-json
 jobs:
   prices:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - run: python scripts/update_prices.py
         env:
           ALPHAVANTAGE_API_KEY: ${{ secrets.ALPHAVANTAGE_API_KEY }}
           PORTFOLIO_UNITS: ${{ secrets.PORTFOLIO_UNITS }}
+          JISA_UNITS: ${{ secrets.JISA_UNITS }}
       - name: Commit if changed
         run: |
           git config user.name "my-news-bot"

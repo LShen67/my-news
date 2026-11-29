@@ -7,7 +7,8 @@
       "symbol": "VUSA.LON",
       "unit": "GBP",
       "ft": "etfs/VUSA:LSE:GBP",
-      "region": "United States"
+      "region": "United States",
+      "account": "Main"
     },
     {
       "code": "VERG",
@@ -16,7 +17,8 @@
       "symbol": "VERG.LON",
       "unit": "GBP",
       "ft": "etfs/VERG:LSE:GBP",
-      "region": "Europe ex UK"
+      "region": "Europe ex UK",
+      "account": "Main"
     },
     {
       "code": "VJPN",
@@ -25,7 +27,8 @@
       "symbol": "VJPN.LON",
       "unit": "GBP",
       "ft": "etfs/VJPN:LSE:GBP",
-      "region": "Japan"
+      "region": "Japan",
+      "account": "Main"
     },
     {
       "code": "VFEM",
@@ -34,7 +37,8 @@
       "symbol": "VFEM.LON",
       "unit": "GBP",
       "ft": "etfs/VFEM:LSE:GBP",
-      "region": "Emerging markets"
+      "region": "Emerging markets",
+      "account": "Main"
     },
     {
       "code": "VAPX",
@@ -43,7 +47,8 @@
       "symbol": "VAPX.LON",
       "unit": "GBP",
       "ft": "etfs/VAPX:LSE:GBP",
-      "region": "Asia Pacific ex Japan"
+      "region": "Asia Pacific ex Japan",
+      "account": "Main"
     },
     {
       "code": "VUKE",
@@ -52,7 +57,8 @@
       "symbol": "VUKE.LON",
       "unit": "GBP",
       "ft": "etfs/VUKE:LSE:GBP",
-      "region": "United Kingdom"
+      "region": "United Kingdom",
+      "account": "Main"
     },
     {
       "code": "VAGS",
@@ -61,8 +67,9 @@
       "symbol": "VAGS.LON",
       "unit": "GBP",
       "ft": "etfs/VAGS:LSE:GBP",
-      "region": "Global bonds",
-      "asset": "Bonds"
+      "region": "Bonds",
+      "asset": "Bonds",
+      "account": "Main"
     },
     {
       "code": "SGLP",
@@ -72,7 +79,8 @@
       "unit": "GBX",
       "ft": "etfs/SGLP:LSE:GBX",
       "region": "Gold",
-      "asset": "Gold"
+      "asset": "Gold",
+      "account": "Main"
     },
     {
       "code": "BHZK8B0",
@@ -80,7 +88,8 @@
       "source": "ft_fund",
       "symbol": "GB00BHZK8B07:GBX",
       "ft": "funds/GB00BHZK8B07:GBX",
-      "region": "Europe ex UK"
+      "region": "Europe ex UK",
+      "account": "Main"
     },
     {
       "code": "BHZK8D2",
@@ -88,7 +97,8 @@
       "source": "ft_fund",
       "symbol": "GB00BHZK8D21:GBX",
       "ft": "funds/GB00BHZK8D21:GBX",
-      "region": "Emerging markets"
+      "region": "Emerging markets",
+      "account": "Main"
     },
     {
       "code": "BJS8SH1",
@@ -96,7 +106,8 @@
       "source": "ft_fund",
       "symbol": "GB00BJS8SH10:GBP",
       "ft": "funds/GB00BJS8SH10:GBP",
-      "region": "United States"
+      "region": "United States",
+      "account": "Main"
     },
     {
       "code": "B0CNGN1",
@@ -104,7 +115,8 @@
       "source": "ft_fund",
       "symbol": "GB00B0CNGN12:GBP",
       "ft": "funds/GB00B0CNGN12:GBP",
-      "region": "United Kingdom"
+      "region": "United Kingdom",
+      "account": "Main"
     },
     {
       "code": "Class 7",
@@ -136,7 +148,113 @@
           "United Kingdom": "VUKE",
           "Asia Pacific ex Japan": "VAPX"
         }
-      }
+      },
+      "account": "Main"
+    },
+    {
+      "code": "J-BRCE",
+      "name": "BlackRock Continental European D Acc",
+      "source": "ft_fund",
+      "symbol": "GB00B4VY9893:GBP",
+      "ft": "funds/GB00B4VY9893:GBP",
+      "region": "Europe ex UK",
+      "account": "Junior ISA"
+    },
+    {
+      "code": "J-FIEM",
+      "name": "Fidelity Index Emerging Markets P Acc",
+      "source": "ft_fund",
+      "symbol": "GB00BHZK8D21:GBX",
+      "ft": "funds/GB00BHZK8D21:GBX",
+      "region": "Emerging markets",
+      "account": "Junior ISA"
+    },
+    {
+      "code": "J-FUQA",
+      "name": "Fidelity US Quality Income ETF (FUQA)",
+      "source": "ft_etf",
+      "symbol": "FUQA:LSE:GBX",
+      "ft": "etfs/FUQA:LSE:GBX",
+      "region": "United States",
+      "account": "Junior ISA"
+    },
+    {
+      "code": "J-FSAP",
+      "name": "First State Asia Pacific Leaders B Acc",
+      "source": "ft_fund",
+      "symbol": "GB0033874768:GBP",
+      "ft": "funds/GB0033874768:GBP",
+      "region": "Asia Pacific ex Japan",
+      "account": "Junior ISA"
+    },
+    {
+      "code": "J-IVHY",
+      "name": "Invesco High Yield (UK) Z Acc",
+      "source": "ft_fund",
+      "symbol": "GB00B8N45980:GBX",
+      "ft": "funds/GB00B8N45980:GBX",
+      "region": "Bonds",
+      "asset": "Bonds",
+      "account": "Junior ISA"
+    },
+    {
+      "code": "J-ISF",
+      "name": "iShares Core FTSE 100 Dist (ISF)",
+      "source": "ft_etf",
+      "symbol": "ISF:LSE:GBX",
+      "ft": "etfs/ISF:LSE:GBX",
+      "region": "United Kingdom",
+      "account": "Junior ISA"
+    },
+    {
+      "code": "J-IUSA",
+      "name": "iShares Core S&P 500 Dist (IUSA)",
+      "source": "alphavantage",
+      "symbol": "IUSA.LON",
+      "ref_p": 5542.25,
+      "ft": "etfs/VUSA:LSE:GBP",
+      "ft_note": "returns and sectors from VUSA (same index)",
+      "region": "United States",
+      "account": "Junior ISA"
+    },
+    {
+      "code": "J-CUKX",
+      "name": "iShares Core FTSE 100 Acc (CUKX)",
+      "source": "ft_etf",
+      "symbol": "CUKX:LSE:GBX",
+      "ft": "etfs/CUKX:LSE:GBX",
+      "region": "United Kingdom",
+      "account": "Junior ISA"
+    },
+    {
+      "code": "J-JPHY",
+      "name": "JPM Global High Yield Bond C Acc",
+      "source": "ft_fund",
+      "symbol": "GB00B235QY15:GBX",
+      "ft": "funds/GB00B235QY15:GBX",
+      "region": "Bonds",
+      "asset": "Bonds",
+      "account": "Junior ISA"
+    },
+    {
+      "code": "J-LGSB",
+      "name": "L&G Strategic Bond I Inc",
+      "source": "ft_fund",
+      "symbol": "GB00B1TWMY10:GBP",
+      "ft": "funds/GB00B1TWMY10:GBP",
+      "region": "Bonds",
+      "asset": "Bonds",
+      "account": "Junior ISA"
+    },
+    {
+      "code": "J-PMPE",
+      "name": "Premier Miton Pan European Property C Acc",
+      "source": "ft_fund",
+      "symbol": "GB00B65PFY02:GBP",
+      "ft": "funds/GB00B65PFY02:GBP",
+      "region": "Europe incl. UK (property)",
+      "asset": "Property",
+      "account": "Junior ISA"
     }
   ],
   "baseline": {
@@ -155,7 +273,29 @@
       "BHZK8D2": 251.89,
       "BJS8SH1": 602.78,
       "B0CNGN1": 578.7,
-      "Class 7": 344.5
+      "Class 7": 344.5,
+      "J-BRCE": 4488.24,
+      "J-FIEM": 251.89,
+      "J-FUQA": 1240.5,
+      "J-FSAP": 1234.5,
+      "J-IVHY": 404.42,
+      "J-ISF": 1045.0,
+      "J-IUSA": 5542.25,
+      "J-CUKX": 22155.0,
+      "J-JPHY": 174.0,
+      "J-LGSB": 51.75,
+      "J-PMPE": 119.8
     }
-  }
+  },
+  "accounts": [
+    {
+      "name": "Main",
+      "units_env": "PORTFOLIO_UNITS"
+    },
+    {
+      "name": "Junior ISA",
+      "units_env": "JISA_UNITS",
+      "since_date": "2026-11-29"
+    }
+  ]
 }
