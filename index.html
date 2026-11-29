@@ -234,6 +234,8 @@
   }
 
   // ETF & fund prices come from prices.json (refreshed every 12 hours)
+  // weights as whole numbers; anything that would round to 0 shows as <1%
+  function pct0(w) { return Math.round(w) === 0 ? '&lt;1%' : Math.round(w) + '%'; }
   function pctCell(v) {
     if (v === null || v === undefined) { return '<td class="num"></td>'; }
     return '<td class="num ' + (v > 0 ? 'down' : v < 0 ? 'up' : '') + '">' + (v > 0 ? '+' : '') + v.toFixed(1) + '%</td>';
@@ -252,7 +254,7 @@
   function priceRow(r, hasW) {
     var extra = (r.source === 'estimate' ? ' · estimate' : '') + (r.fresh ? '' : ' · not refreshed since ' + (r.date ? day(r.date) : '?'));
     return '<tr><td>' + esc(r.name) + '<span class="etf-name">' + esc(r.account || '') + extra + '</span></td>' +
-      (hasW ? '<td class="num">' + (r.weight === undefined ? '' : r.weight.toFixed(1) + '%') + '</td>' : '') +
+      (hasW ? '<td class="num">' + (r.weight === undefined ? '' : pct0(r.weight)) + '</td>' : '') +
       cells(r.change_pct, r.perf || {}, r.since, 'returns') + '</tr>';
   }
   function showPrices(data) {
@@ -272,7 +274,7 @@
         shown.push(x);
         var cls = g === 0 ? ' class="pf-row"' : (x.name === 'Liquid' || x.name === 'Long-term' ? ' class="grp"' : ' class="acct"');
         var label = x.name === 'Liquid' ? 'Investment ISA (liquid)' : x.name === 'Long-term' ? 'Long-term (Pension + Junior ISA)' : x.name;
-        h += '<tr' + cls + '><td>' + esc(label) + '</td><td class="num">' + x.weight.toFixed(1) + '%</td>' + cells(x.day, x, x.since, 'full') + '</tr>';
+        h += '<tr' + cls + '><td>' + esc(label) + '</td><td class="num">' + pct0(x.weight) + '</td>' + cells(x.day, x, x.since, 'full') + '</tr>';
       }
       h += '</table></div>';
     }
@@ -282,7 +284,7 @@
       for (var a = 0; a < rowsIn.length; a++) {
         var q = rowsIn[a];
         if (q.weight < 0.05) { continue; }
-        t += '<tr><td>' + esc(q.name) + '</td><td class="num">' + q.weight.toFixed(1) + '%</td>' + cells(q.day, q, q.since, cols) + '</tr>';
+        t += '<tr><td>' + esc(q.name) + '</td><td class="num">' + pct0(q.weight) + '</td>' + cells(q.day, q, q.since, cols) + '</tr>';
       }
       return t + '</table></div>';
     }
