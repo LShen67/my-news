@@ -5,15 +5,19 @@
       "name": "1. Credit market update",
       "blocks": [
         {
-          "name": "FCA: consumer credit",
+          "name": "Regulation & consumer credit",
           "type": "feed",
           "max_age_days": 14,
-          "limit": 6,
+          "limit": 7,
           "feeds": [
-            "https://www.fca.org.uk/news/rss.xml"
+            "https://www.fca.org.uk/news/rss.xml",
+            "https://www.bankofengland.co.uk/rss/news",
+            "https://www.moneysavingexpert.com/news/feeds/news.rss",
+            "https://feeds.bbci.co.uk/news/business/rss.xml"
           ],
           "keywords": [
-            "credit",
+            "consumer credit",
+            "credit card",
             "lend",
             "loan",
             "borrow",
@@ -24,11 +28,16 @@
             "consumer duty",
             "affordab",
             "overdraft",
-            "interest"
+            "credit score",
+            "credit rating",
+            "ombudsman",
+            "household finance",
+            "arrears"
           ],
           "also_search": [
             "FCA \"consumer credit\""
-          ]
+          ],
+          "max_per_source": 2
         },
         {
           "name": "Lenders",
@@ -194,10 +203,9 @@
         },
         {
           "name": "Credit bureaus",
-          "type": "search",
+          "type": "feed",
           "max_age_days": 14,
           "limit": 5,
-          "q": "Experian OR Equifax OR TransUnion UK credit",
           "title_must": [
             "experian",
             "equifax",
@@ -222,7 +230,22 @@
             "(tru)",
             "(efx)",
             "up 6%"
-          ]
+          ],
+          "feeds": [
+            "https://www.moneysavingexpert.com/news/feeds/news.rss",
+            "https://feeds.bbci.co.uk/news/business/rss.xml"
+          ],
+          "keywords": [
+            "experian",
+            "equifax",
+            "transunion",
+            "credit reference",
+            "credit score"
+          ],
+          "also_search": [
+            "Experian OR Equifax OR TransUnion UK credit"
+          ],
+          "max_per_source": 2
         },
         {
           "name": "2-year swap rate",
@@ -235,20 +258,39 @@
       "blocks": [
         {
           "name": "Westminster",
-          "type": "search",
+          "type": "feed",
           "max_age_days": 7,
           "limit": 6,
-          "q": "\"Westminster City Council\" OR \"Westminster Council\"",
           "title_must": [
             "westminster"
-          ]
+          ],
+          "feeds": [
+            "https://www.mylondon.news/news/?service=rss",
+            "https://www.standard.co.uk/news/london/rss",
+            "https://feeds.bbci.co.uk/news/england/london/rss.xml"
+          ],
+          "keywords": [
+            "westminster",
+            "pimlico",
+            "victoria",
+            "soho",
+            "mayfair",
+            "marylebone",
+            "belgravia",
+            "oxford street",
+            "regent street",
+            "covent garden"
+          ],
+          "also_search": [
+            "\"Westminster City Council\" OR \"Westminster Council\""
+          ],
+          "max_per_source": 2
         },
         {
           "name": "Nottingham: landlord news",
-          "type": "search",
+          "type": "feed",
           "max_age_days": 30,
           "limit": 5,
-          "q": "\"Nottingham\" (landlord OR landlords OR \"selective licensing\" OR HMO OR \"private rented\" OR tenants) council",
           "title_any": [
             "landlord",
             "licensing",
@@ -268,7 +310,28 @@
           ],
           "title_or_source_must": [
             "nottingham"
-          ]
+          ],
+          "feeds": [
+            "https://www.nottinghampost.com/news/?service=rss",
+            "https://www.landlordtoday.co.uk/rss",
+            "https://www.propertyindustryeye.com/feed/"
+          ],
+          "keywords": [
+            "landlord",
+            "licensing",
+            "hmo",
+            "rented",
+            "tenant",
+            "letting",
+            "renters"
+          ],
+          "feed_must": [
+            "nottingham"
+          ],
+          "also_search": [
+            "\"Nottingham\" (landlord OR landlords OR \"selective licensing\" OR HMO OR \"private rented\" OR tenants) council"
+          ],
+          "max_per_source": 2
         },
         {
           "name": "Property sold: Maunsel Street & Nottingham One",
@@ -285,22 +348,33 @@
           "name": "Formula 1",
           "type": "feed",
           "max_age_days": 7,
-          "limit": 5,
+          "limit": 6,
           "feeds": [
-            "https://feeds.bbci.co.uk/sport/formula1/rss.xml"
-          ]
+            "https://feeds.bbci.co.uk/sport/formula1/rss.xml",
+            "https://www.autosport.com/rss/f1/news/",
+            "https://www.motorsport.com/rss/f1/news/",
+            "https://www.theguardian.com/sport/formulaone/rss"
+          ],
+          "max_per_source": 2
         },
         {
           "name": "Fulham (men's team)",
           "type": "feed",
-          "max_age_days": 7,
-          "limit": 5,
+          "max_age_days": 10,
+          "limit": 6,
           "feeds": [
-            "https://feeds.bbci.co.uk/sport/football/teams/fulham/rss.xml"
+            "https://feeds.bbci.co.uk/sport/football/teams/fulham/rss.xml",
+            "https://www.theguardian.com/football/fulham/rss",
+            "https://www.skysports.com/rss/12040",
+            "https://www.football.london/fulham-fc/?service=rss"
           ],
           "exclude": [
             "women"
-          ]
+          ],
+          "keywords": [
+            "fulham"
+          ],
+          "max_per_source": 2
         }
       ]
     },

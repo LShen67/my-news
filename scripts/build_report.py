@@ -9,6 +9,7 @@ import io
 import json
 import os
 import re
+import time
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -35,13 +36,13 @@ def clean(text, limit=None):
 
 def rss(url):
     root = ET.fromstring(fetch(url))
+    channel = clean(root.findtext("channel/title") or "")
     out = []
     for it in root.iter("item"):
         title = clean(it.findtext("title"))
         link = (it.findtext("link") or "").strip()
         src = it.find("source")
-        source = clean(src.text) if src is not None and src.text else (
-            "BBC Sport" if "bbc" in url else "FCA" if "fca.org.uk" in url else "")
+        source = clean(src.text) if src is not None and src.text else source_name(url, channel)
         if source and title.endswith(" - " + source):
             title = title[: -len(source) - 3]
         try:
@@ -55,7 +56,22 @@ def rss(url):
     return out
 
 
+NAMES = {"bbc.co.uk/sport": "BBC Sport", "bbci.co.uk/sport": "BBC Sport", "bbci.co.uk/news": "BBC News",
+         "fca.org.uk": "FCA", "bankofengland": "Bank of England", "moneysavingexpert": "MoneySavingExpert",
+         "autosport": "Autosport", "motorsport.com": "Motorsport.com", "theguardian": "The Guardian",
+         "skysports": "Sky Sports", "mylondon": "MyLondon", "standard.co.uk": "Evening Standard",
+         "nottinghampost": "Nottingham Post", "landlordtoday": "Landlord Today", "propertyindustryeye": "Property Industry Eye", "football.london": "football.london"}
+
+
+def source_name(url, channel=""):
+    for k, v in NAMES.items():
+        if k in url:
+            return v
+    return channel[:40]
+
+
 def google(q, days=None):
+    time.sleep(1)  # be gentle with Google News
     if days:
         q = "%s when:%dd" % (q, days)  # ask Google News for recent stories only
     return rss("https://news.google.com/rss/search?" + urllib.parse.urlencode(
@@ -83,17 +99,49 @@ def recent(items, days):
     return out
 
 
+def cap_per_source(items, limit, per_source):
+    """Pick the newest stories, but no more than per_source from any one outlet."""
+    out, count = [], {}
+    for i in items:
+        k = (i.get("source") or "").lower()
+        if count.get(k, 0) >= per_source:
+            continue
+        count[k] = count.get(k, 0) + 1
+        out.append(i)
+        if len(out) >= limit:
+            break
+    return out
+
+
 def block_feed(b):
     items = []
     for f in b["feeds"]:
-        items += rss(f)
-    if b.get("keywords"):
-        items = [i for i in items if any(k in (i["title"] + " " + i["summary"]).lower() for k in b["keywords"])]
+        try:
+            got = rss(f)
+        except Exception as e:  # one broken feed shouldn't empty the box
+            print("  feed failed:", f, type(e).__name__)
+            continue
+        if b.get("keywords"):
+            got = [i for i in got if any(k in (i["title"] + " " + i["summary"]).lower() for k in b["keywords"])]
+        if b.get("feed_must"):
+            got = [i for i in got if any(k in (i["title"] + " " + i["summary"] + " " + i["source"]).lower() for k in b["feed_must"])]
+        items += got
     for q in b.get("also_search", []):
-        items += google(q, b["max_age_days"])
+        try:
+            found = keep_relevant(google(q, b["max_age_days"]), b.get("title_must"))
+        except Exception as e:
+            print("  search failed:", q, type(e).__name__)
+            continue
+        if b.get("title_any"):
+            found = [i for i in found if any(k in i["title"].lower() for k in b["title_any"])]
+        if b.get("title_or_source_must"):
+            found = [i for i in found if any(k in (i["title"] + " " + i["source"]).lower() for k in b["title_or_source_must"])]
+        if b.get("keywords") and b.get("search_uses_keywords"):
+            found = [i for i in found if any(k in i["title"].lower() for k in b["keywords"])]
+        items += found
     if b.get("exclude"):
         items = [i for i in items if not any(x in i["title"].lower() for x in b["exclude"])]
-    return {"items": recent(items, b["max_age_days"])[: b["limit"]]}
+    return {"items": cap_per_source(recent(items, b["max_age_days"]), b["limit"], b.get("max_per_source", 99))}
 
 
 def keep_relevant(items, must=None, exclude=None, must_cs=None):
@@ -118,7 +166,12 @@ def block_search(b):
 def block_companies(b):
     items = []
     for c in b["companies"]:
-        found = keep_relevant(google(c["q"], b["max_age_days"]), c.get("title_must"),
+        try:
+            raw = google(c["q"], b["max_age_days"])
+        except Exception as e:  # one company's search failing shouldn't empty the box
+            print("  search failed:", c["name"], type(e).__name__)
+            continue
+        found = keep_relevant(raw, c.get("title_must"),
                               (c.get("exclude") or []) + b.get("exclude_all", []), c.get("title_must_cs"))
         found = [i for i in found if not any(x in i["source"].lower() for x in b.get("exclude_sources", []))]
         if c.get("title_any"):
