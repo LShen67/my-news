@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T19:30+00:00",
+ "updated": "2026-11-29T19:37+00:00",
  "rows": [
   {
    "code": "VUSA",
@@ -112,11 +112,14 @@
   {
    "code": "Class 7",
    "name": "Fidelity FutureWise Target 2055",
-   "source": "manual",
+   "source": "estimate",
    "price_p": 344.5,
-   "change_pct": null,
-   "date": "2026-11-29",
-   "fresh": true
+   "change_pct": 0.78,
+   "date": "2026-11-27",
+   "fresh": true,
+   "base_price_p": 344.5,
+   "applied_date": "2026-11-27",
+   "note": "estimate from Class 9, real price 344.50p on 2026-11-29"
   }
  ]
 }
