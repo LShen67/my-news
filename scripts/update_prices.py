@@ -213,51 +213,61 @@ def main():
         out["groups"] = [g for g in groups if g]
         out["since_date"] = cfg["baseline"]["date"]
 
-        # Whole portfolio by region and by sector
+        # Whole portfolio by region and by sector, with each slice's Day / 1M / 3M / 1Y / since change.
+        # A slice's change is the value-weighted change of the holdings (or parts of holdings) in it.
+        PERIODS = {"day": lambda r: r.get("change_pct") or 0,
+                   "1m": lambda r: (r.get("perf") or {}).get("1m"),
+                   "3m": lambda r: (r.get("perf") or {}).get("3m"),
+                   "1y": lambda r: (r.get("perf") or {}).get("1y"),
+                   "since": lambda r: r.get("since")}
         reg, sec = {}, {}
 
-        def add_region(name, w, v, r):
-            g = reg.setdefault(name, {"weight": 0.0, "v": 0.0, "before": 0.0, "before_1y": 0.0, "has_1y": True})
-            g["weight"] += w
-            g["v"] += v
-            g["before"] += v / (1 + (r.get("change_pct") or 0) / 100)
-            y = (r.get("perf") or {}).get("1y")
-            if y is None:
-                g["has_1y"] = False
-            else:
-                g["before_1y"] += v / (1 + y / 100)
+        def add(buckets, name, v, r):
+            b = buckets.setdefault(name, {"v": 0.0, "parts": []})
+            b["v"] += v
+            b["parts"].append((v, r))
 
-        def add_sectors(sectors, w):
+        def add_sectors(sectors, v, r):
             tot_s = sum(sectors.values())
             for name, pct in sectors.items():
-                sec[name] = sec.get(name, 0) + w * pct / tot_s
+                add(sec, name, v * pct / tot_s, r)
 
         for r in mine:
-            w = vals[r["code"]] / total * 100
+            v = vals[r["code"]]
             lt = r.get("lookthrough")
             if lt:  # split a fund-of-funds by its underlying holdings (from its factsheet)
                 share = sum(lt["regions"].values())
                 for name, pct in lt["regions"].items():
-                    part = pct / share
-                    add_region(name, w * part, vals[r["code"]] * part, r)
+                    part = v * pct / share
+                    add(reg, name, part, r)
                     proxy = by_code.get(lt.get("sector_proxies", {}).get(name, ""), {})
                     if proxy.get("sectors"):
-                        add_sectors(proxy["sectors"], w * part)  # sector mix of a similar index fund
+                        add_sectors(proxy["sectors"], part, r)  # sector mix of a similar index fund
                     else:
-                        k = "Cash" if name == "Cash" else "Not broken down"
-                        sec[k] = sec.get(k, 0) + w * part
+                        add(sec, "Cash" if name == "Cash" else "Not broken down", part, r)
                 continue
-            add_region(r.get("region") or "Other", w, vals[r["code"]], r)
+            add(reg, r.get("region") or "Other", v, r)
             if r.get("asset") or not r.get("sectors"):
-                k = r.get("asset") or "Not broken down"
-                sec[k] = sec.get(k, 0) + w
+                add(sec, r.get("asset") or "Not broken down", v, r)
             else:
-                add_sectors(r["sectors"], w)
-        out["regions"] = sorted([{"name": k, "weight": round(g["weight"], 2),
-                                  "day": round((g["v"] / g["before"] - 1) * 100, 2),
-                                  "1y": round((g["v"] / g["before_1y"] - 1) * 100, 2) if g["has_1y"] else None}
-                                 for k, g in reg.items()], key=lambda x: -x["weight"])
-        out["sectors"] = sorted([{"name": k, "weight": round(v, 2)} for k, v in sec.items()], key=lambda x: -x["weight"])
+                add_sectors(r["sectors"], v, r)
+
+        def table(buckets):
+            out_rows = []
+            for name, b in buckets.items():
+                row = {"name": name, "weight": round(b["v"] / total * 100, 2)}
+                for key, get in PERIODS.items():
+                    have = [(x, get(r)) for x, r in b["parts"] if get(r) is not None]
+                    hv = sum(x for x, _ in have)
+                    if b["v"] - hv > 0.03 * b["v"] or not hv:
+                        row[key] = None
+                    else:
+                        row[key] = round((hv / sum(x / (1 + p / 100) for x, p in have) - 1) * 100, 2)
+                out_rows.append(row)
+            return sorted(out_rows, key=lambda x: -x["weight"])
+
+        out["regions"] = table(reg)
+        out["sectors"] = table(sec)
         print("Whole portfolio: day %s%% across %d holdings" % (out["groups"][0]["day"], len(mine)))
     with open("prices.json", "w", encoding="utf-8") as f:
         json.dump(out, f, indent=1)
