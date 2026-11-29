@@ -304,5 +304,29 @@
   "units_env": [
     "PORTFOLIO_UNITS",
     "JISA_UNITS"
+  ],
+  "watch": [
+    {
+      "code": "QFIN",
+      "name": "Qfin Holdings (Qifu Technology)",
+      "ft": "QFIN:NSQ"
+    },
+    {
+      "code": "COF",
+      "name": "Capital One Financial",
+      "ft": "COF:NYQ"
+    }
+  ],
+  "fx": [
+    {
+      "code": "USD",
+      "label": "US dollar (ECB rate)",
+      "symbol": "$"
+    },
+    {
+      "code": "CNY",
+      "label": "Chinese yuan (ECB rate)",
+      "symbol": "¥"
+    }
   ]
 }

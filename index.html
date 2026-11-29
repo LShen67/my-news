@@ -263,6 +263,22 @@
     var since = data.since_date ? day(data.since_date) : 'start';
     var hasW = !!(data.groups && data.groups.length);
     var h = '';
+    // Shares I watch and £ exchange rates, each with its daily change
+    var wl = data.watch || [], fx = data.fx || [];
+    if (wl.length || fx.length) {
+      h += '<h4 class="acc-title">Shares &amp; currencies</h4><div class="tbl-scroll"><table class="etf"><tr><th></th><th class="num">Price</th><th class="num">Day</th></tr>';
+      for (var w = 0; w < wl.length; w++) {
+        var sw = wl[w], cs = sw.currency === 'USD' ? '$' : sw.currency === 'GBP' ? '£' : '';
+        h += '<tr><td>' + esc(sw.code) + '<span class="etf-name">' + esc(sw.name) + (sw.date ? ' · ' + day(sw.date) : '') + (sw.fresh ? '' : ' · not refreshed') + '</span></td>' +
+          '<td class="num">' + cs + sw.price.toFixed(2) + (cs ? '' : ' ' + esc(sw.currency)) + '</td>' + pctCell(sw.change_pct) + '</tr>';
+      }
+      for (var f = 0; f < fx.length; f++) {
+        var r = fx[f];
+        h += '<tr><td>£1 in ' + r.symbol + '<span class="etf-name">' + esc(r.label) + ' · ' + day(r.date) + (r.fresh ? '' : ' · not refreshed') + '</span></td>' +
+          '<td class="num">' + r.symbol + r.rate.toFixed(4) + '</td>' + pctCell(r.change_pct) + '</tr>';
+      }
+      h += '</table></div>';
+    }
     if (hasW) {
       h += '<h4 class="acc-title">Summary</h4><div class="tbl-scroll"><table class="etf">' + heads('Group', since, 'full');
       var shown = [];
@@ -295,7 +311,7 @@
     h += '<h4 class="acc-title">Holdings in detail</h4><div class="tbl-scroll"><table class="etf">' + heads('Holding', since, 'returns', hasW);
     for (var i = 0; i < list.length; i++) { h += priceRow(list[i], hasW); }
     h += '</table></div>';
-    box.innerHTML = h + '<p class="note">Weights are shares of the whole portfolio; no £ amounts are shown. 3M / 1Y are total returns (FT Markets). Updated ' + ago(data.updated) + '.</p>';
+    box.innerHTML = h + '<p class="note">Weights are shares of the whole portfolio; no £ amounts are shown. 3M / 1Y are total returns (FT Markets). Shares: FT Markets, delayed. Exchange rates: European Central Bank reference rates (once a day). Updated ' + ago(data.updated) + '.</p>';
   }
   function loadPrices() {
     var xhr = new XMLHttpRequest();

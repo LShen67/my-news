@@ -13,7 +13,7 @@ import re
 import time
 import urllib.parse
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 UA = "my-news/1.0 (personal report, twice daily)"
 
@@ -87,11 +87,43 @@ def ft_sectors(path):
     return out if sum(out.values()) > 50 else {}  # empty/placeholder tables mean "not published"
 
 
+def watchlist(cfg, old_out):
+    """Individual shares (FT Markets) and £ exchange rates (ECB reference rates via Frankfurter), each with its daily change."""
+    prev = {r["code"]: r for r in old_out.get("watch", [])}
+    watch = []
+    for w in cfg.get("watch", []):
+        try:
+            price, cur, pct, date = ft_fund(w["ft"], "equities")
+            watch.append({"code": w["code"], "name": w["name"], "price": price, "currency": cur,
+                          "change_pct": pct, "date": date, "fresh": True})
+        except Exception as e:  # keep the last known price rather than an empty row
+            print("Couldn't get", w["code"], "-", type(e).__name__)
+            if w["code"] in prev:
+                watch.append(dict(prev[w["code"]], fresh=False))
+        time.sleep(3)
+    fx = []
+    codes = [f["code"] for f in cfg.get("fx", [])]
+    if codes:
+        try:
+            start = (datetime.now(timezone.utc) - timedelta(days=10)).date().isoformat()
+            d = json.loads(fetch("https://api.frankfurter.dev/v1/%s..?base=GBP&symbols=%s" % (start, ",".join(codes))))
+            days = sorted(d["rates"])
+            for f in cfg["fx"]:
+                now, before = d["rates"][days[-1]][f["code"]], d["rates"][days[-2]][f["code"]]
+                fx.append({"code": f["code"], "label": f["label"], "symbol": f["symbol"], "rate": now,
+                           "change_pct": round((now / before - 1) * 100, 2), "date": days[-1], "fresh": True})
+        except Exception as e:
+            print("Couldn't get exchange rates -", type(e).__name__)
+            fx = [dict(x, fresh=False) for x in old_out.get("fx", [])]
+    return watch, fx
+
+
 def main():
     cfg = json.load(open("prices_config.json", encoding="utf-8"))
-    old = {}
+    old, old_out = {}, {}
     if os.path.exists("prices.json"):
-        old = {r["code"]: r for r in json.load(open("prices.json", encoding="utf-8")).get("rows", [])}
+        old_out = json.load(open("prices.json", encoding="utf-8"))
+        old = {r["code"]: r for r in old_out.get("rows", [])}
     rows = []
     for h in cfg["holdings"]:
         row = {"code": h["code"], "name": h["name"], "source": h["source"], "account": h.get("account", "Pension")}
@@ -163,6 +195,7 @@ def main():
         rows.append(row)
         print(row)
     out = {"updated": datetime.now(timezone.utc).isoformat(timespec="minutes"), "rows": rows}
+    out["watch"], out["fx"] = watchlist(cfg, old_out)
 
     # Unit counts come from secrets and are never written to the repository; only % figures are published.
     units = {}
