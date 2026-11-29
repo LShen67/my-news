@@ -25,11 +25,12 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      - run: python scripts/archive_report.py
       - name: Commit if changed
         run: |
           git config user.name "my-news-bot"
           git config user.email "my-news-bot@users.noreply.github.com"
-          git add report.json summaries_cache.json seen_history.json price_watch.json
+          git add report.json summaries_cache.json seen_history.json price_watch.json archive
           git diff --cached --quiet && exit 0
           git commit -m "Daily report"
           git pull --rebase origin main

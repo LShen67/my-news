@@ -23,6 +23,9 @@
   .item { display: block; padding: 6px 0; }
   .item-link { display: block; }
   .item + .item { border-top: 1px dotted #CCCCCC; }
+  .ask { font-size: 12px; color: #666666; text-decoration: none; white-space: nowrap; }
+  .day-nav { font-size: 13px; margin: 4px 0 0; }
+  .day-nav a { margin-right: 12px; }
   .new { display: inline-block; font-size: 12px; font-weight: 700; background: #111111; color: #ffffff; border-radius: 4px; padding: 0 5px; margin-right: 6px; }
   .tag { display: inline-block; font-size: 13px; font-weight: 600; border: 1px solid #888888; border-radius: 4px; padding: 0 5px; margin-right: 6px; }
   .title { font-weight: 600; font-size: 17px; }
@@ -84,6 +87,9 @@
     .pf-row td { border-color: var(--ink); }
     .etf th, .etf-name { color: var(--soft); }
     .tag { background: var(--tagbg); border: 0; color: var(--accent); }
+    .ask { color: var(--accent); opacity: .8; }
+    .ask:hover { opacity: 1; text-decoration: underline; }
+    .day-nav a { color: var(--accent); }
     .new { background: var(--accent); color: var(--bg, #ffffff); }
     .item-link:hover .title { text-decoration: underline; }
     .ai-link { color: var(--accent); text-decoration: none; }
@@ -100,6 +106,7 @@
   <header>
     <h1 id="title">Consumer credit market report</h1>
     <p class="sub" id="updated">Loading…</p>
+    <p class="day-nav" id="dayNav"></p>
   </header>
   <main id="report"></main>
   <footer>Sources: FCA, Bank of England, BBC, MoneySavingExpert, The Guardian, Sky Sports, Autosport, Motorsport.com, MyLondon, Evening Standard, Nottingham Post, Landlord Today and Property Industry Eye feeds, plus Google News search, Bank of England yield curves (OIS spot curve), HM Land Registry Price Paid Data (© Crown copyright, OGL v3.0) with EPC room counts. Headlines link to the original articles. AI summaries are written by Google Gemini, or by Claude when Gemini is unavailable. Story summaries are made when you ask (via GitHub). Updated every morning.</footer>
@@ -135,17 +142,14 @@
     return '<button class="ai-link" type="button" data-target="' + id + '" data-label="Summary" aria-expanded="false">' + (MODERN ? '✨ ' : '') + 'Summary</button>';
   }
 
-  // "Ask AI": open the story in Claude or ChatGPT with a ready-made prompt for a 3-bullet summary.
-  // Runs on your own free account in that app; no API key or quota from this site is used.
+  // "✦ Claude": open the story in Claude with a ready-made prompt for a 3-bullet summary (your own account; no API key or quota used).
   function askAI(it) {
-    if (!MODERN) { return ''; }  // the old Kindle browser can't hand off to these apps
+    if (!MODERN) { return ''; }  // the old Kindle browser can't hand off to the Claude app
     var direct = it.link && it.link.indexOf('news.google.com') < 0;  // Google News links can't be opened by AI tools
     var q = 'Summarise this news story in 3 short bullet points that go beyond the headline, so I can decide whether to read it. ' +
       'Give the source link after each bullet. ' + (direct ? 'If the link does not open, search' : 'Search') + ' the web for the headline from this outlet.\n' +
       'Headline: ' + it.title + '\nOutlet: ' + it.source + (it.time ? ', ' + day(it.time.slice(0, 10)) : '') + (direct ? '\nLink: ' + it.link : '');
-    var e = encodeURIComponent(q);
-    return 'Ask AI: <a class="ai-link" target="_blank" rel="noopener" href="https://claude.ai/new?q=' + e + '">Claude</a> · ' +
-      '<a class="ai-link" target="_blank" rel="noopener" href="https://chatgpt.com/?hints=search&amp;q=' + e + '">ChatGPT</a>';
+    return '<a class="ask" target="_blank" rel="noopener" title="Ask Claude for a 3-bullet summary" href="https://claude.ai/new?q=' + encodeURIComponent(q) + '">✦ Claude</a>';
   }
 
   function items(list) {
@@ -254,8 +258,12 @@
       h += '</div>';
     }
     $('report').innerHTML = h;
-    var now = new Date();
-    $('updated').innerHTML = DAYS[now.getDay()] + ' ' + now.getDate() + ' ' + MON[now.getMonth()] + ' · report built ' + ago(data.updated);
+    if (VIEW_DATE) {
+      $('updated').innerHTML = 'News from ' + day(VIEW_DATE) + ' · report built ' + ago(data.updated);
+    } else {
+      var now = new Date();
+      $('updated').innerHTML = DAYS[now.getDay()] + ' ' + now.getDate() + ' ' + MON[now.getMonth()] + ' · report built ' + ago(data.updated);
+    }
   }
 
   // ETF & fund prices come from prices.json (refreshed every 12 hours)
@@ -348,9 +356,26 @@
     xhr.send();
   }
 
+  // ?date=YYYY-MM-DD shows that day's archived report; the header links to the previous day / back to today
+  var VIEW_DATE = (/[?&]date=(\d{4}-\d{2}-\d{2})/.exec(location.search) || [])[1] || '';
+  function dayNav() {
+    var xhr = new XMLHttpRequest();
+    xhr.open('GET', 'archive/index.json?t=' + new Date().getTime(), true);
+    xhr.onreadystatechange = function () {
+      if (xhr.readyState !== 4 || xhr.status !== 200) { return; }
+      var dates = [], prev = '', h = '';
+      try { dates = JSON.parse(xhr.responseText).dates || []; } catch (e) { return; }
+      var ref = VIEW_DATE || dates[dates.length - 1] || '';
+      for (var i = 0; i < dates.length; i++) { if (dates[i] < ref) { prev = dates[i]; } }
+      if (prev) { h += '<a href="?date=' + prev + '">← ' + (VIEW_DATE ? day(prev) : 'Yesterday\'s news') + '</a>'; }
+      if (VIEW_DATE) { h += '<a href="./">Back to today →</a>'; }
+      $('dayNav').innerHTML = h;
+    };
+    xhr.send();
+  }
   function load() {
     var xhr = new XMLHttpRequest();
-    xhr.open('GET', 'report.json?t=' + new Date().getTime(), true);
+    xhr.open('GET', (VIEW_DATE ? 'archive/' + VIEW_DATE + '.json' : 'report.json') + '?t=' + new Date().getTime(), true);
     xhr.onreadystatechange = function () {
       if (xhr.readyState !== 4) { return; }
       if (xhr.status === 200) { try { show(JSON.parse(xhr.responseText)); loadPrices(); return; } catch (e) {} }
@@ -376,7 +401,8 @@
     if (w > 860) { document.body.style.zoom = (w / 760).toFixed(2); }
   }
   load();
-  setInterval(load, 30 * 60 * 1000);
+  dayNav();
+  if (!VIEW_DATE) { setInterval(load, 30 * 60 * 1000); }
 })();
 </script>
 </body>
