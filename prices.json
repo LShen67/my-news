@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T19:37+00:00",
+ "updated": "2026-11-29T19:44+00:00",
  "rows": [
   {
    "code": "VUSA",
@@ -8,7 +8,8 @@
    "price_p": 10520.0,
    "change_pct": 0.51,
    "date": "2026-11-27",
-   "fresh": true
+   "fresh": true,
+   "weight": 7.0
   },
   {
    "code": "VERG",
@@ -17,7 +18,8 @@
    "price_p": 5036.0,
    "change_pct": 0.8,
    "date": "2026-11-27",
-   "fresh": true
+   "fresh": true,
+   "weight": 5.71
   },
   {
    "code": "VJPN",
@@ -26,7 +28,8 @@
    "price_p": 3699.5,
    "change_pct": 1.88,
    "date": "2026-11-27",
-   "fresh": true
+   "fresh": true,
+   "weight": 5.48
   },
   {
    "code": "VFEM",
@@ -35,7 +38,8 @@
    "price_p": 5679.5,
    "change_pct": 1.81,
    "date": "2026-11-27",
-   "fresh": true
+   "fresh": true,
+   "weight": 5.17
   },
   {
    "code": "VAPX",
@@ -44,7 +48,8 @@
    "price_p": 2894.75,
    "change_pct": 3.39,
    "date": "2026-11-27",
-   "fresh": true
+   "fresh": true,
+   "weight": 4.39
   },
   {
    "code": "VUKE",
@@ -53,7 +58,8 @@
    "price_p": 4654.5,
    "change_pct": 0.86,
    "date": "2026-11-27",
-   "fresh": true
+   "fresh": true,
+   "weight": 2.47
   },
   {
    "code": "VAGS",
@@ -62,7 +68,8 @@
    "price_p": 2582.0,
    "change_pct": -0.1,
    "date": "2026-11-27",
-   "fresh": true
+   "fresh": true,
+   "weight": 1.21
   },
   {
    "code": "SGLP",
@@ -71,7 +78,8 @@
    "price_p": 26620.0,
    "change_pct": 1.63,
    "date": "2026-11-27",
-   "fresh": true
+   "fresh": true,
+   "weight": 2.02
   },
   {
    "code": "BHZK8B0",
@@ -80,7 +88,8 @@
    "price_p": 288.15,
    "change_pct": 0.7,
    "date": "2026-11-27",
-   "fresh": true
+   "fresh": true,
+   "weight": 7.25
   },
   {
    "code": "BHZK8D2",
@@ -89,7 +98,8 @@
    "price_p": 251.89,
    "change_pct": 1.88,
    "date": "2026-11-27",
-   "fresh": true
+   "fresh": true,
+   "weight": 7.09
   },
   {
    "code": "BJS8SH1",
@@ -98,7 +108,8 @@
    "price_p": 602.78,
    "change_pct": 0.72,
    "date": "2026-11-27",
-   "fresh": true
+   "fresh": true,
+   "weight": 30.61
   },
   {
    "code": "B0CNGN1",
@@ -107,7 +118,8 @@
    "price_p": 578.7,
    "change_pct": 0.92,
    "date": "2026-11-27",
-   "fresh": true
+   "fresh": true,
+   "weight": 2.47
   },
   {
    "code": "Class 7",
@@ -119,7 +131,10 @@
    "fresh": true,
    "base_price_p": 344.5,
    "applied_date": "2026-11-27",
-   "note": "estimate from Class 9, real price 344.50p on 2026-11-29"
+   "note": "estimate from Class 9, real price 344.50p on 2026-11-29",
+   "weight": 19.11
   }
- ]
+ ],
+ "portfolio_change_pct": 1.05,
+ "portfolio_holdings": 13
 }
