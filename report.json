@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-11-29T20:02+00:00",
+ "updated": "2026-11-29T20:05+00:00",
  "sections": [
   {
    "name": "1. Credit market update",
@@ -30,22 +30,6 @@
        "summary": "",
        "time": "2026-11-18T14:58:37+00:00",
        "outlets": 1
-      },
-      {
-       "title": "Car finance compensation payments explained",
-       "link": "https://www.bbc.co.uk/news/articles/c2l9vvj097lo?at_medium=RSS&at_campaign=rss",
-       "source": "BBC News",
-       "summary": "Millions could be entitled to compensation as a result of commission arrangements between lenders and dealers.",
-       "time": "2026-11-26T09:39:50+00:00",
-       "outlets": 1
-      },
-      {
-       "title": "BNPL Rules, AI Lending & Tokenised Property: Nov 2026",
-       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdVNPZkRsSUNIUTAyYV81QVBRbzlDMFdtTkF5YkU1UDBqZ0xMXzZBZlFnSl9UYUFUXzRZNVpZeHNUN2FWaWtFaThhNDBEeUZYUGR1RS1vS3FkVmhiSVN5SG9aalAxUk5EcklYLTRVcEpMMldEZmxfdXFiM29LZDBTaGNYcVAwVEU5cllMcS1YSHpLaVFDSmpQaHZZU0F0SUcza2Q0cVU3VkxzejdhT0tRZklHMVpWY0g4cHBJMnQ0cnVDZFA0UmY5U0I5aDJoQlB4?oc=5",
-       "source": "FinanceX Magazine",
-       "summary": "",
-       "time": "2026-11-27T16:30:19+00:00",
-       "outlets": 1
       }
      ],
      "name": "Regulation & consumer credit",
@@ -60,15 +44,6 @@
        "summary": "",
        "time": "2026-11-24T09:15:58+00:00",
        "outlets": 2,
-       "tag": "Zopa"
-      },
-      {
-       "title": "Receive up to £10,000 this Christmas with Zopa",
-       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9GeVhuOGxvZ2RVT3RQY0xFbGRXZWxlWDVfLWNfZnhVcXBFQTRUMHNsVWFNYmRxRi1RNlNyYUMwX0poY2FwdWdWYWN1ajRiaWlOQnRQT09odmExX1NyTlFBYmV5b1VReGpiRGZ3RWtVbnFxXzNSd1A0ZnV5ZjIxdw?oc=5",
-       "source": "Moneyfacts",
-       "summary": "",
-       "time": "2026-11-19T08:00:00+00:00",
-       "outlets": 1,
        "tag": "Zopa"
       },
       {
@@ -99,30 +74,12 @@
        "tag": "Monzo"
       },
       {
-       "title": "Ex-Monzo scam fighting team raises £1.8m for startup Acorda",
-       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTFd3NEd3OTlHSzUwcGFYcDBPZV9wM1g5MGQ5MHNva2lHdThMSzlHeTlZSmJ5Yk00cEd5UGNlWmU2YVBWZXFqNzVqSXBMT3ZxWU1ObkRxN1ZfbU5fdVE1R0JwdlhENzNfYlF6SUNVeXJlWU1QYlNLanMzY0tNT3NrS2N4VGtfcmVwZ1pueGV2amw1OUw3emFlNG1PeTdZbmlYX1E?oc=5",
-       "source": "Finextra Research",
-       "summary": "",
-       "time": "2026-11-23T09:00:00+00:00",
-       "outlets": 2,
-       "tag": "Monzo"
-      },
-      {
        "title": "EXCLUSIVE: Italian court places Revolut unit under supervision over money-laundering failings",
        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSU8ybmo1bVRKX3BseGRZODRWaUNpNm9kMlI4cDlydXhCbmU2SjBibjM1cVJpRmFxM3FvazZBRm5qMXd3REdGM0l3dU9Pd1hTeUlISnA3Z19IWTRiZHgxZGtVN3MwRE1yN09NZ0JUOXVXQ2NDNDZyMFg2TEYyZS1FU2hQVkJnV0M5UWZhZ2JjQVhiWVNuX1R6WnhnaElGdUFJSHowTmJpMTlwU3VVZGJ6V0JZTmd6LXFEOC1NNjU2WUtfZ0hk?oc=5",
        "source": "Reuters",
        "summary": "",
        "time": "2026-11-16T08:00:00+00:00",
        "outlets": 6,
-       "tag": "Revolut"
-      },
-      {
-       "title": "Revolut adds GoMining token for UK and EU users, expanding crypto access to 15M fintech app users.",
-       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYmk1MUdLMHFWR2V0VnplLVB3MUR2OTZrRzV4Ym1BTDJSbGNHUkhkMUlNek5RWEZKd3BPYWF3MzItaTgtY1drM2ltUkhQNnpycUFKTkZsZEhSRVNnVmh6djZlUk9nUVNQYmRjRW5JX3Y3dGlsMlJCWVdYeE9LQ00yMmpYUk9SelJlUzJGMjdOYWdiZjBD?oc=5",
-       "source": "Pluang",
-       "summary": "",
-       "time": "2026-11-18T19:25:10+00:00",
-       "outlets": 4,
        "tag": "Revolut"
       },
       {
