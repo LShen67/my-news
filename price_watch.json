@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T23:11+00:00",
+ "updated": "2026-11-29T23:39+00:00",
  "items": [
   {
    "id": "smeg-klf03",
@@ -20,7 +20,7 @@
    "hits": [],
    "blocked": [],
    "errors": [],
-   "checked": "2026-11-29T23:11+00:00",
+   "checked": "2026-11-29T23:39+00:00",
    "alerted_price": null
   },
   {
@@ -35,14 +35,14 @@
     "retailer": "Condor Cycles",
     "price": 2399.0,
     "was": null,
-    "delivery": "delivery not stated - check at checkout",
+    "delivery": "delivery: see checkout",
     "link": "https://www.condorcycles.com/products/brompton-p-line-v2-folding-bike-4-speed",
     "detail": "Brompton P Line V2 Folding Bike - 4-Speed"
    },
    "hits": [],
    "blocked": [],
    "errors": [],
-   "checked": "2026-11-29T23:11+00:00",
+   "checked": "2026-11-29T23:39+00:00",
    "alerted_price": null
   },
   {
@@ -59,7 +59,7 @@
     "Reiss"
    ],
    "errors": [],
-   "checked": "2026-11-29T23:11+00:00",
+   "checked": "2026-11-29T23:39+00:00",
    "alerted_price": null
   },
   {
@@ -74,14 +74,14 @@
     "retailer": "Paul James Knitwear",
     "price": 60.0,
     "was": null,
-    "delivery": "delivery not stated - check at checkout",
+    "delivery": "delivery: see checkout",
     "link": "https://pauljamesknitwear.com/products/mens-cotton-high-v-neck-knitted-t-shirt?variant=45256427634942",
     "detail": "Mens Ultra Fine Cotton High V Neck Knitted T-Shirt (Blue Melange / S)"
    },
    "hits": [],
    "blocked": [],
    "errors": [],
-   "checked": "2026-11-29T23:11+00:00",
+   "checked": "2026-11-29T23:39+00:00",
    "alerted_price": null
   }
  ]

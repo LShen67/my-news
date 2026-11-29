@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-11-29T23:11+00:00",
+ "updated": "2026-11-29T23:40+00:00",
  "sections": [
   {
    "name": "1. Credit market update",
@@ -168,19 +168,19 @@
        "outlets": 4
       },
       {
+       "title": "More Than Half of UK Consumers Unaware They Have Recently Been Targeted by Digital Fraud, TransUnion Finds",
+       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRDY1TFhPUEpSZlZQV3dBN1dHWnF6OFBlaVJ1TUxMQndndkZuUzlDV09BS1JyTTF5dl9mSFZiUUVIMGpCeElzaW0wVWY1WWVzX3lRY0VNLTNsYzB2bXFMc3dZY3VoRXl1cFRPdXZEU3oxT1JvMzVzdzFiVFp3NlJXRDFUczRINGxEc0o5cm04bm1IUEk1aUdMQXF0ZlBVcTNxenA2V3R4clVleDkzNXlBLW5aUFYwSEFYOVhpMg?oc=5",
+       "source": "Financial IT",
+       "summary": "",
+       "time": "2026-11-19T08:00:00+00:00",
+       "outlets": 1
+      },
+      {
        "title": "FTT Fintech Festival 2026: Equifax UK's Stephen Adams on Fraud Prevention",
        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZWlTRWZ3cURCTTFyd1NuVkNKY1Y1MHBzdUdfSjI1emM5SXhEQTFvVmlSZjBDZ3pILXhsMGlGNk1md2NoMktxcElqTXVWdHJTSmdRQzhNMDZyeVVSLUtsSFg3QUZvSG9PcEpMVjJzU3cwU1Y3QVR1Y0dOcFF1aGZhWG1VOTJWZWo5QmctMUdzZ0ZsVmpRRHdidVkxM3pTUQ?oc=5",
        "source": "FF News",
        "summary": "",
        "time": "2026-11-17T14:48:10+00:00",
-       "outlets": 1
-      },
-      {
-       "title": "Experian faces fresh AI disruption questions as Deutsche Bank highlights Credit Karma warning",
-       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbnRNdkVvZ0JQazBUNThOYkMzV2tiOVZjUDJONU14bmEwams1NEhwN1BObUpjLTk4c0dXb3BldDlhYlZxZG5CTHM0bDRPbFByRWZaa3VZalpIcVBSYUVpdjZoUE9lOG1uTkJRT25YS0VDQjU1ME1RWmRKTEl1bThXSVdBc1gwWGhmcVdZ?oc=5",
-       "source": "Yahoo Finance UK",
-       "summary": "",
-       "time": "2026-11-23T15:30:00+00:00",
        "outlets": 1
       }
      ],
@@ -218,6 +218,36 @@
      "type": "feed"
     },
     {
+     "items": [
+      {
+       "title": "AI agent orders pizza with no bank card in UK first",
+       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWVk2bmR2aWFwM0hjZFZIWWItNU1BZlA2ZVVmd0U2cDRtSUpMb2JoTWp0SFp3T1lIZEFIT29vRGpUeE5BS2JjZnF3OHlwTWZGNWFtUlk3WDlLMEF2Vk5xUS1NNmpIaVBLSVdtYTIxWkpkbEZ1R2NPbzctWmoyemNjSFBQTQ?oc=5",
+       "source": "The Independent",
+       "summary": "",
+       "time": "2026-11-28T10:26:00+00:00",
+       "outlets": 2
+      },
+      {
+       "title": "Check the firm before you invest, FCA warns, as AI scams rise",
+       "link": "https://www.fca.org.uk/news/press-releases/check-firm-you-invest-fca-warns-ai-scams-rise",
+       "source": "FCA",
+       "summary": "A third (33%) of UK adults say they have seen an investment promotion in the past year that they believe used artificial intelligence (AI), new research from the FCA shows.…",
+       "time": "2026-11-26T09:16:00+00:00",
+       "outlets": 2
+      },
+      {
+       "title": "UK Banking Customers Want FCA Oversight of AI, Research Finds",
+       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdHBSVW1wTHpoTzhmOXFxRDhFc2d2NF9Oa19OcWFJQndYaTRKajJBcEtVTEdYbDhIazFmMGptVGpiMkpzc3RrWTNhbDlBN0t1U2IwQ2p3dGl4dW5zM2NKbk1lQTlnaDR1dUlfN3UwVmJUVDJBM1FTR1BBOTBLX1AyWVVxcXkxemZmTGE2eGsxM0Eza0k?oc=5",
+       "source": "The Fintech Times",
+       "summary": "",
+       "time": "2026-11-29T14:00:35+00:00",
+       "outlets": 1
+      }
+     ],
+     "name": "AI in lending & fintech",
+     "type": "feed"
+    },
+    {
      "rate": 4.657,
      "date": "2026-11-26",
      "change_day_bp": 2.6,
@@ -227,6 +257,33 @@
      "link": "https://www.bankofengland.co.uk/statistics/yield-curves",
      "name": "2-year swap rate",
      "type": "swap"
+    },
+    {
+     "rows": [
+      {
+       "name": "Bank Rate",
+       "value": 4.0,
+       "prev": 3.75,
+       "when": "since 5 Nov 2026",
+       "link": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
+      },
+      {
+       "name": "CPI inflation",
+       "value": 3.6,
+       "prev": 3.5,
+       "when": "2026 Oct",
+       "link": "https://www.ons.gov.uk/economy/inflationandpriceindices"
+      },
+      {
+       "name": "Unemployment",
+       "value": 4.6,
+       "prev": 4.7,
+       "when": "2026 Jul-Sep",
+       "link": "https://www.ons.gov.uk/employmentandlabourmarket/peoplenotinwork/unemployment"
+      }
+     ],
+     "name": "UK economy",
+     "type": "economy"
     }
    ]
   },
@@ -323,6 +380,11 @@
        "outlets": 1
       }
      ],
+     "next": {
+      "what": "Abu Dhabi Grand Prix",
+      "where": "Abu Dhabi",
+      "time": "2026-12-06T13:00Z"
+     },
      "video": {
       "title": "Race Highlights | 2026 Qatar Grand Prix",
       "link": "https://www.youtube.com/watch?v=G_FfByX4QBI",
@@ -351,6 +413,11 @@
        "outlets": 1
       }
      ],
+     "next": {
+      "what": "Spurs (A)",
+      "where": "Tottenham Hotspur Stadium",
+      "time": "2026-12-03T20:00:00Z"
+     },
      "video": {
       "title": "Kluivert winner AND red card! 🟥 | Fulham 1-2 Bournemouth | Premier League highlights",
       "link": "https://www.youtube.com/watch?v=5gAkmjRjitw",
@@ -366,7 +433,7 @@
    "name": "4. Short-term interests",
    "blocks": [
     {
-     "updated": "2026-11-29T23:11+00:00",
+     "updated": "2026-11-29T23:39+00:00",
      "items": [
       {
        "id": "smeg-klf03",
@@ -387,7 +454,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-11-29T23:11+00:00",
+       "checked": "2026-11-29T23:39+00:00",
        "alerted_price": null
       },
       {
@@ -402,14 +469,14 @@
         "retailer": "Condor Cycles",
         "price": 2399.0,
         "was": null,
-        "delivery": "delivery not stated - check at checkout",
+        "delivery": "delivery: see checkout",
         "link": "https://www.condorcycles.com/products/brompton-p-line-v2-folding-bike-4-speed",
         "detail": "Brompton P Line V2 Folding Bike - 4-Speed"
        },
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-11-29T23:11+00:00",
+       "checked": "2026-11-29T23:39+00:00",
        "alerted_price": null
       },
       {
@@ -426,7 +493,7 @@
         "Reiss"
        ],
        "errors": [],
-       "checked": "2026-11-29T23:11+00:00",
+       "checked": "2026-11-29T23:39+00:00",
        "alerted_price": null
       },
       {
@@ -441,14 +508,14 @@
         "retailer": "Paul James Knitwear",
         "price": 60.0,
         "was": null,
-        "delivery": "delivery not stated - check at checkout",
+        "delivery": "delivery: see checkout",
         "link": "https://pauljamesknitwear.com/products/mens-cotton-high-v-neck-knitted-t-shirt?variant=45256427634942",
         "detail": "Mens Ultra Fine Cotton High V Neck Knitted T-Shirt (Blue Melange / S)"
        },
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-11-29T23:11+00:00",
+       "checked": "2026-11-29T23:39+00:00",
        "alerted_price": null
       }
      ],
@@ -467,12 +534,12 @@
     {
      "items": [
       {
-       "title": "Britain's FTSE 100 posts biggest weekly gain in eight months as miners, banks rally",
-       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSFRCSGhuNWlueUFObDgwZDBGenpUODhVdkhrQWtra2lxOWdNVldJZXNLVnRQNldMVTdaTmtRNUNjM3hndjJRYmtUNXE5c2p1TmMyaVVZY1M1a2dSX1Bfbm00ck8zamF0SkVUc0p2ZkM0Z0pfVVIyU0VzeU5vYklZRkxDUnBxZ3cwbktSQmROQVVacnlWekpNY3hLS2IyampaZEJPMFJ0X2dIQQ?oc=5",
-       "source": "Reuters",
+       "title": "FTSE 100 Records Biggest Weekly Gain in Eight Months as Banks and Mining Stocks Rally",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeTdBMWRMcGNobzZZU3A3bWZjQ0RjaFc4MWs1ZFYyc25fZy1NWUdtVklHaXhYbXg1SEQtdFRwS0hfeE1lUVd4UW8zb2RTYmt1UFhGZndxXzRyYl92NEl5OGxNRzNLSmZmWkh6N1hQRnl5eWp2UU1IYWU5aFY3SWJwLW1oR3doNmxWUlJhSmZJZTRPdDZwclYyN1BPZ1JEcVlNTHFxTndHNkc5cUFNd2tXamZpUQ?oc=5",
+       "source": "Share Talk",
        "summary": "",
-       "time": "2026-11-27T17:16:14+00:00",
-       "outlets": 6
+       "time": "2026-11-27T18:32:18+00:00",
+       "outlets": 2
       },
       {
        "title": "Why are investors rushing into FTSE 100 stocks instead of AI?",
@@ -480,15 +547,15 @@
        "source": "Yahoo Finance UK",
        "summary": "",
        "time": "2026-11-29T11:07:11+00:00",
-       "outlets": 2
+       "outlets": 1
       },
       {
-       "title": "Is this the next FTSE 100 stock to move to the US?",
-       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1UV2N0Q1lmUk5CVHN6MVhLblhfYk1fbEJQXzN1V0NEQTVWVHVUZFBJUDUzbmFwdzQybWJOdWt1d09Qb0lGMXE2VTcwWEpDeFl2TERXZGxodVRSWnNOWjFNM2c3eWhKS2lXM3hvN0pmOGh6Ty1vOXYxQ0pHT01fdw?oc=5",
-       "source": "Yahoo Finance UK",
+       "title": "FTSE 100 today: Stocks climb as miners lead on metals rebound; Entain gains",
+       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdmhSeTM2bXlDaEsybHhOemYtZnlhVmFaVk5USTVHRFdmZlBLU3ozQzBMUnFMNWZtLURIbERrNjFXZzdfd0RZZXRJUHF2akVtaTFRS3R3ZTFWYXQzZW5ZN3VrT3NWM0ZWRWFuempRSGgyR3lQQ2xIdjVrUV9NcURLMDhJcUtIcW9ESkplWEJKejlrdF8waE9hdGxiaGVPRDNRcExmajBHVkRlRlplVnFFUXZvSFA4UQ?oc=5",
+       "source": "Investing.com UK",
        "summary": "",
-       "time": "2026-11-28T19:00:53+00:00",
-       "outlets": 2
+       "time": "2026-11-27T08:17:00+00:00",
+       "outlets": 1
       }
      ],
      "name": "Markets",
@@ -497,5 +564,7 @@
    ]
   }
  ],
+ "tips": null,
+ "recap": null,
  "ai_model": ""
 }
