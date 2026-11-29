@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T19:54+00:00",
+ "updated": "2026-11-29T20:12+00:00",
  "rows": [
   {
    "code": "VUSA",
@@ -10,6 +10,19 @@
    "date": "2026-11-27",
    "fresh": true,
    "since": 0.0,
+   "region": "United States",
+   "sectors": {
+    "Technology": 38.25,
+    "Financial Services": 11.99,
+    "Healthcare": 10.25,
+    "Consumer Cyclical": 9.2,
+    "Communication Services": 8.42,
+    "Industrials": 7.61,
+    "Consumer Defensive": 4.88,
+    "Energy": 3.91,
+    "Other": 3.39,
+    "Utilities": 2.09
+   },
    "perf": {
     "1m": -3.72,
     "3m": -2.8,
@@ -26,6 +39,19 @@
    "date": "2026-11-27",
    "fresh": true,
    "since": 0.0,
+   "region": "Europe ex UK",
+   "sectors": {
+    "Financial Services": 24.56,
+    "Industrials": 19.45,
+    "Healthcare": 14.05,
+    "Technology": 11.23,
+    "Consumer Cyclical": 6.58,
+    "Consumer Defensive": 6.46,
+    "Utilities": 4.7,
+    "Basic Materials": 4.65,
+    "Energy": 3.76,
+    "Other": 3.62
+   },
    "perf": {
     "1m": 0.67,
     "3m": -5.67,
@@ -42,6 +68,19 @@
    "date": "2026-11-27",
    "fresh": true,
    "since": 0.0,
+   "region": "Japan",
+   "sectors": {
+    "Industrials": 23.34,
+    "Technology": 19.09,
+    "Financial Services": 17.73,
+    "Consumer Cyclical": 12.68,
+    "Communication Services": 8.44,
+    "Healthcare": 5.78,
+    "Consumer Defensive": 4.29,
+    "Basic Materials": 3.84,
+    "Real Estate": 2.66,
+    "Other": 2.19
+   },
    "perf": {
     "1m": -5.13,
     "3m": -5.3,
@@ -58,6 +97,19 @@
    "date": "2026-11-27",
    "fresh": true,
    "since": 0.0,
+   "region": "Emerging markets",
+   "sectors": {
+    "Technology": 33.42,
+    "Financial Services": 21.36,
+    "Consumer Cyclical": 9.38,
+    "Communication Services": 6.87,
+    "Basic Materials": 6.59,
+    "Industrials": 6.29,
+    "Energy": 4.58,
+    "Other": 4.37,
+    "Healthcare": 3.68,
+    "Consumer Defensive": 3.34
+   },
    "perf": {
     "1m": -4.15,
     "3m": -8.47,
@@ -74,6 +126,19 @@
    "date": "2026-11-27",
    "fresh": true,
    "since": 0.0,
+   "region": "Asia Pacific ex Japan",
+   "sectors": {
+    "Technology": 33.62,
+    "Financial Services": 26.89,
+    "Industrials": 9.56,
+    "Basic Materials": 9.02,
+    "Real Estate": 4.45,
+    "Consumer Cyclical": 4.41,
+    "Other": 3.94,
+    "Healthcare": 3.76,
+    "Consumer Defensive": 2.39,
+    "Communication Services": 2.07
+   },
    "perf": {
     "1m": -9.05,
     "3m": -16.92,
@@ -90,6 +155,19 @@
    "date": "2026-11-27",
    "fresh": true,
    "since": 0.0,
+   "region": "United Kingdom",
+   "sectors": {
+    "Financial Services": 22.56,
+    "Consumer Defensive": 14.19,
+    "Industrials": 13.99,
+    "Energy": 13.37,
+    "Healthcare": 12.87,
+    "Basic Materials": 7.24,
+    "Utilities": 4.98,
+    "Consumer Cyclical": 4.68,
+    "Communication Services": 2.57,
+    "Other": 2.06
+   },
    "perf": {
     "1m": -0.44,
     "3m": -1.97,
@@ -106,6 +184,9 @@
    "date": "2026-11-27",
    "fresh": true,
    "since": 0.0,
+   "region": "Global bonds",
+   "sectors": null,
+   "asset": "Bonds",
    "perf": {
     "1m": 1.09,
     "3m": 0.03,
@@ -122,6 +203,9 @@
    "date": "2026-11-27",
    "fresh": true,
    "since": 0.0,
+   "region": "Gold",
+   "sectors": null,
+   "asset": "Gold",
    "perf": {
     "1m": -11.5,
     "3m": -21.63,
@@ -138,6 +222,19 @@
    "date": "2026-11-27",
    "fresh": true,
    "since": 0.0,
+   "region": "Europe ex UK",
+   "sectors": {
+    "Financial Services": 24.25,
+    "Industrials": 20.24,
+    "Healthcare": 12.46,
+    "Technology": 12.2,
+    "Consumer Defensive": 6.48,
+    "Consumer Cyclical": 6.46,
+    "Basic Materials": 4.46,
+    "Utilities": 4.44,
+    "Other": 3.77,
+    "Communication Services": 3.67
+   },
    "perf": {
     "1m": -0.24,
     "3m": -5.73,
@@ -154,6 +251,19 @@
    "date": "2026-11-27",
    "fresh": true,
    "since": 0.0,
+   "region": "Emerging markets",
+   "sectors": {
+    "Technology": 42.59,
+    "Financial Services": 18.88,
+    "Consumer Cyclical": 7.31,
+    "Industrials": 5.96,
+    "Communication Services": 5.76,
+    "Basic Materials": 5.64,
+    "Energy": 3.47,
+    "Healthcare": 2.83,
+    "Other": 2.68,
+    "Consumer Defensive": 2.4
+   },
    "perf": {
     "1m": -6.21,
     "3m": -12.67,
@@ -170,6 +280,19 @@
    "date": "2026-11-27",
    "fresh": true,
    "since": 0.0,
+   "region": "United States",
+   "sectors": {
+    "Technology": 40.22,
+    "Financial Services": 11.33,
+    "Communication Services": 9.95,
+    "Healthcare": 9.39,
+    "Consumer Cyclical": 8.73,
+    "Industrials": 7.64,
+    "Consumer Defensive": 4.41,
+    "Energy": 3.4,
+    "Other": 3.29,
+    "Utilities": 1.89
+   },
    "perf": {
     "1m": -3.39,
     "3m": -1.94,
@@ -186,6 +309,19 @@
    "date": "2026-11-27",
    "fresh": true,
    "since": 0.0,
+   "region": "United Kingdom",
+   "sectors": {
+    "Financial Services": 23.69,
+    "Industrials": 14.19,
+    "Consumer Defensive": 11.98,
+    "Healthcare": 10.75,
+    "Energy": 10.41,
+    "Basic Materials": 7.8,
+    "Consumer Cyclical": 5.5,
+    "Utilities": 4.28,
+    "Other": 3.59,
+    "Communication Services": 2.75
+   },
    "perf": {
     "1m": -1.21,
     "3m": -2.25,
@@ -205,6 +341,9 @@
    "applied_date": "2026-11-27",
    "note": "estimate from Class 9, real price 344.50p on 2026-11-29",
    "since": 0.0,
+   "region": "Global multi-asset (FutureWise)",
+   "sectors": null,
+   "asset": "Multi-asset fund (not broken down)",
    "perf": {
     "1m": -3.45,
     "3m": -4.01,
@@ -214,6 +353,124 @@
   }
  ],
  "portfolio_change_pct": 1.05,
+ "regions": [
+  {
+   "name": "United States",
+   "weight": 37.62,
+   "day": 0.68,
+   "1y": 8.13
+  },
+  {
+   "name": "Global multi-asset (FutureWise)",
+   "weight": 19.11,
+   "day": 0.78,
+   "1y": 7.83
+  },
+  {
+   "name": "Europe ex UK",
+   "weight": 12.97,
+   "day": 0.74,
+   "1y": 7.89
+  },
+  {
+   "name": "Emerging markets",
+   "weight": 12.26,
+   "day": 1.85,
+   "1y": 5.24
+  },
+  {
+   "name": "Japan",
+   "weight": 5.48,
+   "day": 1.88,
+   "1y": 11.33
+  },
+  {
+   "name": "United Kingdom",
+   "weight": 4.95,
+   "day": 0.89,
+   "1y": 13.04
+  },
+  {
+   "name": "Asia Pacific ex Japan",
+   "weight": 4.39,
+   "day": 3.39,
+   "1y": 22.45
+  },
+  {
+   "name": "Gold",
+   "weight": 2.02,
+   "day": 1.63,
+   "1y": -15.36
+  },
+  {
+   "name": "Global bonds",
+   "weight": 1.21,
+   "day": -0.1,
+   "1y": -0.08
+  }
+ ],
+ "sectors": [
+  {
+   "name": "Technology",
+   "weight": 23.85
+  },
+  {
+   "name": "Multi-asset fund (not broken down)",
+   "weight": 19.11
+  },
+  {
+   "name": "Financial Services",
+   "weight": 13.31
+  },
+  {
+   "name": "Industrials",
+   "weight": 8.66
+  },
+  {
+   "name": "Healthcare",
+   "weight": 6.79
+  },
+  {
+   "name": "Consumer Cyclical",
+   "weight": 6.33
+  },
+  {
+   "name": "Communication Services",
+   "weight": 5.36
+  },
+  {
+   "name": "Consumer Defensive",
+   "weight": 3.89
+  },
+  {
+   "name": "Energy",
+   "weight": 2.63
+  },
+  {
+   "name": "Other",
+   "weight": 2.59
+  },
+  {
+   "name": "Basic Materials",
+   "weight": 2.34
+  },
+  {
+   "name": "Gold",
+   "weight": 2.02
+  },
+  {
+   "name": "Utilities",
+   "weight": 1.56
+  },
+  {
+   "name": "Bonds",
+   "weight": 1.21
+  },
+  {
+   "name": "Real Estate",
+   "weight": 0.34
+  }
+ ],
  "portfolio_since": 0.0,
  "since_date": "2026-11-29",
  "portfolio_1m": -3.59,
