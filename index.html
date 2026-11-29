@@ -193,7 +193,7 @@
     box.style.display = open ? 'block' : 'none';
     el.setAttribute('aria-expanded', open ? 'true' : 'false');
     var label = el.getAttribute('data-label') || 'AI summary';
-    el.innerHTML = (MODERN ? '✨ ' : '') + (open ? 'Hide ' + label.charAt(0).toLowerCase() + label.slice(1) : label);
+    el.innerHTML = (MODERN ? '✨ ' : '') + (open ? 'Hide ' + (label.indexOf('AI') === 0 ? label : label.toLowerCase()) : label);
   };
 
   if (!MODERN) {
