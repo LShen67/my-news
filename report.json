@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-11-29T20:49+00:00",
+ "updated": "2026-11-29T21:23+00:00",
  "sections": [
   {
    "name": "1. Credit market update",
@@ -165,15 +165,7 @@
        "source": "Open Banking Expo",
        "summary": "",
        "time": "2026-11-24T16:02:25+00:00",
-       "outlets": 3
-      },
-      {
-       "title": "More Than Half of UK Consumers Unaware They Have Recently Been Targeted by Digital Fraud, TransUnion Finds",
-       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRDY1TFhPUEpSZlZQV3dBN1dHWnF6OFBlaVJ1TUxMQndndkZuUzlDV09BS1JyTTF5dl9mSFZiUUVIMGpCeElzaW0wVWY1WWVzX3lRY0VNLTNsYzB2bXFMc3dZY3VoRXl1cFRPdXZEU3oxT1JvMzVzdzFiVFp3NlJXRDFUczRINGxEc0o5cm04bm1IUEk1aUdMQXF0ZlBVcTNxenA2V3R4clVleDkzNXlBLW5aUFYwSEFYOVhpMg?oc=5",
-       "source": "Financial IT",
-       "summary": "",
-       "time": "2026-11-19T08:00:00+00:00",
-       "outlets": 1
+       "outlets": 4
       },
       {
        "title": "FTT Fintech Festival 2026: Equifax UK's Stephen Adams on Fraud Prevention",
@@ -182,9 +174,47 @@
        "summary": "",
        "time": "2026-11-17T14:48:10+00:00",
        "outlets": 1
+      },
+      {
+       "title": "Experian faces fresh AI disruption questions as Deutsche Bank highlights Credit Karma warning",
+       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbnRNdkVvZ0JQazBUNThOYkMzV2tiOVZjUDJONU14bmEwams1NEhwN1BObUpjLTk4c0dXb3BldDlhYlZxZG5CTHM0bDRPbFByRWZaa3VZalpIcVBSYUVpdjZoUE9lOG1uTkJRT25YS0VDQjU1ME1RWmRKTEl1bThXSVdBc1gwWGhmcVdZ?oc=5",
+       "source": "Yahoo Finance UK",
+       "summary": "",
+       "time": "2026-11-23T15:30:00+00:00",
+       "outlets": 1
       }
      ],
      "name": "Credit bureaus",
+     "type": "feed"
+    },
+    {
+     "items": [
+      {
+       "title": "Papa John’s and TrueLayer partner with Lloyds to complete UK’s first agentic Pay by Bank payment",
+       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPLW5xeVpqMVhlLWxidDBvVjhMLWVXTk82UHd6Vmh5OWpnT0VrWWl5dHYtYThqUUJ6Q3ZMYmVMdElPdW9CMllUNXZJZlJ6ZF9FMUhfbGdMTHRMYmcxNkROUDB0c0R1QXBRWkZ3N2xSdFRFUFRSOHNoSktxVWFDWXJGdjN5S1paRW9RdE9zVko5bEJSRWhIWjZkWnE2dFNXaFpHVFJzOU9XcXRnOUJZX25fR3l3c1ExbGFOOTNrN01xRlpnanYzUFZoQjR3ODk?oc=5",
+       "source": "Open Banking Expo",
+       "summary": "",
+       "time": "2026-11-27T13:22:42+00:00",
+       "outlets": 3
+      },
+      {
+       "title": "FCA sets out next steps on Open Finance as regulatory plans gather pace",
+       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdElxUFZaOVVoalFxMnJVXzgyNDRYMmpxTG5hdFFQSXFUcExCemcwZUU4WWxDNVA0cHVNRWhsS251TXRubVh4ZHN2THpIcHp2bU9hSHBtaVY5U0hCMnBkSlVPNkw1R0JWcWE1d3hLMmhzdlRlQURnV3pENjA5bTFqZkYxaDRUbG9xdUc3THB2ei1LMlRYaGdWYVJOcnpCTWRpN0EzSERfMTBhZ2tLY1E?oc=5",
+       "source": "Open Banking Expo",
+       "summary": "",
+       "time": "2026-11-24T11:17:23+00:00",
+       "outlets": 1
+      },
+      {
+       "title": "Truelayer and Papa John’s transact AI-powered agentic Pay by Bank payment",
+       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNU0tUSV9TRlljdFhXMzZ0WGIxYXFBNlkyVG8tUUIyWkhkT1pENGJ2a0xqbndJRWxJX0xpWWJ4X3FrTTAtM1RiZE5DZFhwcDBfTjdSZm9sQjd0NHZmdHNrR1o1em1aYTVtX1dMRkVmcDFPdU1qc1N1Yy03SmJwWXRqeVpQdEd5V3EtWWY4WnlSVjRjN3lNbGk0T0kyT0EtdF9SSEFXY3NSckwzSlFXbGdoSmd3SEc5UQ?oc=5",
+       "source": "Finextra Research",
+       "summary": "",
+       "time": "2026-11-27T10:37:28+00:00",
+       "outlets": 1
+      }
+     ],
+     "name": "Open banking",
      "type": "feed"
     },
     {
@@ -349,12 +379,12 @@
     {
      "items": [
       {
-       "title": "Britain's FTSE 100 posts biggest weekly gain in eight months as miners, banks rally",
-       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSFRCSGhuNWlueUFObDgwZDBGenpUODhVdkhrQWtra2lxOWdNVldJZXNLVnRQNldMVTdaTmtRNUNjM3hndjJRYmtUNXE5c2p1TmMyaVVZY1M1a2dSX1Bfbm00ck8zamF0SkVUc0p2ZkM0Z0pfVVIyU0VzeU5vYklZRkxDUnBxZ3cwbktSQmROQVVacnlWekpNY3hLS2IyampaZEJPMFJ0X2dIQQ?oc=5",
-       "source": "Reuters",
+       "title": "FTSE 100 Records Biggest Weekly Gain in Eight Months as Banks and Mining Stocks Rally",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeTdBMWRMcGNobzZZU3A3bWZjQ0RjaFc4MWs1ZFYyc25fZy1NWUdtVklHaXhYbXg1SEQtdFRwS0hfeE1lUVd4UW8zb2RTYmt1UFhGZndxXzRyYl92NEl5OGxNRzNLSmZmWkh6N1hQRnl5eWp2UU1IYWU5aFY3SWJwLW1oR3doNmxWUlJhSmZJZTRPdDZwclYyN1BPZ1JEcVlNTHFxTndHNkc5cUFNd2tXamZpUQ?oc=5",
+       "source": "Share Talk",
        "summary": "",
-       "time": "2026-11-27T17:16:14+00:00",
-       "outlets": 3
+       "time": "2026-11-27T18:32:18+00:00",
+       "outlets": 2
       },
       {
        "title": "Why are investors rushing into FTSE 100 stocks instead of AI?",
@@ -362,14 +392,14 @@
        "source": "Yahoo Finance UK",
        "summary": "",
        "time": "2026-11-29T11:07:11+00:00",
-       "outlets": 2
+       "outlets": 1
       },
       {
-       "title": "How to get more UK money into UK equity markets",
-       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcXo0b1hzQU82XzUwVzY5WWpBTVRtei1QN28wNTh2TnhjVGxMdWpYRHJyTG1wN0FEMjJiQWdTUFZ5ekFvSTBsNXd6bThfVkxiRWVNajRDQjZRaHViNEVqUnE2TjVabkgyQlVGTHZqWURoT3hkRkx1OUNpNWlPY3VJc3Q2Ny0?oc=5",
-       "source": "Financial Times",
+       "title": "FTSE 100 today: Stocks climb as miners lead on metals rebound; Entain gains",
+       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdmhSeTM2bXlDaEsybHhOemYtZnlhVmFaVk5USTVHRFdmZlBLU3ozQzBMUnFMNWZtLURIbERrNjFXZzdfd0RZZXRJUHF2akVtaTFRS3R3ZTFWYXQzZW5ZN3VrT3NWM0ZWRWFuempRSGgyR3lQQ2xIdjVrUV9NcURLMDhJcUtIcW9ESkplWEJKejlrdF8waE9hdGxiaGVPRDNRcExmajBHVkRlRlplVnFFUXZvSFA4UQ?oc=5",
+       "source": "Investing.com UK",
        "summary": "",
-       "time": "2026-11-28T05:00:41+00:00",
+       "time": "2026-11-27T08:17:00+00:00",
        "outlets": 1
       }
      ],
