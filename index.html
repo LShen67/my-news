@@ -273,7 +273,7 @@
       }
       h += '<div class="minis">' + rg + '</table></div>' + sc + '</table></div></div>';
     }
-    box.innerHTML = h + '<p class="note">Regions follow each fund\'s investment area; sectors are looked through to each fund\'s holdings (FT Markets), with bonds, gold and the FutureWise multi-asset fund shown as their own lines. Day = latest daily change. 1M / 3M / 1Y = total return (FT Markets; for FutureWise, from Class 9). Since ' + since + ' = cumulative change from the prices when tracking began. Portfolio figures assume today\'s holdings throughout. Weight = share of my portfolio by value (no £ amounts shown). Market = London-listed ETF/ETC (Alpha Vantage, delayed); Fund = daily fund price (FT Markets); Estimate = last real price moved by Class 9. Refreshed every 12 hours; updated ' + ago(data.updated) + '.</p>';
+    box.innerHTML = h + '<p class="note">Regions follow each fund\'s investment area; FutureWise is split by its underlying funds (factsheet, 30 Sep 2026). Sectors are looked through to each fund\'s holdings (FT Markets); for FutureWise, using the sector mix of similar index funds for each region. Bonds and gold are shown as their own lines. Day = latest daily change. 1M / 3M / 1Y = total return (FT Markets; for FutureWise, from Class 9). Since ' + since + ' = cumulative change from the prices when tracking began. Portfolio figures assume today\'s holdings throughout. Weight = share of my portfolio by value (no £ amounts shown). Market = London-listed ETF/ETC (Alpha Vantage, delayed); Fund = daily fund price (FT Markets); Estimate = last real price moved by Class 9. Refreshed every 12 hours; updated ' + ago(data.updated) + '.</p>';
   }
   function loadPrices() {
     var xhr = new XMLHttpRequest();

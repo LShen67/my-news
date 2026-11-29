@@ -117,7 +117,26 @@
       "proxy_name": "Class 9",
       "ft": "funds/GB00BK815G54:GBP",
       "region": "Global multi-asset (FutureWise)",
-      "asset": "Multi-asset fund (not broken down)"
+      "lookthrough": {
+        "source": "Fidelity FutureWise Target 2055 Class 7 factsheet, top holdings as at 30 Sep 2026",
+        "regions": {
+          "United States": 66.8,
+          "Emerging markets": 11.9,
+          "Europe ex UK": 10.8,
+          "Japan": 5.0,
+          "United Kingdom": 3.1,
+          "Asia Pacific ex Japan": 2.2,
+          "Cash": 0.2
+        },
+        "sector_proxies": {
+          "United States": "BJS8SH1",
+          "Emerging markets": "BHZK8D2",
+          "Europe ex UK": "BHZK8B0",
+          "Japan": "VJPN",
+          "United Kingdom": "VUKE",
+          "Asia Pacific ex Japan": "VAPX"
+        }
+      }
     }
   ],
   "baseline": {

@@ -130,6 +130,8 @@ def main():
         if base and row.get("price_p"):
             row["since"] = round((row["price_p"] / base - 1) * 100, 2)  # cumulative change since tracking began
         row["region"] = h.get("region")
+        if h.get("lookthrough"):
+            row["lookthrough"] = h["lookthrough"]
         prev_sec = old.get(h["code"], {}).get("sectors")
         if h.get("ft") and not h.get("asset") and (datetime.now(timezone.utc).hour < 12 or not prev_sec or os.environ.get("FORCE_PERF")):
             try:
@@ -176,25 +178,46 @@ def main():
             out["portfolio_change_pct"] = round((total / before - 1) * 100, 2)
             # Portfolio by region and by sector (weights only, no £)
             reg, sec = {}, {}
-            for r in rows:
-                if r["code"] not in vals:
-                    continue
-                w = vals[r["code"]] / total * 100
-                g = reg.setdefault(r.get("region") or "Other", {"weight": 0.0, "v": 0.0, "before": 0.0, "before_1y": 0.0, "has_1y": True})
+            by_code = {r["code"]: r for r in rows}
+
+            def add_region(name, w, v, r):
+                g = reg.setdefault(name, {"weight": 0.0, "v": 0.0, "before": 0.0, "before_1y": 0.0, "has_1y": True})
                 g["weight"] += w
-                g["v"] += vals[r["code"]]
-                g["before"] += vals[r["code"]] / (1 + (r.get("change_pct") or 0) / 100)
+                g["v"] += v
+                g["before"] += v / (1 + (r.get("change_pct") or 0) / 100)
                 y = (r.get("perf") or {}).get("1y")
                 if y is None:
                     g["has_1y"] = False
                 else:
-                    g["before_1y"] += vals[r["code"]] / (1 + y / 100)
+                    g["before_1y"] += v / (1 + y / 100)
+
+            def add_sectors(sectors, w):
+                tot_s = sum(sectors.values())
+                for name, pct in sectors.items():
+                    sec[name] = sec.get(name, 0) + w * pct / tot_s
+
+            for r in rows:
+                if r["code"] not in vals:
+                    continue
+                w = vals[r["code"]] / total * 100
+                lt = r.get("lookthrough")
+                if lt:
+                    # Split a fund-of-funds by its underlying holdings (from its factsheet)
+                    share = sum(lt["regions"].values())
+                    for name, pct in lt["regions"].items():
+                        part = pct / share
+                        add_region(name, w * part, vals[r["code"]] * part, r)
+                        proxy = by_code.get(lt.get("sector_proxies", {}).get(name, ""), {})
+                        if proxy.get("sectors"):
+                            add_sectors(proxy["sectors"], w * part)  # sector mix of a similar index fund
+                        else:
+                            sec[name if name == "Cash" else "Not broken down"] = sec.get(name if name == "Cash" else "Not broken down", 0) + w * part
+                    continue
+                add_region(r.get("region") or "Other", w, vals[r["code"]], r)
                 if r.get("asset") or not r.get("sectors"):
                     sec[r.get("asset") or "Not broken down"] = sec.get(r.get("asset") or "Not broken down", 0) + w
                 else:
-                    tot_s = sum(r["sectors"].values())
-                    for name, pct in r["sectors"].items():
-                        sec[name] = sec.get(name, 0) + w * pct / tot_s
+                    add_sectors(r["sectors"], w)
             out["regions"] = sorted([{"name": k, "weight": round(g["weight"], 2),
                                       "day": round((g["v"] / g["before"] - 1) * 100, 2),
                                       "1y": round((g["v"] / g["before_1y"] - 1) * 100, 2) if g["has_1y"] else None}
