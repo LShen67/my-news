@@ -207,7 +207,8 @@ def youtube_highlight(y):
         low = title.lower()
         when = datetime.fromisoformat(re.search(r"<published>(.*?)</published>", e).group(1))
         vid = re.search(r"<yt:videoId>(.*?)</yt:videoId>", e).group(1)
-        if when < cutoff or not any(m in low for m in y["must"]) or any(x in low for x in y.get("exclude", [])):
+        if (when < cutoff or not any(m in low for m in y["must"]) or any(x in low for x in y.get("exclude", []))
+                or not all(m in low for m in y.get("must_all", []))):
             continue
         penalty = 1 if any(x in low for x in y.get("prefer_not", [])) else 0
         found.append((penalty, -when.timestamp(), {"title": title, "link": "https://www.youtube.com/watch?v=" + vid,
@@ -246,11 +247,14 @@ def block_feed(b):
         items = [i for i in items if not any(x in i["title"].lower() for x in b["exclude"])]
     out = {"items": cap_per_source(recent(items, b["max_age_days"], b.get("rank_keywords") or b.get("keywords")),
                                    b["limit"], b.get("max_per_source", 99))}
-    if b.get("youtube"):
-        try:
-            out["video"] = youtube_highlight(b["youtube"])
-        except Exception as e:
-            print("  YouTube feed failed:", type(e).__name__)
+    if b.get("youtube"):  # one channel, or a list tried in order of preference
+        for y in (b["youtube"] if isinstance(b["youtube"], list) else [b["youtube"]]):
+            try:
+                out["video"] = youtube_highlight(y)
+            except Exception as e:
+                print("  YouTube feed failed:", y.get("channel_name"), type(e).__name__)
+            if out.get("video"):
+                break
     return out
 
 

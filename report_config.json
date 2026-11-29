@@ -626,23 +626,46 @@
             "silva",
             "manager"
           ],
-          "youtube": {
-            "channel": "UC2VLfz92cTT8jHIFOecC-LA",
-            "channel_name": "Fulham FC",
-            "days": 6,
-            "must": [
-              "highlights"
-            ],
-            "prefer_not": [
-              "extended"
-            ],
-            "exclude": [
-              "u21",
-              "u18",
-              "women",
-              "pl2"
-            ]
-          }
+          "youtube": [
+            {
+              "channel": "UCNAf1k0yIjyGu3k9BwAg3lg",
+              "channel_name": "Sky Sports Premier League",
+              "days": 6,
+              "must": [
+                "highlights"
+              ],
+              "must_all": [
+                "fulham"
+              ],
+              "prefer_not": [
+                "extended"
+              ],
+              "exclude": [
+                "women",
+                "wsl",
+                "u21",
+                "u18",
+                "pl2"
+              ]
+            },
+            {
+              "channel": "UC2VLfz92cTT8jHIFOecC-LA",
+              "channel_name": "Fulham FC",
+              "days": 6,
+              "must": [
+                "highlights"
+              ],
+              "prefer_not": [
+                "extended"
+              ],
+              "exclude": [
+                "u21",
+                "u18",
+                "women",
+                "pl2"
+              ]
+            }
+          ]
         }
       ]
     },
