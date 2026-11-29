@@ -196,6 +196,17 @@ def main():
         print(row)
     out = {"updated": datetime.now(timezone.utc).isoformat(timespec="minutes"), "rows": rows}
     out["watch"], out["fx"] = watchlist(cfg, old_out)
+    bm = cfg.get("benchmark")
+    if bm:  # a global tracker to compare the portfolio with
+        try:
+            kind, sym = bm["ft"].split("/", 1)
+            price, cur, pct, date = ft_fund(sym, kind)
+            perf = ft_performance(bm["ft"])
+            out["benchmark"] = {"name": bm["name"], "day": pct, "3m": perf.get("3m"), "1y": perf.get("1y"), "date": date}
+        except Exception as e:
+            print("Couldn't get benchmark -", type(e).__name__)
+            if old_out.get("benchmark"):
+                out["benchmark"] = old_out["benchmark"]
 
     # Unit counts come from secrets and are never written to the repository; only % figures are published.
     units = {}

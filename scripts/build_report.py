@@ -386,13 +386,45 @@ def block_watchlist(b):
     return json.load(open("price_watch.json", encoding="utf-8"))
 
 
+def block_economy(b):
+    """Bank Rate (Bank of England), CPI inflation and unemployment (ONS), each with the previous figure."""
+    out = {"rows": []}
+    try:
+        csv = fetch("https://www.bankofengland.co.uk/boeapps/database/_iadb-fromshowcolumns.asp?csv.x=yes&Datefrom=01/Jan/2023"
+                    "&Dateto=now&SeriesCodes=IUDBEDR&CSVF=TN&UsingCodes=Y&VPD=Y&VFD=N").decode("utf-8", "replace")
+        rows = [l.split(",") for l in csv.strip().splitlines()[1:] if "," in l]
+        vals = [(datetime.strptime(d.strip(), "%d %b %Y").date(), float(v)) for d, v in rows]
+        now = vals[-1][1]
+        last = next(((d, v) for d, v in reversed(vals) if v != now), None)
+        changed = next(d for d, v in vals if d > last[0]) if last else None
+        out["rows"].append({"name": "Bank Rate", "value": now, "prev": last[1] if last else None,
+                            "when": "since " + changed.strftime("%-d %b %Y") if changed else "",
+                            "link": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"})
+    except Exception as e:
+        print("  Bank Rate failed:", type(e).__name__)
+    for name, path, link in (
+            ("CPI inflation", "economy/inflationandpriceindices/timeseries/d7g7/mm23/data",
+             "https://www.ons.gov.uk/economy/inflationandpriceindices"),
+            ("Unemployment", "employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms/data",
+             "https://www.ons.gov.uk/employmentandlabourmarket/peoplenotinwork/unemployment")):
+        try:
+            m = json.loads(fetch("https://www.ons.gov.uk/" + path))["months"]
+            out["rows"].append({"name": name, "value": float(m[-1]["value"]), "prev": float(m[-2]["value"]),
+                                "when": m[-1]["label"].title(), "link": link})
+        except Exception as e:
+            print("  %s failed: %s" % (name, type(e).__name__))
+    if not out["rows"]:
+        raise RuntimeError("no economy data")
+    return out
+
+
 def block_prices(b):
     """Filled in on the page from prices.json (updated every 12 hours by prices.yml)."""
     return {}
 
 
 HANDLERS = {"feed": block_feed, "search": block_search, "companies": block_companies,
-            "swap": block_swap, "prices": block_prices, "etfs": block_etfs, "manual_prices": block_manual_prices, "sales": block_sales, "price": block_price, "watchlist": block_watchlist}
+            "swap": block_swap, "prices": block_prices, "etfs": block_etfs, "manual_prices": block_manual_prices, "sales": block_sales, "price": block_price, "watchlist": block_watchlist, "economy": block_economy}
 
 
 def next_event(n):

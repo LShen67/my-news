@@ -514,6 +514,10 @@
         {
           "name": "2-year swap rate",
           "type": "swap"
+        },
+        {
+          "name": "UK economy",
+          "type": "economy"
         }
       ]
     },

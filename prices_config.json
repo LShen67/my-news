@@ -361,5 +361,9 @@
       "Other",
       "Not broken down"
     ]
+  },
+  "benchmark": {
+    "name": "FTSE All-World (VWRL)",
+    "ft": "etfs/VWRL:LSE:GBP"
   }
 }

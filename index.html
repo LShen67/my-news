@@ -37,6 +37,9 @@
   .tips b { font-weight: 600; }
   .tips a { text-decoration: underline; font-size: 12px; }
   .next { display: block; font-size: 14px; margin: 0 0 6px; }
+  .share { font: inherit; font-size: 12px; background: none; border: 0; padding: 0; margin: 0; color: #666666; cursor: pointer; }
+  .health { font-size: 13px; color: #A3261B; margin: 6px 0 0; }
+  .bench td { font-style: italic; }
   .ask { font-size: 12px; color: #666666; text-decoration: none; white-space: nowrap; }
   .day-nav { font-size: 13px; margin: 4px 0 0; }
   .day-nav a { margin-right: 12px; }
@@ -113,6 +116,8 @@
     .ai-note { color: var(--soft); }
     .item-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
     .info summary { color: var(--accent); }
+    .share { color: var(--accent); opacity: .8; }
+    .glance .wx { grid-column: 1 / -1; }
     .read .title { color: var(--soft); }
     .tips { background: var(--card); border: 0; border-radius: 14px; padding: 12px 16px; }
     .tips b { color: var(--accent); }
@@ -132,14 +137,15 @@
       .sec-nav a { flex: 0 0 auto; padding: 9px 14px; border-radius: 999px; background: var(--card); color: var(--accent); font-size: 14px; font-weight: 600; }
       h2 { scroll-margin-top: 64px; }
       .glance { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 10px 0 4px; }
-      .glance a { display: block; background: var(--card); border-radius: 12px; padding: 10px 12px; min-height: 48px; }
+      .glance a, .glance div { display: block; background: var(--card); border-radius: 12px; padding: 10px 12px; min-height: 48px; }
+      .glance .wx b { font-size: 17px; }
       .glance b { display: block; font-size: 19px; font-weight: 600; }
       .glance span { display: block; font-size: 12px; color: var(--soft); }
       .block:not(.open) .extra { display: none; }
       .more-btn { display: block; margin: 0 0 -4px auto; padding: 8px 2px; border: 0; background: none;
                   color: var(--accent); font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; }
       .block.open .more-btn { display: none; }
-      .ask { display: inline-block; padding: 12px 10px; margin: -12px -10px; }
+      .ask, .share { display: inline-block; padding: 12px 10px; margin: -12px -10px; }
       .etf { font-size: 14px; }
       .etf .num { padding-left: 6px; }
     }
@@ -152,6 +158,7 @@
     <h1 id="title"><span class="long">Consumer credit market report</span><span class="short">Credit report</span></h1>
     <p class="sub" id="updated">Loading…</p>
     <p class="day-nav" id="dayNav"></p>
+    <p class="health" id="health" style="display:none"></p>
   </header>
   <nav class="sec-nav" id="secNav" aria-label="Sections"></nav>
   <div class="glance" id="glance"></div>
@@ -220,6 +227,13 @@
     return '<span class="next">Next: <b>' + esc(n.what) + '</b> · ' + when + (n.where ? ' · ' + esc(n.where) : '') + '</span>';
   }
 
+  // Outlets that usually need a subscription
+  var PAYWALL = /financial times|^ft\b|ft\.com|the times|sunday times|telegraph|economist|bloomberg|wall street journal|wsj|the athletic|investors chronicle|business insider|barron/i;
+  var CAN_SHARE = !!(navigator.share);
+  function shareBtn(it) {
+    return CAN_SHARE ? ' · <button class="share" type="button" data-share="' + esc(it.link) + '" data-title="' + esc(it.title) + '">Share</button>' : '';
+  }
+
   function items(list) {
     var h = '', hidden = 0;
     for (var i = 0; i < list.length; i++) {
@@ -237,7 +251,7 @@
         (it['new'] ? '<span class="new">NEW</span>' : '') +
         (it.tag ? '<span class="tag">' + esc(it.tag) + '</span>' : '') +
         '<span class="title">' + esc(it.title) + '</span></a>' +
-        '<span class="meta">' + esc(it.source) + (it.time ? ' · ' + ago(it.time) : '') + (ctl ? ' · ' + ctl : '') + '</span>' + box + '</div>';
+        '<span class="meta">' + (PAYWALL.test(it.source || '') ? '🔒 ' : '') + esc(it.source) + (it.time ? ' · ' + ago(it.time) : '') + (ctl ? ' · ' + ctl : '') + shareBtn(it) + '</span>' + box + '</div>';
     }
     if (hidden) { h += '<button class="more-btn" type="button" data-more="1">Show ' + hidden + ' more ▾</button>'; }
     return h;
@@ -257,6 +271,15 @@
       h += '<p><span class="figure">' + b.rate.toFixed(2) + '%</span>' +
         '<span class="chg ' + (b.change_day_bp > 0 ? 'up' : b.change_day_bp < 0 ? 'down' : '') + '">' + bp(b.change_day_bp) + ' on the day</span></p>' +
         '<p class="note">' + day(b.date) + ' close · ' + bp(b.change_month_bp) + ' since ' + day(b.month_start) + '<br>2-year point of the <a href="' + esc(b.link) + '" target="_blank" rel="noopener">Bank of England SONIA (OIS) curve</a>, published a day or two after the close.</p>';
+    } else if (b.type === 'economy') {
+      h += '<table class="etf">';
+      for (var ec = 0; ec < b.rows.length; ec++) {
+        var er = b.rows[ec], dv = er.prev === null || er.prev === undefined ? null : Math.round((er.value - er.prev) * 100) / 100;
+        h += '<tr><td><a href="' + esc(er.link) + '" target="_blank" rel="noopener">' + esc(er.name) + '</a><span class="etf-name">' + esc(er.when) + '</span></td>' +
+          '<td class="num"><b>' + er.value.toFixed(2).replace(/0$/, '') + '%</b></td>' +
+          '<td class="num">' + (dv === null ? '' : (dv > 0 ? '▲ ' : dv < 0 ? '▼ ' : '') + 'from ' + er.prev.toFixed(2).replace(/0$/, '') + '%') + '</td></tr>';
+      }
+      h += '</table><p class="note">Bank of England and ONS (latest published figures).</p>';
     } else if (b.type === 'manual_prices') {
       h += '<table class="etf"><tr><th>Fund</th><th class="num">Price</th></tr>';
       for (var f = 0; f < b.funds.length; f++) {
@@ -356,6 +379,16 @@
     }
     $('report').innerHTML = h;
     $('secNav').innerHTML = nav;
+    if (!VIEW_DATE) {
+      var failed = [];
+      for (var fi = 0; fi < data.sections.length; fi++) {
+        for (var fj = 0; fj < data.sections[fi].blocks.length; fj++) { if (data.sections[fi].blocks[fj].error) { failed.push(data.sections[fi].blocks[fj].name); } }
+      }
+      health('report', hoursOld(data.updated) > 26 ? 'News not refreshed since ' + day(data.updated) : '');
+      health('failed', failed.length ? 'Couldn\'t load today: ' + failed.join(', ') : '');
+      health('swap', swap && hoursOld(swap.date) > 24 * 6 ? 'Swap rate is from ' + day(swap.date) : '');
+      if (watch && hoursOld(watch.updated) > 30) { health('watch', 'Price watch last ran ' + day(watch.updated)); } else { health('watch', ''); }
+    }
     var tp = data.tips, tb = $('tips');
     if (tp && (tp.claude || tp.ai)) {
       tb.innerHTML = (tp.claude ? '<p><b>✦ Claude tip</b> ' + esc(tp.claude.tip) + ' <a href="' + esc(tp.claude.source) + '" target="_blank" rel="noopener">source</a></p>' : '') +
@@ -370,6 +403,7 @@
       glanceCard('glPf', moneySec || '#', '…', 'Portfolio today') +
       glanceCard('glNew', '#sec0', String(newCount), newCount === 1 ? 'new story' : 'new stories') +
       (watch ? glanceCard('glWatch', watchSec, hits ? hits + ' hit' : 'None', 'Price alerts') : '');
+    loadWeather();
     if (VIEW_DATE) {
       $('updated').innerHTML = 'News from ' + day(VIEW_DATE) + ' · report built ' + ago(data.updated);
     } else {
@@ -407,13 +441,46 @@
   var SHORT = { 'United States': 'US', 'United Kingdom': 'UK', 'Europe ex UK': 'Europe ex UK', 'Emerging markets': 'Emerging',
     'Asia Pacific ex Japan': 'Asia Pac ex JP', 'Europe incl. UK (property)': 'Eur. property', 'Technology & communications': 'Tech & comms',
     'Industrials & materials': 'Industrials', 'Other (gold, bonds, property, cash)': 'Other', 'Energy & utilities': 'Energy & utils',
-    'Investment ISA (liquid)': 'Investment ISA', 'Long-term (Pension + Junior ISA)': 'Long-term', 'Whole portfolio': 'Whole portfolio' };
+    'FTSE All-World (VWRL)': 'All-World', 'Investment ISA (liquid)': 'Investment ISA', 'Long-term (Pension + Junior ISA)': 'Long-term', 'Whole portfolio': 'Whole portfolio' };
   function lbl(t) {
     var sh = SHORT[t];
     return sh && sh !== t ? '<span class="long">' + esc(t) + '</span><span class="short">' + esc(sh) + '</span>' : esc(t);
   }
+  // Data health: say when something is stale or failed, so you know when to double-check
+  var ISSUES = {};
+  function health(key, msg) {
+    if (msg) { ISSUES[key] = msg; } else { delete ISSUES[key]; }
+    var list = [];
+    for (var k in ISSUES) { if (ISSUES.hasOwnProperty(k)) { list.push(ISSUES[k]); } }
+    $('health').innerHTML = list.length ? '⚠ ' + list.join(' · ') : '';
+    $('health').style.display = list.length ? 'block' : 'none';
+  }
+  function hoursOld(s) { var t = parseIso(s); return t ? (new Date().getTime() - t) / 3600000 : 0; }
+  // Weather for the phone glance strip (Open-Meteo, fetched by your own browser)
+  var WX = { 0: 'Clear', 1: 'Mostly clear', 2: 'Partly cloudy', 3: 'Cloudy', 45: 'Fog', 48: 'Fog', 51: 'Drizzle', 53: 'Drizzle', 55: 'Drizzle',
+    61: 'Light rain', 63: 'Rain', 65: 'Heavy rain', 71: 'Light snow', 73: 'Snow', 75: 'Heavy snow', 80: 'Showers', 81: 'Showers', 82: 'Heavy showers', 95: 'Thunderstorm' };
+  function loadWeather() {
+    if (!MODERN || VIEW_DATE) { return; }
+    var xhr = new XMLHttpRequest();
+    xhr.open('GET', 'https://api.open-meteo.com/v1/forecast?latitude=51.4975&longitude=-0.1357&current=temperature_2m,weather_code' +
+      '&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=Europe%2FLondon&forecast_days=1', true);
+    xhr.onreadystatechange = function () {
+      if (xhr.readyState !== 4 || xhr.status !== 200) { return; }
+      try {
+        var w = JSON.parse(xhr.responseText), c = w.current, d = w.daily;
+        var card = '<div class="wx"><b>' + Math.round(c.temperature_2m) + '° ' +
+          (WX[c.weather_code] || '') + '</b><span>Westminster · high ' + Math.round(d.temperature_2m_max[0]) + '° low ' + Math.round(d.temperature_2m_min[0]) +
+          '° · rain ' + d.precipitation_probability_max[0] + '%</span></div>';
+        var g = $('glance'), old = $('glWx');
+        if (old) { old.parentNode.removeChild(old); }
+        g.insertAdjacentHTML('afterbegin', card.replace('<div class="wx"', '<div class="wx" id="glWx"'));
+      } catch (e) {}
+    };
+    xhr.send();
+  }
   function showPrices(data) {
     var box = $('pricesBox');
+    if (!VIEW_DATE) { health('prices', hoursOld(data.updated) > 14 ? 'Prices not refreshed since ' + day(data.updated) : ''); }
     if (data.groups && data.groups.length && $('glPf')) {
       var d0 = data.groups[0].day;
       $('glPf').innerHTML = '<b class="' + (d0 > 0 ? 'down' : d0 < 0 ? 'up' : '') + '">' + (d0 > 0 ? '+' : '') + d0.toFixed(1) + '%</b><span>Portfolio today</span>';
@@ -450,6 +517,10 @@
         var cls = g === 0 ? ' class="pf-row"' : (x.name === 'Liquid' || x.name === 'Long-term' ? ' class="grp"' : ' class="acct"');
         var label = x.name === 'Liquid' ? 'Investment ISA (liquid)' : x.name === 'Long-term' ? 'Long-term (Pension + Junior ISA)' : x.name;
         h += '<tr' + cls + '><td>' + lbl(label) + '</td><td class="num">' + pct0(x.weight) + '</td>' + cells(x.day, x, x.since, 'full') + '</tr>';
+      }
+      if (data.benchmark) {
+        var bmk = data.benchmark;
+        h += '<tr class="bench"><td>vs ' + lbl(bmk.name) + '</td><td class="num"></td>' + cells(bmk.day, bmk, null, 'full') + '</tr>';
       }
       h += '</table></div>';
     }
@@ -521,6 +592,10 @@
     if (lk && lk !== this && lk.getAttribute) {
       markRead(lk.getAttribute('href'));
       var itemEl = lk.parentNode; if (itemEl && !/\bread\b/.test(itemEl.className)) { itemEl.className += ' read'; }
+    }
+    if (el && el.getAttribute && el.getAttribute('data-share')) {  // phone share sheet (WhatsApp, email…)
+      try { navigator.share({ title: el.getAttribute('data-title'), url: el.getAttribute('data-share') }); } catch (er) {}
+      return;
     }
     if (el && el.getAttribute && el.getAttribute('data-more')) {  // unfold a box on phones
       var bx = el.parentNode;
