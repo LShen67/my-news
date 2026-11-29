@@ -217,7 +217,7 @@
   var SRC = { alphavantage: 'Market', ft_fund: 'Fund', manual: 'Manual', estimate: 'Estimate (from Class 9)' };
   function pctCell(v) {
     if (v === null || v === undefined) { return '<td class="num"></td>'; }
-    return '<td class="num ' + (v > 0 ? 'down' : v < 0 ? 'up' : '') + '">' + (v > 0 ? '+' : '') + v.toFixed(2) + '%</td>';
+    return '<td class="num ' + (v > 0 ? 'down' : v < 0 ? 'up' : '') + '">' + (v > 0 ? '+' : '') + v.toFixed(1) + '%</td>';
   }
   function showPrices(data) {
     var box = $('pricesBox');

@@ -78,25 +78,69 @@ def google(q, days=None):
         {"q": q, "hl": "en-GB", "gl": "GB", "ceid": "GB:en"}))
 
 
-def recent(items, days):
+# How much we trust each outlet (1.0 = official / major newsroom, 0.6 = established trade or local press,
+# 0.3 = unknown, 0.1 = aggregators and low-quality sites). Used when choosing which stories to show.
+TRUST = {
+    1.0: ["fca", "financial conduct authority", "bank of england", "bbc", "reuters", "financial times", "ft.com",
+          "the guardian", "guardian", "the times", "sky news", "sky sports", "bloomberg", "the economist",
+          "evening standard", "moneysavingexpert", "which?", "the telegraph", "telegraph", "autosport",
+          "motorsport.com", "formula 1", "formula1.com", "the independent", "independent", "itv", "uk finance",
+          "financial ombudsman", "fitch", "moody", "s&p global"],
+    0.6: ["credit connect", "altfi", "finextra", "ff news", "open banking expo", "moneyfacts", "this is money",
+          "the intermediary", "businesscloud", "financial it", "mylondon", "my london", "nottingham post",
+          "landlord today", "property industry eye", "investing.com", "yahoo finance", "city a.m.", "city am",
+          "sifted", "techcrunch", "football.london", "my nottingham news", "mortgage strategy", "fintech times",
+          "the banker", "thebanker.com", "uktn", "proactive investors", "morningstar", "the fitzrovia news",
+          "london evening standard", "global regulation tomorrow", "lexology", "tlt", "lewis silkin"],
+    0.1: ["wisevoter", "dealroom", "tracxn", "kalkine", "pulse", "sportsgambler", "ceo economy", "journalarta",
+          "rus tourism", "oninvest", "traders union", "global banking & finance review", "howl.link", "theradar",
+          "simply wall st", "marketbeat", "tradingview", "quiver", "around prague", "懂球帝"],
+}
+
+
+def trust(source):
+    s = (source or "").lower()
+    for score in (0.1, 1.0, 0.6):  # check low-quality first so e.g. "pulse" isn't mistaken
+        if any(name in s for name in TRUST[score]):
+            return score
+    return 0.3
+
+
+def recent(items, days, keywords=None):
+    """Group near-duplicate stories, then rank by trust, popularity, relevance and freshness.
+
+    - Popularity: how many outlets carried the same story (bigger cluster = more popular).
+    - Trust: the outlet's score above; each cluster is shown via its most trusted outlet.
+    - Relevance: how many of the box's keywords appear in the headline.
+    """
     cutoff = NOW - timedelta(days=days)
     keep = [i for i in items if i["time"] and datetime.fromisoformat(i["time"]) >= cutoff]
     keep.sort(key=lambda i: i["time"], reverse=True)
-    out = []
+    clusters = []
     for i in keep:
         words = set(w for w in re.findall(r"[a-z0-9]+", i["title"].lower()) if len(w) > 3)
-        dup = False
-        for o in out:  # skip near-duplicates (same story from another outlet)
-            ow = o["_w"]
-            if words and ow and len(words & ow) / float(len(words | ow)) >= 0.4:
-                dup = True
+        for c in clusters:  # same story from another outlet?
+            if words and c["words"] and len(words & c["words"]) / float(len(words | c["words"])) >= 0.4:
+                c["items"].append(i)
+                c["sources"].add((i.get("source") or "").lower())
                 break
-        if not dup:
-            i["_w"] = words
-            out.append(i)
-    for o in out:
-        o.pop("_w", None)
-    return out
+        else:
+            clusters.append({"words": words, "items": [i], "sources": {(i.get("source") or "").lower()}})
+    kw = [k.lower() for k in (keywords or [])]
+    ranked = []
+    for c in clusters:
+        best = max(c["items"], key=lambda i: (trust(i.get("source")), i["time"]))
+        age = (NOW - datetime.fromisoformat(best["time"])).total_seconds() / 86400.0
+        hits = sum(1 for k in kw if k in best["title"].lower())
+        score = (3.0 * trust(best.get("source"))
+                 + 1.5 * min(len(c["sources"]) - 1, 3)
+                 + 1.0 * min(hits, 3)
+                 + 1.0 * max(0.0, 1 - age / max(days, 1)))
+        best = dict(best)
+        best["outlets"] = len(c["sources"])
+        ranked.append((score, best))
+    ranked.sort(key=lambda x: x[0], reverse=True)
+    return [b for _, b in ranked]
 
 
 def cap_per_source(items, limit, per_source):
@@ -141,7 +185,8 @@ def block_feed(b):
         items += found
     if b.get("exclude"):
         items = [i for i in items if not any(x in i["title"].lower() for x in b["exclude"])]
-    return {"items": cap_per_source(recent(items, b["max_age_days"]), b["limit"], b.get("max_per_source", 99))}
+    return {"items": cap_per_source(recent(items, b["max_age_days"], b.get("rank_keywords") or b.get("keywords")),
+                                    b["limit"], b.get("max_per_source", 99))}
 
 
 def keep_relevant(items, must=None, exclude=None, must_cs=None):
@@ -160,7 +205,8 @@ def block_search(b):
         items = [i for i in items if any(k in i["title"].lower() for k in b["title_any"])]
     if b.get("title_or_source_must"):
         items = [i for i in items if any(k in (i["title"] + " " + i["source"]).lower() for k in b["title_or_source_must"])]
-    return {"items": recent(items, b["max_age_days"])[: b["limit"]]}
+    return {"items": cap_per_source(recent(items, b["max_age_days"], b.get("rank_keywords") or b.get("title_any")),
+                                    b["limit"], b.get("max_per_source", 99))}
 
 
 def block_companies(b):
@@ -176,7 +222,7 @@ def block_companies(b):
         found = [i for i in found if not any(x in i["source"].lower() for x in b.get("exclude_sources", []))]
         if c.get("title_any"):
             found = [i for i in found if any(re.search(r"\b%s\b" % re.escape(k), i["title"].lower()) for k in c["title_any"])]
-        for i in recent(found, b["max_age_days"])[: b["per_company"]]:
+        for i in recent(found, b["max_age_days"], (c.get("title_must") or []) + (c.get("title_must_cs") or []) + b.get("rank_keywords", []))[: b["per_company"]]:
             i["tag"] = c["name"]
             items.append(i)
     return {"items": items, "note": "No news in the last %d days for: %s" % (

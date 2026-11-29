@@ -8,7 +8,7 @@
           "name": "Regulation & consumer credit",
           "type": "feed",
           "max_age_days": 14,
-          "limit": 7,
+          "limit": 5,
           "feeds": [
             "https://www.fca.org.uk/news/rss.xml",
             "https://www.bankofengland.co.uk/rss/news",
@@ -199,13 +199,25 @@
             "tracxn",
             "marketbeat",
             "kalkine"
+          ],
+          "rank_keywords": [
+            "loan",
+            "lend",
+            "credit",
+            "card",
+            "bank",
+            "fca",
+            "funding",
+            "launch",
+            "profit",
+            "customers"
           ]
         },
         {
           "name": "Credit bureaus",
           "type": "feed",
           "max_age_days": 14,
-          "limit": 5,
+          "limit": 3,
           "title_must": [
             "experian",
             "equifax",
@@ -245,7 +257,15 @@
           "also_search": [
             "Experian OR Equifax OR TransUnion UK credit"
           ],
-          "max_per_source": 2
+          "max_per_source": 2,
+          "rank_keywords": [
+            "experian",
+            "equifax",
+            "transunion",
+            "credit score",
+            "credit file",
+            "uk"
+          ]
         },
         {
           "name": "2-year swap rate",
@@ -348,20 +368,36 @@
           "name": "Formula 1",
           "type": "feed",
           "max_age_days": 7,
-          "limit": 6,
+          "limit": 3,
           "feeds": [
             "https://feeds.bbci.co.uk/sport/formula1/rss.xml",
             "https://www.autosport.com/rss/f1/news/",
             "https://www.motorsport.com/rss/f1/news/",
             "https://www.theguardian.com/sport/formulaone/rss"
           ],
-          "max_per_source": 2
+          "max_per_source": 2,
+          "rank_keywords": [
+            "win",
+            "pole",
+            "championship",
+            "title",
+            "crash",
+            "penalty",
+            "grand prix",
+            "verstappen",
+            "hamilton",
+            "norris",
+            "russell",
+            "antonelli",
+            "leclerc",
+            "piastri"
+          ]
         },
         {
           "name": "Fulham (men's team)",
           "type": "feed",
           "max_age_days": 10,
-          "limit": 6,
+          "limit": 2,
           "feeds": [
             "https://feeds.bbci.co.uk/sport/football/teams/fulham/rss.xml",
             "https://www.theguardian.com/football/fulham/rss",
@@ -374,7 +410,19 @@
           "keywords": [
             "fulham"
           ],
-          "max_per_source": 2
+          "max_per_source": 2,
+          "rank_keywords": [
+            "fulham",
+            "win",
+            "defeat",
+            "draw",
+            "transfer",
+            "signing",
+            "injury",
+            "premier league",
+            "silva",
+            "manager"
+          ]
         }
       ]
     },
@@ -399,7 +447,7 @@
           "name": "Markets",
           "type": "feed",
           "max_age_days": 3,
-          "limit": 6,
+          "limit": 3,
           "max_per_source": 2,
           "feeds": [
             "https://feeds.bbci.co.uk/news/business/rss.xml"
@@ -407,7 +455,6 @@
           "keywords": [
             "ftse",
             "stock market",
-            "shares",
             "markets",
             "s&p",
             "wall street",
@@ -415,9 +462,10 @@
             "gilt",
             "interest rate",
             "inflation",
-            "pound",
             "dollar",
-            "stocks"
+            "stocks",
+            "sterling",
+            "the pound"
           ],
           "also_search": [
             "FTSE 100 OR \"S&P 500\" OR gilts markets"
@@ -433,14 +481,27 @@
             "gilt",
             "rates",
             "inflation",
-            "pound",
-            "index"
+            "index",
+            "sterling"
           ],
           "exclude": [
             "charts, data",
             "stock price, news",
             "quote & history",
-            "live chart"
+            "live chart",
+            "poundland"
+          ],
+          "rank_keywords": [
+            "ftse",
+            "s&p",
+            "bank of england",
+            "interest rate",
+            "inflation",
+            "gilt",
+            "pound",
+            "bond",
+            "stocks",
+            "markets"
           ]
         }
       ]

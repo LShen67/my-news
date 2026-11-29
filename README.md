@@ -8,6 +8,7 @@ A personal daily report: <https://lshen67.github.io/my-news/>
 4. **Short-term interests**: Reiss price watch (Reiss blocks automated checks, so this only links to the product).
 5. **Financial story**: one table (sorted by portfolio weight, with Day, 1M, 3M, 1Y total returns and change since tracking began on 29 Nov 2026) of ETFs & funds from `prices.json`, refreshed every 12 hours by `prices.yml` (`scripts/update_prices.py`, holdings listed in `prices_config.json`): London-listed ETFs/ETCs via Alpha Vantage, funds via their daily FT Markets price, and an estimate for the workplace pension fund (FutureWise 2055 Class 7: the last real price moved by Class 9's daily % change; send a new real price to reset it). No quantities or values are stored here. Plus markets news.
 
+- Stories are chosen by trust of the outlet, popularity (how many outlets carry the same story), relevance to the box's keywords and freshness (`recent()` in `scripts/build_report.py`). Limits: Regulation 5, each lender 2, Credit bureaus 3, F1 3, Fulham 2, Markets 3.
 - `report_config.json`: what goes in each section (search terms, feeds, how many stories, how many days back).
 - `scripts/build_report.py`: builds `report.json`.
 - `.github/workflows/news.yml`: runs every morning at 06:37 UTC.
