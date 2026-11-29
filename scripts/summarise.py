@@ -30,7 +30,7 @@ def call(method, path, body=None):
     req = urllib.request.Request(API + path, method=method,
                                  data=json.dumps(body).encode() if body is not None else None,
                                  headers={"x-goog-api-key": KEY, "Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=90) as r:
+    with urllib.request.urlopen(req, timeout=45) as r:
         return json.load(r)
 
 
@@ -76,7 +76,7 @@ def summarise(models, topic, items, fn=None):
     """Try each model in turn; retry briefly when Google is busy (429/503) or slow."""
     fn = fn or briefing
     for model in models:
-        for attempt in range(3):
+        for attempt in range(2):
             try:
                 return model, fn(model, topic, items)
             except urllib.error.HTTPError as e:
@@ -101,6 +101,7 @@ ARTICLE_INSTRUCTIONS = (
     "exactly: NOT FOUND. Plain text only: start each bullet with '- ', no headings, no bold."
 )
 CACHE = "summaries_cache.json"
+MAX_NEW = 60  # most new story summaries per run
 
 
 def article_text(url):
@@ -148,6 +149,20 @@ def main():
         return
     models = pick_models()
     print("Models to try:", ", ".join(models[:4]))
+    # Find one model that answers right now, then use only that one for the whole run
+    for m in models:
+        try:
+            call("POST", "/models/%s:generateContent" % m,
+                 {"contents": [{"role": "user", "parts": [{"text": "Reply OK"}]}],
+                  "generationConfig": {"maxOutputTokens": 50}})
+            models = [m]
+            print("Using", m)
+            break
+        except Exception as e:
+            print("  %s not available now (%s)" % (m, getattr(e, "code", type(e).__name__)))
+    else:
+        print("No Gemini model is answering; skipping AI summaries today.")
+        return
     report = json.load(open("report.json", encoding="utf-8"))
     used = set()
     for sec in report["sections"]:
@@ -169,7 +184,7 @@ def main():
                 continue
             for item in b.get("items") or []:
                 key = item["link"]
-                if key not in cache:
+                if key not in cache and new < MAX_NEW:
                     model, result = summarise(models, item["title"], item, fn=article_summary)
                     if model:  # only remember real answers, so busy days are retried tomorrow
                         cache[key] = {"result": result, "date": report["updated"][:10]}
