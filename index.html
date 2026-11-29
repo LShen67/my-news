@@ -208,7 +208,7 @@
   // ETF & fund prices come from prices.json (refreshed every 12 hours)
   // thousands separators on the whole-pounds part only
   function commas(t) { var p = t.split('.'); return p[0].replace(/\B(?=(\d{3})+(?!\d))/g, ',') + (p[1] ? '.' + p[1] : ''); }
-  var SRC = { alphavantage: 'Market', ft_fund: 'Fund', manual: 'Manual' };
+  var SRC = { alphavantage: 'Market', ft_fund: 'Fund', manual: 'Manual', estimate: 'Estimate (from Class 9)' };
   function showPrices(data) {
     var box = $('pricesBox');
     if (!box) { return; }
@@ -222,7 +222,7 @@
         '<td class="num">' + price + '</td>' +
         '<td class="num ' + (pct > 0 ? 'down' : pct < 0 ? 'up' : '') + '">' + (pct === null || pct === undefined ? '' : (pct > 0 ? '+' : '') + pct.toFixed(2) + '%') + '</td></tr>';
     }
-    box.innerHTML = h + '</table><p class="note">Market = London-listed ETF/ETC price (Alpha Vantage, delayed). Fund = latest daily fund price (FT Markets). Manual = price entered by hand. Refreshed every 12 hours; updated ' + ago(data.updated) + '.</p>';
+    box.innerHTML = h + '</table><p class="note">Market = London-listed ETF/ETC price (Alpha Vantage, delayed). Fund = latest daily fund price (FT Markets). Estimate = your last real price moved by another share class's daily % change. Manual = price entered by hand. Refreshed every 12 hours; updated ' + ago(data.updated) + '.</p>';
   }
   function loadPrices() {
     var xhr = new XMLHttpRequest();

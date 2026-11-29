@@ -66,6 +66,20 @@ def main():
                 pence = price if unit == "GBX" else price * 100
                 row.update(price_p=round(pence, 2), change_pct=pct, date=date, fresh=True)
                 time.sleep(3)
+            elif h["source"] == "estimate":
+                # Start from the real price you gave; move it by the proxy share class's daily % change.
+                prev = old.get(h["code"], {})
+                if prev.get("base_price_p") == h["base_price_p"] and prev.get("applied_date"):
+                    est, applied = prev["price_p"], prev["applied_date"]
+                else:  # first run, or you sent a new real price: reset
+                    est, applied = h["base_price_p"], h["base_proxy_date"]
+                _, _, pct, date = ft_fund(h["proxy"])
+                if date and date > applied and pct is not None:
+                    est, applied = est * (1 + pct / 100), date
+                row.update(price_p=round(est, 2), change_pct=pct if applied == date else None, date=applied,
+                           fresh=True, base_price_p=h["base_price_p"], applied_date=applied,
+                           note="estimate from %s, real price %.2fp on %s" % (h["proxy_name"], h["base_price_p"], h["base_date"]))
+                time.sleep(3)
             else:
                 row.update(price_p=h["price_p"], change_pct=None, date=h["as_of"], fresh=True)
         except Exception as e:

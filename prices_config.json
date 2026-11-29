@@ -1,17 +1,94 @@
 {
   "holdings": [
-    { "code": "VUSA", "name": "Vanguard S&P 500", "source": "alphavantage", "symbol": "VUSA.LON", "unit": "GBP" },
-    { "code": "VERG", "name": "Vanguard Developed Europe ex UK", "source": "alphavantage", "symbol": "VERG.LON", "unit": "GBP" },
-    { "code": "VJPN", "name": "Vanguard Japan", "source": "alphavantage", "symbol": "VJPN.LON", "unit": "GBP" },
-    { "code": "VFEM", "name": "Vanguard Emerging Markets", "source": "alphavantage", "symbol": "VFEM.LON", "unit": "GBP" },
-    { "code": "VAPX", "name": "Vanguard Asia Pacific ex Japan", "source": "alphavantage", "symbol": "VAPX.LON", "unit": "GBP" },
-    { "code": "VUKE", "name": "Vanguard FTSE 100", "source": "alphavantage", "symbol": "VUKE.LON", "unit": "GBP" },
-    { "code": "VAGS", "name": "Vanguard Global Aggregate Bond (GBP hedged)", "source": "alphavantage", "symbol": "VAGS.LON", "unit": "GBP" },
-    { "code": "SGLP", "name": "Invesco Physical Gold ETC", "source": "alphavantage", "symbol": "SGLP.LON", "unit": "GBX" },
-    { "code": "BHZK8B0", "name": "Fidelity Index Europe ex UK P Acc", "source": "ft_fund", "symbol": "GB00BHZK8B07:GBX" },
-    { "code": "BHZK8D2", "name": "Fidelity Index Emerging Markets P Acc", "source": "ft_fund", "symbol": "GB00BHZK8D21:GBX" },
-    { "code": "BJS8SH1", "name": "Fidelity Index US P Acc", "source": "ft_fund", "symbol": "GB00BJS8SH10:GBP" },
-    { "code": "B0CNGN1", "name": "L&G UK Index Trust I Acc", "source": "ft_fund", "symbol": "GB00B0CNGN12:GBP" },
-    { "code": "Class 7", "name": "Fidelity FutureWise Target 2055", "source": "manual", "price_p": 344.50, "as_of": "2026-11-29" }
+    {
+      "code": "VUSA",
+      "name": "Vanguard S&P 500",
+      "source": "alphavantage",
+      "symbol": "VUSA.LON",
+      "unit": "GBP"
+    },
+    {
+      "code": "VERG",
+      "name": "Vanguard Developed Europe ex UK",
+      "source": "alphavantage",
+      "symbol": "VERG.LON",
+      "unit": "GBP"
+    },
+    {
+      "code": "VJPN",
+      "name": "Vanguard Japan",
+      "source": "alphavantage",
+      "symbol": "VJPN.LON",
+      "unit": "GBP"
+    },
+    {
+      "code": "VFEM",
+      "name": "Vanguard Emerging Markets",
+      "source": "alphavantage",
+      "symbol": "VFEM.LON",
+      "unit": "GBP"
+    },
+    {
+      "code": "VAPX",
+      "name": "Vanguard Asia Pacific ex Japan",
+      "source": "alphavantage",
+      "symbol": "VAPX.LON",
+      "unit": "GBP"
+    },
+    {
+      "code": "VUKE",
+      "name": "Vanguard FTSE 100",
+      "source": "alphavantage",
+      "symbol": "VUKE.LON",
+      "unit": "GBP"
+    },
+    {
+      "code": "VAGS",
+      "name": "Vanguard Global Aggregate Bond (GBP hedged)",
+      "source": "alphavantage",
+      "symbol": "VAGS.LON",
+      "unit": "GBP"
+    },
+    {
+      "code": "SGLP",
+      "name": "Invesco Physical Gold ETC",
+      "source": "alphavantage",
+      "symbol": "SGLP.LON",
+      "unit": "GBX"
+    },
+    {
+      "code": "BHZK8B0",
+      "name": "Fidelity Index Europe ex UK P Acc",
+      "source": "ft_fund",
+      "symbol": "GB00BHZK8B07:GBX"
+    },
+    {
+      "code": "BHZK8D2",
+      "name": "Fidelity Index Emerging Markets P Acc",
+      "source": "ft_fund",
+      "symbol": "GB00BHZK8D21:GBX"
+    },
+    {
+      "code": "BJS8SH1",
+      "name": "Fidelity Index US P Acc",
+      "source": "ft_fund",
+      "symbol": "GB00BJS8SH10:GBP"
+    },
+    {
+      "code": "B0CNGN1",
+      "name": "L&G UK Index Trust I Acc",
+      "source": "ft_fund",
+      "symbol": "GB00B0CNGN12:GBP"
+    },
+    {
+      "code": "Class 7",
+      "name": "Fidelity FutureWise Target 2055",
+      "source": "estimate",
+      "base_price_p": 344.5,
+      "base_date": "2026-11-29",
+      "base_proxy_date": "2026-11-27",
+      "proxy": "GB00BK815G54:GBP",
+      "proxy_name": "Class 9"
+    }
   ]
 }
