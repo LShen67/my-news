@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="My News">
+<title>My News</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  /*
+    Two layers, like the Family board:
+    1. Basic styles work on old browsers (Kindle): plain black on white, one column.
+    2. The @supports block adds colours, columns and a dark theme for modern browsers.
+  */
+  html, body { margin: 0; padding: 0; }
+  body { background: #FFFFFF; color: #111111; font-family: "Inter", "Helvetica Neue", Arial, sans-serif; font-size: 18px; line-height: 1.4; }
+  a { color: inherit; text-decoration: none; }
+  .wrap { padding: 16px; }
+  header { border-bottom: 3px solid #111111; padding-bottom: 10px; margin-bottom: 6px; }
+  h1 { font-family: "Fredoka", "Avenir Next", sans-serif; font-size: 40px; font-weight: 600; margin: 0; line-height: 1.1; }
+  .sub { font-size: 16px; color: #555555; margin-top: 4px; }
+  section { padding: 12px 0; border-bottom: 1px solid #BBBBBB; }
+  h2 { font-family: "Fredoka", "Avenir Next", sans-serif; font-size: 20px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin: 0 0 6px; }
+  .item { display: block; padding: 7px 0; }
+  .item + .item { border-top: 1px dotted #CCCCCC; }
+  .title, .meta { display: block; }
+  .title { font-weight: 600; font-size: 19px; }
+  .meta { font-size: 14px; color: #666666; margin-top: 2px; }
+  .summary { font-size: 15px; color: #333333; margin-top: 2px; }
+  .item .summary { display: none; }
+  .item.first .summary { display: block; }
+  .empty { color: #666666; font-size: 15px; }
+  footer { font-size: 13px; color: #666666; padding: 14px 0 24px; }
+  footer a { text-decoration: underline; }
+
+  @supports (display: grid) {
+    :root { --bg: #F3F1EC; --card: #FFFFFF; --ink: #1C1F26; --soft: #646B78; --line: #E3E0D8; --accent: #B4442F; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #14161B; --card: #1D2028; --ink: #E7E9EE; --soft: #9AA1AE; --line: #2C303A; --accent: #F08A6E; color-scheme: dark; }
+    }
+    body { background: var(--bg); color: var(--ink); }
+    .wrap { max-width: 1200px; margin: 0 auto; padding: 24px max(16px, env(safe-area-inset-left)); }
+    header { border-color: var(--ink); display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+    .sub, .meta, .empty, footer { color: var(--soft); }
+    .summary { color: var(--soft); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; align-items: start; }
+    section { background: var(--card); border: 0; border-radius: 14px; padding: 16px 18px; }
+    h2 { color: var(--accent); }
+    .item + .item { border-color: var(--line); }
+    .item:hover .title, .item:focus .title { text-decoration: underline; }
+    .item:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>My News</h1>
+    <p class="sub" id="updated">Loading headlines…</p>
+  </header>
+  <main id="grid" class="grid"></main>
+  <footer>Headlines from <a href="https://www.bbc.co.uk/news">BBC News</a> and <a href="https://www.theguardian.com/">The Guardian</a> RSS feeds. Each story links to the original article. Refreshed every hour.</footer>
+</div>
+<script>
+(function () {
+  'use strict';
+  var MODERN = !!(window.CSS && CSS.supports && CSS.supports('display', 'grid'));
+  var DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+  var MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+
+  function $(id) { return document.getElementById(id); }
+  function esc(s) { return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+
+  // ISO time (UTC) without relying on old browsers' date parsing
+  function parseIso(s) {
+    var m = /^(\d{4})-(\d\d)-(\d\d)T(\d\d):(\d\d)/.exec(s || '');
+    return m ? Date.UTC(+m[1], +m[2] - 1, +m[3], +m[4], +m[5]) : null;
+  }
+  function ago(t) {
+    if (!t) { return ''; }
+    var mins = Math.round((new Date().getTime() - t) / 60000);
+    if (mins < 60) { return Math.max(mins, 1) + ' min ago'; }
+    var h = Math.round(mins / 60);
+    if (h < 24) { return h + ' hr ago'; }
+    var d = Math.round(h / 24);
+    return d + (d === 1 ? ' day ago' : ' days ago');
+  }
+
+  function show(data) {
+    var html = '';
+    for (var i = 0; i < data.sections.length; i++) {
+      var sec = data.sections[i];
+      html += '<section><h2>' + esc(sec.name) + '</h2>';
+      if (!sec.items.length) { html += '<p class="empty">No new stories.</p>'; }
+      for (var j = 0; j < sec.items.length; j++) {
+        var it = sec.items[j];
+        html += '<a class="item' + (j === 0 ? ' first' : '') + '" href="' + esc(it.link) + '" target="_blank" rel="noopener">' +
+          '<span class="title">' + esc(it.title) + '</span>' +
+          (it.summary ? '<span class="summary">' + esc(it.summary) + '</span>' : '') +
+          '<span class="meta">' + esc(it.source) + (it.time ? ' · ' + ago(parseIso(it.time)) : '') + '</span></a>';
+      }
+      html += '</section>';
+    }
+    $('grid').innerHTML = html;
+    var now = new Date();
+    $('updated').innerHTML = DAYS[now.getDay()] + ' ' + now.getDate() + ' ' + MONTHS[now.getMonth()] + ' · updated ' + ago(parseIso(data.updated));
+  }
+
+  function load() {
+    var xhr = new XMLHttpRequest();
+    xhr.open('GET', 'news.json?t=' + new Date().getTime(), true);
+    xhr.onreadystatechange = function () {
+      if (xhr.readyState !== 4) { return; }
+      if (xhr.status === 200) {
+        try { show(JSON.parse(xhr.responseText)); } catch (e) { $('updated').innerHTML = 'Could not read the headlines.'; }
+      } else {
+        $('updated').innerHTML = 'Headlines unavailable. Trying again soon.';
+      }
+    };
+    xhr.send();
+  }
+
+  // Older wide-viewport browsers (Kindle) shrink the page; scale it back up.
+  if (!MODERN) {
+    var w = document.documentElement.clientWidth || window.innerWidth || 0;
+    if (w > 860) { document.body.style.zoom = (w / 760).toFixed(2); }
+  }
+
+  load();
+  setInterval(load, 20 * 60 * 1000);
+})();
+</script>
+</body>
+</html>
