@@ -448,6 +448,13 @@
      "type": "etfs"
     },
     {
+     "name": "Fidelity FutureWise Target 2055 (Class 7)",
+     "type": "manual_price",
+     "price_p": 344.5,
+     "as_of": "2026-11-29",
+     "note": "Workplace pension fund, not listed on an exchange. Price entered by hand; ask to update it."
+    },
+    {
      "items": [
       {
        "title": "FTSE 100 (^FTSE) Charts, Data & News - Yahoo Finance",

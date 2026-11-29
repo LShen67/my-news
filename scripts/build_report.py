@@ -251,8 +251,13 @@ def block_etfs(b):
     return {"rows": rows, "source": "Alpha Vantage (delayed)", "link": "https://www.alphavantage.co/"}
 
 
+def block_manual_price(b):
+    """A price typed in by hand (for funds with no free price feed)."""
+    return {"price_p": b["price_p"], "as_of": b["as_of"], "note": b.get("note", "")}
+
+
 HANDLERS = {"feed": block_feed, "search": block_search, "companies": block_companies,
-            "swap": block_swap, "etfs": block_etfs, "sales": block_sales, "price": block_price}
+            "swap": block_swap, "etfs": block_etfs, "manual_price": block_manual_price, "sales": block_sales, "price": block_price}
 
 
 def main():
