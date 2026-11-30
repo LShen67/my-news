@@ -365,5 +365,17 @@
   "benchmark": {
     "name": "FTSE All-World (VWRL)",
     "ft": "etfs/VWRL:LSE:GBP"
-  }
+  },
+  "indices": [
+    {
+      "code": "FTSE 100",
+      "name": "FTSE 100 index",
+      "ft": "indices/FTSE:FSI"
+    },
+    {
+      "code": "S&P 500",
+      "name": "S&P 500 index",
+      "ft": "indices/INX:IOM"
+    }
+  ]
 }

@@ -1,7 +1,7 @@
 name: Build daily report
 on:
   schedule:
-    - cron: "37 6 * * *"   # main morning build at 06:37 UTC (with AI section summaries and the phone notification)
+    - cron: "37 6 * * *"    # morning build at 06:37 UTC
     - cron: "7 7-22 * * *"  # then a fresh news check every hour, 07:07-22:07 UTC
   workflow_dispatch:
 concurrency: report-json
@@ -15,35 +15,42 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: pip install openpyxl anthropic
-      - name: Price watch, 3 times a day (morning, ~12:00 and ~18:00 UTC); opens a 'Price alert' issue when a target is hit
+      # GitHub sometimes delays or drops scheduled runs, so jobs that should happen once a day (or three times a day)
+      # are not tied to one exact run: the first run in each UK time window does them (scripts/run_state.py).
+      - name: Which daily jobs are due
+        id: due
         run: |
-          H=$(date -u +%H)
-          if [ "${{ github.event.schedule }}" = "37 6 * * *" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "$H" = "12" ] || [ "$H" = "18" ]; then
-            python scripts/price_watch.py || true
-          else
-            echo "Price watch skipped this hour (runs at the morning build, ~12:00 and ~18:00 UTC)"
-          fi
+          python scripts/run_state.py due morning
+          python scripts/run_state.py due watch
+      - name: Price watch (3 times a day; opens a 'Price alert' issue when a target is hit)
+        if: steps.due.outputs.watch == 'true' || github.event_name == 'workflow_dispatch'
+        run: |
+          python scripts/price_watch.py || true
+          python scripts/run_state.py done watch
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - run: python scripts/build_report.py
-      - name: AI summaries (morning build only, to stay within the free Gemini quota)
-        if: github.event.schedule == '37 6 * * *'
+      - name: Daily AI briefing (once a day, to stay within the free Gemini quota)
+        if: steps.due.outputs.morning == 'true'
         run: python scripts/summarise.py
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       - run: python scripts/archive_report.py
-      - name: Morning phone notification (scheduled run only)
-        if: github.event.schedule == '37 6 * * *'
+      - name: Morning phone notification (once a day)
+        if: steps.due.outputs.morning == 'true'
         run: python scripts/notify.py || true
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+      - name: Record the morning jobs as done
+        if: steps.due.outputs.morning == 'true'
+        run: python scripts/run_state.py done morning
       - name: Commit if changed
         run: |
           git config user.name "my-news-bot"
           git config user.email "my-news-bot@users.noreply.github.com"
-          git add report.json summaries_cache.json seen_history.json price_watch.json archive
+          git add report.json summaries_cache.json seen_history.json price_watch.json archive run_state.json briefing.json
           git diff --cached --quiet && exit 0
           git commit -m "Daily report"
           git pull --rebase origin main

@@ -10,7 +10,7 @@ import os
 import re
 import urllib.error
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 UA = "my-news-price-watch/1.0 (personal price alert; github.com/LShen67/my-news)"
 NOW = datetime.now(timezone.utc)
@@ -179,6 +179,20 @@ def main():
         else:
             res["alerted_price"] = None  # back above target: the next deal alerts again
         print(item["id"], "->", best and best.get("price"), best and best.get("retailer"), "| hits:", len(hits), "| blocked:", blocked, "| errors:", errors)
+        # Daily best-price history (90 days): lowest seen and the trend over the last week
+        hist = dict(prev.get("history") or {})
+        today = NOW.date().isoformat()
+        if priced:
+            p_now = priced[0]["price"]
+            hist[today] = min(p_now, hist.get(today, p_now))
+        hist = dict(sorted(hist.items())[-90:])
+        res["history"] = hist
+        if hist:
+            low_date = min(hist, key=lambda d: (hist[d], d))
+            res["low"], res["low_date"] = hist[low_date], low_date
+            week_ago = [d for d in hist if d <= (NOW.date() - timedelta(days=7)).isoformat()]
+            if week_ago and today in hist:
+                res["week_change"] = round(hist[today] - hist[week_ago[-1]], 2)
         out.append(res)
     with open("price_watch.json", "w", encoding="utf-8") as f:
         json.dump({"updated": NOW.isoformat(timespec="minutes"), "items": out}, f, indent=1, ensure_ascii=False)

@@ -41,6 +41,16 @@
   .health { font-size: 13px; color: #A3261B; margin: 6px 0 0; }
   .bench td { font-style: italic; }
   .stamp { display: block; font-family: "Inter", Arial, sans-serif; font-size: 12px; font-weight: 400; color: #666666; margin-top: 2px; }
+  .trend { display: inline-block; font-size: 11px; font-weight: 700; border: 1px solid #888888; border-radius: 4px; padding: 0 4px; }
+  .older { font-style: italic; }
+  .standing { display: block; font-size: 13px; color: #666666; margin: -4px 0 6px; }
+  .briefing { margin: 12px 0 0; padding: 10px 12px; border: 2px solid #111111; }
+  .briefing h3 { margin-bottom: 2px; }
+  .briefing ul { margin: 4px 0 0; padding-left: 18px; }
+  .briefing li { font-size: 15px; line-height: 1.4; margin: 3px 0; }
+  .search { display: none; }
+  .search-res { margin: 8px 0 0; }
+  .search-res .item { padding: 5px 0; }
   .ask { font-size: 12px; color: #666666; text-decoration: none; white-space: nowrap; }
   .day-nav { font-size: 13px; margin: 4px 0 0; }
   .day-nav a { margin-right: 12px; }
@@ -84,6 +94,7 @@
   @supports (display: grid) {
     :root { --bg: #F2F3F5; --card: #FFFFFF; --ink: #16213A; --soft: #61697A; --line: #E2E5EA; --accent: #1E5BC6; --tagbg: #E8EEFA; }
     @media (prefers-color-scheme: dark) {
+      .trend { background: #4A3410 !important; color: #F5C97A !important; }
       :root { --bg: #11151D; --card: #1A202B; --ink: #E6EAF2; --soft: #98A1B3; --line: #2A3140; --accent: #7EA6F5; --tagbg: #24314B; color-scheme: dark; }
       .up { color: #F28B82; } .down { color: #6FCF97; }
     }
@@ -117,6 +128,14 @@
     .ai-note { color: var(--soft); }
     .item-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
     .info summary { color: var(--accent); }
+    .trend { border: 0; background: #FDECC8; color: #8A4B00; }
+    .standing { color: var(--soft); }
+    .briefing { background: var(--card); border: 0; border-left: 4px solid var(--accent); border-radius: 14px; padding: 12px 16px; }
+    .search { display: block; margin: 10px 0 0; }
+    .search input { width: 100%; box-sizing: border-box; font: inherit; font-size: 16px; padding: 10px 12px; border: 1px solid var(--line);
+                    border-radius: 12px; background: var(--card); color: var(--ink); }
+    .search-res { background: var(--card); border-radius: 14px; padding: 8px 16px; }
+    .search-res:empty { display: none; }
     .stamp { color: var(--soft); }
     .share { color: var(--accent); opacity: .8; }
     .glance .wx { grid-column: 1 / -1; }
@@ -165,6 +184,9 @@
   <nav class="sec-nav" id="secNav" aria-label="Sections"></nav>
   <div class="glance" id="glance"></div>
   <div class="tips" id="tips" style="display:none"></div>
+  <div class="briefing" id="briefing" style="display:none"></div>
+  <div class="search"><input id="q" type="search" placeholder="Search the last 14 days" aria-label="Search the last 14 days" autocomplete="off"></div>
+  <div class="search-res" id="searchRes"></div>
   <main id="report"></main>
   <footer>Sources: FCA, Bank of England, BBC, MoneySavingExpert, The Guardian, Sky Sports, Autosport, Motorsport.com, MyLondon, Evening Standard, Nottingham Post, Landlord Today and Property Industry Eye feeds, plus Google News search, Bank of England yield curves (OIS spot curve), HM Land Registry Price Paid Data (© Crown copyright, OGL v3.0) with EPC room counts. Headlines link to the original articles. AI summaries are written by Google Gemini, or by Claude when Gemini is unavailable. Tap ✦ Claude under a story for a 3-bullet summary in Claude. Updated every morning, then hourly until late evening.</footer>
 </div>
@@ -229,6 +251,7 @@
     return '<span class="next">Next: <b>' + esc(n.what) + '</b> · ' + when + (n.where ? ' · ' + esc(n.where) : '') + '</span>';
   }
 
+  function econ(v, unit) { return unit === 'bn' ? '£' + v.toFixed(1) + 'bn' : v.toFixed(2).replace(/0$/, '') + '%'; }
   // Outlets that usually need a subscription
   var PAYWALL = /financial times|^ft\b|ft\.com|the times|sunday times|telegraph|economist|bloomberg|wall street journal|wsj|the athletic|investors chronicle|business insider|barron/i;
   var CAN_SHARE = !!(navigator.share);
@@ -253,7 +276,10 @@
         (it['new'] ? '<span class="new">NEW</span>' : '') +
         (it.tag ? '<span class="tag">' + esc(it.tag) + '</span>' : '') +
         '<span class="title">' + esc(it.title) + '</span>' + (it.source === 'Claude release notes' && it.summary ? '<span class="meta">' + esc(it.summary) + '</span>' : '') + '</a>' +
-        '<span class="meta">' + (PAYWALL.test(it.source || '') ? '🔒 ' : '') + esc(it.source) + (it.time ? ' · ' + ago(it.time) : '') + (ctl ? ' · ' + ctl : '') + shareBtn(it) + '</span>' + box + '</div>';
+        '<span class="meta">' + (PAYWALL.test(it.source || '') ? '🔒 ' : '') + esc(it.source) + (it.time ? ' · ' + ago(it.time) : '') +
+        (it.older ? ' · <span class="older">older</span>' : '') +
+        (it.outlets >= 3 ? ' · <span class="trend" title="Covered by ' + it.outlets + ' outlets">' + (it.outlets >= 5 ? '🔥 ' : '') + it.outlets + ' outlets</span>' : '') +
+        (ctl ? ' · ' + ctl : '') + shareBtn(it) + '</span>' + box + '</div>';
     }
     if (hidden) { h += '<button class="more-btn" type="button" data-more="1">Show ' + hidden + ' more ▾</button>'; }
     return h;
@@ -278,10 +304,10 @@
       for (var ec = 0; ec < b.rows.length; ec++) {
         var er = b.rows[ec], dv = er.prev === null || er.prev === undefined ? null : Math.round((er.value - er.prev) * 100) / 100;
         h += '<tr><td><a href="' + esc(er.link) + '" target="_blank" rel="noopener">' + esc(er.name) + '</a><span class="etf-name">' + esc(er.when) + '</span></td>' +
-          '<td class="num"><b>' + er.value.toFixed(2).replace(/0$/, '') + '%</b></td>' +
-          '<td class="num">' + (dv === null ? '' : (dv > 0 ? '▲ ' : dv < 0 ? '▼ ' : '') + 'from ' + er.prev.toFixed(2).replace(/0$/, '') + '%') + '</td></tr>';
+          '<td class="num"><b>' + econ(er.value, er.unit) + '</b></td>' +
+          '<td class="num">' + (dv === null ? '' : dv === 0 ? 'unchanged' : (dv > 0 ? '▲ ' : '▼ ') + 'from ' + econ(er.prev, er.unit)) + '</td></tr>';
       }
-      h += '</table><p class="note">Bank of England and ONS (latest published figures).</p>';
+      h += '</table><p class="note">Bank of England (Bank Rate; consumer credit from Money and Credit) and ONS · latest published figures.</p>';
     } else if (b.type === 'manual_prices') {
       h += '<table class="etf"><tr><th>Fund</th><th class="num">Price</th></tr>';
       for (var f = 0; f < b.funds.length; f++) {
@@ -324,6 +350,10 @@
         } else if (o && o.detail) {
           h += ' · ' + esc(o.retailer) + ': ' + esc(o.detail);
         }
+        if (x.low !== undefined && x.low !== null && o && o.price) {
+          h += ' · lowest seen £' + x.low.toFixed(2) + ' (' + day(x.low_date) + ')' +
+            (x.week_change ? ' · ' + (x.week_change < 0 ? '▼ £' + (-x.week_change).toFixed(2) : '▲ £' + x.week_change.toFixed(2)) + ' this week' : '');
+        }
         if (x.blocked && x.blocked.length) {
           h += ' · ' + esc(x.blocked.join(', ')) + ' blocks automatic checks · <a href="' + esc(x.link || '') + '" target="_blank" rel="noopener">Open product</a>';
         }
@@ -333,7 +363,7 @@
       }
       h += '<p class="note">Checked 3 times a day · a hit also sends a GitHub alert · updated ' + ago(b.updated) + '</p>';
     } else {
-      h += nextLine(b.next);
+      h += nextLine(b.next) + (b.standing && b.standing.text ? '<span class="standing">' + esc(b.standing.text) + '</span>' : '');
       if (b.video) {
         h += '<a class="video" href="' + esc(b.video.link) + '" target="_blank" rel="noopener"><span class="video-play">▶</span>' +
           '<span class="video-text"><span class="title">' + esc(b.video.title) + '</span><span class="meta">' + esc(b.video.channel) + ' on YouTube' +
@@ -415,6 +445,13 @@
       health('swap', swap && hoursOld(swap.date) > 24 * 6 ? 'Swap rate is from ' + day(swap.date) : '');
       if (watch && hoursOld(watch.updated) > 30) { health('watch', 'Price watch last ran ' + day(watch.updated)); } else { health('watch', ''); }
     }
+    var bf = data.briefing, bb = $('briefing');
+    if (bf && bf.bullets && bf.bullets.length) {
+      var bl2 = '';
+      for (var bi = 0; bi < bf.bullets.length; bi++) { bl2 += '<li>' + esc(bf.bullets[bi]) + '</li>'; }
+      bb.innerHTML = '<h3>Today in 60 seconds</h3><ul>' + bl2 + '</ul><p class="ai-note">AI · ' + esc(who(bf.by)) + ' · from today\'s headlines · may contain errors</p>';
+      bb.style.display = 'block';
+    } else { bb.style.display = 'none'; }
     var tp = data.tips, tb = $('tips');
     if (tp && (tp.claude || tp.ai) && !tipsPlaced) {
       tb.innerHTML = (tp.claude ? '<p><b>✦ Claude tip</b> ' + esc(tp.claude.tip) + ' <a href="' + esc(tp.claude.source) + '" target="_blank" rel="noopener">source</a></p>' : '') +
@@ -519,9 +556,14 @@
     var hasW = !!(data.groups && data.groups.length);
     var h = '';
     // Shares I watch and £ exchange rates, each with its daily change
-    var wl = data.watch || [], fx = data.fx || [];
-    if (wl.length || fx.length) {
-      h += '<h4 class="acc-title">Shares &amp; currencies</h4><div class="tbl-scroll"><table class="etf"><tr><th></th><th class="num">Price</th><th class="num">Day</th></tr>';
+    var wl = data.watch || [], fx = data.fx || [], ixs = data.indices || [];
+    if (wl.length || fx.length || ixs.length) {
+      h += '<h4 class="acc-title">Markets, shares &amp; currencies</h4><div class="tbl-scroll"><table class="etf"><tr><th></th><th class="num">Price</th><th class="num">Day</th></tr>';
+      for (var ii = 0; ii < ixs.length; ii++) {
+        var ix = ixs[ii];
+        h += '<tr><td>' + esc(ix.code) + '<span class="etf-name">' + esc(ix.name) + (ix.date ? ' · ' + day(ix.date) : '') + (ix.fresh ? '' : ' · not refreshed') + '</span></td>' +
+          '<td class="num">' + ix.level.toFixed(2).replace(/\B(?=(\d{3})+(?!\d))/g, ',').replace(/(\.\d*),/g, '$1') + '</td>' + pctCell(ix.change_pct) + '</tr>';
+      }
       for (var w = 0; w < wl.length; w++) {
         var sw = wl[w], cs = sw.currency === 'USD' ? '$' : sw.currency === 'GBP' ? '£' : '';
         h += '<tr><td>' + esc(sw.code) + '<span class="etf-name">' + esc(sw.name) + (sw.date ? ' · ' + day(sw.date) : '') + (sw.fresh ? '' : ' · not refreshed') + '</span></td>' +
@@ -644,6 +686,57 @@
   if (!MODERN) {
     var w = document.documentElement.clientWidth || window.innerWidth || 0;
     if (w > 860) { document.body.style.zoom = (w / 760).toFixed(2); }
+  }
+  // Search the last 14 days (today's report plus the daily archive), in this browser
+  var SEARCH_DAYS = null, searchTimer = null;
+  function getJSON(url, cb) {
+    var x = new XMLHttpRequest();
+    x.open('GET', url, true);
+    x.onreadystatechange = function () { if (x.readyState === 4) { var d = null; try { d = x.status === 200 ? JSON.parse(x.responseText) : null; } catch (e) {} cb(d); } };
+    x.send();
+  }
+  function loadSearchDays(cb) {
+    if (SEARCH_DAYS) { cb(SEARCH_DAYS); return; }
+    getJSON('archive/index.json?t=' + new Date().getTime(), function (ix) {
+      var dates = (ix && ix.dates) || [], got = [], left = dates.length + 1;
+      function done() { left--; if (left === 0) { SEARCH_DAYS = got; cb(got); } }
+      getJSON('report.json?t=' + new Date().getTime(), function (r) { if (r) { got.push({ date: 'today', r: r }); } done(); });
+      for (var i = 0; i < dates.length; i++) {
+        (function (d) { getJSON('archive/' + d + '.json', function (r) { if (r) { got.push({ date: d, r: r }); } done(); }); })(dates[i]);
+      }
+    });
+  }
+  function runSearch(q) {
+    var out = $('searchRes');
+    q = (q || '').toLowerCase().replace(/^\s+|\s+$/g, '');
+    if (q.length < 2) { out.innerHTML = ''; return; }
+    out.innerHTML = '<p class="note">Searching…</p>';
+    loadSearchDays(function (days) {
+      var seen = {}, hits = [];
+      days.sort(function (a, b) { return a.date === 'today' ? -1 : b.date === 'today' ? 1 : (a.date < b.date ? 1 : -1); });
+      for (var d = 0; d < days.length; d++) {
+        var secs = days[d].r.sections || [];
+        for (var i = 0; i < secs.length; i++) {
+          for (var j = 0; j < secs[i].blocks.length; j++) {
+            var its = secs[i].blocks[j].items || [];
+            for (var k = 0; k < its.length; k++) {
+              var it = its[k], hay = ((it.title || '') + ' ' + (it.source || '') + ' ' + (it.tag || '')).toLowerCase();
+              if (it.link && hay.indexOf(q) >= 0 && !seen[it.link]) { seen[it.link] = 1; hits.push({ it: it, box: secs[i].blocks[j].name }); }
+            }
+          }
+        }
+      }
+      var h = '<p class="note">' + hits.length + ' result' + (hits.length === 1 ? '' : 's') + ' for "' + esc(q) + '" in the last 14 days</p>';
+      for (var n = 0; n < hits.length && n < 40; n++) {
+        var x = hits[n].it;
+        h += '<div class="item"><a class="item-link" href="' + esc(x.link) + '" target="_blank" rel="noopener"><span class="title">' + esc(x.title) + '</span></a>' +
+          '<span class="meta">' + esc(x.source) + (x.time ? ' · ' + day(x.time) : '') + ' · ' + esc(hits[n].box) + '</span></div>';
+      }
+      out.innerHTML = h;
+    });
+  }
+  if (MODERN && $('q')) {
+    $('q').oninput = function () { var v = this.value; clearTimeout(searchTimer); searchTimer = setTimeout(function () { runSearch(v); }, 250); };
   }
   if (MODERN && 'serviceWorker' in navigator) { try { navigator.serviceWorker.register('sw.js'); } catch (e) {} }
   load();

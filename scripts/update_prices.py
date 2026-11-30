@@ -196,6 +196,18 @@ def main():
         print(row)
     out = {"updated": datetime.now(timezone.utc).isoformat(timespec="minutes"), "rows": rows}
     out["watch"], out["fx"] = watchlist(cfg, old_out)
+    out["indices"] = []
+    prev_idx = {x["code"]: x for x in old_out.get("indices", [])}
+    for ix in cfg.get("indices", []):  # market levels (FT Markets, delayed)
+        try:
+            kind, sym = ix["ft"].split("/", 1)
+            level, cur, pct, date = ft_fund(sym, kind)
+            out["indices"].append({"code": ix["code"], "name": ix["name"], "level": level, "change_pct": pct, "date": date, "fresh": True})
+        except Exception as e:
+            print("Couldn't get", ix["code"], "-", type(e).__name__)
+            if ix["code"] in prev_idx:
+                out["indices"].append(dict(prev_idx[ix["code"]], fresh=False))
+        time.sleep(2)
     bm = cfg.get("benchmark")
     if bm:  # a global tracker to compare the portfolio with
         try:

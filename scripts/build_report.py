@@ -144,6 +144,28 @@ def same_story(a, b):
     return shared / float(len(a | b)) >= 0.4 or (shared >= 4 and shared / float(min(len(a), len(b))) >= 0.6)
 
 
+# Not news: stock-exchange filings, ratings notices, auto-generated market pages and listing/index pages
+JUNK_TITLE = re.compile(
+    r"holding\(s\) in company|major holdings|holdings notification|notification of major|"
+    r"director(?:s'?|/pdmr)? share (?:purchase|purchases|dealing|sale)|\bpdmr\b|transaction in own shares|"
+    r"treasury shares|total voting rights|form 8\.3|block listing|result of (?:the )?agm|net asset value|"
+    r"assigns? (?:final |provisional |expected )?ratings|ratings? to [^.]* notes|presale|price target|stock forecast|"
+    r"\blatest\b[^|]*\bnews\b\s*$|\bnews\b\s*[-\u2013\u2014]\s*latest", re.I)
+JUNK_SOURCES = ("tradingview", "tipranks", "traders union", "marketbeat", "simply wall st", "stocktitan", "marketscreener", "kalkine", "24/7 wall st")
+
+
+def is_junk(i):
+    return bool(JUNK_TITLE.search(i.get("title") or "")) or any(x in (i.get("source") or "").lower() for x in JUNK_SOURCES)
+
+
+def fresh_first(ranked, fresh_days=7):
+    """Stories from the last week first; older ones only fill the gaps, and are marked as older."""
+    cut = NOW - timedelta(days=fresh_days)
+    fresh = [i for i in ranked if datetime.fromisoformat(i["time"]) >= cut]
+    older = [dict(i, older=True) for i in ranked if datetime.fromisoformat(i["time"]) < cut]
+    return fresh + older
+
+
 def recent(items, days, keywords=None):
     """Group near-duplicate stories, then rank by trust, popularity, relevance and freshness.
 
@@ -152,7 +174,7 @@ def recent(items, days, keywords=None):
     - Relevance: how many of the box's keywords appear in the headline.
     """
     cutoff = NOW - timedelta(days=days)
-    keep = [i for i in items if i["time"] and datetime.fromisoformat(i["time"]) >= cutoff]
+    keep = [i for i in items if i["time"] and datetime.fromisoformat(i["time"]) >= cutoff and not is_junk(i)]
     keep.sort(key=lambda i: i["time"], reverse=True)
     keep = [i for i in keep if not any(same_story(headline_words(i["title"]), w) for w in SHOWN)]  # already in an earlier box
     clusters = []
@@ -249,13 +271,17 @@ def block_feed(b):
         items = [i for i in items if any(re.search(r"\b%s\b" % re.escape(w), i["title"].lower()) for w in b["title_words"])]
     if b.get("title_topic"):
         items = [i for i in items if any(k in i["title"].lower() for k in b["title_topic"])]
-    out = {"items": cap_per_source(recent(items, b["max_age_days"], b.get("rank_keywords") or b.get("keywords")),
-                                   b["limit"], b.get("max_per_source", 99))}
+    out = {"items": cap_per_source(fresh_first(recent(items, b["max_age_days"], b.get("rank_keywords") or b.get("keywords")),
+                                               b.get("fresh_days", 7)), b["limit"], b.get("max_per_source", 99))}
     if b.get("next"):
         try:
             out["next"] = next_event(b["next"])
         except Exception as e:
             print("  next event failed:", type(e).__name__)
+        try:
+            out["standing"] = standing(b["next"])
+        except Exception as e:
+            print("  standings failed:", type(e).__name__)
     if b.get("youtube"):  # one channel, or a list tried in order of preference
         for y in (b["youtube"] if isinstance(b["youtube"], list) else [b["youtube"]]):
             try:
@@ -283,8 +309,8 @@ def block_search(b):
         items = [i for i in items if any(k in i["title"].lower() for k in b["title_any"])]
     if b.get("title_or_source_must"):
         items = [i for i in items if any(k in (i["title"] + " " + i["source"]).lower() for k in b["title_or_source_must"])]
-    return {"items": cap_per_source(recent(items, b["max_age_days"], b.get("rank_keywords") or b.get("title_any")),
-                                    b["limit"], b.get("max_per_source", 99))}
+    return {"items": cap_per_source(fresh_first(recent(items, b["max_age_days"], b.get("rank_keywords") or b.get("title_any")),
+                                                b.get("fresh_days", 7)), b["limit"], b.get("max_per_source", 99))}
 
 
 def block_companies(b):
@@ -300,7 +326,8 @@ def block_companies(b):
         found = [i for i in found if not any(x in i["source"].lower() for x in b.get("exclude_sources", []))]
         if c.get("title_any"):
             found = [i for i in found if any(re.search(r"\b%s\b" % re.escape(k), i["title"].lower()) for k in c["title_any"])]
-        for i in recent(found, b["max_age_days"], (c.get("title_must") or []) + (c.get("title_must_cs") or []) + b.get("rank_keywords", []))[: c.get("max", b["per_company"])]:
+        ranked = recent(found, b["max_age_days"], (c.get("title_must") or []) + (c.get("title_must_cs") or []) + b.get("rank_keywords", []))
+        for i in fresh_first(ranked, b.get("fresh_days", 7))[: c.get("max", b["per_company"])]:
             i["tag"] = c["name"]
             items.append(i)
             SHOWN.append(headline_words(i["title"]))
@@ -386,6 +413,38 @@ def block_watchlist(b):
     return json.load(open("price_watch.json", encoding="utf-8"))
 
 
+def money_and_credit():
+    """Consumer credit from the Bank of England's latest monthly Money and Credit release (net borrowing and annual growth)."""
+    months = ["january", "february", "march", "april", "may", "june", "july", "august", "september",
+              "october", "november", "december"]
+    y, m = NOW.year, NOW.month
+    for _ in range(4):  # newest release first; the page for a month that isn't out yet says "Page not found"
+        url = "https://www.bankofengland.co.uk/statistics/money-and-credit/%d/%s-%d" % (y, months[m - 1], y)
+        try:
+            page = fetch(url).decode("utf-8", "replace")
+        except Exception:
+            page = ""
+        if "<title>Money and Credit" in page:
+            text = clean(re.sub(r"(?s)<script.*?</script>|<style.*?</style>", "", page))
+            rows = []
+            g = re.search(r"(?i)annual growth rate for all consumer credit[^.]*?(-?[\d.]+)%(?:[^.]*?from (-?[\d.]+)%)?", text)
+            if g:
+                rows.append({"name": "Consumer credit growth", "value": float(g.group(1)),
+                             "prev": float(g.group(2)) if g.group(2) else float(g.group(1)),
+                             "when": "%s %d, annual" % (months[m - 1].title()[:3], y), "link": url})
+            nb = re.search(r"(?i)net borrowing of consumer credit by individuals[^.]*?\u00a3(-?[\d.]+) billion(?:[^.]*?from \u00a3(-?[\d.]+) billion)?", text)
+            if nb:
+                rows.append({"name": "Consumer credit borrowing", "value": float(nb.group(1)),
+                             "prev": float(nb.group(2)) if nb.group(2) else None, "unit": "bn",
+                             "when": "%s %d, net, seasonally adjusted" % (months[m - 1].title()[:3], y), "link": url})
+            if rows:
+                return rows
+        m -= 1
+        if m == 0:
+            y, m = y - 1, 12
+    return []
+
+
 def block_economy(b):
     """Bank Rate (Bank of England), CPI inflation and unemployment (ONS), each with the previous figure."""
     out = {"rows": []}
@@ -402,6 +461,10 @@ def block_economy(b):
                             "link": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"})
     except Exception as e:
         print("  Bank Rate failed:", type(e).__name__)
+    try:
+        out["rows"] += money_and_credit()
+    except Exception as e:
+        print("  Money and Credit failed:", type(e).__name__)
     for name, path, link in (
             ("CPI inflation", "economy/inflationandpriceindices/timeseries/d7g7/mm23/data",
              "https://www.ons.gov.uk/economy/inflationandpriceindices"),
@@ -460,7 +523,8 @@ def block_claude(b):
             news += found
         except Exception as e:
             print("  search failed:", q, type(e).__name__)
-    items += cap_per_source(recent(news, b.get("max_age_days", 14), b.get("rank_keywords")), b.get("max_news", 2), 1)
+    items += cap_per_source(fresh_first(recent(news, b.get("max_age_days", 14), b.get("rank_keywords")), b.get("fresh_days", 7)),
+                            b.get("max_news", 2), 1)
     out = {"items": items}
     best = None
     for ch in b.get("videos", []):  # most-viewed recent video on the official channels that is about Claude
@@ -518,6 +582,41 @@ def next_event(n):
     home = g["HomeTeam"] == team
     return {"what": ("%s (H)" if home else "%s (A)") % (g["AwayTeam"] if home else g["HomeTeam"]),
             "where": g["Location"], "time": g["DateUtc"].replace(" ", "T")}
+
+
+def ordinal(n):
+    return "%d%s" % (n, "th" if 10 <= n % 100 <= 20 else {1: "st", 2: "nd", 3: "rd"}.get(n % 10, "th"))
+
+
+def standing(n):
+    """F1 drivers' championship top 3 (Jolpica F1 API), or a team's Premier League position worked out from results."""
+    if n["type"] == "f1":
+        d = json.loads(fetch("https://api.jolpi.ca/ergast/f1/current/driverStandings.json"))["MRData"]["StandingsTable"]
+        if not d.get("StandingsLists"):
+            return None
+        lst = d["StandingsLists"][0]
+        top = " · ".join("%s. %s %s" % (x["position"], x["Driver"]["familyName"], x["points"]) for x in lst["DriverStandings"][:3])
+        return {"text": "Drivers' standings after round %s: %s" % (lst["round"], top)}
+    season = NOW.year if NOW.month >= 7 else NOW.year - 1
+    games = json.loads(fetch("https://fixturedownload.com/feed/json/epl-%d" % season))
+    table = {}
+    for g in games:
+        if g.get("HomeTeamScore") is None or g.get("AwayTeamScore") is None:
+            continue
+        for team, gf, ga in ((g["HomeTeam"], g["HomeTeamScore"], g["AwayTeamScore"]),
+                             (g["AwayTeam"], g["AwayTeamScore"], g["HomeTeamScore"])):
+            t = table.setdefault(team, {"p": 0, "pts": 0, "gf": 0, "ga": 0})
+            t["p"] += 1
+            t["gf"] += gf
+            t["ga"] += ga
+            t["pts"] += 3 if gf > ga else 1 if gf == ga else 0
+    order = sorted(table, key=lambda k: (-table[k]["pts"], -(table[k]["gf"] - table[k]["ga"]), -table[k]["gf"], k))
+    team = n["team"]
+    if team not in table:
+        return None
+    t = table[team]
+    return {"text": "Premier League: %s of %d · %d pts from %d games (goal difference %+d)"
+                    % (ordinal(order.index(team) + 1), len(order), t["pts"], t["p"], t["gf"] - t["ga"])}
 
 
 def todays_tips():
@@ -626,6 +725,13 @@ def main():
         out["sections"].append(s)
     mark_new(out)
     out["tips"] = todays_tips()
+    try:  # today's AI briefing (made once a day by summarise.py; kept across the hourly rebuilds)
+        from zoneinfo import ZoneInfo
+        bf = json.load(open("briefing.json", encoding="utf-8"))
+        if bf.get("date") == NOW.astimezone(ZoneInfo("Europe/London")).date().isoformat() and bf.get("bullets"):
+            out["briefing"] = bf
+    except Exception:
+        pass
     try:
         out["recap"] = weekly_recap()
     except Exception as e:

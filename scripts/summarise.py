@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
-"""Add a short AI summary to each news box in report.json, using the Google Gemini API.
+"""Write the daily "Today in 60 seconds" AI briefing for the report, using the Google Gemini API.
 
-Needs the GEMINI_API_KEY repository secret (from Google AI Studio). Without it, the report
-is left as is. The summary is based only on the headlines and snippets collected for that box.
+One request a day (all of today's headlines at once), so it stays well inside the free quota.
+Needs the GEMINI_API_KEY repository secret (from Google AI Studio); Claude is the backup if the
+ANTHROPIC_API_KEY secret has credit. The briefing is based only on the headlines collected.
+Saved to briefing.json so the hourly rebuilds keep showing it all day.
 Set the optional GEMINI_MODEL variable to pin a model; otherwise the newest Flash model is used.
 """
 import html
@@ -124,6 +126,42 @@ def with_backup(state, gemini_fn, claude_fn):
     return None, None
 
 
+DAILY_INSTRUCTIONS = (
+    "You write a 60-second morning briefing for a busy reader in London who works in UK consumer lending "
+    "(and follows AI, Westminster local news, Formula 1 and Fulham). You are given today's headlines, grouped by "
+    "topic. Write exactly 5 bullet points: the most important or useful things today, most important first, "
+    "each one plain sentence of at most 28 words, ending with the outlet in brackets, e.g. (FCA). Prefer news that "
+    "matters for consumer credit, regulation and AI; include at most one hobby item. Use only the information "
+    "given: do not add facts or numbers that aren't in the headlines. Plain text only: start each bullet with '- '."
+)
+
+
+def daily_text(report):
+    lines = []
+    for sec in report["sections"]:
+        for b in sec["blocks"]:
+            its = [i for i in (b.get("items") or []) if i.get("title")]
+            if not its:
+                continue
+            lines.append("\n[%s / %s]" % (sec["name"], b["name"]))
+            lines += headline_lines(its)
+    return "\n".join(lines)
+
+
+def daily_gemini(model, _topic, text):
+    data = call("POST", "/models/%s:generateContent" % model, {
+        "systemInstruction": {"parts": [{"text": DAILY_INSTRUCTIONS}]},
+        "contents": [{"role": "user", "parts": [{"text": "Today's headlines:\n" + text}]}],
+        "generationConfig": {"maxOutputTokens": 2048, "temperature": 0.3},
+    })
+    cands = data.get("candidates") or []
+    if not cands:
+        return None
+    out = "".join(p.get("text", "") for p in cands[0].get("content", {}).get("parts", []))
+    bullets = [l.strip()[2:].strip() for l in out.splitlines() if l.strip()[:2] in ("- ", "* ")]
+    return bullets[:5] or None
+
+
 ARTICLE_INSTRUCTIONS = (
     "Summarise one news story for a busy reader in London who works in UK consumer lending. "
     "Write 2 or 3 bullet points, each one plain sentence of at most 30 words: what happened, "
@@ -217,29 +255,37 @@ def story_summary(state, models, item):
 def main():
     # Story summaries are made on demand (see summarise_one.py); set AUTO_STORY_SUMMARIES=1 to make them all daily.
     auto_stories = os.environ.get("AUTO_STORY_SUMMARIES") == "1"
-    ready = setup()
-    if ready is None:
-        print("Skipping new AI summaries today (cached story summaries are still shown).")
-        state, models = {"gemini_dead": True, "fails": 0}, []
-        can_call = False
-    else:
-        state, models = ready
-        can_call = True
     report = json.load(open("report.json", encoding="utf-8"))
     used = set()
-    for sec in report["sections"]:
-        for b in sec["blocks"]:
-            items = b.get("items") or []
-            if can_call and b.get("type") in ("feed", "search", "companies") and items:
-                model, bullets = with_backup(
-                    state,
-                    lambda: summarise(models, b["name"], items),
-                    lambda: claude_backup.briefing(INSTRUCTIONS, b["name"], headline_lines(items)))
-                if bullets:
-                    b["ai_summary"] = bullets
-                    b["ai_by"] = model
-                    used.add(model)
-                print(b["name"], "->", len(bullets or []), "bullets", "(%s)" % model if model else "")
+    # One "Today in 60 seconds" briefing from all of today's headlines (one request instead of one per box)
+    from datetime import datetime, timezone
+    from zoneinfo import ZoneInfo
+    text = daily_text(report)
+    bullets, model = None, None
+    if KEY:
+        try:
+            models = pick_models()[:4]
+            print("Gemini models to try:", ", ".join(models))
+            model, bullets = summarise(models, "today", text, fn=daily_gemini)
+        except Exception as e:
+            print("Gemini briefing failed:", type(e).__name__)
+    if not bullets and claude_backup.available():
+        try:
+            bullets = claude_backup.bullets_from(claude_backup._ask(DAILY_INSTRUCTIONS, "Today's headlines:\n" + text))
+            model = claude_backup.MODEL if bullets else None
+        except Exception as e:
+            print("Claude briefing failed:", type(e).__name__, str(e)[:200])
+    if bullets:
+        today = datetime.now(timezone.utc).astimezone(ZoneInfo("Europe/London")).date().isoformat()
+        bf = {"date": today, "bullets": bullets[:5], "by": model, "made": report["updated"]}
+        with open("briefing.json", "w", encoding="utf-8") as f:
+            json.dump(bf, f, indent=1, ensure_ascii=False)
+        report["briefing"] = bf
+        used.add(model)
+        print("Daily briefing:", len(bullets), "bullets (%s)" % model)
+    else:
+        print("No daily briefing today (AI services unavailable)")
+    state, models, can_call = {"gemini_dead": True, "fails": 0}, [], False  # story summaries stay on demand
 
     # Per-story summaries, cached by link so each story is only summarised once
     cache = json.load(open(CACHE, encoding="utf-8")) if os.path.exists(CACHE) else {}
