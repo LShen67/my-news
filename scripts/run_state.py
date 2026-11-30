@@ -5,9 +5,11 @@ schedule, each run asks "has this job been done in its time window today (UK tim
 
   python scripts/run_state.py due <job>    -> prints true/false (and writes it to $GITHUB_OUTPUT as <job>=...)
   python scripts/run_state.py done <job>   -> records that the job ran in the current window
+  python scripts/run_state.py fail <job>   -> records a failed try (the job stays due until MAX_TRIES)
 
 Jobs and their windows (UK hours):
-  morning  06-23  once a day: AI briefing and phone notification
+  morning  06-23  once a day: phone notification
+  briefing 06-23  once a day: AI briefing (a failed attempt is retried on later runs, at most 4 tries a day)
   watch    06-11 / 12-17 / 18-23  price watch, three times a day
   prices   05-16 / 17-23  portfolio prices, 5am and 5pm
 """
@@ -17,9 +19,11 @@ import sys
 from datetime import datetime, timezone
 from zoneinfo import ZoneInfo
 
+MAX_TRIES = 4
 STATE = "run_state_%s.json"  # one file per job, so the news and price workflows never edit the same file
 WINDOWS = {
     "morning": [(6, 24)],
+    "briefing": [(6, 24)],
     "watch": [(6, 12), (12, 18), (18, 24)],
     "prices": [(5, 17), (17, 24)],
 }
@@ -49,7 +53,8 @@ def main():
     slot = current_slot(job, t)
     state = load(job)
     if action == "due":
-        due = bool(slot) and state.get(job) != slot
+        tries = state.get("tries", {})
+        due = bool(slot) and state.get(job) != slot and (tries.get("slot") != slot or tries.get("n", 0) < MAX_TRIES)
         print("true" if due else "false")
         out = os.environ.get("GITHUB_OUTPUT")
         if out:
@@ -61,6 +66,14 @@ def main():
             with open(STATE % job, "w", encoding="utf-8") as f:
                 json.dump(state, f, indent=1, sort_keys=True)
         print(job, "done for", slot)
+    elif action == "fail":
+        if slot:
+            tries = state.get("tries", {})
+            n = tries.get("n", 0) + 1 if tries.get("slot") == slot else 1
+            state["tries"] = {"slot": slot, "n": n}
+            with open(STATE % job, "w", encoding="utf-8") as f:
+                json.dump(state, f, indent=1, sort_keys=True)
+            print(job, "failed try", n, "of", MAX_TRIES, "for", slot)
 
 
 if __name__ == "__main__":

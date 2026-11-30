@@ -30,11 +30,11 @@ INSTRUCTIONS = (
 )
 
 
-def call(method, path, body=None):
+def call(method, path, body=None, timeout=45):
     req = urllib.request.Request(API + path, method=method,
                                  data=json.dumps(body).encode() if body is not None else None,
                                  headers={"x-goog-api-key": KEY, "Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=45) as r:
+    with urllib.request.urlopen(req, timeout=timeout) as r:
         return json.load(r)
 
 
@@ -153,8 +153,8 @@ def daily_gemini(model, _topic, text):
         "systemInstruction": {"parts": [{"text": DAILY_INSTRUCTIONS}]},
         "contents": [{"role": "user", "parts": [{"text": "Today's headlines:\n" + text}]}],
         # newer models "think" before answering and that counts towards the limit, so leave plenty of room
-        "generationConfig": {"maxOutputTokens": 16384, "temperature": 0.3},
-    })
+        "generationConfig": {"maxOutputTokens": 8192, "temperature": 0.3},
+    }, timeout=150)  # one long answer: give it time
     cands = data.get("candidates") or []
     if not cands:
         return None
@@ -265,10 +265,10 @@ def main():
     from datetime import datetime, timezone
     from zoneinfo import ZoneInfo
     text = daily_text(report)
-    bullets, model = None, None
+    bullets, model, failed = None, None, False
     if KEY:
         try:
-            models = pick_models()[:4]
+            models = pick_models()[:2]  # two models x two tries keeps a busy day to a few minutes
             print("Gemini models to try:", ", ".join(models))
             model, bullets = summarise(models, "today", text, fn=daily_gemini)
         except Exception as e:
@@ -288,7 +288,8 @@ def main():
         used.add(model)
         print("Daily briefing:", len(bullets), "bullets (%s)" % model)
     else:
-        print("No daily briefing today (AI services unavailable)")
+        print("No daily briefing this run (AI services unavailable); a later run will try again")
+        failed = True
     state, models, can_call = {"gemini_dead": True, "fails": 0}, [], False  # story summaries stay on demand
 
     # Per-story summaries, cached by link so each story is only summarised once
@@ -320,13 +321,19 @@ def main():
     with open(CACHE, "w", encoding="utf-8") as f:
         json.dump(cache, f, indent=1, ensure_ascii=False)
     print("Story summaries: %d shown, %d newly made" % (done, new))
+    report["_briefing_failed"] = failed
     report["ai_model"] = ", ".join(sorted(used))
+    failed = report.pop("_briefing_failed", False)
     with open("report.json", "w", encoding="utf-8") as f:
         json.dump(report, f, indent=1, ensure_ascii=False)
+    return failed
 
 
 if __name__ == "__main__":
     try:
-        main()
+        failed = main()
     except Exception as e:  # never stop the report being published
         print("AI summaries skipped:", type(e).__name__, e)
+        failed = True
+    # exit code 3 tells the workflow to try the briefing again on a later run
+    raise SystemExit(3 if failed else 0)
