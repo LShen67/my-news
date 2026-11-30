@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-11-30T09:31+00:00",
+ "updated": "2026-11-30T11:12+00:00",
  "sections": [
   {
    "name": "0. AI",
@@ -40,7 +40,7 @@
       "link": "https://www.youtube.com/watch?v=Gy1jSeSzAhk",
       "time": "2026-11-10T17:26:06+00:00",
       "channel": "Claude",
-      "views": 3776534
+      "views": 3795444
      },
      "name": "Claude",
      "type": "claude"
@@ -53,7 +53,7 @@
        "source": "Financial IT",
        "summary": "",
        "time": "2026-11-27T15:56:23+00:00",
-       "outlets": 8,
+       "outlets": 9,
        "new": false
       },
       {
@@ -62,17 +62,17 @@
        "source": "The Independent",
        "summary": "",
        "time": "2026-11-28T10:26:00+00:00",
-       "outlets": 2,
+       "outlets": 3,
        "new": false
       },
       {
-       "title": "GoCardless Completes FCA AI Testing as Research Reveals UK Consumer Trust Gap in Agentic Payments",
-       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONW9fY3dMdVAwSXFycXB6OW4wQmZmdTRsR3hGM19ld2VJNmZrN3pRZEFOSnlhTERkMGw1T3NTdnl2bGxNN0U2aTNVaG1zVVNRMGdYaERmTzN1LXNtdl9kOVREejN1UW9QT1VCdjM1c1Z1ZDlQUEtYaVlsQ1pDdWtsSzBtS2FyRks4R28yU01zWmZ0cEVjSmpjT2h1cW5CcGlheVphSGhsMFNVWlFhczJRNkt5RQ?oc=5",
-       "source": "FF News",
-       "summary": "",
-       "time": "2026-11-24T14:45:56+00:00",
-       "outlets": 2,
-       "new": true
+       "title": "Check the firm before you invest, FCA warns, as AI scams rise",
+       "link": "https://www.fca.org.uk/news/press-releases/check-firm-you-invest-fca-warns-ai-scams-rise",
+       "source": "FCA",
+       "summary": "A third (33%) of UK adults say they have seen an investment promotion in the past year that they believe used artificial intelligence (AI), new research from the FCA shows.…",
+       "time": "2026-11-26T09:16:00+00:00",
+       "outlets": 3,
+       "new": false
       }
      ],
      "name": "AI in lending & fintech",
@@ -119,6 +119,16 @@
     {
      "items": [
       {
+       "title": "Zopa Bank joins Warm Homes Loan Scheme",
+       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT2hVcmFuRWF5Rmt6aDdxLW1OMVZXYXQ0b0tjZW40TUpLSnFKcEVpRWgycGpXR2gyc0NJaFl0UFF3SThUNWRQVndPeEdEYjB0S29WQld0aDBWWFEwMDhxdkRNOG13MzRBcFRQdDk0R3M5UDhtZG95ekdmaW1MV0ljeERITQ?oc=5",
+       "source": "The Intermediary",
+       "summary": "",
+       "time": "2026-11-24T09:15:58+00:00",
+       "outlets": 2,
+       "tag": "Zopa",
+       "new": false
+      },
+      {
        "title": "Lendable Rebrands as Zable, Launches Credit Card",
        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWVzZU53dzJ4STJGbXFMZUsyQUNzeGhPYXZrX3lqeWotY3ZSY21iZkd4bDdJRDB6d1JqZkdpekpjUElhcHBpUlpLY2NHVXNuVDl2bEpYX1JZU3VoVy1JclNOVXpyalVTLXJ6dmo1UWZGZ2xCVFo2T3lyS0lFcnlwTjNRQQ?oc=5",
        "source": "Wisevoter",
@@ -144,9 +154,19 @@
        "source": "BusinessCloud",
        "summary": "",
        "time": "2026-11-30T09:06:13+00:00",
-       "outlets": 2,
+       "outlets": 3,
        "tag": "Revolut",
        "new": true
+      },
+      {
+       "title": "Vanquis Banking Group outlook cut to stable by Fitch as profit pressure builds",
+       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdjdUMllUYWFLS2pVNnpIblVaVmxrWUVJeldzRkNsbXFOTURUWW5fWjFNVkJSOU5hV3NSdzg4Y2Q5U2p3Y1RkQXJ1cHROcm4wWWd3WVhkNFNRM21FNEduY1ZscjlxRVFMRVZqUWVLeHJOYlJKTTQtWTJaZk9kLTFrNFBIeUZfendmU3prTVVXUFVqdTJtVG5GTWxuRQ?oc=5",
+       "source": "Traders Union",
+       "summary": "",
+       "time": "2026-11-23T18:27:40+00:00",
+       "outlets": 1,
+       "tag": "Vanquis",
+       "new": false
       },
       {
        "title": "NewDay Funding assigns final ratings to 2026-2 notes, existing UK card-backed series affirmed",
@@ -159,7 +179,7 @@
        "new": false
       }
      ],
-     "note": "No news in the last 14 days for: Zopa, Abound, Fluro, 118 118 Money, Capital One UK, Upcredit, Carmoola, Funding Circle, Vanquis",
+     "note": "No news in the last 14 days for: Abound, Fluro, 118 118 Money, Capital One UK, Upcredit, Carmoola, Funding Circle",
      "name": "Lenders",
      "type": "companies"
     },
@@ -186,14 +206,14 @@
        "new": false
       },
       {
-       "title": "Experian Research: Why Business Context is the Missing Link for AI Success",
-       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZjAyYkJVMVdUc2Q2OUVORFlMdUxPWURscjdFczU2NDFUZUNnRUdKTGllM3Z1aGFfVHdzMnBwdDNNUzlsWlA1Um1CS2VsOUNzWm5SUmU1eDd3MzNGcmxhQXJSTEhQblotNmFQQzFmRmRhdjlMNF8wRi04Vi1JSWsza2dxOExaN0wxbzcyUDJR?oc=5",
-       "source": "FF News",
+       "title": "Experian H1 FY27 slides: strong growth, AI gains offset by mortgage drag",
+       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMzVzcjcwZVlkazdwaTNJc1owXzNiYWF5TVFGa1FuRjZlQlZCbjI2LTQ0SjhxSXkyRUpKQ3VENFpaUnFyN1dndlhkUXgweTVCUGdJWTJnU3RlU2labzEycTJmTTRWV3dnLTZMQXFUcjNBUzJqTlBFd1hseVRFTnNHYlQ1ZHhRQWpmcGdtaFhweXdUSXhWMmVzd3BJYjI4NVJvakY5SzJ0OVpCOEExMlVkY05CLWh1WG1ha00xYnVhdDE5ekpkbGc?oc=5",
+       "source": "Investing.com",
        "summary": "",
-       "time": "2026-11-23T11:17:16+00:00",
+       "time": "2026-11-18T11:17:37+00:00",
        "outlets": 1,
        "tag": "Experian",
-       "new": true
+       "new": false
       },
       {
        "title": "Compare the Market’s move into temporary cover tests UK appetite for flexible motor insurance",
@@ -255,6 +275,15 @@
        "new": false
       },
       {
+       "title": "Temu and TrueLayer begin Europe-wide rollout of Pay by Bank",
+       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNb0xNVzFPRHo1a05MVXBncXlPTl91aE5kZ3NaV0pVZE1BWWI2bmNvdXdHS29MeVdVXzJfSllSVmRESTlLLWp0eU4yYzFsRzdYdldUSHVnbDFQMV9TN1FaNzNtT0o1eGk1YWNMQVJRWVdadVUwV3Z4Z1ZlNElmS1NVVGxQaV9fR2o0NF85LTFDOEdzcFJYOENub0dCTzdOUQ?oc=5",
+       "source": "Open Banking Expo",
+       "summary": "",
+       "time": "2026-11-17T11:08:04+00:00",
+       "outlets": 2,
+       "new": true
+      },
+      {
        "title": "Pay by Bank Grows Up: 6 Things Businesses Should Know About Commercial VRPs in 2026",
        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNV2thS29KZXBIN1BvUVYwcVBpTUdXbUVoNEQwRzAyYTZSUmNyM2Z5TWZmTUl1UWx1eEZ2a0V0WFQyMFZBazVVaTNTZGtFRXZhLVJkcktHVUszZ25maHV5bFNNTFdTUTltaFhsN0RZaGo5UEo4VTRPQ0FhNHc0akc0VGEtRTQybktPd1lDR1lSM1F3RDFmNXVybWlJWldEUDFQOFVyS0huQnNVV0N0cHRPVGhaTDJ6d2JFNXZudEhYei05M2s?oc=5",
        "source": "Startup Stash",
@@ -262,15 +291,6 @@
        "time": "2026-11-25T19:51:01+00:00",
        "outlets": 1,
        "new": false
-      },
-      {
-       "title": "What App Startups Can Learn From Open Banking’s Boom",
-       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9XZmVFM0c0LUs1Q0FRRnV1cTBEVE1pSm5GSGFhQWotTjNGckI3bUJGMGJCNUVmX3N6azZDcHRZbnRVT3EwZE15MjhtQ1JIYV9uVFpaWVo5RXhJb0dXLTFVWVY5bnoxZU9UX3R5T3pxYUdndkRUSHhiaVZwZk93dw?oc=5",
-       "source": "TechRound",
-       "summary": "",
-       "time": "2026-11-26T18:03:29+00:00",
-       "outlets": 1,
-       "new": true
       }
      ],
      "name": "Open banking",
@@ -331,15 +351,6 @@
        "new": false
       },
       {
-       "title": "London travel news LIVE: Fire alert causes Victoria line chaos during morning rush hour",
-       "link": "https://www.standard.co.uk/news/london/travel-updates-latest-tube-trains-underground-victoria-line-b1306957.html",
-       "source": "Evening Standard",
-       "summary": "Latest Tube, Overground and National Rail updates",
-       "time": "2026-11-30T07:48:18+00:00",
-       "outlets": 1,
-       "new": true
-      },
-      {
        "title": "Westminster council green‑lights Beatles attraction at 3 Savile Row for 2027",
        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQLXBmOC1DTlFfMkE3V0ZndnRwRjRNLVFnN0xVbHo2amluRFJkMk9SX0d0cGNjdUtpcEIxa09TMG5ycVRMWExMUkFQSDJrQ2JaN3RUaGpQWk50S3pEenpjVk5CbFBOTlQ5djJfaHpnQTZRQ1A5Y0tRNkh0M2otTTFEQlhvWXRFZm1CZUtLajBGZw?oc=5",
        "source": "AOL.co.uk",
@@ -347,6 +358,15 @@
        "time": "2026-11-25T12:06:51+00:00",
        "outlets": 2,
        "new": false
+      },
+      {
+       "title": "18-storey Paddington science hub gets council approval despite 'significant cost to environment'",
+       "link": "https://www.mylondon.news/news/health/18-storey-paddington-science-hub-34977505",
+       "source": "MyLondon",
+       "summary": "The scheme will need final approval from the Greater London Authority after Westminster City Council gave its own green light against officer recommendations",
+       "time": "2026-11-28T16:30:00+00:00",
+       "outlets": 1,
+       "new": true
       }
      ],
      "name": "Westminster",
@@ -571,7 +591,35 @@
      "type": "prices"
     },
     {
-     "items": [],
+     "items": [
+      {
+       "title": "Why are investors rushing into FTSE 100 stocks instead of AI?",
+       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWXJiTmgxUFJZLUlpZENnRkp2aFBnSG5hbkNxNFpUc3FBUlBfWWctTTQ0UW16d3I5VzlrbTVSUDJEdGJ4UGlXbWtRNmF2LWZkd0dkWWRFbEtJQzdtTzRrazRpQzJzcERsQnJDNG9nWFE1RjNjWklmODg0X1lpLWRCamlOMzFWUQ?oc=5",
+       "source": "Yahoo Finance UK",
+       "summary": "",
+       "time": "2026-11-29T11:07:11+00:00",
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "Monday Morning Markets: FTSE 100 Edges Higher as Miners Rally, Vistry Slump Hits Housebuilders",
+       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTGM4WWcxUjBZbG5uU0lzeVFSekZ2M2t3dmRydDZ2UkI2cGlLZlAwTGdaT0dCZXlsTFBhTjdxWVczVnp1WDlNclVlckVtemo1Z3g2TlZnUVR2QmNaYkRzUDNzTlh6Tmd3bVlUcDY3cjc4Ujhfc0FBeVBMUExvdTQ4LW54X0EySGVOUHh0ZnRUcnZyb1lCMjd4eV9uTGFUY0xkX3B2Snk0bF9PQXUycm10VWV1REM5STRYWjJBb1pYdmZuZm9oSUNBYw?oc=5",
+       "source": "AskTraders.com",
+       "summary": "",
+       "time": "2026-11-30T09:51:21+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
+       "title": "Top 6 Value Mining UK Stocks to Watch in December 2026 | Mining | FTSE 100 & FTSE 250",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQXo3bXB4LU43bXRkVFBhWXBTSENERHZ2T1RHYWJ6WEtOb2hRdDE0dGpSOS1QNUU2TFg1Vzk2cEw2M2Z2b3ZoYlIyaW9XX1NuWmY3SDhUNmp2S2ZJSTZvRHFQZ01yUDlmT19FMkVoa3RkYWFicHhtZVRqTFJrMEdlZGlpOEFHSDhXOW9IaTBBcVRPYThiQk5JbmVQNkpnOUlYRTdUc082cDBaWTdLVEZLd2NPMA?oc=5",
+       "source": "kalkine.co.uk",
+       "summary": "",
+       "time": "2026-11-30T05:23:00+00:00",
+       "outlets": 1,
+       "new": true
+      }
+     ],
      "name": "Markets",
      "type": "feed"
     }
