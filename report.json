@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-11-29T23:42+00:00",
+ "updated": "2026-11-30T07:38+00:00",
  "sections": [
   {
    "name": "1. Credit market update",
@@ -13,7 +13,8 @@
        "source": "FCA",
        "summary": "Credit cards are a useful financial tool for many – offering flexibility and helping people manage spending and cash flow.But if customers only make low repayments over a long…",
        "time": "2026-11-18T10:01:00+00:00",
-       "outlets": 2
+       "outlets": 2,
+       "new": false
       },
       {
        "title": "Motor finance compensation scheme calculation",
@@ -21,7 +22,8 @@
        "source": "FCA",
        "summary": "While preparing our response to the legal challenges to our motor finance redress scheme, we identified some errors in how we categorised a small group of loan agreements. This…",
        "time": "2026-11-26T07:03:00+00:00",
-       "outlets": 1
+       "outlets": 1,
+       "new": false
       },
       {
        "title": "Made a car finance mis-selling complaint? Lenders must soon tell many if they're NOT due a payout",
@@ -29,7 +31,8 @@
        "source": "MoneySavingExpert",
        "summary": "",
        "time": "2026-11-23T00:00:00+00:00",
-       "outlets": 1
+       "outlets": 1,
+       "new": false
       }
      ],
      "name": "Regulation & consumer credit",
@@ -44,16 +47,8 @@
        "summary": "",
        "time": "2026-11-24T09:15:58+00:00",
        "outlets": 2,
-       "tag": "Zopa"
-      },
-      {
-       "title": "Lendable rebrands after topping $1bn revanue",
-       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUFYyUEQ5LU44UHhMVU1ZU1F6WDVWeWh0cWxvQnNSRk5LcDJRX0pic3hCaUZNU25mZzhxeExRYkppSnFmS0ZORWtQVTJBVWY3TjVlR1F1UjFUN2NOR3gyYk93VS1sai03bGZJcXlnd1haZ2x4cWRsN0JFY0lXMGRibXFEbw?oc=5",
-       "source": "BusinessCloud",
-       "summary": "",
-       "time": "2026-11-26T07:57:55+00:00",
-       "outlets": 1,
-       "tag": "Lendable"
+       "tag": "Zopa",
+       "new": false
       },
       {
        "title": "Roojai Secures US$35 Million Debt Facility from Lendable",
@@ -62,7 +57,18 @@
        "summary": "",
        "time": "2026-11-16T09:29:37+00:00",
        "outlets": 2,
-       "tag": "Lendable"
+       "tag": "Lendable",
+       "new": false
+      },
+      {
+       "title": "Lendable Rebrands as Zable, Launches Credit Card",
+       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWVzZU53dzJ4STJGbXFMZUsyQUNzeGhPYXZrX3lqeWotY3ZSY21iZkd4bDdJRDB6d1JqZkdpekpjUElhcHBpUlpLY2NHVXNuVDl2bEpYX1JZU3VoVy1JclNOVXpyalVTLXJ6dmo1UWZGZ2xCVFo2T3lyS0lFcnlwTjNRQQ?oc=5",
+       "source": "Wisevoter",
+       "summary": "",
+       "time": "2026-11-26T11:18:01+00:00",
+       "outlets": 1,
+       "tag": "Lendable",
+       "new": true
       },
       {
        "title": "Monzo cofounder Tom Blomfield leaves Anthropic after less than six months, reports say",
@@ -71,16 +77,18 @@
        "summary": "",
        "time": "2026-11-26T05:05:39+00:00",
        "outlets": 2,
-       "tag": "Monzo"
+       "tag": "Monzo",
+       "new": false
       },
       {
-       "title": "Italy puts Revolut under supervision after mobsters move millions",
-       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMzRDaVF3ZDVKUFRxVFcwSmwzVHQzYzZMQnRBbkIySGpZWEljX3Q1UUpsSVJ3MmFmcXVIRTNvSE9iWXpGbjVwVnZ0aUFjdzBDX1pVdjlCQ0c1YXlRUU9nSkNfOXk0YV84OXR5UHctWE5jUEhCSGxKcmRSdFEzWjlzTlNzTDBfaXRaODZwcVVGR0dTTUdwSk84N0NMVTg1ZGI3cXNKSXlnNmZycURX?oc=5",
-       "source": "The Telegraph",
+       "title": "EXCLUSIVE: Italian court places Revolut unit under supervision over money-laundering failings",
+       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSU8ybmo1bVRKX3BseGRZODRWaUNpNm9kMlI4cDlydXhCbmU2SjBibjM1cVJpRmFxM3FvazZBRm5qMXd3REdGM0l3dU9Pd1hTeUlISnA3Z19IWTRiZHgxZGtVN3MwRE1yN09NZ0JUOXVXQ2NDNDZyMFg2TEYyZS1FU2hQVkJnV0M5UWZhZ2JjQVhiWVNuX1R6WnhnaElGdUFJSHowTmJpMTlwU3VVZGJ6V0JZTmd6LXFEOC1NNjU2WUtfZ0hk?oc=5",
+       "source": "Reuters",
        "summary": "",
        "time": "2026-11-16T08:00:00+00:00",
-       "outlets": 2,
-       "tag": "Revolut"
+       "outlets": 3,
+       "tag": "Revolut",
+       "new": true
       },
       {
        "title": "Funding Circle Holdings plc (FCH) Reports Treasury Shares After Buyback",
@@ -89,7 +97,8 @@
        "summary": "",
        "time": "2026-11-16T08:00:00+00:00",
        "outlets": 1,
-       "tag": "Funding Circle"
+       "tag": "Funding Circle",
+       "new": false
       },
       {
        "title": "Vanquis Banking Group outlook cut to stable by Fitch as profit pressure builds",
@@ -98,7 +107,8 @@
        "summary": "",
        "time": "2026-11-23T18:27:40+00:00",
        "outlets": 1,
-       "tag": "Vanquis"
+       "tag": "Vanquis",
+       "new": false
       },
       {
        "title": "NewDay Funding assigns final ratings to 2026-2 notes, existing UK card-backed series affirmed",
@@ -107,7 +117,8 @@
        "summary": "",
        "time": "2026-11-19T14:22:43+00:00",
        "outlets": 1,
-       "tag": "NewDay"
+       "tag": "NewDay",
+       "new": false
       }
      ],
      "note": "No news in the last 14 days for: Abound, Fluro, 118 118 Money, Capital One UK, Upcredit, Carmoola",
@@ -123,25 +134,18 @@
        "summary": "",
        "time": "2026-11-26T14:23:42+00:00",
        "outlets": 2,
-       "tag": "ClearScore"
+       "tag": "ClearScore",
+       "new": false
       },
       {
-       "title": "Lassie launches on MoneySuperMarket in exclusive price comparison partnership",
-       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdHdqNV9GZ2QxV0kwdk5VM2FDd21Lb202T0pZT216dVZETkZjbklwd2RNTnlTM21aWWpGUENKcUhWTW5pNXprdzdqR1lIc2lPelloUnBvd054STkydlVteGlGanBzMkVxb2VqeEF6dy14SWZZcDdXM25GN0dySTN4UTNrWHFnWXJ0Y2FpcEhncEkwV2FhVElNYWpiRVlHdzlwNkdzcnZPV0ZUY05feXBuVjJR?oc=5",
-       "source": "Pet Gazette",
+       "title": "Experian Research: Why Business Context is the Missing Link for AI Success",
+       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZjAyYkJVMVdUc2Q2OUVORFlMdUxPWURscjdFczU2NDFUZUNnRUdKTGllM3Z1aGFfVHdzMnBwdDNNUzlsWlA1Um1CS2VsOUNzWm5SUmU1eDd3MzNGcmxhQXJSTEhQblotNmFQQzFmRmRhdjlMNF8wRi04Vi1JSWsza2dxOExaN0wxbzcyUDJR?oc=5",
+       "source": "FF News",
        "summary": "",
-       "time": "2026-11-24T17:14:16+00:00",
+       "time": "2026-11-23T11:17:16+00:00",
        "outlets": 1,
-       "tag": "MONY Group"
-      },
-      {
-       "title": "Experian H1 FY27 slides: strong growth, AI gains offset by mortgage drag",
-       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMzVzcjcwZVlkazdwaTNJc1owXzNiYWF5TVFGa1FuRjZlQlZCbjI2LTQ0SjhxSXkyRUpKQ3VENFpaUnFyN1dndlhkUXgweTVCUGdJWTJnU3RlU2labzEycTJmTTRWV3dnLTZMQXFUcjNBUzJqTlBFd1hseVRFTnNHYlQ1ZHhRQWpmcGdtaFhweXdUSXhWMmVzd3BJYjI4NVJvakY5SzJ0OVpCOEExMlVkY05CLWh1WG1ha00xYnVhdDE5ekpkbGc?oc=5",
-       "source": "Investing.com",
-       "summary": "",
-       "time": "2026-11-18T11:17:37+00:00",
-       "outlets": 1,
-       "tag": "Experian"
+       "tag": "Experian",
+       "new": true
       },
       {
        "title": "Compare the Market’s move into temporary cover tests UK appetite for flexible motor insurance",
@@ -150,10 +154,11 @@
        "summary": "",
        "time": "2026-11-23T16:40:05+00:00",
        "outlets": 1,
-       "tag": "Compare the Market"
+       "tag": "Compare the Market",
+       "new": false
       }
      ],
-     "note": "No news in the last 14 days for: none",
+     "note": "No news in the last 14 days for: MONY Group",
      "name": "Price comparison & credit marketplaces",
      "type": "companies"
     },
@@ -165,7 +170,8 @@
        "source": "Open Banking Expo",
        "summary": "",
        "time": "2026-11-24T16:02:25+00:00",
-       "outlets": 4
+       "outlets": 3,
+       "new": false
       },
       {
        "title": "More Than Half of UK Consumers Unaware They Have Recently Been Targeted by Digital Fraud, TransUnion Finds",
@@ -173,7 +179,8 @@
        "source": "Financial IT",
        "summary": "",
        "time": "2026-11-19T08:00:00+00:00",
-       "outlets": 1
+       "outlets": 1,
+       "new": false
       },
       {
        "title": "FTT Fintech Festival 2026: Equifax UK's Stephen Adams on Fraud Prevention",
@@ -181,7 +188,8 @@
        "source": "FF News",
        "summary": "",
        "time": "2026-11-17T14:48:10+00:00",
-       "outlets": 1
+       "outlets": 1,
+       "new": false
       }
      ],
      "name": "Credit bureaus",
@@ -195,7 +203,8 @@
        "source": "Open Banking Expo",
        "summary": "",
        "time": "2026-11-27T13:22:42+00:00",
-       "outlets": 5
+       "outlets": 6,
+       "new": false
       },
       {
        "title": "FCA sets out next steps on Open Finance as regulatory plans gather pace",
@@ -203,7 +212,8 @@
        "source": "Open Banking Expo",
        "summary": "",
        "time": "2026-11-24T11:17:23+00:00",
-       "outlets": 1
+       "outlets": 1,
+       "new": false
       },
       {
        "title": "Pay by Bank Grows Up: 6 Things Businesses Should Know About Commercial VRPs in 2026",
@@ -211,7 +221,8 @@
        "source": "Startup Stash",
        "summary": "",
        "time": "2026-11-25T19:51:01+00:00",
-       "outlets": 1
+       "outlets": 1,
+       "new": false
       }
      ],
      "name": "Open banking",
@@ -220,28 +231,31 @@
     {
      "items": [
       {
-       "title": "Check the firm before you invest, FCA warns, as AI scams rise",
-       "link": "https://www.fca.org.uk/news/press-releases/check-firm-you-invest-fca-warns-ai-scams-rise",
-       "source": "FCA",
-       "summary": "A third (33%) of UK adults say they have seen an investment promotion in the past year that they believe used artificial intelligence (AI), new research from the FCA shows.…",
-       "time": "2026-11-26T09:16:00+00:00",
-       "outlets": 2
-      },
-      {
        "title": "AI agent orders pizza with no bank card in UK first",
        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWVk2bmR2aWFwM0hjZFZIWWItNU1BZlA2ZVVmd0U2cDRtSUpMb2JoTWp0SFp3T1lIZEFIT29vRGpUeE5BS2JjZnF3OHlwTWZGNWFtUlk3WDlLMEF2Vk5xUS1NNmpIaVBLSVdtYTIxWkpkbEZ1R2NPbzctWmoyemNjSFBQTQ?oc=5",
        "source": "The Independent",
        "summary": "",
        "time": "2026-11-28T10:26:00+00:00",
-       "outlets": 1
+       "outlets": 3,
+       "new": false
       },
       {
-       "title": "UK Banking Customers Want FCA Oversight of AI, Research Finds",
-       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdHBSVW1wTHpoTzhmOXFxRDhFc2d2NF9Oa19OcWFJQndYaTRKajJBcEtVTEdYbDhIazFmMGptVGpiMkpzc3RrWTNhbDlBN0t1U2IwQ2p3dGl4dW5zM2NKbk1lQTlnaDR1dUlfN3UwVmJUVDJBM1FTR1BBOTBLX1AyWVVxcXkxemZmTGE2eGsxM0Eza0k?oc=5",
-       "source": "The Fintech Times",
+       "title": "GoCardless Completes FCA AI Testing as Research Reveals UK Consumer Trust Gap in Agentic Payments",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONW9fY3dMdVAwSXFycXB6OW4wQmZmdTRsR3hGM19ld2VJNmZrN3pRZEFOSnlhTERkMGw1T3NTdnl2bGxNN0U2aTNVaG1zVVNRMGdYaERmTzN1LXNtdl9kOVREejN1UW9QT1VCdjM1c1Z1ZDlQUEtYaVlsQ1pDdWtsSzBtS2FyRks4R28yU01zWmZ0cEVjSmpjT2h1cW5CcGlheVphSGhsMFNVWlFhczJRNkt5RQ?oc=5",
+       "source": "FF News",
        "summary": "",
-       "time": "2026-11-29T14:00:35+00:00",
-       "outlets": 1
+       "time": "2026-11-24T14:45:56+00:00",
+       "outlets": 2,
+       "new": true
+      },
+      {
+       "title": "Check the firm before you invest, FCA warns, as AI scams rise",
+       "link": "https://www.fca.org.uk/news/press-releases/check-firm-you-invest-fca-warns-ai-scams-rise",
+       "source": "FCA",
+       "summary": "A third (33%) of UK adults say they have seen an investment promotion in the past year that they believe used artificial intelligence (AI), new research from the FCA shows.…",
+       "time": "2026-11-26T09:16:00+00:00",
+       "outlets": 2,
+       "new": false
       }
      ],
      "name": "AI in lending & fintech",
@@ -297,8 +311,9 @@
        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOamVwRmJYZ1UxVDB1ZXBZOUNtRE5vdmRka2VGWnZMeFMzYlEzM21ER1BCNUNCU3NxS2hZX3ZNckpLVS1xZlFDQlVtVk03M2xOOHFZZUhKeGRDTWh3cnJvb29GUlNiYUxJSjhnWmdMQm80ZElfS2liMmkzNXN2YVFIS0o2eGdWaVJQakRzYktpRUJ4aHBsMEd0QTdaU2ZNOXJWSXJPeGpORUZtWGpBNmx3YlVnOXpqQXdEdkQyaFYzYklCdE1FLU9JS25HUC0tQjBQRElJ?oc=5",
        "source": "London Evening Standard",
        "summary": "",
-       "time": "2026-11-29T14:39:49+00:00",
-       "outlets": 1
+       "time": "2026-11-28T16:08:05+00:00",
+       "outlets": 1,
+       "new": false
       },
       {
        "title": "Westminster council green‑lights Beatles attraction at 3 Savile Row for 2027",
@@ -306,7 +321,8 @@
        "source": "AOL.co.uk",
        "summary": "",
        "time": "2026-11-25T12:06:51+00:00",
-       "outlets": 2
+       "outlets": 2,
+       "new": false
       },
       {
        "title": "Westminster Council plans £58mn of cuts",
@@ -314,7 +330,8 @@
        "source": "The Fitzrovia News",
        "summary": "",
        "time": "2026-11-23T10:20:20+00:00",
-       "outlets": 1
+       "outlets": 1,
+       "new": false
       }
      ],
      "name": "Westminster",
@@ -328,7 +345,8 @@
        "source": "My Nottingham News",
        "summary": "",
        "time": "2026-11-20T15:45:50+00:00",
-       "outlets": 1
+       "outlets": 1,
+       "new": false
       },
       {
        "title": "Could the law be changed to force landlords to turn HMOs into normal homes?",
@@ -336,7 +354,8 @@
        "source": "Nottingham Post",
        "summary": "",
        "time": "2026-11-11T08:00:00+00:00",
-       "outlets": 1
+       "outlets": 1,
+       "new": false
       }
      ],
      "name": "Nottingham: landlord news",
@@ -361,7 +380,8 @@
        "source": "The Guardian",
        "summary": "Kimi Antonelli eased to victory in Lusail after George Russell’s run off bad luck continued The warm-up lap is under way – the start is imminent; a vital one given how passing…",
        "time": "2026-11-29T17:55:49+00:00",
-       "outlets": 4
+       "outlets": 4,
+       "new": false
       },
       {
        "title": "George Russell cools Max Verstappen feud by admitting: ‘It was quite amusing’",
@@ -369,7 +389,8 @@
        "source": "The Guardian",
        "summary": "‘I don’t want to have poor relationships with people’ Dutchman said Mercedes driver was ‘below my level’ George Russell has insisted he has no interest in continuing his feud with…",
        "time": "2026-11-26T18:35:23+00:00",
-       "outlets": 2
+       "outlets": 2,
+       "new": false
       },
       {
        "title": "Antonelli wins in Qatar despite offering victory to Russell",
@@ -377,7 +398,8 @@
        "source": "BBC Sport",
        "summary": "Kimi Antonelli beats George Russell in a private Mercedes battle for victory in the Qatar after the Briton was delayed by car damage.",
        "time": "2026-11-29T18:40:36+00:00",
-       "outlets": 1
+       "outlets": 1,
+       "new": false
       }
      ],
      "next": {
@@ -402,7 +424,8 @@
        "source": "The Guardian",
        "summary": "Marco Rose knows his Bournemouth side will get “no trophy” for being Europe’s most in-form side after they extended their winning run to 11 in all competitions with victory at…",
        "time": "2026-11-29T16:17:21+00:00",
-       "outlets": 1
+       "outlets": 1,
+       "new": false
       },
       {
        "title": "Manchester City 1-1 Fulham: Premier League – as it happened",
@@ -410,7 +433,8 @@
        "source": "The Guardian",
        "summary": "Elliot Anderson cancelled out Rodrigo Muniz’s opener to rescue a point for hosts who were a long way from their best against spirited visitors Read Will Unwin’s match report from…",
        "time": "2026-11-21T15:05:28+00:00",
-       "outlets": 1
+       "outlets": 1,
+       "new": false
       }
      ],
      "next": {
@@ -426,6 +450,46 @@
      },
      "name": "Fulham (men's team)",
      "type": "feed"
+    },
+    {
+     "items": [
+      {
+       "title": "Monthly recap is out of beta",
+       "link": "https://support.claude.com/en/articles/12138966-release-notes",
+       "source": "Claude release notes",
+       "summary": "The monthly recap (Reflect, in Settings) is now out of beta for Free, Pro, Max, and Ultra plans on the web, Claude Desktop, and Claude for iOS and Android. Recaps can now draw on…",
+       "time": "2026-11-24T12:00:00+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
+       "title": "Install artifacts as apps (beta)",
+       "link": "https://support.claude.com/en/articles/12138966-release-notes",
+       "source": "Claude release notes",
+       "summary": "You can now install an artifact that Claude makes for you as an app on your Mac or Windows computer. It gets its own window and icon, opens like any other app, and can even…",
+       "time": "2026-11-24T12:00:00+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
+       "title": "Anthropic launches Claude Ship to help developers ship code faster",
+       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVURIRFNoWllBMDkzLVhtNFloSkdUTFZ2ZmZWN2pMMm52ckI0N1dXT3pVX0VDa3NZYW1YNW5NMVlVdkJCSXVTTGJVc0RxVVNndnhCdTA2dDRIVFIyempCd0MxTEc4SzJoTHJsZGVNTTNDRUlmN1RWb0tzRWRzX2RBZzFkLTlFQkF3VllOUV9ReHg0VHQ4cWtld3psMWpiYTVDZER3UUJ0cXpseWpj?oc=5",
+       "source": "Reuters",
+       "summary": "",
+       "time": "2026-11-23T20:05:43+00:00",
+       "outlets": 2,
+       "new": true
+      }
+     ],
+     "video": {
+      "title": "Your apps have moved into Claude",
+      "link": "https://www.youtube.com/watch?v=Gy1jSeSzAhk",
+      "time": "2026-11-10T17:26:06+00:00",
+      "channel": "Claude",
+      "views": 3758730
+     },
+     "name": "Claude",
+     "type": "claude"
     }
    ]
   },
@@ -433,7 +497,7 @@
    "name": "4. Short-term interests",
    "blocks": [
     {
-     "updated": "2026-11-29T23:42+00:00",
+     "updated": "2026-11-30T07:38+00:00",
      "items": [
       {
        "id": "smeg-klf03",
@@ -454,7 +518,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-11-29T23:42+00:00",
+       "checked": "2026-11-30T07:38+00:00",
        "alerted_price": null
       },
       {
@@ -476,7 +540,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-11-29T23:42+00:00",
+       "checked": "2026-11-30T07:38+00:00",
        "alerted_price": null
       },
       {
@@ -493,7 +557,7 @@
         "Reiss"
        ],
        "errors": [],
-       "checked": "2026-11-29T23:42+00:00",
+       "checked": "2026-11-30T07:38+00:00",
        "alerted_price": null
       },
       {
@@ -515,7 +579,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-11-29T23:42+00:00",
+       "checked": "2026-11-30T07:38+00:00",
        "alerted_price": null
       }
      ],
@@ -539,23 +603,26 @@
        "source": "Reuters",
        "summary": "",
        "time": "2026-11-27T17:16:14+00:00",
-       "outlets": 6
+       "outlets": 3,
+       "new": false
       },
       {
-       "title": "Is this the next FTSE 100 stock to move to the US?",
-       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1UV2N0Q1lmUk5CVHN6MVhLblhfYk1fbEJQXzN1V0NEQTVWVHVUZFBJUDUzbmFwdzQybWJOdWt1d09Qb0lGMXE2VTcwWEpDeFl2TERXZGxodVRSWnNOWjFNM2c3eWhKS2lXM3hvN0pmOGh6Ty1vOXYxQ0pHT01fdw?oc=5",
-       "source": "Yahoo Finance UK",
+       "title": "Deloitte becomes top auditor of FTSE 100 companies for the first time",
+       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZzJzTEo5RzlIY3A5Z194WnVNMVFDLTdWeDVjYk1WZzJEZDMyaEZOV09UdVdzMFdkZXRqTTlZYmpGUnNJRG5hV1I0MzBGTTlLc3ZWUmFBeENyRzBLeGthbERiU25tWXZiV3NvNHBoeEtoZ2RCLV9pSm8tdEVZSlVHQUwyVGhUSTdTR3U2aUVhMDh1NU9VdnRacGZVNHVHUU1jalY2QkQzQ3hvYTRscWZr?oc=5",
+       "source": "The Times",
        "summary": "",
-       "time": "2026-11-28T19:00:53+00:00",
-       "outlets": 2
+       "time": "2026-11-30T00:01:00+00:00",
+       "outlets": 1,
+       "new": true
       },
       {
-       "title": "Why are investors rushing into FTSE 100 stocks instead of AI?",
-       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWXJiTmgxUFJZLUlpZENnRkp2aFBnSG5hbkNxNFpUc3FBUlBfWWctTTQ0UW16d3I5VzlrbTVSUDJEdGJ4UGlXbWtRNmF2LWZkd0dkWWRFbEtJQzdtTzRrazRpQzJzcERsQnJDNG9nWFE1RjNjWklmODg0X1lpLWRCamlOMzFWUQ?oc=5",
-       "source": "Yahoo Finance UK",
+       "title": "FTSE 100 Live: Stocks to rise as tech rebounds; oil price to shed a fifth this month",
+       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRjRIZkRsSWI5Ujh5bzAwZ3JHUVFXMy1EYkd3ck1Pd2pwNGNLSEFrRW5aRWQ3S2psMllXY3NacGhNTjhYbjFHZ0ZLXzhWS2ZQQTZiYm10OUV0cDJTU2l1SGMwbzhaS05Xc0tUNmxXQ3YzWGd1NnFBdzB5Yk5FX2dfUEZuWXFlZ3hPTEVEZnBiQW56dWlqbmxTUG1IY3RsQW5rUXlEa2Jud0I2dw?oc=5",
+       "source": "City AM",
        "summary": "",
-       "time": "2026-11-29T11:07:11+00:00",
-       "outlets": 1
+       "time": "2026-11-30T06:26:21+00:00",
+       "outlets": 1,
+       "new": true
       }
      ],
      "name": "Markets",
@@ -566,14 +633,13 @@
  ],
  "tips": {
   "claude": {
-   "tip": "Use an incognito chat for one-off questions you don't want kept in your chat history or Claude's memory. Incognito chats are not used for training.",
-   "source": "https://support.claude.com/en/articles/12260368-use-incognito-chats"
+   "tip": "Try voice mode to talk a problem through when your hands are busy. You can switch between speaking and typing in the same conversation.",
+   "source": "https://support.claude.com/en/articles/11101966-use-voice-mode"
   },
   "ai": {
-   "tip": "Deepfake videos can show tell-tale signs such as slightly off lip-sync, odd lighting or skin tone, and blurring. Still, judge the request, not just the face.",
-   "source": "https://www.which.co.uk/consumer-rights/advice/how-to-spot-and-avoid-ai-scams-aaDn52A8nDhR"
+   "tip": "Never share your screen or give remote access to someone who contacts you out of the blue. The FCA treats such a request as a warning sign of a scam.",
+   "source": "https://www.fca.org.uk/consumers/screen-sharing-scams"
   }
  },
- "recap": null,
- "ai_model": ""
+ "recap": null
 }
