@@ -15,8 +15,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: pip install openpyxl anthropic
-      - name: Price watch (opens a 'Price alert' issue when a target is hit)
-        run: python scripts/price_watch.py || true
+      - name: Price watch, 3 times a day (morning, ~12:00 and ~18:00 UTC); opens a 'Price alert' issue when a target is hit
+        run: |
+          H=$(date -u +%H)
+          if [ "${{ github.event.schedule }}" = "37 6 * * *" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "$H" = "12" ] || [ "$H" = "18" ]; then
+            python scripts/price_watch.py || true
+          else
+            echo "Price watch skipped this hour (runs at the morning build, ~12:00 and ~18:00 UTC)"
+          fi
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - run: python scripts/build_report.py
