@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-11-30T15:04+00:00",
+ "updated": "2026-11-30T16:07+00:00",
  "sections": [
   {
    "name": "0. AI",
@@ -40,7 +40,7 @@
       "link": "https://www.youtube.com/watch?v=Gy1jSeSzAhk",
       "time": "2026-11-10T17:26:06+00:00",
       "channel": "Claude",
-      "views": 3821275
+      "views": 3837611
      },
      "name": "Claude",
      "type": "claude"
@@ -53,7 +53,7 @@
        "source": "Financial IT",
        "summary": "",
        "time": "2026-11-27T15:56:23+00:00",
-       "outlets": 9,
+       "outlets": 10,
        "new": false
       },
       {
@@ -62,7 +62,7 @@
        "source": "The Independent",
        "summary": "",
        "time": "2026-11-28T10:26:00+00:00",
-       "outlets": 2,
+       "outlets": 3,
        "new": false
       },
       {
@@ -71,7 +71,7 @@
        "source": "FCA",
        "summary": "A third (33%) of UK adults say they have seen an investment promotion in the past year that they believe used artificial intelligence (AI), new research from the FCA shows.…",
        "time": "2026-11-26T09:16:00+00:00",
-       "outlets": 2,
+       "outlets": 3,
        "new": false
       }
      ],
@@ -154,7 +154,7 @@
        "source": "BusinessCloud",
        "summary": "",
        "time": "2026-11-30T09:06:13+00:00",
-       "outlets": 5,
+       "outlets": 3,
        "tag": "Revolut",
        "new": true
       },
@@ -169,11 +169,11 @@
        "new": false
       },
       {
-       "title": "REG - Vanquis Banking Grp - Director/PDMR Shareholding",
-       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPel9ndXVhOWVHbjVLNldFWGUwVWsxcE9iUjNDcDFzbllGR3FzbU9VZXdiRlBYSm1TdWhZOVJMUW1ZTXFuR0tWcWVRWVZNc3ZWem1fd0dRaHBTVWphVEsydUpsOGNEMzZFU2dydmdFY2RVUHBQSFg5ZHpqY1psRnBpVGxXQmEwNWtCOVB0dnpidW9XTmo3SzZ3Rmw5UG9pVm40MGZ2MF8xaDNIX2poWXRLMmdXZmo5ZlV3a0tSU3hPSERRWUE0?oc=5",
-       "source": "TradingView",
+       "title": "Vanquis Banking Group Announces Director Share Purchases",
+       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZi04cndHTUpaOGRWa09EX29tczFJS1BKOU9HaWgxLWZQeERZRGlmZ21KRUhQWl9BdGg4ckVFWFkyaU8tQmsxa1pMWV9tQTlsYTRFaGdSQXRRUVVqa1lyRUh1M1Z0ZFJBVHNVQ21fdHNsWHpNWE5zeTl2QXg0R1d1YXlEX2U1SGhVWmhTdTlnRkZJSksteWt0MWpqUjhkbTlIWk54c18tRHNPYmM3?oc=5",
+       "source": "TipRanks",
        "summary": "",
-       "time": "2026-11-30T13:17:29+00:00",
+       "time": "2026-11-30T15:32:32+00:00",
        "outlets": 1,
        "tag": "Vanquis",
        "new": true
@@ -224,19 +224,9 @@
        "outlets": 1,
        "tag": "Experian",
        "new": false
-      },
-      {
-       "title": "Compare the Market’s move into temporary cover tests UK appetite for flexible motor insurance",
-       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOHhlUThPRm9lN05NUzgxZ2dpTDB4U0x2QjNkUi1WV194WF9mSjRuMDFTbFRNMjJIS3E0S04ybjdaNDdXWHU1emxKUEtZeFVwQzNJZmtpbHoyb3JwaWdja2huVDFtSnk4Ui1oeFhXaWlSY2FJRkpkQmh2czRZcmRNVmFhZTljeGJG?oc=5",
-       "source": "Yahoo Finance",
-       "summary": "",
-       "time": "2026-11-23T16:40:05+00:00",
-       "outlets": 1,
-       "tag": "Compare the Market",
-       "new": false
       }
      ],
-     "note": "No news in the last 14 days for: none",
+     "note": "No news in the last 14 days for: Compare the Market",
      "name": "Price comparison & credit marketplaces",
      "type": "companies"
     },
@@ -285,12 +275,12 @@
        "new": false
       },
       {
-       "title": "Beyond efficiency: How AI and Open Finance could transform the future of banking",
-       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObm9fdmlPUk9zUEM2RzVTZXJRd2hJdi05WHU0WGRfM2VULU85LVE2eVRjOUxLNHNQaTRpNWFYZHJuYnZOUkFfX1hjNHljRUhXU0J6SEx3d1VfWXExVW5HdENQaUFGak4xallJYXpsZ284MHZQbldNQWRuWXd1NGxacGlFc3FuTmdlVlh3SFBHd1FYbnpybVcyWEdOSjlCYUxPOWVrb1dtZmlmTGJ5RHJUVFNCSlpDdHNM?oc=5",
+       "title": "Temu and TrueLayer begin Europe-wide rollout of Pay by Bank",
+       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNb0xNVzFPRHo1a05MVXBncXlPTl91aE5kZ3NaV0pVZE1BWWI2bmNvdXdHS29MeVdVXzJfSllSVmRESTlLLWp0eU4yYzFsRzdYdldUSHVnbDFQMV9TN1FaNzNtT0o1eGk1YWNMQVJRWVdadVUwV3Z4Z1ZlNElmS1NVVGxQaV9fR2o0NF85LTFDOEdzcFJYOENub0dCTzdOUQ?oc=5",
        "source": "Open Banking Expo",
        "summary": "",
-       "time": "2026-11-30T10:28:30+00:00",
-       "outlets": 1,
+       "time": "2026-11-17T11:08:04+00:00",
+       "outlets": 2,
        "new": true
       },
       {
@@ -357,7 +347,7 @@
        "source": "London Evening Standard",
        "summary": "",
        "time": "2026-11-28T16:08:05+00:00",
-       "outlets": 2,
+       "outlets": 1,
        "new": false
       },
       {
@@ -603,29 +593,29 @@
     {
      "items": [
       {
-       "title": "FTSE 100 today: Stocks edge up as miners lead, eye slim November gain",
-       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUEVub2pwSzgtWEhOY3Vod3RqUVlQclRrR1lnQlJTTFlUZ3NzQlI0Vm5iNlZhV1Q2MzlXQjBzc3RaWFNDUVJ6aTNNSGlueTZzUHhsaDRfWXYzcnJCcEdCNjRSblFEUUtWLW5WSzhyaXJSNi1ySURzdEtYbGtqSzRtTGsyeEphZFJuU3BMa3JmelhLc21JNWN1WG5uem4xMUNBQ1BLSmF6SzFkZld0aGFWZFoxc3A2Um9x?oc=5",
-       "source": "Investing.com",
-       "summary": "",
-       "time": "2026-11-30T13:51:24+00:00",
-       "outlets": 5,
-       "new": true
-      },
-      {
-       "title": "Britain's FTSE 100 posts biggest weekly gain in eight months as miners, banks rally",
-       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSFRCSGhuNWlueUFObDgwZDBGenpUODhVdkhrQWtra2lxOWdNVldJZXNLVnRQNldMVTdaTmtRNUNjM3hndjJRYmtUNXE5c2p1TmMyaVVZY1M1a2dSX1Bfbm00ck8zamF0SkVUc0p2ZkM0Z0pfVVIyU0VzeU5vYklZRkxDUnBxZ3cwbktSQmROQVVacnlWekpNY3hLS2IyampaZEJPMFJ0X2dIQQ?oc=5",
-       "source": "Reuters",
-       "summary": "",
-       "time": "2026-11-27T17:16:14+00:00",
-       "outlets": 6,
-       "new": false
-      },
-      {
        "title": "Deloitte becomes top auditor of FTSE 100 companies for the first time",
        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZzJzTEo5RzlIY3A5Z194WnVNMVFDLTdWeDVjYk1WZzJEZDMyaEZOV09UdVdzMFdkZXRqTTlZYmpGUnNJRG5hV1I0MzBGTTlLc3ZWUmFBeENyRzBLeGthbERiU25tWXZiV3NvNHBoeEtoZ2RCLV9pSm8tdEVZSlVHQUwyVGhUSTdTR3U2aUVhMDh1NU9VdnRacGZVNHVHUU1jalY2QkQzQ3hvYTRscWZr?oc=5",
        "source": "The Times",
        "summary": "",
        "time": "2026-11-30T00:01:00+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
+       "title": "Why are investors rushing into FTSE 100 stocks instead of AI?",
+       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWXJiTmgxUFJZLUlpZENnRkp2aFBnSG5hbkNxNFpUc3FBUlBfWWctTTQ0UW16d3I5VzlrbTVSUDJEdGJ4UGlXbWtRNmF2LWZkd0dkWWRFbEtJQzdtTzRrazRpQzJzcERsQnJDNG9nWFE1RjNjWklmODg0X1lpLWRCamlOMzFWUQ?oc=5",
+       "source": "Yahoo Finance UK",
+       "summary": "",
+       "time": "2026-11-29T11:07:11+00:00",
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "UK's FTSE 100 rises as commodities boost energy, mining stocks",
+       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSjJtTjNzMy1Ld0kzZDdBcThjQlZYRWpfdzhrN3oxdkdDMUd1YUFpcWNhX2c0MWtBUmpsdC1PcVdpd1huTHZWUjV2YjZvTFJENXRHek54ak1OSW9iMjZ3NEpsTE9Zd1VtTHVLa1ZRWlIwdnlsSldXWmlDak5RMkZfN0dITzZBcS1tRTM2NFBMd1dWS0Q0X05RZ1BVSXZpSU1TZ0d5ZjNnWVRrbzhIaW5ScGkwb3o?oc=5",
+       "source": "marketscreener.com",
+       "summary": "",
+       "time": "2026-11-30T11:19:42+00:00",
        "outlets": 1,
        "new": true
       }
