@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T08:17+00:00",
+ "updated": "2026-11-30T18:04+00:00",
  "items": [
   {
    "id": "smeg-klf03",
@@ -10,17 +10,17 @@
    "note": null,
    "link": "https://pricespy.co.uk/product.php?p=4566568",
    "best": {
-    "retailer": "Harvey Norman",
-    "price": 119.0,
+    "retailer": "Debenhams",
+    "price": 109.48,
     "was": null,
-    "delivery": "free delivery",
-    "link": "https://pricespy.co.uk/go-to-shop/42207/offer/45477581160597?client_id=1551",
-    "detail": "Smeg 50's Style 1.7L Electric Kettle | KLF03CHMUK | Champagne"
+    "delivery": "delivery: see checkout",
+    "link": "https://pricespy.co.uk/go-to-shop/15112/offer/M8017709227821?client_id=1551",
+    "detail": "Smeg 50's Style Kettle in Black"
    },
    "hits": [],
    "blocked": [],
    "errors": [],
-   "checked": "2026-11-30T08:17+00:00",
+   "checked": "2026-11-30T18:04+00:00",
    "alerted_price": null
   },
   {
@@ -42,7 +42,7 @@
    "hits": [],
    "blocked": [],
    "errors": [],
-   "checked": "2026-11-30T08:17+00:00",
+   "checked": "2026-11-30T18:04+00:00",
    "alerted_price": null
   },
   {
@@ -59,7 +59,7 @@
     "Reiss"
    ],
    "errors": [],
-   "checked": "2026-11-30T08:17+00:00",
+   "checked": "2026-11-30T18:04+00:00",
    "alerted_price": null
   },
   {
@@ -81,7 +81,7 @@
    "hits": [],
    "blocked": [],
    "errors": [],
-   "checked": "2026-11-30T08:17+00:00",
+   "checked": "2026-11-30T18:04+00:00",
    "alerted_price": null
   }
  ]

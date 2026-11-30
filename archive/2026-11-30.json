@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-11-30T16:07+00:00",
+ "updated": "2026-11-30T18:04+00:00",
  "sections": [
   {
    "name": "0. AI",
@@ -26,21 +26,21 @@
        "new": true
       },
       {
-       "title": "Anthropic launches Claude Ship to help developers ship code faster",
-       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVURIRFNoWllBMDkzLVhtNFloSkdUTFZ2ZmZWN2pMMm52ckI0N1dXT3pVX0VDa3NZYW1YNW5NMVlVdkJCSXVTTGJVc0RxVVNndnhCdTA2dDRIVFIyempCd0MxTEc4SzJoTHJsZGVNTTNDRUlmN1RWb0tzRWRzX2RBZzFkLTlFQkF3VllOUV9ReHg0VHQ4cWtld3psMWpiYTVDZER3UUJ0cXpseWpj?oc=5",
-       "source": "Reuters",
+       "title": "Anthropic delays new Claude update out of fear it would be too dangerous",
+       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWGNTcGxpRGFfRkVPX25WX1hJVmg3WUk1RXY2TkxLRWVpbUxFOHdIRW9jLWhubVpQcFpfckNHRzRXa2NFWFd2bktHU1hoSWd3UjdqQk5mQ2JpajY2WHB2TUo4Rm5sVm9KbE5tTTl4MTdCQVFWVmViX3p4MUxFczNkdVpyYy1iQnNLZVRNT05Walc4a0U?oc=5",
+       "source": "The Independent",
        "summary": "",
-       "time": "2026-11-23T20:05:43+00:00",
+       "time": "2026-11-30T14:44:00+00:00",
        "outlets": 2,
        "new": true
       }
      ],
      "video": {
-      "title": "Your apps have moved into Claude",
-      "link": "https://www.youtube.com/watch?v=Gy1jSeSzAhk",
-      "time": "2026-11-10T17:26:06+00:00",
+      "title": "Introducing Claude Meetings",
+      "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
+      "time": "2026-11-12T20:10:59+00:00",
       "channel": "Claude",
-      "views": 3837611
+      "views": 982694
      },
      "name": "Claude",
      "type": "claude"
@@ -71,7 +71,7 @@
        "source": "FCA",
        "summary": "A third (33%) of UK adults say they have seen an investment promotion in the past year that they believe used artificial intelligence (AI), new research from the FCA shows.…",
        "time": "2026-11-26T09:16:00+00:00",
-       "outlets": 3,
+       "outlets": 2,
        "new": false
       }
      ],
@@ -160,7 +160,7 @@
       },
       {
        "title": "Funding Circle Holdings plc (FCH) Reports Shares Bought Under Buyback",
-       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeFktbDdNdF9TQk1kNGVfaktOdkZMejFRVV9OZUFLWFFpZ3lrM1Q1TlFGMGJ2SFNkMC1IT2d6QUhxS1ZFUW9yVVhqLTVvYTdKTzdCWno3M1hZTFRBYXB0QnMxaUxSZkZMUlJmT3JwMUs4Ukt3aV94V3NZdEtGWEptaFN2NTBrUTZuUVkwLTdJYU5XTmN0amNqU1ZRNTFvb1JFNGtCZEYweF9OX2NrdVBUNmNZZHBGSG9abllNbElIS1FiX295bzRzdw?oc=5",
+       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQ1ZBX2hyQ1ZPV0g3WmJRS2ptN19kaE1hd1RFMnRCYVdVQkZKdDBEd1BObXRLdFNTbll4UWNlY2VKbXlGSFF6WDMyX1dkR0lScmluMjFWbnQ5eVB6N3RCWDZOcmRoUFZqZ21yVzAyd0dWa3YzeC1ZLXhXSG8zbFhOOHJaRTBYTWFuRnltX0VHVTRpeElLeVFIUWc3bERnYTkwQXdfd29GeG9CNlZhLVRHVklkMXZ4SENVOUZocENNMA?oc=5",
        "source": "TradingView",
        "summary": "",
        "time": "2026-11-30T09:46:23+00:00",
@@ -224,9 +224,19 @@
        "outlets": 1,
        "tag": "Experian",
        "new": false
+      },
+      {
+       "title": "Compare the Market’s move into temporary cover tests UK appetite for flexible motor insurance",
+       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOHhlUThPRm9lN05NUzgxZ2dpTDB4U0x2QjNkUi1WV194WF9mSjRuMDFTbFRNMjJIS3E0S04ybjdaNDdXWHU1emxKUEtZeFVwQzNJZmtpbHoyb3JwaWdja2huVDFtSnk4Ui1oeFhXaWlSY2FJRkpkQmh2czRZcmRNVmFhZTljeGJG?oc=5",
+       "source": "Yahoo Finance",
+       "summary": "",
+       "time": "2026-11-23T16:40:05+00:00",
+       "outlets": 1,
+       "tag": "Compare the Market",
+       "new": false
       }
      ],
-     "note": "No news in the last 14 days for: Compare the Market",
+     "note": "No news in the last 14 days for: none",
      "name": "Price comparison & credit marketplaces",
      "type": "companies"
     },
@@ -266,6 +276,15 @@
     {
      "items": [
       {
+       "title": "Open Banking News – Latest Open Finance News",
+       "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0yOG9uZzZkbmdIbnpMQkpqbjNjWWs0aExFZDlIdlg1UmxmdlFOZ2hPbF96aTZsQzFERnB0VXQ1T3o3ajJ5X2c?oc=5",
+       "source": "FF News",
+       "summary": "",
+       "time": "2026-11-30T15:25:56+00:00",
+       "outlets": 2,
+       "new": true
+      },
+      {
        "title": "FCA sets out next steps on Open Finance as regulatory plans gather pace",
        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdElxUFZaOVVoalFxMnJVXzgyNDRYMmpxTG5hdFFQSXFUcExCemcwZUU4WWxDNVA0cHVNRWhsS251TXRubVh4ZHN2THpIcHp2bU9hSHBtaVY5U0hCMnBkSlVPNkw1R0JWcWE1d3hLMmhzdlRlQURnV3pENjA5bTFqZkYxaDRUbG9xdUc3THB2ei1LMlRYaGdWYVJOcnpCTWRpN0EzSERfMTBhZ2tLY1E?oc=5",
        "source": "Open Banking Expo",
@@ -282,15 +301,6 @@
        "time": "2026-11-17T11:08:04+00:00",
        "outlets": 2,
        "new": true
-      },
-      {
-       "title": "Pay by Bank Grows Up: 6 Things Businesses Should Know About Commercial VRPs in 2026",
-       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNV2thS29KZXBIN1BvUVYwcVBpTUdXbUVoNEQwRzAyYTZSUmNyM2Z5TWZmTUl1UWx1eEZ2a0V0WFQyMFZBazVVaTNTZGtFRXZhLVJkcktHVUszZ25maHV5bFNNTFdTUTltaFhsN0RZaGo5UEo4VTRPQ0FhNHc0akc0VGEtRTQybktPd1lDR1lSM1F3RDFmNXVybWlJWldEUDFQOFVyS0huQnNVV0N0cHRPVGhaTDJ6d2JFNXZudEhYei05M2s?oc=5",
-       "source": "Startup Stash",
-       "summary": "",
-       "time": "2026-11-25T19:51:01+00:00",
-       "outlets": 1,
-       "new": false
       }
      ],
      "name": "Open banking",
@@ -347,7 +357,7 @@
        "source": "London Evening Standard",
        "summary": "",
        "time": "2026-11-28T16:08:05+00:00",
-       "outlets": 1,
+       "outlets": 2,
        "new": false
       },
       {
@@ -360,11 +370,11 @@
        "new": false
       },
       {
-       "title": "Most 'swiped-right' man on Tinder denies rape",
-       "link": "https://www.bbc.co.uk/news/articles/c6lyk4llk0g9o?at_medium=RSS&at_campaign=rss",
+       "title": "West End pedestrianisation should happen 'at pace'",
+       "link": "https://www.bbc.co.uk/news/articles/cwg7lnvnzr93o?at_medium=RSS&at_campaign=rss",
        "source": "BBC News",
-       "summary": "Stefan-Pierre Tomlin is accused of raping and sexual assaulting a woman at the Groucho Club in Soho.",
-       "time": "2026-11-30T11:59:38+00:00",
+       "summary": "Regent Street St James's could be traffic free, with a larger pedestrian area at Piccadilly Circus.",
+       "time": "2026-11-30T17:39:56+00:00",
        "outlets": 1,
        "new": true
       }
@@ -492,7 +502,7 @@
    "name": "4. Short-term interests",
    "blocks": [
     {
-     "updated": "2026-11-30T08:17+00:00",
+     "updated": "2026-11-30T18:04+00:00",
      "items": [
       {
        "id": "smeg-klf03",
@@ -503,17 +513,17 @@
        "note": null,
        "link": "https://pricespy.co.uk/product.php?p=4566568",
        "best": {
-        "retailer": "Harvey Norman",
-        "price": 119.0,
+        "retailer": "Debenhams",
+        "price": 109.48,
         "was": null,
-        "delivery": "free delivery",
-        "link": "https://pricespy.co.uk/go-to-shop/42207/offer/45477581160597?client_id=1551",
-        "detail": "Smeg 50's Style 1.7L Electric Kettle | KLF03CHMUK | Champagne"
+        "delivery": "delivery: see checkout",
+        "link": "https://pricespy.co.uk/go-to-shop/15112/offer/M8017709227821?client_id=1551",
+        "detail": "Smeg 50's Style Kettle in Black"
        },
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-11-30T08:17+00:00",
+       "checked": "2026-11-30T18:04+00:00",
        "alerted_price": null
       },
       {
@@ -535,7 +545,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-11-30T08:17+00:00",
+       "checked": "2026-11-30T18:04+00:00",
        "alerted_price": null
       },
       {
@@ -552,7 +562,7 @@
         "Reiss"
        ],
        "errors": [],
-       "checked": "2026-11-30T08:17+00:00",
+       "checked": "2026-11-30T18:04+00:00",
        "alerted_price": null
       },
       {
@@ -574,7 +584,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-11-30T08:17+00:00",
+       "checked": "2026-11-30T18:04+00:00",
        "alerted_price": null
       }
      ],
@@ -593,29 +603,29 @@
     {
      "items": [
       {
+       "title": "FTSE 100 today: Stocks edge up as miners lead, eye slim November gain",
+       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUEVub2pwSzgtWEhOY3Vod3RqUVlQclRrR1lnQlJTTFlUZ3NzQlI0Vm5iNlZhV1Q2MzlXQjBzc3RaWFNDUVJ6aTNNSGlueTZzUHhsaDRfWXYzcnJCcEdCNjRSblFEUUtWLW5WSzhyaXJSNi1ySURzdEtYbGtqSzRtTGsyeEphZFJuU3BMa3JmelhLc21JNWN1WG5uem4xMUNBQ1BLSmF6SzFkZld0aGFWZFoxc3A2Um9x?oc=5",
+       "source": "Investing.com",
+       "summary": "",
+       "time": "2026-11-30T14:23:45+00:00",
+       "outlets": 4,
+       "new": true
+      },
+      {
+       "title": "FTSE 100 edges higher as miners gain and Vistry shares plunge",
+       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORnlOZDI0WHphdkIwRzdFS09SOWs1SDlKeDdmX0lmM3FOVlZpTE1uZWJpMGNuTDIzYWJRbjFzV3dyUEEtNFNlbU51cjJ5ak8tbUI1aTBCZUVubFJyS0FCRzdqNkFmZXZpM3pBbnpZXzd6cTBUV09PZmV5MUJPQWE3aWNFMUlKOEpBZEQyaVVVWGItS3M?oc=5",
+       "source": "Share Talk",
+       "summary": "",
+       "time": "2026-11-30T12:39:48+00:00",
+       "outlets": 3,
+       "new": true
+      },
+      {
        "title": "Deloitte becomes top auditor of FTSE 100 companies for the first time",
        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZzJzTEo5RzlIY3A5Z194WnVNMVFDLTdWeDVjYk1WZzJEZDMyaEZOV09UdVdzMFdkZXRqTTlZYmpGUnNJRG5hV1I0MzBGTTlLc3ZWUmFBeENyRzBLeGthbERiU25tWXZiV3NvNHBoeEtoZ2RCLV9pSm8tdEVZSlVHQUwyVGhUSTdTR3U2aUVhMDh1NU9VdnRacGZVNHVHUU1jalY2QkQzQ3hvYTRscWZr?oc=5",
        "source": "The Times",
        "summary": "",
        "time": "2026-11-30T00:01:00+00:00",
-       "outlets": 1,
-       "new": true
-      },
-      {
-       "title": "Why are investors rushing into FTSE 100 stocks instead of AI?",
-       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWXJiTmgxUFJZLUlpZENnRkp2aFBnSG5hbkNxNFpUc3FBUlBfWWctTTQ0UW16d3I5VzlrbTVSUDJEdGJ4UGlXbWtRNmF2LWZkd0dkWWRFbEtJQzdtTzRrazRpQzJzcERsQnJDNG9nWFE1RjNjWklmODg0X1lpLWRCamlOMzFWUQ?oc=5",
-       "source": "Yahoo Finance UK",
-       "summary": "",
-       "time": "2026-11-29T11:07:11+00:00",
-       "outlets": 1,
-       "new": false
-      },
-      {
-       "title": "UK's FTSE 100 rises as commodities boost energy, mining stocks",
-       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSjJtTjNzMy1Ld0kzZDdBcThjQlZYRWpfdzhrN3oxdkdDMUd1YUFpcWNhX2c0MWtBUmpsdC1PcVdpd1huTHZWUjV2YjZvTFJENXRHek54ak1OSW9iMjZ3NEpsTE9Zd1VtTHVLa1ZRWlIwdnlsSldXWmlDak5RMkZfN0dITzZBcS1tRTM2NFBMd1dWS0Q0X05RZ1BVSXZpSU1TZ0d5ZjNnWVRrbzhIaW5ScGkwb3o?oc=5",
-       "source": "marketscreener.com",
-       "summary": "",
-       "time": "2026-11-30T11:19:42+00:00",
        "outlets": 1,
        "new": true
       }
