@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-11-30T20:44+00:00",
+ "updated": "2026-11-30T20:52+00:00",
  "sections": [
   {
    "name": "0. AI",
@@ -31,7 +31,7 @@
       "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
       "time": "2026-11-12T20:10:59+00:00",
       "channel": "Claude",
-      "views": 983249
+      "views": 983242
      },
      "name": "Claude",
      "type": "claude"
@@ -302,7 +302,7 @@
    "name": "4. Short-term interests",
    "blocks": [
     {
-     "updated": "2026-11-30T20:44+00:00",
+     "updated": "2026-11-30T20:52+00:00",
      "items": [
       {
        "id": "smeg-klf03",
@@ -323,7 +323,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-11-30T20:44+00:00",
+       "checked": "2026-11-30T20:52+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 109.48
@@ -350,7 +350,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-11-30T20:44+00:00",
+       "checked": "2026-11-30T20:52+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 2399.0
@@ -372,7 +372,7 @@
         "Reiss"
        ],
        "errors": [],
-       "checked": "2026-11-30T20:44+00:00",
+       "checked": "2026-11-30T20:52+00:00",
        "alerted_price": null,
        "history": {}
       },
@@ -395,7 +395,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-11-30T20:44+00:00",
+       "checked": "2026-11-30T20:52+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 60.0
@@ -437,12 +437,15 @@
  "briefing": {
   "date": "2026-11-30",
   "bullets": [
-   "The FCA has identified errors in categorising a small group of loan agreements while preparing its response to legal challenges against its motor finance redress scheme. (FCA)",
-   "The FCA has outlined its next steps on Open Finance as regulatory plans for the sector gather pace. (Open Banking Expo)"
+   "A third of UK adults have seen an investment promotion in the past year that they believe used artificial intelligence, new research from the FCA shows. (FCA)",
+   "While preparing its motor finance redress scheme, the FCA identified errors in how it categorised a small group of loan agreements. (FCA)",
+   "Lenders must soon tell many people who made a car finance mis-selling complaint whether they are not due a payout. (MoneySavingExpert)",
+   "F1 world champion Kimi Antonelli won his tenth race of the season at the Qatar Grand Prix in Lusail. (The Guardian)",
+   "Bournemouth extended their winning run to 11 matches in all competitions with a victory at Fulham. (The Guardian)"
   ],
-  "by": "gemini-3.6-flash",
-  "made": "2026-11-30T20:22+00:00"
+  "by": "gemini-3.5-flash-lite",
+  "made": "2026-11-30T20:52+00:00"
  },
  "recap": null,
- "ai_model": ""
+ "ai_model": "gemini-3.5-flash-lite"
 }
