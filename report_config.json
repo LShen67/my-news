@@ -399,7 +399,7 @@
           "name": "Companies House filings",
           "type": "companies_house",
           "days": 30,
-          "limit": 8,
+          "limit": 10,
           "per_company": 3,
           "categories": [
             "accounts",
@@ -484,6 +484,26 @@
               "name": "Intriva",
               "entity": "Intriva Capital Advisors LLP",
               "number": "OC420590"
+            },
+            {
+              "name": "ClearScore",
+              "entity": "Clear Score Technology Limited",
+              "number": "09221862"
+            },
+            {
+              "name": "MONY Group",
+              "entity": "MONY Group plc",
+              "number": "06160943"
+            },
+            {
+              "name": "Experian",
+              "entity": "Experian Limited",
+              "number": "00653331"
+            },
+            {
+              "name": "Compare the Market",
+              "entity": "Compare The Market Limited",
+              "number": "10636682"
             }
           ]
         },
