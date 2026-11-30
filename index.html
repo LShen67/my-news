@@ -51,6 +51,7 @@
   .search { display: none; }
   .search-res { margin: 8px 0 0; }
   .search-res .item { padding: 5px 0; }
+  .movers { font-size: 14px; margin: 0 0 14px; line-height: 1.6; }
   .ask { font-size: 12px; color: #666666; text-decoration: none; white-space: nowrap; }
   .day-nav { font-size: 13px; margin: 4px 0 0; }
   .day-nav a { margin-right: 12px; }
@@ -387,7 +388,8 @@
       }
       h += '<p class="note">Checked 3 times a day · a hit also sends a GitHub alert · updated ' + ago(b.updated) + '</p>';
     } else {
-      h += nextLine(b.next) + (b.standing && b.standing.text ? '<span class="standing">' + esc(b.standing.text) + '</span>' : '');
+      h += (b.last && b.last.text ? '<span class="standing">' + esc(b.last.text) + (b.last.date ? ' · ' + day(b.last.date) : '') + '</span>' : '') +
+        nextLine(b.next) + (b.standing && b.standing.text ? '<span class="standing">' + esc(b.standing.text) + '</span>' : '');
       var vlist = b.videos || (b.video ? [b.video] : []);
       if (vlist.length) {
         // All candidates are in the page; showVideos() shows the first one you haven't watched (none if you've seen them all)
@@ -558,14 +560,24 @@
     if (!MODERN || VIEW_DATE) { return; }
     var xhr = new XMLHttpRequest();
     xhr.open('GET', 'https://api.open-meteo.com/v1/forecast?latitude=51.4975&longitude=-0.1357&current=temperature_2m,weather_code' +
-      '&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=Europe%2FLondon&forecast_days=1', true);
+      '&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max&hourly=precipitation_probability' +
+      '&timezone=Europe%2FLondon&forecast_days=1', true);
     xhr.onreadystatechange = function () {
       if (xhr.readyState !== 4 || xhr.status !== 200) { return; }
       try {
         var w = JSON.parse(xhr.responseText), c = w.current, d = w.daily;
+        // When rain is likely (50%+) for the rest of today, from the hourly forecast
+        var hr = (w.hourly && w.hourly.time) || [], pp = (w.hourly && w.hourly.precipitation_probability) || [], nowH = new Date().getHours(), rain = '', peak = 0;
+        for (var hi = 0; hi < hr.length; hi++) {
+          var hh = parseInt(hr[hi].slice(11, 13), 10);
+          if (hh < nowH) { continue; }
+          if (pp[hi] > peak) { peak = pp[hi]; }
+          if (!rain && pp[hi] >= 50) { rain = hh === nowH ? 'Rain likely now (' + pp[hi] + '%)' : 'Rain likely from ' + (hh < 10 ? '0' : '') + hh + ':00 (' + pp[hi] + '%)'; }
+        }
+        if (!rain) { rain = peak >= 30 ? 'Small chance of rain later (' + peak + '%)' : 'Dry for the rest of today'; }
         var card = '<div class="wx"><b>' + Math.round(c.temperature_2m) + '° ' +
           (WX[c.weather_code] || '') + '</b><span>Westminster · high ' + Math.round(d.temperature_2m_max[0]) + '° low ' + Math.round(d.temperature_2m_min[0]) +
-          '° · rain ' + d.precipitation_probability_max[0] + '%</span></div>';
+          '°</span><span>' + rain + '</span></div>';
         var g = $('glance'), old = $('glWx');
         if (old) { old.parentNode.removeChild(old); }
         g.insertAdjacentHTML('afterbegin', card.replace('<div class="wx"', '<div class="wx" id="glWx"'));
@@ -607,6 +619,24 @@
           '<td class="num">' + r.symbol + r.rate.toFixed(4) + '</td>' + pctCell(r.change_pct) + '</tr>';
       }
       h += '</table></div>';
+    }
+    // Biggest movers: the 2 holdings up most and the 2 down most on their latest daily change
+    var mv = [], seenName = {};
+    for (var mi = 0; mi < data.rows.length; mi++) {
+      var mr = data.rows[mi];
+      if (mr.change_pct === null || mr.change_pct === undefined || seenName[mr.name]) { continue; }
+      seenName[mr.name] = 1; mv.push(mr);
+    }
+    mv.sort(function (a, b) { return b.change_pct - a.change_pct; });
+    var ups = [], downs = [];
+    for (var u = 0; u < mv.length && ups.length < 2; u++) { if (mv[u].change_pct > 0) { ups.push(mv[u]); } }
+    for (var dn = mv.length - 1; dn >= 0 && downs.length < 2; dn--) { if (mv[dn].change_pct < 0) { downs.push(mv[dn]); } }
+    function shortFund(n) { return n.replace(/ (?:[A-Z] )?(?:Acc|Inc|Dist)$/, ''); }
+    if (ups.length || downs.length) {
+      var mvh = [];
+      for (var a1 = 0; a1 < ups.length; a1++) { mvh.push('<span class="down">▲ ' + esc(shortFund(ups[a1].name)) + ' +' + ups[a1].change_pct.toFixed(1) + '%</span>'); }
+      for (var a2 = 0; a2 < downs.length; a2++) { mvh.push('<span class="up">▼ ' + esc(shortFund(downs[a2].name)) + ' ' + downs[a2].change_pct.toFixed(1) + '%</span>'); }
+      h += '<p class="movers"><b>Biggest movers</b> (latest daily change): ' + mvh.join(' · ') + '</p>';
     }
     if (hasW) {
       h += '<h4 class="acc-title">Summary</h4><div class="tbl-scroll"><table class="etf">' + heads('Group', since, 'full');

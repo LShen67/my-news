@@ -315,6 +315,10 @@ def block_feed(b):
             out["standing"] = standing(b["next"])
         except Exception as e:
             print("  standings failed:", type(e).__name__)
+        try:
+            out["last"] = last_result(b["next"])
+        except Exception as e:
+            print("  last result failed:", type(e).__name__)
     if b.get("youtube"):  # one channel, or a list in order of preference: up to 5 candidates, best first
         vids, seen = [], set()
         for y in (b["youtube"] if isinstance(b["youtube"], list) else [b["youtube"]]):
@@ -624,6 +628,29 @@ def next_event(n):
     home = g["HomeTeam"] == team
     return {"what": ("%s (H)" if home else "%s (A)") % (g["AwayTeam"] if home else g["HomeTeam"]),
             "where": g["Location"], "time": g["DateUtc"].replace(" ", "T")}
+
+
+def last_result(n):
+    """Latest F1 race podium (Jolpica F1 API), or a team's latest Premier League result (fixturedownload.com)."""
+    if n["type"] == "f1":
+        races = json.loads(fetch("https://api.jolpi.ca/ergast/f1/current/last/results.json"))["MRData"]["RaceTable"]["Races"]
+        if not races:
+            return None
+        r = races[0]
+        podium = " ".join("%s. %s" % (x["position"], x["Driver"]["familyName"]) for x in r["Results"][:3])
+        return {"text": "Last race: %s – %s" % (r["raceName"], podium), "date": r["date"]}
+    season = NOW.year if NOW.month >= 7 else NOW.year - 1
+    games = json.loads(fetch("https://fixturedownload.com/feed/json/epl-%d" % season))
+    team = n["team"]
+    played = sorted((g for g in games if team in (g["HomeTeam"], g["AwayTeam"]) and g.get("HomeTeamScore") is not None),
+                    key=lambda g: g["DateUtc"])
+    if not played:
+        return None
+    g = played[-1]
+    us, them = (g["HomeTeamScore"], g["AwayTeamScore"]) if g["HomeTeam"] == team else (g["AwayTeamScore"], g["HomeTeamScore"])
+    outcome = "Won" if us > them else "Lost" if us < them else "Drew"
+    return {"text": "Last: %s %d\u2013%d %s (%s)" % (g["HomeTeam"], g["HomeTeamScore"], g["AwayTeamScore"], g["AwayTeam"], outcome),
+            "date": g["DateUtc"][:10]}
 
 
 def ordinal(n):
