@@ -278,6 +278,7 @@
         '<span class="title">' + esc(it.title) + '</span>' + (it.source === 'Claude release notes' && it.summary ? '<span class="meta">' + esc(it.summary) + '</span>' : '') + '</a>' +
         '<span class="meta">' + (PAYWALL.test(it.source || '') ? '🔒 ' : '') + esc(it.source) + (it.time ? ' · ' + ago(it.time) : '') +
         (it.older ? ' · <span class="older">older</span>' : '') +
+        (it.earlier && VIEW_DATE ? ' · <span class="older">earlier that day</span>' : '') +
         (it.outlets >= 3 ? ' · <span class="trend" title="Covered by ' + it.outlets + ' outlets">' + (it.outlets >= 5 ? '🔥 ' : '') + it.outlets + ' outlets</span>' : '') +
         (ctl ? ' · ' + ctl : '') + shareBtn(it) + '</span>' + box + '</div>';
     }

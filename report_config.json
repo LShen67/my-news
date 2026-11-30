@@ -146,7 +146,8 @@
             "bank",
             "regulat",
             "consumer"
-          ]
+          ],
+          "uk_only": true
         }
       ]
     },
@@ -186,7 +187,8 @@
           "also_search": [
             "FCA \"consumer credit\""
           ],
-          "max_per_source": 2
+          "max_per_source": 2,
+          "uk_only": true
         },
         {
           "name": "Lenders",
@@ -203,13 +205,22 @@
               "max": 1
             },
             {
-              "name": "Lendable",
-              "q": "\"Lendable\"",
+              "name": "Zable (Lendable)",
+              "q": "\"Zable\" OR \"Lendable\" lender OR loans OR \"credit card\" OR fintech",
               "title_must": [
                 "lendable",
                 "zable"
               ],
-              "max": 2
+              "max": 2,
+              "exclude": [
+                "africa",
+                "kenya",
+                "nigeria",
+                "uganda",
+                "roojai",
+                "emerging market",
+                "debt facility from lendable"
+              ]
             },
             {
               "name": "Abound",
@@ -373,7 +384,8 @@
             "launch",
             "profit",
             "customers"
-          ]
+          ],
+          "uk_only": true
         },
         {
           "name": "Price comparison & credit marketplaces",
@@ -459,7 +471,8 @@
               ],
               "max": 1
             }
-          ]
+          ],
+          "uk_only": true
         },
         {
           "name": "Credit bureaus",
@@ -513,7 +526,8 @@
             "credit score",
             "credit file",
             "uk"
-          ]
+          ],
+          "uk_only": true
         },
         {
           "name": "Open banking",
@@ -582,7 +596,8 @@
             "jroc",
             "ofs",
             "data (use and access)"
-          ]
+          ],
+          "uk_only": true
         },
         {
           "name": "2-year swap rate",

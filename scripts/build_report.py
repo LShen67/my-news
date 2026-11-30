@@ -154,6 +154,23 @@ JUNK_TITLE = re.compile(
 JUNK_SOURCES = ("tradingview", "tipranks", "traders union", "marketbeat", "simply wall st", "stocktitan", "marketscreener", "kalkine", "24/7 wall st")
 
 
+# Stories that are clearly about another country (UK-only boxes): US regulators, US local TV, other markets
+NON_UK_TITLE = re.compile(
+    r"\b(?:u\.s\.|americans?|cfpb|federal reserve|the fed|class[- ]action|attorneys? general|irs|"
+    r"canada|canadian|australia|australian|india|indian|nigeria|nigerian|kenya|south africa|philippines|singapore)\b", re.I)
+US_TV_SOURCE = re.compile(r"^[KW][A-Z]{2,3}(?:[- ]?(?:TV|DT))?\s?\d{0,2}$")  # e.g. WHAS11, KTLA 5, WSB-TV
+
+
+def not_uk(i):
+    return bool(NON_UK_TITLE.search(i.get("title") or "")) or bool(US_TV_SOURCE.match((i.get("source") or "").strip()))
+
+
+def about_person(title, name):
+    """'Monzo cofounder leaves Anthropic' is about a person, not the company: drop founder / former-staff stories."""
+    n = re.escape(name.split(" (")[0].lower())
+    return bool(re.search(r"\b%s\s+(?:co-?founders?|founders?)\b|\b(?:former|ex-)\s*%s\b" % (n, n), title.lower()))
+
+
 def is_junk(i):
     return bool(JUNK_TITLE.search(i.get("title") or "")) or any(x in (i.get("source") or "").lower() for x in JUNK_SOURCES)
 
@@ -267,6 +284,8 @@ def block_feed(b):
         items += found
     if b.get("exclude"):
         items = [i for i in items if not any(x in i["title"].lower() for x in b["exclude"])]
+    if b.get("uk_only"):
+        items = [i for i in items if not not_uk(i)]
     if b.get("title_words"):  # whole words, e.g. "AI" but not "said"
         items = [i for i in items if any(re.search(r"\b%s\b" % re.escape(w), i["title"].lower()) for w in b["title_words"])]
     if b.get("title_topic"):
@@ -324,6 +343,9 @@ def block_companies(b):
         found = keep_relevant(raw, c.get("title_must"),
                               (c.get("exclude") or []) + b.get("exclude_all", []), c.get("title_must_cs"))
         found = [i for i in found if not any(x in i["source"].lower() for x in b.get("exclude_sources", []))]
+        if b.get("uk_only"):
+            found = [i for i in found if not not_uk(i)]
+        found = [i for i in found if not about_person(i["title"], c["name"])]
         if c.get("title_any"):
             found = [i for i in found if any(re.search(r"\b%s\b" % re.escape(k), i["title"].lower()) for k in c["title_any"])]
         ranked = recent(found, b["max_age_days"], (c.get("title_must") or []) + (c.get("title_must_cs") or []) + b.get("rank_keywords", []))
@@ -700,7 +722,12 @@ def mark_new(out):
                     i["new"] = i.get("link") not in links and not any(same_story(w, x) for x in words)
                 shown["links"].append(i.get("link"))
                 shown["titles"].append(i["title"])
-    hist[today.isoformat()] = shown  # the latest build of the day is what "yesterday" means tomorrow
+    # Keep every story shown at any point today (the news refreshes hourly), so tomorrow's NEW badges
+    # compare with everything you could have seen today, not only the last update
+    before = hist.get(today.isoformat(), {"links": [], "titles": []})
+    shown["links"] = list(dict.fromkeys(before.get("links", []) + shown["links"]))
+    shown["titles"] = list(dict.fromkeys(before.get("titles", []) + shown["titles"]))
+    hist[today.isoformat()] = shown
     hist = {d: v for d, v in hist.items() if d >= (today - timedelta(days=7)).isoformat()}
     with open(HISTORY_FILE, "w", encoding="utf-8") as f:
         json.dump(hist, f, indent=1, ensure_ascii=False, sort_keys=True)
