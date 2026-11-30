@@ -1,7 +1,8 @@
 name: Build daily report
 on:
   schedule:
-    - cron: "37 6 * * *"   # every morning at 06:37 UTC
+    - cron: "37 6 * * *"   # main morning build at 06:37 UTC (with AI section summaries and the phone notification)
+    - cron: "7 7-22 * * *"  # then a fresh news check every hour, 07:07-22:07 UTC
   workflow_dispatch:
 concurrency: report-json
 permissions:
@@ -19,7 +20,8 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - run: python scripts/build_report.py
-      - name: AI summaries
+      - name: AI summaries (morning build only, to stay within the free Gemini quota)
+        if: github.event.schedule == '37 6 * * *'
         run: python scripts/summarise.py
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -27,7 +29,7 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       - run: python scripts/archive_report.py
       - name: Morning phone notification (scheduled run only)
-        if: github.event_name == 'schedule'
+        if: github.event.schedule == '37 6 * * *'
         run: python scripts/notify.py || true
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
