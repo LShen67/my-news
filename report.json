@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-11-30T23:13+00:00",
+ "updated": "2026-11-30T23:19+00:00",
  "sections": [
   {
    "name": "0. AI",
@@ -55,21 +55,21 @@
        "link": "https://www.youtube.com/watch?v=YewAJPawE7I",
        "time": "2026-11-10T17:26:09+00:00",
        "channel": "Claude",
-       "views": 586023
+       "views": 586015
       },
       {
        "title": "Fable 5.2 or Opus? When to use each model in Claude Code",
        "link": "https://www.youtube.com/watch?v=C33hJGt-ySg",
        "time": "2026-11-11T17:30:20+00:00",
        "channel": "Claude",
-       "views": 571297
+       "views": 571290
       },
       {
        "title": "Five brand new ways to use Claude at work",
        "link": "https://www.youtube.com/watch?v=t2Zo3YAJdj4",
        "time": "2026-11-18T18:39:05+00:00",
        "channel": "Claude",
-       "views": 416305
+       "views": 416285
       }
      ],
      "video": {
@@ -108,7 +108,7 @@
        "source": "The Independent",
        "summary": "",
        "time": "2026-11-28T10:26:00+00:00",
-       "outlets": 2,
+       "outlets": 1,
        "new": false
       }
      ],
@@ -392,7 +392,7 @@
        "source": "London Evening Standard",
        "summary": "",
        "time": "2026-11-28T16:08:05+00:00",
-       "outlets": 2,
+       "outlets": 1,
        "new": false
       },
       {
@@ -492,6 +492,10 @@
      "standing": {
       "text": "Drivers' standings after round 22: 1. Antonelli 427 · 2. Verstappen 316 · 3. Russell 282"
      },
+     "last": {
+      "text": "Last race: Qatar Grand Prix – 1. Antonelli 2. Russell 3. Piastri",
+      "date": "2026-11-29"
+     },
      "videos": [
       {
        "title": "Race Highlights | 2026 Qatar Grand Prix",
@@ -538,6 +542,10 @@
      "standing": {
       "text": "Premier League: 17th of 20 · 11 pts from 12 games (goal difference -3)"
      },
+     "last": {
+      "text": "Last: Fulham 1–2 Bournemouth (Lost)",
+      "date": "2026-11-29"
+     },
      "videos": [
       {
        "title": "Muniz penalty, Kluivert winner | Fulham 1-2 Bournemouth | Premier League Highlights",
@@ -573,7 +581,7 @@
    "name": "4. Short-term interests",
    "blocks": [
     {
-     "updated": "2026-11-30T23:13+00:00",
+     "updated": "2026-11-30T23:19+00:00",
      "items": [
       {
        "id": "smeg-klf03",
@@ -594,7 +602,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-11-30T23:13+00:00",
+       "checked": "2026-11-30T23:19+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 109.48
@@ -621,7 +629,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-11-30T23:13+00:00",
+       "checked": "2026-11-30T23:19+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 2399.0
@@ -643,7 +651,7 @@
         "Reiss"
        ],
        "errors": [],
-       "checked": "2026-11-30T23:13+00:00",
+       "checked": "2026-11-30T23:19+00:00",
        "alerted_price": null,
        "history": {}
       },
@@ -666,7 +674,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-11-30T23:13+00:00",
+       "checked": "2026-11-30T23:19+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 60.0
@@ -690,29 +698,29 @@
     {
      "items": [
       {
+       "title": "FTSE 100 Closes 0.03% Lower as Housing Stocks Slide",
+       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdjBnNkV5SVBjRTBYMDJpdzZJZ0Z5WnFBZTE3dk1tN2lfV2UtalpRaGJuNnJIeC1wY1poWjIwOHZmVG8yc25vcVBzcDVUOVlCY2lHQzdpREQwY3JlVjJVYnVuaDY1U3hucTh5c0F1ajBTallNS19UcWZNYnB1V0l2ZW9UWVNBQms5ck51V0lBQndya3ZXeW5McnFqRFJQRkZtdjRjWmw3V3hZNEZMRXNENWZn?oc=5",
+       "source": "ad-hoc-news.de",
+       "summary": "",
+       "time": "2026-11-30T21:43:29+00:00",
+       "outlets": 2,
+       "new": true
+      },
+      {
+       "title": "FTSE 100 today: Stocks flat as miners climb; index edges lower in November",
+       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRDdKczFFY1VZckFKX2xrbmVoZWJ4N2FiaXB1bGY5VHZfUlhpZ0hzZ1lNdi1TbDZUQmJSem0ydWlQaGVuVndWUzFrZ0lDTUJEZ1dHWTZrSlZCQzNtZW13cGpCNjE4ZnNsSlBvNFB3TXhGU1RqUU5oa1pLTU1CWDB1Qm1xWWFKaUVJS0ZuTGg4MjlwZC1fUElqV0p5NWhKc080bGlUamhKMkJrT19pdXN5VHRRaVoxWUU?oc=5",
+       "source": "Investing.com India",
+       "summary": "",
+       "time": "2026-11-30T18:43:10+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "Deloitte becomes top auditor of FTSE 100 companies for the first time",
        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZzJzTEo5RzlIY3A5Z194WnVNMVFDLTdWeDVjYk1WZzJEZDMyaEZOV09UdVdzMFdkZXRqTTlZYmpGUnNJRG5hV1I0MzBGTTlLc3ZWUmFBeENyRzBLeGthbERiU25tWXZiV3NvNHBoeEtoZ2RCLV9pSm8tdEVZSlVHQUwyVGhUSTdTR3U2aUVhMDh1NU9VdnRacGZVNHVHUU1jalY2QkQzQ3hvYTRscWZr?oc=5",
        "source": "The Times",
        "summary": "",
        "time": "2026-11-30T00:01:00+00:00",
-       "outlets": 1,
-       "new": true
-      },
-      {
-       "title": "Why are investors rushing into FTSE 100 stocks instead of AI?",
-       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWXJiTmgxUFJZLUlpZENnRkp2aFBnSG5hbkNxNFpUc3FBUlBfWWctTTQ0UW16d3I5VzlrbTVSUDJEdGJ4UGlXbWtRNmF2LWZkd0dkWWRFbEtJQzdtTzRrazRpQzJzcERsQnJDNG9nWFE1RjNjWklmODg0X1lpLWRCamlOMzFWUQ?oc=5",
-       "source": "Yahoo Finance UK",
-       "summary": "",
-       "time": "2026-11-29T11:07:11+00:00",
-       "outlets": 1,
-       "new": false
-      },
-      {
-       "title": "FTSE 100 Edges Lower as Vistry Shares Collapse 75% and Housing Stocks Tumble",
-       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSE9oWU5LNjExeGFqZXU1T3FJYzY1bmRjcGdyWklPb1pYNXlFdlZ0LUJVSzBJa1M2U05FZnFWMVRMYS0xOGJuUEVEYlJtVG9nanlUdFlLbEJEc3dtYjBBU0ZqYmRWUTMtNmx5Y0xRSTVTcG5EbEFsaTcyb2d3QjBOUzJRZGpXX1k0UXBmZGhQLTM3NFlSbVhnWTNmTVVPMkVkMXZNZHlR?oc=5",
-       "source": "Share Talk",
-       "summary": "",
-       "time": "2026-11-30T17:31:24+00:00",
        "outlets": 1,
        "new": true
       }
