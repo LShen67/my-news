@@ -19,7 +19,7 @@ jobs:
   prices:
     needs: check
     if: needs.check.outputs.prices == 'true' || github.event_name == 'workflow_dispatch'
-    concurrency: report-json
+    concurrency: prices
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -34,7 +34,7 @@ jobs:
         run: |
           git config user.name "my-news-bot"
           git config user.email "my-news-bot@users.noreply.github.com"
-          git add prices.json pf_history.json run_state.json
+          git add prices.json pf_history.json run_state_prices.json
           git diff --cached --quiet && exit 0
           git commit -m "Update prices"
           git pull --rebase origin main

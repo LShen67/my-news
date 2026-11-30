@@ -152,13 +152,17 @@ def daily_gemini(model, _topic, text):
     data = call("POST", "/models/%s:generateContent" % model, {
         "systemInstruction": {"parts": [{"text": DAILY_INSTRUCTIONS}]},
         "contents": [{"role": "user", "parts": [{"text": "Today's headlines:\n" + text}]}],
-        "generationConfig": {"maxOutputTokens": 2048, "temperature": 0.3},
+        # newer models "think" before answering and that counts towards the limit, so leave plenty of room
+        "generationConfig": {"maxOutputTokens": 16384, "temperature": 0.3},
     })
     cands = data.get("candidates") or []
     if not cands:
         return None
     out = "".join(p.get("text", "") for p in cands[0].get("content", {}).get("parts", []))
     bullets = [l.strip()[2:].strip() for l in out.splitlines() if l.strip()[:2] in ("- ", "* ")]
+    bullets = [b for b in bullets if b.rstrip().endswith((")", ").", ")."))]  # drop a bullet that was cut off
+    if cands[0].get("finishReason") == "MAX_TOKENS":
+        print("  briefing hit the length limit; keeping %d complete bullets" % len(bullets))
     return bullets[:5] or None
 
 

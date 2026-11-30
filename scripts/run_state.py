@@ -17,7 +17,7 @@ import sys
 from datetime import datetime, timezone
 from zoneinfo import ZoneInfo
 
-STATE = "run_state.json"
+STATE = "run_state_%s.json"  # one file per job, so the news and price workflows never edit the same file
 WINDOWS = {
     "morning": [(6, 24)],
     "watch": [(6, 12), (12, 18), (18, 24)],
@@ -36,9 +36,9 @@ def current_slot(job, t):
     return None  # outside every window (e.g. the night)
 
 
-def load():
+def load(job):
     try:
-        return json.load(open(STATE, encoding="utf-8"))
+        return json.load(open(STATE % job, encoding="utf-8"))
     except Exception:
         return {}
 
@@ -47,7 +47,7 @@ def main():
     action, job = sys.argv[1], sys.argv[2]
     t = now_uk()
     slot = current_slot(job, t)
-    state = load()
+    state = load(job)
     if action == "due":
         due = bool(slot) and state.get(job) != slot
         print("true" if due else "false")
@@ -58,7 +58,7 @@ def main():
     elif action == "done":
         if slot:
             state[job] = slot
-            with open(STATE, "w", encoding="utf-8") as f:
+            with open(STATE % job, "w", encoding="utf-8") as f:
                 json.dump(state, f, indent=1, sort_keys=True)
         print(job, "done for", slot)
 
