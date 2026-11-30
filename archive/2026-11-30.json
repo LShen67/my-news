@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-11-30T23:19+00:00",
+ "updated": "2026-11-30T23:27+00:00",
  "sections": [
   {
    "name": "0. AI",
@@ -31,7 +31,7 @@
        "source": "The Independent",
        "summary": "",
        "time": "2026-11-30T14:44:00+00:00",
-       "outlets": 2,
+       "outlets": 1,
        "new": true
       }
      ],
@@ -41,35 +41,35 @@
        "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
        "time": "2026-11-12T20:10:59+00:00",
        "channel": "Claude",
-       "views": 983718
+       "views": 983755
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
        "time": "2026-11-23T16:56:38+00:00",
        "channel": "Claude",
-       "views": 600994
+       "views": 601635
       },
       {
        "title": "Introducing Claude Whiteboards, Sheets, and Data",
        "link": "https://www.youtube.com/watch?v=YewAJPawE7I",
        "time": "2026-11-10T17:26:09+00:00",
        "channel": "Claude",
-       "views": 586015
+       "views": 586046
       },
       {
        "title": "Fable 5.2 or Opus? When to use each model in Claude Code",
        "link": "https://www.youtube.com/watch?v=C33hJGt-ySg",
        "time": "2026-11-11T17:30:20+00:00",
        "channel": "Claude",
-       "views": 571290
+       "views": 571315
       },
       {
        "title": "Five brand new ways to use Claude at work",
        "link": "https://www.youtube.com/watch?v=t2Zo3YAJdj4",
        "time": "2026-11-18T18:39:05+00:00",
        "channel": "Claude",
-       "views": 416285
+       "views": 416352
       }
      ],
      "video": {
@@ -77,7 +77,7 @@
       "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
       "time": "2026-11-12T20:10:59+00:00",
       "channel": "Claude",
-      "views": 983718
+      "views": 983755
      },
      "name": "Claude",
      "type": "claude"
@@ -90,7 +90,7 @@
        "source": "Financial IT",
        "summary": "",
        "time": "2026-11-27T15:56:23+00:00",
-       "outlets": 10,
+       "outlets": 9,
        "new": false
       },
       {
@@ -231,6 +231,12 @@
      "note": "No news in the last 14 days for: Abound, Fluro, 118 118 Money, Capital One UK, Upcredit, Carmoola, Funding Circle, Vanquis, NewDay",
      "name": "Lenders",
      "type": "companies"
+    },
+    {
+     "items": [],
+     "note": "Waiting for a Companies House API key (the COMPANIES_HOUSE_API_KEY secret).",
+     "name": "Companies House filings",
+     "type": "companies_house"
     },
     {
      "items": [
@@ -635,7 +641,7 @@
    "name": "4. Short-term interests",
    "blocks": [
     {
-     "updated": "2026-11-30T23:19+00:00",
+     "updated": "2026-11-30T23:27+00:00",
      "items": [
       {
        "id": "smeg-klf03",
@@ -656,7 +662,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-11-30T23:19+00:00",
+       "checked": "2026-11-30T23:27+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 109.48
@@ -683,7 +689,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-11-30T23:19+00:00",
+       "checked": "2026-11-30T23:27+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 2399.0
@@ -705,7 +711,7 @@
         "Reiss"
        ],
        "errors": [],
-       "checked": "2026-11-30T23:19+00:00",
+       "checked": "2026-11-30T23:27+00:00",
        "alerted_price": null,
        "history": {}
       },
@@ -728,7 +734,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-11-30T23:19+00:00",
+       "checked": "2026-11-30T23:27+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 60.0
@@ -752,20 +758,11 @@
     {
      "items": [
       {
-       "title": "FTSE 100 Closes 0.03% Lower as Housing Stocks Slide",
-       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdjBnNkV5SVBjRTBYMDJpdzZJZ0Z5WnFBZTE3dk1tN2lfV2UtalpRaGJuNnJIeC1wY1poWjIwOHZmVG8yc25vcVBzcDVUOVlCY2lHQzdpREQwY3JlVjJVYnVuaDY1U3hucTh5c0F1ajBTallNS19UcWZNYnB1V0l2ZW9UWVNBQms5ck51V0lBQndya3ZXeW5McnFqRFJQRkZtdjRjWmw3V3hZNEZMRXNENWZn?oc=5",
-       "source": "ad-hoc-news.de",
-       "summary": "",
-       "time": "2026-11-30T21:43:29+00:00",
-       "outlets": 2,
-       "new": true
-      },
-      {
        "title": "FTSE 100 today: Stocks flat as miners climb; index edges lower in November",
-       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRDdKczFFY1VZckFKX2xrbmVoZWJ4N2FiaXB1bGY5VHZfUlhpZ0hzZ1lNdi1TbDZUQmJSem0ydWlQaGVuVndWUzFrZ0lDTUJEZ1dHWTZrSlZCQzNtZW13cGpCNjE4ZnNsSlBvNFB3TXhGU1RqUU5oa1pLTU1CWDB1Qm1xWWFKaUVJS0ZuTGg4MjlwZC1fUElqV0p5NWhKc080bGlUamhKMkJrT19pdXN5VHRRaVoxWUU?oc=5",
-       "source": "Investing.com India",
+       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUEVub2pwSzgtWEhOY3Vod3RqUVlQclRrR1lnQlJTTFlUZ3NzQlI0Vm5iNlZhV1Q2MzlXQjBzc3RaWFNDUVJ6aTNNSGlueTZzUHhsaDRfWXYzcnJCcEdCNjRSblFEUUtWLW5WSzhyaXJSNi1ySURzdEtYbGtqSzRtTGsyeEphZFJuU3BMa3JmelhLc21JNWN1WG5uem4xMUNBQ1BLSmF6SzFkZld0aGFWZFoxc3A2Um9x?oc=5",
+       "source": "Investing.com",
        "summary": "",
-       "time": "2026-11-30T18:43:10+00:00",
+       "time": "2026-11-30T19:01:46+00:00",
        "outlets": 1,
        "new": true
       },
@@ -785,7 +782,16 @@
        "summary": "",
        "time": "2026-11-29T11:07:11+00:00",
        "outlets": 1,
-       "new": false,
+       "new": false
+      },
+      {
+       "title": "FTSE 100 Closes 0.03% Lower as Housing Stocks Slide",
+       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdjBnNkV5SVBjRTBYMDJpdzZJZ0Z5WnFBZTE3dk1tN2lfV2UtalpRaGJuNnJIeC1wY1poWjIwOHZmVG8yc25vcVBzcDVUOVlCY2lHQzdpREQwY3JlVjJVYnVuaDY1U3hucTh5c0F1ajBTallNS19UcWZNYnB1V0l2ZW9UWVNBQms5ck51V0lBQndya3ZXeW5McnFqRFJQRkZtdjRjWmw3V3hZNEZMRXNENWZn?oc=5",
+       "source": "ad-hoc-news.de",
+       "summary": "",
+       "time": "2026-11-30T21:43:29+00:00",
+       "outlets": 2,
+       "new": true,
        "earlier": true
       },
       {
