@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-11-30T18:04+00:00",
+ "updated": "2026-11-30T19:08+00:00",
  "sections": [
   {
    "name": "0. AI",
@@ -40,7 +40,7 @@
       "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
       "time": "2026-11-12T20:10:59+00:00",
       "channel": "Claude",
-      "views": 982694
+      "views": 982890
      },
      "name": "Claude",
      "type": "claude"
@@ -71,7 +71,7 @@
        "source": "FCA",
        "summary": "A third (33%) of UK adults say they have seen an investment promotion in the past year that they believe used artificial intelligence (AI), new research from the FCA shows.…",
        "time": "2026-11-26T09:16:00+00:00",
-       "outlets": 2,
+       "outlets": 3,
        "new": false
       }
      ],
@@ -159,11 +159,11 @@
        "new": true
       },
       {
-       "title": "Funding Circle Holdings plc (FCH) Reports Shares Bought Under Buyback",
-       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQ1ZBX2hyQ1ZPV0g3WmJRS2ptN19kaE1hd1RFMnRCYVdVQkZKdDBEd1BObXRLdFNTbll4UWNlY2VKbXlGSFF6WDMyX1dkR0lScmluMjFWbnQ5eVB6N3RCWDZOcmRoUFZqZ21yVzAyd0dWa3YzeC1ZLXhXSG8zbFhOOHJaRTBYTWFuRnltX0VHVTRpeElLeVFIUWc3bERnYTkwQXdfd29GeG9CNlZhLVRHVklkMXZ4SENVOUZocENNMA?oc=5",
+       "title": "Funding Circle Holdings plc (FCH) Reports JPMorgan Major Holdings Notification",
+       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaC12bmpVbjMzdXcybnF0djJlTGlJam9vakxjd05MWVJ4TUtYMFNUeThadGQwLVdTQWpRdU11b3ZhMVpZSGFYSUhxeDZlZ3FfVHc3LUp3cUxxWVBxeGlUMWxHVEhSWFlPUEcySy1oQ0JLYVBjekdzUkpjdWpQQ1drZmRmbHh1UDk0d2hQbTUxT2JGM1ozN3gyNWZETUJrT01NcHAwRWZJazl5MS1lNkYwQW56dVpEeHdmQWtxbWlNYm10UmRVZzZ4XzhoVDNBRV9sSEtqbA?oc=5",
        "source": "TradingView",
        "summary": "",
-       "time": "2026-11-30T09:46:23+00:00",
+       "time": "2026-11-30T16:46:33+00:00",
        "outlets": 1,
        "tag": "Funding Circle",
        "new": false
@@ -201,7 +201,7 @@
        "source": "The Intermediary",
        "summary": "",
        "time": "2026-11-26T14:23:42+00:00",
-       "outlets": 2,
+       "outlets": 1,
        "tag": "ClearScore",
        "new": false
       },
@@ -603,29 +603,29 @@
     {
      "items": [
       {
-       "title": "FTSE 100 today: Stocks edge up as miners lead, eye slim November gain",
-       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUEVub2pwSzgtWEhOY3Vod3RqUVlQclRrR1lnQlJTTFlUZ3NzQlI0Vm5iNlZhV1Q2MzlXQjBzc3RaWFNDUVJ6aTNNSGlueTZzUHhsaDRfWXYzcnJCcEdCNjRSblFEUUtWLW5WSzhyaXJSNi1ySURzdEtYbGtqSzRtTGsyeEphZFJuU3BMa3JmelhLc21JNWN1WG5uem4xMUNBQ1BLSmF6SzFkZld0aGFWZFoxc3A2Um9x?oc=5",
-       "source": "Investing.com",
-       "summary": "",
-       "time": "2026-11-30T14:23:45+00:00",
-       "outlets": 4,
-       "new": true
-      },
-      {
-       "title": "FTSE 100 edges higher as miners gain and Vistry shares plunge",
-       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORnlOZDI0WHphdkIwRzdFS09SOWs1SDlKeDdmX0lmM3FOVlZpTE1uZWJpMGNuTDIzYWJRbjFzV3dyUEEtNFNlbU51cjJ5ak8tbUI1aTBCZUVubFJyS0FCRzdqNkFmZXZpM3pBbnpZXzd6cTBUV09PZmV5MUJPQWE3aWNFMUlKOEpBZEQyaVVVWGItS3M?oc=5",
-       "source": "Share Talk",
-       "summary": "",
-       "time": "2026-11-30T12:39:48+00:00",
-       "outlets": 3,
-       "new": true
-      },
-      {
        "title": "Deloitte becomes top auditor of FTSE 100 companies for the first time",
        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZzJzTEo5RzlIY3A5Z194WnVNMVFDLTdWeDVjYk1WZzJEZDMyaEZOV09UdVdzMFdkZXRqTTlZYmpGUnNJRG5hV1I0MzBGTTlLc3ZWUmFBeENyRzBLeGthbERiU25tWXZiV3NvNHBoeEtoZ2RCLV9pSm8tdEVZSlVHQUwyVGhUSTdTR3U2aUVhMDh1NU9VdnRacGZVNHVHUU1jalY2QkQzQ3hvYTRscWZr?oc=5",
        "source": "The Times",
        "summary": "",
        "time": "2026-11-30T00:01:00+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
+       "title": "Why are investors rushing into FTSE 100 stocks instead of AI?",
+       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWXJiTmgxUFJZLUlpZENnRkp2aFBnSG5hbkNxNFpUc3FBUlBfWWctTTQ0UW16d3I5VzlrbTVSUDJEdGJ4UGlXbWtRNmF2LWZkd0dkWWRFbEtJQzdtTzRrazRpQzJzcERsQnJDNG9nWFE1RjNjWklmODg0X1lpLWRCamlOMzFWUQ?oc=5",
+       "source": "Yahoo Finance UK",
+       "summary": "",
+       "time": "2026-11-29T11:07:11+00:00",
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "FTSE 100 Edges Lower as Vistry Shares Collapse 75% and Housing Stocks Tumble",
+       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSE9oWU5LNjExeGFqZXU1T3FJYzY1bmRjcGdyWklPb1pYNXlFdlZ0LUJVSzBJa1M2U05FZnFWMVRMYS0xOGJuUEVEYlJtVG9nanlUdFlLbEJEc3dtYjBBU0ZqYmRWUTMtNmx5Y0xRSTVTcG5EbEFsaTcyb2d3QjBOUzJRZGpXX1k0UXBmZGhQLTM3NFlSbVhnWTNmTVVPMkVkMXZNZHlR?oc=5",
+       "source": "Share Talk",
+       "summary": "",
+       "time": "2026-11-30T17:31:24+00:00",
        "outlets": 1,
        "new": true
       }
