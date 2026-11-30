@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-11-30T21:56+00:00",
+ "updated": "2026-11-30T23:10+00:00",
  "sections": [
   {
    "name": "0. AI",
@@ -31,7 +31,7 @@
        "source": "The Independent",
        "summary": "",
        "time": "2026-11-30T14:44:00+00:00",
-       "outlets": 1,
+       "outlets": 2,
        "new": true
       }
      ],
@@ -40,7 +40,7 @@
       "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
       "time": "2026-11-12T20:10:59+00:00",
       "channel": "Claude",
-      "views": 983422
+      "views": 983718
      },
      "name": "Claude",
      "type": "claude"
@@ -218,15 +218,15 @@
        "new": false
       },
       {
-       "title": "Experian H1 FY27 slides: strong growth, AI gains offset by mortgage drag",
-       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMzVzcjcwZVlkazdwaTNJc1owXzNiYWF5TVFGa1FuRjZlQlZCbjI2LTQ0SjhxSXkyRUpKQ3VENFpaUnFyN1dndlhkUXgweTVCUGdJWTJnU3RlU2labzEycTJmTTRWV3dnLTZMQXFUcjNBUzJqTlBFd1hseVRFTnNHYlQ1ZHhRQWpmcGdtaFhweXdUSXhWMmVzd3BJYjI4NVJvakY5SzJ0OVpCOEExMlVkY05CLWh1WG1ha00xYnVhdDE5ekpkbGc?oc=5",
-       "source": "Investing.com",
+       "title": "Make Phone & Utility Bills Count Toward Your Credit Score – Free With Experian Boost",
+       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBuMnpNRFJOU2RQbXlmVmdJVnNULUtiR3ZlWkpmMUJzTlZ3VWtWVUlLM3hzUWdhRXEzSTZpbml6eDE2TkpjSlZ2X1dyQTV4dm82cGhWRWllX0dLRUJvNnZ6V2dCb25ycDN5Unc4amg4ZWIxRWs?oc=5",
+       "source": "Money Crashers",
        "summary": "",
-       "time": "2026-11-18T11:17:37+00:00",
+       "time": "2026-11-19T21:10:00+00:00",
        "outlets": 1,
        "older": true,
        "tag": "Experian",
-       "new": false
+       "new": true
       },
       {
        "title": "How does Compare the Market run AI agents on Databricks inside FCA-regulated insurance quotes?",
@@ -237,6 +237,18 @@
        "outlets": 1,
        "tag": "Compare the Market",
        "new": true
+      },
+      {
+       "title": "Experian H1 FY27 slides: strong growth, AI gains offset by mortgage drag",
+       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMzVzcjcwZVlkazdwaTNJc1owXzNiYWF5TVFGa1FuRjZlQlZCbjI2LTQ0SjhxSXkyRUpKQ3VENFpaUnFyN1dndlhkUXgweTVCUGdJWTJnU3RlU2labzEycTJmTTRWV3dnLTZMQXFUcjNBUzJqTlBFd1hseVRFTnNHYlQ1ZHhRQWpmcGdtaFhweXdUSXhWMmVzd3BJYjI4NVJvakY5SzJ0OVpCOEExMlVkY05CLWh1WG1ha00xYnVhdDE5ekpkbGc?oc=5",
+       "source": "Investing.com",
+       "summary": "",
+       "time": "2026-11-18T11:17:37+00:00",
+       "outlets": 1,
+       "older": true,
+       "tag": "Experian",
+       "new": false,
+       "earlier": true
       }
      ],
      "note": "No news in the last 14 days for: none",
@@ -387,7 +399,7 @@
        "source": "London Evening Standard",
        "summary": "",
        "time": "2026-11-28T16:08:05+00:00",
-       "outlets": 2,
+       "outlets": 1,
        "new": false
       },
       {
@@ -667,15 +679,6 @@
     {
      "items": [
       {
-       "title": "FTSE 100 Closes 0.03% Lower as Housing Stocks Slide",
-       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdjBnNkV5SVBjRTBYMDJpdzZJZ0Z5WnFBZTE3dk1tN2lfV2UtalpRaGJuNnJIeC1wY1poWjIwOHZmVG8yc25vcVBzcDVUOVlCY2lHQzdpREQwY3JlVjJVYnVuaDY1U3hucTh5c0F1ajBTallNS19UcWZNYnB1V0l2ZW9UWVNBQms5ck51V0lBQndya3ZXeW5McnFqRFJQRkZtdjRjWmw3V3hZNEZMRXNENWZn?oc=5",
-       "source": "ad-hoc-news.de",
-       "summary": "",
-       "time": "2026-11-30T21:43:29+00:00",
-       "outlets": 2,
-       "new": true
-      },
-      {
        "title": "Deloitte becomes top auditor of FTSE 100 companies for the first time",
        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZzJzTEo5RzlIY3A5Z194WnVNMVFDLTdWeDVjYk1WZzJEZDMyaEZOV09UdVdzMFdkZXRqTTlZYmpGUnNJRG5hV1I0MzBGTTlLc3ZWUmFBeENyRzBLeGthbERiU25tWXZiV3NvNHBoeEtoZ2RCLV9pSm8tdEVZSlVHQUwyVGhUSTdTR3U2aUVhMDh1NU9VdnRacGZVNHVHUU1jalY2QkQzQ3hvYTRscWZr?oc=5",
        "source": "The Times",
@@ -700,6 +703,15 @@
        "summary": "",
        "time": "2026-11-30T17:31:24+00:00",
        "outlets": 1,
+       "new": true
+      },
+      {
+       "title": "FTSE 100 Closes 0.03% Lower as Housing Stocks Slide",
+       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdjBnNkV5SVBjRTBYMDJpdzZJZ0Z5WnFBZTE3dk1tN2lfV2UtalpRaGJuNnJIeC1wY1poWjIwOHZmVG8yc25vcVBzcDVUOVlCY2lHQzdpREQwY3JlVjJVYnVuaDY1U3hucTh5c0F1ajBTallNS19UcWZNYnB1V0l2ZW9UWVNBQms5ck51V0lBQndya3ZXeW5McnFqRFJQRkZtdjRjWmw3V3hZNEZMRXNENWZn?oc=5",
+       "source": "ad-hoc-news.de",
+       "summary": "",
+       "time": "2026-11-30T21:43:29+00:00",
+       "outlets": 2,
        "new": true,
        "earlier": true
       },
