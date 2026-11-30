@@ -399,8 +399,8 @@
           "name": "Companies House filings",
           "type": "companies_house",
           "days": 30,
-          "limit": 10,
-          "per_company": 3,
+          "limit": 12,
+          "per_company": 2,
           "categories": [
             "accounts",
             "officers",
