@@ -1,7 +1,10 @@
 name: Update ETF and fund prices
 on:
   schedule:
-    - cron: "0 5,17 * * *"   # 05:00 and 17:00 UTC (5am and 5pm UK in winter; 6am and 6pm during British Summer Time)
+    # 5am and 5pm UK time all year: one pair of times for winter (GMT = UTC) and one for British Summer Time;
+    # the "Check UK time" step lets only the pair that matches the current UK clock go ahead.
+    - cron: "0 5,17 * * *"   # winter (GMT)
+    - cron: "0 4,16 * * *"   # summer (BST = UTC+1)
   workflow_dispatch:
 permissions:
   contents: write
@@ -11,13 +14,28 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
+      - name: Check UK time (5am / 5pm UK, switching automatically when the clocks change)
+        id: when
+        run: |
+          ZONE=$(TZ=Europe/London date +%Z)
+          SCHED="${{ github.event.schedule }}"
+          if [ "${{ github.event_name }}" != "schedule" ] \
+             || { [ "$SCHED" = "0 5,17 * * *" ] && [ "$ZONE" = "GMT" ]; } \
+             || { [ "$SCHED" = "0 4,16 * * *" ] && [ "$ZONE" = "BST" ]; }; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=false" >> "$GITHUB_OUTPUT"; echo "Skipped: UK is on $ZONE, the other schedule handles it"
+          fi
       - uses: actions/checkout@v4
-      - run: python scripts/update_prices.py
+        if: steps.when.outputs.run == 'true'
+      - if: steps.when.outputs.run == 'true'
+        run: python scripts/update_prices.py
         env:
           ALPHAVANTAGE_API_KEY: ${{ secrets.ALPHAVANTAGE_API_KEY }}
           PORTFOLIO_UNITS: ${{ secrets.PORTFOLIO_UNITS }}
           JISA_UNITS: ${{ secrets.JISA_UNITS }}
       - name: Commit if changed
+        if: steps.when.outputs.run == 'true'
         run: |
           git config user.name "my-news-bot"
           git config user.email "my-news-bot@users.noreply.github.com"
