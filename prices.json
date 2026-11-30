@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T17:57+00:00",
+ "updated": "2026-11-30T20:32+00:00",
  "rows": [
   {
    "code": "VUSA",
@@ -701,18 +701,18 @@
   {
    "code": "QFIN",
    "name": "Qfin Holdings (Qifu Technology)",
-   "price": 4.71,
+   "price": 4.66,
    "currency": "USD",
-   "change_pct": -2.28,
+   "change_pct": -3.22,
    "date": "2026-11-30",
    "fresh": true
   },
   {
    "code": "COF",
    "name": "Capital One Financial",
-   "price": 185.26,
+   "price": 184.81,
    "currency": "USD",
-   "change_pct": 0.18,
+   "change_pct": -0.06,
    "date": "2026-11-30",
    "fresh": true
   }
@@ -733,6 +733,24 @@
    "symbol": "\u00a5",
    "rate": 8.6803,
    "change_pct": -0.59,
+   "date": "2026-11-30",
+   "fresh": true
+  }
+ ],
+ "indices": [
+  {
+   "code": "FTSE 100",
+   "name": "FTSE 100 index",
+   "level": 10695.16,
+   "change_pct": -0.03,
+   "date": "2026-11-30",
+   "fresh": true
+  },
+  {
+   "code": "S&P 500",
+   "name": "S&P 500 index",
+   "level": 7354.48,
+   "change_pct": 0.78,
    "date": "2026-11-30",
    "fresh": true
   }
