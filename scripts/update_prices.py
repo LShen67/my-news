@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Update prices.json for the report's ETF & fund table (runs every 12 hours).
+"""Update prices.json for the report's ETF & fund table (runs at 05:00 and 17:00 UTC).
 
 - Exchange-listed ETFs/ETCs: Alpha Vantage (needs ALPHAVANTAGE_API_KEY), delayed quotes.
 - Funds (OEICs/unit trusts): the latest daily price from the fund's public FT Markets page.

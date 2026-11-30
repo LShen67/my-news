@@ -1,7 +1,7 @@
 name: Update ETF and fund prices
 on:
   schedule:
-    - cron: "13 7,19 * * *"   # every 12 hours (07:13 and 19:13 UTC)
+    - cron: "0 5,17 * * *"   # 05:00 and 17:00 UTC (5am and 5pm UK in winter; 6am and 6pm during British Summer Time)
   workflow_dispatch:
 permissions:
   contents: write
