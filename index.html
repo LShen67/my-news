@@ -52,6 +52,8 @@
   .search-res { margin: 8px 0 0; }
   .search-res .item { padding: 5px 0; }
   .movers { font-size: 14px; margin: 0 0 14px; line-height: 1.6; }
+  .matchday { display: block; margin: 10px 0 0; padding: 8px 12px; border: 2px solid #111111; font-weight: 600; font-size: 15px; }
+  .matchday a { display: block; padding: 2px 0; }
   .ask { font-size: 12px; color: #666666; text-decoration: none; white-space: nowrap; }
   .day-nav { font-size: 13px; margin: 4px 0 0; }
   .day-nav a { margin-right: 12px; }
@@ -129,6 +131,8 @@
     .ai-note { color: var(--soft); }
     .item-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
     .info summary { color: var(--accent); }
+    .matchday { background: var(--accent); color: #FFFFFF; border: 0; border-radius: 12px; }
+    .matchday a { color: #FFFFFF; }
     .trend { border: 0; background: #FDECC8; color: #8A4B00; }
     .standing { color: var(--soft); }
     .briefing { background: var(--card); border: 0; border-left: 4px solid var(--accent); border-radius: 14px; padding: 12px 16px; }
@@ -182,6 +186,7 @@
     <p class="day-nav" id="dayNav"></p>
     <p class="health" id="health" style="display:none"></p>
   </header>
+  <div class="matchday" id="matchday" style="display:none"></div>
   <nav class="sec-nav" id="secNav" aria-label="Sections"></nav>
   <div class="glance" id="glance"></div>
   <div class="tips" id="tips" style="display:none"></div>
@@ -431,6 +436,31 @@
       (tp.claude ? '<div class="item"><span class="title">✦ Claude tip</span><span class="meta">' + esc(tp.claude.tip) + ' <a href="' + esc(tp.claude.source) + '" target="_blank" rel="noopener">source</a></span></div>' : '') +
       (tp.ai ? '<div class="item"><span class="title">AI tip</span><span class="meta">' + esc(tp.ai.tip) + ' <a href="' + esc(tp.ai.source) + '" target="_blank" rel="noopener">source</a></span></div>' : '') + '</div>';
   }
+  // Match / race day banner: a Fulham match or F1 session today (device time), until it has finished
+  function dayWord(d) { var h = d.getHours(); return h < 12 ? 'this morning' : h < 17 ? 'this afternoon' : 'tonight'; }
+  function hhmm(d) { var m = d.getMinutes(); return d.getHours() + ':' + (m < 10 ? '0' : '') + m; }
+  function eventBanner(data) {
+    var lines = [], now = new Date(), today = now.toDateString();
+    for (var i = 0; i < data.sections.length; i++) {
+      for (var j = 0; j < data.sections[i].blocks.length; j++) {
+        var bl = data.sections[i].blocks[j], n = bl.next;
+        if (!n || !n.time) { continue; }
+        var evs = n.sessions && n.sessions.length ? n.sessions : [{ name: '', time: n.time }];
+        for (var k = 0; k < evs.length; k++) {
+          var t = parseIso(evs[k].time); if (!t) { continue; }
+          var st = new Date(t), mins = (now.getTime() - t) / 60000, dur = evs[k].name === 'Qualifying' || /Sprint q/i.test(evs[k].name) ? 70 : 120;
+          if (st.toDateString() !== today || mins > dur + 30) { continue; }
+          var when = mins >= 0 ? 'on now' : dayWord(st) + ' at ' + hhmm(st);
+          var text = n.sessions ? '🏁 ' + n.what + ': ' + evs[k].name + ' ' + when
+            : '⚽ ' + (n.home && n.away ? n.home + ' v ' + n.away : n.what) + ' ' + when + (n.where ? ' · ' + n.where : '');
+          lines.push('<a href="#sec' + i + '">' + esc(text) + '</a>');
+        }
+      }
+    }
+    var el = $('matchday');
+    el.innerHTML = lines.join('');
+    el.style.display = lines.length && !VIEW_DATE ? 'block' : 'none';
+  }
   function glanceCard(id, href, big, label) {
     return '<a href="' + href + '" id="' + id + '"><b>' + big + '</b><span>' + label + '</span></a>';
   }
@@ -468,6 +498,7 @@
     }
     $('report').innerHTML = h;
     showVideos();
+    eventBanner(data);
     $('secNav').innerHTML = nav;
     if (!VIEW_DATE) {
       var failed = [];

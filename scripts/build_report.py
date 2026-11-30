@@ -697,20 +697,27 @@ def next_event(n):
         if not r:
             return None
         r = r[0]
-        return {"what": r["raceName"], "where": r["Circuit"]["Location"]["locality"],
+        sessions = []  # for the race-day banner: qualifying, sprint and race times
+        for key, label in (("SprintQualifying", "Sprint qualifying"), ("Sprint", "Sprint"), ("Qualifying", "Qualifying")):
+            if r.get(key, {}).get("time"):
+                sessions.append({"name": label, "time": "%sT%sZ" % (r[key]["date"], r[key]["time"][:5])})
+        if r.get("time"):
+            sessions.append({"name": "Race", "time": "%sT%sZ" % (r["date"], r["time"][:5])})
+        return {"what": r["raceName"], "where": r["Circuit"]["Location"]["locality"], "sessions": sorted(sessions, key=lambda x: x["time"]),
                 "time": "%sT%s" % (r["date"], r.get("time", "12:00:00Z")[:5]) + "Z" if r.get("time") else r["date"]}
     season = NOW.year if NOW.month >= 7 else NOW.year - 1
     games = json.loads(fetch("https://fixturedownload.com/feed/json/epl-%d" % season))
     team = n["team"]
+    # a match stays "next" until 3 hours after kick-off, so the match-day banner can say it is on now
     upcoming = sorted((g for g in games if team in (g["HomeTeam"], g["AwayTeam"])
-                       and datetime.fromisoformat(g["DateUtc"].replace(" ", "T").replace("Z", "+00:00")) > NOW),
+                       and datetime.fromisoformat(g["DateUtc"].replace(" ", "T").replace("Z", "+00:00")) > NOW - timedelta(hours=3)),
                       key=lambda g: g["DateUtc"])
     if not upcoming:
         return None
     g = upcoming[0]
     home = g["HomeTeam"] == team
     return {"what": ("%s (H)" if home else "%s (A)") % (g["AwayTeam"] if home else g["HomeTeam"]),
-            "where": g["Location"], "time": g["DateUtc"].replace(" ", "T")}
+            "home": g["HomeTeam"], "away": g["AwayTeam"], "where": g["Location"], "time": g["DateUtc"].replace(" ", "T")}
 
 
 def last_result(n):
