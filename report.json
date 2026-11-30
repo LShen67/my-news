@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-11-30T21:23+00:00",
+ "updated": "2026-11-30T21:26+00:00",
  "sections": [
   {
    "name": "0. AI",
@@ -57,20 +57,20 @@
        "new": false
       },
       {
-       "title": "Check the firm before you invest, FCA warns, as AI scams rise",
-       "link": "https://www.fca.org.uk/news/press-releases/check-firm-you-invest-fca-warns-ai-scams-rise",
-       "source": "FCA",
-       "summary": "A third (33%) of UK adults say they have seen an investment promotion in the past year that they believe used artificial intelligence (AI), new research from the FCA shows.…",
-       "time": "2026-11-26T09:16:00+00:00",
-       "outlets": 3,
-       "new": false
-      },
-      {
        "title": "AI agent orders pizza with no bank card in UK first",
        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWVk2bmR2aWFwM0hjZFZIWWItNU1BZlA2ZVVmd0U2cDRtSUpMb2JoTWp0SFp3T1lIZEFIT29vRGpUeE5BS2JjZnF3OHlwTWZGNWFtUlk3WDlLMEF2Vk5xUS1NNmpIaVBLSVdtYTIxWkpkbEZ1R2NPbzctWmoyemNjSFBQTQ?oc=5",
        "source": "The Independent",
        "summary": "",
        "time": "2026-11-28T10:26:00+00:00",
+       "outlets": 3,
+       "new": false
+      },
+      {
+       "title": "Check the firm before you invest, FCA warns, as AI scams rise",
+       "link": "https://www.fca.org.uk/news/press-releases/check-firm-you-invest-fca-warns-ai-scams-rise",
+       "source": "FCA",
+       "summary": "A third (33%) of UK adults say they have seen an investment promotion in the past year that they believe used artificial intelligence (AI), new research from the FCA shows.…",
+       "time": "2026-11-26T09:16:00+00:00",
        "outlets": 2,
        "new": false
       }
@@ -233,20 +233,21 @@
        "new": false
       },
       {
-       "title": "Experian Share Price: 3,089.0p, Up 1.55% Nov 27",
-       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUUpObW50RVpQU3pOZVViQmpVRFJEWjZ0WnJla3A4N1VJVEp4T0pLaC16Szd4S2JiVF9aN3Fad0tOd096NS1oQ3NPTTVyOFF1QmhnR1lNOFlCTkdUUFhMMEJuZ2FiVDZUQjF2YUpiVkJPNGVpNHBuQXVrUXFEQXBDWHFmak9Hc3FuQzQ5SDVUc1pLTzB2aUltNm0yeG1MNkhFUXRQN0tobw?oc=5",
-       "source": "JournalArta",
-       "summary": "",
-       "time": "2026-11-30T03:00:00+00:00",
-       "outlets": 1,
-       "new": true
-      },
-      {
        "title": "More Than Half of UK Consumers Unaware They Have Recently Been Targeted by Digital Fraud, TransUnion Finds",
        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRDY1TFhPUEpSZlZQV3dBN1dHWnF6OFBlaVJ1TUxMQndndkZuUzlDV09BS1JyTTF5dl9mSFZiUUVIMGpCeElzaW0wVWY1WWVzX3lRY0VNLTNsYzB2bXFMc3dZY3VoRXl1cFRPdXZEU3oxT1JvMzVzdzFiVFp3NlJXRDFUczRINGxEc0o5cm04bm1IUEk1aUdMQXF0ZlBVcTNxenA2V3R4clVleDkzNXlBLW5aUFYwSEFYOVhpMg?oc=5",
        "source": "Financial IT",
        "summary": "",
        "time": "2026-11-19T08:00:00+00:00",
+       "outlets": 1,
+       "older": true,
+       "new": false
+      },
+      {
+       "title": "FTT Fintech Festival 2026: Equifax UK's Stephen Adams on Fraud Prevention",
+       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZWlTRWZ3cURCTTFyd1NuVkNKY1Y1MHBzdUdfSjI1emM5SXhEQTFvVmlSZjBDZ3pILXhsMGlGNk1md2NoMktxcElqTXVWdHJTSmdRQzhNMDZyeVVSLUtsSFg3QUZvSG9PcEpMVjJzU3cwU1Y3QVR1Y0dOcFF1aGZhWG1VOTJWZWo5QmctMUdzZ0ZsVmpRRHdidVkxM3pTUQ?oc=5",
+       "source": "FF News",
+       "summary": "",
+       "time": "2026-11-17T14:48:10+00:00",
        "outlets": 1,
        "older": true,
        "new": false
@@ -354,7 +355,7 @@
        "source": "London Evening Standard",
        "summary": "",
        "time": "2026-11-28T16:08:05+00:00",
-       "outlets": 2,
+       "outlets": 1,
        "new": false
       },
       {
@@ -507,7 +508,7 @@
    "name": "4. Short-term interests",
    "blocks": [
     {
-     "updated": "2026-11-30T21:23+00:00",
+     "updated": "2026-11-30T21:26+00:00",
      "items": [
       {
        "id": "smeg-klf03",
@@ -528,7 +529,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-11-30T21:23+00:00",
+       "checked": "2026-11-30T21:26+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 109.48
@@ -555,7 +556,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-11-30T21:23+00:00",
+       "checked": "2026-11-30T21:26+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 2399.0
@@ -577,7 +578,7 @@
         "Reiss"
        ],
        "errors": [],
-       "checked": "2026-11-30T21:23+00:00",
+       "checked": "2026-11-30T21:26+00:00",
        "alerted_price": null,
        "history": {}
       },
@@ -600,7 +601,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-11-30T21:23+00:00",
+       "checked": "2026-11-30T21:26+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 60.0
@@ -624,15 +625,6 @@
     {
      "items": [
       {
-       "title": "FTSE 100 today: Stocks flat as miners climb; index edges lower in November",
-       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUEVub2pwSzgtWEhOY3Vod3RqUVlQclRrR1lnQlJTTFlUZ3NzQlI0Vm5iNlZhV1Q2MzlXQjBzc3RaWFNDUVJ6aTNNSGlueTZzUHhsaDRfWXYzcnJCcEdCNjRSblFEUUtWLW5WSzhyaXJSNi1ySURzdEtYbGtqSzRtTGsyeEphZFJuU3BMa3JmelhLc21JNWN1WG5uem4xMUNBQ1BLSmF6SzFkZld0aGFWZFoxc3A2Um9x?oc=5",
-       "source": "Investing.com",
-       "summary": "",
-       "time": "2026-11-30T19:01:46+00:00",
-       "outlets": 1,
-       "new": true
-      },
-      {
        "title": "Deloitte becomes top auditor of FTSE 100 companies for the first time",
        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZzJzTEo5RzlIY3A5Z194WnVNMVFDLTdWeDVjYk1WZzJEZDMyaEZOV09UdVdzMFdkZXRqTTlZYmpGUnNJRG5hV1I0MzBGTTlLc3ZWUmFBeENyRzBLeGthbERiU25tWXZiV3NvNHBoeEtoZ2RCLV9pSm8tdEVZSlVHQUwyVGhUSTdTR3U2aUVhMDh1NU9VdnRacGZVNHVHUU1jalY2QkQzQ3hvYTRscWZr?oc=5",
        "source": "The Times",
@@ -649,6 +641,15 @@
        "time": "2026-11-29T11:07:11+00:00",
        "outlets": 1,
        "new": false
+      },
+      {
+       "title": "FTSE 100 Edges Lower as Vistry Shares Collapse 75% and Housing Stocks Tumble",
+       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSE9oWU5LNjExeGFqZXU1T3FJYzY1bmRjcGdyWklPb1pYNXlFdlZ0LUJVSzBJa1M2U05FZnFWMVRMYS0xOGJuUEVEYlJtVG9nanlUdFlLbEJEc3dtYjBBU0ZqYmRWUTMtNmx5Y0xRSTVTcG5EbEFsaTcyb2d3QjBOUzJRZGpXX1k0UXBmZGhQLTM3NFlSbVhnWTNmTVVPMkVkMXZNZHlR?oc=5",
+       "source": "Share Talk",
+       "summary": "",
+       "time": "2026-11-30T17:31:24+00:00",
+       "outlets": 1,
+       "new": true
       }
      ],
      "name": "Markets",
