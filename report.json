@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-11-30T07:57+00:00",
+ "updated": "2026-11-30T08:17+00:00",
  "sections": [
   {
    "name": "0. AI",
@@ -40,7 +40,7 @@
       "link": "https://www.youtube.com/watch?v=Gy1jSeSzAhk",
       "time": "2026-11-10T17:26:06+00:00",
       "channel": "Claude",
-      "views": 3760833
+      "views": 3764028
      },
      "name": "Claude",
      "type": "claude"
@@ -62,7 +62,7 @@
        "source": "The Independent",
        "summary": "",
        "time": "2026-11-28T10:26:00+00:00",
-       "outlets": 3,
+       "outlets": 2,
        "new": false
       },
       {
@@ -76,7 +76,12 @@
       }
      ],
      "name": "AI in lending & fintech",
-     "type": "feed"
+     "type": "feed",
+     "ai_summary": [
+      "TrueLayer and Papa John's completed the UK's first agentic Pay by Bank payment, allowing an AI agent to order pizza without using a bank card.",
+      "GoCardless has completed FCA AI testing as research reveals a UK consumer trust gap in agentic payments."
+     ],
+     "ai_by": "gemini-3.6-flash"
     }
    ]
   },
@@ -114,7 +119,13 @@
       }
      ],
      "name": "Regulation & consumer credit",
-     "type": "feed"
+     "type": "feed",
+     "ai_summary": [
+      "The FCA highlighted that credit cards can lead to persistent debt when customers only make low repayments over a long period.",
+      "The FCA identified errors in categorising a small group of loan agreements while preparing responses to legal challenges against its motor finance redress scheme.",
+      "Lenders must soon inform many customers who lodged car finance mis-selling complaints if they are not due a payout."
+     ],
+     "ai_by": "gemini-3.6-flash"
     },
     {
      "items": [
@@ -129,16 +140,6 @@
        "new": false
       },
       {
-       "title": "Roojai Secures US$35 Million Debt Facility from Lendable",
-       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMC1lLWlvMUlHRW4zbXVvNDZmc19aaGk2eWlkbVNMdGtkQm8yczU5NGdsRkJhelRtUkFZZWh5dU81by1zMFBCUWFMYklDNjdhbmtjYWxYZ0o4N0NFU3B6T1N1dU5RYkRlWUdrV1kwMXQxUEoyVzZjaVRWZzFlOXB6R2FGdGY?oc=5",
-       "source": "Fintech Singapore",
-       "summary": "",
-       "time": "2026-11-16T09:29:37+00:00",
-       "outlets": 2,
-       "tag": "Lendable",
-       "new": false
-      },
-      {
        "title": "Lendable Rebrands as Zable, Launches Credit Card",
        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWVzZU53dzJ4STJGbXFMZUsyQUNzeGhPYXZrX3lqeWotY3ZSY21iZkd4bDdJRDB6d1JqZkdpekpjUElhcHBpUlpLY2NHVXNuVDl2bEpYX1JZU3VoVy1JclNOVXpyalVTLXJ6dmo1UWZGZ2xCVFo2T3lyS0lFcnlwTjNRQQ?oc=5",
        "source": "Wisevoter",
@@ -147,6 +148,16 @@
        "outlets": 1,
        "tag": "Lendable",
        "new": true
+      },
+      {
+       "title": "Roojai Secures US$35 Million Debt Facility from Lendable",
+       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMC1lLWlvMUlHRW4zbXVvNDZmc19aaGk2eWlkbVNMdGtkQm8yczU5NGdsRkJhelRtUkFZZWh5dU81by1zMFBCUWFMYklDNjdhbmtjYWxYZ0o4N0NFU3B6T1N1dU5RYkRlWUdrV1kwMXQxUEoyVzZjaVRWZzFlOXB6R2FGdGY?oc=5",
+       "source": "Fintech Singapore",
+       "summary": "",
+       "time": "2026-11-16T09:29:37+00:00",
+       "outlets": 1,
+       "tag": "Lendable",
+       "new": false
       },
       {
        "title": "Monzo cofounder Tom Blomfield leaves Anthropic after less than six months, reports say",
@@ -159,23 +170,23 @@
        "new": false
       },
       {
-       "title": "EXCLUSIVE: Italian court places Revolut unit under supervision over money-laundering failings",
-       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSU8ybmo1bVRKX3BseGRZODRWaUNpNm9kMlI4cDlydXhCbmU2SjBibjM1cVJpRmFxM3FvazZBRm5qMXd3REdGM0l3dU9Pd1hTeUlISnA3Z19IWTRiZHgxZGtVN3MwRE1yN09NZ0JUOXVXQ2NDNDZyMFg2TEYyZS1FU2hQVkJnV0M5UWZhZ2JjQVhiWVNuX1R6WnhnaElGdUFJSHowTmJpMTlwU3VVZGJ6V0JZTmd6LXFEOC1NNjU2WUtfZ0hk?oc=5",
-       "source": "Reuters",
+       "title": "Italy places Revolut arm under money laundering supervision",
+       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOGVlSlpWY3FmUmtGNUxwT2pzUko1LW5wRXNITDNKSVNWTEpvTk9XVE1fa1UtQThCZEVobEJiZGFfLXg2R3I1bi0tZFhBSUhQVE9qSG8yTlhPSjdBYlBRNkFmcjA0cFNvWFZXdWYwMFZudkw1bUFFWk1ORmRSendGdnh1WnByRHBjUi1mQjd3WFdBdVJRNjhCbg?oc=5",
+       "source": "BusinessCloud",
        "summary": "",
-       "time": "2026-11-16T08:00:00+00:00",
-       "outlets": 5,
+       "time": "2026-11-17T08:00:00+00:00",
+       "outlets": 4,
        "tag": "Revolut",
        "new": true
       },
       {
-       "title": "Funding Circle Holdings plc (FCH) Reports Treasury Shares After Buyback",
-       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSzE3VUJpNG5tSjdUaVpQQzZrMVlSeWpBVXNYczhlSVFDcFJvV0xRT0kzM1F1cGpDVGZFaE50a3dfY0ZiTlhPLXlCSjVtNFJQOWFiYy1YTnF4MDhlRlJDU2RBemd0UWEyM2JsNUJ0S0NvLWZuRzB4bXFZV205Ui1pUXBzc2w2ejlSVGVYV21YMTVfaDdhWFVDcTUyVmFrX3c2THVDM0ZIYlBxeXA2SWpWdlBEYVVJc3paNHJIanppcUFjYllmcUJJc1dTRQ?oc=5",
-       "source": "TradingView",
+       "title": "Vanquis Banking Group outlook cut to stable by Fitch as profit pressure builds",
+       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdjdUMllUYWFLS2pVNnpIblVaVmxrWUVJeldzRkNsbXFOTURUWW5fWjFNVkJSOU5hV3NSdzg4Y2Q5U2p3Y1RkQXJ1cHROcm4wWWd3WVhkNFNRM21FNEduY1ZscjlxRVFMRVZqUWVLeHJOYlJKTTQtWTJaZk9kLTFrNFBIeUZfendmU3prTVVXUFVqdTJtVG5GTWxuRQ?oc=5",
+       "source": "Traders Union",
        "summary": "",
-       "time": "2026-11-16T08:00:00+00:00",
+       "time": "2026-11-23T18:27:40+00:00",
        "outlets": 1,
-       "tag": "Funding Circle",
+       "tag": "Vanquis",
        "new": false
       },
       {
@@ -189,9 +200,15 @@
        "new": false
       }
      ],
-     "note": "No news in the last 14 days for: Abound, Fluro, 118 118 Money, Capital One UK, Upcredit, Carmoola, Vanquis",
+     "note": "No news in the last 14 days for: Abound, Fluro, 118 118 Money, Capital One UK, Upcredit, Carmoola, Funding Circle",
      "name": "Lenders",
-     "type": "companies"
+     "type": "companies",
+     "ai_summary": [
+      "Lendable has rebranded as Zable and launched a credit card, while Zopa Bank joined the Warm Homes Loan Scheme.",
+      "Fitch cut Vanquis Banking Group's outlook to stable as profit pressure builds, while NewDay Funding assigned final ratings to its 2026-2 notes.",
+      "Italy has placed Revolut's arm under money laundering supervision, while Monzo cofounder Tom Blomfield reportedly left Anthropic."
+     ],
+     "ai_by": "gemini-3.6-flash"
     },
     {
      "items": [
@@ -238,7 +255,14 @@
      ],
      "note": "No news in the last 14 days for: none",
      "name": "Price comparison & credit marketplaces",
-     "type": "companies"
+     "type": "companies",
+     "ai_summary": [
+      "ClearScore has selected Tembo to provide mortgage advice through a new in-app service.",
+      "Lassie has launched on MoneySuperMarket as part of an exclusive price comparison partnership.",
+      "Compare the Market is expanding into temporary cover, testing UK consumer appetite for flexible motor insurance.",
+      "Experian published research highlighting business context as a key requirement for successful AI implementation."
+     ],
+     "ai_by": "gemini-3.6-flash"
     },
     {
      "items": [
@@ -271,7 +295,13 @@
       }
      ],
      "name": "Credit bureaus",
-     "type": "feed"
+     "type": "feed",
+     "ai_summary": [
+      "Experian has launched the Cashflow Data Bureau to support UK lending decisions.",
+      "TransUnion found that more than half of UK consumers are unaware they have recently been targeted by digital fraud.",
+      "Stephen Adams from Equifax UK spoke on fraud prevention at the FTT Fintech Festival 2026."
+     ],
+     "ai_by": "gemini-3.6-flash"
     },
     {
      "items": [
@@ -304,7 +334,13 @@
       }
      ],
      "name": "Open banking",
-     "type": "feed"
+     "type": "feed",
+     "ai_summary": [
+      "The FCA has set out its next steps on Open Finance as regulatory plans gather pace.",
+      "Lloyds Banking Group has outlined how Open Banking is scaling across business payments.",
+      "Commercial Variable Recurring Payments are developing as Pay by Bank grows, with key considerations emerging for businesses moving toward 2026."
+     ],
+     "ai_by": "gemini-3.6-flash"
     },
     {
      "rate": 4.657,
@@ -357,7 +393,7 @@
        "source": "London Evening Standard",
        "summary": "",
        "time": "2026-11-28T16:08:05+00:00",
-       "outlets": 2,
+       "outlets": 1,
        "new": false
       },
       {
@@ -380,7 +416,13 @@
       }
      ],
      "name": "Westminster",
-     "type": "feed"
+     "type": "feed",
+     "ai_summary": [
+      "London Mayor Sadiq Khan backed the pedestrianisation of Regent Street and criticised Westminster Council over project delays.",
+      "Westminster Council approved plans for a Beatles attraction at 3 Savile Row, which is scheduled to open in 2027.",
+      "A fire alert caused morning rush-hour disruption across the Victoria line network."
+     ],
+     "ai_by": "gemini-3.6-flash"
     },
     {
      "items": [
@@ -404,7 +446,12 @@
       }
      ],
      "name": "Nottingham: landlord news",
-     "type": "feed"
+     "type": "feed",
+     "ai_summary": [
+      "A Nottingham Housing Hero has been recognised for championing tenants’ voices.",
+      "Questions are being raised about whether the law could be changed to force landlords to turn HMOs into normal homes."
+     ],
+     "ai_by": "gemini-3.6-flash"
     },
     {
      "items": [],
@@ -494,7 +541,12 @@
       "channel": "Sky Sports Premier League"
      },
      "name": "Fulham (men's team)",
-     "type": "feed"
+     "type": "feed",
+     "ai_summary": [
+      "Fulham earned a 1-1 Premier League draw at Manchester City after Rodrigo Muniz scored the opening goal for the visitors before Elliot Anderson equalised.",
+      "Fulham lost to Bournemouth after a strike from Kluivert extended the visiting side's winning streak to 11 matches in all competitions."
+     ],
+     "ai_by": "gemini-3.6-flash"
     }
    ]
   },
@@ -502,7 +554,7 @@
    "name": "4. Short-term interests",
    "blocks": [
     {
-     "updated": "2026-11-30T07:56+00:00",
+     "updated": "2026-11-30T08:17+00:00",
      "items": [
       {
        "id": "smeg-klf03",
@@ -523,7 +575,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-11-30T07:56+00:00",
+       "checked": "2026-11-30T08:17+00:00",
        "alerted_price": null
       },
       {
@@ -545,7 +597,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-11-30T07:56+00:00",
+       "checked": "2026-11-30T08:17+00:00",
        "alerted_price": null
       },
       {
@@ -562,7 +614,7 @@
         "Reiss"
        ],
        "errors": [],
-       "checked": "2026-11-30T07:56+00:00",
+       "checked": "2026-11-30T08:17+00:00",
        "alerted_price": null
       },
       {
@@ -584,7 +636,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-11-30T07:56+00:00",
+       "checked": "2026-11-30T08:17+00:00",
        "alerted_price": null
       }
      ],
@@ -607,7 +659,7 @@
        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbFpjTlJ3UU1UcnVzdENGR0pybUV1YXBOOExlM2djWWpoMXJBS01FYTY0blFqbXUwY3dsQ01hZEY1YkFXbW53bkFia0toUjk4MkRhOUhEVlZfakxKYlNLeVZDYUtvWnVwTVhvZkVPMC1mcFlxTUFxMzNHRWNHTUtONmQ4ZXZrRzkzWEVYbWlOTWpJMzJZSU5qbmRKekplNTF6Rk4w?oc=5",
        "source": "Bloomberg.com",
        "summary": "",
-       "time": "2026-11-30T07:53:49+00:00",
+       "time": "2026-11-30T07:51:00+00:00",
        "outlets": 1,
        "new": true
       },
@@ -631,7 +683,13 @@
       }
      ],
      "name": "Markets",
-     "type": "feed"
+     "type": "feed",
+     "ai_summary": [
+      "UK stocks and the FTSE 100 are poised to rise as tech shares rebound, joining a global risk-on bounce.",
+      "Oil prices are expected to shed a fifth of their value this month.",
+      "Deloitte has become the top auditor of FTSE 100 companies for the first time."
+     ],
+     "ai_by": "gemini-3.6-flash"
     }
    ]
   }
@@ -646,5 +704,6 @@
    "source": "https://www.fca.org.uk/consumers/screen-sharing-scams"
   }
  },
- "recap": null
+ "recap": null,
+ "ai_model": "gemini-3.6-flash"
 }
