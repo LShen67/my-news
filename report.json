@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-11-30T20:30+00:00",
+ "updated": "2026-11-30T20:38+00:00",
  "sections": [
   {
    "name": "0. AI",
@@ -31,7 +31,7 @@
        "source": "The Independent",
        "summary": "",
        "time": "2026-11-30T14:44:00+00:00",
-       "outlets": 1,
+       "outlets": 2,
        "new": true
       }
      ],
@@ -40,7 +40,7 @@
       "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
       "time": "2026-11-12T20:10:59+00:00",
       "channel": "Claude",
-      "views": 983190
+      "views": 983230
      },
      "name": "Claude",
      "type": "claude"
@@ -496,7 +496,7 @@
    "name": "4. Short-term interests",
    "blocks": [
     {
-     "updated": "2026-11-30T20:30+00:00",
+     "updated": "2026-11-30T20:38+00:00",
      "items": [
       {
        "id": "smeg-klf03",
@@ -517,7 +517,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-11-30T20:30+00:00",
+       "checked": "2026-11-30T20:38+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 109.48
@@ -544,7 +544,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-11-30T20:30+00:00",
+       "checked": "2026-11-30T20:38+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 2399.0
@@ -566,7 +566,7 @@
         "Reiss"
        ],
        "errors": [],
-       "checked": "2026-11-30T20:30+00:00",
+       "checked": "2026-11-30T20:38+00:00",
        "alerted_price": null,
        "history": {}
       },
@@ -589,7 +589,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-11-30T20:30+00:00",
+       "checked": "2026-11-30T20:38+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 60.0
@@ -613,15 +613,6 @@
     {
      "items": [
       {
-       "title": "FTSE 100 today: Stocks flat as miners climb; index edges lower in November",
-       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUEVub2pwSzgtWEhOY3Vod3RqUVlQclRrR1lnQlJTTFlUZ3NzQlI0Vm5iNlZhV1Q2MzlXQjBzc3RaWFNDUVJ6aTNNSGlueTZzUHhsaDRfWXYzcnJCcEdCNjRSblFEUUtWLW5WSzhyaXJSNi1ySURzdEtYbGtqSzRtTGsyeEphZFJuU3BMa3JmelhLc21JNWN1WG5uem4xMUNBQ1BLSmF6SzFkZld0aGFWZFoxc3A2Um9x?oc=5",
-       "source": "Investing.com",
-       "summary": "",
-       "time": "2026-11-30T19:01:46+00:00",
-       "outlets": 1,
-       "new": true
-      },
-      {
        "title": "Deloitte becomes top auditor of FTSE 100 companies for the first time",
        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZzJzTEo5RzlIY3A5Z194WnVNMVFDLTdWeDVjYk1WZzJEZDMyaEZOV09UdVdzMFdkZXRqTTlZYmpGUnNJRG5hV1I0MzBGTTlLc3ZWUmFBeENyRzBLeGthbERiU25tWXZiV3NvNHBoeEtoZ2RCLV9pSm8tdEVZSlVHQUwyVGhUSTdTR3U2aUVhMDh1NU9VdnRacGZVNHVHUU1jalY2QkQzQ3hvYTRscWZr?oc=5",
        "source": "The Times",
@@ -638,6 +629,15 @@
        "time": "2026-11-29T11:07:11+00:00",
        "outlets": 1,
        "new": false
+      },
+      {
+       "title": "FTSE 100 Edges Lower as Vistry Shares Collapse 75% and Housing Stocks Tumble",
+       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSE9oWU5LNjExeGFqZXU1T3FJYzY1bmRjcGdyWklPb1pYNXlFdlZ0LUJVSzBJa1M2U05FZnFWMVRMYS0xOGJuUEVEYlJtVG9nanlUdFlLbEJEc3dtYjBBU0ZqYmRWUTMtNmx5Y0xRSTVTcG5EbEFsaTcyb2d3QjBOUzJRZGpXX1k0UXBmZGhQLTM3NFlSbVhnWTNmTVVPMkVkMXZNZHlR?oc=5",
+       "source": "Share Talk",
+       "summary": "",
+       "time": "2026-11-30T17:31:24+00:00",
+       "outlets": 1,
+       "new": true
       }
      ],
      "name": "Markets",
