@@ -150,8 +150,9 @@ JUNK_TITLE = re.compile(
     r"director(?:s'?|/pdmr)? share (?:purchase|purchases|dealing|sale)|\bpdmr\b|transaction in own shares|"
     r"treasury shares|total voting rights|form 8\.3|block listing|result of (?:the )?agm|net asset value|"
     r"assigns? (?:final |provisional |expected )?ratings|ratings? to [^.]* notes|presale|price target|stock forecast|"
-    r"\blatest\b[^|]*\bnews\b\s*$|\bnews\b\s*[-\u2013\u2014]\s*latest", re.I)
-JUNK_SOURCES = ("tradingview", "tipranks", "traders union", "marketbeat", "simply wall st", "stocktitan", "marketscreener", "kalkine", "24/7 wall st")
+    r"\blatest\b[^|]*\bnews\b\s*$|\bnews\b\s*[-\u2013\u2014]\s*latest|"
+    r"\bshare price\s*:|\bshares? (?:price )?(?:up|down|rises?|falls?) [\d.]+%|\bstock price (?:today|prediction)", re.I)
+JUNK_SOURCES = ("tradingview", "tipranks", "traders union", "marketbeat", "simply wall st", "stocktitan", "marketscreener", "kalkine", "24/7 wall st", "journalarta")
 
 
 # Stories that are clearly about another country (UK-only boxes): US regulators, US local TV, other markets
