@@ -47,13 +47,15 @@ def pick_models():
         for m in page.get("models", []):
             name = m["name"].split("/")[-1]
             if ("generateContent" in m.get("supportedGenerationMethods", [])
-                    and re.fullmatch(r"gemini-\d+(\.\d+)?-flash", name)):
+                    and re.fullmatch(r"gemini-\d+(\.\d+)?-flash(-lite)?", name)):
                 names.append(name)
         token = page.get("nextPageToken")
         if not token:
             break
     names.sort(key=lambda n: tuple(int(x) for x in re.search(r"\d+(?:\.\d+)?", n).group().split(".")), reverse=True)
-    return pinned + [n for n in names if n not in pinned]
+    flash = [n for n in names if not n.endswith("-lite")]
+    lite = [n for n in names if n.endswith("-lite")]  # lighter models: often less busy, used as a fallback
+    return pinned + [n for n in flash[:3] + lite[:2] + flash[3:] + lite[2:] if n not in pinned]
 
 
 def headline_lines(items):
@@ -268,7 +270,7 @@ def main():
     bullets, model, failed = None, None, False
     if KEY:
         try:
-            models = pick_models()[:4]
+            models = pick_models()[:5]
             print("Gemini models to try:", ", ".join(models))
             # The newest models are often the busiest: try each once and move on quickly when one is busy
             for m in models:
