@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-11-30T19:08+00:00",
+ "updated": "2026-11-30T20:22+00:00",
  "sections": [
   {
    "name": "0. AI",
@@ -31,7 +31,7 @@
        "source": "The Independent",
        "summary": "",
        "time": "2026-11-30T14:44:00+00:00",
-       "outlets": 2,
+       "outlets": 1,
        "new": true
       }
      ],
@@ -40,7 +40,7 @@
       "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
       "time": "2026-11-12T20:10:59+00:00",
       "channel": "Claude",
-      "views": 982890
+      "views": 983172
      },
      "name": "Claude",
      "type": "claude"
@@ -62,7 +62,7 @@
        "source": "The Independent",
        "summary": "",
        "time": "2026-11-28T10:26:00+00:00",
-       "outlets": 3,
+       "outlets": 2,
        "new": false
       },
       {
@@ -71,7 +71,7 @@
        "source": "FCA",
        "summary": "A third (33%) of UK adults say they have seen an investment promotion in the past year that they believe used artificial intelligence (AI), new research from the FCA shows.…",
        "time": "2026-11-26T09:16:00+00:00",
-       "outlets": 3,
+       "outlets": 2,
        "new": false
       }
      ],
@@ -86,15 +86,6 @@
     {
      "items": [
       {
-       "title": "Helping more people break the cycle of persistent credit card debt",
-       "link": "https://www.fca.org.uk/news/blogs/helping-more-people-break-cycle-persistent-credit-card-debt",
-       "source": "FCA",
-       "summary": "Credit cards are a useful financial tool for many – offering flexibility and helping people manage spending and cash flow.But if customers only make low repayments over a long…",
-       "time": "2026-11-18T10:01:00+00:00",
-       "outlets": 2,
-       "new": false
-      },
-      {
        "title": "Motor finance compensation scheme calculation",
        "link": "https://www.fca.org.uk/news/statements/motor-finance-compensation-scheme-calculation",
        "source": "FCA",
@@ -104,13 +95,22 @@
        "new": false
       },
       {
-       "title": "Made a car finance mis-selling complaint? Lenders must soon tell many if they're NOT due a payout",
-       "link": "https://www.moneysavingexpert.com/news/2026/11/car-finance-not-due-payout/",
-       "source": "MoneySavingExpert",
+       "title": "Financial Services and Markets Bill offers opportunity to modernise consumer credit",
+       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUlQtT2Z3cjFvaDBLa1VzVzh2UFROMEIxTHQ3RDAwTHlNUlBIRkREQVlDbktzVTV4QnBXMFJxekZPOURpbEJ5aXVJbjM5SEE4Y1h0QTFOc29LQmhiT2hsazJnR0hCM3I4cjBNLVIxbDJuaTlhTVZGckFjbUxWQjQyQ3puREYzN3o1Y2hIcW9tWmZtMW1McTJJbEVRek5JczRTRlQxUTdacEcwRjhSTzRpX0RMT3ZndVdnWGI1cGRLaw?oc=5",
+       "source": "Credit Connect",
        "summary": "",
-       "time": "2026-11-23T00:00:00+00:00",
+       "time": "2026-11-30T09:17:24+00:00",
        "outlets": 1,
-       "new": false
+       "new": true
+      },
+      {
+       "title": "BNPL Rules, AI Lending & Tokenised Property: Nov 2026",
+       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdVNPZkRsSUNIUTAyYV81QVBRbzlDMFdtTkF5YkU1UDBqZ0xMXzZBZlFnSl9UYUFUXzRZNVpZeHNUN2FWaWtFaThhNDBEeUZYUGR1RS1vS3FkVmhiSVN5SG9aalAxUk5EcklYLTRVcEpMMldEZmxfdXFiM29LZDBTaGNYcVAwVEU5cllMcS1YSHpLaVFDSmpQaHZZU0F0SUcza2Q0cVU3VkxzejdhT0tRZklHMVpWY0g4cHBJMnQ0cnVDZFA0UmY5U0I5aDJoQlB4?oc=5",
+       "source": "FinanceX Magazine",
+       "summary": "",
+       "time": "2026-11-27T09:30:10+00:00",
+       "outlets": 1,
+       "new": true
       }
      ],
      "name": "Regulation & consumer credit",
@@ -157,39 +157,9 @@
        "outlets": 3,
        "tag": "Revolut",
        "new": true
-      },
-      {
-       "title": "Funding Circle Holdings plc (FCH) Reports JPMorgan Major Holdings Notification",
-       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaC12bmpVbjMzdXcybnF0djJlTGlJam9vakxjd05MWVJ4TUtYMFNUeThadGQwLVdTQWpRdU11b3ZhMVpZSGFYSUhxeDZlZ3FfVHc3LUp3cUxxWVBxeGlUMWxHVEhSWFlPUEcySy1oQ0JLYVBjekdzUkpjdWpQQ1drZmRmbHh1UDk0d2hQbTUxT2JGM1ozN3gyNWZETUJrT01NcHAwRWZJazl5MS1lNkYwQW56dVpEeHdmQWtxbWlNYm10UmRVZzZ4XzhoVDNBRV9sSEtqbA?oc=5",
-       "source": "TradingView",
-       "summary": "",
-       "time": "2026-11-30T16:46:33+00:00",
-       "outlets": 1,
-       "tag": "Funding Circle",
-       "new": false
-      },
-      {
-       "title": "Vanquis Banking Group Announces Director Share Purchases",
-       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZi04cndHTUpaOGRWa09EX29tczFJS1BKOU9HaWgxLWZQeERZRGlmZ21KRUhQWl9BdGg4ckVFWFkyaU8tQmsxa1pMWV9tQTlsYTRFaGdSQXRRUVVqa1lyRUh1M1Z0ZFJBVHNVQ21fdHNsWHpNWE5zeTl2QXg0R1d1YXlEX2U1SGhVWmhTdTlnRkZJSksteWt0MWpqUjhkbTlIWk54c18tRHNPYmM3?oc=5",
-       "source": "TipRanks",
-       "summary": "",
-       "time": "2026-11-30T15:32:32+00:00",
-       "outlets": 1,
-       "tag": "Vanquis",
-       "new": true
-      },
-      {
-       "title": "NewDay Funding assigns final ratings to 2026-2 notes, existing UK card-backed series affirmed",
-       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQN1UxTmhEUmhwQzJTbmdpR0xrQTZxYnY0R29WRXQ3YXlEQUdvbG9ydnlMR19NbFRDbDgtMThONy15bURJTVI4MTl3WFl0Q0lVbE5XVXRVcURTeTU4ODBLblRhZlg2ZS1rWktGRU1KOTNnc0RqZUd6aUlrM2Y2bjRfbkpoWVpiZUpxQW5pUFRoQnVKZ28?oc=5",
-       "source": "Traders Union",
-       "summary": "",
-       "time": "2026-11-19T14:22:43+00:00",
-       "outlets": 1,
-       "tag": "NewDay",
-       "new": false
       }
      ],
-     "note": "No news in the last 14 days for: Abound, Fluro, 118 118 Money, Capital One UK, Upcredit, Carmoola",
+     "note": "No news in the last 14 days for: Abound, Fluro, 118 118 Money, Capital One UK, Upcredit, Carmoola, Funding Circle, Vanquis, NewDay",
      "name": "Lenders",
      "type": "companies"
     },
@@ -222,18 +192,19 @@
        "summary": "",
        "time": "2026-11-18T11:17:37+00:00",
        "outlets": 1,
+       "older": true,
        "tag": "Experian",
        "new": false
       },
       {
-       "title": "Compare the Market’s move into temporary cover tests UK appetite for flexible motor insurance",
-       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOHhlUThPRm9lN05NUzgxZ2dpTDB4U0x2QjNkUi1WV194WF9mSjRuMDFTbFRNMjJIS3E0S04ybjdaNDdXWHU1emxKUEtZeFVwQzNJZmtpbHoyb3JwaWdja2huVDFtSnk4Ui1oeFhXaWlSY2FJRkpkQmh2czRZcmRNVmFhZTljeGJG?oc=5",
-       "source": "Yahoo Finance",
+       "title": "How does Compare the Market run AI agents on Databricks inside FCA-regulated insurance quotes?",
+       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMFZJY2lpTHkteF9wTUNvZXk3QTBsWFh5SC1TU0t2U1BocFN4SkdiaXNqdzZWWnRTYXp0Q0lQRlBIMXBSaHJJTGx3YTN6N2poX0NqcTgtOUd1YmU3c05DYVNjSnFneV9xOGFrZE9xQTdLLU9JZENPNGc4OXg4TU56YWNCbkt2Sm8xMTZydjdxb19kSk5CT2lNOUtOcXJMX0JNUWpqR1dHOERNUEhEV1E?oc=5",
+       "source": "Diginomica",
        "summary": "",
-       "time": "2026-11-23T16:40:05+00:00",
+       "time": "2026-11-24T18:28:30+00:00",
        "outlets": 1,
        "tag": "Compare the Market",
-       "new": false
+       "new": true
       }
      ],
      "note": "No news in the last 14 days for: none",
@@ -252,22 +223,22 @@
        "new": false
       },
       {
-       "title": "More Than Half of UK Consumers Unaware They Have Recently Been Targeted by Digital Fraud, TransUnion Finds",
-       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRDY1TFhPUEpSZlZQV3dBN1dHWnF6OFBlaVJ1TUxMQndndkZuUzlDV09BS1JyTTF5dl9mSFZiUUVIMGpCeElzaW0wVWY1WWVzX3lRY0VNLTNsYzB2bXFMc3dZY3VoRXl1cFRPdXZEU3oxT1JvMzVzdzFiVFp3NlJXRDFUczRINGxEc0o5cm04bm1IUEk1aUdMQXF0ZlBVcTNxenA2V3R4clVleDkzNXlBLW5aUFYwSEFYOVhpMg?oc=5",
-       "source": "Financial IT",
+       "title": "Weeks left for 4 million Equifax users to join $100 million settlement",
+       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaTY4SWtMTTFNN3Q3dzRMZllHOFhZdGNpTWNva1dnZ2V3U3BlMi1QVFN5cUNjaFAwVDJGMHZpMVZLMFpSZ1Z5UDFybDBBQjAxS2N6VFNwUXRwUTYzNjJ2ZkJTT1pJTHVfYy14TzEzenpPaTA4ZEdmZlJUeERhNU56X0h5RmxDOGM3R0dwREZwa05uZFRlT1RCUXN4bmdVTkI1ZEpvUlZuMVMxUmJwTTNKZ1N6SWJaVllrNW04SGFWRkY?oc=5",
+       "source": "WHAS11",
        "summary": "",
-       "time": "2026-11-19T08:00:00+00:00",
+       "time": "2026-11-30T14:51:00+00:00",
        "outlets": 1,
-       "new": false
+       "new": true
       },
       {
-       "title": "FTT Fintech Festival 2026: Equifax UK's Stephen Adams on Fraud Prevention",
-       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZWlTRWZ3cURCTTFyd1NuVkNKY1Y1MHBzdUdfSjI1emM5SXhEQTFvVmlSZjBDZ3pILXhsMGlGNk1md2NoMktxcElqTXVWdHJTSmdRQzhNMDZyeVVSLUtsSFg3QUZvSG9PcEpMVjJzU3cwU1Y3QVR1Y0dOcFF1aGZhWG1VOTJWZWo5QmctMUdzZ0ZsVmpRRHdidVkxM3pTUQ?oc=5",
-       "source": "FF News",
+       "title": "Experian Share Price: 3,089.0p, Up 1.55% Nov 27",
+       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUUpObW50RVpQU3pOZVViQmpVRFJEWjZ0WnJla3A4N1VJVEp4T0pLaC16Szd4S2JiVF9aN3Fad0tOd096NS1oQ3NPTTVyOFF1QmhnR1lNOFlCTkdUUFhMMEJuZ2FiVDZUQjF2YUpiVkJPNGVpNHBuQXVrUXFEQXBDWHFmak9Hc3FuQzQ5SDVUc1pLTzB2aUltNm0yeG1MNkhFUXRQN0tobw?oc=5",
+       "source": "JournalArta",
        "summary": "",
-       "time": "2026-11-17T14:48:10+00:00",
+       "time": "2026-11-30T03:00:00+00:00",
        "outlets": 1,
-       "new": false
+       "new": true
       }
      ],
      "name": "Credit bureaus",
@@ -275,15 +246,6 @@
     },
     {
      "items": [
-      {
-       "title": "Open Banking News – Latest Open Finance News",
-       "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0yOG9uZzZkbmdIbnpMQkpqbjNjWWs0aExFZDlIdlg1UmxmdlFOZ2hPbF96aTZsQzFERnB0VXQ1T3o3ajJ5X2c?oc=5",
-       "source": "FF News",
-       "summary": "",
-       "time": "2026-11-30T15:25:56+00:00",
-       "outlets": 2,
-       "new": true
-      },
       {
        "title": "FCA sets out next steps on Open Finance as regulatory plans gather pace",
        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdElxUFZaOVVoalFxMnJVXzgyNDRYMmpxTG5hdFFQSXFUcExCemcwZUU4WWxDNVA0cHVNRWhsS251TXRubVh4ZHN2THpIcHp2bU9hSHBtaVY5U0hCMnBkSlVPNkw1R0JWcWE1d3hLMmhzdlRlQURnV3pENjA5bTFqZkYxaDRUbG9xdUc3THB2ei1LMlRYaGdWYVJOcnpCTWRpN0EzSERfMTBhZ2tLY1E?oc=5",
@@ -294,13 +256,22 @@
        "new": false
       },
       {
-       "title": "Temu and TrueLayer begin Europe-wide rollout of Pay by Bank",
-       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNb0xNVzFPRHo1a05MVXBncXlPTl91aE5kZ3NaV0pVZE1BWWI2bmNvdXdHS29MeVdVXzJfSllSVmRESTlLLWp0eU4yYzFsRzdYdldUSHVnbDFQMV9TN1FaNzNtT0o1eGk1YWNMQVJRWVdadVUwV3Z4Z1ZlNElmS1NVVGxQaV9fR2o0NF85LTFDOEdzcFJYOENub0dCTzdOUQ?oc=5",
+       "title": "Beyond efficiency: How AI and Open Finance could transform the future of banking",
+       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObm9fdmlPUk9zUEM2RzVTZXJRd2hJdi05WHU0WGRfM2VULU85LVE2eVRjOUxLNHNQaTRpNWFYZHJuYnZOUkFfX1hjNHljRUhXU0J6SEx3d1VfWXExVW5HdENQaUFGak4xallJYXpsZ284MHZQbldNQWRuWXd1NGxacGlFc3FuTmdlVlh3SFBHd1FYbnpybVcyWEdOSjlCYUxPOWVrb1dtZmlmTGJ5RHJUVFNCSlpDdHNM?oc=5",
        "source": "Open Banking Expo",
        "summary": "",
-       "time": "2026-11-17T11:08:04+00:00",
-       "outlets": 2,
+       "time": "2026-11-30T13:26:42+00:00",
+       "outlets": 1,
        "new": true
+      },
+      {
+       "title": "Pay by Bank Grows Up: 6 Things Businesses Should Know About Commercial VRPs in 2026",
+       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNV2thS29KZXBIN1BvUVYwcVBpTUdXbUVoNEQwRzAyYTZSUmNyM2Z5TWZmTUl1UWx1eEZ2a0V0WFQyMFZBazVVaTNTZGtFRXZhLVJkcktHVUszZ25maHV5bFNNTFdTUTltaFhsN0RZaGo5UEo4VTRPQ0FhNHc0akc0VGEtRTQybktPd1lDR1lSM1F3RDFmNXVybWlJWldEUDFQOFVyS0huQnNVV0N0cHRPVGhaTDJ6d2JFNXZudEhYei05M2s?oc=5",
+       "source": "Startup Stash",
+       "summary": "",
+       "time": "2026-11-25T19:51:01+00:00",
+       "outlets": 1,
+       "new": false
       }
      ],
      "name": "Open banking",
@@ -325,6 +296,21 @@
        "prev": 3.75,
        "when": "since 5 Nov 2026",
        "link": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
+      },
+      {
+       "name": "Consumer credit growth",
+       "value": 9.8,
+       "prev": 9.8,
+       "when": "Oct 2026, annual",
+       "link": "https://www.bankofengland.co.uk/statistics/money-and-credit/2026/october-2026"
+      },
+      {
+       "name": "Consumer credit borrowing",
+       "value": 1.9,
+       "prev": null,
+       "unit": "bn",
+       "when": "Oct 2026, net, seasonally adjusted",
+       "link": "https://www.bankofengland.co.uk/statistics/money-and-credit/2026/october-2026"
       },
       {
        "name": "CPI inflation",
@@ -357,7 +343,7 @@
        "source": "London Evening Standard",
        "summary": "",
        "time": "2026-11-28T16:08:05+00:00",
-       "outlets": 2,
+       "outlets": 1,
        "new": false
       },
       {
@@ -391,6 +377,7 @@
        "summary": "",
        "time": "2026-11-20T15:45:50+00:00",
        "outlets": 1,
+       "older": true,
        "new": false
       },
       {
@@ -400,6 +387,7 @@
        "summary": "",
        "time": "2026-11-11T08:00:00+00:00",
        "outlets": 1,
+       "older": true,
        "new": false
       }
      ],
@@ -452,6 +440,9 @@
       "where": "Abu Dhabi",
       "time": "2026-12-06T13:00Z"
      },
+     "standing": {
+      "text": "Drivers' standings after round 22: 1. Antonelli 427 · 2. Verstappen 316 · 3. Russell 282"
+     },
      "video": {
       "title": "Race Highlights | 2026 Qatar Grand Prix",
       "link": "https://www.youtube.com/watch?v=G_FfByX4QBI",
@@ -473,19 +464,22 @@
        "new": false
       },
       {
-       "title": "Manchester City 1-1 Fulham: Premier League – as it happened",
-       "link": "https://www.theguardian.com/football/live/2026/nov/21/manchester-city-v-fulham-premier-league-live",
-       "source": "The Guardian",
-       "summary": "Elliot Anderson cancelled out Rodrigo Muniz’s opener to rescue a point for hosts who were a long way from their best against spirited visitors Read Will Unwin’s match report from…",
-       "time": "2026-11-21T15:05:28+00:00",
+       "title": "Have Fulham signed one of the bargains of the season?",
+       "link": "https://www.bbc.co.uk/sport/football/videos/cxr5g8gqp0vpo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Sport",
+       "summary": "David Affengruber has caught the eye of Fulham fan John Charles",
+       "time": "2026-11-24T10:58:13+00:00",
        "outlets": 1,
-       "new": false
+       "new": true
       }
      ],
      "next": {
       "what": "Spurs (A)",
       "where": "Tottenham Hotspur Stadium",
       "time": "2026-12-03T20:00:00Z"
+     },
+     "standing": {
+      "text": "Premier League: 17th of 20 · 11 pts from 12 games (goal difference -3)"
      },
      "video": {
       "title": "Muniz penalty, Kluivert winner | Fulham 1-2 Bournemouth | Premier League Highlights",
@@ -502,7 +496,7 @@
    "name": "4. Short-term interests",
    "blocks": [
     {
-     "updated": "2026-11-30T18:04+00:00",
+     "updated": "2026-11-30T20:22+00:00",
      "items": [
       {
        "id": "smeg-klf03",
@@ -523,8 +517,13 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-11-30T18:04+00:00",
-       "alerted_price": null
+       "checked": "2026-11-30T20:22+00:00",
+       "alerted_price": null,
+       "history": {
+        "2026-11-30": 109.48
+       },
+       "low": 109.48,
+       "low_date": "2026-11-30"
       },
       {
        "id": "brompton-p-line",
@@ -545,8 +544,13 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-11-30T18:04+00:00",
-       "alerted_price": null
+       "checked": "2026-11-30T20:22+00:00",
+       "alerted_price": null,
+       "history": {
+        "2026-11-30": 2399.0
+       },
+       "low": 2399.0,
+       "low_date": "2026-11-30"
       },
       {
        "id": "reiss-dayton",
@@ -562,8 +566,9 @@
         "Reiss"
        ],
        "errors": [],
-       "checked": "2026-11-30T18:04+00:00",
-       "alerted_price": null
+       "checked": "2026-11-30T20:22+00:00",
+       "alerted_price": null,
+       "history": {}
       },
       {
        "id": "paul-james-high-v",
@@ -584,8 +589,13 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-11-30T18:04+00:00",
-       "alerted_price": null
+       "checked": "2026-11-30T20:22+00:00",
+       "alerted_price": null,
+       "history": {
+        "2026-11-30": 60.0
+       },
+       "low": 60.0,
+       "low_date": "2026-11-30"
       }
      ],
      "name": "Price watch",
@@ -646,5 +656,16 @@
    "source": "https://www.fca.org.uk/consumers/screen-sharing-scams"
   }
  },
- "recap": null
+ "recap": null,
+ "briefing": {
+  "date": "2026-11-30",
+  "bullets": [
+   "The FCA has identified errors in categorising a small group of loan agreements while preparing its response to legal challenges against its motor finance redress scheme. (FCA)",
+   "The FCA has outlined its next steps on Open Finance as regulatory plans for the sector gather pace. (Open Banking Expo)",
+   "The FCA warned consumers to check firms before investing as rising AI scams lead a third of UK adults to"
+  ],
+  "by": "gemini-3.6-flash",
+  "made": "2026-11-30T20:22+00:00"
+ },
+ "ai_model": "gemini-3.6-flash"
 }
