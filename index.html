@@ -252,7 +252,7 @@
       h += '<div class="item' + (extra ? ' extra' : '') + (READ[it.link] ? ' read' : '') + '"><a class="item-link" href="' + esc(it.link) + '" target="_blank" rel="noopener">' +
         (it['new'] ? '<span class="new">NEW</span>' : '') +
         (it.tag ? '<span class="tag">' + esc(it.tag) + '</span>' : '') +
-        '<span class="title">' + esc(it.title) + '</span></a>' +
+        '<span class="title">' + esc(it.title) + '</span>' + (it.source === 'Claude release notes' && it.summary ? '<span class="meta">' + esc(it.summary) + '</span>' : '') + '</a>' +
         '<span class="meta">' + (PAYWALL.test(it.source || '') ? '🔒 ' : '') + esc(it.source) + (it.time ? ' · ' + ago(it.time) : '') + (ctl ? ' · ' + ctl : '') + shareBtn(it) + '</span>' + box + '</div>';
     }
     if (hidden) { h += '<button class="more-btn" type="button" data-more="1">Show ' + hidden + ' more ▾</button>'; }
@@ -336,7 +336,8 @@
       h += nextLine(b.next);
       if (b.video) {
         h += '<a class="video" href="' + esc(b.video.link) + '" target="_blank" rel="noopener"><span class="video-play">▶</span>' +
-          '<span class="video-text"><span class="title">' + esc(b.video.title) + '</span><span class="meta">' + esc(b.video.channel) + ' on YouTube · ' + ago(b.video.time) + '</span></span></a>';
+          '<span class="video-text"><span class="title">' + esc(b.video.title) + '</span><span class="meta">' + esc(b.video.channel) + ' on YouTube' +
+          (b.video.views ? ' · ' + (b.video.views >= 1e6 ? (b.video.views / 1e6).toFixed(1) + 'M' : Math.round(b.video.views / 1000) + 'k') + ' views' : '') + ' · ' + ago(b.video.time) + '</span></span></a>';
       }
       if (!b.items || !b.items.length) { h += '<p class="empty">No new stories.</p>'; } else { h += items(b.items); }
       if (b.note && b.note.indexOf('none') === -1) { h += '<p class="note">' + esc(b.note) + '</p>'; }

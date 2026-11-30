@@ -753,6 +753,74 @@
             "type": "epl",
             "team": "Fulham"
           }
+        },
+        {
+          "name": "Claude",
+          "type": "claude",
+          "max_age_days": 14,
+          "release_notes": "https://support.claude.com/en/articles/12138966-release-notes",
+          "max_release_notes": 2,
+          "also_search": [
+            "Anthropic Claude"
+          ],
+          "title_must": [
+            "claude",
+            "anthropic"
+          ],
+          "max_news": 1,
+          "exclude": [
+            "stock",
+            "shares",
+            "ipo price",
+            "price target",
+            "valuation",
+            "lawsuit filed",
+            "ipo",
+            "valued",
+            "funding round",
+            "raises"
+          ],
+          "rank_keywords": [
+            "claude",
+            "launch",
+            "new",
+            "feature",
+            "update",
+            "model",
+            "release"
+          ],
+          "videos": [
+            {
+              "channel": "UCV03SRZXJEz-hchIAogeJOg",
+              "channel_name": "Claude"
+            },
+            {
+              "channel": "UCrDwWp7EBBv4NwvScIpBDOA",
+              "channel_name": "Anthropic"
+            }
+          ],
+          "video_days": 45,
+          "video_exclude": [
+            "#shorts"
+          ],
+          "news_topic": [
+            "launch",
+            "new ",
+            "feature",
+            "update",
+            "introduc",
+            "release",
+            "model",
+            "app",
+            "agent",
+            "claude code",
+            "rolls out",
+            "adds",
+            "opus",
+            "sonnet",
+            "haiku",
+            "fable"
+          ]
         }
       ]
     },

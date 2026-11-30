@@ -418,13 +418,83 @@ def block_economy(b):
     return out
 
 
+def claude_release_notes(url, days):
+    """Feature headlines from Claude's official release notes page (newest first)."""
+    page = fetch(url).decode("utf-8", "replace")
+    page = re.sub(r"(?s)<script.*?</script>|<style.*?</style>", "", page)
+    parts = re.split(r"(?s)<h3[^>]*>(.*?)</h3>", page)
+    out, cutoff = [], NOW - timedelta(days=days)
+    txt = lambda h: clean(h)
+    for k in range(1, len(parts) - 1, 2):
+        try:
+            when = datetime.strptime(txt(parts[k]), "%B %d, %Y").replace(hour=12, tzinfo=timezone.utc)
+        except ValueError:
+            continue
+        if when < cutoff:
+            break
+        body = parts[k + 1]
+        paras = [txt(x) for x in re.findall(r"(?s)<p[^>]*>(.*?)</p>", body)]
+        heads = [txt(x) for x in re.findall(r"(?s)<(?:h4|b|strong)[^>]*>(.*?)</(?:h4|b|strong)>", body)]
+        for h in heads:
+            if h in paras:  # a feature title (sub-headings that are only link labels are skipped)
+                i = paras.index(h)
+                desc = paras[i + 1] if i + 1 < len(paras) else ""
+                out.append({"title": h, "link": url, "source": "Claude release notes", "summary": clean(desc, 180),
+                            "time": when.isoformat(), "outlets": 1})
+    return out
+
+
+def block_claude(b):
+    """What's new in Claude (official release notes, plus news coverage) and a popular official video to learn from."""
+    items = []
+    try:
+        items += claude_release_notes(b["release_notes"], b.get("max_age_days", 14))[: b.get("max_release_notes", 2)]
+    except Exception as e:
+        print("  release notes failed:", type(e).__name__)
+    news = []
+    for q in b.get("also_search", []):
+        try:
+            found = keep_relevant(google(q, b.get("max_age_days", 14)), b.get("title_must"), b.get("exclude"))
+            if b.get("news_topic"):  # product news (launches, features), not company finance
+                found = [i for i in found if any(re.search(r"\b%s" % re.escape(k), i["title"].lower()) for k in b["news_topic"])]
+            news += found
+        except Exception as e:
+            print("  search failed:", q, type(e).__name__)
+    items += cap_per_source(recent(news, b.get("max_age_days", 14), b.get("rank_keywords")), b.get("max_news", 2), 1)
+    out = {"items": items}
+    best = None
+    for ch in b.get("videos", []):  # most-viewed recent video on the official channels that is about Claude
+        try:
+            xml = fetch("https://www.youtube.com/feeds/videos.xml?channel_id=" + ch["channel"]).decode("utf-8", "replace")
+        except Exception as e:
+            print("  YouTube feed failed:", ch["channel_name"], type(e).__name__)
+            continue
+        for e in re.findall(r"(?s)<entry>(.*?)</entry>", xml):
+            title = html.unescape(re.search(r"(?s)<title>(.*?)</title>", e).group(1)).strip()
+            when = datetime.fromisoformat(re.search(r"<published>(.*?)</published>", e).group(1))
+            views = re.search(r'views="(\d+)"', e)
+            low = title.lower()
+            if when < NOW - timedelta(days=b.get("video_days", 45)) or "claude" not in low:
+                continue
+            if any(x in low for x in b.get("video_exclude", [])):
+                continue
+            v = int(views.group(1)) if views else 0
+            if best is None or v > best["views"]:
+                vid = re.search(r"<yt:videoId>(.*?)</yt:videoId>", e).group(1)
+                best = {"title": title, "link": "https://www.youtube.com/watch?v=" + vid, "time": when.isoformat(),
+                        "channel": ch["channel_name"], "views": v}
+    if best:
+        out["video"] = best
+    return out
+
+
 def block_prices(b):
     """Filled in on the page from prices.json (updated every 12 hours by prices.yml)."""
     return {}
 
 
 HANDLERS = {"feed": block_feed, "search": block_search, "companies": block_companies,
-            "swap": block_swap, "prices": block_prices, "etfs": block_etfs, "manual_prices": block_manual_prices, "sales": block_sales, "price": block_price, "watchlist": block_watchlist, "economy": block_economy}
+            "swap": block_swap, "prices": block_prices, "etfs": block_etfs, "manual_prices": block_manual_prices, "sales": block_sales, "price": block_price, "watchlist": block_watchlist, "economy": block_economy, "claude": block_claude}
 
 
 def next_event(n):
