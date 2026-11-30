@@ -2,6 +2,155 @@
   "title": "Consumer credit market report",
   "sections": [
     {
+      "name": "0. AI",
+      "blocks": [
+        {
+          "name": "Claude",
+          "type": "claude",
+          "max_age_days": 14,
+          "release_notes": "https://support.claude.com/en/articles/12138966-release-notes",
+          "max_release_notes": 2,
+          "also_search": [
+            "Anthropic Claude"
+          ],
+          "title_must": [
+            "claude",
+            "anthropic"
+          ],
+          "max_news": 1,
+          "exclude": [
+            "stock",
+            "shares",
+            "ipo price",
+            "price target",
+            "valuation",
+            "lawsuit filed",
+            "ipo",
+            "valued",
+            "funding round",
+            "raises"
+          ],
+          "rank_keywords": [
+            "claude",
+            "launch",
+            "new",
+            "feature",
+            "update",
+            "model",
+            "release"
+          ],
+          "videos": [
+            {
+              "channel": "UCV03SRZXJEz-hchIAogeJOg",
+              "channel_name": "Claude"
+            },
+            {
+              "channel": "UCrDwWp7EBBv4NwvScIpBDOA",
+              "channel_name": "Anthropic"
+            }
+          ],
+          "video_days": 45,
+          "video_exclude": [
+            "#shorts"
+          ],
+          "news_topic": [
+            "launch",
+            "new ",
+            "feature",
+            "update",
+            "introduc",
+            "release",
+            "model",
+            "app",
+            "agent",
+            "claude code",
+            "rolls out",
+            "adds",
+            "opus",
+            "sonnet",
+            "haiku",
+            "fable"
+          ]
+        },
+        {
+          "name": "AI in lending & fintech",
+          "type": "feed",
+          "max_age_days": 7,
+          "limit": 3,
+          "feeds": [
+            "https://www.fca.org.uk/news/rss.xml",
+            "https://www.bankofengland.co.uk/rss/news"
+          ],
+          "keywords": [
+            "artificial intelligence",
+            " ai ",
+            "ai-",
+            "machine learning",
+            "genai",
+            "generative"
+          ],
+          "also_search": [
+            "AI lending OR \"credit scoring\" OR fintech UK",
+            "\"artificial intelligence\" FCA OR bank OR lender UK",
+            "agentic AI payments OR banking UK"
+          ],
+          "title_words": [
+            "ai",
+            "artificial intelligence",
+            "machine learning",
+            "genai",
+            "generative ai",
+            "agentic",
+            "llm",
+            "chatgpt",
+            "claude",
+            "gemini"
+          ],
+          "title_topic": [
+            "lend",
+            "loan",
+            "credit",
+            "bank",
+            "fintech",
+            "payment",
+            "fca",
+            "financ",
+            "insur",
+            "mortgage",
+            "fraud",
+            "regulat",
+            "money",
+            "pay"
+          ],
+          "exclude": [
+            "stock",
+            "shares",
+            "share price",
+            "price target",
+            "forecast",
+            "market size",
+            "cagr",
+            "crypto",
+            "bitcoin",
+            "nvidia",
+            "india",
+            "nigeria",
+            "australia"
+          ],
+          "max_per_source": 1,
+          "rank_keywords": [
+            "fca",
+            "uk",
+            "lending",
+            "credit",
+            "bank",
+            "regulat",
+            "consumer"
+          ]
+        }
+      ]
+    },
+    {
       "name": "1. Credit market update",
       "blocks": [
         {
@@ -436,82 +585,6 @@
           ]
         },
         {
-          "name": "AI in lending & fintech",
-          "type": "feed",
-          "max_age_days": 7,
-          "limit": 3,
-          "feeds": [
-            "https://www.fca.org.uk/news/rss.xml",
-            "https://www.bankofengland.co.uk/rss/news"
-          ],
-          "keywords": [
-            "artificial intelligence",
-            " ai ",
-            "ai-",
-            "machine learning",
-            "genai",
-            "generative"
-          ],
-          "also_search": [
-            "AI lending OR \"credit scoring\" OR fintech UK",
-            "\"artificial intelligence\" FCA OR bank OR lender UK",
-            "agentic AI payments OR banking UK"
-          ],
-          "title_words": [
-            "ai",
-            "artificial intelligence",
-            "machine learning",
-            "genai",
-            "generative ai",
-            "agentic",
-            "llm",
-            "chatgpt",
-            "claude",
-            "gemini"
-          ],
-          "title_topic": [
-            "lend",
-            "loan",
-            "credit",
-            "bank",
-            "fintech",
-            "payment",
-            "fca",
-            "financ",
-            "insur",
-            "mortgage",
-            "fraud",
-            "regulat",
-            "money",
-            "pay"
-          ],
-          "exclude": [
-            "stock",
-            "shares",
-            "share price",
-            "price target",
-            "forecast",
-            "market size",
-            "cagr",
-            "crypto",
-            "bitcoin",
-            "nvidia",
-            "india",
-            "nigeria",
-            "australia"
-          ],
-          "max_per_source": 1,
-          "rank_keywords": [
-            "fca",
-            "uk",
-            "lending",
-            "credit",
-            "bank",
-            "regulat",
-            "consumer"
-          ]
-        },
-        {
           "name": "2-year swap rate",
           "type": "swap"
         },
@@ -753,74 +826,6 @@
             "type": "epl",
             "team": "Fulham"
           }
-        },
-        {
-          "name": "Claude",
-          "type": "claude",
-          "max_age_days": 14,
-          "release_notes": "https://support.claude.com/en/articles/12138966-release-notes",
-          "max_release_notes": 2,
-          "also_search": [
-            "Anthropic Claude"
-          ],
-          "title_must": [
-            "claude",
-            "anthropic"
-          ],
-          "max_news": 1,
-          "exclude": [
-            "stock",
-            "shares",
-            "ipo price",
-            "price target",
-            "valuation",
-            "lawsuit filed",
-            "ipo",
-            "valued",
-            "funding round",
-            "raises"
-          ],
-          "rank_keywords": [
-            "claude",
-            "launch",
-            "new",
-            "feature",
-            "update",
-            "model",
-            "release"
-          ],
-          "videos": [
-            {
-              "channel": "UCV03SRZXJEz-hchIAogeJOg",
-              "channel_name": "Claude"
-            },
-            {
-              "channel": "UCrDwWp7EBBv4NwvScIpBDOA",
-              "channel_name": "Anthropic"
-            }
-          ],
-          "video_days": 45,
-          "video_exclude": [
-            "#shorts"
-          ],
-          "news_topic": [
-            "launch",
-            "new ",
-            "feature",
-            "update",
-            "introduc",
-            "release",
-            "model",
-            "app",
-            "agent",
-            "claude code",
-            "rolls out",
-            "adds",
-            "opus",
-            "sonnet",
-            "haiku",
-            "fable"
-          ]
         }
       ]
     },

@@ -348,6 +348,7 @@
   var aiCount = 0;
   function shortName(n) {
     var t = n.replace(/^\d+\.\s*/, '');
+    if (/^AI\b/.test(t)) { return 'AI'; }
     if (/credit/i.test(t)) { return 'Credit'; } if (/local/i.test(t)) { return 'Local'; } if (/hobb/i.test(t)) { return 'Hobbies'; }
     if (/short-term|interest/i.test(t)) { return 'Watch'; } if (/financ/i.test(t)) { return 'Money'; }
     return t.split(' ')[0];
@@ -361,12 +362,18 @@
     var when = t >= dayStart ? 'today' : t >= dayStart - 86400000 ? 'yesterday' : d.getDate() + ' ' + MON[d.getMonth()];
     return 'Updated ' + when + ' ' + hm;
   }
+  // Today's Claude tip and AI tip, shown as the first box of the AI section
+  function tipsBlock(tp) {
+    return '<div class="block"><h3>Today\'s AI tips</h3>' +
+      (tp.claude ? '<div class="item"><span class="title">✦ Claude tip</span><span class="meta">' + esc(tp.claude.tip) + ' <a href="' + esc(tp.claude.source) + '" target="_blank" rel="noopener">source</a></span></div>' : '') +
+      (tp.ai ? '<div class="item"><span class="title">AI tip</span><span class="meta">' + esc(tp.ai.tip) + ' <a href="' + esc(tp.ai.source) + '" target="_blank" rel="noopener">source</a></span></div>' : '') + '</div>';
+  }
   function glanceCard(id, href, big, label) {
     return '<a href="' + href + '" id="' + id + '"><b>' + big + '</b><span>' + label + '</span></a>';
   }
   function show(data) {
     aiCount = 0;
-    var h = '', nav = '', swap = null, newCount = 0, watch = null, watchSec = '', moneySec = '';
+    var h = '', nav = '', swap = null, swapSec = '#sec0', newCount = 0, newSec = '', watch = null, watchSec = '', moneySec = '', tipsPlaced = false;
     for (var i = 0; i < data.sections.length; i++) {
       var s = data.sections[i];
       // When this section's data was last refreshed: news from the report build, price watch and money from their own runs
@@ -376,14 +383,15 @@
         if (s.blocks[sb].type === 'prices') { secStamp = '<span class="stamp" id="stampMoney">News ' + stamp(data.updated).toLowerCase() + '</span>'; }
       }
       h += '<h2 id="sec' + i + '">' + esc(s.name) + secStamp + '</h2><div class="blocks">';
+      if (/\bAI\b/.test(s.name) && data.tips && (data.tips.claude || data.tips.ai)) { h += tipsBlock(data.tips); tipsPlaced = true; }
       nav += '<a href="#sec' + i + '">' + esc(shortName(s.name)) + '</a>';
       for (var j = 0; j < s.blocks.length; j++) {
         var bl = s.blocks[j];
         h += block(bl);
-        if (bl.type === 'swap' && !bl.error) { swap = bl; }
+        if (bl.type === 'swap' && !bl.error) { swap = bl; swapSec = '#sec' + i; }
         if (bl.type === 'watchlist' && !bl.error) { watch = bl; watchSec = '#sec' + i; }
         if (bl.type === 'prices') { moneySec = '#sec' + i; }
-        for (var k = 0; bl.items && bl.items.length && k < bl.items.length; k++) { if (bl.items[k]['new']) { newCount++; } }
+        for (var k = 0; bl.items && bl.items.length && k < bl.items.length; k++) { if (bl.items[k]['new']) { newCount++; if (!newSec) { newSec = '#sec' + i; } } }
       }
       h += '</div>';
     }
@@ -408,7 +416,7 @@
       if (watch && hoursOld(watch.updated) > 30) { health('watch', 'Price watch last ran ' + day(watch.updated)); } else { health('watch', ''); }
     }
     var tp = data.tips, tb = $('tips');
-    if (tp && (tp.claude || tp.ai)) {
+    if (tp && (tp.claude || tp.ai) && !tipsPlaced) {
       tb.innerHTML = (tp.claude ? '<p><b>✦ Claude tip</b> ' + esc(tp.claude.tip) + ' <a href="' + esc(tp.claude.source) + '" target="_blank" rel="noopener">source</a></p>' : '') +
         (tp.ai ? '<p><b>AI tip</b> ' + esc(tp.ai.tip) + ' <a href="' + esc(tp.ai.source) + '" target="_blank" rel="noopener">source</a></p>' : '');
       tb.style.display = 'block';
@@ -417,9 +425,9 @@
     var hits = 0;
     if (watch) { for (var w = 0; w < (watch.items || []).length; w++) { if (watch.items[w].hits && watch.items[w].hits.length) { hits++; } } }
     $('glance').innerHTML =
-      (swap ? glanceCard('glSwap', '#sec0', swap.rate.toFixed(2) + '%', '2-yr swap · ' + bp(swap.change_day_bp)) : '') +
+      (swap ? glanceCard('glSwap', swapSec, swap.rate.toFixed(2) + '%', '2-yr swap · ' + bp(swap.change_day_bp)) : '') +
       glanceCard('glPf', moneySec || '#', '…', 'Portfolio today') +
-      glanceCard('glNew', '#sec0', String(newCount), newCount === 1 ? 'new story' : 'new stories') +
+      glanceCard('glNew', newSec || '#sec0', String(newCount), newCount === 1 ? 'new story' : 'new stories') +
       (watch ? glanceCard('glWatch', watchSec, hits ? hits + ' hit' : 'None', 'Price alerts') : '');
     loadWeather();
     if (VIEW_DATE) {
