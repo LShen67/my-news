@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-11-30T23:52+00:00",
+ "updated": "2026-11-30T23:56+00:00",
  "sections": [
   {
    "name": "0. AI",
@@ -41,35 +41,35 @@
        "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
        "time": "2026-11-12T20:10:59+00:00",
        "channel": "Claude",
-       "views": 983825
+       "views": 983827
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
        "time": "2026-11-23T16:56:38+00:00",
        "channel": "Claude",
-       "views": 602295
+       "views": 602472
       },
       {
        "title": "Introducing Claude Whiteboards, Sheets, and Data",
        "link": "https://www.youtube.com/watch?v=YewAJPawE7I",
        "time": "2026-11-10T17:26:09+00:00",
        "channel": "Claude",
-       "views": 586085
+       "views": 586089
       },
       {
        "title": "Fable 5.2 or Opus? When to use each model in Claude Code",
        "link": "https://www.youtube.com/watch?v=C33hJGt-ySg",
        "time": "2026-11-11T17:30:20+00:00",
        "channel": "Claude",
-       "views": 571352
+       "views": 571357
       },
       {
        "title": "Five brand new ways to use Claude at work",
        "link": "https://www.youtube.com/watch?v=t2Zo3YAJdj4",
        "time": "2026-11-18T18:39:05+00:00",
        "channel": "Claude",
-       "views": 416408
+       "views": 416415
       }
      ],
      "video": {
@@ -77,7 +77,7 @@
       "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
       "time": "2026-11-12T20:10:59+00:00",
       "channel": "Claude",
-      "views": 983825
+      "views": 983827
      },
      "name": "Claude",
      "type": "claude"
@@ -166,6 +166,26 @@
        "new": false
       },
       {
+       "title": "Lendable Rebrands as Zable, Launches Credit Card",
+       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWVzZU53dzJ4STJGbXFMZUsyQUNzeGhPYXZrX3lqeWotY3ZSY21iZkd4bDdJRDB6d1JqZkdpekpjUElhcHBpUlpLY2NHVXNuVDl2bEpYX1JZU3VoVy1JclNOVXpyalVTLXJ6dmo1UWZGZ2xCVFo2T3lyS0lFcnlwTjNRQQ?oc=5",
+       "source": "Wisevoter",
+       "summary": "",
+       "time": "2026-11-26T11:18:01+00:00",
+       "outlets": 1,
+       "tag": "Zable (Lendable)",
+       "new": true
+      },
+      {
+       "title": "Hull named cheapest UK location for moving costs – Zable",
+       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQjJnbFdFdkpCZTdiUnVSRHlRdV9ZVFQ5WEYwaTNWaE5WUS1tZ2xmS2hqWFV1bEg1V3ZZTF8xOU02TzE0SEE4QnowY0dyQWtGLW4wb29tVENuYUxZd3JHZFRkaHFnVWRFT0JRZUNsbF8xcUlnMnduTTI2b0NFd28yT1owZllwMmw4SjVDc1Y4cWJQLWRYa3lvVQ?oc=5",
+       "source": "The Intermediary",
+       "summary": "",
+       "time": "2026-11-26T09:29:00+00:00",
+       "outlets": 1,
+       "tag": "Zable (Lendable)",
+       "new": true
+      },
+      {
        "title": "UK bank and building society satisfaction rankings 2026: Monzo leads, building societies outshine the high street",
        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMzdQRXJYcUtHUmRvWWpiQ2VSLVc0V255SW1PcVNfZE5MMElmMG03cDFJNGNJZ3V2d1dKaEZPYkgwVUl3Y3R6QnI0LURBNUlFSEdtVFFjdnFGQkZ6UkxGOXYzSk9ZcWh6b21vaW1ZOHFnakxIM2dYY0xSa0I4Vm1sbEo0QmM1REQySEIwa08yMA?oc=5",
        "source": "YouGov",
@@ -194,19 +214,9 @@
        "outlets": 1,
        "tag": "Intriva",
        "new": true
-      },
-      {
-       "title": "Lendable Rebrands as Zable, Launches Credit Card",
-       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWVzZU53dzJ4STJGbXFMZUsyQUNzeGhPYXZrX3lqeWotY3ZSY21iZkd4bDdJRDB6d1JqZkdpekpjUElhcHBpUlpLY2NHVXNuVDl2bEpYX1JZU3VoVy1JclNOVXpyalVTLXJ6dmo1UWZGZ2xCVFo2T3lyS0lFcnlwTjNRQQ?oc=5",
-       "source": "Wisevoter",
-       "summary": "",
-       "time": "2026-11-26T11:18:01+00:00",
-       "outlets": 1,
-       "tag": "Zable (Lendable)",
-       "new": true
       }
      ],
-     "note": "No news in the last 14 days for: Zable (Lendable), Abound, Fluro, 118 118 Money, Capital One UK, Upcredit, Carmoola, Funding Circle, Vanquis, NewDay",
+     "note": "No news in the last 14 days for: Abound, Fluro, 118 118 Money, Capital One UK, Upcredit, Carmoola, Funding Circle, Vanquis, NewDay",
      "name": "Lenders",
      "type": "companies"
     },
@@ -219,6 +229,26 @@
        "summary": "TM01",
        "time": "2026-11-30T12:00:00+00:00",
        "tag": "Zopa",
+       "outlets": 1,
+       "new": true
+      },
+      {
+       "title": "Cancellation of shares. Statement of capital on 10 July 2026",
+       "link": "https://find-and-update.company-information.service.gov.uk/company/06160943/filing-history/MzU1ODQwMzg2NmFkaXF6a2N4/document?format=pdf&download=0",
+       "source": "Companies House · MONY Group plc",
+       "summary": "SH06",
+       "time": "2026-11-30T12:00:00+00:00",
+       "tag": "MONY Group",
+       "outlets": 1,
+       "new": true
+      },
+      {
+       "title": "Cancellation of shares. Statement of capital on 6 July 2026",
+       "link": "https://find-and-update.company-information.service.gov.uk/company/06160943/filing-history/MzU1ODQwMzg2NWFkaXF6a2N4/document?format=pdf&download=0",
+       "source": "Companies House · MONY Group plc",
+       "summary": "SH06",
+       "time": "2026-11-30T12:00:00+00:00",
+       "tag": "MONY Group",
        "outlets": 1,
        "new": true
       },
@@ -253,6 +283,16 @@
        "new": true
       },
       {
+       "title": "Statement of capital following an allotment of shares on 20 November 2026",
+       "link": "https://find-and-update.company-information.service.gov.uk/company/06160943/filing-history/MzU1NzU3MTM0N2FkaXF6a2N4/document?format=pdf&download=0",
+       "source": "Companies House · MONY Group plc",
+       "summary": "SH01",
+       "time": "2026-11-23T12:00:00+00:00",
+       "tag": "MONY Group",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "Full accounts made up to 28 February 2026",
        "link": "https://find-and-update.company-information.service.gov.uk/company/12472034/filing-history/MzU1NzE5NjE4OWFkaXF6a2N4/document?format=pdf&download=0",
        "source": "Companies House · Fintern Ltd",
@@ -279,16 +319,6 @@
        "summary": "TM01",
        "time": "2026-11-11T12:00:00+00:00",
        "tag": "Vanquis",
-       "outlets": 1,
-       "new": true
-      },
-      {
-       "title": "Total exemption full accounts made up to 31 December 2025",
-       "link": "https://find-and-update.company-information.service.gov.uk/company/OC420590/filing-history/MzU1NDc4MjE2N2FkaXF6a2N4/document?format=pdf&download=0",
-       "source": "Companies House · Intriva Capital Advisors LLP",
-       "summary": "AA",
-       "time": "2026-11-10T12:00:00+00:00",
-       "tag": "Intriva",
        "outlets": 1,
        "new": true
       }
@@ -680,7 +710,7 @@
    "name": "4. Short-term interests",
    "blocks": [
     {
-     "updated": "2026-11-30T23:51+00:00",
+     "updated": "2026-11-30T23:56+00:00",
      "items": [
       {
        "id": "smeg-klf03",
@@ -701,7 +731,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-11-30T23:51+00:00",
+       "checked": "2026-11-30T23:56+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 109.48
@@ -728,7 +758,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-11-30T23:51+00:00",
+       "checked": "2026-11-30T23:56+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 2399.0
@@ -750,7 +780,7 @@
         "Reiss"
        ],
        "errors": [],
-       "checked": "2026-11-30T23:51+00:00",
+       "checked": "2026-11-30T23:56+00:00",
        "alerted_price": null,
        "history": {}
       },
@@ -773,7 +803,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-11-30T23:51+00:00",
+       "checked": "2026-11-30T23:56+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 60.0
@@ -830,9 +860,7 @@
    ]
   }
  ],
- "kept": [
-  "Lenders"
- ],
+ "kept": [],
  "tips": {
   "claude": {
    "tip": "Try voice mode to talk a problem through when your hands are busy. You can switch between speaking and typing in the same conversation.",
