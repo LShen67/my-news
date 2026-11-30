@@ -343,6 +343,14 @@
                 "NewDay"
               ],
               "max": 1
+            },
+            {
+              "name": "Intriva",
+              "q": "\"Intriva\"",
+              "title_must": [
+                "intriva"
+              ],
+              "max": 1
             }
           ],
           "exclude_all": [
@@ -471,6 +479,11 @@
               "name": "NewDay",
               "entity": "NewDay Ltd",
               "number": "07297722"
+            },
+            {
+              "name": "Intriva",
+              "entity": "Intriva Capital Advisors LLP",
+              "number": "OC420590"
             }
           ]
         },
