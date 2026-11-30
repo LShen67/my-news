@@ -31,6 +31,8 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - run: python scripts/build_report.py
+        env:
+          COMPANIES_HOUSE_API_KEY: ${{ secrets.COMPANIES_HOUSE_API_KEY }}
       - name: Daily AI briefing (once a day; retried on later runs if the AI services are busy, at most 4 tries)
         if: steps.due.outputs.briefing == 'true'
         run: |

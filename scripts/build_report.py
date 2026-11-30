@@ -4,6 +4,7 @@
 Sources: publishers' RSS feeds (FCA, BBC Sport), Google News search RSS, the Bank of
 England OIS spot curve (2-year rate) and the Family board's Land Registry sales file.
 """
+import base64
 import html
 import io
 import json
@@ -598,13 +599,95 @@ def block_claude(b):
     return out
 
 
+CH_API = "https://api.company-information.service.gov.uk"
+CH_SITE = "https://find-and-update.company-information.service.gov.uk"
+_CH_DESC = None
+
+
+def ch_descriptions():
+    """Companies House's own wording for each filing type (companieshouse/api-enumerations on GitHub)."""
+    global _CH_DESC
+    if _CH_DESC is None:
+        _CH_DESC = {}
+        try:
+            text = fetch("https://raw.githubusercontent.com/companieshouse/api-enumerations/master/"
+                         "filing_history_descriptions.yml").decode("utf-8", "replace")
+            in_desc = False
+            for line in text.splitlines():
+                if re.match(r"^\S", line):
+                    in_desc = line.strip().startswith("description:")
+                    continue
+                m = re.match(r"""^\s+'?([a-z0-9-]+)'?\s*:\s*"(.*)"\s*$""", line) if in_desc else None
+                if m:
+                    _CH_DESC[m.group(1)] = m.group(2)
+        except Exception as e:
+            print("  Companies House descriptions failed:", type(e).__name__)
+    return _CH_DESC
+
+
+def ch_text(f):
+    """Readable text for one filing, e.g. 'Appointment of Jane Smith as a director on 1 December 2026'."""
+    vals = f.get("description_values") or {}
+    tpl = ch_descriptions().get(f.get("description", "")) or vals.get("description") or \
+        (f.get("description") or "").replace("-", " ").capitalize()
+
+    def fill(m):
+        v = vals.get(m.group(1), "")
+        if isinstance(v, str) and re.fullmatch(r"\d{4}-\d{2}-\d{2}", v):
+            v = datetime.strptime(v, "%Y-%m-%d").strftime("%-d %B %Y")
+        return v if isinstance(v, str) else ""
+    return re.sub(r"\s+", " ", re.sub(r"\{(\w+)\}", fill, tpl).replace("**", "")).strip(" ,")
+
+
+def block_companies_house(b):
+    """Recent Companies House filings (accounts, directors, charges, capital...) for the lenders you track.
+
+    Needs a free Companies House API key in the COMPANIES_HOUSE_API_KEY secret
+    (developer.company-information.service.gov.uk). Each filing links to its PDF on the Companies House website.
+    """
+    key = os.environ.get("COMPANIES_HOUSE_API_KEY", "").strip()
+    if not key:
+        return {"items": [], "note": "Waiting for a Companies House API key (the COMPANIES_HOUSE_API_KEY secret)."}
+    auth = "Basic " + base64.b64encode((key + ":").encode()).decode()
+    cut = (NOW - timedelta(days=b.get("days", 30))).date().isoformat()
+    items, failed = [], []
+    for c in b["companies"]:
+        req = urllib.request.Request(CH_API + "/company/%s/filing-history?items_per_page=25" % c["number"],
+                                     headers={"Authorization": auth, "User-Agent": UA})
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                data = json.load(r)
+        except Exception as e:
+            print("  Companies House failed for", c["name"], getattr(e, "code", type(e).__name__))
+            failed.append(c["name"])
+            continue
+        n = 0
+        for f in data.get("items", []):
+            if f.get("date", "") < cut or f.get("category") not in b["categories"]:
+                continue
+            tid = f.get("transaction_id")
+            link = (CH_SITE + "/company/%s/filing-history/%s/document?format=pdf&download=0" % (c["number"], tid) if tid
+                    else CH_SITE + "/company/%s/filing-history" % c["number"])
+            items.append({"title": ch_text(f), "link": link, "source": "Companies House · " + c["entity"],
+                          "summary": f.get("type", ""), "time": f["date"] + "T12:00:00+00:00", "tag": c["name"], "outlets": 1})
+            n += 1
+            if n >= b.get("per_company", 3):
+                break
+        time.sleep(0.3)
+    if failed and len(failed) == len(b["companies"]):
+        raise RuntimeError("Companies House API unavailable")
+    items.sort(key=lambda i: i["time"], reverse=True)
+    return {"items": items[: b.get("limit", 8)],
+            "note": "Filings in the last %d days: accounts, directors, charges, capital and name changes." % b.get("days", 30)}
+
+
 def block_prices(b):
     """Filled in on the page from prices.json (updated every 12 hours by prices.yml)."""
     return {}
 
 
 HANDLERS = {"feed": block_feed, "search": block_search, "companies": block_companies,
-            "swap": block_swap, "prices": block_prices, "etfs": block_etfs, "manual_prices": block_manual_prices, "sales": block_sales, "price": block_price, "watchlist": block_watchlist, "economy": block_economy, "claude": block_claude}
+            "swap": block_swap, "prices": block_prices, "etfs": block_etfs, "manual_prices": block_manual_prices, "sales": block_sales, "price": block_price, "watchlist": block_watchlist, "economy": block_economy, "claude": block_claude, "companies_house": block_companies_house}
 
 
 def next_event(n):
@@ -764,7 +847,9 @@ def mark_new(out):
             for i in b.get("items") or []:
                 if not i.get("title"):
                     continue
-                if earlier:  # nothing to compare with on the very first day
+                if earlier and (i.get("source") or "").startswith("Companies House"):
+                    i["new"] = i.get("link") not in links  # filings: by link (two companies can file the same wording)
+                elif earlier:  # nothing to compare with on the very first day
                     w = headline_words(i["title"])
                     i["new"] = i.get("link") not in links and not any(same_story(w, x) for x in words)
                 shown["links"].append(i.get("link"))

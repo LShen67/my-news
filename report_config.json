@@ -388,6 +388,93 @@
           "uk_only": true
         },
         {
+          "name": "Companies House filings",
+          "type": "companies_house",
+          "days": 30,
+          "limit": 8,
+          "per_company": 3,
+          "categories": [
+            "accounts",
+            "officers",
+            "mortgage",
+            "capital",
+            "resolution",
+            "insolvency",
+            "liquidation",
+            "change-of-name",
+            "persons-with-significant-control",
+            "incorporation",
+            "gazette"
+          ],
+          "companies": [
+            {
+              "name": "Zopa",
+              "entity": "Zopa Bank Limited",
+              "number": "10627575"
+            },
+            {
+              "name": "Zable (Lendable)",
+              "entity": "Lendable Ltd",
+              "number": "08828186"
+            },
+            {
+              "name": "Abound",
+              "entity": "Fintern Ltd",
+              "number": "12472034"
+            },
+            {
+              "name": "Fluro",
+              "entity": "Fluro Platform Limited",
+              "number": "08302549"
+            },
+            {
+              "name": "Monzo",
+              "entity": "Monzo Bank Limited",
+              "number": "09446231"
+            },
+            {
+              "name": "118 118 Money",
+              "entity": "Madison CF UK Limited",
+              "number": "08393840"
+            },
+            {
+              "name": "Capital One UK",
+              "entity": "Capital One (Europe) plc",
+              "number": "03879023"
+            },
+            {
+              "name": "UpCredit",
+              "entity": "UpCredit Limited",
+              "number": "15933786"
+            },
+            {
+              "name": "Revolut",
+              "entity": "Revolut Bank UK Ltd",
+              "number": "12871051"
+            },
+            {
+              "name": "Carmoola",
+              "entity": "Carmoola Limited",
+              "number": "12992987"
+            },
+            {
+              "name": "Funding Circle",
+              "entity": "Funding Circle Ltd",
+              "number": "06968588"
+            },
+            {
+              "name": "Vanquis",
+              "entity": "Vanquis Bank Limited",
+              "number": "02558509"
+            },
+            {
+              "name": "NewDay",
+              "entity": "NewDay Ltd",
+              "number": "07297722"
+            }
+          ]
+        },
+        {
           "name": "Price comparison & credit marketplaces",
           "type": "companies",
           "max_age_days": 14,

@@ -39,3 +39,8 @@ A personal daily report: <https://lshen67.github.io/my-news/>
 - Stories from the last 7 days come first; older ones only fill gaps and are marked "older". Stock-exchange filings, ratings notices, listing pages and low-quality market sites are filtered out (`JUNK_TITLE`, `JUNK_SOURCES` in `scripts/build_report.py`).
 - Stories covered by 3+ outlets show the outlet count (🔥 at 5+). A search box finds stories from the last 14 days (today's report plus `archive/`).
 - UK economy box adds consumer credit growth and net borrowing from the Bank of England's monthly Money and Credit release. Hobbies show F1 drivers' standings (Jolpica F1) and Fulham's Premier League position (worked out from fixturedownload.com results). Section 5 adds FTSE 100 and S&P 500 (FT Markets). The price watch keeps 90 days of best prices: lowest seen and the change over the last week.
+
+## Companies House filings (section 1)
+Recent filings for the lenders tracked (accounts, director appointments and resignations, charges, capital, name changes, insolvency) from the Companies House API, each linking to the filing's PDF. Companies and numbers are in `report_config.json` ("Companies House filings"); numbers were checked on the Companies House website, e.g. Fluro = Fluro Platform Limited 08302549, Abound = Fintern Ltd 12472034, 118 118 Money = Madison CF UK Limited 08393840.
+
+Setup (free): sign in at developer.company-information.service.gov.uk, "Your applications", create a **Live** application, then "Create new key" of type **REST** (leave the restricted IPs and JavaScript domains empty, as GitHub's servers change IP). Add the key as the `COMPANIES_HOUSE_API_KEY` repository secret. Without it the box says it is waiting for the key.
