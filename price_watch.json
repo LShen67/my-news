@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T20:38+00:00",
+ "updated": "2026-11-30T20:44+00:00",
  "items": [
   {
    "id": "smeg-klf03",
@@ -20,7 +20,7 @@
    "hits": [],
    "blocked": [],
    "errors": [],
-   "checked": "2026-11-30T20:38+00:00",
+   "checked": "2026-11-30T20:44+00:00",
    "alerted_price": null,
    "history": {
     "2026-11-30": 109.48
@@ -47,7 +47,7 @@
    "hits": [],
    "blocked": [],
    "errors": [],
-   "checked": "2026-11-30T20:38+00:00",
+   "checked": "2026-11-30T20:44+00:00",
    "alerted_price": null,
    "history": {
     "2026-11-30": 2399.0
@@ -69,7 +69,7 @@
     "Reiss"
    ],
    "errors": [],
-   "checked": "2026-11-30T20:38+00:00",
+   "checked": "2026-11-30T20:44+00:00",
    "alerted_price": null,
    "history": {}
   },
@@ -92,7 +92,7 @@
    "hits": [],
    "blocked": [],
    "errors": [],
-   "checked": "2026-11-30T20:38+00:00",
+   "checked": "2026-11-30T20:44+00:00",
    "alerted_price": null,
    "history": {
     "2026-11-30": 60.0
