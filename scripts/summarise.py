@@ -154,7 +154,7 @@ def daily_gemini(model, _topic, text):
         "contents": [{"role": "user", "parts": [{"text": "Today's headlines:\n" + text}]}],
         # newer models "think" before answering and that counts towards the limit, so leave plenty of room
         "generationConfig": {"maxOutputTokens": 8192, "temperature": 0.3},
-    }, timeout=150)  # one long answer: give it time
+    }, timeout=120)  # one long answer: give it time
     cands = data.get("candidates") or []
     if not cands:
         return None
@@ -268,9 +268,20 @@ def main():
     bullets, model, failed = None, None, False
     if KEY:
         try:
-            models = pick_models()[:2]  # two models x two tries keeps a busy day to a few minutes
+            models = pick_models()[:4]
             print("Gemini models to try:", ", ".join(models))
-            model, bullets = summarise(models, "today", text, fn=daily_gemini)
+            # The newest models are often the busiest: try each once and move on quickly when one is busy
+            for m in models:
+                try:
+                    bullets = daily_gemini(m, "today", text)
+                    if bullets:
+                        model = m
+                        break
+                except urllib.error.HTTPError as e:
+                    print("  %s not available (%d)" % (m, e.code))
+                    time.sleep(5)
+                except Exception as e:
+                    print("  %s failed: %s" % (m, type(e).__name__))
         except Exception as e:
             print("Gemini briefing failed:", type(e).__name__)
     if not bullets and claude_backup.available():
