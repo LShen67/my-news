@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-11-30T23:45+00:00",
+ "updated": "2026-11-30T23:52+00:00",
  "sections": [
   {
    "name": "0. AI",
@@ -32,8 +32,7 @@
        "summary": "",
        "time": "2026-11-30T14:44:00+00:00",
        "outlets": 1,
-       "new": true,
-       "earlier": true
+       "new": true
       }
      ],
      "videos": [
@@ -42,35 +41,35 @@
        "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
        "time": "2026-11-12T20:10:59+00:00",
        "channel": "Claude",
-       "views": 983784
+       "views": 983825
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
        "time": "2026-11-23T16:56:38+00:00",
        "channel": "Claude",
-       "views": 601915
+       "views": 602295
       },
       {
        "title": "Introducing Claude Whiteboards, Sheets, and Data",
        "link": "https://www.youtube.com/watch?v=YewAJPawE7I",
        "time": "2026-11-10T17:26:09+00:00",
        "channel": "Claude",
-       "views": 586062
+       "views": 586085
       },
       {
        "title": "Fable 5.2 or Opus? When to use each model in Claude Code",
        "link": "https://www.youtube.com/watch?v=C33hJGt-ySg",
        "time": "2026-11-11T17:30:20+00:00",
        "channel": "Claude",
-       "views": 571328
+       "views": 571352
       },
       {
        "title": "Five brand new ways to use Claude at work",
        "link": "https://www.youtube.com/watch?v=t2Zo3YAJdj4",
        "time": "2026-11-18T18:39:05+00:00",
        "channel": "Claude",
-       "views": 416375
+       "views": 416408
       }
      ],
      "video": {
@@ -78,7 +77,7 @@
       "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
       "time": "2026-11-12T20:10:59+00:00",
       "channel": "Claude",
-      "views": 983784
+      "views": 983825
      },
      "name": "Claude",
      "type": "claude"
@@ -86,23 +85,22 @@
     {
      "items": [
       {
-       "title": "Check the firm before you invest, FCA warns, as AI scams rise",
-       "link": "https://www.fca.org.uk/news/press-releases/check-firm-you-invest-fca-warns-ai-scams-rise",
-       "source": "FCA",
-       "summary": "A third (33%) of UK adults say they have seen an investment promotion in the past year that they believe used artificial intelligence (AI), new research from the FCA shows.…",
-       "time": "2026-11-26T09:16:00+00:00",
-       "outlets": 1,
-       "new": false
-      },
-      {
        "title": "Papa John's and TrueLayer Complete the UK’s First Agentic Pay by Bank Payment",
        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPa1JlTVZKMWVBNFJvRktJaGNpUEdTSGttVll3VFQzNnVaN0lXallLdHFacnBUWEEwOWVwMVRyTkVyaWNkVExBWDNYd1lmYlNoek5oMDBOSGk4cVd3NWppNHI4OW1yQjNFTi1lMU4xdUJuSkVEM0ZwQTVnUi1Yb2JQQjRzQll2Wm5URGlYOEgzWnp3YnhlRXRKWWR3bFVkY1A2Z1laTUpCSjA3LVQxcWNvV0N6Z1N2cGI4QXN6VDFR?oc=5",
        "source": "Financial IT",
        "summary": "",
        "time": "2026-11-27T15:56:23+00:00",
-       "outlets": 9,
-       "new": false,
-       "earlier": true
+       "outlets": 10,
+       "new": false
+      },
+      {
+       "title": "Check the firm before you invest, FCA warns, as AI scams rise",
+       "link": "https://www.fca.org.uk/news/press-releases/check-firm-you-invest-fca-warns-ai-scams-rise",
+       "source": "FCA",
+       "summary": "A third (33%) of UK adults say they have seen an investment promotion in the past year that they believe used artificial intelligence (AI), new research from the FCA shows.…",
+       "time": "2026-11-26T09:16:00+00:00",
+       "outlets": 2,
+       "new": false
       },
       {
        "title": "AI agent orders pizza with no bank card in UK first",
@@ -111,8 +109,7 @@
        "summary": "",
        "time": "2026-11-28T10:26:00+00:00",
        "outlets": 1,
-       "new": false,
-       "earlier": true
+       "new": false
       }
      ],
      "name": "AI in lending & fintech",
@@ -135,6 +132,24 @@
        "new": false
       },
       {
+       "title": "Financial Services and Markets Bill offers opportunity to modernise consumer credit",
+       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUlQtT2Z3cjFvaDBLa1VzVzh2UFROMEIxTHQ3RDAwTHlNUlBIRkREQVlDbktzVTV4QnBXMFJxekZPOURpbEJ5aXVJbjM5SEE4Y1h0QTFOc29LQmhiT2hsazJnR0hCM3I4cjBNLVIxbDJuaTlhTVZGckFjbUxWQjQyQ3puREYzN3o1Y2hIcW9tWmZtMW1McTJJbEVRek5JczRTRlQxUTdacEcwRjhSTzRpX0RMT3ZndVdnWGI1cGRLaw?oc=5",
+       "source": "Credit Connect",
+       "summary": "",
+       "time": "2026-11-30T09:17:24+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
+       "title": "FCA motor finance calculation error risks delaying early settlement offers",
+       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbWZvQzZzTGV5SkZWT2ZaSF9EVnBtLWFLVklETDNaOVZySUdqRm1YRjFDQ0RweEZjYnlOMFZKd3dxWE8wV0ltSTRSSDlFZ3VzUHRpY25pVldHMnlycEVDLXlKcFNoOUdjQkFJQ09jeGZibnh1VDQyY3ptb0NUdnM4NjlTREJ2eE9SWFlpbWdqbnRpdGhzSnY5akgzWVZQaWVCMkJhVEZwWWR6cHIzQ25md0hGSWxaaU9KeS1qd2VkaEY4dlpOQ0RYellyb0JfR1RDTUxjSWNJTDV0WEUz?oc=5",
+       "source": "Credit Connect",
+       "summary": "",
+       "time": "2026-11-27T09:58:05+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "Helping more people break the cycle of persistent credit card debt",
        "link": "https://www.fca.org.uk/news/blogs/helping-more-people-break-cycle-persistent-credit-card-debt",
        "source": "FCA",
@@ -142,7 +157,8 @@
        "time": "2026-11-18T10:01:00+00:00",
        "outlets": 1,
        "older": true,
-       "new": false
+       "new": false,
+       "earlier": true
       },
       {
        "title": "Made a car finance mis-selling complaint? Lenders must soon tell many if they're NOT due a payout",
@@ -152,26 +168,7 @@
        "time": "2026-11-23T00:00:00+00:00",
        "outlets": 1,
        "older": true,
-       "new": false
-      },
-      {
-       "title": "Financial Services and Markets Bill offers opportunity to modernise consumer credit",
-       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUlQtT2Z3cjFvaDBLa1VzVzh2UFROMEIxTHQ3RDAwTHlNUlBIRkREQVlDbktzVTV4QnBXMFJxekZPOURpbEJ5aXVJbjM5SEE4Y1h0QTFOc29LQmhiT2hsazJnR0hCM3I4cjBNLVIxbDJuaTlhTVZGckFjbUxWQjQyQ3puREYzN3o1Y2hIcW9tWmZtMW1McTJJbEVRek5JczRTRlQxUTdacEcwRjhSTzRpX0RMT3ZndVdnWGI1cGRLaw?oc=5",
-       "source": "Credit Connect",
-       "summary": "",
-       "time": "2026-11-30T09:17:24+00:00",
-       "outlets": 1,
-       "new": true,
-       "earlier": true
-      },
-      {
-       "title": "FCA motor finance calculation error risks delaying early settlement offers",
-       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbWZvQzZzTGV5SkZWT2ZaSF9EVnBtLWFLVklETDNaOVZySUdqRm1YRjFDQ0RweEZjYnlOMFZKd3dxWE8wV0ltSTRSSDlFZ3VzUHRpY25pVldHMnlycEVDLXlKcFNoOUdjQkFJQ09jeGZibnh1VDQyY3ptb0NUdnM4NjlTREJ2eE9SWFlpbWdqbnRpdGhzSnY5akgzWVZQaWVCMkJhVEZwWWR6cHIzQ25md0hGSWxaaU9KeS1qd2VkaEY4dlpOQ0RYellyb0JfR1RDTUxjSWNJTDV0WEUz?oc=5",
-       "source": "Credit Connect",
-       "summary": "",
-       "time": "2026-11-27T09:58:05+00:00",
-       "outlets": 1,
-       "new": true,
+       "new": false,
        "earlier": true
       }
      ],
@@ -188,8 +185,37 @@
        "time": "2026-11-24T09:15:58+00:00",
        "outlets": 2,
        "tag": "Zopa",
-       "new": false,
-       "earlier": true
+       "new": false
+      },
+      {
+       "title": "UK bank and building society satisfaction rankings 2026: Monzo leads, building societies outshine the high street",
+       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMzdQRXJYcUtHUmRvWWpiQ2VSLVc0V255SW1PcVNfZE5MMElmMG03cDFJNGNJZ3V2d1dKaEZPYkgwVUl3Y3R6QnI0LURBNUlFSEdtVFFjdnFGQkZ6UkxGOXYzSk9ZcWh6b21vaW1ZOHFnakxIM2dYY0xSa0I4Vm1sbEo0QmM1REQySEIwa08yMA?oc=5",
+       "source": "YouGov",
+       "summary": "",
+       "time": "2026-11-25T11:26:21+00:00",
+       "outlets": 1,
+       "tag": "Monzo",
+       "new": true
+      },
+      {
+       "title": "Revolut launches first UK ATMs at airport",
+       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSGJNWF9OcUxnS3VtSTIya0VIYkFEbHpDdGxKajlBUGlpQkF3YVlxVklaRzNpUU9SLVR3dkJzSXRCSFg2N2tBS09WckpoWUFQUjFHVlVDUGhzSy1ZUzYtYlpOT3VBaGNJMU9UY0lNNnhqekNnNllTUHpmdTVEUnc2Xw?oc=5",
+       "source": "BusinessCloud",
+       "summary": "",
+       "time": "2026-11-30T09:06:13+00:00",
+       "outlets": 3,
+       "tag": "Revolut",
+       "new": true
+      },
+      {
+       "title": "Intriva Capital acquires UK consumer credit company Lending Works",
+       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTjRDYXdPa0xLUkRVY0lfV0U0ekhGVkNxa01mZ3I1SGd3QnJna1Ywb25qZlBGOWZZb082WHp3X2l1Mndpb0JqSmM2LWNQZmVudDQxdUQ1SzlmZWp3bVYwRmpoaE90UDVIWDVuOG1IWFpHZ0g0Y0wyTTVIVDlfN3BVQjJHcWRjcjlwa0JaYTVobWZHczdPNGJhbVZ0N00zb1Y1eUE?oc=5",
+       "source": "Private Equity Wire",
+       "summary": "",
+       "time": "2026-11-27T00:40:15+00:00",
+       "outlets": 1,
+       "tag": "Intriva",
+       "new": true
       },
       {
        "title": "Lendable Rebrands as Zable, Launches Credit Card",
@@ -199,8 +225,7 @@
        "time": "2026-11-26T11:18:01+00:00",
        "outlets": 1,
        "tag": "Zable (Lendable)",
-       "new": true,
-       "earlier": true
+       "new": true
       },
       {
        "title": "Hull named cheapest UK location for moving costs – Zable",
@@ -212,31 +237,9 @@
        "tag": "Zable (Lendable)",
        "new": true,
        "earlier": true
-      },
-      {
-       "title": "UK bank and building society satisfaction rankings 2026: Monzo leads, building societies outshine the high street",
-       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMzdQRXJYcUtHUmRvWWpiQ2VSLVc0V255SW1PcVNfZE5MMElmMG03cDFJNGNJZ3V2d1dKaEZPYkgwVUl3Y3R6QnI0LURBNUlFSEdtVFFjdnFGQkZ6UkxGOXYzSk9ZcWh6b21vaW1ZOHFnakxIM2dYY0xSa0I4Vm1sbEo0QmM1REQySEIwa08yMA?oc=5",
-       "source": "YouGov",
-       "summary": "",
-       "time": "2026-11-25T11:26:21+00:00",
-       "outlets": 1,
-       "tag": "Monzo",
-       "new": true,
-       "earlier": true
-      },
-      {
-       "title": "Revolut launches first UK ATMs at airport",
-       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSGJNWF9OcUxnS3VtSTIya0VIYkFEbHpDdGxKajlBUGlpQkF3YVlxVklaRzNpUU9SLVR3dkJzSXRCSFg2N2tBS09WckpoWUFQUjFHVlVDUGhzSy1ZUzYtYlpOT3VBaGNJMU9UY0lNNnhqekNnNllTUHpmdTVEUnc2Xw?oc=5",
-       "source": "BusinessCloud",
-       "summary": "",
-       "time": "2026-11-30T09:06:13+00:00",
-       "outlets": 3,
-       "tag": "Revolut",
-       "new": true,
-       "earlier": true
       }
      ],
-     "note": "No news in the last 14 days for: Zopa, Zable (Lendable), Abound, Fluro, Monzo, 118 118 Money, Capital One UK, Upcredit, Revolut, Carmoola, Funding Circle, Vanquis, NewDay, Intriva",
+     "note": "No news in the last 14 days for: Zable (Lendable), Abound, Fluro, 118 118 Money, Capital One UK, Upcredit, Carmoola, Funding Circle, Vanquis, NewDay",
      "name": "Lenders",
      "type": "companies"
     },
@@ -348,8 +351,7 @@
        "time": "2026-11-26T14:23:42+00:00",
        "outlets": 1,
        "tag": "ClearScore",
-       "new": false,
-       "earlier": true
+       "new": false
       },
       {
        "title": "Lassie launches on MoneySuperMarket in exclusive price comparison partnership",
@@ -359,8 +361,7 @@
        "time": "2026-11-24T17:14:16+00:00",
        "outlets": 1,
        "tag": "MONY Group",
-       "new": false,
-       "earlier": true
+       "new": false
       },
       {
        "title": "Make Phone & Utility Bills Count Toward Your Credit Score – Free With Experian Boost",
@@ -371,8 +372,7 @@
        "outlets": 1,
        "older": true,
        "tag": "Experian",
-       "new": true,
-       "earlier": true
+       "new": true
       },
       {
        "title": "How does Compare the Market run AI agents on Databricks inside FCA-regulated insurance quotes?",
@@ -382,8 +382,7 @@
        "time": "2026-11-24T18:28:30+00:00",
        "outlets": 1,
        "tag": "Compare the Market",
-       "new": true,
-       "earlier": true
+       "new": true
       },
       {
        "title": "Experian H1 FY27 slides: strong growth, AI gains offset by mortgage drag",
@@ -398,7 +397,7 @@
        "earlier": true
       }
      ],
-     "note": "No news in the last 14 days for: ClearScore, MONY Group, Experian, Compare the Market",
+     "note": "No news in the last 14 days for: none",
      "name": "Price comparison & credit marketplaces",
      "type": "companies"
     },
@@ -411,8 +410,7 @@
        "summary": "",
        "time": "2026-11-24T16:02:25+00:00",
        "outlets": 3,
-       "new": false,
-       "earlier": true
+       "new": false
       },
       {
        "title": "More Than Half of UK Consumers Unaware They Have Recently Been Targeted by Digital Fraud, TransUnion Finds",
@@ -422,8 +420,7 @@
        "time": "2026-11-19T08:00:00+00:00",
        "outlets": 1,
        "older": true,
-       "new": false,
-       "earlier": true
+       "new": false
       },
       {
        "title": "FTT Fintech Festival 2026: Equifax UK's Stephen Adams on Fraud Prevention",
@@ -433,8 +430,7 @@
        "time": "2026-11-17T14:48:10+00:00",
        "outlets": 1,
        "older": true,
-       "new": false,
-       "earlier": true
+       "new": false
       },
       {
        "title": "Experian Share Price: 3,089.0p, Up 1.55% Nov 27",
@@ -459,8 +455,7 @@
        "summary": "",
        "time": "2026-11-24T11:17:23+00:00",
        "outlets": 1,
-       "new": false,
-       "earlier": true
+       "new": false
       },
       {
        "title": "Beyond efficiency: How AI and Open Finance could transform the future of banking",
@@ -469,8 +464,7 @@
        "summary": "",
        "time": "2026-11-30T13:26:42+00:00",
        "outlets": 1,
-       "new": true,
-       "earlier": true
+       "new": true
       },
       {
        "title": "Pay by Bank Grows Up: 6 Things Businesses Should Know About Commercial VRPs in 2026",
@@ -479,8 +473,7 @@
        "summary": "",
        "time": "2026-11-25T19:51:01+00:00",
        "outlets": 1,
-       "new": false,
-       "earlier": true
+       "new": false
       }
      ],
      "name": "Open banking",
@@ -547,6 +540,24 @@
     {
      "items": [
       {
+       "title": "Sadiq Khan backs Regent Street pedestrianisation and attacks Westminster over delays",
+       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOamVwRmJYZ1UxVDB1ZXBZOUNtRE5vdmRka2VGWnZMeFMzYlEzM21ER1BCNUNCU3NxS2hZX3ZNckpLVS1xZlFDQlVtVk03M2xOOHFZZUhKeGRDTWh3cnJvb29GUlNiYUxJSjhnWmdMQm80ZElfS2liMmkzNXN2YVFIS0o2eGdWaVJQakRzYktpRUJ4aHBsMEd0QTdaU2ZNOXJWSXJPeGpORUZtWGpBNmx3YlVnOXpqQXdEdkQyaFYzYklCdE1FLU9JS25HUC0tQjBQRElJ?oc=5",
+       "source": "London Evening Standard",
+       "summary": "",
+       "time": "2026-11-28T16:08:05+00:00",
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "Westminster council green‑lights Beatles attraction at 3 Savile Row for 2027",
+       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQLXBmOC1DTlFfMkE3V0ZndnRwRjRNLVFnN0xVbHo2amluRFJkMk9SX0d0cGNjdUtpcEIxa09TMG5ycVRMWExMUkFQSDJrQ2JaN3RUaGpQWk50S3pEenpjVk5CbFBOTlQ5djJfaHpnQTZRQ1A5Y0tRNkh0M2otTTFEQlhvWXRFZm1CZUtLajBGZw?oc=5",
+       "source": "AOL.co.uk",
+       "summary": "",
+       "time": "2026-11-25T12:06:51+00:00",
+       "outlets": 2,
+       "new": false
+      },
+      {
        "title": "West End pedestrianisation should happen 'at pace'",
        "link": "https://www.bbc.co.uk/news/articles/cwg7lnvnzr93o?at_medium=RSS&at_campaign=rss",
        "source": "BBC News",
@@ -562,26 +573,7 @@
        "summary": "Stefan-Pierre Tomlin is accused of raping and sexual assaulting a woman at the Groucho Club in Soho.",
        "time": "2026-11-30T11:59:38+00:00",
        "outlets": 1,
-       "new": true
-      },
-      {
-       "title": "Sadiq Khan backs Regent Street pedestrianisation and attacks Westminster over delays",
-       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOamVwRmJYZ1UxVDB1ZXBZOUNtRE5vdmRka2VGWnZMeFMzYlEzM21ER1BCNUNCU3NxS2hZX3ZNckpLVS1xZlFDQlVtVk03M2xOOHFZZUhKeGRDTWh3cnJvb29GUlNiYUxJSjhnWmdMQm80ZElfS2liMmkzNXN2YVFIS0o2eGdWaVJQakRzYktpRUJ4aHBsMEd0QTdaU2ZNOXJWSXJPeGpORUZtWGpBNmx3YlVnOXpqQXdEdkQyaFYzYklCdE1FLU9JS25HUC0tQjBQRElJ?oc=5",
-       "source": "London Evening Standard",
-       "summary": "",
-       "time": "2026-11-28T16:08:05+00:00",
-       "outlets": 2,
-       "new": false,
-       "earlier": true
-      },
-      {
-       "title": "Westminster council green‑lights Beatles attraction at 3 Savile Row for 2027",
-       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQLXBmOC1DTlFfMkE3V0ZndnRwRjRNLVFnN0xVbHo2amluRFJkMk9SX0d0cGNjdUtpcEIxa09TMG5ycVRMWExMUkFQSDJrQ2JaN3RUaGpQWk50S3pEenpjVk5CbFBOTlQ5djJfaHpnQTZRQ1A5Y0tRNkh0M2otTTFEQlhvWXRFZm1CZUtLajBGZw?oc=5",
-       "source": "AOL.co.uk",
-       "summary": "",
-       "time": "2026-11-25T12:06:51+00:00",
-       "outlets": 2,
-       "new": false,
+       "new": true,
        "earlier": true
       }
      ],
@@ -598,8 +590,7 @@
        "time": "2026-11-20T15:45:50+00:00",
        "outlets": 1,
        "older": true,
-       "new": false,
-       "earlier": true
+       "new": false
       },
       {
        "title": "Could the law be changed to force landlords to turn HMOs into normal homes?",
@@ -609,8 +600,7 @@
        "time": "2026-11-11T08:00:00+00:00",
        "outlets": 1,
        "older": true,
-       "new": false,
-       "earlier": true
+       "new": false
       }
      ],
      "name": "Nottingham: landlord news",
@@ -766,7 +756,7 @@
    "name": "4. Short-term interests",
    "blocks": [
     {
-     "updated": "2026-11-30T23:45+00:00",
+     "updated": "2026-11-30T23:51+00:00",
      "items": [
       {
        "id": "smeg-klf03",
@@ -787,7 +777,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-11-30T23:45+00:00",
+       "checked": "2026-11-30T23:51+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 109.48
@@ -814,7 +804,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-11-30T23:45+00:00",
+       "checked": "2026-11-30T23:51+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 2399.0
@@ -836,7 +826,7 @@
         "Reiss"
        ],
        "errors": [],
-       "checked": "2026-11-30T23:45+00:00",
+       "checked": "2026-11-30T23:51+00:00",
        "alerted_price": null,
        "history": {}
       },
@@ -859,7 +849,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-11-30T23:45+00:00",
+       "checked": "2026-11-30T23:51+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 60.0
@@ -883,24 +873,13 @@
     {
      "items": [
       {
-       "title": "FTSE 100 Closes 0.03% Lower as Housing Stocks Slide",
-       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdjBnNkV5SVBjRTBYMDJpdzZJZ0Z5WnFBZTE3dk1tN2lfV2UtalpRaGJuNnJIeC1wY1poWjIwOHZmVG8yc25vcVBzcDVUOVlCY2lHQzdpREQwY3JlVjJVYnVuaDY1U3hucTh5c0F1ajBTallNS19UcWZNYnB1V0l2ZW9UWVNBQms5ck51V0lBQndya3ZXeW5McnFqRFJQRkZtdjRjWmw3V3hZNEZMRXNENWZn?oc=5",
-       "source": "ad-hoc-news.de",
-       "summary": "",
-       "time": "2026-11-30T21:43:29+00:00",
-       "outlets": 2,
-       "new": true,
-       "earlier": true
-      },
-      {
        "title": "FTSE 100 today: Stocks flat as miners climb; index edges lower in November",
        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUEVub2pwSzgtWEhOY3Vod3RqUVlQclRrR1lnQlJTTFlUZ3NzQlI0Vm5iNlZhV1Q2MzlXQjBzc3RaWFNDUVJ6aTNNSGlueTZzUHhsaDRfWXYzcnJCcEdCNjRSblFEUUtWLW5WSzhyaXJSNi1ySURzdEtYbGtqSzRtTGsyeEphZFJuU3BMa3JmelhLc21JNWN1WG5uem4xMUNBQ1BLSmF6SzFkZld0aGFWZFoxc3A2Um9x?oc=5",
        "source": "Investing.com",
        "summary": "",
        "time": "2026-11-30T19:01:46+00:00",
        "outlets": 1,
-       "new": true,
-       "earlier": true
+       "new": true
       },
       {
        "title": "Deloitte becomes top auditor of FTSE 100 companies for the first time",
@@ -909,8 +888,7 @@
        "summary": "",
        "time": "2026-11-30T00:01:00+00:00",
        "outlets": 1,
-       "new": true,
-       "earlier": true
+       "new": true
       },
       {
        "title": "Why are investors rushing into FTSE 100 stocks instead of AI?",
@@ -919,7 +897,16 @@
        "summary": "",
        "time": "2026-11-29T11:07:11+00:00",
        "outlets": 1,
-       "new": false,
+       "new": false
+      },
+      {
+       "title": "FTSE 100 Closes 0.03% Lower as Housing Stocks Slide",
+       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdjBnNkV5SVBjRTBYMDJpdzZJZ0Z5WnFBZTE3dk1tN2lfV2UtalpRaGJuNnJIeC1wY1poWjIwOHZmVG8yc25vcVBzcDVUOVlCY2lHQzdpREQwY3JlVjJVYnVuaDY1U3hucTh5c0F1ajBTallNS19UcWZNYnB1V0l2ZW9UWVNBQms5ck51V0lBQndya3ZXeW5McnFqRFJQRkZtdjRjWmw3V3hZNEZMRXNENWZn?oc=5",
+       "source": "ad-hoc-news.de",
+       "summary": "",
+       "time": "2026-11-30T21:43:29+00:00",
+       "outlets": 2,
+       "new": true,
        "earlier": true
       },
       {
@@ -938,6 +925,9 @@
     }
    ]
   }
+ ],
+ "kept": [
+  "Lenders"
  ],
  "tips": {
   "claude": {
