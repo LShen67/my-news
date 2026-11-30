@@ -761,6 +761,11 @@
               "f3 ",
               "f1 academy",
               "sprint"
+            ],
+            "also_must": [
+              "highlights",
+              "best moments",
+              "top 10"
             ]
           },
           "next": {
@@ -834,6 +839,12 @@
                 "u18",
                 "women",
                 "pl2"
+              ],
+              "also_must": [
+                "goals",
+                "press conference",
+                "reaction",
+                "interview"
               ]
             }
           ],

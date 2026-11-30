@@ -242,6 +242,29 @@
       localStorage.setItem('mynews.read', JSON.stringify(READ));
     } catch (e) {}
   }
+  // YouTube videos you've opened are not shown again; the next unwatched one takes its place (stored only in this browser)
+  var WATCHED = {};
+  try { WATCHED = JSON.parse(localStorage.getItem('mynews.watched') || '{}') || {}; } catch (e) { WATCHED = {}; }
+  function markWatched(link) {
+    try {
+      WATCHED[link] = new Date().getTime();
+      var cut = new Date().getTime() - 30 * 86400000;
+      for (var k in WATCHED) { if (WATCHED.hasOwnProperty(k) && WATCHED[k] < cut) { delete WATCHED[k]; } }
+      localStorage.setItem('mynews.watched', JSON.stringify(WATCHED));
+    } catch (e) {}
+  }
+  function showVideos() {
+    var boxes = document.getElementsByClassName ? document.getElementsByClassName('vids') : [];
+    for (var i = 0; i < boxes.length; i++) {
+      var links = boxes[i].getElementsByTagName('a'), shown = false;
+      for (var j = 0; j < links.length; j++) {
+        var show = !shown && !WATCHED[links[j].getAttribute('data-vlink')];
+        links[j].style.display = show ? '' : 'none';
+        if (show) { shown = true; }
+      }
+      boxes[i].style.display = shown ? '' : 'none';
+    }
+  }
   // "Next: …" line for F1 and Fulham, in this device's local time
   function nextLine(n) {
     if (!n || !n.time) { return ''; }
@@ -365,10 +388,17 @@
       h += '<p class="note">Checked 3 times a day · a hit also sends a GitHub alert · updated ' + ago(b.updated) + '</p>';
     } else {
       h += nextLine(b.next) + (b.standing && b.standing.text ? '<span class="standing">' + esc(b.standing.text) + '</span>' : '');
-      if (b.video) {
-        h += '<a class="video" href="' + esc(b.video.link) + '" target="_blank" rel="noopener"><span class="video-play">▶</span>' +
-          '<span class="video-text"><span class="title">' + esc(b.video.title) + '</span><span class="meta">' + esc(b.video.channel) + ' on YouTube' +
-          (b.video.views ? ' · ' + (b.video.views >= 1e6 ? (b.video.views / 1e6).toFixed(1) + 'M' : Math.round(b.video.views / 1000) + 'k') + ' views' : '') + ' · ' + ago(b.video.time) + '</span></span></a>';
+      var vlist = b.videos || (b.video ? [b.video] : []);
+      if (vlist.length) {
+        // All candidates are in the page; showVideos() shows the first one you haven't watched (none if you've seen them all)
+        h += '<div class="vids">';
+        for (var vi = 0; vi < vlist.length; vi++) {
+          var vd = vlist[vi];
+          h += '<a class="video" data-vlink="' + esc(vd.link) + '" href="' + esc(vd.link) + '" target="_blank" rel="noopener"' + (vi ? ' style="display:none"' : '') +
+            '><span class="video-play">▶</span><span class="video-text"><span class="title">' + esc(vd.title) + '</span><span class="meta">' + esc(vd.channel) + ' on YouTube' +
+            (vd.views ? ' · ' + (vd.views >= 1e6 ? (vd.views / 1e6).toFixed(1) + 'M' : Math.round(vd.views / 1000) + 'k') + ' views' : '') + ' · ' + ago(vd.time) + '</span></span></a>';
+        }
+        h += '</div>';
       }
       if (!b.items || !b.items.length) { h += '<p class="empty">No new stories.</p>'; } else { h += items(b.items); }
       if (b.note && b.note.indexOf('none') === -1) { h += '<p class="note">' + esc(b.note) + '</p>'; }
@@ -435,6 +465,7 @@
       nav = '<a href="#secR">Week</a>' + nav;
     }
     $('report').innerHTML = h;
+    showVideos();
     $('secNav').innerHTML = nav;
     if (!VIEW_DATE) {
       var failed = [];
@@ -659,6 +690,13 @@
   // Show or hide a box's AI summary
   $('report').onclick = function (e) {
     var el = (e || window.event).target || (e || window.event).srcElement;
+    var vk = el;
+    while (vk && vk !== this && !(vk.className && /\bvideo\b/.test(vk.className) && vk.getAttribute && vk.getAttribute('data-vlink'))) { vk = vk.parentNode; }
+    if (vk && vk !== this) {  // a YouTube video: remember it, then show the next one (after the link has opened)
+      markWatched(vk.getAttribute('data-vlink'));
+      setTimeout(showVideos, 400);
+      return;
+    }
     var lk = el;
     while (lk && lk !== this && !(lk.className && /\bitem-link\b/.test(lk.className))) { lk = lk.parentNode; }
     if (lk && lk !== this && lk.getAttribute) {

@@ -237,8 +237,10 @@ def cap_per_source(items, limit, per_source):
     return out
 
 
-def youtube_highlight(y):
-    """Newest matching video from an official YouTube channel's public feed, within y['days'] days."""
+def youtube_candidates(y):
+    """Matching videos from an official YouTube channel's public feed (last y['days'] days), best first:
+    the main match ("must", e.g. race highlights), then optional other good videos ("also_must"), newest first.
+    The page shows the first one you haven't watched yet."""
     xml = fetch("https://www.youtube.com/feeds/videos.xml?channel_id=" + y["channel"]).decode("utf-8", "replace")
     cutoff = NOW - timedelta(days=y.get("days", 6))
     found = []
@@ -247,14 +249,25 @@ def youtube_highlight(y):
         low = title.lower()
         when = datetime.fromisoformat(re.search(r"<published>(.*?)</published>", e).group(1))
         vid = re.search(r"<yt:videoId>(.*?)</yt:videoId>", e).group(1)
-        if (when < cutoff or not any(m in low for m in y["must"]) or any(x in low for x in y.get("exclude", []))
-                or not all(m in low for m in y.get("must_all", []))):
+        if when < cutoff or any(x in low for x in y.get("exclude", [])) or not all(m in low for m in y.get("must_all", [])):
             continue
-        penalty = 1 if any(x in low for x in y.get("prefer_not", [])) else 0
-        found.append((penalty, -when.timestamp(), {"title": title, "link": "https://www.youtube.com/watch?v=" + vid,
-                                                    "time": when.isoformat(), "channel": y["channel_name"]}))
+        if any(m in low for m in y["must"]):
+            rank = 0
+        elif any(m in low for m in y.get("also_must", [])):
+            rank = 2
+        else:
+            continue
+        rank += 1 if any(x in low for x in y.get("prefer_not", [])) else 0
+        found.append((rank, -when.timestamp(), {"title": title, "link": "https://www.youtube.com/watch?v=" + vid,
+                                                "time": when.isoformat(), "channel": y["channel_name"]}))
     found.sort(key=lambda f: (f[0], f[1]))
-    return found[0][2] if found else None
+    return [f[2] for f in found]
+
+
+def youtube_highlight(y):
+    """Best matching video (kept for compatibility)."""
+    c = youtube_candidates(y)
+    return c[0] if c else None
 
 
 def block_feed(b):
@@ -302,14 +315,19 @@ def block_feed(b):
             out["standing"] = standing(b["next"])
         except Exception as e:
             print("  standings failed:", type(e).__name__)
-    if b.get("youtube"):  # one channel, or a list tried in order of preference
+    if b.get("youtube"):  # one channel, or a list in order of preference: up to 5 candidates, best first
+        vids, seen = [], set()
         for y in (b["youtube"] if isinstance(b["youtube"], list) else [b["youtube"]]):
             try:
-                out["video"] = youtube_highlight(y)
+                for v in youtube_candidates(y):
+                    if v["link"] not in seen:
+                        seen.add(v["link"])
+                        vids.append(v)
             except Exception as e:
                 print("  YouTube feed failed:", y.get("channel_name"), type(e).__name__)
-            if out.get("video"):
-                break
+        if vids:
+            out["videos"] = vids[:5]
+            out["video"] = vids[0]
     return out
 
 
@@ -549,8 +567,8 @@ def block_claude(b):
     items += cap_per_source(fresh_first(recent(news, b.get("max_age_days", 14), b.get("rank_keywords")), b.get("fresh_days", 7)),
                             b.get("max_news", 2), 1)
     out = {"items": items}
-    best = None
-    for ch in b.get("videos", []):  # most-viewed recent video on the official channels that is about Claude
+    cands = []
+    for ch in b.get("videos", []):  # most-viewed recent videos on the official channels that are about Claude
         try:
             xml = fetch("https://www.youtube.com/feeds/videos.xml?channel_id=" + ch["channel"]).decode("utf-8", "replace")
         except Exception as e:
@@ -566,12 +584,13 @@ def block_claude(b):
             if any(x in low for x in b.get("video_exclude", [])):
                 continue
             v = int(views.group(1)) if views else 0
-            if best is None or v > best["views"]:
-                vid = re.search(r"<yt:videoId>(.*?)</yt:videoId>", e).group(1)
-                best = {"title": title, "link": "https://www.youtube.com/watch?v=" + vid, "time": when.isoformat(),
-                        "channel": ch["channel_name"], "views": v}
-    if best:
-        out["video"] = best
+            vid = re.search(r"<yt:videoId>(.*?)</yt:videoId>", e).group(1)
+            cands.append({"title": title, "link": "https://www.youtube.com/watch?v=" + vid, "time": when.isoformat(),
+                          "channel": ch["channel_name"], "views": v})
+    cands.sort(key=lambda v: -v["views"])
+    if cands:
+        out["videos"] = cands[:5]  # the page shows the most-viewed one you haven't watched yet
+        out["video"] = cands[0]
     return out
 
 
