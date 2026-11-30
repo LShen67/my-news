@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-11-30T23:11+00:00",
+ "updated": "2026-11-30T23:13+00:00",
  "sections": [
   {
    "name": "0. AI",
@@ -55,7 +55,7 @@
        "link": "https://www.youtube.com/watch?v=YewAJPawE7I",
        "time": "2026-11-10T17:26:09+00:00",
        "channel": "Claude",
-       "views": 586015
+       "views": 586023
       },
       {
        "title": "Fable 5.2 or Opus? When to use each model in Claude Code",
@@ -69,7 +69,7 @@
        "link": "https://www.youtube.com/watch?v=t2Zo3YAJdj4",
        "time": "2026-11-18T18:39:05+00:00",
        "channel": "Claude",
-       "views": 416285
+       "views": 416305
       }
      ],
      "video": {
@@ -94,20 +94,20 @@
        "new": false
       },
       {
-       "title": "AI agent orders pizza with no bank card in UK first",
-       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWVk2bmR2aWFwM0hjZFZIWWItNU1BZlA2ZVVmd0U2cDRtSUpMb2JoTWp0SFp3T1lIZEFIT29vRGpUeE5BS2JjZnF3OHlwTWZGNWFtUlk3WDlLMEF2Vk5xUS1NNmpIaVBLSVdtYTIxWkpkbEZ1R2NPbzctWmoyemNjSFBQTQ?oc=5",
-       "source": "The Independent",
-       "summary": "",
-       "time": "2026-11-28T10:26:00+00:00",
-       "outlets": 2,
-       "new": false
-      },
-      {
        "title": "Check the firm before you invest, FCA warns, as AI scams rise",
        "link": "https://www.fca.org.uk/news/press-releases/check-firm-you-invest-fca-warns-ai-scams-rise",
        "source": "FCA",
        "summary": "A third (33%) of UK adults say they have seen an investment promotion in the past year that they believe used artificial intelligence (AI), new research from the FCA shows.…",
        "time": "2026-11-26T09:16:00+00:00",
+       "outlets": 3,
+       "new": false
+      },
+      {
+       "title": "AI agent orders pizza with no bank card in UK first",
+       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWVk2bmR2aWFwM0hjZFZIWWItNU1BZlA2ZVVmd0U2cDRtSUpMb2JoTWp0SFp3T1lIZEFIT29vRGpUeE5BS2JjZnF3OHlwTWZGNWFtUlk3WDlLMEF2Vk5xUS1NNmpIaVBLSVdtYTIxWkpkbEZ1R2NPbzctWmoyemNjSFBQTQ?oc=5",
+       "source": "The Independent",
+       "summary": "",
+       "time": "2026-11-28T10:26:00+00:00",
        "outlets": 2,
        "new": false
       }
@@ -627,7 +627,7 @@
    "name": "4. Short-term interests",
    "blocks": [
     {
-     "updated": "2026-11-30T23:11+00:00",
+     "updated": "2026-11-30T23:13+00:00",
      "items": [
       {
        "id": "smeg-klf03",
@@ -648,7 +648,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-11-30T23:11+00:00",
+       "checked": "2026-11-30T23:13+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 109.48
@@ -675,7 +675,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-11-30T23:11+00:00",
+       "checked": "2026-11-30T23:13+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 2399.0
@@ -697,7 +697,7 @@
         "Reiss"
        ],
        "errors": [],
-       "checked": "2026-11-30T23:11+00:00",
+       "checked": "2026-11-30T23:13+00:00",
        "alerted_price": null,
        "history": {}
       },
@@ -720,7 +720,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-11-30T23:11+00:00",
+       "checked": "2026-11-30T23:13+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 60.0
