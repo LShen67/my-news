@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-11-30T23:27+00:00",
+ "updated": "2026-11-30T23:30+00:00",
  "sections": [
   {
    "name": "0. AI",
@@ -31,7 +31,7 @@
        "source": "The Independent",
        "summary": "",
        "time": "2026-11-30T14:44:00+00:00",
-       "outlets": 1,
+       "outlets": 2,
        "new": true
       }
      ],
@@ -41,35 +41,35 @@
        "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
        "time": "2026-11-12T20:10:59+00:00",
        "channel": "Claude",
-       "views": 983755
+       "views": 983747
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
        "time": "2026-11-23T16:56:38+00:00",
        "channel": "Claude",
-       "views": 601635
+       "views": 601375
       },
       {
        "title": "Introducing Claude Whiteboards, Sheets, and Data",
        "link": "https://www.youtube.com/watch?v=YewAJPawE7I",
        "time": "2026-11-10T17:26:09+00:00",
        "channel": "Claude",
-       "views": 586046
+       "views": 586030
       },
       {
        "title": "Fable 5.2 or Opus? When to use each model in Claude Code",
        "link": "https://www.youtube.com/watch?v=C33hJGt-ySg",
        "time": "2026-11-11T17:30:20+00:00",
        "channel": "Claude",
-       "views": 571315
+       "views": 571311
       },
       {
        "title": "Five brand new ways to use Claude at work",
        "link": "https://www.youtube.com/watch?v=t2Zo3YAJdj4",
        "time": "2026-11-18T18:39:05+00:00",
        "channel": "Claude",
-       "views": 416352
+       "views": 416331
       }
      ],
      "video": {
@@ -77,7 +77,7 @@
       "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
       "time": "2026-11-12T20:10:59+00:00",
       "channel": "Claude",
-      "views": 983755
+      "views": 983747
      },
      "name": "Claude",
      "type": "claude"
@@ -90,7 +90,7 @@
        "source": "Financial IT",
        "summary": "",
        "time": "2026-11-27T15:56:23+00:00",
-       "outlets": 9,
+       "outlets": 10,
        "new": false
       },
       {
@@ -99,7 +99,7 @@
        "source": "FCA",
        "summary": "A third (33%) of UK adults say they have seen an investment promotion in the past year that they believe used artificial intelligence (AI), new research from the FCA shows.…",
        "time": "2026-11-26T09:16:00+00:00",
-       "outlets": 3,
+       "outlets": 2,
        "new": false
       },
       {
@@ -547,6 +547,16 @@
      "next": {
       "what": "Abu Dhabi Grand Prix",
       "where": "Abu Dhabi",
+      "sessions": [
+       {
+        "name": "Qualifying",
+        "time": "2026-12-05T14:00Z"
+       },
+       {
+        "name": "Race",
+        "time": "2026-12-06T13:00Z"
+       }
+      ],
       "time": "2026-12-06T13:00Z"
      },
      "standing": {
@@ -596,6 +606,8 @@
      ],
      "next": {
       "what": "Spurs (A)",
+      "home": "Spurs",
+      "away": "Fulham",
       "where": "Tottenham Hotspur Stadium",
       "time": "2026-12-03T20:00:00Z"
      },
@@ -641,7 +653,7 @@
    "name": "4. Short-term interests",
    "blocks": [
     {
-     "updated": "2026-11-30T23:27+00:00",
+     "updated": "2026-11-30T23:30+00:00",
      "items": [
       {
        "id": "smeg-klf03",
@@ -662,7 +674,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-11-30T23:27+00:00",
+       "checked": "2026-11-30T23:30+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 109.48
@@ -689,7 +701,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-11-30T23:27+00:00",
+       "checked": "2026-11-30T23:30+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 2399.0
@@ -711,7 +723,7 @@
         "Reiss"
        ],
        "errors": [],
-       "checked": "2026-11-30T23:27+00:00",
+       "checked": "2026-11-30T23:30+00:00",
        "alerted_price": null,
        "history": {}
       },
@@ -734,7 +746,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-11-30T23:27+00:00",
+       "checked": "2026-11-30T23:30+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 60.0
@@ -757,6 +769,15 @@
     },
     {
      "items": [
+      {
+       "title": "FTSE 100 Closes 0.03% Lower as Housing Stocks Slide",
+       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdjBnNkV5SVBjRTBYMDJpdzZJZ0Z5WnFBZTE3dk1tN2lfV2UtalpRaGJuNnJIeC1wY1poWjIwOHZmVG8yc25vcVBzcDVUOVlCY2lHQzdpREQwY3JlVjJVYnVuaDY1U3hucTh5c0F1ajBTallNS19UcWZNYnB1V0l2ZW9UWVNBQms5ck51V0lBQndya3ZXeW5McnFqRFJQRkZtdjRjWmw3V3hZNEZMRXNENWZn?oc=5",
+       "source": "ad-hoc-news.de",
+       "summary": "",
+       "time": "2026-11-30T21:43:29+00:00",
+       "outlets": 2,
+       "new": true
+      },
       {
        "title": "FTSE 100 today: Stocks flat as miners climb; index edges lower in November",
        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUEVub2pwSzgtWEhOY3Vod3RqUVlQclRrR1lnQlJTTFlUZ3NzQlI0Vm5iNlZhV1Q2MzlXQjBzc3RaWFNDUVJ6aTNNSGlueTZzUHhsaDRfWXYzcnJCcEdCNjRSblFEUUtWLW5WSzhyaXJSNi1ySURzdEtYbGtqSzRtTGsyeEphZFJuU3BMa3JmelhLc21JNWN1WG5uem4xMUNBQ1BLSmF6SzFkZld0aGFWZFoxc3A2Um9x?oc=5",
@@ -782,16 +803,7 @@
        "summary": "",
        "time": "2026-11-29T11:07:11+00:00",
        "outlets": 1,
-       "new": false
-      },
-      {
-       "title": "FTSE 100 Closes 0.03% Lower as Housing Stocks Slide",
-       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdjBnNkV5SVBjRTBYMDJpdzZJZ0Z5WnFBZTE3dk1tN2lfV2UtalpRaGJuNnJIeC1wY1poWjIwOHZmVG8yc25vcVBzcDVUOVlCY2lHQzdpREQwY3JlVjJVYnVuaDY1U3hucTh5c0F1ajBTallNS19UcWZNYnB1V0l2ZW9UWVNBQms5ck51V0lBQndya3ZXeW5McnFqRFJQRkZtdjRjWmw3V3hZNEZMRXNENWZn?oc=5",
-       "source": "ad-hoc-news.de",
-       "summary": "",
-       "time": "2026-11-30T21:43:29+00:00",
-       "outlets": 2,
-       "new": true,
+       "new": false,
        "earlier": true
       },
       {
