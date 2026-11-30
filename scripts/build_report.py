@@ -83,12 +83,70 @@ def source_name(url, channel=""):
     return channel[:40]
 
 
+# Google News searches are cached for a few hours (the report refreshes hourly) so Google is asked far less often,
+# and when Google refuses, the last saved results (up to 2 days old) are used instead of an empty box.
+GOOGLE_CACHE_FILE = "google_cache.json"
+GOOGLE_FRESH_HOURS = 3
+GOOGLE_KEEP_HOURS = 48
+try:
+    GCACHE = json.load(open(GOOGLE_CACHE_FILE, encoding="utf-8"))
+except Exception:
+    GCACHE = {}
+GOOGLE_FAILS = 0     # failures in a row this run; after 3, stop asking Google until the next run
+FETCH_FAILS = [0]    # all failed fetches this run (used to keep the last good stories for a box)
+
+
 def google(q, days=None):
-    time.sleep(1)  # be gentle with Google News
-    if days:
-        q = "%s when:%dd" % (q, days)  # ask Google News for recent stories only
-    return rss("https://news.google.com/rss/search?" + urllib.parse.urlencode(
-        {"q": q, "hl": "en-GB", "gl": "GB", "ceid": "GB:en"}))
+    global GOOGLE_FAILS
+    key = "%s|%s" % (q, days)
+    hit = GCACHE.get(key)
+    age = (NOW - datetime.fromisoformat(hit["at"])).total_seconds() / 3600 if hit else None
+    if hit and age < GOOGLE_FRESH_HOURS:
+        return [dict(i) for i in hit["items"]]
+    if GOOGLE_FAILS >= 3:  # Google is refusing this run: don't keep knocking
+        FETCH_FAILS[0] += 1
+        if hit and age < GOOGLE_KEEP_HOURS:
+            return [dict(i) for i in hit["items"]]
+        raise RuntimeError("Google News unavailable this run")
+    time.sleep(2)  # be gentle with Google News
+    full = "%s when:%dd" % (q, days) if days else q  # ask Google News for recent stories only
+    try:
+        items = rss("https://news.google.com/rss/search?" + urllib.parse.urlencode(
+            {"q": full, "hl": "en-GB", "gl": "GB", "ceid": "GB:en"}))
+    except Exception:
+        GOOGLE_FAILS += 1
+        FETCH_FAILS[0] += 1
+        if hit and age < GOOGLE_KEEP_HOURS:
+            print("  Google refused; using saved results for", q)
+            return [dict(i) for i in hit["items"]]
+        raise
+    GOOGLE_FAILS = 0
+    GCACHE[key] = {"at": NOW.isoformat(timespec="minutes"), "items": items}
+    return [dict(i) for i in items]
+
+
+def save_google_cache():
+    keep = {k: v for k, v in GCACHE.items()
+            if (NOW - datetime.fromisoformat(v["at"])).total_seconds() / 3600 < GOOGLE_KEEP_HOURS}
+    with open(GOOGLE_CACHE_FILE, "w", encoding="utf-8") as f:
+        json.dump(keep, f, ensure_ascii=False, separators=(",", ":"))
+
+
+def last_good_blocks():
+    """Each box's stories from today's (and yesterday's) archive, to fall back on when a source fails."""
+    from zoneinfo import ZoneInfo
+    today = NOW.astimezone(ZoneInfo("Europe/London")).date()
+    out = {}
+    for d in (today, today - timedelta(days=1)):
+        try:
+            rep = json.load(open("archive/%s.json" % d.isoformat(), encoding="utf-8"))
+        except Exception:
+            continue
+        for sec in rep.get("sections", []):
+            for b in sec.get("blocks", []):
+                if b.get("items") and b.get("name") not in out:
+                    out[b["name"]] = [dict((k, v) for k, v in i.items() if k not in ("earlier", "new")) for i in b["items"]]
+    return out
 
 
 # How much we trust each outlet (1.0 = official / major newsroom, 0.6 = established trade or local press,
@@ -874,21 +932,42 @@ def mark_new(out):
 
 def main():
     cfg = json.load(open("report_config.json", encoding="utf-8"))
-    out = {"title": cfg["title"], "updated": NOW.isoformat(timespec="minutes"), "sections": []}
+    out = {"title": cfg["title"], "updated": NOW.isoformat(timespec="minutes"), "sections": [], "kept": []}
+    good = last_good_blocks()
     for sec in cfg["sections"]:
         s = {"name": sec["name"], "blocks": []}
         for b in sec["blocks"]:
+            fails_before = FETCH_FAILS[0]
             try:
                 data = HANDLERS[b["type"]](b)
             except Exception as e:  # one failing source shouldn't break the report
                 print("Failed:", b["name"], type(e).__name__, e)
                 data = {"error": "Couldn't load this today."}
+            # A source failed and the box came out thinner than before: keep today's earlier stories for it
+            old = good.get(b["name"]) or []
+            if FETCH_FAILS[0] > fails_before and old and isinstance(data.get("items", []), list) \
+                    and len(data.get("items") or []) < len(old):
+                cut = NOW - timedelta(days=b.get("max_age_days", 14))
+                items = data.get("items") or []
+                have = set(i.get("link") for i in items) | set(i.get("title") for i in items)
+                for i in old:
+                    if len(items) >= len(old):
+                        break
+                    if (i.get("link") in have or i.get("title") in have or not i.get("time")
+                            or datetime.fromisoformat(i["time"]) < cut):
+                        continue
+                    items.append(i)
+                data["items"] = items
+                data.pop("error", None)
+                out["kept"].append(b["name"])
+                print("  kept earlier stories for", b["name"], "(a source was unavailable)")
             data.update({"name": b["name"], "type": b["type"]})
             SHOWN.extend(headline_words(i["title"]) for i in data.get("items") or [] if i.get("title"))
             s["blocks"].append(data)
             print(b["name"], "->", len(data.get("items", [])) if "items" in data else
                   {k: v for k, v in data.items() if k not in ("name", "type")})
         out["sections"].append(s)
+    save_google_cache()
     mark_new(out)
     out["tips"] = todays_tips()
     try:  # today's AI briefing (made once a day by summarise.py; kept across the hourly rebuilds)

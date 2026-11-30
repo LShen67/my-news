@@ -507,6 +507,7 @@
       }
       health('report', hoursOld(data.updated) > 26 ? 'News not refreshed since ' + day(data.updated) : '');
       health('failed', failed.length ? 'Couldn\'t load today: ' + failed.join(', ') : '');
+      health('kept', data.kept && data.kept.length ? 'Some stories are from an earlier update (a news source was busy): ' + data.kept.join(', ') : '');
       health('swap', swap && hoursOld(swap.date) > 24 * 6 ? 'Swap rate is from ' + day(swap.date) : '');
       if (watch && hoursOld(watch.updated) > 30) { health('watch', 'Price watch last ran ' + day(watch.updated)); } else { health('watch', ''); }
     }

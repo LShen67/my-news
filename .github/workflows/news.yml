@@ -54,7 +54,7 @@ jobs:
         run: |
           git config user.name "my-news-bot"
           git config user.email "my-news-bot@users.noreply.github.com"
-          git add report.json summaries_cache.json seen_history.json price_watch.json archive run_state_morning.json run_state_briefing.json run_state_watch.json briefing.json
+          git add report.json summaries_cache.json seen_history.json price_watch.json archive run_state_morning.json run_state_briefing.json run_state_watch.json briefing.json google_cache.json
           git diff --cached --quiet && exit 0
           git commit -m "Daily report"
           git pull --rebase origin main
