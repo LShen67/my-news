@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-12-01T07:59+00:00",
+ "updated": "2026-12-01T09:08+00:00",
  "sections": [
   {
    "name": "0. AI",
@@ -41,21 +41,21 @@
        "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
        "time": "2026-11-12T20:10:59+00:00",
        "channel": "Claude",
-       "views": 984652
+       "views": 984784
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
        "time": "2026-11-23T16:56:38+00:00",
        "channel": "Claude",
-       "views": 609151
+       "views": 610050
       },
       {
        "title": "Introducing Claude Whiteboards, Sheets, and Data",
        "link": "https://www.youtube.com/watch?v=YewAJPawE7I",
        "time": "2026-11-10T17:26:09+00:00",
        "channel": "Claude",
-       "views": 586537
+       "views": 586609
       },
       {
        "title": "Fable 5.2 or Opus? When to use each model in Claude Code",
@@ -69,7 +69,7 @@
        "link": "https://www.youtube.com/watch?v=t2Zo3YAJdj4",
        "time": "2026-11-18T18:39:05+00:00",
        "channel": "Claude",
-       "views": 417224
+       "views": 417322
       }
      ],
      "video": {
@@ -77,7 +77,7 @@
       "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
       "time": "2026-11-12T20:10:59+00:00",
       "channel": "Claude",
-      "views": 984652
+      "views": 984784
      },
      "name": "Claude",
      "type": "claude"
@@ -127,7 +127,7 @@
        "link": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss",
        "source": "BBC News",
        "summary": "The lenders offer to write off 40% of Thames Water's £17bn debt, inject new funds and set aside £1.5bn to pay for future fines.",
-       "time": "2026-12-01T07:46:15+00:00",
+       "time": "2026-12-01T08:31:24+00:00",
        "outlets": 1,
        "new": true
       },
@@ -214,6 +214,17 @@
        "outlets": 3,
        "tag": "Revolut",
        "new": false
+      },
+      {
+       "title": "Zilch's Philip Belamant on a year of efficiency that made growth explode",
+       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVTRabDJIcVVydTFMejNXUnJDTUN1dTY5dWxtWFJ4SzNPSU53Q0VEQ3RQTGhPaEMySHhnWm1vTC1jNWFtdFFFQnFmcTV4Ym4yVWg5TzQtSkQtN2RFaThlN3Vld2tfdmNMeTNmcUlZcHp6Qkx6NGNyZmdjY1pWSlBBUDFWVkxfdzB2Mnd6OWgtY3BRQ29SUFlIaW9uZ285T0xzMWJKeTRLT0lvQQ?oc=5",
+       "source": "Dealroom",
+       "summary": "",
+       "time": "2026-11-19T07:51:42+00:00",
+       "outlets": 1,
+       "older": true,
+       "tag": "Zilch",
+       "new": true
       },
       {
        "title": "Intriva Capital acquires UK consumer credit company Lending Works",
@@ -913,6 +924,15 @@
        "new": false
       },
       {
+       "title": "Below-inflation public sector pay would be a 'disgrace', union says",
+       "link": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News",
+       "summary": "The Treasury has warned government departments against offering more than they can afford next year.",
+       "time": "2026-12-01T04:33:47+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "FTSE 100 Live: Stocks to rally as global investor appetite returns",
        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSk5PeXR2ZjR2VmZPWm1XT2NqS082dHBGS01GM0EwOUlqYlVsbElpZjdDWE84WUNwbmIwLXpyc1lSc0tWeUpnZXItOFVkTHpNNkc4cmVDRGVHUkVIbjhkT0JJdXdoaUE0R2NPaXVLNUFjRkpNLTh6OHY2aDhDelQzTmpfVjV2OVdMcUNTYVhDbVRiNHM?oc=5",
        "source": "City AM",
@@ -928,7 +948,8 @@
        "summary": "",
        "time": "2026-11-29T11:07:11+00:00",
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "Markets",
