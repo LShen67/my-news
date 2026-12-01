@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-12-01T09:38+00:00",
+ "updated": "2026-12-01T12:11+00:00",
  "sections": [
   {
    "name": "0. AI",
@@ -31,7 +31,7 @@
        "source": "The Independent",
        "summary": "",
        "time": "2026-11-30T14:44:00+00:00",
-       "outlets": 1,
+       "outlets": 7,
        "new": false
       }
      ],
@@ -41,35 +41,35 @@
        "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
        "time": "2026-11-12T20:10:59+00:00",
        "channel": "Claude",
-       "views": 984860
+       "views": 985175
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
        "time": "2026-11-23T16:56:38+00:00",
        "channel": "Claude",
-       "views": 610471
+       "views": 612524
       },
       {
        "title": "Introducing Claude Whiteboards, Sheets, and Data",
        "link": "https://www.youtube.com/watch?v=YewAJPawE7I",
        "time": "2026-11-10T17:26:09+00:00",
        "channel": "Claude",
-       "views": 586664
+       "views": 586798
       },
       {
        "title": "Fable 5.2 or Opus? When to use each model in Claude Code",
        "link": "https://www.youtube.com/watch?v=C33hJGt-ySg",
        "time": "2026-11-11T17:30:20+00:00",
        "channel": "Claude",
-       "views": 571829
+       "views": 571962
       },
       {
        "title": "Five brand new ways to use Claude at work",
        "link": "https://www.youtube.com/watch?v=t2Zo3YAJdj4",
        "time": "2026-11-18T18:39:05+00:00",
        "channel": "Claude",
-       "views": 417392
+       "views": 417646
       }
      ],
      "video": {
@@ -77,7 +77,7 @@
       "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
       "time": "2026-11-12T20:10:59+00:00",
       "channel": "Claude",
-      "views": 984860
+      "views": 985175
      },
      "name": "Claude",
      "type": "claude"
@@ -90,7 +90,7 @@
        "source": "Open Banking Expo",
        "summary": "",
        "time": "2026-11-27T13:22:42+00:00",
-       "outlets": 10,
+       "outlets": 8,
        "new": false
       },
       {
@@ -108,7 +108,7 @@
        "source": "The Independent",
        "summary": "",
        "time": "2026-11-28T10:26:00+00:00",
-       "outlets": 1,
+       "outlets": 2,
        "new": false
       }
      ],
@@ -127,7 +127,7 @@
        "link": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss",
        "source": "BBC News",
        "summary": "The lenders offer to write off 40% of Thames Water's £17bn debt, inject new funds and set aside £1.5bn to pay for future fines.",
-       "time": "2026-12-01T09:37:26+00:00",
+       "time": "2026-12-01T10:46:08+00:00",
        "outlets": 1,
        "new": true
       },
@@ -166,15 +166,14 @@
     {
      "items": [
       {
-       "title": "Zopa Bank joins Warm Homes Loan Scheme",
-       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT2hVcmFuRWF5Rmt6aDdxLW1OMVZXYXQ0b0tjZW40TUpLSnFKcEVpRWgycGpXR2gyc0NJaFl0UFF3SThUNWRQVndPeEdEYjB0S29WQld0aDBWWFEwMDhxdkRNOG13MzRBcFRQdDk0R3M5UDhtZG95ekdmaW1MV0ljeERITQ?oc=5",
-       "source": "The Intermediary",
+       "title": "Should you use Chase, Zopa, Monzo or Revolut? The differences which cost you money",
+       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaGs3YzYxN1FhbTdZMGVFeHR5U0VFckxzNjNqVFU0bV91OXl6SkVrOUltMENzTGhyTGM5eElLeGVxaGtBQVFadElGU2QyNVBCcXotSjBQTGlGeDkwM2RsbWlFZy1sUkF5M3Q3NmlKQ1h3eHFaeVd1VmU1QXV1LUNHd1ZjZ2dhWHg1OU1TeW9n?oc=5",
+       "source": "Yahoo Finance UK",
        "summary": "",
-       "time": "2026-11-24T09:15:58+00:00",
-       "outlets": 2,
-       "older": true,
+       "time": "2026-12-01T09:56:44+00:00",
+       "outlets": 1,
        "tag": "Zopa",
-       "new": false
+       "new": true
       },
       {
        "title": "Lendable Rebrands as Zable, Launches Credit Card",
@@ -217,6 +216,27 @@
        "new": false
       },
       {
+       "title": "Zopa Bank joins Warm Homes Loan Scheme",
+       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT2hVcmFuRWF5Rmt6aDdxLW1OMVZXYXQ0b0tjZW40TUpLSnFKcEVpRWgycGpXR2gyc0NJaFl0UFF3SThUNWRQVndPeEdEYjB0S29WQld0aDBWWFEwMDhxdkRNOG13MzRBcFRQdDk0R3M5UDhtZG95ekdmaW1MV0ljeERITQ?oc=5",
+       "source": "The Intermediary",
+       "summary": "",
+       "time": "2026-11-24T09:15:58+00:00",
+       "outlets": 2,
+       "older": true,
+       "tag": "Zopa",
+       "new": false
+      },
+      {
+       "title": "Zilch Launches Zilch Pro Membership With a Free Railcard and No Fees on Spending Abroad",
+       "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBDdEZXd01FTldZQmJNcEZfTkUyanFFTEc5aEFZVmJoUXVCdHZPSHVfdWp3MjF5ZFc0ZWtJ?oc=5",
+       "source": "Howl.Link",
+       "summary": "",
+       "time": "2026-12-01T11:48:23+00:00",
+       "outlets": 1,
+       "tag": "Zilch",
+       "new": true
+      },
+      {
        "title": "Zilch's Philip Belamant on a year of efficiency that made growth explode",
        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVTRabDJIcVVydTFMejNXUnJDTUN1dTY5dWxtWFJ4SzNPSU53Q0VEQ3RQTGhPaEMySHhnWm1vTC1jNWFtdFFFQnFmcTV4Ym4yVWg5TzQtSkQtN2RFaThlN3Vld2tfdmNMeTNmcUlZcHp6Qkx6NGNyZmdjY1pWSlBBUDFWVkxfdzB2Mnd6OWgtY3BRQ29SUFlIaW9uZ285T0xzMWJKeTRLT0lvQQ?oc=5",
        "source": "Dealroom",
@@ -225,7 +245,8 @@
        "outlets": 1,
        "older": true,
        "tag": "Zilch",
-       "new": true
+       "new": true,
+       "earlier": true
       },
       {
        "title": "Intriva Capital acquires UK consumer credit company Lending Works",
@@ -417,11 +438,11 @@
     {
      "items": [
       {
-       "title": "ClearScore adds Tembo advice to homebuying and remortgage service",
-       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPR25HQ19jbzRhbE43eTZjMUU3TkRBb3ZGZ3l3cmtTZFpsMS1JQkwxYXpBTGVtOEtueF9wWjZtbmFBQmpnbUUtV2dmS0NtRkJndW02U1dWVkFuOVpnMkRpZTlVVk9waWhmUk1zQlUtUE5tN3hMSEpEM1BiekdNdm1abjY2ZzBTeURvN3pEZzRIMjZ3WHRoWVJBWg?oc=5",
-       "source": "Mortgage Soup",
+       "title": "UK’s ClearScore to Roll Out AI Agents to Help Users Tap Credit",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON0ozcDkzeVYtR1k1MEZiMHFKb2kxVjdIT05obHhVT0tqSFFsQ3JGc0ticy1vN2VpOUFULVNvTEZ6ckVBUHBXMTJXMEZmMmpSb01FSS11MjFtTWtjaDRxS09JYnVCWXIzOWcxVWdHUk9KbEZDT2Z6dEFlSllTM1ZDRTQzc2pnWDdLcGd4ODVrb2Npai1YaWdnWnNqMDlNdDN1VUJhcDJwZ2dJSWdWWEpKdl9OOA?oc=5",
+       "source": "Bloomberg.com",
        "summary": "",
-       "time": "2026-11-26T13:24:17+00:00",
+       "time": "2026-12-01T07:00:00+00:00",
        "outlets": 1,
        "tag": "ClearScore",
        "new": true
@@ -437,11 +458,11 @@
        "new": false
       },
       {
-       "title": "Experian H1 FY27 slides: strong growth, AI gains offset by mortgage drag",
-       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMzVzcjcwZVlkazdwaTNJc1owXzNiYWF5TVFGa1FuRjZlQlZCbjI2LTQ0SjhxSXkyRUpKQ3VENFpaUnFyN1dndlhkUXgweTVCUGdJWTJnU3RlU2labzEycTJmTTRWV3dnLTZMQXFUcjNBUzJqTlBFd1hseVRFTnNHYlQ1ZHhRQWpmcGdtaFhweXdUSXhWMmVzd3BJYjI4NVJvakY5SzJ0OVpCOEExMlVkY05CLWh1WG1ha00xYnVhdDE5ekpkbGc?oc=5",
-       "source": "Investing.com",
+       "title": "Make Phone & Utility Bills Count Toward Your Credit Score – Free With Experian Boost",
+       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBuMnpNRFJOU2RQbXlmVmdJVnNULUtiR3ZlWkpmMUJzTlZ3VWtWVUlLM3hzUWdhRXEzSTZpbml6eDE2TkpjSlZ2X1dyQTV4dm82cGhWRWllX0dLRUJvNnZ6V2dCb25ycDN5Unc4amg4ZWIxRWs?oc=5",
+       "source": "Money Crashers",
        "summary": "",
-       "time": "2026-11-18T11:17:37+00:00",
+       "time": "2026-11-19T21:10:00+00:00",
        "outlets": 1,
        "older": true,
        "tag": "Experian",
@@ -456,6 +477,29 @@
        "outlets": 1,
        "tag": "Compare the Market",
        "new": false
+      },
+      {
+       "title": "ClearScore adds Tembo advice to homebuying and remortgage service",
+       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPR25HQ19jbzRhbE43eTZjMUU3TkRBb3ZGZ3l3cmtTZFpsMS1JQkwxYXpBTGVtOEtueF9wWjZtbmFBQmpnbUUtV2dmS0NtRkJndW02U1dWVkFuOVpnMkRpZTlVVk9waWhmUk1zQlUtUE5tN3hMSEpEM1BiekdNdm1abjY2ZzBTeURvN3pEZzRIMjZ3WHRoWVJBWg?oc=5",
+       "source": "Mortgage Soup",
+       "summary": "",
+       "time": "2026-11-26T13:24:17+00:00",
+       "outlets": 1,
+       "tag": "ClearScore",
+       "new": true,
+       "earlier": true
+      },
+      {
+       "title": "Experian H1 FY27 slides: strong growth, AI gains offset by mortgage drag",
+       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMzVzcjcwZVlkazdwaTNJc1owXzNiYWF5TVFGa1FuRjZlQlZCbjI2LTQ0SjhxSXkyRUpKQ3VENFpaUnFyN1dndlhkUXgweTVCUGdJWTJnU3RlU2labzEycTJmTTRWV3dnLTZMQXFUcjNBUzJqTlBFd1hseVRFTnNHYlQ1ZHhRQWpmcGdtaFhweXdUSXhWMmVzd3BJYjI4NVJvakY5SzJ0OVpCOEExMlVkY05CLWh1WG1ha00xYnVhdDE5ekpkbGc?oc=5",
+       "source": "Investing.com",
+       "summary": "",
+       "time": "2026-11-18T11:17:37+00:00",
+       "outlets": 1,
+       "older": true,
+       "tag": "Experian",
+       "new": false,
+       "earlier": true
       }
      ],
      "note": "No news in the last 14 days for: none",
@@ -474,13 +518,32 @@
        "new": false
       },
       {
+       "title": "Is the Equifax settlement email legit? The $100 million notice is real: how to check yours before Dec. 28",
+       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeG9KZWs0WmdyRGdDUFpnd1BySXkxWDcwR3FDT0loYU00c0NoWDBIZk0tREJLZlBTUWFZQkpfWWY5a0F1Q3FCRVFENjJuM3NiMEVNX1doZmRNaG9Vd0hkVW5vaFUxMWZLNVlVUWhFbzdJLWlxZmxtbzBjOHVPM21SMkgxYUYtbDFWdGJRNGpXTUlqbVMtellFcjRsZW1CTUhCZ1lnZXZXRU4tbjJoU3c?oc=5",
+       "source": "Nacionale",
+       "summary": "",
+       "time": "2026-12-01T10:36:47+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
+       "title": "Equifax Settlement Gives Consumers Until Dec. 28 to File Claims",
+       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1LWNDSGJrUHp3d3pZTkZZYzNkcVZPYklMR1dGNF9jQnQwY29BT0plOFJYejVIREhzRng3ckNWT1lEczlobTdlRkhoQzFTSC1Ibi1kbHdNR3g4RGZTS0RZR25CNm9MdGdTc2x3Sm1leFpnaVhv?oc=5",
+       "source": "Demokratis.co.id",
+       "summary": "",
+       "time": "2026-11-30T23:38:00+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "Equifax settlement claim could pay you up to $280. How to check.",
        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcTl2X3ROVHhKVm5FTUlmc0xrNndMWGlCcU1VMTdVUEZVYjhUejBNaDY2cXBpM2RaSWROOURNVExPeDFVSldNOE5HQnRZeGY0LUo1YzNVV2ZhakY2YW9sZC1URklPcExmWHl0cGlzZDd4VDhuWjZhWnB5TXdFcGp2Y1g1d0g?oc=5",
        "source": "AOL.com",
        "summary": "",
        "time": "2026-11-30T21:17:55+00:00",
        "outlets": 1,
-       "new": true
+       "new": true,
+       "earlier": true
       },
       {
        "title": "More Than Half of UK Consumers Unaware They Have Recently Been Targeted by Digital Fraud, TransUnion Finds",
@@ -490,7 +553,8 @@
        "time": "2026-11-19T08:00:00+00:00",
        "outlets": 1,
        "older": true,
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "Credit bureaus",
@@ -498,15 +562,6 @@
     },
     {
      "items": [
-      {
-       "title": "FCA sets out next steps on Open Finance as regulatory plans gather pace",
-       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdElxUFZaOVVoalFxMnJVXzgyNDRYMmpxTG5hdFFQSXFUcExCemcwZUU4WWxDNVA0cHVNRWhsS251TXRubVh4ZHN2THpIcHp2bU9hSHBtaVY5U0hCMnBkSlVPNkw1R0JWcWE1d3hLMmhzdlRlQURnV3pENjA5bTFqZkYxaDRUbG9xdUc3THB2ei1LMlRYaGdWYVJOcnpCTWRpN0EzSERfMTBhZ2tLY1E?oc=5",
-       "source": "Open Banking Expo",
-       "summary": "",
-       "time": "2026-11-24T11:17:23+00:00",
-       "outlets": 1,
-       "new": false
-      },
       {
        "title": "Beyond efficiency: How AI and Open Finance could transform the future of banking",
        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObm9fdmlPUk9zUEM2RzVTZXJRd2hJdi05WHU0WGRfM2VULU85LVE2eVRjOUxLNHNQaTRpNWFYZHJuYnZOUkFfX1hjNHljRUhXU0J6SEx3d1VfWXExVW5HdENQaUFGak4xallJYXpsZ284MHZQbldNQWRuWXd1NGxacGlFc3FuTmdlVlh3SFBHd1FYbnpybVcyWEdOSjlCYUxPOWVrb1dtZmlmTGJ5RHJUVFNCSlpDdHNM?oc=5",
@@ -524,16 +579,35 @@
        "time": "2026-11-25T19:51:01+00:00",
        "outlets": 1,
        "new": false
+      },
+      {
+       "title": "BIS: The carrot, the stick and the yardstick – big techs’ implications for open finance",
+       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeEo1VE5TYnpoMHdVakRsY2tDcmg0VjNWbHd4QmxiV0E1RjEyU3RJUXltLUk0RWpibHdGazdsU29yd0ZNekdNUXFkekJmaTlMTmU1Z2s3d05NMXZjS1ZzTGRfLV9mbmNjZ3ljQldaTi05VHY5YmlDN1BBcnpDSmgwNndQWFhkQmNhQkV2dGQtN0wzWVJmNU9fcHpqYWlaTW5KUmdaNTEzWGtDQjNwS1RtUFJJSFE4NGpNYVhv?oc=5",
+       "source": "CMS.law",
+       "summary": "",
+       "time": "2026-11-27T08:00:00+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
+       "title": "FCA sets out next steps on Open Finance as regulatory plans gather pace",
+       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdElxUFZaOVVoalFxMnJVXzgyNDRYMmpxTG5hdFFQSXFUcExCemcwZUU4WWxDNVA0cHVNRWhsS251TXRubVh4ZHN2THpIcHp2bU9hSHBtaVY5U0hCMnBkSlVPNkw1R0JWcWE1d3hLMmhzdlRlQURnV3pENjA5bTFqZkYxaDRUbG9xdUc3THB2ei1LMlRYaGdWYVJOcnpCTWRpN0EzSERfMTBhZ2tLY1E?oc=5",
+       "source": "Open Banking Expo",
+       "summary": "",
+       "time": "2026-11-24T11:17:23+00:00",
+       "outlets": 1,
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "Open banking",
      "type": "feed"
     },
     {
-     "rate": 4.68,
-     "date": "2026-11-27",
-     "change_day_bp": 2.3,
-     "change_month_bp": 11.0,
+     "rate": 4.685,
+     "date": "2026-11-30",
+     "change_day_bp": 0.5,
+     "change_month_bp": 11.5,
      "month_start": "2026-11-02",
      "source": "Bank of England UK OIS (SONIA) spot curve, 2-year point",
      "link": "https://www.bankofengland.co.uk/statistics/yield-curves",
@@ -595,7 +669,7 @@
        "source": "London Evening Standard",
        "summary": "",
        "time": "2026-11-28T16:08:05+00:00",
-       "outlets": 1,
+       "outlets": 2,
        "new": false
       },
       {
@@ -715,6 +789,12 @@
        "link": "https://www.youtube.com/watch?v=G_FfByX4QBI",
        "time": "2026-11-29T18:38:49+00:00",
        "channel": "FORMULA 1"
+      },
+      {
+       "title": "Top 10 Onboards | 2026 Qatar Grand Prix | Qatar Airways",
+       "link": "https://www.youtube.com/watch?v=zUSvNB-JBL0",
+       "time": "2026-12-01T12:00:14+00:00",
+       "channel": "FORMULA 1"
       }
      ],
      "video": {
@@ -738,13 +818,24 @@
        "new": false
       },
       {
+       "title": "Manchester City 1-1 Fulham: Premier League – as it happened",
+       "link": "https://www.theguardian.com/football/live/2026/nov/21/manchester-city-v-fulham-premier-league-live",
+       "source": "The Guardian",
+       "summary": "Elliot Anderson cancelled out Rodrigo Muniz’s opener to rescue a point for hosts who were a long way from their best against spirited visitors Read Will Unwin’s match report from…",
+       "time": "2026-11-21T15:05:28+00:00",
+       "outlets": 1,
+       "older": true,
+       "new": false
+      },
+      {
        "title": "Have Fulham signed one of the bargains of the season?",
        "link": "https://www.bbc.co.uk/sport/football/videos/cxr5g8gqp0vpo?at_medium=RSS&at_campaign=rss",
        "source": "BBC Sport",
        "summary": "David Affengruber has caught the eye of Fulham fan John Charles",
        "time": "2026-11-24T10:58:13+00:00",
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "next": {
@@ -796,7 +887,7 @@
    "name": "4. Short-term interests",
    "blocks": [
     {
-     "updated": "2026-12-01T07:59+00:00",
+     "updated": "2026-12-01T12:11+00:00",
      "items": [
       {
        "id": "smeg-klf03",
@@ -817,7 +908,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-01T07:59+00:00",
+       "checked": "2026-12-01T12:11+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 109.48,
@@ -845,7 +936,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-01T07:59+00:00",
+       "checked": "2026-12-01T12:11+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 2399.0,
@@ -868,7 +959,7 @@
         "Reiss"
        ],
        "errors": [],
-       "checked": "2026-12-01T07:59+00:00",
+       "checked": "2026-12-01T12:11+00:00",
        "alerted_price": null,
        "history": {}
       },
@@ -891,7 +982,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-01T07:59+00:00",
+       "checked": "2026-12-01T12:11+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 60.0,
@@ -916,22 +1007,41 @@
     {
      "items": [
       {
-       "title": "FTSE 100 Closes 0.03% Lower as Housing Stocks Slide",
-       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdjBnNkV5SVBjRTBYMDJpdzZJZ0Z5WnFBZTE3dk1tN2lfV2UtalpRaGJuNnJIeC1wY1poWjIwOHZmVG8yc25vcVBzcDVUOVlCY2lHQzdpREQwY3JlVjJVYnVuaDY1U3hucTh5c0F1ajBTallNS19UcWZNYnB1V0l2ZW9UWVNBQms5ck51V0lBQndya3ZXeW5McnFqRFJQRkZtdjRjWmw3V3hZNEZMRXNENWZn?oc=5",
-       "source": "ad-hoc-news.de",
+       "title": "UK's FTSE 100 hits two-week high on miners, energy boost",
+       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSmRFdFdkeWI5eDVVSFB0dXJybXhEakNUN1M3cXhTLVNNZ1VZZlgxUlNwd3FrWW10TGE1Z1ZHaVdNX2JxTVB5dzl6aE5lUzhYaUVXd21oMXJyUzJCaGpmdmtKTHdaakwweW5sZDNKLUdidzNnTEhmRVdjY2pNeTYyVkpjUjdzSWRmT3JEQUNQb29FWTVPb0xtdm9HNzY?oc=5",
+       "source": "Reuters",
        "summary": "",
-       "time": "2026-11-30T21:43:29+00:00",
+       "time": "2026-12-01T10:51:22+00:00",
        "outlets": 2,
-       "new": false
+       "new": true
       },
       {
        "title": "Below-inflation public sector pay would be a 'disgrace', union says",
        "link": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss",
        "source": "BBC News",
        "summary": "The Treasury has warned government departments against offering more than they can afford next year.",
-       "time": "2026-12-01T09:17:47+00:00",
+       "time": "2026-12-01T09:43:07+00:00",
        "outlets": 1,
        "new": true
+      },
+      {
+       "title": "LONDON MARKET OPEN: FTSE 100 rises as miners lead gains",
+       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPd0R4Xy1pby1ZU3VQY0NfVVczN09DVjl4Wm43TmtnSHNFX0JtR0RhSm5Fd1JFOFZKV1lTS1MycjVYTmp6TWZ3S0g5VnItcGd2ZHJvVHhJdXd2WTZpTlotWjZBbHZYUVRvSWljTlRmYkZJT3B2NjFqTFBzWWRtSmdXcDlta3dtMUtqcjh4VWRaYU9rQll6SnZ4aGNQTF9NOUs2dU5jcw?oc=5",
+       "source": "London South East",
+       "summary": "",
+       "time": "2026-12-01T09:18:00+00:00",
+       "outlets": 2,
+       "new": true
+      },
+      {
+       "title": "FTSE 100 Closes 0.03% Lower as Housing Stocks Slide",
+       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdjBnNkV5SVBjRTBYMDJpdzZJZ0Z5WnFBZTE3dk1tN2lfV2UtalpRaGJuNnJIeC1wY1poWjIwOHZmVG8yc25vcVBzcDVUOVlCY2lHQzdpREQwY3JlVjJVYnVuaDY1U3hucTh5c0F1ajBTallNS19UcWZNYnB1V0l2ZW9UWVNBQms5ck51V0lBQndya3ZXeW5McnFqRFJQRkZtdjRjWmw3V3hZNEZMRXNENWZn?oc=5",
+       "source": "ad-hoc-news.de",
+       "summary": "",
+       "time": "2026-11-30T21:43:29+00:00",
+       "outlets": 2,
+       "new": false,
+       "earlier": true
       },
       {
        "title": "FTSE 100 Live: Stocks to rally as global investor appetite returns",
@@ -940,7 +1050,8 @@
        "summary": "",
        "time": "2026-12-01T06:43:05+00:00",
        "outlets": 1,
-       "new": true
+       "new": true,
+       "earlier": true
       },
       {
        "title": "Why are investors rushing into FTSE 100 stocks instead of AI?",
@@ -959,7 +1070,9 @@
    ]
   }
  ],
- "kept": [],
+ "kept": [
+  "Lenders"
+ ],
  "tips": {
   "claude": {
    "tip": "In the Claude mobile app, tap the microphone in the chat box to dictate your prompt instead of typing it. Claude still replies in text.",
