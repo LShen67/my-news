@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-12-01T15:09+00:00",
+ "updated": "2026-12-01T17:56+00:00",
  "sections": [
   {
    "name": "0. AI",
@@ -31,7 +31,7 @@
        "source": "The Independent",
        "summary": "",
        "time": "2026-11-30T14:44:00+00:00",
-       "outlets": 7,
+       "outlets": 2,
        "new": false
       }
      ],
@@ -41,35 +41,35 @@
        "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
        "time": "2026-11-12T20:10:59+00:00",
        "channel": "Claude",
-       "views": 985575
+       "views": 985837
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
        "time": "2026-11-23T16:56:38+00:00",
        "channel": "Claude",
-       "views": 614896
-      },
-      {
-       "title": "Introducing Claude Whiteboards, Sheets, and Data",
-       "link": "https://www.youtube.com/watch?v=YewAJPawE7I",
-       "time": "2026-11-10T17:26:09+00:00",
-       "channel": "Claude",
-       "views": 586985
-      },
-      {
-       "title": "Fable 5.2 or Opus? When to use each model in Claude Code",
-       "link": "https://www.youtube.com/watch?v=C33hJGt-ySg",
-       "time": "2026-11-11T17:30:20+00:00",
-       "channel": "Claude",
-       "views": 572121
+       "views": 617042
       },
       {
        "title": "Five brand new ways to use Claude at work",
        "link": "https://www.youtube.com/watch?v=t2Zo3YAJdj4",
        "time": "2026-11-18T18:39:05+00:00",
        "channel": "Claude",
-       "views": 417940
+       "views": 418122
+      },
+      {
+       "title": "Lessons from building agents on the Claude Platform",
+       "link": "https://www.youtube.com/watch?v=8Aoq6mJeAXI",
+       "time": "2026-11-24T17:01:50+00:00",
+       "channel": "Claude",
+       "views": 90896
+      },
+      {
+       "title": "When to use every Claude model",
+       "link": "https://www.youtube.com/watch?v=Esh-w8QVCpE",
+       "time": "2026-11-12T16:34:54+00:00",
+       "channel": "Claude",
+       "views": 37402
       }
      ],
      "video": {
@@ -77,7 +77,7 @@
       "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
       "time": "2026-11-12T20:10:59+00:00",
       "channel": "Claude",
-      "views": 985575
+      "views": 985837
      },
      "name": "Claude",
      "type": "claude"
@@ -94,13 +94,32 @@
        "new": false
       },
       {
+       "title": "UK’s ClearScore to Roll Out AI Agents to Help Users Tap Credit",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON0ozcDkzeVYtR1k1MEZiMHFKb2kxVjdIT05obHhVT0tqSFFsQ3JGc0ticy1vN2VpOUFULVNvTEZ6ckVBUHBXMTJXMEZmMmpSb01FSS11MjFtTWtjaDRxS09JYnVCWXIzOWcxVWdHUk9KbEZDT2Z6dEFlSllTM1ZDRTQzc2pnWDdLcGd4ODVrb2Npai1YaWdnWnNqMDlNdDN1VUJhcDJwZ2dJSWdWWEpKdl9OOA?oc=5",
+       "source": "Bloomberg.com",
+       "summary": "",
+       "time": "2026-12-01T07:00:00+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
+       "title": "ClearScore and Lloyds Banking Group Launch UK’s First AI-Driven Credit Card Application Journey",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc3VXU25DX0V5d3VDUHdQU3U0Y1RrRjNPMXR0YXFNaXJjeFhCbjdkelcwTU5IRjBGdU1VVzBXajJaZUtRLW0tMy1fRDBBODU2RzczTnpIVXFadzU5N1hjU1FjVndxUy1vcnl4X2piSHFDSUVVRzhFM1JrOXZIVlNiNHFkeUwxVGRIXzAtZUgzWU43R05rVlRWYzRkTHVqV0RqUXVQSU4yaWpGZUt1QU9IRlZDRQ?oc=5",
+       "source": "FF News",
+       "summary": "",
+       "time": "2026-12-01T14:44:40+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "Check the firm before you invest, FCA warns, as AI scams rise",
        "link": "https://www.fca.org.uk/news/press-releases/check-firm-you-invest-fca-warns-ai-scams-rise",
        "source": "FCA",
        "summary": "A third (33%) of UK adults say they have seen an investment promotion in the past year that they believe used artificial intelligence (AI), new research from the FCA shows.…",
        "time": "2026-11-26T09:16:00+00:00",
        "outlets": 3,
-       "new": false
+       "new": false,
+       "earlier": true
       },
       {
        "title": "AI agent orders pizza with no bank card in UK first",
@@ -109,7 +128,8 @@
        "summary": "",
        "time": "2026-11-28T10:26:00+00:00",
        "outlets": 2,
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "AI in lending & fintech",
@@ -176,16 +196,6 @@
        "new": true
       },
       {
-       "title": "Lendable Rebrands as Zable, Launches Credit Card",
-       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWVzZU53dzJ4STJGbXFMZUsyQUNzeGhPYXZrX3lqeWotY3ZSY21iZkd4bDdJRDB6d1JqZkdpekpjUElhcHBpUlpLY2NHVXNuVDl2bEpYX1JZU3VoVy1JclNOVXpyalVTLXJ6dmo1UWZGZ2xCVFo2T3lyS0lFcnlwTjNRQQ?oc=5",
-       "source": "Wisevoter",
-       "summary": "",
-       "time": "2026-11-26T11:18:01+00:00",
-       "outlets": 1,
-       "tag": "Zable (Lendable)",
-       "new": false
-      },
-      {
        "title": "Hull named cheapest UK location for moving costs – Zable",
        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQjJnbFdFdkpCZTdiUnVSRHlRdV9ZVFQ5WEYwaTNWaE5WUS1tZ2xmS2hqWFV1bEg1V3ZZTF8xOU02TzE0SEE4QnowY0dyQWtGLW4wb29tVENuYUxZd3JHZFRkaHFnVWRFT0JRZUNsbF8xcUlnMnduTTI2b0NFd28yT1owZllwMmw4SjVDc1Y4cWJQLWRYa3lvVQ?oc=5",
        "source": "The Intermediary",
@@ -196,6 +206,47 @@
        "new": false
       },
       {
+       "title": "Monzo Expands Multi-Currency Accounts to Eight Currencies for Personal and Business Users",
+       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVFE3TXRjYVpFSDJtdzhzWTBoWXM2MWR4UkZiTnd3LWtmME1qa0pnNVJTeHBlcUdGUTRKNmNmNmRSZms1ZFhzanN0eTFZTWEyUkNER3lvaVIwVXhZd2FjdXBBemFfY0RMNXVrTjN5T2wwVjllWkRTdFJvYlVIOTVBZzJjbnl5dnd1S1NUV28tVUJON3ZieTVOVm1GeUNhSjVjakk5Nzh4djE?oc=5",
+       "source": "FF News",
+       "summary": "",
+       "time": "2026-12-01T16:04:36+00:00",
+       "outlets": 4,
+       "tag": "Monzo",
+       "new": true
+      },
+      {
+       "title": "Revolut Launches First UK ATMs at London City Airport with Instant Card Dispensing",
+       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdUhxR3I0TXdOZGhRYVF5WHFCOEVrSVdXOVIybTJId2hCYmlBckpMc1pvN2FXU3BzaXNQd0QtOHB3aXVacmpOX28yUlBFSTd2cGdsQ3lUWjlBUWVlS3RpZWdKdzYzektTcVpNdmZRYnQxb2RuU2hyMkU0SlQwYm9kVjloSGdCQ2dCTUwwY2VLQU9CQQ?oc=5",
+       "source": "FF News",
+       "summary": "",
+       "time": "2026-12-01T13:39:36+00:00",
+       "outlets": 6,
+       "tag": "Revolut",
+       "new": false
+      },
+      {
+       "title": "Zilch Launches Zilch Pro Premium Tier Featuring Free Railcard and 4% Cashback",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV3NDRVgwa2szV1QwaXN1WGpnV1NkSDdyWWZDbDJjMHMzWWFuOXFrWEFaaENaY2gzMGYxenloWFNTNGdCZDVLOVNKb0Y1by1pMWliVXRJRDdnUm43LVFQVkZtWldzRFFDNjRjOFBXMHpHNXprVGRRNVhFNEFRbUxFN2UxdXViV3hYNG5Zb2pCNkY5RHhUb0JVSEx6QjJEdkhaRnVaVHU4RTRHQnpJWmNUWWxPWQ?oc=5",
+       "source": "FF News",
+       "summary": "",
+       "time": "2026-12-01T15:39:36+00:00",
+       "outlets": 1,
+       "tag": "Zilch",
+       "new": true
+      },
+      {
+       "title": "Lendable Rebrands as Zable, Launches Credit Card",
+       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWVzZU53dzJ4STJGbXFMZUsyQUNzeGhPYXZrX3lqeWotY3ZSY21iZkd4bDdJRDB6d1JqZkdpekpjUElhcHBpUlpLY2NHVXNuVDl2bEpYX1JZU3VoVy1JclNOVXpyalVTLXJ6dmo1UWZGZ2xCVFo2T3lyS0lFcnlwTjNRQQ?oc=5",
+       "source": "Wisevoter",
+       "summary": "",
+       "time": "2026-11-26T11:18:01+00:00",
+       "outlets": 1,
+       "tag": "Zable (Lendable)",
+       "new": false,
+       "earlier": true
+      },
+      {
        "title": "UK bank and building society satisfaction rankings 2026: Monzo leads, building societies outshine the high street",
        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMzdQRXJYcUtHUmRvWWpiQ2VSLVc0V255SW1PcVNfZE5MMElmMG03cDFJNGNJZ3V2d1dKaEZPYkgwVUl3Y3R6QnI0LURBNUlFSEdtVFFjdnFGQkZ6UkxGOXYzSk9ZcWh6b21vaW1ZOHFnakxIM2dYY0xSa0I4Vm1sbEo0QmM1REQySEIwa08yMA?oc=5",
        "source": "YouGov",
@@ -203,7 +254,8 @@
        "time": "2026-11-25T11:26:21+00:00",
        "outlets": 1,
        "tag": "Monzo",
-       "new": false
+       "new": false,
+       "earlier": true
       },
       {
        "title": "Revolut launches first UK ATMs at airport",
@@ -213,7 +265,8 @@
        "time": "2026-11-30T09:06:13+00:00",
        "outlets": 3,
        "tag": "Revolut",
-       "new": false
+       "new": false,
+       "earlier": true
       },
       {
        "title": "Zilch Launches Zilch Pro Membership With a Free Railcard and No Fees on Spending Abroad",
@@ -223,7 +276,8 @@
        "time": "2026-12-01T11:48:23+00:00",
        "outlets": 1,
        "tag": "Zilch",
-       "new": true
+       "new": true,
+       "earlier": true
       },
       {
        "title": "Zopa Bank joins Warm Homes Loan Scheme",
@@ -267,6 +321,16 @@
     },
     {
      "items": [
+      {
+       "title": "Statement of capital following an allotment of shares on 27 November 2026",
+       "link": "https://find-and-update.company-information.service.gov.uk/company/06160943/filing-history/MzU1ODc4OTg2MGFkaXF6a2N4/document?format=pdf&download=0",
+       "source": "Companies House · MONY Group plc",
+       "summary": "SH01",
+       "time": "2026-12-01T12:00:00+00:00",
+       "tag": "MONY Group",
+       "outlets": 1,
+       "new": true
+      },
       {
        "title": "Termination of appointment of Paul Alexander Cutter as a director on 27 November 2026",
        "link": "https://find-and-update.company-information.service.gov.uk/company/10627575/filing-history/MzU1ODU2MDM0OGFkaXF6a2N4/document?format=pdf&download=0",
@@ -316,16 +380,6 @@
        "tag": "MONY Group",
        "outlets": 1,
        "new": false
-      },
-      {
-       "title": "Statement of capital following an allotment of shares on 13 November 2026",
-       "link": "https://find-and-update.company-information.service.gov.uk/company/06160943/filing-history/MzU1NzU3MTAxOGFkaXF6a2N4/document?format=pdf&download=0",
-       "source": "Companies House · MONY Group plc",
-       "summary": "SH01",
-       "time": "2026-11-23T12:00:00+00:00",
-       "tag": "MONY Group",
-       "outlets": 1,
-       "new": true
       },
       {
        "title": "Full accounts made up to 28 February 2026",
@@ -388,6 +442,17 @@
        "new": true
       },
       {
+       "title": "Statement of capital following an allotment of shares on 13 November 2026",
+       "link": "https://find-and-update.company-information.service.gov.uk/company/06160943/filing-history/MzU1NzU3MTAxOGFkaXF6a2N4/document?format=pdf&download=0",
+       "source": "Companies House · MONY Group plc",
+       "summary": "SH01",
+       "time": "2026-11-23T12:00:00+00:00",
+       "tag": "MONY Group",
+       "outlets": 1,
+       "new": true,
+       "earlier": true
+      },
+      {
        "title": "Cancellation of shares. Statement of capital on 10 July 2026",
        "link": "https://find-and-update.company-information.service.gov.uk/company/06160943/filing-history/MzU1ODQwMzg2NmFkaXF6a2N4/document?format=pdf&download=0",
        "source": "Companies House · MONY Group plc",
@@ -439,6 +504,47 @@
     {
      "items": [
       {
+       "title": "ClearScore tests AI for Lloyds credit cards, Bloomberg reports",
+       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOWlkRE1XNkRleWpZZHIxbjloT0lKNlNrQXFwcFpDSDRpYkpvcUx1Y2wwV08tLTI0b1BWOXg4U3NPd3dmbVRZQVFGWVNXNWxfaW42QU41NXlMUl81elNzYk9GSDdfbHlHa0UtS0R6WlBPTUlrOU42djc3dUJRQk44b0UxaUFvVVp2VzRF?oc=5",
+       "source": "RuntimeWire",
+       "summary": "",
+       "time": "2026-12-01T07:24:42+00:00",
+       "outlets": 1,
+       "tag": "ClearScore",
+       "new": true
+      },
+      {
+       "title": "MONY Group plc (MONYL.XC) balance sheet",
+       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvOVpFWDBpaTFPNDNBb3UzaHcyWlV4QmJfT3dfRE1CN0h5enJwOURiVEVVS2dxOU1yNHJMNTdQUVp6RENLa2M2Nkh6YU5KcmNITUk4Q25odFMyQTJOVzdibTlRcE80TjltaFE?oc=5",
+       "source": "Yahoo Finance Australia",
+       "summary": "",
+       "time": "2026-11-27T16:29:58+00:00",
+       "outlets": 1,
+       "tag": "MONY Group",
+       "new": true
+      },
+      {
+       "title": "Experian H1 FY27 slides: strong growth, AI gains offset by mortgage drag",
+       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMzVzcjcwZVlkazdwaTNJc1owXzNiYWF5TVFGa1FuRjZlQlZCbjI2LTQ0SjhxSXkyRUpKQ3VENFpaUnFyN1dndlhkUXgweTVCUGdJWTJnU3RlU2labzEycTJmTTRWV3dnLTZMQXFUcjNBUzJqTlBFd1hseVRFTnNHYlQ1ZHhRQWpmcGdtaFhweXdUSXhWMmVzd3BJYjI4NVJvakY5SzJ0OVpCOEExMlVkY05CLWh1WG1ha00xYnVhdDE5ekpkbGc?oc=5",
+       "source": "Investing.com",
+       "summary": "",
+       "time": "2026-11-18T11:17:37+00:00",
+       "outlets": 1,
+       "older": true,
+       "tag": "Experian",
+       "new": false
+      },
+      {
+       "title": "How does Compare the Market run AI agents on Databricks inside FCA-regulated insurance quotes?",
+       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMFZJY2lpTHkteF9wTUNvZXk3QTBsWFh5SC1TU0t2U1BocFN4SkdiaXNqdzZWWnRTYXp0Q0lQRlBIMXBSaHJJTGx3YTN6N2poX0NqcTgtOUd1YmU3c05DYVNjSnFneV9xOGFrZE9xQTdLLU9JZENPNGc4OXg4TU56YWNCbkt2Sm8xMTZydjdxb19kSk5CT2lNOUtOcXJMX0JNUWpqR1dHOERNUEhEV1E?oc=5",
+       "source": "Diginomica",
+       "summary": "",
+       "time": "2026-11-24T18:28:30+00:00",
+       "outlets": 1,
+       "tag": "Compare the Market",
+       "new": false
+      },
+      {
        "title": "UK’s ClearScore to Roll Out AI Agents to Help Users Tap Credit",
        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON0ozcDkzeVYtR1k1MEZiMHFKb2kxVjdIT05obHhVT0tqSFFsQ3JGc0ticy1vN2VpOUFULVNvTEZ6ckVBUHBXMTJXMEZmMmpSb01FSS11MjFtTWtjaDRxS09JYnVCWXIzOWcxVWdHUk9KbEZDT2Z6dEFlSllTM1ZDRTQzc2pnWDdLcGd4ODVrb2Npai1YaWdnWnNqMDlNdDN1VUJhcDJwZ2dJSWdWWEpKdl9OOA?oc=5",
        "source": "Bloomberg.com",
@@ -467,17 +573,8 @@
        "outlets": 1,
        "older": true,
        "tag": "Experian",
-       "new": false
-      },
-      {
-       "title": "How does Compare the Market run AI agents on Databricks inside FCA-regulated insurance quotes?",
-       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMFZJY2lpTHkteF9wTUNvZXk3QTBsWFh5SC1TU0t2U1BocFN4SkdiaXNqdzZWWnRTYXp0Q0lQRlBIMXBSaHJJTGx3YTN6N2poX0NqcTgtOUd1YmU3c05DYVNjSnFneV9xOGFrZE9xQTdLLU9JZENPNGc4OXg4TU56YWNCbkt2Sm8xMTZydjdxb19kSk5CT2lNOUtOcXJMX0JNUWpqR1dHOERNUEhEV1E?oc=5",
-       "source": "Diginomica",
-       "summary": "",
-       "time": "2026-11-24T18:28:30+00:00",
-       "outlets": 1,
-       "tag": "Compare the Market",
-       "new": false
+       "new": false,
+       "earlier": true
       },
       {
        "title": "ClearScore adds Tembo advice to homebuying and remortgage service",
@@ -489,18 +586,6 @@
        "tag": "ClearScore",
        "new": true,
        "earlier": true
-      },
-      {
-       "title": "Experian H1 FY27 slides: strong growth, AI gains offset by mortgage drag",
-       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMzVzcjcwZVlkazdwaTNJc1owXzNiYWF5TVFGa1FuRjZlQlZCbjI2LTQ0SjhxSXkyRUpKQ3VENFpaUnFyN1dndlhkUXgweTVCUGdJWTJnU3RlU2labzEycTJmTTRWV3dnLTZMQXFUcjNBUzJqTlBFd1hseVRFTnNHYlQ1ZHhRQWpmcGdtaFhweXdUSXhWMmVzd3BJYjI4NVJvakY5SzJ0OVpCOEExMlVkY05CLWh1WG1ha00xYnVhdDE5ekpkbGc?oc=5",
-       "source": "Investing.com",
-       "summary": "",
-       "time": "2026-11-18T11:17:37+00:00",
-       "outlets": 1,
-       "older": true,
-       "tag": "Experian",
-       "new": false,
-       "earlier": true
       }
      ],
      "note": "No news in the last 14 days for: none",
@@ -510,13 +595,41 @@
     {
      "items": [
       {
+       "title": "Equifax $100 mn settlement: 4 mn consumers eligible for payments up to $280",
+       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVFp2NDBzYXh0eWRiZk5GcFMycWNSVS1HX2Zlemp4QWR3Qlp3R2VlSUZVSFp1cm11TGl5aFhCZmpkUWRWbFpSRE9MRm95R1BTTjhUZnYySDRZc0o4RjE2dHRHWmUwalNCM2hlYThPY3ZfQlJGRHVmcWhQYTcyMEhaTmRIZmhOb01KQVlIc0lTMnZBQ0tPaFJwNUtLVzlLLUM2?oc=5",
+       "source": "Beinsure",
+       "summary": "",
+       "time": "2026-12-01T16:51:24+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
+       "title": "Is the Equifax $100 million settlement the 2017 data breach settlement? No, it's a separate case",
+       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNN1pTa2w2SDZYRktsZEI4VTZWWkpoakgzVXJPemZjakZyMWVKbUNSNTliU0NGeGs1QTY1RUJ5RjhYeTNnT2I0dDM2anFaTzJhU2VLRmEtQW1iOFo1eGl2alUwUXg1ZGM0VkpOdHRTMTA2X2FsMEpONFJjV0tadDJFUUdqemF1Zm5fVTIxSGxDV1JVemJCdFZtUzFqY2RfMl9reEdaRA?oc=5",
+       "source": "Nacionale",
+       "summary": "",
+       "time": "2026-12-01T01:30:00+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
+       "title": "Who qualifies for the Equifax $100 million settlement? People notified about a 2022 score error, by Dec. 28",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOTV1czgxMk94Nk9sbE5iNnZOLXA2UTVuNVhoU2EzLXlTZU52aU1QVkt0Vl9qRVJqN1k1TU8zNlVyV2VaZTNHNHJQWkRFMDBsdFRBVDZCVzJwWnNtNFJ4U3hoLVRKUHNnX25Sb3NNbnJzaGZBMzJZakxhSWNSWC1Cb3hUazNQcEpIaEVDenVqY3ZrX0VQNlUxSE0tZWc3NnZhOHZxT0sxeGh5X2FUWDdJNjAyQQ?oc=5",
+       "source": "Nacionale",
+       "summary": "",
+       "time": "2026-12-01T00:29:00+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "Experian launches Cashflow Data Bureau to support UK lending decisions",
        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTHFPYWg1Tjl1bGkxY1NINzRjM1dXQ19QZVRaSU5OdW9LRmItY05WY2Z6WlRSdVVpVUw0ODIycDdwaTdFc0Z5Ukw2RkZWc3VGMzAtUlRIejdPZS1pTW95ZUczTXRFUGtTQTZTOVJHNDVDUklwQWt1NUhhOXhYcElMNGxCblFoWTZNNEZDTy1ldGlXSHBXLW9BYzVjdHI1Y19vS3dzUkJpYnpOMlRa?oc=5",
        "source": "Open Banking Expo",
        "summary": "",
        "time": "2026-11-24T16:02:25+00:00",
        "outlets": 3,
-       "new": false
+       "new": false,
+       "earlier": true
       },
       {
        "title": "Is the Equifax settlement email legit? The $100 million notice is real: how to check yours before Dec. 28",
@@ -525,7 +638,8 @@
        "summary": "",
        "time": "2026-12-01T10:36:47+00:00",
        "outlets": 1,
-       "new": true
+       "new": true,
+       "earlier": true
       },
       {
        "title": "Equifax Settlement Gives Consumers Until Dec. 28 to File Claims",
@@ -534,7 +648,8 @@
        "summary": "",
        "time": "2026-11-30T23:38:00+00:00",
        "outlets": 1,
-       "new": true
+       "new": true,
+       "earlier": true
       },
       {
        "title": "Equifax settlement claim could pay you up to $280. How to check.",
@@ -564,6 +679,15 @@
     {
      "items": [
       {
+       "title": "Open Finance risk: Seven things that happened in November you need to know about",
+       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOVZNSzBSUjQzVVZIMGpRZXBWVmZiVzMyNFZnRnRMRXNVVWZ4MFc4bTBhY1NDYTI1SmJpaVVJMXhRQUREWkh0SkVzZ1d4b2diRTdNMkRWcWRMdUx4MEZYc1NhZ2pYdlhpOEM2X2dzLVIyYWs3VVBuS2FqUjd6bkpBNkt3dFRhRVdaZVRhbzdiWm1LeXdVcWViOHhxeWxWX3R1VzdrWWJlVElRRUVRd0NvR0tDYUJ5WjN2b2RvZ1NR?oc=5",
+       "source": "Open Banking Expo",
+       "summary": "",
+       "time": "2026-12-01T13:18:45+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "Beyond efficiency: How AI and Open Finance could transform the future of banking",
        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObm9fdmlPUk9zUEM2RzVTZXJRd2hJdi05WHU0WGRfM2VULU85LVE2eVRjOUxLNHNQaTRpNWFYZHJuYnZOUkFfX1hjNHljRUhXU0J6SEx3d1VfWXExVW5HdENQaUFGak4xallJYXpsZ284MHZQbldNQWRuWXd1NGxacGlFc3FuTmdlVlh3SFBHd1FYbnpybVcyWEdOSjlCYUxPOWVrb1dtZmlmTGJ5RHJUVFNCSlpDdHNM?oc=5",
        "source": "Open Banking Expo",
@@ -588,7 +712,8 @@
        "summary": "",
        "time": "2026-11-27T08:00:00+00:00",
        "outlets": 1,
-       "new": true
+       "new": true,
+       "earlier": true
       },
       {
        "title": "FCA sets out next steps on Open Finance as regulatory plans gather pace",
@@ -674,11 +799,20 @@
        "new": false
       },
       {
+       "title": "How transformation of Regent Street could ‘breathe new life’ into Soho",
+       "link": "https://www.standard.co.uk/news/london/regent-street-transformation-crown-estate-westminster-council-b1307239.html",
+       "source": "Evening Standard",
+       "summary": "Waterloo Place, Piccadilly Circus, Regent Street St James’s and All Souls Church could all get a makeover",
+       "time": "2026-12-01T16:53:36+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "Party time! Oxford Street pedestrianisation gives London’s nightlife massive shot in the arm",
        "link": "https://www.standard.co.uk/news/london/oxford-street-shop-bars-restaurants-visitors-rise-pedestrianisation-b1307164.html",
        "source": "Evening Standard",
        "summary": "Visitor numbers after 6pm surge to three million in weeks after traffic ban",
-       "time": "2026-12-01T13:13:44+00:00",
+       "time": "2026-12-01T16:55:40+00:00",
        "outlets": 1,
        "new": true
       },
@@ -689,7 +823,8 @@
        "summary": "",
        "time": "2026-11-25T12:06:51+00:00",
        "outlets": 2,
-       "new": false
+       "new": false,
+       "earlier": true
       },
       {
        "title": "Beatles attraction at former Apple Corps HQ where the band played final public concert approved by London’s Westminster City Council",
@@ -754,6 +889,15 @@
        "new": false
       },
       {
+       "title": "Antonelli-Russell fight at Qatar GP gave Wolff flashbacks to 2016",
+       "link": "https://www.autosport.com/f1/news/antonelli-russell-qatar-gp-fight-gave-wolff-flashbacks-to-2016/10879725/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+       "source": "Autosport",
+       "summary": "Mercedes Formula 1 boss Toto Wolff stopped Kimi Antonelli attacking team-mate George Russell at the Qatar Grand Prix - as it reminded him of the infamous Lewis Hamilton and NIco…",
+       "time": "2026-12-01T17:00:38+00:00",
+       "outlets": 2,
+       "new": true
+      },
+      {
        "title": "George Russell cools Max Verstappen feud by admitting: ‘It was quite amusing’",
        "link": "https://www.theguardian.com/sport/2026/nov/26/ill-do-my-talking-on-the-track-says-russell-after-verstappen-jibe",
        "source": "The Guardian",
@@ -769,7 +913,8 @@
        "summary": "Kimi Antonelli beats George Russell in a private Mercedes battle for victory in the Qatar after the Briton was delayed by car damage.",
        "time": "2026-11-29T18:40:36+00:00",
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "next": {
@@ -1032,7 +1177,7 @@
        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSmRFdFdkeWI5eDVVSFB0dXJybXhEakNUN1M3cXhTLVNNZ1VZZlgxUlNwd3FrWW10TGE1Z1ZHaVdNX2JxTVB5dzl6aE5lUzhYaUVXd21oMXJyUzJCaGpmdmtKTHdaakwweW5sZDNKLUdidzNnTEhmRVdjY2pNeTYyVkpjUjdzSWRmT3JEQUNQb29FWTVPb0xtdm9HNzY?oc=5",
        "source": "Reuters",
        "summary": "",
-       "time": "2026-12-01T10:51:22+00:00",
+       "time": "2026-12-01T16:56:56+00:00",
        "outlets": 2,
        "new": true
       },
@@ -1041,7 +1186,16 @@
        "link": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss",
        "source": "BBC News",
        "summary": "The Treasury has warned government departments against offering more than they can afford next year.",
-       "time": "2026-12-01T09:43:07+00:00",
+       "time": "2026-12-01T16:46:54+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
+       "title": "Labour must act to save FTSE 100, warns London stock market boss",
+       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPanZRNXJrRng4YVFNd1Brbm1VSGRQTTBDdVFONUw5bnZ4Z2ZpV2lfYW9KbmdUT1A2YlBEVElEQTN0VS1meHp3OTVDNFk3d2Nra1hFSk53SXBlczF3aU9neDlhbF9GOVo2QWhNQ0plN3hVdjFFRDBmR1lrZ0J6dy1EN3pnZW40R3pk?oc=5",
+       "source": "The Telegraph",
+       "summary": "",
+       "time": "2026-12-01T14:07:00+00:00",
        "outlets": 1,
        "new": true
       },
@@ -1052,7 +1206,8 @@
        "summary": "",
        "time": "2026-12-01T09:18:00+00:00",
        "outlets": 2,
-       "new": true
+       "new": true,
+       "earlier": true
       },
       {
        "title": "FTSE 100 Closes 0.03% Lower as Housing Stocks Slide",
@@ -1091,7 +1246,9 @@
    ]
   }
  ],
- "kept": [],
+ "kept": [
+  "Price comparison & credit marketplaces"
+ ],
  "tips": {
   "claude": {
    "tip": "In the Claude mobile app, tap the microphone in the chat box to dictate your prompt instead of typing it. Claude still replies in text.",
