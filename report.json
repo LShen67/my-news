@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-12-01T17:56+00:00",
+ "updated": "2026-12-01T19:57+00:00",
  "sections": [
   {
    "name": "0. AI",
@@ -8,20 +8,20 @@
     {
      "items": [
       {
-       "title": "Projects (beta) for Team and Enterprise plans",
+       "title": "Time spent in your monthly recap",
        "link": "https://support.claude.com/en/articles/12138966-release-notes",
        "source": "Claude release notes",
-       "summary": "The new version of projects is now in beta on Team and Enterprise plans. Users can hand Claude a stream of related work in one conversation, and an owner turns it on in…",
-       "time": "2026-11-30T12:00:00+00:00",
+       "summary": "The monthly recap on the Reflect page in Settings now shows an estimate of your time with Claude, for days starting from November 22, 2026. For more information, see See your…",
+       "time": "2026-12-01T12:00:00+00:00",
        "outlets": 1,
        "new": false
       },
       {
-       "title": "Monthly recap is out of beta",
+       "title": "Claude for Apple Watch",
        "link": "https://support.claude.com/en/articles/12138966-release-notes",
        "source": "Claude release notes",
-       "summary": "The monthly recap (Reflect, in Settings) is now out of beta for Free, Pro, Max, and Ultra plans on the web, Claude Desktop, and Claude for iOS and Android. Recaps can now draw on…",
-       "time": "2026-11-24T12:00:00+00:00",
+       "summary": "You can now have voice conversations with Claude from your Apple Watch. Claude for Apple Watch is available on all plans (Free, Pro, Max, Ultra, Team, and Enterprise). It's off by…",
+       "time": "2026-12-01T12:00:00+00:00",
        "outlets": 1,
        "new": false
       },
@@ -41,35 +41,35 @@
        "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
        "time": "2026-11-12T20:10:59+00:00",
        "channel": "Claude",
-       "views": 985837
+       "views": 986623
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
        "time": "2026-11-23T16:56:38+00:00",
        "channel": "Claude",
-       "views": 617042
+       "views": 623221
       },
       {
        "title": "Five brand new ways to use Claude at work",
        "link": "https://www.youtube.com/watch?v=t2Zo3YAJdj4",
        "time": "2026-11-18T18:39:05+00:00",
        "channel": "Claude",
-       "views": 418122
+       "views": 418694
       },
       {
        "title": "Lessons from building agents on the Claude Platform",
        "link": "https://www.youtube.com/watch?v=8Aoq6mJeAXI",
        "time": "2026-11-24T17:01:50+00:00",
        "channel": "Claude",
-       "views": 90896
+       "views": 91387
       },
       {
        "title": "When to use every Claude model",
        "link": "https://www.youtube.com/watch?v=Esh-w8QVCpE",
        "time": "2026-11-12T16:34:54+00:00",
        "channel": "Claude",
-       "views": 37402
+       "views": 37413
       }
      ],
      "video": {
@@ -77,7 +77,7 @@
       "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
       "time": "2026-11-12T20:10:59+00:00",
       "channel": "Claude",
-      "views": 985837
+      "views": 986623
      },
      "name": "Claude",
      "type": "claude"
@@ -340,14 +340,14 @@
     {
      "items": [
       {
-       "title": "ClearScore tests AI for Lloyds credit cards, Bloomberg reports",
-       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOWlkRE1XNkRleWpZZHIxbjloT0lKNlNrQXFwcFpDSDRpYkpvcUx1Y2wwV08tLTI0b1BWOXg4U3NPd3dmbVRZQVFGWVNXNWxfaW42QU41NXlMUl81elNzYk9GSDdfbHlHa0UtS0R6WlBPTUlrOU42djc3dUJRQk44b0UxaUFvVVp2VzRF?oc=5",
-       "source": "RuntimeWire",
+       "title": "ClearScore picks Tembo for mortgage advice",
+       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1SN08wb1NMNnI0NnRzUG1WNkN3aV9BelN0SzE0dlNJU0hoNzdqM3VMYURGNzNwZWhKRU9jdjhsRjJNMEZKRU5UWmdoWTk2WmlZR1FpeUZLTnRNSlVpUjJhc094TURaZVhVYlJsN09JM1pONWJBLWc?oc=5",
+       "source": "IFA Magazine",
        "summary": "",
-       "time": "2026-12-01T07:24:42+00:00",
+       "time": "2026-12-01T15:03:10+00:00",
        "outlets": 1,
        "tag": "ClearScore",
-       "new": true
+       "new": false
       },
       {
        "title": "MONY Group plc (MONYL.XC) balance sheet",
@@ -371,34 +371,14 @@
        "new": false
       },
       {
-       "title": "How does Compare the Market run AI agents on Databricks inside FCA-regulated insurance quotes?",
-       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMFZJY2lpTHkteF9wTUNvZXk3QTBsWFh5SC1TU0t2U1BocFN4SkdiaXNqdzZWWnRTYXp0Q0lQRlBIMXBSaHJJTGx3YTN6N2poX0NqcTgtOUd1YmU3c05DYVNjSnFneV9xOGFrZE9xQTdLLU9JZENPNGc4OXg4TU56YWNCbkt2Sm8xMTZydjdxb19kSk5CT2lNOUtOcXJMX0JNUWpqR1dHOERNUEhEV1E?oc=5",
-       "source": "Diginomica",
+       "title": "Compare the Market says AI has made data teams 600% faster",
+       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMDRNNVdWcnNXNFE1ajY5YndTdkYtek1NeGlUMGV3MFliRXRpblhpX2taVHZuNlB6cTcySEVWcmI0cm9YRzcxYzdQckFGOGNKUzVfWHJuNU4wSVdHX2pXcHNKbXdTZ3FWeXZkMTkzQ29xenJfNmRET2RNTlZGR0xTcjVaUXFWNHNHSDhVOW1LUDhqX0N0RFlZNEhFWktzdVZGWGc?oc=5",
+       "source": "Computing UK",
        "summary": "",
-       "time": "2026-11-24T18:28:30+00:00",
+       "time": "2026-12-01T09:23:04+00:00",
        "outlets": 1,
        "tag": "Compare the Market",
-       "new": false
-      },
-      {
-       "title": "UK’s ClearScore to Roll Out AI Agents to Help Users Tap Credit",
-       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON0ozcDkzeVYtR1k1MEZiMHFKb2kxVjdIT05obHhVT0tqSFFsQ3JGc0ticy1vN2VpOUFULVNvTEZ6ckVBUHBXMTJXMEZmMmpSb01FSS11MjFtTWtjaDRxS09JYnVCWXIzOWcxVWdHUk9KbEZDT2Z6dEFlSllTM1ZDRTQzc2pnWDdLcGd4ODVrb2Npai1YaWdnWnNqMDlNdDN1VUJhcDJwZ2dJSWdWWEpKdl9OOA?oc=5",
-       "source": "Bloomberg.com",
-       "summary": "",
-       "time": "2026-12-01T07:00:00+00:00",
-       "outlets": 1,
-       "tag": "ClearScore",
        "new": true
-      },
-      {
-       "title": "Lassie launches on MoneySuperMarket in exclusive price comparison partnership",
-       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdHdqNV9GZ2QxV0kwdk5VM2FDd21Lb202T0pZT216dVZETkZjbklwd2RNTnlTM21aWWpGUENKcUhWTW5pNXprdzdqR1lIc2lPelloUnBvd054STkydlVteGlGanBzMkVxb2VqeEF6dy14SWZZcDdXM25GN0dySTN4UTNrWHFnWXJ0Y2FpcEhncEkwV2FhVElNYWpiRVlHdzlwNkdzcnZPV0ZUY05feXBuVjJR?oc=5",
-       "source": "Pet Gazette",
-       "summary": "",
-       "time": "2026-11-24T17:10:52+00:00",
-       "outlets": 1,
-       "tag": "MONY Group",
-       "new": false
       }
      ],
      "note": "No news in the last 14 days for: none",
@@ -744,7 +724,7 @@
    "name": "4. Short-term interests",
    "blocks": [
     {
-     "updated": "2026-12-01T12:11+00:00",
+     "updated": "2026-12-01T19:57+00:00",
      "items": [
       {
        "id": "smeg-klf03",
@@ -755,17 +735,17 @@
        "note": null,
        "link": "https://pricespy.co.uk/product.php?p=4566568",
        "best": {
-        "retailer": "Debenhams",
-        "price": 109.48,
+        "retailer": "Harvey Norman",
+        "price": 119.0,
         "was": null,
-        "delivery": "delivery: see checkout",
-        "link": "https://pricespy.co.uk/go-to-shop/15112/offer/M8017709227821?client_id=1551",
-        "detail": "Smeg 50's Style Kettle in Black"
+        "delivery": "free delivery",
+        "link": "https://pricespy.co.uk/go-to-shop/42207/offer/45477581160597?client_id=1551",
+        "detail": "Smeg 50's Style 1.7L Electric Kettle | KLF03CHMUK | Champagne"
        },
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-01T12:11+00:00",
+       "checked": "2026-12-01T19:57+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 109.48,
@@ -793,7 +773,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-01T12:11+00:00",
+       "checked": "2026-12-01T19:57+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 2399.0,
@@ -816,7 +796,7 @@
         "Reiss"
        ],
        "errors": [],
-       "checked": "2026-12-01T12:11+00:00",
+       "checked": "2026-12-01T19:57+00:00",
        "alerted_price": null,
        "history": {}
       },
@@ -839,7 +819,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-01T12:11+00:00",
+       "checked": "2026-12-01T19:57+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 60.0,
@@ -897,9 +877,7 @@
    ]
   }
  ],
- "kept": [
-  "Price comparison & credit marketplaces"
- ],
+ "kept": [],
  "tips": {
   "claude": {
    "tip": "In the Claude mobile app, tap the microphone in the chat box to dictate your prompt instead of typing it. Claude still replies in text.",
