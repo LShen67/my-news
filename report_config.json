@@ -455,6 +455,7 @@
         {
           "name": "Companies House filings",
           "type": "companies_house",
+          "full_detail": ["Intriva", "Fluro"],
           "days": 30,
           "limit": 12,
           "per_company": 2,

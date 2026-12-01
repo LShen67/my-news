@@ -725,15 +725,20 @@ def block_companies_house(b):
             failed.append(c["name"])
             continue
         n = 0
+        full = c["name"] in b.get("full_detail", [])  # e.g. Intriva and Fluro: every kind of filing, with links
         for f in data.get("items", []):
             if f.get("date", "") < cut or f.get("category") not in b["categories"]:
                 continue
             if any(x in ch_text(f).lower() for x in b.get("skip_text", [])):  # routine filings
                 continue
+            # Everyone else: only people changes (director appointments and resignations), headline only
+            if not full and not (f.get("category") == "officers" and f.get("type", "")[:2] in ("AP", "TM")):
+                continue
             tid = f.get("transaction_id")
             link = (CH_SITE + "/company/%s/filing-history/%s/document?format=pdf&download=0" % (c["number"], tid) if tid
                     else CH_SITE + "/company/%s/filing-history" % c["number"])
-            items.append({"title": ch_text(f), "link": link, "source": "Companies House · " + c["entity"],
+            items.append({"title": ch_text(f), "link": link if full else "", "key": "ch:%s:%s" % (c["number"], tid or f.get("date")),
+                          "source": "Companies House · " + c["entity"],
                           "summary": f.get("type", ""), "time": f["date"] + "T12:00:00+00:00", "tag": c["name"], "outlets": 1,
                           "_prio": c.get("priority", 1)})
             n += 1
@@ -750,7 +755,8 @@ def block_companies_house(b):
     for i in items:
         i.pop("_prio", None)
     return {"items": items,
-            "note": "Filings in the last %d days: accounts, directors, charges, capital and name changes." % b.get("days", 30)}
+            "note": "Last %d days: director changes for each company; every filing, with links, for %s." % (
+                b.get("days", 30), " and ".join(b.get("full_detail", [])) or "none")}
 
 
 def block_prices(b):
@@ -927,11 +933,11 @@ def mark_new(out):
                 if not i.get("title"):
                     continue
                 if earlier and (i.get("source") or "").startswith("Companies House"):
-                    i["new"] = i.get("link") not in links  # filings: by link (two companies can file the same wording)
+                    i["new"] = (i.get("link") or i.get("key")) not in links  # filings: by link/id (two companies can file the same wording)
                 elif earlier:  # nothing to compare with on the very first day
                     w = headline_words(i["title"])
                     i["new"] = i.get("link") not in links and not any(same_story(w, x) for x in words)
-                shown["links"].append(i.get("link"))
+                shown["links"].append(i.get("link") or i.get("key"))
                 shown["titles"].append(i["title"])
     # Keep every story shown at any point today (the news refreshes hourly), so tomorrow's NEW badges
     # compare with everything you could have seen today, not only the last update

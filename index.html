@@ -285,7 +285,7 @@
   var PAYWALL = /financial times|^ft\b|ft\.com|the times|sunday times|telegraph|economist|bloomberg|wall street journal|wsj|the athletic|investors chronicle|business insider|barron/i;
   var CAN_SHARE = !!(navigator.share);
   function shareBtn(it) {
-    return CAN_SHARE ? ' · <button class="share" type="button" data-share="' + esc(it.link) + '" data-title="' + esc(it.title) + '">Share</button>' : '';
+    return CAN_SHARE && it.link ? ' · <button class="share" type="button" data-share="' + esc(it.link) + '" data-title="' + esc(it.title) + '">Share</button>' : '';
   }
 
   function items(list) {
@@ -301,10 +301,11 @@
       }
       var extra = i >= 2 && !it['new'];  // on phones only the top 2 (and any NEW) show until "+ more" is tapped
       if (extra) { hidden++; }
-      h += '<div class="item' + (extra ? ' extra' : '') + (READ[it.link] ? ' read' : '') + '"><a class="item-link" href="' + esc(it.link) + '" target="_blank" rel="noopener">' +
+      if (!it.link) { ctl = ''; }  // headline only (e.g. Companies House director changes): no link, AI or Share
+      h += '<div class="item' + (extra ? ' extra' : '') + (it.link && READ[it.link] ? ' read' : '') + '">' + (it.link ? '<a class="item-link" href="' + esc(it.link) + '" target="_blank" rel="noopener">' : '<span class="item-link">') +
         (it['new'] ? '<span class="new">NEW</span>' : '') +
         (it.tag ? '<span class="tag">' + esc(it.tag) + '</span>' : '') +
-        '<span class="title">' + esc(it.title) + '</span>' + (it.source === 'Claude release notes' && it.summary ? '<span class="meta">' + esc(it.summary) + '</span>' : '') + '</a>' +
+        '<span class="title">' + esc(it.title) + '</span>' + (it.source === 'Claude release notes' && it.summary ? '<span class="meta">' + esc(it.summary) + '</span>' : '') + (it.link ? '</a>' : '</span>') +
         '<span class="meta">' + (PAYWALL.test(it.source || '') ? '🔒 ' : '') + esc(it.source) + (it.time ? ' · ' + ago(it.time) : '') +
         (it.older ? ' · <span class="older">older</span>' : '') +
         (it.earlier && VIEW_DATE ? ' · <span class="older">earlier that day</span>' : '') +
@@ -822,7 +823,7 @@
             var its = secs[i].blocks[j].items || [];
             for (var k = 0; k < its.length; k++) {
               var it = its[k], hay = ((it.title || '') + ' ' + (it.source || '') + ' ' + (it.tag || '')).toLowerCase();
-              if (it.link && hay.indexOf(q) >= 0 && !seen[it.link]) { seen[it.link] = 1; hits.push({ it: it, box: secs[i].blocks[j].name }); }
+              var id = it.link || it.key; if (id && hay.indexOf(q) >= 0 && !seen[id]) { seen[id] = 1; hits.push({ it: it, box: secs[i].blocks[j].name }); }
             }
           }
         }
@@ -830,7 +831,7 @@
       var h = '<p class="note">' + hits.length + ' result' + (hits.length === 1 ? '' : 's') + ' for "' + esc(q) + '" in the last 14 days</p>';
       for (var n = 0; n < hits.length && n < 40; n++) {
         var x = hits[n].it;
-        h += '<div class="item"><a class="item-link" href="' + esc(x.link) + '" target="_blank" rel="noopener"><span class="title">' + esc(x.title) + '</span></a>' +
+        h += '<div class="item">' + (x.link ? '<a class="item-link" href="' + esc(x.link) + '" target="_blank" rel="noopener"><span class="title">' + esc(x.title) + '</span></a>' : '<span class="item-link"><span class="title">' + esc(x.title) + '</span></span>') +
           '<span class="meta">' + esc(x.source) + (x.time ? ' · ' + day(x.time) : '') + ' · ' + esc(hits[n].box) + '</span></div>';
       }
       out.innerHTML = h;
