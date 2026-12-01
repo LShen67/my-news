@@ -198,7 +198,7 @@
           "companies": [
             {
               "name": "Zopa",
-              "q": "\"Zopa\" bank OR loans",
+              "q": "\"Zopa\" (bank OR loans)",
               "title_must": [
                 "zopa"
               ],
@@ -206,7 +206,7 @@
             },
             {
               "name": "Zable (Lendable)",
-              "q": "\"Zable\" OR \"Lendable\" lender OR loans OR \"credit card\" OR fintech",
+              "q": "(\"Zable\" OR \"Lendable\") (lender OR loans OR \"credit card\" OR fintech)",
               "title_must": [
                 "lendable",
                 "zable"
@@ -224,7 +224,7 @@
             },
             {
               "name": "Abound",
-              "q": "\"Abound\" loans OR lender OR fintech",
+              "q": "\"Abound\" (loans OR lender OR fintech)",
               "title_must_cs": [
                 "Abound"
               ],
@@ -240,7 +240,7 @@
             },
             {
               "name": "Fluro",
-              "q": "\"Fluro\" loans OR lender",
+              "q": "\"Fluro\" (loans OR lender)",
               "title_must": [
                 "fluro"
               ],
@@ -338,7 +338,7 @@
             },
             {
               "name": "NewDay",
-              "q": "\"NewDay\" cards OR lender OR credit",
+              "q": "\"NewDay\" (cards OR lender OR credit)",
               "title_must_cs": [
                 "NewDay"
               ],
@@ -354,7 +354,7 @@
             },
             {
               "name": "Updraft",
-              "q": "\"Updraft\" loans OR credit OR fintech OR lender",
+              "q": "\"Updraft\" (loans OR credit OR fintech OR lender)",
               "title_must": [
                 "updraft"
               ],
@@ -392,7 +392,7 @@
             },
             {
               "name": "Plend",
-              "q": "\"Plend\" loans OR lender OR fintech",
+              "q": "\"Plend\" (loans OR lender OR fintech)",
               "title_must_cs": [
                 "Plend"
               ],
@@ -401,7 +401,7 @@
             },
             {
               "name": "Zilch",
-              "q": "\"Zilch\" BNPL OR \"buy now pay later\" OR fintech OR payments",
+              "q": "\"Zilch\" (BNPL OR \"buy now pay later\" OR fintech OR payments)",
               "title_must_cs": [
                 "Zilch"
               ],
