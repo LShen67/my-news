@@ -728,6 +728,8 @@ def block_companies_house(b):
         for f in data.get("items", []):
             if f.get("date", "") < cut or f.get("category") not in b["categories"]:
                 continue
+            if any(x in ch_text(f).lower() for x in b.get("skip_text", [])):  # routine filings
+                continue
             tid = f.get("transaction_id")
             link = (CH_SITE + "/company/%s/filing-history/%s/document?format=pdf&download=0" % (c["number"], tid) if tid
                     else CH_SITE + "/company/%s/filing-history" % c["number"])
@@ -969,6 +971,11 @@ def main():
                             or datetime.fromisoformat(i["time"]) < cut):
                         continue
                     items.append(i)
+                if b.get("type") == "companies":  # keep the original companies first and the box limit
+                    prio = {c["name"]: c.get("priority", 1) for c in b["companies"]}
+                    items.sort(key=lambda i: prio.get(i.get("tag"), 1))
+                    if b.get("limit"):
+                        items = items[: b["limit"]]
                 data["items"] = items
                 data.pop("error", None)
                 out["kept"].append(b["name"])
