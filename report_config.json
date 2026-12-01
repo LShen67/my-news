@@ -351,6 +351,62 @@
                 "intriva"
               ],
               "max": 1
+            },
+            {
+              "name": "Updraft",
+              "q": "\"Updraft\" loans OR credit OR fintech OR lender",
+              "title_must": [
+                "updraft"
+              ],
+              "exclude": [
+                "weather",
+                "storm",
+                "glider",
+                "gliding",
+                "aviation",
+                "wildfire",
+                "chimney",
+                "thunder",
+                "aviation",
+                "bizav",
+                "manufacturing"
+              ],
+              "max": 1,
+              "priority": 2,
+              "title_any": [
+                "loan",
+                "loans",
+                "credit",
+                "lender",
+                "lending",
+                "fintech",
+                "funding",
+                "raises",
+                "borrowers",
+                "billion",
+                "million",
+                "customers",
+                "app",
+                "fca"
+              ]
+            },
+            {
+              "name": "Plend",
+              "q": "\"Plend\" loans OR lender OR fintech",
+              "title_must_cs": [
+                "Plend"
+              ],
+              "max": 1,
+              "priority": 2
+            },
+            {
+              "name": "Zilch",
+              "q": "\"Zilch\" BNPL OR \"buy now pay later\" OR fintech OR payments",
+              "title_must_cs": [
+                "Zilch"
+              ],
+              "max": 1,
+              "priority": 2
             }
           ],
           "exclude_all": [
@@ -393,7 +449,8 @@
             "profit",
             "customers"
           ],
-          "uk_only": true
+          "uk_only": true,
+          "limit": 8
         },
         {
           "name": "Companies House filings",
@@ -504,6 +561,24 @@
               "name": "Compare the Market",
               "entity": "Compare The Market Limited",
               "number": "10636682"
+            },
+            {
+              "name": "Updraft",
+              "entity": "Fairscore Ltd",
+              "number": "10868865",
+              "priority": 2
+            },
+            {
+              "name": "Plend",
+              "entity": "Plend Limited",
+              "number": "12581855",
+              "priority": 2
+            },
+            {
+              "name": "Zilch",
+              "entity": "Zilch Technology Limited",
+              "number": "11488502",
+              "priority": 2
             }
           ]
         },

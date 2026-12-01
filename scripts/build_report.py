@@ -435,9 +435,14 @@ def block_companies(b):
             i["tag"] = c["name"]
             items.append(i)
             SHOWN.append(headline_words(i["title"]))
+    # Companies marked "priority": 2 (added later) only fill places left after the original list
+    prio = {c["name"]: c.get("priority", 1) for c in b["companies"]}
+    items.sort(key=lambda i: prio.get(i.get("tag"), 1))  # stable: keeps the list order within each priority
+    if b.get("limit"):
+        items = items[: b["limit"]]
     return {"items": items, "note": "No news in the last %d days for: %s" % (
-        b["max_age_days"], ", ".join(c["name"] for c in b["companies"]
-                                      if not any(i["tag"] == c["name"] for i in items)) or "none")}
+        b["max_age_days"], ", ".join(c["name"] for c in b["companies"] if c.get("priority", 1) == 1
+                                      and not any(i["tag"] == c["name"] for i in items)) or "none")}
 
 
 def block_swap(b):
@@ -727,15 +732,22 @@ def block_companies_house(b):
             link = (CH_SITE + "/company/%s/filing-history/%s/document?format=pdf&download=0" % (c["number"], tid) if tid
                     else CH_SITE + "/company/%s/filing-history" % c["number"])
             items.append({"title": ch_text(f), "link": link, "source": "Companies House · " + c["entity"],
-                          "summary": f.get("type", ""), "time": f["date"] + "T12:00:00+00:00", "tag": c["name"], "outlets": 1})
+                          "summary": f.get("type", ""), "time": f["date"] + "T12:00:00+00:00", "tag": c["name"], "outlets": 1,
+                          "_prio": c.get("priority", 1)})
             n += 1
             if n >= b.get("per_company", 3):
                 break
         time.sleep(0.3)
     if failed and len(failed) == len(b["companies"]):
         raise RuntimeError("Companies House API unavailable")
-    items.sort(key=lambda i: i["time"], reverse=True)
-    return {"items": items[: b.get("limit", 8)],
+    # Original companies first; companies added later ("priority": 2) only fill the places left, newest first
+    limit = b.get("limit", 8)
+    first = sorted([i for i in items if i["_prio"] == 1], key=lambda i: i["time"], reverse=True)[:limit]
+    rest = sorted([i for i in items if i["_prio"] != 1], key=lambda i: i["time"], reverse=True)[: limit - len(first)]
+    items = sorted(first + rest, key=lambda i: i["time"], reverse=True)
+    for i in items:
+        i.pop("_prio", None)
+    return {"items": items,
             "note": "Filings in the last %d days: accounts, directors, charges, capital and name changes." % b.get("days", 30)}
 
 
