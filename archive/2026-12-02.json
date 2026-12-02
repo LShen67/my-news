@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-12-02T17:54+00:00",
+ "updated": "2026-12-02T19:55+00:00",
  "sections": [
   {
    "name": "0. AI",
@@ -31,7 +31,7 @@
        "source": "The Independent",
        "summary": "",
        "time": "2026-11-30T14:44:00+00:00",
-       "outlets": 6,
+       "outlets": 2,
        "new": false
       }
      ],
@@ -41,35 +41,35 @@
        "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
        "time": "2026-11-12T20:10:59+00:00",
        "channel": "Claude",
-       "views": 989521
+       "views": 989844
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
        "time": "2026-11-23T16:56:38+00:00",
        "channel": "Claude",
-       "views": 643737
+       "views": 645900
       },
       {
        "title": "Five brand new ways to use Claude at work",
        "link": "https://www.youtube.com/watch?v=t2Zo3YAJdj4",
        "time": "2026-11-18T18:39:05+00:00",
        "channel": "Claude",
-       "views": 421182
+       "views": 421542
       },
       {
        "title": "Lessons from building agents on the Claude Platform",
        "link": "https://www.youtube.com/watch?v=8Aoq6mJeAXI",
        "time": "2026-11-24T17:01:50+00:00",
        "channel": "Claude",
-       "views": 93600
+       "views": 93816
       },
       {
        "title": "When to use every Claude model",
        "link": "https://www.youtube.com/watch?v=Esh-w8QVCpE",
        "time": "2026-11-12T16:34:54+00:00",
        "channel": "Claude",
-       "views": 37497
+       "views": 37504
       }
      ],
      "video": {
@@ -77,13 +77,22 @@
       "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
       "time": "2026-11-12T20:10:59+00:00",
       "channel": "Claude",
-      "views": 989521
+      "views": 989844
      },
      "name": "Claude",
      "type": "claude"
     },
     {
      "items": [
+      {
+       "title": "Open second bank account in case of cyberattacks, AI minister urges public",
+       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOamxIaHkyZEtIb3VOdGRBMzV4TVRwcEcyZWlzWmhQQUFQNXQ2SHVuQ080aHdLcmZodlJDNlFHWGVyWVAzUnUyOEc4MU81cFNkdjNKNkdpLUxDQU5pMkZad05xZ3BQcTNSNldaVmkwN0xpM3hUWEU2Tl9IS1NSVFJlQjlNdkV1NEN5Y0FHU0c4QlBHTE5SOVc4cFBJZ3Y3aHJzUm9PaXpUWQ?oc=5",
+       "source": "The Times",
+       "summary": "",
+       "time": "2026-12-02T09:10:00+00:00",
+       "outlets": 4,
+       "new": true
+      },
       {
        "title": "Papa John’s and TrueLayer partner with Lloyds to complete UK’s first agentic Pay by Bank payment",
        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPLW5xeVpqMVhlLWxidDBvVjhMLWVXTk82UHd6Vmh5OWpnT0VrWWl5dHYtYThqUUJ6Q3ZMYmVMdElPdW9CMllUNXZJZlJ6ZF9FMUhfbGdMTHRMYmcxNkROUDB0c0R1QXBRWkZ3N2xSdFRFUFRSOHNoSktxVWFDWXJGdjN5S1paRW9RdE9zVko5bEJSRWhIWjZkWnE2dFNXaFpHVFJzOU9XcXRnOUJZX25fR3l3c1ExbGFOOTNrN01xRlpnanYzUFZoQjR3ODk?oc=5",
@@ -92,15 +101,6 @@
        "time": "2026-11-27T13:22:42+00:00",
        "outlets": 8,
        "new": false
-      },
-      {
-       "title": "Open second bank account in case of cyberattacks, AI minister urges public",
-       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOamxIaHkyZEtIb3VOdGRBMzV4TVRwcEcyZWlzWmhQQUFQNXQ2SHVuQ080aHdLcmZodlJDNlFHWGVyWVAzUnUyOEc4MU81cFNkdjNKNkdpLUxDQU5pMkZad05xZ3BQcTNSNldaVmkwN0xpM3hUWEU2Tl9IS1NSVFJlQjlNdkV1NEN5Y0FHU0c4QlBHTE5SOVc4cFBJZ3Y3aHJzUm9PaXpUWQ?oc=5",
-       "source": "The Times",
-       "summary": "",
-       "time": "2026-12-02T09:10:00+00:00",
-       "outlets": 2,
-       "new": true
       },
       {
        "title": "UK’s ClearScore to Roll Out AI Agents to Help Users Tap Credit",
@@ -316,14 +316,14 @@
        "new": false
       },
       {
-       "title": "MONY Group plc (MONYL.XC) balance sheet",
-       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvOVpFWDBpaTFPNDNBb3UzaHcyWlV4QmJfT3dfRE1CN0h5enJwOURiVEVVS2dxOU1yNHJMNTdQUVp6RENLa2M2Nkh6YU5KcmNITUk4Q25odFMyQTJOVzdibTlRcE80TjltaFE?oc=5",
-       "source": "Yahoo Finance Australia",
+       "title": "MoneySuperMarket brings financial services to dots in ChatGPT for UK launch",
+       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaUEwd3dINkl4WkVDbWxNLWQ5eklXTnlhT1ZZTXhieU44cTlMSjJ2dFI2STR2emozcjFLZkF2WllTNWxHRl9vUlBoZWZVd0h2cEoxZHRhZ1FUbXhkdGp1SXBGNG5kd0lVeGF1N055V2l5eDN0U0FTd05IZFNxX2ktbVJvZjB6cjRfbVE4TE0wdml4bnNid3FfSGozUTRRQTRUSmpfWFFsZHpYU0FsRTE2NU4wTXZFY2FXQXc?oc=5",
+       "source": "Finextra Research",
        "summary": "",
-       "time": "2026-11-27T16:29:58+00:00",
+       "time": "2026-12-02T15:22:00+00:00",
        "outlets": 1,
        "tag": "MONY Group",
-       "new": false
+       "new": true
       },
       {
        "title": "Credit bureaus Equifax, TransUnion and Experian...",
@@ -344,6 +344,17 @@
        "outlets": 1,
        "tag": "Compare the Market",
        "new": true
+      },
+      {
+       "title": "MONY Group plc (MONYL.XC) balance sheet",
+       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvOVpFWDBpaTFPNDNBb3UzaHcyWlV4QmJfT3dfRE1CN0h5enJwOURiVEVVS2dxOU1yNHJMNTdQUVp6RENLa2M2Nkh6YU5KcmNITUk4Q25odFMyQTJOVzdibTlRcE80TjltaFE?oc=5",
+       "source": "Yahoo Finance Australia",
+       "summary": "",
+       "time": "2026-11-27T16:29:58+00:00",
+       "outlets": 1,
+       "tag": "MONY Group",
+       "new": false,
+       "earlier": true
       },
       {
        "title": "ClearScore picks Tembo for mortgage advice",
@@ -375,11 +386,29 @@
     {
      "items": [
       {
+       "title": "Equifax Faces December 28 Deadline for $100 Million Settlement Claims",
+       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1fLWowRVJzQ3kzMEdRWFlvdENyR3BpREhDd1p5eDFrd2JoRTYxb2E5dUk2V3JYa01teUNBTUcwQnd3dm1YUm1hSHRMQWlaMFByQURrZ2YyU1NlZHZ3T2l1TUZiSE8?oc=5",
+       "source": "cwibc.co.id",
+       "summary": "",
+       "time": "2026-11-30T23:33:00+00:00",
+       "outlets": 2,
+       "new": true
+      },
+      {
        "title": "Equifax $100 mn settlement: 4 mn consumers eligible for payments up to $280",
        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVFp2NDBzYXh0eWRiZk5GcFMycWNSVS1HX2Zlemp4QWR3Qlp3R2VlSUZVSFp1cm11TGl5aFhCZmpkUWRWbFpSRE9MRm95R1BTTjhUZnYySDRZc0o4RjE2dHRHWmUwalNCM2hlYThPY3ZfQlJGRHVmcWhQYTcyMEhaTmRIZmhOb01KQVlIc0lTMnZBQ0tPaFJwNUtLVzlLLUM2?oc=5",
        "source": "Beinsure",
        "summary": "",
        "time": "2026-12-01T17:11:09+00:00",
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "Is the Equifax $100 million settlement the 2017 data breach settlement? No, it's a separate case",
+       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNN1pTa2w2SDZYRktsZEI4VTZWWkpoakgzVXJPemZjakZyMWVKbUNSNTliU0NGeGs1QTY1RUJ5RjhYeTNnT2I0dDM2anFaTzJhU2VLRmEtQW1iOFo1eGl2alUwUXg1ZGM0VkpOdHRTMTA2X2FsMEpONFJjV0tadDJFUUdqemF1Zm5fVTIxSGxDV1JVemJCdFZtUzFqY2RfMl9reEdaRA?oc=5",
+       "source": "Nacionale",
+       "summary": "",
+       "time": "2026-12-01T01:30:43+00:00",
        "outlets": 1,
        "new": false
       },
@@ -390,7 +419,8 @@
        "summary": "",
        "time": "2026-11-30T23:38:00+00:00",
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       },
       {
        "title": "Experian launches Cashflow Data Bureau to support UK lending decisions",
@@ -400,15 +430,6 @@
        "time": "2026-11-24T16:02:25+00:00",
        "outlets": 3,
        "older": true,
-       "new": false
-      },
-      {
-       "title": "Is the Equifax $100 million settlement the 2017 data breach settlement? No, it's a separate case",
-       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNN1pTa2w2SDZYRktsZEI4VTZWWkpoakgzVXJPemZjakZyMWVKbUNSNTliU0NGeGs1QTY1RUJ5RjhYeTNnT2I0dDM2anFaTzJhU2VLRmEtQW1iOFo1eGl2alUwUXg1ZGM0VkpOdHRTMTA2X2FsMEpONFJjV0tadDJFUUdqemF1Zm5fVTIxSGxDV1JVemJCdFZtUzFqY2RfMl9reEdaRA?oc=5",
-       "source": "Nacionale",
-       "summary": "",
-       "time": "2026-12-01T01:30:43+00:00",
-       "outlets": 1,
        "new": false,
        "earlier": true
       },
@@ -420,16 +441,6 @@
        "time": "2026-12-01T00:29:28+00:00",
        "outlets": 1,
        "new": false,
-       "earlier": true
-      },
-      {
-       "title": "Equifax Faces December 28 Deadline for $100 Million Settlement Claims",
-       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1fLWowRVJzQ3kzMEdRWFlvdENyR3BpREhDd1p5eDFrd2JoRTYxb2E5dUk2V3JYa01teUNBTUcwQnd3dm1YUm1hSHRMQWlaMFByQURrZ2YyU1NlZHZ3T2l1TUZiSE8?oc=5",
-       "source": "cwibc.co.id",
-       "summary": "",
-       "time": "2026-11-30T23:33:00+00:00",
-       "outlets": 1,
-       "new": true,
        "earlier": true
       }
      ],
@@ -452,9 +463,18 @@
        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPY3dGdnkzRnpMT0dHTnFhZUdZdFgxemhPRHhKQ19samI2TldlRy13cGcydm9Zd0Z6YTR5eE1kZmFoWEVlTUNaRXR0Z3FnUTVYdmdRYkNfR285WjdlNko0dU5rMm41SG1YRUgwZTRWb2psUDdRVGM0b0lCWGZDcHBZVlNjWmtNRmNmU0x3cG1PYXVzcVRGT2tfMWtHR2ZmN0VTX2J4aklSM2NQZmVSQXVGbjhkSW1FRGotUUQ0?oc=5",
        "source": "Open Banking Expo",
        "summary": "",
-       "time": "2026-12-02T11:03:26+00:00",
+       "time": "2026-12-02T11:02:59+00:00",
        "outlets": 1,
        "new": true
+      },
+      {
+       "title": "How AI Agents Pay: Card Tokens vs Pay by Bank vs Stablecoins",
+       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVVR6STVGN0ZhS3RpYl9CZV94VmVURTRtcmgwSVZFMzJCSF9uN0xXaFJvSmhfUHhlZWRwbV95ZjN2RVI3V3BGSFpYRlRXWnJDMEZvazRiQnprQzI5bUxRem16S2EtWXJMck16MUVpV0VITEhjNGRXSGNxWV81elQwZS0yUkRlX2V4SUFoVVFKNA?oc=5",
+       "source": "OneSafe",
+       "summary": "",
+       "time": "2026-11-27T15:54:47+00:00",
+       "outlets": 1,
+       "new": false
       },
       {
        "title": "Pay by Bank Grows Up: 6 Things Businesses Should Know About Commercial VRPs in 2026",
@@ -463,7 +483,8 @@
        "summary": "",
        "time": "2026-11-25T19:51:01+00:00",
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       },
       {
        "title": "Open Finance risk: Seven things that happened in November you need to know about",
@@ -550,6 +571,15 @@
     {
      "items": [
       {
+       "title": "Oxford Street ‘still has access issues’ as overcrowding shuts three Tube stations on same day",
+       "link": "https://www.standard.co.uk/news/transport/oxford-street-pedestrianisation-overcrowding-b1307336.html",
+       "source": "Evening Standard",
+       "summary": "The Tube stations - Bond Street, Oxford Circus and Tottenham Court Road - were temporarily closed on Saturday as shoppers swamped Oxford Street",
+       "time": "2026-12-02T11:45:35+00:00",
+       "outlets": 2,
+       "new": true
+      },
+      {
        "title": "Councillors oppose use of Victoria Park for music festivals",
        "link": "https://www.standard.co.uk/news/london/victoria-park-day-festivals-music-events-opposition-b1307397.html",
        "source": "Evening Standard",
@@ -557,15 +587,6 @@
        "time": "2026-12-02T17:31:02+00:00",
        "outlets": 1,
        "new": true
-      },
-      {
-       "title": "How transformation of Regent Street could ‘breathe new life’ into Soho",
-       "link": "https://www.standard.co.uk/news/london/regent-street-transformation-crown-estate-westminster-council-b1307239.html",
-       "source": "Evening Standard",
-       "summary": "Waterloo Place, Piccadilly Circus, Regent Street St James’s and All Souls Church could all get a makeover",
-       "time": "2026-12-02T07:37:21+00:00",
-       "outlets": 1,
-       "new": false
       },
       {
        "title": "Victoria Park's festivals and lido plan challenged",
@@ -577,13 +598,13 @@
        "new": true
       },
       {
-       "title": "Oxford Street ‘still has access issues’ as overcrowding shuts three Tube stations on same day",
-       "link": "https://www.standard.co.uk/news/transport/oxford-street-pedestrianisation-overcrowding-b1307336.html",
+       "title": "How transformation of Regent Street could ‘breathe new life’ into Soho",
+       "link": "https://www.standard.co.uk/news/london/regent-street-transformation-crown-estate-westminster-council-b1307239.html",
        "source": "Evening Standard",
-       "summary": "The Tube stations - Bond Street, Oxford Circus and Tottenham Court Road - were temporarily closed on Saturday as shoppers swamped Oxford Street",
-       "time": "2026-12-02T11:45:35+00:00",
-       "outlets": 2,
-       "new": true,
+       "summary": "Waterloo Place, Piccadilly Circus, Regent Street St James’s and All Souls Church could all get a makeover",
+       "time": "2026-12-02T07:37:21+00:00",
+       "outlets": 1,
+       "new": false,
        "earlier": true
       },
       {
@@ -701,12 +722,6 @@
      },
      "videos": [
       {
-       "title": "Race Highlights | 2026 Qatar Grand Prix",
-       "link": "https://www.youtube.com/watch?v=G_FfByX4QBI",
-       "time": "2026-11-29T18:38:49+00:00",
-       "channel": "FORMULA 1"
-      },
-      {
        "title": "Top 10 Onboards | 2026 Qatar Grand Prix | Qatar Airways",
        "link": "https://www.youtube.com/watch?v=zUSvNB-JBL0",
        "time": "2026-12-01T12:00:14+00:00",
@@ -714,9 +729,9 @@
       }
      ],
      "video": {
-      "title": "Race Highlights | 2026 Qatar Grand Prix",
-      "link": "https://www.youtube.com/watch?v=G_FfByX4QBI",
-      "time": "2026-11-29T18:38:49+00:00",
+      "title": "Top 10 Onboards | 2026 Qatar Grand Prix | Qatar Airways",
+      "link": "https://www.youtube.com/watch?v=zUSvNB-JBL0",
+      "time": "2026-12-01T12:00:14+00:00",
       "channel": "FORMULA 1"
      },
      "name": "Formula 1",
@@ -792,7 +807,7 @@
    "name": "4. Short-term interests",
    "blocks": [
     {
-     "updated": "2026-12-02T12:11+00:00",
+     "updated": "2026-12-02T19:55+00:00",
      "items": [
       {
        "id": "smeg-klf03",
@@ -813,7 +828,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-02T12:11+00:00",
+       "checked": "2026-12-02T19:55+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 109.48,
@@ -842,7 +857,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-02T12:11+00:00",
+       "checked": "2026-12-02T19:55+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 2399.0,
@@ -866,7 +881,7 @@
         "Reiss"
        ],
        "errors": [],
-       "checked": "2026-12-02T12:11+00:00",
+       "checked": "2026-12-02T19:55+00:00",
        "alerted_price": null,
        "history": {}
       },
@@ -889,7 +904,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-02T12:11+00:00",
+       "checked": "2026-12-02T19:55+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 60.0,
@@ -915,13 +930,13 @@
     {
      "items": [
       {
-       "title": "FTSE 100 closes at two-week high on gains in commodities, banks",
-       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSmRFdFdkeWI5eDVVSFB0dXJybXhEakNUN1M3cXhTLVNNZ1VZZlgxUlNwd3FrWW10TGE1Z1ZHaVdNX2JxTVB5dzl6aE5lUzhYaUVXd21oMXJyUzJCaGpmdmtKTHdaakwweW5sZDNKLUdidzNnTEhmRVdjY2pNeTYyVkpjUjdzSWRmT3JEQUNQb29FWTVPb0xtdm9HNzY?oc=5",
+       "title": "FTSE 100 closes at record high after broad-based rally",
+       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQnROREg2WS16UjNRZUV3bDRJNzNtQVRrZGlIZzNFaFJZbVF0Y19zaDZOa2YtQTMxOHVFTEloUE1sbUM1b3FnVlFNcm5RcFdtWFNoYjdvUlpGTFNHcm9vR3B4NnZRTmVXSXhJU1VCWTlWTjVmYmE5S3ZoTk8tRWtTVzA4eFlkMzB5S0JFcl9ON0hTUkNOVWhBbXlQWFNnUDVQQ3dfaHN5YVA?oc=5",
        "source": "Reuters",
        "summary": "",
-       "time": "2026-12-01T18:24:49+00:00",
+       "time": "2026-12-02T19:04:29+00:00",
        "outlets": 2,
-       "new": false
+       "new": true
       },
       {
        "title": "How community supermarkets are a vital 'stop gap'",
@@ -933,13 +948,33 @@
        "new": true
       },
       {
+       "title": "FTSE 100 today: Stocks rise as miners, Weir lead; Berkeley slumps",
+       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcGd0R3ZDTUFvSVJ5SWxFNVBTZmd3Xy1Ocko4dFBVbWpNZVQ4TE5VSFh5ek1SLUx6eHRZNE95WEtwOF9hempPeVZLSUE2VlljN0txb0pOb3A4ME5zNFE2Q2dRMFQzbG90YXpDcEQwVGRwUEVvbUs5clB3YTA4MnFSS2lma1N2Qk1BQ1Z1aTZlVmNoM054RWdHZEYtbVJ3U3c1R2VzcDk5eDBGOEhGR0tyN1UtUTJCVEM5dHpOSHhaNFc2d28?oc=5",
+       "source": "Investing.com",
+       "summary": "",
+       "time": "2026-12-02T13:33:30+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
+       "title": "FTSE 100 closes at two-week high on gains in commodities, banks",
+       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSmRFdFdkeWI5eDVVSFB0dXJybXhEakNUN1M3cXhTLVNNZ1VZZlgxUlNwd3FrWW10TGE1Z1ZHaVdNX2JxTVB5dzl6aE5lUzhYaUVXd21oMXJyUzJCaGpmdmtKTHdaakwweW5sZDNKLUdidzNnTEhmRVdjY2pNeTYyVkpjUjdzSWRmT3JEQUNQb29FWTVPb0xtdm9HNzY?oc=5",
+       "source": "Reuters",
+       "summary": "",
+       "time": "2026-12-01T18:24:49+00:00",
+       "outlets": 2,
+       "new": false,
+       "earlier": true
+      },
+      {
        "title": "FTSE 100 Closes 0.03% Lower as Housing Stocks Slide",
        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdjBnNkV5SVBjRTBYMDJpdzZJZ0Z5WnFBZTE3dk1tN2lfV2UtalpRaGJuNnJIeC1wY1poWjIwOHZmVG8yc25vcVBzcDVUOVlCY2lHQzdpREQwY3JlVjJVYnVuaDY1U3hucTh5c0F1ajBTallNS19UcWZNYnB1V0l2ZW9UWVNBQms5ck51V0lBQndya3ZXeW5McnFqRFJQRkZtdjRjWmw3V3hZNEZMRXNENWZn?oc=5",
        "source": "ad-hoc-news.de",
        "summary": "",
        "time": "2026-11-30T21:43:29+00:00",
        "outlets": 2,
-       "new": false
+       "new": false,
+       "earlier": true
       },
       {
        "title": "FTSE 100 ends higher as US rally gathers strength",
