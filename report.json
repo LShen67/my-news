@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-12-02T21:57+00:00",
+ "updated": "2026-12-02T23:55+00:00",
  "sections": [
   {
    "name": "0. AI",
@@ -41,35 +41,35 @@
        "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
        "time": "2026-11-12T20:10:59+00:00",
        "channel": "Claude",
-       "views": 990144
+       "views": 990425
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
        "time": "2026-11-23T16:56:38+00:00",
        "channel": "Claude",
-       "views": 647927
+       "views": 650332
       },
       {
        "title": "Five brand new ways to use Claude at work",
        "link": "https://www.youtube.com/watch?v=t2Zo3YAJdj4",
        "time": "2026-11-18T18:39:05+00:00",
        "channel": "Claude",
-       "views": 422246
+       "views": 423820
       },
       {
        "title": "Lessons from building agents on the Claude Platform",
        "link": "https://www.youtube.com/watch?v=8Aoq6mJeAXI",
        "time": "2026-11-24T17:01:50+00:00",
        "channel": "Claude",
-       "views": 93986
+       "views": 94147
       },
       {
        "title": "When to use every Claude model",
        "link": "https://www.youtube.com/watch?v=Esh-w8QVCpE",
        "time": "2026-11-12T16:34:54+00:00",
        "channel": "Claude",
-       "views": 37509
+       "views": 37525
       }
      ],
      "video": {
@@ -77,7 +77,7 @@
       "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
       "time": "2026-11-12T20:10:59+00:00",
       "channel": "Claude",
-      "views": 990144
+      "views": 990425
      },
      "name": "Claude",
      "type": "claude"
@@ -90,7 +90,7 @@
        "source": "The Times",
        "summary": "",
        "time": "2026-12-02T09:10:00+00:00",
-       "outlets": 4,
+       "outlets": 5,
        "new": true
       },
       {
@@ -103,13 +103,13 @@
        "new": false
       },
       {
-       "title": "UK’s ClearScore to Roll Out AI Agents to Help Users Tap Credit",
-       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON0ozcDkzeVYtR1k1MEZiMHFKb2kxVjdIT05obHhVT0tqSFFsQ3JGc0ticy1vN2VpOUFULVNvTEZ6ckVBUHBXMTJXMEZmMmpSb01FSS11MjFtTWtjaDRxS09JYnVCWXIzOWcxVWdHUk9KbEZDT2Z6dEFlSllTM1ZDRTQzc2pnWDdLcGd4ODVrb2Npai1YaWdnWnNqMDlNdDN1VUJhcDJwZ2dJSWdWWEpKdl9OOA?oc=5",
-       "source": "Bloomberg.com",
+       "title": "UK AI Minister Kanishka Narayan Says He Is 'Incredibly Worried' About AI Risks, and Keeps Two Bank Accounts",
+       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjNVhMWmVOM0hmTGpjaks5U2x2X0xKdS1TYUhBN1VEcklLaUhfUEpCQktqQU1LTldzTFcwRDctYTU1UjIzSVlDNzVXa2o4dlh3ZnhVdlZLNFpmNUF4d0dITUx4dUo3LVhwX2ZwSEhOSWlRcTA5dHd5U0w2OVVnc0E?oc=5",
+       "source": "BBN Times",
        "summary": "",
-       "time": "2026-12-01T07:00:00+00:00",
-       "outlets": 1,
-       "new": false
+       "time": "2026-12-02T14:29:03+00:00",
+       "outlets": 3,
+       "new": true
       }
      ],
      "name": "AI in lending & fintech",
@@ -804,11 +804,11 @@
        "new": true
       },
       {
-       "title": "FTSE 100 today: Stocks rise as miners, Weir lead; Berkeley slumps",
-       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcGd0R3ZDTUFvSVJ5SWxFNVBTZmd3Xy1Ocko4dFBVbWpNZVQ4TE5VSFh5ek1SLUx6eHRZNE95WEtwOF9hempPeVZLSUE2VlljN0txb0pOb3A4ME5zNFE2Q2dRMFQzbG90YXpDcEQwVGRwUEVvbUs5clB3YTA4MnFSS2lma1N2Qk1BQ1Z1aTZlVmNoM054RWdHZEYtbVJ3U3c1R2VzcDk5eDBGOEhGR0tyN1UtUTJCVEM5dHpOSHhaNFc2d28?oc=5",
-       "source": "Investing.com",
+       "title": "FTSE 100 hits record high as investors shelter from tech stocks",
+       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdGg2ZXd1T1J2aUxCMFM1b1RJcVNGbHNjVDJNQ2NGODhka2NaNUVfY2hIRkZDR0FURDZoTl9YSTJOTEdCaHNUMmRvSGNsQWlGbmxqYlJabTNnOC1rZ200VFdZRzluN05zRVN1V280U2gzV2o2M1lydWZWc1MxQjBUd1Uwa0FoalAwX2FtZE9nR2Q?oc=5",
+       "source": "City AM",
        "summary": "",
-       "time": "2026-12-02T13:33:30+00:00",
+       "time": "2026-12-02T17:06:35+00:00",
        "outlets": 1,
        "new": true
       }
