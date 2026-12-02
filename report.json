@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-12-02T12:11+00:00",
+ "updated": "2026-12-02T15:17+00:00",
  "sections": [
   {
    "name": "0. AI",
@@ -41,35 +41,35 @@
        "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
        "time": "2026-11-12T20:10:59+00:00",
        "channel": "Claude",
-       "views": 988675
+       "views": 989114
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
        "time": "2026-11-23T16:56:38+00:00",
        "channel": "Claude",
-       "views": 637896
+       "views": 640831
       },
       {
        "title": "Five brand new ways to use Claude at work",
        "link": "https://www.youtube.com/watch?v=t2Zo3YAJdj4",
        "time": "2026-11-18T18:39:05+00:00",
        "channel": "Claude",
-       "views": 420361
+       "views": 420787
       },
       {
        "title": "Lessons from building agents on the Claude Platform",
        "link": "https://www.youtube.com/watch?v=8Aoq6mJeAXI",
        "time": "2026-11-24T17:01:50+00:00",
        "channel": "Claude",
-       "views": 92963
+       "views": 93321
       },
       {
        "title": "When to use every Claude model",
        "link": "https://www.youtube.com/watch?v=Esh-w8QVCpE",
        "time": "2026-11-12T16:34:54+00:00",
        "channel": "Claude",
-       "views": 37476
+       "views": 37489
       }
      ],
      "video": {
@@ -77,7 +77,7 @@
       "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
       "time": "2026-11-12T20:10:59+00:00",
       "channel": "Claude",
-      "views": 988675
+      "views": 989114
      },
      "name": "Claude",
      "type": "claude"
@@ -90,17 +90,17 @@
        "source": "Open Banking Expo",
        "summary": "",
        "time": "2026-11-27T13:22:42+00:00",
-       "outlets": 7,
+       "outlets": 8,
        "new": false
       },
       {
-       "title": "AI agent orders pizza with no bank card in UK first",
-       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWVk2bmR2aWFwM0hjZFZIWWItNU1BZlA2ZVVmd0U2cDRtSUpMb2JoTWp0SFp3T1lIZEFIT29vRGpUeE5BS2JjZnF3OHlwTWZGNWFtUlk3WDlLMEF2Vk5xUS1NNmpIaVBLSVdtYTIxWkpkbEZ1R2NPbzctWmoyemNjSFBQTQ?oc=5",
-       "source": "The Independent",
+       "title": "Open second bank account in case of cyberattacks, AI minister urges public",
+       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOamxIaHkyZEtIb3VOdGRBMzV4TVRwcEcyZWlzWmhQQUFQNXQ2SHVuQ080aHdLcmZodlJDNlFHWGVyWVAzUnUyOEc4MU81cFNkdjNKNkdpLUxDQU5pMkZad05xZ3BQcTNSNldaVmkwN0xpM3hUWEU2Tl9IS1NSVFJlQjlNdkV1NEN5Y0FHU0c4QlBHTE5SOVc4cFBJZ3Y3aHJzUm9PaXpUWQ?oc=5",
+       "source": "The Times",
        "summary": "",
-       "time": "2026-11-28T10:26:00+00:00",
+       "time": "2026-12-02T09:10:00+00:00",
        "outlets": 2,
-       "new": false
+       "new": true
       },
       {
        "title": "UK’s ClearScore to Roll Out AI Agents to Help Users Tap Credit",
@@ -181,7 +181,7 @@
        "source": "FF News",
        "summary": "",
        "time": "2026-12-01T16:04:36+00:00",
-       "outlets": 4,
+       "outlets": 5,
        "tag": "Monzo",
        "new": false
       },
@@ -191,7 +191,7 @@
        "source": "FF News",
        "summary": "",
        "time": "2026-12-01T13:39:36+00:00",
-       "outlets": 4,
+       "outlets": 8,
        "tag": "Revolut",
        "new": false
       },
@@ -342,21 +342,22 @@
        "new": false
       },
       {
-       "title": "Is the Equifax $100 million settlement the 2017 data breach settlement? No, it's a separate case",
-       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNN1pTa2w2SDZYRktsZEI4VTZWWkpoakgzVXJPemZjakZyMWVKbUNSNTliU0NGeGs1QTY1RUJ5RjhYeTNnT2I0dDM2anFaTzJhU2VLRmEtQW1iOFo1eGl2alUwUXg1ZGM0VkpOdHRTMTA2X2FsMEpONFJjV0tadDJFUUdqemF1Zm5fVTIxSGxDV1JVemJCdFZtUzFqY2RfMl9reEdaRA?oc=5",
-       "source": "Nacionale",
+       "title": "Equifax Settlement Gives Consumers Until Dec. 28 to File Claims",
+       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1LWNDSGJrUHp3d3pZTkZZYzNkcVZPYklMR1dGNF9jQnQwY29BT0plOFJYejVIREhzRng3ckNWT1lEczlobTdlRkhoQzFTSC1Ibi1kbHdNR3g4RGZTS0RZR25CNm9MdGdTc2x3Sm1leFpnaVhv?oc=5",
+       "source": "Demokratis.co.id",
        "summary": "",
-       "time": "2026-12-01T01:30:43+00:00",
+       "time": "2026-11-30T23:38:00+00:00",
        "outlets": 1,
        "new": false
       },
       {
-       "title": "Who qualifies for the Equifax $100 million settlement? People notified about a 2022 score error, by Dec. 28",
-       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOTV1czgxMk94Nk9sbE5iNnZOLXA2UTVuNVhoU2EzLXlTZU52aU1QVkt0Vl9qRVJqN1k1TU8zNlVyV2VaZTNHNHJQWkRFMDBsdFRBVDZCVzJwWnNtNFJ4U3hoLVRKUHNnX25Sb3NNbnJzaGZBMzJZakxhSWNSWC1Cb3hUazNQcEpIaEVDenVqY3ZrX0VQNlUxSE0tZWc3NnZhOHZxT0sxeGh5X2FUWDdJNjAyQQ?oc=5",
-       "source": "Nacionale",
+       "title": "Experian launches Cashflow Data Bureau to support UK lending decisions",
+       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTHFPYWg1Tjl1bGkxY1NINzRjM1dXQ19QZVRaSU5OdW9LRmItY05WY2Z6WlRSdVVpVUw0ODIycDdwaTdFc0Z5Ukw2RkZWc3VGMzAtUlRIejdPZS1pTW95ZUczTXRFUGtTQTZTOVJHNDVDUklwQWt1NUhhOXhYcElMNGxCblFoWTZNNEZDTy1ldGlXSHBXLW9BYzVjdHI1Y19vS3dzUkJpYnpOMlRa?oc=5",
+       "source": "Open Banking Expo",
        "summary": "",
-       "time": "2026-12-01T00:29:28+00:00",
-       "outlets": 1,
+       "time": "2026-11-24T16:02:25+00:00",
+       "outlets": 3,
+       "older": true,
        "new": false
       }
      ],
@@ -366,6 +367,15 @@
     {
      "items": [
       {
+       "title": "Token.io report finds UK charities could save £38m a year by adopting Pay by Bank",
+       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRGlVT2h0MUpaS2hGS0ExMURVREpwSl9EbF9HVUxmM2RRUWNlaWEwRVpjX05GX0ZEbjk4MTBGbWNXRGVTTG1WckNTemhJaEhrNlRWWmZNaXVFdG1ZbTMyY1dKeG1SLW9MLS1LWmxQSk1yY3FHNUxFVFN3THMwY3Qxd1J6aFBwSGltcmJSNkJqa1RKeUJLRXo5Ml85aUFhVXJvei1ya0RQMU55MV9iazNNblRpXzFwWTM3M0E?oc=5",
+       "source": "Open Banking Expo",
+       "summary": "",
+       "time": "2026-12-02T14:02:59+00:00",
+       "outlets": 2,
+       "new": true
+      },
+      {
        "title": "NatWest warns Open Banking needs fairer risk and reward model to drive investment",
        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPY3dGdnkzRnpMT0dHTnFhZUdZdFgxemhPRHhKQ19samI2TldlRy13cGcydm9Zd0Z6YTR5eE1kZmFoWEVlTUNaRXR0Z3FnUTVYdmdRYkNfR285WjdlNko0dU5rMm41SG1YRUgwZTRWb2psUDdRVGM0b0lCWGZDcHBZVlNjWmtNRmNmU0x3cG1PYXVzcVRGT2tfMWtHR2ZmN0VTX2J4aklSM2NQZmVSQXVGbjhkSW1FRGotUUQ0?oc=5",
        "source": "Open Banking Expo",
@@ -373,15 +383,6 @@
        "time": "2026-12-02T11:03:26+00:00",
        "outlets": 1,
        "new": true
-      },
-      {
-       "title": "Open Finance risk: Seven things that happened in November you need to know about",
-       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOVZNSzBSUjQzVVZIMGpRZXBWVmZiVzMyNFZnRnRMRXNVVWZ4MFc4bTBhY1NDYTI1SmJpaVVJMXhRQUREWkh0SkVzZ1d4b2diRTdNMkRWcWRMdUx4MEZYc1NhZ2pYdlhpOEM2X2dzLVIyYWs3VVBuS2FqUjd6bkpBNkt3dFRhRVdaZVRhbzdiWm1LeXdVcWViOHhxeWxWX3R1VzdrWWJlVElRRUVRd0NvR0tDYUJ5WjN2b2RvZ1NR?oc=5",
-       "source": "Open Banking Expo",
-       "summary": "",
-       "time": "2026-12-01T13:26:06+00:00",
-       "outlets": 1,
-       "new": false
       },
       {
        "title": "Pay by Bank Grows Up: 6 Things Businesses Should Know About Commercial VRPs in 2026",
@@ -810,13 +811,13 @@
        "new": true
       },
       {
-       "title": "FTSE 100 ends higher as US rally gathers strength",
-       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdTZzeUtYbE03VUJCa3FDRXE3dDR4TzJ4dHN6U3lLelRpNGhEb3RQWXhMMUwzS2x3TWFIc2JlZ0w5NTVtS3FrWFloSUlnRGRxRmxYcmpCZ1Z1UHcwMXYzNlNpS3NFUzNzUWZpT0JZam0zdTJCdFJKNDFEd2o0bmFTaWtuQUMzQW5vQUhUME1fWll3RG1kTTVzZw?oc=5",
-       "source": "The Independent",
+       "title": "FTSE 100 Closes 0.03% Lower as Housing Stocks Slide",
+       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdjBnNkV5SVBjRTBYMDJpdzZJZ0Z5WnFBZTE3dk1tN2lfV2UtalpRaGJuNnJIeC1wY1poWjIwOHZmVG8yc25vcVBzcDVUOVlCY2lHQzdpREQwY3JlVjJVYnVuaDY1U3hucTh5c0F1ajBTallNS19UcWZNYnB1V0l2ZW9UWVNBQms5ck51V0lBQndya3ZXeW5McnFqRFJQRkZtdjRjWmw3V3hZNEZMRXNENWZn?oc=5",
+       "source": "ad-hoc-news.de",
        "summary": "",
-       "time": "2026-12-01T17:14:00+00:00",
-       "outlets": 1,
-       "new": true
+       "time": "2026-11-30T21:43:29+00:00",
+       "outlets": 2,
+       "new": false
       }
      ],
      "name": "Markets",
