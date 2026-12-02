@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-12-02T09:35+00:00",
+ "updated": "2026-12-02T12:11+00:00",
  "sections": [
   {
    "name": "0. AI",
@@ -31,7 +31,7 @@
        "source": "The Independent",
        "summary": "",
        "time": "2026-11-30T14:44:00+00:00",
-       "outlets": 2,
+       "outlets": 6,
        "new": false
       }
      ],
@@ -41,35 +41,35 @@
        "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
        "time": "2026-11-12T20:10:59+00:00",
        "channel": "Claude",
-       "views": 988338
+       "views": 988675
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
        "time": "2026-11-23T16:56:38+00:00",
        "channel": "Claude",
-       "views": 635835
+       "views": 637896
       },
       {
        "title": "Five brand new ways to use Claude at work",
        "link": "https://www.youtube.com/watch?v=t2Zo3YAJdj4",
        "time": "2026-11-18T18:39:05+00:00",
        "channel": "Claude",
-       "views": 420148
+       "views": 420361
       },
       {
        "title": "Lessons from building agents on the Claude Platform",
        "link": "https://www.youtube.com/watch?v=8Aoq6mJeAXI",
        "time": "2026-11-24T17:01:50+00:00",
        "channel": "Claude",
-       "views": 92724
+       "views": 92963
       },
       {
        "title": "When to use every Claude model",
        "link": "https://www.youtube.com/watch?v=Esh-w8QVCpE",
        "time": "2026-11-12T16:34:54+00:00",
        "channel": "Claude",
-       "views": 37455
+       "views": 37476
       }
      ],
      "video": {
@@ -77,7 +77,7 @@
       "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
       "time": "2026-11-12T20:10:59+00:00",
       "channel": "Claude",
-      "views": 988338
+      "views": 988675
      },
      "name": "Claude",
      "type": "claude"
@@ -90,7 +90,16 @@
        "source": "Open Banking Expo",
        "summary": "",
        "time": "2026-11-27T13:22:42+00:00",
-       "outlets": 6,
+       "outlets": 7,
+       "new": false
+      },
+      {
+       "title": "AI agent orders pizza with no bank card in UK first",
+       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWVk2bmR2aWFwM0hjZFZIWWItNU1BZlA2ZVVmd0U2cDRtSUpMb2JoTWp0SFp3T1lIZEFIT29vRGpUeE5BS2JjZnF3OHlwTWZGNWFtUlk3WDlLMEF2Vk5xUS1NNmpIaVBLSVdtYTIxWkpkbEZ1R2NPbzctWmoyemNjSFBQTQ?oc=5",
+       "source": "The Independent",
+       "summary": "",
+       "time": "2026-11-28T10:26:00+00:00",
+       "outlets": 2,
        "new": false
       },
       {
@@ -109,7 +118,8 @@
        "summary": "",
        "time": "2026-12-01T14:49:36+00:00",
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "AI in lending & fintech",
@@ -191,7 +201,7 @@
        "source": "FF News",
        "summary": "",
        "time": "2026-12-01T13:39:36+00:00",
-       "outlets": 5,
+       "outlets": 4,
        "tag": "Revolut",
        "new": false
       },
@@ -286,11 +296,11 @@
     {
      "items": [
       {
-       "title": "ClearScore picks Tembo for mortgage advice",
-       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1SN08wb1NMNnI0NnRzUG1WNkN3aV9BelN0SzE0dlNJU0hoNzdqM3VMYURGNzNwZWhKRU9jdjhsRjJNMEZKRU5UWmdoWTk2WmlZR1FpeUZLTnRNSlVpUjJhc094TURaZVhVYlJsN09JM1pONWJBLWc?oc=5",
-       "source": "IFA Magazine",
+       "title": "ClearScore and Lloyds Banking Group Launch UK’s First AI-Driven Credit Card Application Journey",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc3VXU25DX0V5d3VDUHdQU3U0Y1RrRjNPMXR0YXFNaXJjeFhCbjdkelcwTU5IRjBGdU1VVzBXajJaZUtRLW0tMy1fRDBBODU2RzczTnpIVXFadzU5N1hjU1FjVndxUy1vcnl4X2piSHFDSUVVRzhFM1JrOXZIVlNiNHFkeUwxVGRIXzAtZUgzWU43R05rVlRWYzRkTHVqV0RqUXVQSU4yaWpGZUt1QU9IRlZDRQ?oc=5",
+       "source": "FF News",
        "summary": "",
-       "time": "2026-12-01T15:03:10+00:00",
+       "time": "2026-12-01T14:49:36+00:00",
        "outlets": 1,
        "tag": "ClearScore",
        "new": false
@@ -316,6 +326,27 @@
        "new": false
       },
       {
+       "title": "Man gets Compare the Market mascot tattooed on his leg",
+       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPU3U5MzdKdTQwUmJpaTc1dG55TmpVR2tfTFdrNENWT2phamYwT2g5ZzhmN1ZGRm5TU0VENVJTOEZNXzU1WVViXy1iUVhFc190bGx6V3RhNVJXd3FvU2tQM3ZsSG0tNG1NQldESlJiSDBVRjFtWkpvbV9XcHlVQ2gzdDZaa3ZjbkVCem9tSnNvMA?oc=5",
+       "source": "The Argus",
+       "summary": "",
+       "time": "2026-12-02T12:00:00+00:00",
+       "outlets": 1,
+       "tag": "Compare the Market",
+       "new": true
+      },
+      {
+       "title": "ClearScore picks Tembo for mortgage advice",
+       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1SN08wb1NMNnI0NnRzUG1WNkN3aV9BelN0SzE0dlNJU0hoNzdqM3VMYURGNzNwZWhKRU9jdjhsRjJNMEZKRU5UWmdoWTk2WmlZR1FpeUZLTnRNSlVpUjJhc094TURaZVhVYlJsN09JM1pONWJBLWc?oc=5",
+       "source": "IFA Magazine",
+       "summary": "",
+       "time": "2026-12-01T15:03:10+00:00",
+       "outlets": 1,
+       "tag": "ClearScore",
+       "new": false,
+       "earlier": true
+      },
+      {
        "title": "Compare the Market says AI has made data teams 600% faster",
        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMDRNNVdWcnNXNFE1ajY5YndTdkYtek1NeGlUMGV3MFliRXRpblhpX2taVHZuNlB6cTcySEVWcmI0cm9YRzcxYzdQckFGOGNKUzVfWHJuNU4wSVdHX2pXcHNKbXdTZ3FWeXZkMTkzQ29xenJfNmRET2RNTlZGR0xTcjVaUXFWNHNHSDhVOW1LUDhqX0N0RFlZNEhFWktzdVZGWGc?oc=5",
        "source": "Computing UK",
@@ -323,7 +354,8 @@
        "time": "2026-12-01T09:23:04+00:00",
        "outlets": 1,
        "tag": "Compare the Market",
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "note": "No news in the last 14 days for: none",
@@ -338,6 +370,15 @@
        "source": "Beinsure",
        "summary": "",
        "time": "2026-12-01T17:11:09+00:00",
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "Is the Equifax $100 million settlement the 2017 data breach settlement? No, it's a separate case",
+       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNN1pTa2w2SDZYRktsZEI4VTZWWkpoakgzVXJPemZjakZyMWVKbUNSNTliU0NGeGs1QTY1RUJ5RjhYeTNnT2I0dDM2anFaTzJhU2VLRmEtQW1iOFo1eGl2alUwUXg1ZGM0VkpOdHRTMTA2X2FsMEpONFJjV0tadDJFUUdqemF1Zm5fVTIxSGxDV1JVemJCdFZtUzFqY2RfMl9reEdaRA?oc=5",
+       "source": "Nacionale",
+       "summary": "",
+       "time": "2026-12-01T01:30:43+00:00",
        "outlets": 1,
        "new": false
       },
@@ -357,7 +398,8 @@
        "summary": "",
        "time": "2026-11-30T23:33:00+00:00",
        "outlets": 1,
-       "new": true
+       "new": true,
+       "earlier": true
       }
      ],
      "name": "Credit bureaus",
@@ -366,20 +408,20 @@
     {
      "items": [
       {
+       "title": "NatWest warns Open Banking needs fairer risk and reward model to drive investment",
+       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPY3dGdnkzRnpMT0dHTnFhZUdZdFgxemhPRHhKQ19samI2TldlRy13cGcydm9Zd0Z6YTR5eE1kZmFoWEVlTUNaRXR0Z3FnUTVYdmdRYkNfR285WjdlNko0dU5rMm41SG1YRUgwZTRWb2psUDdRVGM0b0lCWGZDcHBZVlNjWmtNRmNmU0x3cG1PYXVzcVRGT2tfMWtHR2ZmN0VTX2J4aklSM2NQZmVSQXVGbjhkSW1FRGotUUQ0?oc=5",
+       "source": "Open Banking Expo",
+       "summary": "",
+       "time": "2026-12-02T11:03:26+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "Open Finance risk: Seven things that happened in November you need to know about",
        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOVZNSzBSUjQzVVZIMGpRZXBWVmZiVzMyNFZnRnRMRXNVVWZ4MFc4bTBhY1NDYTI1SmJpaVVJMXhRQUREWkh0SkVzZ1d4b2diRTdNMkRWcWRMdUx4MEZYc1NhZ2pYdlhpOEM2X2dzLVIyYWs3VVBuS2FqUjd6bkpBNkt3dFRhRVdaZVRhbzdiWm1LeXdVcWViOHhxeWxWX3R1VzdrWWJlVElRRUVRd0NvR0tDYUJ5WjN2b2RvZ1NR?oc=5",
        "source": "Open Banking Expo",
        "summary": "",
        "time": "2026-12-01T13:26:06+00:00",
-       "outlets": 1,
-       "new": false
-      },
-      {
-       "title": "Beyond efficiency: How AI and Open Finance could transform the future of banking",
-       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObm9fdmlPUk9zUEM2RzVTZXJRd2hJdi05WHU0WGRfM2VULU85LVE2eVRjOUxLNHNQaTRpNWFYZHJuYnZOUkFfX1hjNHljRUhXU0J6SEx3d1VfWXExVW5HdENQaUFGak4xallJYXpsZ284MHZQbldNQWRuWXd1NGxacGlFc3FuTmdlVlh3SFBHd1FYbnpybVcyWEdOSjlCYUxPOWVrb1dtZmlmTGJ5RHJUVFNCSlpDdHNM?oc=5",
-       "source": "Open Banking Expo",
-       "summary": "",
-       "time": "2026-11-30T13:26:42+00:00",
        "outlets": 1,
        "new": false
       },
@@ -391,17 +433,27 @@
        "time": "2026-11-25T19:51:01+00:00",
        "outlets": 1,
        "new": false
+      },
+      {
+       "title": "Beyond efficiency: How AI and Open Finance could transform the future of banking",
+       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObm9fdmlPUk9zUEM2RzVTZXJRd2hJdi05WHU0WGRfM2VULU85LVE2eVRjOUxLNHNQaTRpNWFYZHJuYnZOUkFfX1hjNHljRUhXU0J6SEx3d1VfWXExVW5HdENQaUFGak4xallJYXpsZ284MHZQbldNQWRuWXd1NGxacGlFc3FuTmdlVlh3SFBHd1FYbnpybVcyWEdOSjlCYUxPOWVrb1dtZmlmTGJ5RHJUVFNCSlpDdHNM?oc=5",
+       "source": "Open Banking Expo",
+       "summary": "",
+       "time": "2026-11-30T13:26:42+00:00",
+       "outlets": 1,
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "Open banking",
      "type": "feed"
     },
     {
-     "rate": 4.685,
-     "date": "2026-11-30",
-     "change_day_bp": 0.5,
-     "change_month_bp": 11.5,
-     "month_start": "2026-11-02",
+     "rate": 4.764,
+     "date": "2026-12-01",
+     "change_day_bp": null,
+     "change_month_bp": 0.0,
+     "month_start": "2026-12-01",
      "source": "Bank of England UK OIS (SONIA) spot curve, 2-year point",
      "link": "https://www.bankofengland.co.uk/statistics/yield-curves",
      "name": "2-year swap rate",
@@ -457,6 +509,15 @@
     {
      "items": [
       {
+       "title": "Oxford Street ‘still has access issues’ as overcrowding shuts three Tube stations on same day",
+       "link": "https://www.standard.co.uk/news/transport/oxford-street-pedestrianisation-overcrowding-b1307336.html",
+       "source": "Evening Standard",
+       "summary": "The Tube stations - Bond Street, Oxford Circus and Tottenham Court Road - were temporarily closed on Saturday as shoppers swamped Oxford Street",
+       "time": "2026-12-02T11:45:35+00:00",
+       "outlets": 2,
+       "new": true
+      },
+      {
        "title": "How transformation of Regent Street could ‘breathe new life’ into Soho",
        "link": "https://www.standard.co.uk/news/london/regent-street-transformation-crown-estate-westminster-council-b1307239.html",
        "source": "Evening Standard",
@@ -481,7 +542,8 @@
        "summary": "Visitor numbers after 6pm surge to three million in weeks after traffic ban",
        "time": "2026-12-01T16:55:40+00:00",
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "Westminster",
@@ -669,7 +731,7 @@
    "name": "4. Short-term interests",
    "blocks": [
     {
-     "updated": "2026-12-02T09:08+00:00",
+     "updated": "2026-12-02T12:11+00:00",
      "items": [
       {
        "id": "smeg-klf03",
@@ -690,7 +752,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-02T09:08+00:00",
+       "checked": "2026-12-02T12:11+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 109.48,
@@ -719,7 +781,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-02T09:08+00:00",
+       "checked": "2026-12-02T12:11+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 2399.0,
@@ -743,7 +805,7 @@
         "Reiss"
        ],
        "errors": [],
-       "checked": "2026-12-02T09:08+00:00",
+       "checked": "2026-12-02T12:11+00:00",
        "alerted_price": null,
        "history": {}
       },
@@ -766,7 +828,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-02T09:08+00:00",
+       "checked": "2026-12-02T12:11+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 60.0,
@@ -797,8 +859,17 @@
        "source": "Reuters",
        "summary": "",
        "time": "2026-12-01T18:24:49+00:00",
-       "outlets": 1,
+       "outlets": 2,
        "new": false
+      },
+      {
+       "title": "How community supermarkets are a vital 'stop gap'",
+       "link": "https://www.bbc.co.uk/news/articles/cqwy4vlzp7jgo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News",
+       "summary": "The county could get more community supermarkets to help people navigate the cost of living.",
+       "time": "2026-12-02T10:17:35+00:00",
+       "outlets": 1,
+       "new": true
       },
       {
        "title": "FTSE 100 ends higher as US rally gathers strength",
@@ -816,7 +887,8 @@
        "summary": "The Treasury has warned government departments against offering more than they can afford next year.",
        "time": "2026-12-01T16:46:54+00:00",
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "Markets",
