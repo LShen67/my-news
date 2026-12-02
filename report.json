@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-12-01T23:44+00:00",
+ "updated": "2026-12-02T09:08+00:00",
  "sections": [
   {
    "name": "0. AI",
@@ -31,7 +31,7 @@
        "source": "The Independent",
        "summary": "",
        "time": "2026-11-30T14:44:00+00:00",
-       "outlets": 5,
+       "outlets": 2,
        "new": false
       }
      ],
@@ -41,35 +41,35 @@
        "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
        "time": "2026-11-12T20:10:59+00:00",
        "channel": "Claude",
-       "views": 987354
+       "views": 988303
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
        "time": "2026-11-23T16:56:38+00:00",
        "channel": "Claude",
-       "views": 628950
+       "views": 635665
       },
       {
        "title": "Five brand new ways to use Claude at work",
        "link": "https://www.youtube.com/watch?v=t2Zo3YAJdj4",
        "time": "2026-11-18T18:39:05+00:00",
        "channel": "Claude",
-       "views": 419243
+       "views": 420117
       },
       {
        "title": "Lessons from building agents on the Claude Platform",
        "link": "https://www.youtube.com/watch?v=8Aoq6mJeAXI",
        "time": "2026-11-24T17:01:50+00:00",
        "channel": "Claude",
-       "views": 91867
+       "views": 92704
       },
       {
        "title": "When to use every Claude model",
        "link": "https://www.youtube.com/watch?v=Esh-w8QVCpE",
        "time": "2026-11-12T16:34:54+00:00",
        "channel": "Claude",
-       "views": 37425
+       "views": 37455
       }
      ],
      "video": {
@@ -77,7 +77,7 @@
       "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
       "time": "2026-11-12T20:10:59+00:00",
       "channel": "Claude",
-      "views": 987354
+      "views": 988303
      },
      "name": "Claude",
      "type": "claude"
@@ -90,17 +90,17 @@
        "source": "Open Banking Expo",
        "summary": "",
        "time": "2026-11-27T13:22:42+00:00",
-       "outlets": 9,
+       "outlets": 6,
        "new": false
       },
       {
        "title": "UK’s ClearScore to Roll Out AI Agents to Help Users Tap Credit",
        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON0ozcDkzeVYtR1k1MEZiMHFKb2kxVjdIT05obHhVT0tqSFFsQ3JGc0ticy1vN2VpOUFULVNvTEZ6ckVBUHBXMTJXMEZmMmpSb01FSS11MjFtTWtjaDRxS09JYnVCWXIzOWcxVWdHUk9KbEZDT2Z6dEFlSllTM1ZDRTQzc2pnWDdLcGd4ODVrb2Npai1YaWdnWnNqMDlNdDN1VUJhcDJwZ2dJSWdWWEpKdl9OOA?oc=5",
-       "source": "Bloomberg",
+       "source": "Bloomberg.com",
        "summary": "",
        "time": "2026-12-01T07:00:00+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
       },
       {
        "title": "ClearScore and Lloyds Banking Group Launch UK’s First AI-Driven Credit Card Application Journey",
@@ -109,7 +109,7 @@
        "summary": "",
        "time": "2026-12-01T14:49:36+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
       }
      ],
      "name": "AI in lending & fintech",
@@ -129,7 +129,7 @@
        "summary": "The lenders offer to write off 40% of Thames Water's £17bn debt, inject new funds and set aside £1.5bn to pay for future fines.",
        "time": "2026-12-01T10:46:08+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
       },
       {
        "title": "Motor finance compensation scheme calculation",
@@ -163,16 +163,6 @@
        "time": "2026-12-01T09:56:44+00:00",
        "outlets": 1,
        "tag": "Zopa",
-       "new": true
-      },
-      {
-       "title": "Lendable Rebrands as Zable, Launches Credit Card",
-       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWVzZU53dzJ4STJGbXFMZUsyQUNzeGhPYXZrX3lqeWotY3ZSY21iZkd4bDdJRDB6d1JqZkdpekpjUElhcHBpUlpLY2NHVXNuVDl2bEpYX1JZU3VoVy1JclNOVXpyalVTLXJ6dmo1UWZGZ2xCVFo2T3lyS0lFcnlwTjNRQQ?oc=5",
-       "source": "Wisevoter",
-       "summary": "",
-       "time": "2026-11-26T11:18:01+00:00",
-       "outlets": 1,
-       "tag": "Zable (Lendable)",
        "new": false
       },
       {
@@ -193,7 +183,7 @@
        "time": "2026-12-01T16:04:36+00:00",
        "outlets": 4,
        "tag": "Monzo",
-       "new": true
+       "new": false
       },
       {
        "title": "Revolut Launches First UK ATMs at London City Airport with Instant Card Dispensing",
@@ -201,7 +191,7 @@
        "source": "FF News",
        "summary": "",
        "time": "2026-12-01T13:39:36+00:00",
-       "outlets": 6,
+       "outlets": 5,
        "tag": "Revolut",
        "new": false
       },
@@ -213,7 +203,7 @@
        "time": "2026-12-01T15:39:36+00:00",
        "outlets": 1,
        "tag": "Zilch",
-       "new": true
+       "new": false
       }
      ],
      "note": "No news in the last 14 days for: Abound, Fluro, 118 118 Money, Capital One UK, Upcredit, Carmoola, Funding Circle, Vanquis, NewDay, Intriva",
@@ -231,7 +221,7 @@
        "time": "2026-11-30T12:00:00+00:00",
        "tag": "Zopa",
        "outlets": 1,
-       "new": true
+       "new": false
       },
       {
        "title": "Termination of appointment of Michael Charles Woodburn as a director on 9 November 2026",
@@ -242,7 +232,7 @@
        "time": "2026-11-23T12:00:00+00:00",
        "tag": "Zopa",
        "outlets": 1,
-       "new": true
+       "new": false
       },
       {
        "title": "Appointment of Mr John Natalizia as a director on 11 November 2026",
@@ -253,7 +243,7 @@
        "time": "2026-11-11T12:00:00+00:00",
        "tag": "Vanquis",
        "outlets": 1,
-       "new": true
+       "new": false
       },
       {
        "title": "Termination of appointment of Ian Michael Brian Mclaughlin as a director on 10 November 2026",
@@ -264,7 +254,7 @@
        "time": "2026-11-11T12:00:00+00:00",
        "tag": "Vanquis",
        "outlets": 1,
-       "new": true
+       "new": false
       },
       {
        "title": "Total exemption full accounts made up to 31 December 2025",
@@ -313,7 +303,7 @@
        "time": "2026-11-27T16:29:58+00:00",
        "outlets": 1,
        "tag": "MONY Group",
-       "new": true
+       "new": false
       },
       {
        "title": "Credit bureaus Equifax, TransUnion and Experian...",
@@ -323,7 +313,7 @@
        "time": "2026-12-01T19:16:06+00:00",
        "outlets": 1,
        "tag": "Experian",
-       "new": true
+       "new": false
       },
       {
        "title": "Compare the Market says AI has made data teams 600% faster",
@@ -333,7 +323,7 @@
        "time": "2026-12-01T09:23:04+00:00",
        "outlets": 1,
        "tag": "Compare the Market",
-       "new": true
+       "new": false
       }
      ],
      "note": "No news in the last 14 days for: none",
@@ -347,25 +337,25 @@
        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVFp2NDBzYXh0eWRiZk5GcFMycWNSVS1HX2Zlemp4QWR3Qlp3R2VlSUZVSFp1cm11TGl5aFhCZmpkUWRWbFpSRE9MRm95R1BTTjhUZnYySDRZc0o4RjE2dHRHWmUwalNCM2hlYThPY3ZfQlJGRHVmcWhQYTcyMEhaTmRIZmhOb01KQVlIc0lTMnZBQ0tPaFJwNUtLVzlLLUM2?oc=5",
        "source": "Beinsure",
        "summary": "",
-       "time": "2026-12-01T16:51:24+00:00",
+       "time": "2026-12-01T17:11:09+00:00",
        "outlets": 1,
-       "new": true
-      },
-      {
-       "title": "Is the Equifax $100 million settlement the 2017 data breach settlement? No, it's a separate case",
-       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNN1pTa2w2SDZYRktsZEI4VTZWWkpoakgzVXJPemZjakZyMWVKbUNSNTliU0NGeGs1QTY1RUJ5RjhYeTNnT2I0dDM2anFaTzJhU2VLRmEtQW1iOFo1eGl2alUwUXg1ZGM0VkpOdHRTMTA2X2FsMEpONFJjV0tadDJFUUdqemF1Zm5fVTIxSGxDV1JVemJCdFZtUzFqY2RfMl9reEdaRA?oc=5",
-       "source": "Nacionale",
-       "summary": "",
-       "time": "2026-12-01T01:30:00+00:00",
-       "outlets": 1,
-       "new": true
+       "new": false
       },
       {
        "title": "Who qualifies for the Equifax $100 million settlement? People notified about a 2022 score error, by Dec. 28",
        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOTV1czgxMk94Nk9sbE5iNnZOLXA2UTVuNVhoU2EzLXlTZU52aU1QVkt0Vl9qRVJqN1k1TU8zNlVyV2VaZTNHNHJQWkRFMDBsdFRBVDZCVzJwWnNtNFJ4U3hoLVRKUHNnX25Sb3NNbnJzaGZBMzJZakxhSWNSWC1Cb3hUazNQcEpIaEVDenVqY3ZrX0VQNlUxSE0tZWc3NnZhOHZxT0sxeGh5X2FUWDdJNjAyQQ?oc=5",
        "source": "Nacionale",
        "summary": "",
-       "time": "2026-12-01T00:29:00+00:00",
+       "time": "2026-12-01T00:29:28+00:00",
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "Equifax Faces December 28 Deadline for $100 Million Settlement Claims",
+       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1fLWowRVJzQ3kzMEdRWFlvdENyR3BpREhDd1p5eDFrd2JoRTYxb2E5dUk2V3JYa01teUNBTUcwQnd3dm1YUm1hSHRMQWlaMFByQURrZ2YyU1NlZHZ3T2l1TUZiSE8?oc=5",
+       "source": "cwibc.co.id",
+       "summary": "",
+       "time": "2026-11-30T23:33:00+00:00",
        "outlets": 1,
        "new": true
       }
@@ -382,7 +372,7 @@
        "summary": "",
        "time": "2026-12-01T13:26:06+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
       },
       {
        "title": "Beyond efficiency: How AI and Open Finance could transform the future of banking",
@@ -471,7 +461,16 @@
        "link": "https://www.standard.co.uk/news/london/regent-street-transformation-crown-estate-westminster-council-b1307239.html",
        "source": "Evening Standard",
        "summary": "Waterloo Place, Piccadilly Circus, Regent Street St James’s and All Souls Church could all get a makeover",
-       "time": "2026-12-01T16:53:36+00:00",
+       "time": "2026-12-02T07:37:21+00:00",
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "Victoria Park's festivals and lido plan challenged",
+       "link": "https://www.bbc.co.uk/news/articles/cw8r73k8l6y5o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News",
+       "summary": "Green, Labour and Liberal Democrat councillors are challenging a festivals plan in Tower Hamlets",
+       "time": "2026-12-02T06:09:02+00:00",
        "outlets": 1,
        "new": true
       },
@@ -482,15 +481,6 @@
        "summary": "Visitor numbers after 6pm surge to three million in weeks after traffic ban",
        "time": "2026-12-01T16:55:40+00:00",
        "outlets": 1,
-       "new": true
-      },
-      {
-       "title": "Westminster council green‑lights Beatles attraction at 3 Savile Row for 2027",
-       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZjJHQ3k4NC01MTdnaUZobm1KNG9Nb3JfeW5vR2NhNnF5Rk1oSTN4dWJDanA5cnI0bEpiQkVpcklfZUlzdC1fZjhNM0FmQW91SjVnVVR0X0lCcHZSMl9BWml2MjFFUVYxaU9kMFowY3FPUC1wQXpEZGI3YTNqN1Judy1ZU2l5RjJoYmxpVQ?oc=5",
-       "source": "AOL.com",
-       "summary": "",
-       "time": "2026-11-25T12:06:51+00:00",
-       "outlets": 2,
        "new": false
       }
      ],
@@ -552,7 +542,7 @@
        "summary": "Mercedes Formula 1 boss Toto Wolff stopped Kimi Antonelli attacking team-mate George Russell at the Qatar Grand Prix - as it reminded him of the infamous Lewis Hamilton and NIco…",
        "time": "2026-12-01T17:00:38+00:00",
        "outlets": 2,
-       "new": true
+       "new": false
       },
       {
        "title": "George Russell cools Max Verstappen feud by admitting: ‘It was quite amusing’",
@@ -627,7 +617,7 @@
        "summary": "Oscar Bobb injured and no league win in four, but Fulham fan John Charles thinks the Cottagers will avoid relegation",
        "time": "2026-12-01T15:00:35+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
       }
      ],
      "next": {
@@ -679,7 +669,7 @@
    "name": "4. Short-term interests",
    "blocks": [
     {
-     "updated": "2026-12-01T21:14+00:00",
+     "updated": "2026-12-02T09:08+00:00",
      "items": [
       {
        "id": "smeg-klf03",
@@ -700,11 +690,12 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-01T21:14+00:00",
+       "checked": "2026-12-02T09:08+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 109.48,
-        "2026-12-01": 109.48
+        "2026-12-01": 109.48,
+        "2026-12-02": 119.0
        },
        "low": 109.48,
        "low_date": "2026-11-30"
@@ -728,11 +719,12 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-01T21:14+00:00",
+       "checked": "2026-12-02T09:08+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 2399.0,
-        "2026-12-01": 2399.0
+        "2026-12-01": 2399.0,
+        "2026-12-02": 2399.0
        },
        "low": 2399.0,
        "low_date": "2026-11-30"
@@ -751,7 +743,7 @@
         "Reiss"
        ],
        "errors": [],
-       "checked": "2026-12-01T21:14+00:00",
+       "checked": "2026-12-02T09:08+00:00",
        "alerted_price": null,
        "history": {}
       },
@@ -774,11 +766,12 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-01T21:14+00:00",
+       "checked": "2026-12-02T09:08+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 60.0,
-        "2026-12-01": 60.0
+        "2026-12-01": 60.0,
+        "2026-12-02": 60.0
        },
        "low": 60.0,
        "low_date": "2026-11-30"
@@ -799,31 +792,31 @@
     {
      "items": [
       {
-       "title": "Airtel Mobile Commerce Leads FTSE 100 Reshuffle Forecast",
-       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBtRk5OWjZBVVNOMnRFNExJdXJmM1gwVUVsbFo3cmJORkJ1aGhFUEx5eHQwZFBSMVNVY3YtVFpVWXZyckhsMEswNVdKOVdPeFJNQ3VHS3k2YWNZbHVfbW1hRFY3eWhkZ2JZa1E?oc=5",
-       "source": "Demokratis.co.id",
-       "summary": "",
-       "time": "2026-12-01T09:13:48+00:00",
-       "outlets": 3,
-       "new": true
-      },
-      {
-       "title": "FTSE 100 Closes 0.03% Lower as Housing Stocks Slide",
-       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdjBnNkV5SVBjRTBYMDJpdzZJZ0Z5WnFBZTE3dk1tN2lfV2UtalpRaGJuNnJIeC1wY1poWjIwOHZmVG8yc25vcVBzcDVUOVlCY2lHQzdpREQwY3JlVjJVYnVuaDY1U3hucTh5c0F1ajBTallNS19UcWZNYnB1V0l2ZW9UWVNBQms5ck51V0lBQndya3ZXeW5McnFqRFJQRkZtdjRjWmw3V3hZNEZMRXNENWZn?oc=5",
-       "source": "ad-hoc-news.de",
-       "summary": "",
-       "time": "2026-11-30T21:43:29+00:00",
-       "outlets": 2,
-       "new": false
-      },
-      {
        "title": "FTSE 100 closes at two-week high on gains in commodities, banks",
        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSmRFdFdkeWI5eDVVSFB0dXJybXhEakNUN1M3cXhTLVNNZ1VZZlgxUlNwd3FrWW10TGE1Z1ZHaVdNX2JxTVB5dzl6aE5lUzhYaUVXd21oMXJyUzJCaGpmdmtKTHdaakwweW5sZDNKLUdidzNnTEhmRVdjY2pNeTYyVkpjUjdzSWRmT3JEQUNQb29FWTVPb0xtdm9HNzY?oc=5",
        "source": "Reuters",
        "summary": "",
        "time": "2026-12-01T18:24:49+00:00",
        "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "FTSE 100 ends higher as US rally gathers strength",
+       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdTZzeUtYbE03VUJCa3FDRXE3dDR4TzJ4dHN6U3lLelRpNGhEb3RQWXhMMUwzS2x3TWFIc2JlZ0w5NTVtS3FrWFloSUlnRGRxRmxYcmpCZ1Z1UHcwMXYzNlNpS3NFUzNzUWZpT0JZam0zdTJCdFJKNDFEd2o0bmFTaWtuQUMzQW5vQUhUME1fWll3RG1kTTVzZw?oc=5",
+       "source": "The Independent",
+       "summary": "",
+       "time": "2026-12-01T17:14:00+00:00",
+       "outlets": 1,
        "new": true
+      },
+      {
+       "title": "Below-inflation public sector pay would be a 'disgrace', union says",
+       "link": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News",
+       "summary": "The Treasury has warned government departments against offering more than they can afford next year.",
+       "time": "2026-12-01T16:46:54+00:00",
+       "outlets": 1,
+       "new": false
       }
      ],
      "name": "Markets",
@@ -835,25 +828,26 @@
  "kept": [],
  "tips": {
   "claude": {
-   "tip": "In the Claude mobile app, tap the microphone in the chat box to dictate your prompt instead of typing it. Claude still replies in text.",
-   "source": "https://support.claude.com/en/articles/10065434-use-dictation-on-claude-mobile"
+   "tip": "On a Mac with Claude Desktop, double-tap the Option key to open Claude from any app, then share a screenshot or window for context.",
+   "source": "https://support.claude.com/en/articles/12626668-use-quick-entry-with-claude-desktop-on-mac"
   },
   "ai": {
-   "tip": "Loan fee fraud is common: if a firm wants an upfront fee before lending, check it on the FCA Firm Checker and use the contact details listed there, not ones you were given.",
-   "source": "https://www.fca.org.uk/consumers/loan-fee-fraud"
+   "tip": "Scammers impersonate the regulator too. The FCA says it will never ask you to transfer money to it or ask for your bank PINs or passwords.",
+   "source": "https://www.fca.org.uk/consumers/protect-yourself-scams"
   }
  },
+ "recap": null,
  "briefing": {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "bullets": [
-   "The FCA identified errors in categorising a small group of loan agreements while preparing its response to legal challenges against its motor finance redress scheme. (FCA)",
-   "The FCA has warned consumers to verify firms before investing as a third of UK adults report seeing AI-powered investment promotions over the past year. (FCA)",
-   "Papa John’s and TrueLayer have partnered with Lloyds to complete the UK’s first agentic Pay by Bank payment. (Open Banking Expo)",
-   "Experian has launched a Cashflow Data Bureau to help support UK lending decisions. (Open Banking Expo)",
-   "Kimi Antonelli won the Qatar Grand Prix ahead of George Russell, who was delayed by car damage. (BBC Sport)"
+   "The FCA identified errors in categorising a small group of loan agreements while preparing its response to legal challenges against the motor finance redress scheme. (FCA)",
+   "ClearScore and Lloyds Banking Group launched the UK’s first AI-driven credit card application journey. (FF News)",
+   "Papa John’s and TrueLayer partnered with Lloyds to complete the UK’s first agentic Pay by Bank payment. (Open Banking Expo)",
+   "Anthropic delayed a new Claude update out of fear that it would be too dangerous. (The Independent)",
+   "F1 world champion Kimi Antonelli won the Qatar Grand Prix, taking his tenth race victory of the season. (The Guardian)"
   ],
   "by": "gemini-3.6-flash",
-  "made": "2026-12-01T06:47+00:00"
+  "made": "2026-12-02T09:08+00:00"
  },
- "recap": null
+ "ai_model": "gemini-3.6-flash"
 }

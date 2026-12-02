@@ -1,12 +1,12 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "bullets": [
-  "The FCA identified errors in categorising a small group of loan agreements while preparing its response to legal challenges against its motor finance redress scheme. (FCA)",
-  "The FCA has warned consumers to verify firms before investing as a third of UK adults report seeing AI-powered investment promotions over the past year. (FCA)",
-  "Papa John’s and TrueLayer have partnered with Lloyds to complete the UK’s first agentic Pay by Bank payment. (Open Banking Expo)",
-  "Experian has launched a Cashflow Data Bureau to help support UK lending decisions. (Open Banking Expo)",
-  "Kimi Antonelli won the Qatar Grand Prix ahead of George Russell, who was delayed by car damage. (BBC Sport)"
+  "The FCA identified errors in categorising a small group of loan agreements while preparing its response to legal challenges against the motor finance redress scheme. (FCA)",
+  "ClearScore and Lloyds Banking Group launched the UK’s first AI-driven credit card application journey. (FF News)",
+  "Papa John’s and TrueLayer partnered with Lloyds to complete the UK’s first agentic Pay by Bank payment. (Open Banking Expo)",
+  "Anthropic delayed a new Claude update out of fear that it would be too dangerous. (The Independent)",
+  "F1 world champion Kimi Antonelli won the Qatar Grand Prix, taking his tenth race victory of the season. (The Guardian)"
  ],
  "by": "gemini-3.6-flash",
- "made": "2026-12-01T06:47+00:00"
+ "made": "2026-12-02T09:08+00:00"
 }
