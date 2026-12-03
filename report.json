@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-12-03T17:58+00:00",
+ "updated": "2026-12-03T19:25+00:00",
  "sections": [
   {
    "name": "0. AI",
@@ -26,12 +26,12 @@
        "new": false
       },
       {
-       "title": "Anthropic launches Claude app for Apple Watch across all plans",
-       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZEFxcm5UVTJUSTlvY01NcUotWWhya0J3b09OdV93WEZyZzhLb01kNElxcUlLYTdfeFVCTWxtWjBxcjFRWjdBWlVCZnZ6akNrZHRCOTBJSzFZVExVa29aSlplR3NqSXZvSFlQRUNjYlhpa0RSQ2EwUUxzUDQyczVYMmdZaHBCVGNwRmdFaEdR?oc=5",
-       "source": "UkrMedia News",
+       "title": "Anthropic Launches Claude App for Apple Watch With Voice Conversations",
+       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbUdCYW1NNWZ5Tjhkd2c1RXhVd3FiYUZxSGVGQWJyakJDQWxtSFdRWk5qanFYNlNTdDBTdGFMVE1raHdSd05SVHpxMmtoRnNwRHEtVklURW1KeWt0d2hES2pKZXl5bTdqQjljbTNEM1RKSUVfaEdnN2RjNHpXZHlINTEyNFZuTG5wSndUOUxCcGotU3NDSVEtSWg1NUxiWkY0V2R3UVFITQ?oc=5",
+       "source": "The Mac Observer",
        "summary": "",
-       "time": "2026-12-02T19:01:06+00:00",
-       "outlets": 5,
+       "time": "2026-12-02T14:22:37+00:00",
+       "outlets": 4,
        "new": false
       }
      ],
@@ -41,35 +41,35 @@
        "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
        "time": "2026-11-12T20:10:59+00:00",
        "channel": "Claude",
-       "views": 1035365
+       "views": 1037158
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
        "time": "2026-11-23T16:56:38+00:00",
        "channel": "Claude",
-       "views": 705904
+       "views": 710363
       },
       {
        "title": "Five brand new ways to use Claude at work",
        "link": "https://www.youtube.com/watch?v=t2Zo3YAJdj4",
        "time": "2026-11-18T18:39:05+00:00",
        "channel": "Claude",
-       "views": 480751
+       "views": 487529
       },
       {
        "title": "Lessons from building agents on the Claude Platform",
        "link": "https://www.youtube.com/watch?v=8Aoq6mJeAXI",
        "time": "2026-11-24T17:01:50+00:00",
        "channel": "Claude",
-       "views": 95093
+       "views": 95197
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=qQ6M5neU2ew",
        "time": "2026-11-23T16:45:58+00:00",
        "channel": "Claude",
-       "views": 45651
+       "views": 47366
       }
      ],
      "video": {
@@ -77,7 +77,7 @@
       "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
       "time": "2026-11-12T20:10:59+00:00",
       "channel": "Claude",
-      "views": 1035365
+      "views": 1037158
      },
      "name": "Claude",
      "type": "claude"
@@ -85,21 +85,21 @@
     {
      "items": [
       {
+       "title": "Open second bank account in case of cyberattacks, AI minister urges public",
+       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOamxIaHkyZEtIb3VOdGRBMzV4TVRwcEcyZWlzWmhQQUFQNXQ2SHVuQ080aHdLcmZodlJDNlFHWGVyWVAzUnUyOEc4MU81cFNkdjNKNkdpLUxDQU5pMkZad05xZ3BQcTNSNldaVmkwN0xpM3hUWEU2Tl9IS1NSVFJlQjlNdkV1NEN5Y0FHU0c4QlBHTE5SOVc4cFBJZ3Y3aHJzUm9PaXpUWQ?oc=5",
+       "source": "The Times",
+       "summary": "",
+       "time": "2026-12-02T09:10:00+00:00",
+       "outlets": 4,
+       "new": false
+      },
+      {
        "title": "Papa John’s and TrueLayer partner with Lloyds to complete UK’s first agentic Pay by Bank payment",
        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPLW5xeVpqMVhlLWxidDBvVjhMLWVXTk82UHd6Vmh5OWpnT0VrWWl5dHYtYThqUUJ6Q3ZMYmVMdElPdW9CMllUNXZJZlJ6ZF9FMUhfbGdMTHRMYmcxNkROUDB0c0R1QXBRWkZ3N2xSdFRFUFRSOHNoSktxVWFDWXJGdjN5S1paRW9RdE9zVko5bEJSRWhIWjZkWnE2dFNXaFpHVFJzOU9XcXRnOUJZX25fR3l3c1ExbGFOOTNrN01xRlpnanYzUFZoQjR3ODk?oc=5",
        "source": "Open Banking Expo",
        "summary": "",
        "time": "2026-11-27T13:22:42+00:00",
        "outlets": 5,
-       "new": false
-      },
-      {
-       "title": "Open second bank account in case of cyberattacks, AI minister urges public",
-       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOamxIaHkyZEtIb3VOdGRBMzV4TVRwcEcyZWlzWmhQQUFQNXQ2SHVuQ080aHdLcmZodlJDNlFHWGVyWVAzUnUyOEc4MU81cFNkdjNKNkdpLUxDQU5pMkZad05xZ3BQcTNSNldaVmkwN0xpM3hUWEU2Tl9IS1NSVFJlQjlNdkV1NEN5Y0FHU0c4QlBHTE5SOVc4cFBJZ3Y3aHJzUm9PaXpUWQ?oc=5",
-       "source": "The Times",
-       "summary": "",
-       "time": "2026-12-02T09:10:00+00:00",
-       "outlets": 3,
        "new": false
       },
       {
@@ -197,12 +197,12 @@
        "new": false
       },
       {
-       "title": "Funding Circle extends TNT Sports partnership",
-       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNclQ1VE1ZSXpPSkI3YjdkT0prbVdFZVZ5N2l1bnlYVDNxUThWcWpUTE5Hejc5UDlDZjZNSnp6bWRJdU1majR0TkNYeEhSUF83YXAxSkZzWmZlbms3OTlXek1wempndlpwNWtjbWtDbEMteXduRVozVEIwTHRNajJ4Z1N4bGdGanV5U2ctZw?oc=5",
-       "source": "The Intermediary",
+       "title": "Funding Circle Expands TNT Sports Partnership to Back Emirates FA Cup and Women’s FA Cup",
+       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaXF0Y251YW12YXl2V01ZcS1YQ0djTlNrX1pFb2NfZlFraWFXdzVpeHpFa0lOMkpmZFVkdlJwY0NGOU8teWJMbWZTalJFU2xhS3J5Wk14NERNUEdSb0FOY2VWS1NvTDhVQkc1YjZTVXhtWnNzNm55UFRBY04xZlRFc0VLVUJxZEVUU3Y2NEt4V2JsRURRcDJSUXFEMlVkaXVXWnpaMDd0RkhEckUwTW5YcA?oc=5",
+       "source": "FF News",
        "summary": "",
-       "time": "2026-12-03T14:10:02+00:00",
-       "outlets": 2,
+       "time": "2026-12-03T16:33:48+00:00",
+       "outlets": 3,
        "tag": "Funding Circle",
        "new": true
       },
@@ -306,12 +306,13 @@
        "new": true
       },
       {
-       "title": "Credit bureaus Equifax, TransUnion and Experian...",
-       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbTRsR3prcTlGTHN1N25uclBzZFBmSTRLVVc4bWpDbGZweWcwV1lZRHRqLVBnQlFBYWtNVS03YUoxZWVTM2E2MTBPOXNhMnBxX3IyQkZLUEFHRXozSG1mRjVvcnR0OHhIdTM1cXYxdnZnRlhEYktqajZvRkFuLVFIVUstTlF2a1BJWGxxdTAtUQ?oc=5",
-       "source": "Pluang",
+       "title": "Make Phone & Utility Bills Count Toward Your Credit Score – Free With Experian Boost",
+       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBuMnpNRFJOU2RQbXlmVmdJVnNULUtiR3ZlWkpmMUJzTlZ3VWtWVUlLM3hzUWdhRXEzSTZpbml6eDE2TkpjSlZ2X1dyQTV4dm82cGhWRWllX0dLRUJvNnZ6V2dCb25ycDN5Unc4amg4ZWIxRWs?oc=5",
+       "source": "Money Crashers",
        "summary": "",
-       "time": "2026-12-01T19:16:06+00:00",
+       "time": "2026-11-19T21:10:00+00:00",
        "outlets": 1,
+       "older": true,
        "tag": "Experian",
        "new": false
       },
@@ -351,12 +352,13 @@
        "new": true
       },
       {
-       "title": "Equifax settlement: How to claim up to $280",
-       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZjRqR1ljRUxhYzNWY0VLc1JveEJQOE1vWkUybWgxdjRrZGVXbW5hTngzQjluV0NPWDFlR2dMYTBRaHVfTTdOY0JReDkzZUNiSjJQVlA2MzFOaFNTTUs0MVhYWDFvYU5GdDlqNjlQaHVRa2x4Y3p6cXhkaHFHVmFweFgtQ1lqMHpTelhWOVViNHk0cXUtZzRUTUI1SzR4cXlLQ1lzWA?oc=5",
-       "source": "USA Today",
+       "title": "Experian Launches Cashflow Data Bureau to Transform UK Affordability Assessments",
+       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTXhfV3JQRHBpc1dpdlUtc2VHMnhkTjVJZjhVYVBWM3hfQjNSVWwtaHJocF9Uak5BY3AtNm02TEh2QU1uNDRLWlg4S2FpM0NTMkQyLUVEM1JESVdKVmpsMkFqSmNsaDgwZE95Wjc3cVR5akpiQVBCa2ZJc0VJWUVpWGhjT2pTbExlM0d3bHY2bW85SU1YRWNHbTNONXZCMjBzLVBjSGdoOHc?oc=5",
+       "source": "FF News",
        "summary": "",
-       "time": "2026-11-30T12:11:00+00:00",
+       "time": "2026-11-24T13:20:54+00:00",
        "outlets": 1,
+       "older": true,
        "new": false
       }
      ],
@@ -457,15 +459,6 @@
     {
      "items": [
       {
-       "title": "Sadiq Khan urges Westminster to speed up Regent Street pedestrianisation plans",
-       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaFB6cGdPcVpoLTB1WWJVdHdrWVN1ay1tVWwybnMwOXRncEVJLXc5ZENtR0F3N0ZzVnhDU201cjQySURTLTljU1V2d1hTRXNwejdZandDQlZabGtxcnNyLS0yejh3czdrZlduS0VONjZGZURLNjhOVFpZZ0dRXzVyckJCQk5DdXhNSWdZQmVlVUNzckRXZGk5UXNzaUtSMWRCZEhfdUJGWjlSUVExbXpOU2JoVDBIWWxuSW5TUGR0ZERoQQ?oc=5",
-       "source": "Retail Gazette",
-       "summary": "",
-       "time": "2026-12-03T08:31:48+00:00",
-       "outlets": 2,
-       "new": false
-      },
-      {
        "title": "Oxford Street crowd chaos won’t happen again this weekend, say TfL bosses",
        "link": "https://www.standard.co.uk/news/london/tfl-oxford-street-overcrowding-bond-street-elizabeth-line-b1307495.html",
        "source": "Evening Standard",
@@ -482,6 +475,15 @@
        "time": "2026-12-03T09:20:15+00:00",
        "outlets": 1,
        "new": true
+      },
+      {
+       "title": "Sadiq Khan backs Regent Street pedestrianisation and attacks Westminster over delays",
+       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40OHNONHFEb2oxV2xWR2xSMkI3RUtGYUNqT0hyS1J2VFFIMVBXNXk0dzVTTS1tQk5UWmVqbEhBdlVmVVZLRk9kRk13OU10NkQ5WnNuS0JGQkVQWkJnUWJnbEdKQUdRb3VCbHFnN3JzN21YT0dmOHpXX1BzZHNiSlE?oc=5",
+       "source": "NewsCord",
+       "summary": "",
+       "time": "2026-11-28T08:00:00+00:00",
+       "outlets": 1,
+       "new": false
       }
      ],
      "name": "Westminster",
@@ -514,7 +516,33 @@
      "type": "feed"
     },
     {
-     "error": "Add the HOME_VALUES secret to show home values.",
+     "cfg": "36214736d040",
+     "csv": "https://publicdata.landregistry.gov.uk/market-trend-data/house-price-index-data/Average-prices-Property-Type-2026-09.csv",
+     "link": "https://www.gov.uk/government/statistical-data-sets/uk-house-price-index-data-downloads-september-2026",
+     "rows": [
+      {
+       "label": "London home",
+       "pct": 1.1,
+       "annual": -15.1,
+       "area": "Westminster, terraced houses",
+       "as_of": "Sep 2026"
+      },
+      {
+       "label": "Nottingham flat",
+       "pct": 28.7,
+       "annual": -5.0,
+       "area": "Nottingham, flats",
+       "as_of": "Sep 2026",
+       "comps": [
+        {
+         "label": "Based on a same-floor flat sold in 2021",
+         "pct": 9.1
+        }
+       ]
+      }
+     ],
+     "updated": "2026-12-03",
+     "checked": "2026-12-03",
      "name": "Home values (estimated)",
      "type": "home_values"
     },
@@ -583,6 +611,12 @@
      },
      "videos": [
       {
+       "title": "Extended Highlights | 2010 Abu Dhabi Grand Prix",
+       "link": "https://www.youtube.com/watch?v=d1ZpJ03Fcuc",
+       "time": "2026-12-03T19:00:19+00:00",
+       "channel": "FORMULA 1"
+      },
+      {
        "title": "Top 10 Onboards | 2026 Qatar Grand Prix | Qatar Airways",
        "link": "https://www.youtube.com/watch?v=zUSvNB-JBL0",
        "time": "2026-12-01T12:00:14+00:00",
@@ -590,9 +624,9 @@
       }
      ],
      "video": {
-      "title": "Top 10 Onboards | 2026 Qatar Grand Prix | Qatar Airways",
-      "link": "https://www.youtube.com/watch?v=zUSvNB-JBL0",
-      "time": "2026-12-01T12:00:14+00:00",
+      "title": "Extended Highlights | 2010 Abu Dhabi Grand Prix",
+      "link": "https://www.youtube.com/watch?v=d1ZpJ03Fcuc",
+      "time": "2026-12-03T19:00:19+00:00",
       "channel": "FORMULA 1"
      },
      "name": "Formula 1",
@@ -601,20 +635,20 @@
     {
      "items": [
       {
+       "title": "Tottenham Hotspur v Fulham: Premier League – live",
+       "link": "https://www.theguardian.com/football/live/2026/dec/03/tottenham-hotspur-v-fulham-premier-league-live-score-updates",
+       "source": "The Guardian",
+       "summary": "⚽️ Premier League updates from the 8pm GMT kick-off ⚽️ Get the Football Daily email | And you can mail Scott The preamble of this MBM argued that Tottenham’s pivotal moment this…",
+       "time": "2026-12-03T19:24:38+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "Brilliant Bournemouth make it 11 wins in a row after Kluivert strikes at Fulham",
        "link": "https://www.theguardian.com/football/2026/nov/29/fulham-bournemouth-premier-league-match-report",
        "source": "The Guardian",
        "summary": "Marco Rose knows his Bournemouth side will get “no trophy” for being Europe’s most in-form side after they extended their winning run to 11 in all competitions with victory at…",
        "time": "2026-11-29T16:17:21+00:00",
-       "outlets": 1,
-       "new": false
-      },
-      {
-       "title": "Should Fulham be worried? This fan doesn't think so",
-       "link": "https://www.bbc.co.uk/sport/football/videos/ckeq41xdx41wo?at_medium=RSS&at_campaign=rss",
-       "source": "BBC Sport",
-       "summary": "Oscar Bobb injured and no league win in four, but Fulham fan John Charles thinks the Cottagers will avoid relegation",
-       "time": "2026-12-01T15:00:35+00:00",
        "outlets": 1,
        "new": false
       }
@@ -662,7 +696,7 @@
    "name": "4. Short-term interests",
    "blocks": [
     {
-     "updated": "2026-12-03T12:20+00:00",
+     "updated": "2026-12-03T19:25+00:00",
      "items": [
       {
        "id": "smeg-klf03",
@@ -683,7 +717,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-03T12:20+00:00",
+       "checked": "2026-12-03T19:25+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 109.48,
@@ -713,7 +747,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-03T12:20+00:00",
+       "checked": "2026-12-03T19:25+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 2399.0,
@@ -738,7 +772,7 @@
         "Reiss"
        ],
        "errors": [],
-       "checked": "2026-12-03T12:20+00:00",
+       "checked": "2026-12-03T19:25+00:00",
        "alerted_price": null,
        "history": {}
       },
@@ -761,7 +795,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-03T12:20+00:00",
+       "checked": "2026-12-03T19:25+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 60.0,
@@ -788,31 +822,31 @@
     {
      "items": [
       {
-       "title": "FTSE 100 hits record high as investors shelter from tech stocks",
-       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdGg2ZXd1T1J2aUxCMFM1b1RJcVNGbHNjVDJNQ2NGODhka2NaNUVfY2hIRkZDR0FURDZoTl9YSTJOTEdCaHNUMmRvSGNsQWlGbmxqYlJabTNnOC1rZ200VFdZRzluN05zRVN1V280U2gzV2o2M1lydWZWc1MxQjBUd1Uwa0FoalAwX2FtZE9nR2Q?oc=5",
-       "source": "City AM",
+       "title": "Stock Market: UK's FTSE 100 Hits New Closing Record",
+       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdWJWUEh3R2NhTHFDdHpmNGtVZnY2RXd2WXRuNXNZTWhIZ05adTlRc3E5ZERyZ0ZMY01qLVhyMk40bktJS0RVLWVkQzl0VV9VYzNsckhYZkZ0OHRzdkJxMEZDSUctV3VjbDlhZnJVM2xxTXlhalQ5cUw0d3ZwMERDeExyMXZldXpITU5lclYwLWdMODZiRG1LUndycncwT0JNX29QYXRhOUNJcnY3N2RHRmZUNUZCOVkzRmtTejVqbw?oc=5",
+       "source": "Idéal Investisseur",
        "summary": "",
-       "time": "2026-12-02T17:42:58+00:00",
-       "outlets": 7,
+       "time": "2026-12-03T10:20:00+00:00",
+       "outlets": 4,
        "new": false
       },
       {
-       "title": "FTSE 100 closes at record high after broad-based rally",
-       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQnROREg2WS16UjNRZUV3bDRJNzNtQVRrZGlIZzNFaFJZbVF0Y19zaDZOa2YtQTMxOHVFTEloUE1sbUM1b3FnVlFNcm5RcFdtWFNoYjdvUlpGTFNHcm9vR3B4NnZRTmVXSXhJU1VCWTlWTjVmYmE5S3ZoTk8tRWtTVzA4eFlkMzB5S0JFcl9ON0hTUkNOVWhBbXlQWFNnUDVQQ3dfaHN5YVA?oc=5",
-       "source": "Reuters",
+       "title": "FTSE 100 fades after bright start",
+       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX0JYUHNUVUV0TGZaaHZUOFdobEFSbHRjNTNfTXZWYlktWmwyVS1ncWg2LUVrYVFadnlBQmdjVk1kM3Qwd0FvbGZjaUllZ1JFV1R6djllN3RkdmRFcEdid0pmWGs4ZmVqMzJra2R2ZlBSXy10WGF1QWd1TDd4aGxNT2FQUmlwZUJGQ3FiclRjczVLZ3ZtNGVBY19rZl9Bbjhab2gzb1J3?oc=5",
+       "source": "Belfast Telegraph",
        "summary": "",
-       "time": "2026-12-02T19:04:29+00:00",
-       "outlets": 2,
-       "new": false
-      },
-      {
-       "title": "FTSE 100 Limits November Losses as Global Tech Stocks Slide",
-       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1wc2pVU1FNMGxQZVNIMTZoVUg5OVRJR3psUTNicWJRcDZnbThhOERpX3VQaEUycklzUGQzU1M4cDlmU1VpZXF2NnlaT04ydVJyZ04zNWREZ0g5Wk5vQUdFcS1aVzQ0SUpNbS1PamhMZw?oc=5",
-       "source": "cwibc.co.id",
-       "summary": "",
-       "time": "2026-12-02T18:13:00+00:00",
+       "time": "2026-12-03T17:23:53+00:00",
        "outlets": 2,
        "new": true
+      },
+      {
+       "title": "FTSE 100 ends flat at record high as industrial gains offset banks, energy drag",
+       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQanVWekt2Ml8ySUZ1NEhTZWVBcXlFdHloVlU0NnJBVkpSRzVIY242NUhxa05QQXF5R3BDZGh6aHdoRUxmX0JvQXplQ2lBZlNhaEhUWXdBc18xLXNmVEVFLU5sV3RYUmF4RTdEc20yLXdnZlA0QW5iOFBocFJwbDNUcU5TR3owempWVlROMGl5eXJqWmlKZEl3TnNEYmw1RFFiUDA0aFA2RmwtdE9yTmNOXzJFakE1dDQ?oc=5",
+       "source": "Reuters",
+       "summary": "",
+       "time": "2026-12-03T17:35:29+00:00",
+       "outlets": 1,
+       "new": false
       }
      ],
      "name": "Markets",

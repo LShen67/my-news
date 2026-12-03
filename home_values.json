@@ -1,1 +1,29 @@
-{}
+{
+ "cfg": "36214736d040",
+ "csv": "https://publicdata.landregistry.gov.uk/market-trend-data/house-price-index-data/Average-prices-Property-Type-2026-09.csv",
+ "link": "https://www.gov.uk/government/statistical-data-sets/uk-house-price-index-data-downloads-september-2026",
+ "rows": [
+  {
+   "label": "London home",
+   "pct": 1.1,
+   "annual": -15.1,
+   "area": "Westminster, terraced houses",
+   "as_of": "Sep 2026"
+  },
+  {
+   "label": "Nottingham flat",
+   "pct": 28.7,
+   "annual": -5.0,
+   "area": "Nottingham, flats",
+   "as_of": "Sep 2026",
+   "comps": [
+    {
+     "label": "Based on a same-floor flat sold in 2021",
+     "pct": 9.1
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-03",
+ "checked": "2026-12-03"
+}
