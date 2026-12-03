@@ -33,6 +33,7 @@ jobs:
       - run: python scripts/build_report.py
         env:
           COMPANIES_HOUSE_API_KEY: ${{ secrets.COMPANIES_HOUSE_API_KEY }}
+          HOME_VALUES: ${{ secrets.HOME_VALUES }}   # the homes (purchase month, area, type); kept out of the public repo
       - name: Daily AI briefing (once a day; retried on later runs if the AI services are busy, at most 4 tries)
         if: steps.due.outputs.briefing == 'true'
         run: |
@@ -54,7 +55,7 @@ jobs:
         run: |
           git config user.name "my-news-bot"
           git config user.email "my-news-bot@users.noreply.github.com"
-          git add report.json summaries_cache.json seen_history.json price_watch.json archive run_state_morning.json run_state_briefing.json run_state_watch.json briefing.json google_cache.json
+          git add report.json home_values.json summaries_cache.json seen_history.json price_watch.json archive run_state_morning.json run_state_briefing.json run_state_watch.json briefing.json google_cache.json
           git diff --cached --quiet && exit 0
           git commit -m "Daily report"
           git pull --rebase origin main

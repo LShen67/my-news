@@ -476,6 +476,89 @@ def block_sales(b):
     return {"items": ups, "checked": data.get("checked")}
 
 
+HOME_FILE = "home_values.json"  # public: labels and % changes only (no addresses, no £)
+HPI_PAGE = "https://www.gov.uk/government/statistical-data-sets/uk-house-price-index-data-downloads-"
+MONTH_SLUGS = ["january", "february", "march", "april", "may", "june", "july", "august", "september",
+               "october", "november", "december"]
+
+
+def hpi_release():
+    """Newest UK House Price Index release on GOV.UK: (page url, csv url of average prices by property type)."""
+    y, m = NOW.year, NOW.month
+    for _ in range(5):
+        page = HPI_PAGE + "%s-%d" % (MONTH_SLUGS[m - 1], y)
+        try:
+            data = fetch(page.replace("www.gov.uk/", "www.gov.uk/api/content/")).decode("utf-8", "replace")
+            urls = re.findall(r'https://[^"\\]+?Average-prices-Property-Type-\d{4}-\d{2}\.csv', data)
+            if urls:
+                return page, urls[0]
+        except Exception:
+            pass
+        m -= 1
+        if m == 0:
+            y, m = y - 1, 12
+    raise RuntimeError("No UK HPI release found on GOV.UK")
+
+
+def block_home_values(b):
+    """Estimated change in value of the family's homes since purchase, from the official UK House Price Index.
+
+    The homes are in the HOME_VALUES secret, never in this public repo, e.g.
+    [{"label": "London home", "month": "2026-03", "region": "City of Westminster", "type": "Terraced"},
+     {"label": "Nottingham flat", "month": "2017-05", "region": "City of Nottingham", "type": "Flat",
+      "comps": [{"label": "same-floor flat", "month": "2021-06", "rel": 1.0595}]}]
+    month = purchase month; type = Detached, Semi_Detached, Terraced or Flat; a comp's rel = its sale price / the purchase price.
+    Only labels and percentages are published. The index CSV is downloaded only when a new monthly release appears.
+    """
+    import csv
+    import hashlib
+    raw = os.environ.get("HOME_VALUES", "").strip()
+    if not raw:
+        return {"error": "Add the HOME_VALUES secret to show home values."}
+    homes = json.loads(raw)
+    cfg = hashlib.sha256(raw.encode()).hexdigest()[:12]
+    try:
+        cache = json.load(open(HOME_FILE, encoding="utf-8"))
+    except Exception:
+        cache = {}
+    today = NOW.date().isoformat()
+    if cache.get("cfg") == cfg and cache.get("checked") == today:
+        return cache
+    page, url = hpi_release()
+    if cache.get("cfg") != cfg or cache.get("csv") != url:
+        wanted = {(h["region"], h["type"]) for h in homes}
+        series = {}
+        for row in csv.DictReader(io.StringIO(fetch(url, timeout=180).decode("utf-8-sig"))):
+            for region, typ in wanted:
+                if row["Region_Name"] == region and row.get(typ + "_Index"):
+                    series.setdefault((region, typ), {})[row["Date"][:7]] = (
+                        float(row[typ + "_Index"]), row.get(typ + "_Annual_Change") or "")
+        rows = []
+        for h in homes:
+            sr = series.get((h["region"], h["type"]))
+            if not sr or h["month"] not in sr:
+                rows.append({"label": h["label"], "error": "No index for this area or month"})
+                continue
+            last = max(sr)
+            idx, annual = sr[last]
+            r = {"label": h["label"], "pct": round((idx / sr[h["month"]][0] - 1) * 100, 1),
+                 "annual": round(float(annual), 1) if annual else None,
+                 "area": "%s, %s" % (h["region"].replace("City of ", ""),
+                                     {"Flat": "flats", "Terraced": "terraced houses", "Semi_Detached": "semi-detached houses",
+                                      "Detached": "detached houses"}.get(h["type"], h["type"])),
+                 "as_of": datetime.strptime(last, "%Y-%m").strftime("%b %Y")}
+            comps = [c for c in h.get("comps", []) if c["month"] in sr]
+            if comps:
+                r["comps"] = [{"label": c["label"], "pct": round((c["rel"] * idx / sr[c["month"]][0] - 1) * 100, 1)}
+                              for c in comps]
+            rows.append(r)
+        cache = {"cfg": cfg, "csv": url, "link": page, "rows": rows, "updated": today}
+    cache["checked"] = today
+    with open(HOME_FILE, "w", encoding="utf-8") as f:
+        json.dump(cache, f, indent=1)
+    return cache
+
+
 def block_price(b):
     """Read the price from the product page if the shop allows it; never work around a block."""
     try:
@@ -765,7 +848,7 @@ def block_prices(b):
 
 
 HANDLERS = {"feed": block_feed, "search": block_search, "companies": block_companies,
-            "swap": block_swap, "prices": block_prices, "etfs": block_etfs, "manual_prices": block_manual_prices, "sales": block_sales, "price": block_price, "watchlist": block_watchlist, "economy": block_economy, "claude": block_claude, "companies_house": block_companies_house}
+            "swap": block_swap, "prices": block_prices, "etfs": block_etfs, "manual_prices": block_manual_prices, "sales": block_sales, "home_values": block_home_values, "price": block_price, "watchlist": block_watchlist, "economy": block_economy, "claude": block_claude, "companies_house": block_companies_house}
 
 
 def next_event(n):

@@ -360,11 +360,26 @@
       }
       var d0 = b.rows.length ? b.rows[0].date : '';
       h += '</table><p class="note">Price per unit on the London Stock Exchange' + (d0 ? ', close or latest on ' + day(d0) : '') + '. ' + esc(b.source) + '.</p>';
+    } else if (b.type === 'home_values') {
+      // Estimated change since purchase from the UK House Price Index (no addresses or £: this site is public)
+      var hv = b.rows || [], pc = function (v) { return (v > 0 ? '+' : '') + v.toFixed(1) + '%'; };
+      h += '<table class="etf">';
+      for (var hi = 0; hi < hv.length; hi++) {
+        var hr = hv[hi];
+        if (hr.error) { h += '<tr><td>' + esc(hr.label) + '</td><td class="num">–</td></tr>'; continue; }
+        h += '<tr><td><b>' + esc(hr.label) + '</b><span class="etf-name">' + esc(hr.area) + (hr.annual === null ? '' : ' · ' + pc(hr.annual) + ' in 12 months') + '</span>';
+        for (var hc = 0; hc < (hr.comps || []).length; hc++) {
+          h += '<span class="etf-name">' + esc(hr.comps[hc].label) + ': ' + pc(hr.comps[hc].pct) + '</span>';
+        }
+        h += '</td><td class="num"><b class="' + (hr.pct > 0 ? 'down' : hr.pct < 0 ? 'up' : '') + '">' + pc(hr.pct) + '</b><span class="etf-name">since purchase</span></td></tr>';
+      }
+      var asOf = hv.length && hv[0].as_of ? hv[0].as_of : '';
+      h += '</table><p class="note">Estimate: purchase price moved in line with the official <a href="' + esc(b.link || '') + '" target="_blank" rel="noopener">UK House Price Index</a> for the area and property type' + (asOf ? ', latest month ' + esc(asOf) : '') + '. Doesn\'t allow for size, condition or improvements. Updates monthly.</p>';
     } else if (b.type === 'sales') {
       if (!b.items.length) { h += '<p class="empty">No new sales recorded in the last 30 days. Land Registry publishes monthly.</p>'; }
       for (var i = 0; i < b.items.length; i++) {
         var u = b.items[i];
-        h += '<div class="item"><span class="tag">' + esc(u.place.split(',')[0]) + '</span><span class="title">' + esc(u.address.split(',')[0]) + ' · ' + money(u.price) + '</span>' +
+        h += '<div class="item"><span class="tag">' + esc(u.place.split(',')[0]) + '</span><span class="title">' + (u.found === new Date().toISOString().slice(0, 10) ? '<span class="new">NEW</span>' : '') + esc(u.address.split(',')[0]) + ' · ' + money(u.price) + '</span>' +
           '<span class="meta">Sold ' + day(u.sold) + ' ' + u.sold.slice(0, 4) + (u.rooms ? ' · ' + u.rooms + ' rooms' : '') + (u.area ? ' · ' + u.area + ' m²' : '') + ' · found ' + day(u.found) + '</span></div>';
       }
     } else if (b.type === 'watchlist') {
