@@ -27,6 +27,13 @@
   .item { display: block; padding: 6px 0; }
   .item-link { display: block; }
   .item + .item { border-top: 1px dotted #CCCCCC; }
+  .item { touch-action: pan-y; }  /* let a sideways swipe reach the page (swipe left = read and hide) */
+  .item.swiping { transition: none; }
+  .item.gone { transform: translateX(-110%); opacity: 0; transition: transform 0.2s ease, opacity 0.2s ease; }
+  .item.back { transform: none; opacity: 1; transition: transform 0.2s ease, opacity 0.2s ease; }
+  #undoBar { position: fixed; left: 50%; bottom: max(16px, env(safe-area-inset-bottom)); transform: translateX(-50%); z-index: 50;
+    background: #222222; color: #FFFFFF; border-radius: 999px; padding: 10px 18px; font-size: 15px; box-shadow: 0 4px 16px rgba(0,0,0,0.25); display: none; white-space: nowrap; }
+  #undoBar button { background: none; border: 0; color: #9EC1FF; font: inherit; font-weight: 600; margin-left: 12px; padding: 0; cursor: pointer; }
   .short, .sec-nav, .glance, .more-btn { display: none; }
   .info { display: inline; }
   .info summary { cursor: pointer; display: inline; list-style: none; }
@@ -248,6 +255,23 @@
       localStorage.setItem('mynews.read', JSON.stringify(READ));
     } catch (e) {}
   }
+  // Stories swiped away (swipe left): marked as read and not shown again, here or in later updates (stored only in this browser)
+  var GONE = {};
+  try { GONE = JSON.parse(localStorage.getItem('mynews.hidden') || '{}') || {}; } catch (e) { GONE = {}; }
+  function goneKeys(it) {  // by link and by headline, so the same story is still hidden if its link changes
+    var k = [];
+    if (it.link || it.key) { k.push(it.link || it.key); }
+    if (it.title) { k.push('t:' + it.title.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim()); }
+    return k;
+  }
+  function isGone(it) { var k = goneKeys(it); for (var i = 0; i < k.length; i++) { if (GONE[k[i]]) { return true; } } return false; }
+  function saveGone() {
+    try {
+      var cut = new Date().getTime() - 30 * 86400000;
+      for (var k in GONE) { if (GONE.hasOwnProperty(k) && GONE[k] < cut) { delete GONE[k]; } }
+      localStorage.setItem('mynews.hidden', JSON.stringify(GONE));
+    } catch (e) {}
+  }
   // YouTube videos you've opened are not shown again; the next unwatched one takes its place (stored only in this browser)
   var WATCHED = {};
   try { WATCHED = JSON.parse(localStorage.getItem('mynews.watched') || '{}') || {}; } catch (e) { WATCHED = {}; }
@@ -289,9 +313,11 @@
   }
 
   function items(list) {
-    var h = '', hidden = 0;
-    for (var i = 0; i < list.length; i++) {
-      var it = list[i], box = '', ctl;
+    var h = '', hidden = 0, shown = 0;
+    for (var i0 = 0; i0 < list.length; i0++) {
+      var it = list[i0], box = '', ctl;
+      if (isGone(it)) { continue; }  // swiped away earlier
+      var i = shown++;
       if (it.ai && it.ai.length) {
         var sid = 'ai' + (aiCount++);
         ctl = aiToggle(sid);
@@ -302,7 +328,7 @@
       var extra = i >= 2 && !it['new'];  // on phones only the top 2 (and any NEW) show until "+ more" is tapped
       if (extra) { hidden++; }
       if (!it.link) { ctl = ''; }  // headline only (e.g. Companies House director changes): no link, AI or Share
-      h += '<div class="item' + (extra ? ' extra' : '') + (it.link && READ[it.link] ? ' read' : '') + '">' + (it.link ? '<a class="item-link" href="' + esc(it.link) + '" target="_blank" rel="noopener">' : '<span class="item-link">') +
+      h += '<div class="item' + (extra ? ' extra' : '') + (it.link && READ[it.link] ? ' read' : '') + '" data-gone="' + esc(goneKeys(it).join('\n')) + '"' + (it.link ? ' data-link="' + esc(it.link) + '"' : '') + '>' + (it.link ? '<a class="item-link" href="' + esc(it.link) + '" target="_blank" rel="noopener">' : '<span class="item-link">') +
         (it['new'] ? '<span class="new">NEW</span>' : '') +
         (it.tag ? '<span class="tag">' + esc(it.tag) + '</span>' : '') +
         '<span class="title">' + esc(it.title) + '</span>' + (it.source === 'Claude release notes' && it.summary ? '<span class="meta">' + esc(it.summary) + '</span>' : '') + (it.link ? '</a>' : '</span>') +
@@ -313,6 +339,7 @@
         (ctl ? ' · ' + ctl : '') + shareBtn(it) + '</span>' + box + '</div>';
     }
     if (hidden) { h += '<button class="more-btn" type="button" data-more="1">Show ' + hidden + ' more ▾</button>'; }
+    if (list.length && !shown) { h += '<p class="empty">All read.</p>'; }
     return h;
   }
 
@@ -500,7 +527,7 @@
         if (bl.type === 'swap' && !bl.error) { swap = bl; swapSec = '#sec' + i; }
         if (bl.type === 'watchlist' && !bl.error) { watch = bl; watchSec = '#sec' + i; }
         if (bl.type === 'prices') { moneySec = '#sec' + i; }
-        for (var k = 0; bl.items && bl.items.length && k < bl.items.length; k++) { if (bl.items[k]['new']) { newCount++; if (!newSec) { newSec = '#sec' + i; } } }
+        for (var k = 0; bl.items && bl.items.length && k < bl.items.length; k++) { if (bl.items[k]['new'] && !isGone(bl.items[k])) { newCount++; if (!newSec) { newSec = '#sec' + i; } } }
       }
       h += '</div>';
     }
@@ -765,8 +792,93 @@
     xhr.send();
   }
 
+  /* ---------- Swipe a story left: mark it read and hide it from this and later updates ---------- */
+  var swipe = null, undoTimer = null, lastGone = null, lastSwipeAt = 0;
+  function itemOf(el) {
+    while (el && el.getAttribute && !(el.getAttribute('data-gone') !== null && /\bitem\b/.test(el.className))) { el = el.parentNode; }
+    return el && el.getAttribute ? el : null;
+  }
+  function undoBar() {
+    var bar = $('undoBar');
+    if (!bar) {
+      bar = document.createElement('div'); bar.id = 'undoBar';
+      bar.innerHTML = 'Marked as read and hidden<button type="button">Undo</button>';
+      document.body.appendChild(bar);
+      bar.getElementsByTagName('button')[0].onclick = function () {
+        if (lastGone) {
+          for (var i = 0; i < lastGone.keys.length; i++) { delete GONE[lastGone.keys[i]]; }
+          saveGone();
+          lastGone.parent.insertBefore(lastGone.el, lastGone.next);
+          lastGone.el.className = lastGone.el.className.replace(/\s*\b(gone|swiping)\b/g, '') + ' back';
+          lastGone.el.style.transform = ''; lastGone.el.style.opacity = '';
+          if (lastGone.note && lastGone.note.parentNode) { lastGone.note.parentNode.removeChild(lastGone.note); }
+          lastGone = null;
+        }
+        bar.style.display = 'none';
+      };
+    }
+    return bar;
+  }
+  function hideItem(el) {
+    var keys = el.getAttribute('data-gone').split('\n'), now = new Date().getTime();
+    for (var i = 0; i < keys.length; i++) { if (keys[i]) { GONE[keys[i]] = now; } }
+    saveGone();
+    if (el.getAttribute('data-link')) { markRead(el.getAttribute('data-link')); }
+    el.className = el.className.replace(/\s*\b(swiping|back)\b/g, '') + ' gone';
+    el.style.transform = ''; el.style.opacity = '';
+    lastGone = { el: el, parent: el.parentNode, next: el.nextSibling, keys: keys, note: null };
+    setTimeout(function () {
+      if (!lastGone || lastGone.el !== el || !el.parentNode) { return; }
+      var box = el.parentNode;
+      box.removeChild(el);
+      lastGone.next = lastGone.next && lastGone.next.parentNode === box ? lastGone.next : null;
+      var left = 0, kids = box.childNodes;
+      for (var k = 0; k < kids.length; k++) { if (kids[k].getAttribute && kids[k].getAttribute('data-gone') !== null) { left++; } }
+      if (!left) {
+        var p = document.createElement('p'); p.className = 'empty'; p.innerHTML = 'All read.';
+        box.appendChild(p); lastGone.note = p;
+      }
+    }, 220);
+    var bar = undoBar();
+    bar.style.display = 'block';
+    clearTimeout(undoTimer);
+    undoTimer = setTimeout(function () { bar.style.display = 'none'; lastGone = null; }, 5000);
+  }
+  $('report').addEventListener('touchstart', function (e) {
+    var el = itemOf(e.target);
+    if (!el || e.touches.length !== 1) { swipe = null; return; }
+    swipe = { el: el, x: e.touches[0].clientX, y: e.touches[0].clientY, dx: 0, side: null };
+  }, { passive: true });
+  $('report').addEventListener('touchmove', function (e) {
+    if (!swipe) { return; }
+    var dx = e.touches[0].clientX - swipe.x, dy = e.touches[0].clientY - swipe.y;
+    if (swipe.side === null && (Math.abs(dx) > 10 || Math.abs(dy) > 10)) {
+      swipe.side = Math.abs(dx) > Math.abs(dy) * 1.5 && dx < 0;   // a clear leftward swipe, not a scroll
+    }
+    if (!swipe.side) { return; }
+    e.preventDefault();
+    swipe.dx = Math.min(0, dx);
+    if (!/\bswiping\b/.test(swipe.el.className)) { swipe.el.className = swipe.el.className.replace(/\s*\bback\b/g, '') + ' swiping'; }
+    swipe.el.style.transform = 'translateX(' + swipe.dx + 'px)';
+    swipe.el.style.opacity = String(Math.max(0.3, 1 + swipe.dx / 300));
+  }, { passive: false });
+  $('report').addEventListener('touchend', function () {
+    if (!swipe || !swipe.side) { swipe = null; return; }
+    var el = swipe.el, far = swipe.dx < -Math.min(110, el.offsetWidth * 0.3);
+    if (far) { hideItem(el); }
+    else {
+      el.className = el.className.replace(/\s*\bswiping\b/g, '') + ' back';
+      el.style.transform = ''; el.style.opacity = '';
+    }
+    swipe = null;
+    lastSwipeAt = new Date().getTime();
+  });
   // Show or hide a box's AI summary
   $('report').onclick = function (e) {
+    if (new Date().getTime() - lastSwipeAt < 400) {  // the end of a swipe is not a tap: don't open the story
+      if (e && e.preventDefault) { e.preventDefault(); }
+      return;
+    }
     var el = (e || window.event).target || (e || window.event).srcElement;
     var vk = el;
     while (vk && vk !== this && !(vk.className && /\bvideo\b/.test(vk.className) && vk.getAttribute && vk.getAttribute('data-vlink'))) { vk = vk.parentNode; }
