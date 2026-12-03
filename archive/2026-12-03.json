@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-12-03T12:20+00:00",
+ "updated": "2026-12-03T15:27+00:00",
  "sections": [
   {
    "name": "0. AI",
@@ -26,13 +26,23 @@
        "new": false
       },
       {
+       "title": "Anthropic launches Claude app for Apple Watch across all plans",
+       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZEFxcm5UVTJUSTlvY01NcUotWWhya0J3b09OdV93WEZyZzhLb01kNElxcUlLYTdfeFVCTWxtWjBxcjFRWjdBWlVCZnZ6akNrZHRCOTBJSzFZVExVa29aSlplR3NqSXZvSFlQRUNjYlhpa0RSQ2EwUUxzUDQyczVYMmdZaHBCVGNwRmdFaEdR?oc=5",
+       "source": "UkrMedia News",
+       "summary": "",
+       "time": "2026-12-02T19:01:06+00:00",
+       "outlets": 5,
+       "new": false
+      },
+      {
        "title": "Anthropic delays new Claude update out of fear it would be too dangerous",
        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWGNTcGxpRGFfRkVPX25WX1hJVmg3WUk1RXY2TkxLRWVpbUxFOHdIRW9jLWhubVpQcFpfckNHRzRXa2NFWFd2bktHU1hoSWd3UjdqQk5mQ2JpajY2WHB2TUo4Rm5sVm9KbE5tTTl4MTdCQVFWVmViX3p4MUxFczNkdVpyYy1iQnNLZVRNT05Walc4a0U?oc=5",
        "source": "The Independent",
        "summary": "",
        "time": "2026-11-30T14:44:00+00:00",
        "outlets": 2,
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "videos": [
@@ -41,35 +51,35 @@
        "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
        "time": "2026-11-12T20:10:59+00:00",
        "channel": "Claude",
-       "views": 1019747
+       "views": 1030022
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
        "time": "2026-11-23T16:56:38+00:00",
        "channel": "Claude",
-       "views": 685580
+       "views": 696899
       },
       {
        "title": "Five brand new ways to use Claude at work",
        "link": "https://www.youtube.com/watch?v=t2Zo3YAJdj4",
        "time": "2026-11-18T18:39:05+00:00",
        "channel": "Claude",
-       "views": 453270
+       "views": 466238
       },
       {
        "title": "Lessons from building agents on the Claude Platform",
        "link": "https://www.youtube.com/watch?v=8Aoq6mJeAXI",
        "time": "2026-11-24T17:01:50+00:00",
        "channel": "Claude",
-       "views": 94720
+       "views": 94895
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=qQ6M5neU2ew",
        "time": "2026-11-23T16:45:58+00:00",
        "channel": "Claude",
-       "views": 37730
+       "views": 41582
       }
      ],
      "video": {
@@ -77,7 +87,7 @@
       "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
       "time": "2026-11-12T20:10:59+00:00",
       "channel": "Claude",
-      "views": 1019747
+      "views": 1030022
      },
      "name": "Claude",
      "type": "claude"
@@ -85,21 +95,21 @@
     {
      "items": [
       {
-       "title": "Open second bank account in case of cyberattacks, AI minister urges public",
-       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOamxIaHkyZEtIb3VOdGRBMzV4TVRwcEcyZWlzWmhQQUFQNXQ2SHVuQ080aHdLcmZodlJDNlFHWGVyWVAzUnUyOEc4MU81cFNkdjNKNkdpLUxDQU5pMkZad05xZ3BQcTNSNldaVmkwN0xpM3hUWEU2Tl9IS1NSVFJlQjlNdkV1NEN5Y0FHU0c4QlBHTE5SOVc4cFBJZ3Y3aHJzUm9PaXpUWQ?oc=5",
-       "source": "The Times",
-       "summary": "",
-       "time": "2026-12-02T09:10:00+00:00",
-       "outlets": 4,
-       "new": false
-      },
-      {
        "title": "Papa John’s and TrueLayer partner with Lloyds to complete UK’s first agentic Pay by Bank payment",
        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPLW5xeVpqMVhlLWxidDBvVjhMLWVXTk82UHd6Vmh5OWpnT0VrWWl5dHYtYThqUUJ6Q3ZMYmVMdElPdW9CMllUNXZJZlJ6ZF9FMUhfbGdMTHRMYmcxNkROUDB0c0R1QXBRWkZ3N2xSdFRFUFRSOHNoSktxVWFDWXJGdjN5S1paRW9RdE9zVko5bEJSRWhIWjZkWnE2dFNXaFpHVFJzOU9XcXRnOUJZX25fR3l3c1ExbGFOOTNrN01xRlpnanYzUFZoQjR3ODk?oc=5",
        "source": "Open Banking Expo",
        "summary": "",
        "time": "2026-11-27T13:22:42+00:00",
-       "outlets": 8,
+       "outlets": 5,
+       "new": false
+      },
+      {
+       "title": "Open second bank account in case of cyberattacks, AI minister urges public",
+       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOamxIaHkyZEtIb3VOdGRBMzV4TVRwcEcyZWlzWmhQQUFQNXQ2SHVuQ080aHdLcmZodlJDNlFHWGVyWVAzUnUyOEc4MU81cFNkdjNKNkdpLUxDQU5pMkZad05xZ3BQcTNSNldaVmkwN0xpM3hUWEU2Tl9IS1NSVFJlQjlNdkV1NEN5Y0FHU0c4QlBHTE5SOVc4cFBJZ3Y3aHJzUm9PaXpUWQ?oc=5",
+       "source": "The Times",
+       "summary": "",
+       "time": "2026-12-02T09:10:00+00:00",
+       "outlets": 3,
        "new": false
       },
       {
@@ -197,14 +207,14 @@
        "new": false
       },
       {
-       "title": "Monzo's new funding round to accelerate European expansion",
-       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObFNmMzZXeHBnLXNYQkg5T0wzUXhyZlZXcUVndEpqbkpuaU1OeEVlZTJDNkR0aUxjdGNtazhGM2hMcy1XRkdlSnQ4VkVrREsyZXpPVFRKRENRb2l1RktmSF9ZdzVlN2s2VTJWQk1sMnpfTi02T1ZOZ1lxOWRjZHlXNlpoVllIMzNtNlpMeDZSdGUxQzM4VENkX2VjNkgxb3fSAaQBQVVfeXFMT1BJNS1uZU4xaGR1MmNNNjFYWl93ZjkxajNHakNTY1FQWkNZVXl3eXVDYldSYlRLa3V5NDVPNmxYRkNFNXpuRFRtc3JsU2VKM1pocGlWa0ZwczE2UUE0ZHFIeV92T0Y5TWNIeHE1RFVuVFpKVFR5TE5zdmNUSEFreFRWUTlRck5NbTVfMTdER0lyTmFfX3Y5d2VEay1UZlNjQl9sWjM?oc=5",
-       "source": "Business Live",
+       "title": "Monzo Expands Multi-Currency Accounts to Eight Currencies for Personal and Business Users",
+       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVFE3TXRjYVpFSDJtdzhzWTBoWXM2MWR4UkZiTnd3LWtmME1qa0pnNVJTeHBlcUdGUTRKNmNmNmRSZms1ZFhzanN0eTFZTWEyUkNER3lvaVIwVXhZd2FjdXBBemFfY0RMNXVrTjN5T2wwVjllWkRTdFJvYlVIOTVBZzJjbnl5dnd1S1NUV28tVUJON3ZieTVOVm1GeUNhSjVjakk5Nzh4djE?oc=5",
+       "source": "FF News",
        "summary": "",
-       "time": "2026-12-02T14:30:00+00:00",
-       "outlets": 1,
+       "time": "2026-12-01T16:04:36+00:00",
+       "outlets": 3,
        "tag": "Monzo",
-       "new": true
+       "new": false
       },
       {
        "title": "Revolut Launches First UK ATMs at London City Airport with Instant Card Dispensing",
@@ -217,6 +227,16 @@
        "new": false
       },
       {
+       "title": "Funding Circle extends TNT Sports partnership",
+       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNclQ1VE1ZSXpPSkI3YjdkT0prbVdFZVZ5N2l1bnlYVDNxUThWcWpUTE5Hejc5UDlDZjZNSnp6bWRJdU1majR0TkNYeEhSUF83YXAxSkZzWmZlbms3OTlXek1wempndlpwNWtjbWtDbEMteXduRVozVEIwTHRNajJ4Z1N4bGdGanV5U2ctZw?oc=5",
+       "source": "The Intermediary",
+       "summary": "",
+       "time": "2026-12-03T14:10:02+00:00",
+       "outlets": 2,
+       "tag": "Funding Circle",
+       "new": true
+      },
+      {
        "title": "Zilch Launches Zilch Pro Premium Tier Featuring Free Railcard and 4% Cashback",
        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV3NDRVgwa2szV1QwaXN1WGpnV1NkSDdyWWZDbDJjMHMzWWFuOXFrWEFaaENaY2gzMGYxenloWFNTNGdCZDVLOVNKb0Y1by1pMWliVXRJRDdnUm43LVFQVkZtWldzRFFDNjRjOFBXMHpHNXprVGRRNVhFNEFRbUxFN2UxdXViV3hYNG5Zb2pCNkY5RHhUb0JVSEx6QjJEdkhaRnVaVHU4RTRHQnpJWmNUWWxPWQ?oc=5",
        "source": "FF News",
@@ -227,14 +247,14 @@
        "new": false
       },
       {
-       "title": "Monzo Expands Multi-Currency Accounts to Eight Currencies for Personal and Business Users",
-       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVFE3TXRjYVpFSDJtdzhzWTBoWXM2MWR4UkZiTnd3LWtmME1qa0pnNVJTeHBlcUdGUTRKNmNmNmRSZms1ZFhzanN0eTFZTWEyUkNER3lvaVIwVXhZd2FjdXBBemFfY0RMNXVrTjN5T2wwVjllWkRTdFJvYlVIOTVBZzJjbnl5dnd1S1NUV28tVUJON3ZieTVOVm1GeUNhSjVjakk5Nzh4djE?oc=5",
-       "source": "FF News",
+       "title": "Monzo's new funding round to accelerate European expansion",
+       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObFNmMzZXeHBnLXNYQkg5T0wzUXhyZlZXcUVndEpqbkpuaU1OeEVlZTJDNkR0aUxjdGNtazhGM2hMcy1XRkdlSnQ4VkVrREsyZXpPVFRKRENRb2l1RktmSF9ZdzVlN2s2VTJWQk1sMnpfTi02T1ZOZ1lxOWRjZHlXNlpoVllIMzNtNlpMeDZSdGUxQzM4VENkX2VjNkgxb3fSAaQBQVVfeXFMT1BJNS1uZU4xaGR1MmNNNjFYWl93ZjkxajNHakNTY1FQWkNZVXl3eXVDYldSYlRLa3V5NDVPNmxYRkNFNXpuRFRtc3JsU2VKM1pocGlWa0ZwczE2UUE0ZHFIeV92T0Y5TWNIeHE1RFVuVFpKVFR5TE5zdmNUSEFreFRWUTlRck5NbTVfMTdER0lyTmFfX3Y5d2VEay1UZlNjQl9sWjM?oc=5",
+       "source": "Business Live",
        "summary": "",
-       "time": "2026-12-01T16:04:36+00:00",
-       "outlets": 5,
+       "time": "2026-12-02T14:30:00+00:00",
+       "outlets": 1,
        "tag": "Monzo",
-       "new": false,
+       "new": true,
        "earlier": true
       },
       {
@@ -249,7 +269,7 @@
        "earlier": true
       }
      ],
-     "note": "No news in the last 14 days for: Abound, Fluro, 118 118 Money, Capital One UK, Upcredit, Carmoola, Funding Circle, Vanquis, NewDay, Intriva",
+     "note": "No news in the last 14 days for: Abound, Fluro, 118 118 Money, Capital One UK, Upcredit, Carmoola, Vanquis, NewDay, Intriva",
      "name": "Lenders",
      "type": "companies"
     },
@@ -394,13 +414,23 @@
        "new": true
       },
       {
+       "title": "Equifax settlement: How to claim up to $280",
+       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZjRqR1ljRUxhYzNWY0VLc1JveEJQOE1vWkUybWgxdjRrZGVXbW5hTngzQjluV0NPWDFlR2dMYTBRaHVfTTdOY0JReDkzZUNiSjJQVlA2MzFOaFNTTUs0MVhYWDFvYU5GdDlqNjlQaHVRa2x4Y3p6cXhkaHFHVmFweFgtQ1lqMHpTelhWOVViNHk0cXUtZzRUTUI1SzR4cXlLQ1lzWA?oc=5",
+       "source": "USA Today",
+       "summary": "",
+       "time": "2026-11-30T12:11:00+00:00",
+       "outlets": 1,
+       "new": false
+      },
+      {
        "title": "Is the Equifax $100 million settlement the 2017 data breach settlement? No, it's a separate case",
        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNN1pTa2w2SDZYRktsZEI4VTZWWkpoakgzVXJPemZjakZyMWVKbUNSNTliU0NGeGs1QTY1RUJ5RjhYeTNnT2I0dDM2anFaTzJhU2VLRmEtQW1iOFo1eGl2alUwUXg1ZGM0VkpOdHRTMTA2X2FsMEpONFJjV0tadDJFUUdqemF1Zm5fVTIxSGxDV1JVemJCdFZtUzFqY2RfMl9reEdaRA?oc=5",
        "source": "Nacionale",
        "summary": "",
        "time": "2026-12-01T01:30:43+00:00",
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "Credit bureaus",
@@ -431,7 +461,7 @@
        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPM3FUYVVOQ0F4WVRKTThLM1FET1JEUmtOSXh3YUZ0WUY4akU4VE1veWJDekt0ZTFTOGxfQi0tWmpXd3ZYbFhtTEdpMEVlYWEwc08yaEJPMHNUZkowWGNvcjg2d25na2doMVViWUY3NGREMkRHSXhUdVZTOU5KUnJmYVNFSG53Ym1LNHhtb1pjN0h0bFhkemwxWF81VHBTSTZpbkZlNnpKSlZJcXlSMDRHVVRhNHJVRnI2ZGFEektwNnA5bWplZnR3?oc=5",
        "source": "FinanceX Magazine",
        "summary": "",
-       "time": "2026-12-03T09:30:23+00:00",
+       "time": "2026-12-03T09:23:36+00:00",
        "outlets": 1,
        "new": true
       },
@@ -643,22 +673,22 @@
        "new": false
       },
       {
-       "title": "Hamilton gave Ferrari a plan on how to manage his battles with Leclerc",
-       "link": "https://www.autosport.com/f1/news/hamilton-gave-ferrari-a-plan-on-how-to-manage-his-battles-with-leclerc/10880103/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-       "source": "Autosport",
-       "summary": "Lewis Hamilton has revealed he “presented a plan” to Ferrari after the Italian Grand Prix on how he and Formula 1 team-mate Charles Leclerc can battle each other fairly. The…",
-       "time": "2026-12-03T12:16:06+00:00",
-       "outlets": 2,
-       "new": true
-      },
-      {
        "title": "Antonelli-Russell fight at Qatar GP gave Wolff flashbacks to 2016",
        "link": "https://www.autosport.com/f1/news/antonelli-russell-qatar-gp-fight-gave-wolff-flashbacks-to-2016/10879725/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
        "source": "Autosport",
        "summary": "Mercedes Formula 1 boss Toto Wolff stopped Kimi Antonelli attacking team-mate George Russell at the Qatar Grand Prix - as it reminded him of the infamous Lewis Hamilton and NIco…",
        "time": "2026-12-01T17:00:38+00:00",
        "outlets": 2,
-       "new": false,
+       "new": false
+      },
+      {
+       "title": "Hamilton gave Ferrari a plan on how to manage his battles with Leclerc",
+       "link": "https://www.autosport.com/f1/news/hamilton-gave-ferrari-a-plan-on-how-to-manage-his-battles-with-leclerc/10880103/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+       "source": "Autosport",
+       "summary": "Lewis Hamilton has revealed he “presented a plan” to Ferrari after the Italian Grand Prix on how he and Formula 1 team-mate Charles Leclerc can battle each other fairly. The…",
+       "time": "2026-12-03T12:16:06+00:00",
+       "outlets": 2,
+       "new": true,
        "earlier": true
       }
      ],
@@ -713,22 +743,22 @@
        "new": false
       },
       {
-       "title": "Bassey to Man Utd? Could Fulham defender help fix Europe's leakiest defence?",
-       "link": "https://www.skysports.com/football/news/12040/13619406/calvin-bassey-to-man-utd-could-the-fulham-defender-be-the-solution-to-europes-leakiest-defence",
-       "source": "Sky Sports",
-       "summary": "Calvin Bassey has already replaced Lisandro Martinez once. Now, Manchester United could be considering him as the man to fill a similar void at Old Trafford.",
-       "time": "2026-12-03T10:50:00+00:00",
-       "outlets": 1,
-       "new": true
-      },
-      {
        "title": "Should Fulham be worried? This fan doesn't think so",
        "link": "https://www.bbc.co.uk/sport/football/videos/ckeq41xdx41wo?at_medium=RSS&at_campaign=rss",
        "source": "BBC Sport",
        "summary": "Oscar Bobb injured and no league win in four, but Fulham fan John Charles thinks the Cottagers will avoid relegation",
        "time": "2026-12-01T15:00:35+00:00",
        "outlets": 1,
-       "new": false,
+       "new": false
+      },
+      {
+       "title": "Bassey to Man Utd? Could Fulham defender help fix Europe's leakiest defence?",
+       "link": "https://www.skysports.com/football/news/12040/13619406/calvin-bassey-to-man-utd-could-the-fulham-defender-be-the-solution-to-europes-leakiest-defence",
+       "source": "Sky Sports",
+       "summary": "Calvin Bassey has already replaced Lisandro Martinez once. Now, Manchester United could be considering him as the man to fill a similar void at Old Trafford.",
+       "time": "2026-12-03T10:50:00+00:00",
+       "outlets": 1,
+       "new": true,
        "earlier": true
       }
      ],
@@ -906,7 +936,7 @@
        "source": "City AM",
        "summary": "",
        "time": "2026-12-02T17:42:58+00:00",
-       "outlets": 5,
+       "outlets": 7,
        "new": false
       },
       {
@@ -919,21 +949,21 @@
        "new": false
       },
       {
+       "title": "FTSE 100 Limits November Losses as Global Tech Stocks Slide",
+       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1wc2pVU1FNMGxQZVNIMTZoVUg5OVRJR3psUTNicWJRcDZnbThhOERpX3VQaEUycklzUGQzU1M4cDlmU1VpZXF2NnlaT04ydVJyZ04zNWREZ0g5Wk5vQUdFcS1aVzQ0SUpNbS1PamhMZw?oc=5",
+       "source": "cwibc.co.id",
+       "summary": "",
+       "time": "2026-12-02T18:13:00+00:00",
+       "outlets": 2,
+       "new": true
+      },
+      {
        "title": "MARKETS LIVE: FTSE 100 poised for quiet opening after record close",
        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSWZoZVJCYjVxNDZnbkQ3cmZNdHNLbDMzekl6bnZmTUJMY1k3b1UtRGNBMHVEQW5tTHZTODJMOGdMcUV5cGV1Qm52ZldUNkJfWUtlV0l0WDgzTTVvNVdJcGZrNl9xWlRnQUNIeUItdkw5SFE3NTBkREpTWDE0NFdVTnRhSQ?oc=5",
        "source": "Yahoo Finance UK",
        "summary": "",
        "time": "2026-12-03T06:55:00+00:00",
        "outlets": 1,
-       "new": true
-      },
-      {
-       "title": "FTSE 100 Limits November Losses as Global Tech Stocks Slide",
-       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1wc2pVU1FNMGxQZVNIMTZoVUg5OVRJR3psUTNicWJRcDZnbThhOERpX3VQaEUycklzUGQzU1M4cDlmU1VpZXF2NnlaT04ydVJyZ04zNWREZ0g5Wk5vQUdFcS1aVzQ0SUpNbS1PamhMZw?oc=5",
-       "source": "cwibc.co.id",
-       "summary": "",
-       "time": "2026-12-02T18:13:00+00:00",
-       "outlets": 4,
        "new": true,
        "earlier": true
       },
