@@ -1,30 +1,12 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-12-03T19:55+00:00",
+ "updated": "2026-12-03T21:53+00:00",
  "sections": [
   {
    "name": "0. AI",
    "blocks": [
     {
      "items": [
-      {
-       "title": "Time spent in your monthly recap",
-       "link": "https://support.claude.com/en/articles/12138966-release-notes",
-       "source": "Claude release notes",
-       "summary": "The monthly recap on the Reflect page in Settings now shows an estimate of your time with Claude, for days starting from November 22, 2026. For more information, see See your…",
-       "time": "2026-12-01T12:00:00+00:00",
-       "outlets": 1,
-       "new": false
-      },
-      {
-       "title": "Claude for Apple Watch",
-       "link": "https://support.claude.com/en/articles/12138966-release-notes",
-       "source": "Claude release notes",
-       "summary": "You can now have voice conversations with Claude from your Apple Watch. Claude for Apple Watch is available on all plans (Free, Pro, Max, Ultra, Team, and Enterprise). It's off by…",
-       "time": "2026-12-01T12:00:00+00:00",
-       "outlets": 1,
-       "new": false
-      },
       {
        "title": "Anthropic Launches Claude App for Apple Watch With Voice Conversations",
        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbUdCYW1NNWZ5Tjhkd2c1RXhVd3FiYUZxSGVGQWJyakJDQWxtSFdRWk5qanFYNlNTdDBTdGFMVE1raHdSd05SVHpxMmtoRnNwRHEtVklURW1KeWt0d2hES2pKZXl5bTdqQjljbTNEM1RKSUVfaEdnN2RjNHpXZHlINTEyNFZuTG5wSndUOUxCcGotU3NDSVEtSWg1NUxiWkY0V2R3UVFITQ?oc=5",
@@ -33,6 +15,16 @@
        "time": "2026-12-02T14:22:37+00:00",
        "outlets": 4,
        "new": false
+      },
+      {
+       "title": "Time spent in your monthly recap",
+       "link": "https://support.claude.com/en/articles/12138966-release-notes",
+       "source": "Claude release notes",
+       "summary": "The monthly recap on the Reflect page in Settings now shows an estimate of your time with Claude, for days starting from November 22, 2026. For more information, see See your…",
+       "time": "2026-12-01T12:00:00+00:00",
+       "outlets": 1,
+       "new": false,
+       "earlier": true
       },
       {
        "title": "Anthropic launches Claude app for Apple Watch across all plans",
@@ -61,35 +53,35 @@
        "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
        "time": "2026-11-12T20:10:59+00:00",
        "channel": "Claude",
-       "views": 1037670
+       "views": 1039896
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
        "time": "2026-11-23T16:56:38+00:00",
        "channel": "Claude",
-       "views": 711830
+       "views": 716589
       },
       {
        "title": "Five brand new ways to use Claude at work",
        "link": "https://www.youtube.com/watch?v=t2Zo3YAJdj4",
        "time": "2026-11-18T18:39:05+00:00",
        "channel": "Claude",
-       "views": 490553
+       "views": 499645
       },
       {
        "title": "Lessons from building agents on the Claude Platform",
        "link": "https://www.youtube.com/watch?v=8Aoq6mJeAXI",
        "time": "2026-11-24T17:01:50+00:00",
        "channel": "Claude",
-       "views": 95234
+       "views": 95375
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=qQ6M5neU2ew",
        "time": "2026-11-23T16:45:58+00:00",
        "channel": "Claude",
-       "views": 47878
+       "views": 50156
       }
      ],
      "video": {
@@ -97,7 +89,7 @@
       "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
       "time": "2026-11-12T20:10:59+00:00",
       "channel": "Claude",
-      "views": 1037670
+      "views": 1039896
      },
      "name": "Claude",
      "type": "claude"
@@ -379,17 +371,6 @@
        "new": true
       },
       {
-       "title": "Make Phone & Utility Bills Count Toward Your Credit Score – Free With Experian Boost",
-       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBuMnpNRFJOU2RQbXlmVmdJVnNULUtiR3ZlWkpmMUJzTlZ3VWtWVUlLM3hzUWdhRXEzSTZpbml6eDE2TkpjSlZ2X1dyQTV4dm82cGhWRWllX0dLRUJvNnZ6V2dCb25ycDN5Unc4amg4ZWIxRWs?oc=5",
-       "source": "Money Crashers",
-       "summary": "",
-       "time": "2026-11-19T21:10:00+00:00",
-       "outlets": 1,
-       "older": true,
-       "tag": "Experian",
-       "new": false
-      },
-      {
        "title": "Man gets Compare the Market mascot tattooed on his leg",
        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPU3U5MzdKdTQwUmJpaTc1dG55TmpVR2tfTFdrNENWT2phamYwT2g5ZzhmN1ZGRm5TU0VENVJTOEZNXzU1WVViXy1iUVhFc190bGx6V3RhNVJXd3FvU2tQM3ZsSG0tNG1NQldESlJiSDBVRjFtWkpvbV9XcHlVQ2gzdDZaa3ZjbkVCem9tSnNvMA?oc=5",
        "source": "The Argus",
@@ -398,6 +379,18 @@
        "outlets": 1,
        "tag": "Compare the Market",
        "new": false
+      },
+      {
+       "title": "Make Phone & Utility Bills Count Toward Your Credit Score – Free With Experian Boost",
+       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBuMnpNRFJOU2RQbXlmVmdJVnNULUtiR3ZlWkpmMUJzTlZ3VWtWVUlLM3hzUWdhRXEzSTZpbml6eDE2TkpjSlZ2X1dyQTV4dm82cGhWRWllX0dLRUJvNnZ6V2dCb25ycDN5Unc4amg4ZWIxRWs?oc=5",
+       "source": "Money Crashers",
+       "summary": "",
+       "time": "2026-11-19T21:10:00+00:00",
+       "outlets": 1,
+       "older": true,
+       "tag": "Experian",
+       "new": false,
+       "earlier": true
       },
       {
        "title": "Credit bureaus Equifax, TransUnion and Experian...",
@@ -422,7 +415,7 @@
        "earlier": true
       }
      ],
-     "note": "No news in the last 14 days for: none",
+     "note": "No news in the last 14 days for: Experian",
      "name": "Price comparison & credit marketplaces",
      "type": "companies"
     },
@@ -830,11 +823,11 @@
     {
      "items": [
       {
-       "title": "Tottenham Hotspur v Fulham: Premier League – live",
+       "title": "Tottenham 1-1 Fulham: Premier League – live",
        "link": "https://www.theguardian.com/football/live/2026/dec/03/tottenham-hotspur-v-fulham-premier-league-live-score-updates",
        "source": "The Guardian",
        "summary": "⚽️ Premier League updates from the 8pm GMT kick-off ⚽️ Get the Football Daily email | And you can mail Scott Álvaro Arbeloa speaks to Sky. “We want to perform really well tonight…",
-       "time": "2026-12-03T19:47:42+00:00",
+       "time": "2026-12-03T21:52:19+00:00",
        "outlets": 1,
        "new": true
       },
