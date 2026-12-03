@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-12-03T09:44+00:00",
+ "updated": "2026-12-03T12:20+00:00",
  "sections": [
   {
    "name": "0. AI",
@@ -31,7 +31,7 @@
        "source": "The Independent",
        "summary": "",
        "time": "2026-11-30T14:44:00+00:00",
-       "outlets": 5,
+       "outlets": 2,
        "new": false
       }
      ],
@@ -41,35 +41,35 @@
        "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
        "time": "2026-11-12T20:10:59+00:00",
        "channel": "Claude",
-       "views": 1003980
+       "views": 1019747
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
        "time": "2026-11-23T16:56:38+00:00",
        "channel": "Claude",
-       "views": 668505
+       "views": 685580
       },
       {
        "title": "Five brand new ways to use Claude at work",
        "link": "https://www.youtube.com/watch?v=t2Zo3YAJdj4",
        "time": "2026-11-18T18:39:05+00:00",
        "channel": "Claude",
-       "views": 438165
+       "views": 453270
       },
       {
        "title": "Lessons from building agents on the Claude Platform",
        "link": "https://www.youtube.com/watch?v=8Aoq6mJeAXI",
        "time": "2026-11-24T17:01:50+00:00",
        "channel": "Claude",
-       "views": 94510
+       "views": 94720
       },
       {
-       "title": "When to use every Claude model",
-       "link": "https://www.youtube.com/watch?v=Esh-w8QVCpE",
-       "time": "2026-11-12T16:34:54+00:00",
+       "title": "Everything new in Claude this month",
+       "link": "https://www.youtube.com/watch?v=qQ6M5neU2ew",
+       "time": "2026-11-23T16:45:58+00:00",
        "channel": "Claude",
-       "views": 37554
+       "views": 37730
       }
      ],
      "video": {
@@ -77,7 +77,7 @@
       "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
       "time": "2026-11-12T20:10:59+00:00",
       "channel": "Claude",
-      "views": 1003980
+      "views": 1019747
      },
      "name": "Claude",
      "type": "claude"
@@ -90,7 +90,7 @@
        "source": "The Times",
        "summary": "",
        "time": "2026-12-02T09:10:00+00:00",
-       "outlets": 5,
+       "outlets": 4,
        "new": false
       },
       {
@@ -103,12 +103,12 @@
        "new": false
       },
       {
-       "title": "UK AI Minister Kanishka Narayan Says He Is 'Incredibly Worried' About AI Risks, and Keeps Two Bank Accounts",
-       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjNVhMWmVOM0hmTGpjaks5U2x2X0xKdS1TYUhBN1VEcklLaUhfUEpCQktqQU1LTldzTFcwRDctYTU1UjIzSVlDNzVXa2o4dlh3ZnhVdlZLNFpmNUF4d0dITUx4dUo3LVhwX2ZwSEhOSWlRcTA5dHd5U0w2OVVnc0E?oc=5",
-       "source": "BBN Times",
+       "title": "UK’s ClearScore to Roll Out AI Agents to Help Users Tap Credit",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON0ozcDkzeVYtR1k1MEZiMHFKb2kxVjdIT05obHhVT0tqSFFsQ3JGc0ticy1vN2VpOUFULVNvTEZ6ckVBUHBXMTJXMEZmMmpSb01FSS11MjFtTWtjaDRxS09JYnVCWXIzOWcxVWdHUk9KbEZDT2Z6dEFlSllTM1ZDRTQzc2pnWDdLcGd4ODVrb2Npai1YaWdnWnNqMDlNdDN1VUJhcDJwZ2dJSWdWWEpKdl9OOA?oc=5",
+       "source": "Bloomberg.com",
        "summary": "",
-       "time": "2026-12-02T14:29:12+00:00",
-       "outlets": 3,
+       "time": "2026-12-01T07:00:00+00:00",
+       "outlets": 1,
        "new": false
       }
      ],
@@ -132,20 +132,20 @@
        "new": false
       },
       {
-       "title": "Mortgage lending slows",
-       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ybTM5NG5ieE5qQ2xNaGJ1V01IbFNNVENmZnJPZE0xWl81Mkp1U29qTm9RLVFqQzJVUEpCVlVyR2dQRnlXb05sVFYzMDRabEVXbEVIY0pJejRadDhoeVZ0eFl5d3FfbVVlb2xFWUQtOWY?oc=5",
-       "source": "Credit Connect",
-       "summary": "",
-       "time": "2026-12-02T08:24:01+00:00",
-       "outlets": 1,
-       "new": true
-      },
-      {
        "title": "Financial Services and Markets Bill offers opportunity to modernise consumer credit",
-       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUlQtT2Z3cjFvaDBLa1VzVzh2UFROMEIxTHQ3RDAwTHlNUlBIRkREQVlDbktzVTV4QnBXMFJxekZPOURpbEJ5aXVJbjM5SEE4Y1h0QTFOc29LQmhiT2hsazJnR0hCM3I4cjBNLVIxbDJuaTlhTVZGckFjbUxWQjQyQ3puREYzN3o1Y2hIcW9tWmZtMW1McTJJbEVRek5JczRTRlQxUTdacEcwRjhSTzRpX0RMT3ZndVdnWGI1cGRLaw?oc=5",
+       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbU1nemlyVkIyTEpMdmxKTzZiUkQ4bmktT1BEcGwyR1dPNUxnT25McW9PQUN1dDhiV1R2WklMQWU2cmpUMjVOel9iTXJxVnlDUGNvRFNxcVVzeXRyT1NWTzdUVnphbEp5Qnc1QjJQaVEyTUFZbXpDMVg5SDVsVHNrWnJwaWZPdlJkcTdZelRzT0NNd0ExOWROSW5wU21xMlNDQU5YZTQtb2psbFJwSUhrd005a2JBd3E5dW9ySXRjRzFrdlp2UGVRLWZrQmJUTUVJUGpROWNxdUtYWm9NT09lNHdjOGFaNENu?oc=5",
        "source": "Credit Connect",
        "summary": "",
        "time": "2026-11-30T09:17:24+00:00",
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "FCA motor finance calculation error risks delaying early settlement offers",
+       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbWZvQzZzTGV5SkZWT2ZaSF9EVnBtLWFLVklETDNaOVZySUdqRm1YRjFDQ0RweEZjYnlOMFZKd3dxWE8wV0ltSTRSSDlFZ3VzUHRpY25pVldHMnlycEVDLXlKcFNoOUdjQkFJQ09jeGZibnh1VDQyY3ptb0NUdnM4NjlTREJ2eE9SWFlpbWdqbnRpdGhzSnY5akgzWVZQaWVCMkJhVEZwWWR6cHIzQ25md0hGSWxaaU9KeS1qd2VkaEY4dlpOQ0RYellyb0JfR1RDTUxjSWNJTDV0WEUz?oc=5",
+       "source": "Credit Connect",
+       "summary": "",
+       "time": "2026-11-27T09:58:05+00:00",
        "outlets": 1,
        "new": false
       }
@@ -177,22 +177,22 @@
        "new": false
       },
       {
-       "title": "Monzo Expands Multi-Currency Accounts to Eight Currencies for Personal and Business Users",
-       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVFE3TXRjYVpFSDJtdzhzWTBoWXM2MWR4UkZiTnd3LWtmME1qa0pnNVJTeHBlcUdGUTRKNmNmNmRSZms1ZFhzanN0eTFZTWEyUkNER3lvaVIwVXhZd2FjdXBBemFfY0RMNXVrTjN5T2wwVjllWkRTdFJvYlVIOTVBZzJjbnl5dnd1S1NUV28tVUJON3ZieTVOVm1GeUNhSjVjakk5Nzh4djE?oc=5",
-       "source": "FF News",
+       "title": "Monzo's new funding round to accelerate European expansion",
+       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObFNmMzZXeHBnLXNYQkg5T0wzUXhyZlZXcUVndEpqbkpuaU1OeEVlZTJDNkR0aUxjdGNtazhGM2hMcy1XRkdlSnQ4VkVrREsyZXpPVFRKRENRb2l1RktmSF9ZdzVlN2s2VTJWQk1sMnpfTi02T1ZOZ1lxOWRjZHlXNlpoVllIMzNtNlpMeDZSdGUxQzM4VENkX2VjNkgxb3fSAaQBQVVfeXFMT1BJNS1uZU4xaGR1MmNNNjFYWl93ZjkxajNHakNTY1FQWkNZVXl3eXVDYldSYlRLa3V5NDVPNmxYRkNFNXpuRFRtc3JsU2VKM1pocGlWa0ZwczE2UUE0ZHFIeV92T0Y5TWNIeHE1RFVuVFpKVFR5TE5zdmNUSEFreFRWUTlRck5NbTVfMTdER0lyTmFfX3Y5d2VEay1UZlNjQl9sWjM?oc=5",
+       "source": "Business Live",
        "summary": "",
-       "time": "2026-12-01T16:04:36+00:00",
-       "outlets": 5,
+       "time": "2026-12-02T14:30:00+00:00",
+       "outlets": 1,
        "tag": "Monzo",
-       "new": false
+       "new": true
       },
       {
-       "title": "Revolut launches first UK ATMs at airport",
-       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSGJNWF9OcUxnS3VtSTIya0VIYkFEbHpDdGxKajlBUGlpQkF3YVlxVklaRzNpUU9SLVR3dkJzSXRCSFg2N2tBS09WckpoWUFQUjFHVlVDUGhzSy1ZUzYtYlpOT3VBaGNJMU9UY0lNNnhqekNnNllTUHpmdTVEUnc2Xw?oc=5",
-       "source": "BusinessCloud",
+       "title": "Revolut Launches First UK ATMs at London City Airport with Instant Card Dispensing",
+       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdUhxR3I0TXdOZGhRYVF5WHFCOEVrSVdXOVIybTJId2hCYmlBckpMc1pvN2FXU3BzaXNQd0QtOHB3aXVacmpOX28yUlBFSTd2cGdsQ3lUWjlBUWVlS3RpZWdKdzYzektTcVpNdmZRYnQxb2RuU2hyMkU0SlQwYm9kVjloSGdCQ2dCTUwwY2VLQU9CQQ?oc=5",
+       "source": "FF News",
        "summary": "",
-       "time": "2026-11-30T09:06:13+00:00",
-       "outlets": 4,
+       "time": "2026-12-01T13:39:36+00:00",
+       "outlets": 8,
        "tag": "Revolut",
        "new": false
       },
@@ -286,14 +286,14 @@
        "new": false
       },
       {
-       "title": "MoneySuperMarket brings financial services to dots in ChatGPT for UK launch",
-       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaUEwd3dINkl4WkVDbWxNLWQ5eklXTnlhT1ZZTXhieU44cTlMSjJ2dFI2STR2emozcjFLZkF2WllTNWxHRl9vUlBoZWZVd0h2cEoxZHRhZ1FUbXhkdGp1SXBGNG5kd0lVeGF1N055V2l5eDN0U0FTd05IZFNxX2ktbVJvZjB6cjRfbVE4TE0wdml4bnNid3FfSGozUTRRQTRUSmpfWFFsZHpYU0FsRTE2NU4wTXZFY2FXQXc?oc=5",
-       "source": "Finextra Research",
+       "title": "MONY Group Expects FY2026 Adjusted EBITDA Towards Upper End of Market Consensus as Insurance Recovery Continues",
+       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONnp6Y1BKWmU0dlQ1X2FULURsWUFleGlscGVmRkRhcmRDUi1MSmdJRFdUNWJOTjdJaXY4b2xUMjIxWG5OMGVWblFKV0RDa1BYOUNIbGtLY2NwUVphQ0RVa0tqeVJ5YXJTMi1ic1JxcjM5SC1wLUZTdXpDNU1MSzFEeVJiNkpwZjVucE9V?oc=5",
+       "source": "Yahoo Finance UK",
        "summary": "",
-       "time": "2026-12-02T15:22:00+00:00",
-       "outlets": 1,
+       "time": "2026-12-03T08:11:59+00:00",
+       "outlets": 2,
        "tag": "MONY Group",
-       "new": false
+       "new": true
       },
       {
        "title": "Credit bureaus Equifax, TransUnion and Experian...",
@@ -374,23 +374,23 @@
        "new": false
       },
       {
-       "title": "How AI Agents Pay: Card Tokens vs Pay by Bank vs Stablecoins",
-       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVVR6STVGN0ZhS3RpYl9CZV94VmVURTRtcmgwSVZFMzJCSF9uN0xXaFJvSmhfUHhlZWRwbV95ZjN2RVI3V3BGSFpYRlRXWnJDMEZvazRiQnprQzI5bUxRem16S2EtWXJMck16MUVpV0VITEhjNGRXSGNxWV81elQwZS0yUkRlX2V4SUFoVVFKNA?oc=5",
-       "source": "OneSafe",
+       "title": "PSD3 Adopted, FiDA on Ice: Open Banking's Reset Hits High Gear",
+       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPM3FUYVVOQ0F4WVRKTThLM1FET1JEUmtOSXh3YUZ0WUY4akU4VE1veWJDekt0ZTFTOGxfQi0tWmpXd3ZYbFhtTEdpMEVlYWEwc08yaEJPMHNUZkowWGNvcjg2d25na2doMVViWUY3NGREMkRHSXhUdVZTOU5KUnJmYVNFSG53Ym1LNHhtb1pjN0h0bFhkemwxWF81VHBTSTZpbkZlNnpKSlZJcXlSMDRHVVRhNHJVRnI2ZGFEektwNnA5bWplZnR3?oc=5",
+       "source": "FinanceX Magazine",
        "summary": "",
-       "time": "2026-11-27T15:54:47+00:00",
+       "time": "2026-12-03T09:30:23+00:00",
        "outlets": 1,
-       "new": false
+       "new": true
       }
      ],
      "name": "Open banking",
      "type": "feed"
     },
     {
-     "rate": 4.764,
-     "date": "2026-12-01",
-     "change_day_bp": null,
-     "change_month_bp": 0.0,
+     "rate": 4.744,
+     "date": "2026-12-02",
+     "change_day_bp": -2.0,
+     "change_month_bp": -2.0,
      "month_start": "2026-12-01",
      "source": "Bank of England UK OIS (SONIA) spot curve, 2-year point",
      "link": "https://www.bankofengland.co.uk/statistics/yield-curves",
@@ -447,15 +447,6 @@
     {
      "items": [
       {
-       "title": "Oxford Street ‘still has access issues’ as overcrowding shuts three Tube stations on same day",
-       "link": "https://www.standard.co.uk/news/transport/oxford-street-pedestrianisation-overcrowding-b1307336.html",
-       "source": "Evening Standard",
-       "summary": "The Tube stations - Bond Street, Oxford Circus and Tottenham Court Road - were temporarily closed on Saturday as shoppers swamped Oxford Street",
-       "time": "2026-12-02T11:45:35+00:00",
-       "outlets": 2,
-       "new": false
-      },
-      {
        "title": "Councillors oppose use of Victoria Park for music festivals",
        "link": "https://www.standard.co.uk/news/london/victoria-park-day-festivals-music-events-opposition-b1307397.html",
        "source": "Evening Standard",
@@ -472,6 +463,15 @@
        "time": "2026-12-03T08:31:48+00:00",
        "outlets": 2,
        "new": false
+      },
+      {
+       "title": "Oxford Street crowd chaos won’t happen again this weekend, say TfL bosses",
+       "link": "https://www.standard.co.uk/news/london/tfl-oxford-street-overcrowding-bond-street-elizabeth-line-b1307495.html",
+       "source": "Evening Standard",
+       "summary": "TfL says it does not anticipate a repeat of last weekend’s scenes, with no further planned Elizabeth line closures affecting the area before Christmas",
+       "time": "2026-12-03T11:53:07+00:00",
+       "outlets": 1,
+       "new": true
       }
      ],
      "name": "Westminster",
@@ -540,13 +540,13 @@
        "new": false
       },
       {
-       "title": "Antonelli-Russell fight at Qatar GP gave Wolff flashbacks to 2016",
-       "link": "https://www.autosport.com/f1/news/antonelli-russell-qatar-gp-fight-gave-wolff-flashbacks-to-2016/10879725/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+       "title": "Hamilton gave Ferrari a plan on how to manage his battles with Leclerc",
+       "link": "https://www.autosport.com/f1/news/hamilton-gave-ferrari-a-plan-on-how-to-manage-his-battles-with-leclerc/10880103/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
        "source": "Autosport",
-       "summary": "Mercedes Formula 1 boss Toto Wolff stopped Kimi Antonelli attacking team-mate George Russell at the Qatar Grand Prix - as it reminded him of the infamous Lewis Hamilton and NIco…",
-       "time": "2026-12-01T17:00:38+00:00",
+       "summary": "Lewis Hamilton has revealed he “presented a plan” to Ferrari after the Italian Grand Prix on how he and Formula 1 team-mate Charles Leclerc can battle each other fairly. The…",
+       "time": "2026-12-03T12:16:06+00:00",
        "outlets": 2,
-       "new": false
+       "new": true
       }
      ],
      "next": {
@@ -600,13 +600,13 @@
        "new": false
       },
       {
-       "title": "Should Fulham be worried? This fan doesn't think so",
-       "link": "https://www.bbc.co.uk/sport/football/videos/ckeq41xdx41wo?at_medium=RSS&at_campaign=rss",
-       "source": "BBC Sport",
-       "summary": "Oscar Bobb injured and no league win in four, but Fulham fan John Charles thinks the Cottagers will avoid relegation",
-       "time": "2026-12-01T15:00:35+00:00",
+       "title": "Bassey to Man Utd? Could Fulham defender help fix Europe's leakiest defence?",
+       "link": "https://www.skysports.com/football/news/12040/13619406/calvin-bassey-to-man-utd-could-the-fulham-defender-be-the-solution-to-europes-leakiest-defence",
+       "source": "Sky Sports",
+       "summary": "Calvin Bassey has already replaced Lisandro Martinez once. Now, Manchester United could be considering him as the man to fill a similar void at Old Trafford.",
+       "time": "2026-12-03T10:50:00+00:00",
        "outlets": 1,
-       "new": false
+       "new": true
       }
      ],
      "next": {
@@ -635,12 +635,6 @@
        "link": "https://www.youtube.com/watch?v=P1nxwhpKYfc",
        "time": "2026-11-30T14:39:21+00:00",
        "channel": "Fulham FC"
-      },
-      {
-       "title": "Back Home, Bournemouth, Injury News 🗣️ | Álvaro Arbeloa Press Conference | Fulham v Bournemouth",
-       "link": "https://www.youtube.com/watch?v=P30NpPBENmc",
-       "time": "2026-11-27T12:15:35+00:00",
-       "channel": "Fulham FC"
       }
      ],
      "video": {
@@ -658,7 +652,7 @@
    "name": "4. Short-term interests",
    "blocks": [
     {
-     "updated": "2026-12-03T07:20+00:00",
+     "updated": "2026-12-03T12:20+00:00",
      "items": [
       {
        "id": "smeg-klf03",
@@ -679,7 +673,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-03T07:20+00:00",
+       "checked": "2026-12-03T12:20+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 109.48,
@@ -709,7 +703,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-03T07:20+00:00",
+       "checked": "2026-12-03T12:20+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 2399.0,
@@ -734,7 +728,7 @@
         "Reiss"
        ],
        "errors": [],
-       "checked": "2026-12-03T07:20+00:00",
+       "checked": "2026-12-03T12:20+00:00",
        "alerted_price": null,
        "history": {}
       },
@@ -757,7 +751,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-03T07:20+00:00",
+       "checked": "2026-12-03T12:20+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 60.0,
@@ -784,13 +778,13 @@
     {
      "items": [
       {
-       "title": "FTSE 100 Limits November Losses as Global Tech Stocks Slide",
-       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1wc2pVU1FNMGxQZVNIMTZoVUg5OVRJR3psUTNicWJRcDZnbThhOERpX3VQaEUycklzUGQzU1M4cDlmU1VpZXF2NnlaT04ydVJyZ04zNWREZ0g5Wk5vQUdFcS1aVzQ0SUpNbS1PamhMZw?oc=5",
-       "source": "cwibc.co.id",
+       "title": "FTSE 100 hits record high as investors shelter from tech stocks",
+       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdGg2ZXd1T1J2aUxCMFM1b1RJcVNGbHNjVDJNQ2NGODhka2NaNUVfY2hIRkZDR0FURDZoTl9YSTJOTEdCaHNUMmRvSGNsQWlGbmxqYlJabTNnOC1rZ200VFdZRzluN05zRVN1V280U2gzV2o2M1lydWZWc1MxQjBUd1Uwa0FoalAwX2FtZE9nR2Q?oc=5",
+       "source": "City AM",
        "summary": "",
-       "time": "2026-12-02T18:13:00+00:00",
-       "outlets": 4,
-       "new": true
+       "time": "2026-12-02T17:42:58+00:00",
+       "outlets": 5,
+       "new": false
       },
       {
        "title": "FTSE 100 closes at record high after broad-based rally",
@@ -802,11 +796,11 @@
        "new": false
       },
       {
-       "title": "FTSE 100 Live: Stocks to ease after sealing record high",
-       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZEJ3bWs1amttSnBDTnRfbnczY090eTZJM3R5cWlJcmdoWFlaRWRLU3VqN0dlUWh4QnRPZkQ3TEZYaGtFODN6cEs5enhvV25NTHNCaWNqZ0Jsd0VMMGVPU3JfMWZxOGI3aTlJLWVyd3o0RnpVZXJGVktWNm5janFVYVd1Qkg?oc=5",
-       "source": "City AM",
+       "title": "MARKETS LIVE: FTSE 100 poised for quiet opening after record close",
+       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSWZoZVJCYjVxNDZnbkQ3cmZNdHNLbDMzekl6bnZmTUJMY1k3b1UtRGNBMHVEQW5tTHZTODJMOGdMcUV5cGV1Qm52ZldUNkJfWUtlV0l0WDgzTTVvNVdJcGZrNl9xWlRnQUNIeUItdkw5SFE3NTBkREpTWDE0NFdVTnRhSQ?oc=5",
+       "source": "Yahoo Finance UK",
        "summary": "",
-       "time": "2026-12-03T06:26:54+00:00",
+       "time": "2026-12-03T06:55:00+00:00",
        "outlets": 1,
        "new": true
       }
