@@ -812,12 +812,30 @@
           lastGone.el.className = lastGone.el.className.replace(/\s*\b(gone|swiping)\b/g, '') + ' back';
           lastGone.el.style.transform = ''; lastGone.el.style.opacity = '';
           if (lastGone.note && lastGone.note.parentNode) { lastGone.note.parentNode.removeChild(lastGone.note); }
+          if (lastGone.promoted) { lastGone.promoted.className += ' extra'; }   // fold it back under "Show more"
+          refill(lastGone.parent, false);
           lastGone = null;
         }
         bar.style.display = 'none';
       };
     }
     return bar;
+  }
+  // Phones show the top stories and fold the rest under "Show N more": when a shown story is swiped away,
+  // bring up the next folded one and update (or remove) the button.
+  function refill(box, wasShown) {
+    var kids = box.childNodes, promoted = null, left = 0, btn = null, k;
+    for (k = 0; k < kids.length; k++) {
+      var c = kids[k];
+      if (!c.getAttribute) { continue; }
+      if (c.getAttribute('data-more') && /\bmore-btn\b/.test(c.className)) { btn = c; continue; }
+      if (c.getAttribute('data-gone') === null || !/\bextra\b/.test(c.className)) { continue; }
+      if (wasShown && !promoted) { promoted = c; c.className = c.className.replace(/\s*\bextra\b/g, ''); } else { left++; }
+    }
+    if (btn) {
+      if (left) { btn.innerHTML = 'Show ' + left + ' more ▾'; btn.style.display = ''; } else { btn.style.display = 'none'; }
+    }
+    return promoted;
   }
   function hideItem(el) {
     var keys = el.getAttribute('data-gone').split('\n'), now = new Date().getTime();
@@ -826,12 +844,14 @@
     if (el.getAttribute('data-link')) { markRead(el.getAttribute('data-link')); }
     el.className = el.className.replace(/\s*\b(swiping|back)\b/g, '') + ' gone';
     el.style.transform = ''; el.style.opacity = '';
-    lastGone = { el: el, parent: el.parentNode, next: el.nextSibling, keys: keys, note: null };
+    var wasShown = !/\bextra\b/.test(el.className);
+    lastGone = { el: el, parent: el.parentNode, next: el.nextSibling, keys: keys, note: null, promoted: null };
     setTimeout(function () {
       if (!lastGone || lastGone.el !== el || !el.parentNode) { return; }
       var box = el.parentNode;
       box.removeChild(el);
       lastGone.next = lastGone.next && lastGone.next.parentNode === box ? lastGone.next : null;
+      lastGone.promoted = refill(box, wasShown);
       var left = 0, kids = box.childNodes;
       for (var k = 0; k < kids.length; k++) { if (kids[k].getAttribute && kids[k].getAttribute('data-gone') !== null) { left++; } }
       if (!left) {
