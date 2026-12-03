@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-12-03T15:27+00:00",
+ "updated": "2026-12-03T17:58+00:00",
  "sections": [
   {
    "name": "0. AI",
@@ -51,35 +51,35 @@
        "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
        "time": "2026-11-12T20:10:59+00:00",
        "channel": "Claude",
-       "views": 1030022
+       "views": 1035365
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
        "time": "2026-11-23T16:56:38+00:00",
        "channel": "Claude",
-       "views": 696899
+       "views": 705904
       },
       {
        "title": "Five brand new ways to use Claude at work",
        "link": "https://www.youtube.com/watch?v=t2Zo3YAJdj4",
        "time": "2026-11-18T18:39:05+00:00",
        "channel": "Claude",
-       "views": 466238
+       "views": 480751
       },
       {
        "title": "Lessons from building agents on the Claude Platform",
        "link": "https://www.youtube.com/watch?v=8Aoq6mJeAXI",
        "time": "2026-11-24T17:01:50+00:00",
        "channel": "Claude",
-       "views": 94895
+       "views": 95093
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=qQ6M5neU2ew",
        "time": "2026-11-23T16:45:58+00:00",
        "channel": "Claude",
-       "views": 41582
+       "views": 45651
       }
      ],
      "video": {
@@ -87,7 +87,7 @@
       "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
       "time": "2026-11-12T20:10:59+00:00",
       "channel": "Claude",
-      "views": 1030022
+      "views": 1035365
      },
      "name": "Claude",
      "type": "claude"
@@ -540,15 +540,6 @@
     {
      "items": [
       {
-       "title": "Councillors oppose use of Victoria Park for music festivals",
-       "link": "https://www.standard.co.uk/news/london/victoria-park-day-festivals-music-events-opposition-b1307397.html",
-       "source": "Evening Standard",
-       "summary": "Day festivals like All Points East take over Victoria Park in east London every summer",
-       "time": "2026-12-02T17:31:02+00:00",
-       "outlets": 1,
-       "new": false
-      },
-      {
        "title": "Sadiq Khan urges Westminster to speed up Regent Street pedestrianisation plans",
        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaFB6cGdPcVpoLTB1WWJVdHdrWVN1ay1tVWwybnMwOXRncEVJLXc5ZENtR0F3N0ZzVnhDU201cjQySURTLTljU1V2d1hTRXNwejdZandDQlZabGtxcnNyLS0yejh3czdrZlduS0VONjZGZURLNjhOVFpZZ0dRXzVyckJCQk5DdXhNSWdZQmVlVUNzckRXZGk5UXNzaUtSMWRCZEhfdUJGWjlSUVExbXpOU2JoVDBIWWxuSW5TUGR0ZERoQQ?oc=5",
        "source": "Retail Gazette",
@@ -565,6 +556,25 @@
        "time": "2026-12-03T11:53:07+00:00",
        "outlets": 1,
        "new": true
+      },
+      {
+       "title": "Benedict Cumberbatch, Ruth Jones and Stephen Graham among stars at King’s Trust carol concert",
+       "link": "https://www.standard.co.uk/news/london/ruth-jones-stephen-graham-kings-trust-carol-concert-b1307476.html",
+       "source": "Evening Standard",
+       "summary": "Benedict Cumberbatch, Daniel Day-Lewis and Pixie Lott were among the famous faces at the festive Westminster Abbey service",
+       "time": "2026-12-03T09:20:15+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
+       "title": "Councillors oppose use of Victoria Park for music festivals",
+       "link": "https://www.standard.co.uk/news/london/victoria-park-day-festivals-music-events-opposition-b1307397.html",
+       "source": "Evening Standard",
+       "summary": "Day festivals like All Points East take over Victoria Park in east London every summer",
+       "time": "2026-12-02T17:31:02+00:00",
+       "outlets": 1,
+       "new": false,
+       "earlier": true
       },
       {
        "title": "Oxford Street ‘still has access issues’ as overcrowding shuts three Tube stations on same day",
