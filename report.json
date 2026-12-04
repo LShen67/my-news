@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-12-04T08:33+00:00",
+ "updated": "2026-12-04T10:10+00:00",
  "sections": [
   {
    "name": "0. AI",
@@ -23,35 +23,35 @@
        "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
        "time": "2026-11-12T20:10:59+00:00",
        "channel": "Claude",
-       "views": 1059456
+       "views": 1063126
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
        "time": "2026-11-23T16:56:38+00:00",
        "channel": "Claude",
-       "views": 752097
+       "views": 757165
       },
       {
        "title": "Five brand new ways to use Claude at work",
        "link": "https://www.youtube.com/watch?v=t2Zo3YAJdj4",
        "time": "2026-11-18T18:39:05+00:00",
        "channel": "Claude",
-       "views": 503768
+       "views": 507224
       },
       {
        "title": "Lessons from building agents on the Claude Platform",
        "link": "https://www.youtube.com/watch?v=8Aoq6mJeAXI",
        "time": "2026-11-24T17:01:50+00:00",
        "channel": "Claude",
-       "views": 95973
+       "views": 96033
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=qQ6M5neU2ew",
        "time": "2026-11-23T16:45:58+00:00",
        "channel": "Claude",
-       "views": 67613
+       "views": 70725
       }
      ],
      "video": {
@@ -59,7 +59,7 @@
       "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
       "time": "2026-11-12T20:10:59+00:00",
       "channel": "Claude",
-      "views": 1059456
+      "views": 1063126
      },
      "name": "Claude",
      "type": "claude"
@@ -114,13 +114,13 @@
        "new": false
       },
       {
-       "title": "FCA motor finance calculation error risks delaying early settlement offers",
-       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbWZvQzZzTGV5SkZWT2ZaSF9EVnBtLWFLVklETDNaOVZySUdqRm1YRjFDQ0RweEZjYnlOMFZKd3dxWE8wV0ltSTRSSDlFZ3VzUHRpY25pVldHMnlycEVDLXlKcFNoOUdjQkFJQ09jeGZibnh1VDQyY3ptb0NUdnM4NjlTREJ2eE9SWFlpbWdqbnRpdGhzSnY5akgzWVZQaWVCMkJhVEZwWWR6cHIzQ25md0hGSWxaaU9KeS1qd2VkaEY4dlpOQ0RYellyb0JfR1RDTUxjSWNJTDV0WEUz?oc=5",
+       "title": "FCA warns of claims management failures",
+       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOazNEVTEzb2NIRjFSUEFaNGdZZWNyUjVTUmF0MU1EY3dMWXNYQmNzMjFBV0R3ZzVaNlRYa09CSVM0Mmw0Mmt2dXJscjJPYWZBTDY3SlhxMVYyM3JFbEpiMms3OHFvOHJQZk9oUk96UlAzNnJOYkZxTlRHcmpIZHZVMWpOU2s?oc=5",
        "source": "Credit Connect",
        "summary": "",
-       "time": "2026-11-27T09:58:05+00:00",
+       "time": "2026-12-03T07:36:34+00:00",
        "outlets": 1,
-       "new": false
+       "new": true
       },
       {
        "title": "Firms advised to ‘stress test’ complaints data before new FCA rules kick in",
@@ -451,7 +451,7 @@
        "link": "https://www.standard.co.uk/news/transport/oxford-street-buses-pedestrianisation-b1307548.html",
        "source": "Evening Standard",
        "summary": "Buses were gridlocked after being diverted away from the newly-pedestrianised road",
-       "time": "2026-12-04T06:57:59+00:00",
+       "time": "2026-12-04T09:50:01+00:00",
        "outlets": 1,
        "new": true
       }
