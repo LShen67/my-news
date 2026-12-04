@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-12-04T10:10+00:00",
+ "updated": "2026-12-04T12:02+00:00",
  "sections": [
   {
    "name": "0. AI",
@@ -23,35 +23,35 @@
        "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
        "time": "2026-11-12T20:10:59+00:00",
        "channel": "Claude",
-       "views": 1063126
+       "views": 1065455
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
        "time": "2026-11-23T16:56:38+00:00",
        "channel": "Claude",
-       "views": 757165
+       "views": 760985
       },
       {
        "title": "Five brand new ways to use Claude at work",
        "link": "https://www.youtube.com/watch?v=t2Zo3YAJdj4",
        "time": "2026-11-18T18:39:05+00:00",
        "channel": "Claude",
-       "views": 507224
+       "views": 509348
       },
       {
        "title": "Lessons from building agents on the Claude Platform",
        "link": "https://www.youtube.com/watch?v=8Aoq6mJeAXI",
        "time": "2026-11-24T17:01:50+00:00",
        "channel": "Claude",
-       "views": 96033
+       "views": 96150
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=qQ6M5neU2ew",
        "time": "2026-11-23T16:45:58+00:00",
        "channel": "Claude",
-       "views": 70725
+       "views": 72763
       }
      ],
      "video": {
@@ -59,7 +59,7 @@
       "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
       "time": "2026-11-12T20:10:59+00:00",
       "channel": "Claude",
-      "views": 1063126
+      "views": 1065455
      },
      "name": "Claude",
      "type": "claude"
@@ -76,22 +76,22 @@
        "new": false
       },
       {
-       "title": "Truelayer and Papa John’s transact AI-powered agentic Pay by Bank payment",
-       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNU0tUSV9TRlljdFhXMzZ0WGIxYXFBNlkyVG8tUUIyWkhkT1pENGJ2a0xqbndJRWxJX0xpWWJ4X3FrTTAtM1RiZE5DZFhwcDBfTjdSZm9sQjd0NHZmdHNrR1o1em1aYTVtX1dMRkVmcDFPdU1qc1N1Yy03SmJwWXRqeVpQdEd5V3EtWWY4WnlSVjRjN3lNbGk0T0kyT0EtdF9SSEFXY3NSckwzSlFXbGdoSmd3SEc5UQ?oc=5",
-       "source": "Finextra Research",
+       "title": "TrueLayer pilots first UK agentic bank payment with Papa Johns",
+       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSGM4ZXFCa3hzOWhudkt1bGZjdXhSanh5OThEbWlFUDRyRDlTbUFwUnZyMndZenJKR19BME15bC15bmNIVUxLRmNxS01lSzVRUm5jWGxmVHpfTFlCVHAxd2FqV1preFpfbnFTZVhUX215bXZfeUtfaGVpVktmbHlndlNlQWs1NmhDVzRlemNUUERTS1dvaF9xd2xiSjYxcExoaW5VaWRXTQ?oc=5",
+       "source": "Electronic Payments International",
        "summary": "",
-       "time": "2026-11-27T10:28:00+00:00",
-       "outlets": 6,
+       "time": "2026-11-30T06:31:44+00:00",
+       "outlets": 4,
        "new": false
       },
       {
-       "title": "UK’s ClearScore to Roll Out AI Agents to Help Users Tap Credit",
-       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON0ozcDkzeVYtR1k1MEZiMHFKb2kxVjdIT05obHhVT0tqSFFsQ3JGc0ticy1vN2VpOUFULVNvTEZ6ckVBUHBXMTJXMEZmMmpSb01FSS11MjFtTWtjaDRxS09JYnVCWXIzOWcxVWdHUk9KbEZDT2Z6dEFlSllTM1ZDRTQzc2pnWDdLcGd4ODVrb2Npai1YaWdnWnNqMDlNdDN1VUJhcDJwZ2dJSWdWWEpKdl9OOA?oc=5",
-       "source": "Bloomberg",
+       "title": "UK: FCA publishes good practice and areas for improvement in using personal AI agents",
+       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQU29YZkJGTUJpV3FaeGlGUlBGc1JuLU90TFFZRzh3RXlCVm1rYlMwR0R1RnVBeFFmUjU0aTJwNE1GLWRZWGpYTmV1Y3JLYV95a2xqTFR1NjZfbjNBQ2gzRGo3ZUpsY1ZJSHJrWFBhajd6ZjdxLXZtQzU4TlN5VGIxUlFjMmV3SVJqTFpZ?oc=5",
+       "source": "Lexology",
        "summary": "",
-       "time": "2026-12-01T07:00:00+00:00",
-       "outlets": 1,
-       "new": false
+       "time": "2026-12-04T10:22:39+00:00",
+       "outlets": 2,
+       "new": true
       }
      ],
      "name": "AI in lending & fintech",
@@ -105,6 +105,15 @@
     {
      "items": [
       {
+       "title": "Thredd and Creditstar Group Launch AI-Powered Mastercard Credit Card for Monefit in Estonia",
+       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPblU0S2pJU2J5cUxxYk5vcEpTdEdjQ0lMcWh4WjFVT0YwQUFjSFR4aG5FOXhEVTRCS3ZsaER0NzFhMlNhQUQ0WHlMRjMzVVhXRzJyczlrSUplU1lMRTNDMlgyaWpYYTkzeGpMVklmQWJMbFJ3N2ZjOHA1X0lVdTRISFVwSHlnd0gxOV9YU25nSmJaUThVOVFkM0RaeG9NbkdiN1BOc2YwWXFPSS1W?oc=5",
+       "source": "FF News",
+       "summary": "",
+       "time": "2026-12-01T10:34:34+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "Financial Services and Markets Bill offers opportunity to modernise consumer credit",
        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbU1nemlyVkIyTEpMdmxKTzZiUkQ4bmktT1BEcGwyR1dPNUxnT25McW9PQUN1dDhiV1R2WklMQWU2cmpUMjVOel9iTXJxVnlDUGNvRFNxcVVzeXRyT1NWTzdUVnphbEp5Qnc1QjJQaVEyTUFZbXpDMVg5SDVsVHNrWnJwaWZPdlJkcTdZelRzT0NNd0ExOWROSW5wU21xMlNDQU5YZTQtb2psbFJwSUhrd005a2JBd3E5dW9ySXRjRzFrdlp2UGVRLWZrQmJUTUVJUGpROWNxdUtYWm9NT09lNHdjOGFaNENu?oc=5",
        "source": "Credit Connect",
@@ -114,20 +123,11 @@
        "new": false
       },
       {
-       "title": "FCA warns of claims management failures",
-       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOazNEVTEzb2NIRjFSUEFaNGdZZWNyUjVTUmF0MU1EY3dMWXNYQmNzMjFBV0R3ZzVaNlRYa09CSVM0Mmw0Mmt2dXJscjJPYWZBTDY3SlhxMVYyM3JFbEpiMms3OHFvOHJQZk9oUk96UlAzNnJOYkZxTlRHcmpIZHZVMWpOU2s?oc=5",
+       "title": "PSR fines KEB Hana Bank almost £193k over Confirmation of Payee failures",
+       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVmtacWxtdC1fZ2xoX21TUlBpN0lmSHRqNHQ3aUpCUUJ2SkRwa2k5WHFCcmZzeDBTZnpEak5UWm1LT04tOXhMRDc3RmQyUnFRenlwZEdCbi10U0xYM19QcDFQNU42R3M4S3BRNk1lYXlqSzBBMzI1NmdGYk8xOXRDdjdraHliUnk5a25HT0NQX1QteW1yQ3ZKM2dIZjQ5YjA2aE9fcmdqZlEwV0Qxei00?oc=5",
        "source": "Credit Connect",
        "summary": "",
-       "time": "2026-12-03T07:36:34+00:00",
-       "outlets": 1,
-       "new": true
-      },
-      {
-       "title": "Firms advised to ‘stress test’ complaints data before new FCA rules kick in",
-       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN2o4dUpVVmRtSktCa1JTWDd1aDdaYU42My1POWZEdjU4dExZWGtjXzEzaTQzcFJpdXBQcnZ2anJPeXk5TGkyNmNCQ1FfSmVKdEFaM1FSdXl2VUV0dC1UT2pDSkNaa0hESDJBOVZMNGVBQncwb0FpSjBNSk9LQkVtYUR0Y05wV2ZjM09hLWlBSVppUUpzUHdRQ2g1djc3VURmdUhEQThQcURfWS1RaVo0TDJLbk4tWW8?oc=5",
-       "source": "Pinsent Masons",
-       "summary": "",
-       "time": "2026-12-03T18:25:47+00:00",
+       "time": "2026-12-04T09:56:15+00:00",
        "outlets": 1,
        "new": true
       }
@@ -174,7 +174,7 @@
        "source": "FF News",
        "summary": "",
        "time": "2026-12-01T13:39:36+00:00",
-       "outlets": 8,
+       "outlets": 6,
        "tag": "Revolut",
        "new": false
       },
@@ -288,6 +288,16 @@
        "new": false
       },
       {
+       "title": "Credit bureaus Equifax, TransUnion and Experian...",
+       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbTRsR3prcTlGTHN1N25uclBzZFBmSTRLVVc4bWpDbGZweWcwV1lZRHRqLVBnQlFBYWtNVS03YUoxZWVTM2E2MTBPOXNhMnBxX3IyQkZLUEFHRXozSG1mRjVvcnR0OHhIdTM1cXYxdnZnRlhEYktqajZvRkFuLVFIVUstTlF2a1BJWGxxdTAtUQ?oc=5",
+       "source": "Pluang",
+       "summary": "",
+       "time": "2026-12-01T19:16:06+00:00",
+       "outlets": 1,
+       "tag": "Experian",
+       "new": false
+      },
+      {
        "title": "Man gets Compare the Market mascot tattooed on his leg",
        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPU3U5MzdKdTQwUmJpaTc1dG55TmpVR2tfTFdrNENWT2phamYwT2g5ZzhmN1ZGRm5TU0VENVJTOEZNXzU1WVViXy1iUVhFc190bGx6V3RhNVJXd3FvU2tQM3ZsSG0tNG1NQldESlJiSDBVRjFtWkpvbV9XcHlVQ2gzdDZaa3ZjbkVCem9tSnNvMA?oc=5",
        "source": "The Argus",
@@ -298,7 +308,7 @@
        "new": false
       }
      ],
-     "note": "No news in the last 14 days for: Experian",
+     "note": "No news in the last 14 days for: none",
      "name": "Price comparison & credit marketplaces",
      "type": "companies"
     },
@@ -338,12 +348,21 @@
     {
      "items": [
       {
+       "title": "UK Charities Could Save £38m Annually by Adopting Pay by Bank Technology",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZEFxclFEU2lqZnZtQ0FkVHRjYVlub0ZteUQyQjE1TjhDUzFVZXUyZk5DeFJDWDFoMFYyZ21xSjVESmxTMDJBbVc1Q1NHZTRVMnVNRm5HWlh4M054VjNKS3NsRlRHRkVtbV9XM2ZOeUhxQmhGTzV6R2E1RVNEcUdjREZfQ0d2ZldkNEFpQXgya1pQTG5WT3FMcGRXblRxMkFzLUJnbkM3aTZjWjg4R2RYNkpYOA?oc=5",
+       "source": "FF News",
+       "summary": "",
+       "time": "2026-12-02T13:04:40+00:00",
+       "outlets": 2,
+       "new": false
+      },
+      {
        "title": "Token.io report finds UK charities could save £38m a year by adopting Pay by Bank",
        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRGlVT2h0MUpaS2hGS0ExMURVREpwSl9EbF9HVUxmM2RRUWNlaWEwRVpjX05GX0ZEbjk4MTBGbWNXRGVTTG1WckNTemhJaEhrNlRWWmZNaXVFdG1ZbTMyY1dKeG1SLW9MLS1LWmxQSk1yY3FHNUxFVFN3THMwY3Qxd1J6aFBwSGltcmJSNkJqa1RKeUJLRXo5Ml85aUFhVXJvei1ya0RQMU55MV9iazNNblRpXzFwWTM3M0E?oc=5",
        "source": "Open Banking Expo",
        "summary": "",
        "time": "2026-12-02T14:02:59+00:00",
-       "outlets": 2,
+       "outlets": 1,
        "new": false
       },
       {
@@ -354,25 +373,16 @@
        "time": "2026-12-02T11:02:59+00:00",
        "outlets": 1,
        "new": false
-      },
-      {
-       "title": "How AI Agents Pay: Card Tokens vs Pay by Bank vs Stablecoins",
-       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVVR6STVGN0ZhS3RpYl9CZV94VmVURTRtcmgwSVZFMzJCSF9uN0xXaFJvSmhfUHhlZWRwbV95ZjN2RVI3V3BGSFpYRlRXWnJDMEZvazRiQnprQzI5bUxRem16S2EtWXJMck16MUVpV0VITEhjNGRXSGNxWV81elQwZS0yUkRlX2V4SUFoVVFKNA?oc=5",
-       "source": "OneSafe",
-       "summary": "",
-       "time": "2026-11-27T15:54:47+00:00",
-       "outlets": 1,
-       "new": false
       }
      ],
      "name": "Open banking",
      "type": "feed"
     },
     {
-     "rate": 4.744,
-     "date": "2026-12-02",
-     "change_day_bp": -2.0,
-     "change_month_bp": -2.0,
+     "rate": 4.748,
+     "date": "2026-12-03",
+     "change_day_bp": 0.3,
+     "change_month_bp": -1.6,
      "month_start": "2026-12-01",
      "source": "Bank of England UK OIS (SONIA) spot curve, 2-year point",
      "link": "https://www.bankofengland.co.uk/statistics/yield-curves",
@@ -466,7 +476,7 @@
        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUUdoNzRSZDZ3VVdQcTRSd2xEWWJpTU4ydnd2eFZCbGpNLXZtdlVuR1BMcFVGbzJ4VVFvTjd1R0NzQVRqVkd1clRjYkk1dmVnU0NTRkhEZE9TN1ZhbTBVUmVBdml6SFVNMFM3ckhEUHdyQ0JnMkRId0dWNHd3N0l0V3hjVWpQTWNsMEhQNTl3TmJpYjFFdXVnbERVZUlhenU2cDhlZ3FVRQ?oc=5",
        "source": "My Nottingham News",
        "summary": "",
-       "time": "2026-11-20T15:45:50+00:00",
+       "time": "2026-11-20T08:00:00+00:00",
        "outlets": 1,
        "older": true,
        "new": false
@@ -585,12 +595,6 @@
        "link": "https://www.youtube.com/watch?v=d1ZpJ03Fcuc",
        "time": "2026-12-03T19:00:19+00:00",
        "channel": "FORMULA 1"
-      },
-      {
-       "title": "Top 10 Onboards | 2026 Qatar Grand Prix | Qatar Airways",
-       "link": "https://www.youtube.com/watch?v=zUSvNB-JBL0",
-       "time": "2026-12-01T12:00:14+00:00",
-       "channel": "FORMULA 1"
       }
      ],
      "video": {
@@ -678,7 +682,7 @@
    "name": "4. Short-term interests",
    "blocks": [
     {
-     "updated": "2026-12-04T08:02+00:00",
+     "updated": "2026-12-04T12:02+00:00",
      "items": [
       {
        "id": "smeg-klf03",
@@ -699,7 +703,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-04T08:02+00:00",
+       "checked": "2026-12-04T12:02+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 109.48,
@@ -730,7 +734,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-04T08:02+00:00",
+       "checked": "2026-12-04T12:02+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 2399.0,
@@ -756,7 +760,7 @@
         "Reiss"
        ],
        "errors": [],
-       "checked": "2026-12-04T08:02+00:00",
+       "checked": "2026-12-04T12:02+00:00",
        "alerted_price": null,
        "history": {}
       },
@@ -779,7 +783,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-04T08:02+00:00",
+       "checked": "2026-12-04T12:02+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 60.0,
@@ -807,30 +811,30 @@
     {
      "items": [
       {
-       "title": "FTSE 100 hits record high as investors shelter from tech stocks",
-       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdGg2ZXd1T1J2aUxCMFM1b1RJcVNGbHNjVDJNQ2NGODhka2NaNUVfY2hIRkZDR0FURDZoTl9YSTJOTEdCaHNUMmRvSGNsQWlGbmxqYlJabTNnOC1rZ200VFdZRzluN05zRVN1V280U2gzV2o2M1lydWZWc1MxQjBUd1Uwa0FoalAwX2FtZE9nR2Q?oc=5",
-       "source": "City AM",
+       "title": "FTSE 100 hits all-time high as defensive stocks cushion AI-led global tech rout",
+       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWTM1UDRnQ1RFTkUyZ3pXNF85TWtvUzJwRUlFVTJzMWRzeV9iVXhnc2Y5US00bWUzZllOWGdfZ2hyTnZHT3c3MmtGaGVhajJoNWViTjVOLWxrR2dpYmNmeGNlX2dlWmNYbmNtN2ZtY1pGNXhzLUd3N1hTdlVmWE0teExkX1Ftb0xfNlRJRzhyZGpaMnFLR1h1RnRIckdFRjI3WmdETG9WbDZFazF6RTR0cjNhcGxrSlM5UmdsYm13?oc=5",
+       "source": "Reuters",
        "summary": "",
-       "time": "2026-12-02T17:42:58+00:00",
-       "outlets": 5,
+       "time": "2026-12-04T11:42:09+00:00",
+       "outlets": 3,
        "new": false
       },
       {
-       "title": "FTSE 100 ends flat at record high as industrial gains offset banks, energy drag",
-       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQanVWekt2Ml8ySUZ1NEhTZWVBcXlFdHloVlU0NnJBVkpSRzVIY242NUhxa05QQXF5R3BDZGh6aHdoRUxmX0JvQXplQ2lBZlNhaEhUWXdBc18xLXNmVEVFLU5sV3RYUmF4RTdEc20yLXdnZlA0QW5iOFBocFJwbDNUcU5TR3owempWVlROMGl5eXJqWmlKZEl3TnNEYmw1RFFiUDA0aFA2RmwtdE9yTmNOXzJFakE1dDQ?oc=5",
-       "source": "Reuters",
+       "title": "London’s FTSE 100 breaks through 11,000-point barrier for first time",
+       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOU0xYmlKNFRnb0loYjJYRVJnZExPREM4MVh5VjRZSWE2VUMwVHphQmRKODBVZEhVd1hfbXFkR2RFaUZLTDFTSld1UFJzcDVXd21McEdid04yWm00V0JWTTg2WFlFb1JnWWw5blFkczJPUFZ0a0JwdDZfaU41bVhoWEtQcnBMSDlFanBNVHAwcVJ6bUdtYWxWODlXVFdOaTJoUThCaQ?oc=5",
+       "source": "The Guardian",
        "summary": "",
-       "time": "2026-12-03T17:35:29+00:00",
-       "outlets": 2,
-       "new": false
+       "time": "2026-12-04T11:31:00+00:00",
+       "outlets": 3,
+       "new": true
       },
       {
-       "title": "FTSE 100 closes at record high after broad-based rally",
-       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQnROREg2WS16UjNRZUV3bDRJNzNtQVRrZGlIZzNFaFJZbVF0Y19zaDZOa2YtQTMxOHVFTEloUE1sbUM1b3FnVlFNcm5RcFdtWFNoYjdvUlpGTFNHcm9vR3B4NnZRTmVXSXhJU1VCWTlWTjVmYmE5S3ZoTk8tRWtTVzA4eFlkMzB5S0JFcl9ON0hTUkNOVWhBbXlQWFNnUDVQQ3dfaHN5YVA?oc=5",
-       "source": "Reuters",
+       "title": "FTSE 100 Limits November Losses as Global Tech Stocks Slide",
+       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1wc2pVU1FNMGxQZVNIMTZoVUg5OVRJR3psUTNicWJRcDZnbThhOERpX3VQaEUycklzUGQzU1M4cDlmU1VpZXF2NnlaT04ydVJyZ04zNWREZ0g5Wk5vQUdFcS1aVzQ0SUpNbS1PamhMZw?oc=5",
+       "source": "cwibc.co.id",
        "summary": "",
-       "time": "2026-12-02T19:04:29+00:00",
-       "outlets": 2,
+       "time": "2026-12-02T18:13:00+00:00",
+       "outlets": 4,
        "new": false
       }
      ],
