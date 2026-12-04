@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-12-04T15:06+00:00",
+ "updated": "2026-12-04T16:07+00:00",
  "sections": [
   {
    "name": "0. AI",
@@ -53,35 +53,35 @@
        "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
        "time": "2026-11-12T20:10:59+00:00",
        "channel": "Claude",
-       "views": 1071510
+       "views": 1073369
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
        "time": "2026-11-23T16:56:38+00:00",
        "channel": "Claude",
-       "views": 768132
+       "views": 770215
       },
       {
        "title": "Five brand new ways to use Claude at work",
        "link": "https://www.youtube.com/watch?v=t2Zo3YAJdj4",
        "time": "2026-11-18T18:39:05+00:00",
        "channel": "Claude",
-       "views": 514271
+       "views": 515698
       },
       {
        "title": "Lessons from building agents on the Claude Platform",
        "link": "https://www.youtube.com/watch?v=8Aoq6mJeAXI",
        "time": "2026-11-24T17:01:50+00:00",
        "channel": "Claude",
-       "views": 96216
+       "views": 96285
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=qQ6M5neU2ew",
        "time": "2026-11-23T16:45:58+00:00",
        "channel": "Claude",
-       "views": 77358
+       "views": 79244
       }
      ],
      "video": {
@@ -89,7 +89,7 @@
       "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
       "time": "2026-11-12T20:10:59+00:00",
       "channel": "Claude",
-      "views": 1071510
+      "views": 1073369
      },
      "name": "Claude",
      "type": "claude"
@@ -875,11 +875,11 @@
        "new": false
       },
       {
-       "title": "F1 Abu Dhabi GP: Lando Norris leads Max Verstappen in FP2",
-       "link": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-fp2-report/10880417/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-       "source": "Motorsport.com",
-       "summary": "McLaren Formula 1 driver Lando Norris was fastest from Max Verstappen in Free Practice 2 at the Abu Dhabi Grand Prix. The two teams fighting for third in the constructors’…",
-       "time": "2026-12-04T14:11:22+00:00",
+       "title": "Norris heads Verstappen in Abu Dhabi practice",
+       "link": "https://www.bbc.co.uk/sport/formula1/articles/cm3vgey1evpxo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Sport",
+       "summary": "McLaren's Lando Norris is fastest from Red Bull's Max Verstappen in Friday practice at the Abu Dhabi Grand Prix.",
+       "time": "2026-12-04T15:19:52+00:00",
        "outlets": 3,
        "new": true
       },
@@ -891,6 +891,16 @@
        "time": "2026-12-02T17:31:31+00:00",
        "outlets": 3,
        "new": false
+      },
+      {
+       "title": "F1 Abu Dhabi GP: Lando Norris leads Max Verstappen in FP2",
+       "link": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-fp2-report/10880417/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+       "source": "Motorsport.com",
+       "summary": "McLaren Formula 1 driver Lando Norris was fastest from Max Verstappen in Free Practice 2 at the Abu Dhabi Grand Prix. The two teams fighting for third in the constructors’…",
+       "time": "2026-12-04T14:11:22+00:00",
+       "outlets": 3,
+       "new": true,
+       "earlier": true
       },
       {
        "title": "Antonelli-Russell fight at Qatar GP gave Wolff flashbacks to 2016",
@@ -927,6 +937,12 @@
      },
      "videos": [
       {
+       "title": "FP2 Highlights | 2026 Abu Dhabi Grand Prix",
+       "link": "https://www.youtube.com/watch?v=8uRld8sRagY",
+       "time": "2026-12-04T15:26:49+00:00",
+       "channel": "FORMULA 1"
+      },
+      {
        "title": "FP1 Highlights | 2026 Abu Dhabi Grand Prix",
        "link": "https://www.youtube.com/watch?v=1l_DHESJufo",
        "time": "2026-12-04T12:04:25+00:00",
@@ -940,9 +956,9 @@
       }
      ],
      "video": {
-      "title": "FP1 Highlights | 2026 Abu Dhabi Grand Prix",
-      "link": "https://www.youtube.com/watch?v=1l_DHESJufo",
-      "time": "2026-12-04T12:04:25+00:00",
+      "title": "FP2 Highlights | 2026 Abu Dhabi Grand Prix",
+      "link": "https://www.youtube.com/watch?v=8uRld8sRagY",
+      "time": "2026-12-04T15:26:49+00:00",
       "channel": "FORMULA 1"
      },
      "name": "Formula 1",
