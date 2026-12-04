@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-12-04T17:59+00:00",
+ "updated": "2026-12-04T19:04+00:00",
  "sections": [
   {
    "name": "0. AI",
@@ -8,13 +8,23 @@
     {
      "items": [
       {
+       "title": "You can now use Claude by talking to your Apple Watch",
+       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQS2NLMlFfeEFYUWdXci0zUEdlZ3pYSUc4ZjFjNkNxZUV2b1daZlc4WGdaS2RyYVh3Um1QRVVfTTlKUmlqU284ajIxcWhtNnVOX2hOaWRUYVVfZjhmMVpROUJIMldwWVRPQ3Q0ZmpjUXN0Nm1abkk0NWE1bG1iZDEyWXQ5ZllpM19MeEFoY2lZckNUQQ?oc=5",
+       "source": "TechCrunch",
+       "summary": "",
+       "time": "2026-12-01T23:25:16+00:00",
+       "outlets": 9,
+       "new": false
+      },
+      {
        "title": "Anthropic delays new Claude update out of fear it would be too dangerous",
        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWGNTcGxpRGFfRkVPX25WX1hJVmg3WUk1RXY2TkxLRWVpbUxFOHdIRW9jLWhubVpQcFpfckNHRzRXa2NFWFd2bktHU1hoSWd3UjdqQk5mQ2JpajY2WHB2TUo4Rm5sVm9KbE5tTTl4MTdCQVFWVmViX3p4MUxFczNkdVpyYy1iQnNLZVRNT05Walc4a0U?oc=5",
        "source": "The Independent",
        "summary": "",
        "time": "2026-11-30T14:44:00+00:00",
        "outlets": 2,
-       "new": false
+       "new": false,
+       "earlier": true
       },
       {
        "title": "Anthropic Launches Claude App for Apple Watch With Voice Conversations",
@@ -53,35 +63,35 @@
        "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
        "time": "2026-11-12T20:10:59+00:00",
        "channel": "Claude",
-       "views": 1077999
+       "views": 1079938
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
        "time": "2026-11-23T16:56:38+00:00",
        "channel": "Claude",
-       "views": 776474
+       "views": 779650
       },
       {
        "title": "Five brand new ways to use Claude at work",
        "link": "https://www.youtube.com/watch?v=t2Zo3YAJdj4",
        "time": "2026-11-18T18:39:05+00:00",
        "channel": "Claude",
-       "views": 518354
+       "views": 519781
       },
       {
        "title": "Lessons from building agents on the Claude Platform",
        "link": "https://www.youtube.com/watch?v=8Aoq6mJeAXI",
        "time": "2026-11-24T17:01:50+00:00",
        "channel": "Claude",
-       "views": 96285
+       "views": 96467
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=qQ6M5neU2ew",
        "time": "2026-11-23T16:45:58+00:00",
        "channel": "Claude",
-       "views": 83095
+       "views": 85013
       }
      ],
      "video": {
@@ -89,7 +99,7 @@
       "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
       "time": "2026-11-12T20:10:59+00:00",
       "channel": "Claude",
-      "views": 1077999
+      "views": 1079938
      },
      "name": "Claude",
      "type": "claude"
@@ -102,7 +112,7 @@
        "source": "The Times",
        "summary": "",
        "time": "2026-12-02T09:10:00+00:00",
-       "outlets": 5,
+       "outlets": 3,
        "new": false
       },
       {
@@ -115,13 +125,23 @@
        "new": true
       },
       {
+       "title": "UK’s ClearScore to Roll Out AI Agents to Help Users Tap Credit",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON0ozcDkzeVYtR1k1MEZiMHFKb2kxVjdIT05obHhVT0tqSFFsQ3JGc0ticy1vN2VpOUFULVNvTEZ6ckVBUHBXMTJXMEZmMmpSb01FSS11MjFtTWtjaDRxS09JYnVCWXIzOWcxVWdHUk9KbEZDT2Z6dEFlSllTM1ZDRTQzc2pnWDdLcGd4ODVrb2Npai1YaWdnWnNqMDlNdDN1VUJhcDJwZ2dJSWdWWEpKdl9OOA?oc=5",
+       "source": "Bloomberg.com",
+       "summary": "",
+       "time": "2026-12-01T07:00:00+00:00",
+       "outlets": 1,
+       "new": false
+      },
+      {
        "title": "UK regulator warns AI models may break banks’ encryption",
        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZkFmS3NDTVV4S1JDUVBkcHROQktBemhCSWJkWDJxNE41VjIyeDFhYmlHbURGYjBDSGgwc09rWUM5WG9KbkRneERhWTJ5aEV3aUJQVFpBSFNYQlVST3EydkxZZENGRFdocF9qQXFQc0twdHNkbHFkU1Q0UjRiZGNjb2xudXJiMm1jbF8tdEN3QUduTjl6SFE?oc=5",
        "source": "American Banker",
        "summary": "",
        "time": "2026-12-02T18:31:40+00:00",
        "outlets": 2,
-       "new": false
+       "new": false,
+       "earlier": true
       },
       {
        "title": "TrueLayer pilots first UK agentic bank payment with Papa Johns",
@@ -140,16 +160,6 @@
        "summary": "",
        "time": "2026-11-27T10:28:00+00:00",
        "outlets": 6,
-       "new": false,
-       "earlier": true
-      },
-      {
-       "title": "UK’s ClearScore to Roll Out AI Agents to Help Users Tap Credit",
-       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON0ozcDkzeVYtR1k1MEZiMHFKb2kxVjdIT05obHhVT0tqSFFsQ3JGc0ticy1vN2VpOUFULVNvTEZ6ckVBUHBXMTJXMEZmMmpSb01FSS11MjFtTWtjaDRxS09JYnVCWXIzOWcxVWdHUk9KbEZDT2Z6dEFlSllTM1ZDRTQzc2pnWDdLcGd4ODVrb2Npai1YaWdnWnNqMDlNdDN1VUJhcDJwZ2dJSWdWWEpKdl9OOA?oc=5",
-       "source": "Bloomberg",
-       "summary": "",
-       "time": "2026-12-01T07:00:00+00:00",
-       "outlets": 1,
        "new": false,
        "earlier": true
       },
@@ -314,7 +324,7 @@
        "source": "FF News",
        "summary": "",
        "time": "2026-12-01T16:04:36+00:00",
-       "outlets": 3,
+       "outlets": 4,
        "tag": "Monzo",
        "new": false
       },
@@ -481,6 +491,16 @@
        "new": false
       },
       {
+       "title": "November's Compare the Market Goal Hero of the Month nominees",
+       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYVBsdDU1SFVLWWNYaVhaZWZ5Z1Y0YV9SMjZ1aklvS2h3cXJWZWJrVVE2ZFE3MlNfakUxV2IzNUNVemVNa2psT1BIUUJlakRneXdNaFY4dVNqQlpnTFFxQVBtV0JzT1RrSC1nUGFfaDBzZjBfeF9nZVN1VzJMRUhDWXByeVRxdGh2QXVROUFhV3gwOUFqSUZoN3ZqeFkzeTlUYkRKeXFxZw?oc=5",
+       "source": "EFL",
+       "summary": "",
+       "time": "2026-12-04T15:00:00+00:00",
+       "outlets": 1,
+       "tag": "Compare the Market",
+       "new": true
+      },
+      {
        "title": "Man gets Compare the Market mascot tattooed on his leg",
        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPU3U5MzdKdTQwUmJpaTc1dG55TmpVR2tfTFdrNENWT2phamYwT2g5ZzhmN1ZGRm5TU0VENVJTOEZNXzU1WVViXy1iUVhFc190bGx6V3RhNVJXd3FvU2tQM3ZsSG0tNG1NQldESlJiSDBVRjFtWkpvbV9XcHlVQ2gzdDZaa3ZjbkVCem9tSnNvMA?oc=5",
        "source": "The Argus",
@@ -488,7 +508,8 @@
        "time": "2026-12-02T12:00:00+00:00",
        "outlets": 1,
        "tag": "Compare the Market",
-       "new": false
+       "new": false,
+       "earlier": true
       },
       {
        "title": "MoneySuperMarket brings financial services to dots in ChatGPT for UK launch",
@@ -518,6 +539,15 @@
        "new": true
       },
       {
+       "title": "Equifax $100 mn settlement: 4 mn consumers eligible for payments up to $280",
+       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVFp2NDBzYXh0eWRiZk5GcFMycWNSVS1HX2Zlemp4QWR3Qlp3R2VlSUZVSFp1cm11TGl5aFhCZmpkUWRWbFpSRE9MRm95R1BTTjhUZnYySDRZc0o4RjE2dHRHWmUwalNCM2hlYThPY3ZfQlJGRHVmcWhQYTcyMEhaTmRIZmhOb01KQVlIc0lTMnZBQ0tPaFJwNUtLVzlLLUM2?oc=5",
+       "source": "Beinsure",
+       "summary": "",
+       "time": "2026-12-01T17:11:09+00:00",
+       "outlets": 1,
+       "new": false
+      },
+      {
        "title": "Which Credit Cards Use TransUnion for Approval? (Dec. 2026)",
        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1WGRXclYtUGl5RkdvS0RnXzgxb0NsTkJlUG51cWpHemZ6NEd5aXdvWS1kdHVqQ0s3a2xPWThIOC01ZVNXSU5nazYyMTFpX0tVTUFHYkNoMGVXcWdrWFJXTGE4WlZ3bXlyUy02QUZ3N0MxSjJRSWc?oc=5",
        "source": "CardRates.com",
@@ -534,15 +564,6 @@
        "time": "2026-11-24T13:20:54+00:00",
        "outlets": 1,
        "older": true,
-       "new": false
-      },
-      {
-       "title": "Equifax $100 mn settlement: 4 mn consumers eligible for payments up to $280",
-       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVFp2NDBzYXh0eWRiZk5GcFMycWNSVS1HX2Zlemp4QWR3Qlp3R2VlSUZVSFp1cm11TGl5aFhCZmpkUWRWbFpSRE9MRm95R1BTTjhUZnYySDRZc0o4RjE2dHRHWmUwalNCM2hlYThPY3ZfQlJGRHVmcWhQYTcyMEhaTmRIZmhOb01KQVlIc0lTMnZBQ0tPaFJwNUtLVzlLLUM2?oc=5",
-       "source": "Beinsure",
-       "summary": "",
-       "time": "2026-12-01T17:11:09+00:00",
-       "outlets": 1,
        "new": false,
        "earlier": true
       },
@@ -1060,7 +1081,7 @@
    "name": "4. Short-term interests",
    "blocks": [
     {
-     "updated": "2026-12-04T12:02+00:00",
+     "updated": "2026-12-04T19:04+00:00",
      "items": [
       {
        "id": "smeg-klf03",
@@ -1081,7 +1102,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-04T12:02+00:00",
+       "checked": "2026-12-04T19:04+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 109.48,
@@ -1112,7 +1133,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-04T12:02+00:00",
+       "checked": "2026-12-04T19:04+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 2399.0,
@@ -1138,7 +1159,7 @@
         "Reiss"
        ],
        "errors": [],
-       "checked": "2026-12-04T12:02+00:00",
+       "checked": "2026-12-04T19:04+00:00",
        "alerted_price": null,
        "history": {}
       },
@@ -1161,7 +1182,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-04T12:02+00:00",
+       "checked": "2026-12-04T19:04+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 60.0,
@@ -1189,21 +1210,12 @@
     {
      "items": [
       {
-       "title": "FTSE 100 hits all-time high as defensive stocks cushion AI-led global tech rout",
-       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWTM1UDRnQ1RFTkUyZ3pXNF85TWtvUzJwRUlFVTJzMWRzeV9iVXhnc2Y5US00bWUzZllOWGdfZ2hyTnZHT3c3MmtGaGVhajJoNWViTjVOLWxrR2dpYmNmeGNlX2dlWmNYbmNtN2ZtY1pGNXhzLUd3N1hTdlVmWE0teExkX1Ftb0xfNlRJRzhyZGpaMnFLR1h1RnRIckdFRjI3WmdETG9WbDZFazF6RTR0cjNhcGxrSlM5UmdsYm13?oc=5",
-       "source": "Reuters",
-       "summary": "",
-       "time": "2026-12-04T11:42:09+00:00",
-       "outlets": 2,
-       "new": false
-      },
-      {
        "title": "London’s FTSE 100 breaks through 11,000-point barrier for first time",
        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOU0xYmlKNFRnb0loYjJYRVJnZExPREM4MVh5VjRZSWE2VUMwVHphQmRKODBVZEhVd1hfbXFkR2RFaUZLTDFTSld1UFJzcDVXd21McEdid04yWm00V0JWTTg2WFlFb1JnWWw5blFkczJPUFZ0a0JwdDZfaU41bVhoWEtQcnBMSDlFanBNVHAwcVJ6bUdtYWxWODlXVFdOaTJoUThCaQ?oc=5",
        "source": "The Guardian",
        "summary": "",
        "time": "2026-12-04T11:19:00+00:00",
-       "outlets": 2,
+       "outlets": 4,
        "new": true
       },
       {
@@ -1214,6 +1226,15 @@
        "time": "2026-12-03T17:35:29+00:00",
        "outlets": 2,
        "new": false
+      },
+      {
+       "title": "FTSE 100 scales all-time high as defensive stocks cushion AI-led global tech rout",
+       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWTM1UDRnQ1RFTkUyZ3pXNF85TWtvUzJwRUlFVTJzMWRzeV9iVXhnc2Y5US00bWUzZllOWGdfZ2hyTnZHT3c3MmtGaGVhajJoNWViTjVOLWxrR2dpYmNmeGNlX2dlWmNYbmNtN2ZtY1pGNXhzLUd3N1hTdlVmWE0teExkX1Ftb0xfNlRJRzhyZGpaMnFLR1h1RnRIckdFRjI3WmdETG9WbDZFazF6RTR0cjNhcGxrSlM5UmdsYm13?oc=5",
+       "source": "Reuters",
+       "summary": "",
+       "time": "2026-12-04T18:41:00+00:00",
+       "outlets": 1,
+       "new": true
       },
       {
        "title": "FTSE 100 Limits November Losses as Global Tech Stocks Slide",
