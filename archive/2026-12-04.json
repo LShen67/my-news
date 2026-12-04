@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-12-04T21:53+00:00",
+ "updated": "2026-12-04T22:54+00:00",
  "sections": [
   {
    "name": "0. AI",
@@ -8,21 +8,21 @@
     {
      "items": [
       {
-       "title": "You can now use Claude by talking to your Apple Watch",
-       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQS2NLMlFfeEFYUWdXci0zUEdlZ3pYSUc4ZjFjNkNxZUV2b1daZlc4WGdaS2RyYVh3Um1QRVVfTTlKUmlqU284ajIxcWhtNnVOX2hOaWRUYVVfZjhmMVpROUJIMldwWVRPQ3Q0ZmpjUXN0Nm1abkk0NWE1bG1iZDEyWXQ5ZllpM19MeEFoY2lZckNUQQ?oc=5",
-       "source": "TechCrunch",
-       "summary": "",
-       "time": "2026-12-01T23:25:16+00:00",
-       "outlets": 9,
-       "new": false
-      },
-      {
        "title": "Anthropic delays new Claude update out of fear it would be too dangerous",
        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWGNTcGxpRGFfRkVPX25WX1hJVmg3WUk1RXY2TkxLRWVpbUxFOHdIRW9jLWhubVpQcFpfckNHRzRXa2NFWFd2bktHU1hoSWd3UjdqQk5mQ2JpajY2WHB2TUo4Rm5sVm9KbE5tTTl4MTdCQVFWVmViX3p4MUxFczNkdVpyYy1iQnNLZVRNT05Walc4a0U?oc=5",
        "source": "The Independent",
        "summary": "",
        "time": "2026-11-30T14:44:00+00:00",
        "outlets": 2,
+       "new": false
+      },
+      {
+       "title": "You can now use Claude by talking to your Apple Watch",
+       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQS2NLMlFfeEFYUWdXci0zUEdlZ3pYSUc4ZjFjNkNxZUV2b1daZlc4WGdaS2RyYVh3Um1QRVVfTTlKUmlqU284ajIxcWhtNnVOX2hOaWRUYVVfZjhmMVpROUJIMldwWVRPQ3Q0ZmpjUXN0Nm1abkk0NWE1bG1iZDEyWXQ5ZllpM19MeEFoY2lZckNUQQ?oc=5",
+       "source": "TechCrunch",
+       "summary": "",
+       "time": "2026-12-01T23:25:16+00:00",
+       "outlets": 9,
        "new": false,
        "earlier": true
       },
@@ -63,35 +63,35 @@
        "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
        "time": "2026-11-12T20:10:59+00:00",
        "channel": "Claude",
-       "views": 1088659
+       "views": 1090375
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
        "time": "2026-11-23T16:56:38+00:00",
        "channel": "Claude",
-       "views": 795519
+       "views": 799940
       },
       {
        "title": "Five brand new ways to use Claude at work",
        "link": "https://www.youtube.com/watch?v=t2Zo3YAJdj4",
        "time": "2026-11-18T18:39:05+00:00",
        "channel": "Claude",
-       "views": 526462
+       "views": 528029
       },
       {
        "title": "Lessons from building agents on the Claude Platform",
        "link": "https://www.youtube.com/watch?v=8Aoq6mJeAXI",
        "time": "2026-11-24T17:01:50+00:00",
        "channel": "Claude",
-       "views": 96719
+       "views": 96774
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=qQ6M5neU2ew",
        "time": "2026-11-23T16:45:58+00:00",
        "channel": "Claude",
-       "views": 92491
+       "views": 93849
       }
      ],
      "video": {
@@ -99,7 +99,7 @@
       "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
       "time": "2026-11-12T20:10:59+00:00",
       "channel": "Claude",
-      "views": 1088659
+      "views": 1090375
      },
      "name": "Claude",
      "type": "claude"
@@ -112,7 +112,7 @@
        "source": "The Times",
        "summary": "",
        "time": "2026-12-02T09:10:00+00:00",
-       "outlets": 3,
+       "outlets": 5,
        "new": false
       },
       {
@@ -724,6 +724,15 @@
        "new": true
       },
       {
+       "title": "Sadiq Khan urges Westminster to speed up Regent Street pedestrianisation plans",
+       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaFB6cGdPcVpoLTB1WWJVdHdrWVN1ay1tVWwybnMwOXRncEVJLXc5ZENtR0F3N0ZzVnhDU201cjQySURTLTljU1V2d1hTRXNwejdZandDQlZabGtxcnNyLS0yejh3czdrZlduS0VONjZGZURLNjhOVFpZZ0dRXzVyckJCQk5DdXhNSWdZQmVlVUNzckRXZGk5UXNzaUtSMWRCZEhfdUJGWjlSUVExbXpOU2JoVDBIWWxuSW5TUGR0ZERoQQ?oc=5",
+       "source": "Retail Gazette",
+       "summary": "",
+       "time": "2026-12-03T08:31:48+00:00",
+       "outlets": 2,
+       "new": false
+      },
+      {
        "title": "‘Watch this space’: Sadiq Khan promises alternative cycle route after Oxford Street traffic ban row",
        "link": "https://www.standard.co.uk/news/london/sadiq-khan-pledge-cycleway-oxford-street-caroline-russell-b1307738.html",
        "source": "Evening Standard",
@@ -739,7 +748,8 @@
        "summary": "A free programme of festive entertainment celebrates Olympia's history from Victorian circus to current megastars.",
        "time": "2026-12-04T10:49:56+00:00",
        "outlets": 1,
-       "new": true
+       "new": true,
+       "earlier": true
       },
       {
        "title": "‘Wall of buses’ filmed on Oxford Street after Sadiq Khan’s traffic ban",
@@ -749,16 +759,6 @@
        "time": "2026-12-04T09:50:01+00:00",
        "outlets": 1,
        "new": true,
-       "earlier": true
-      },
-      {
-       "title": "Sadiq Khan urges Westminster to speed up Regent Street pedestrianisation plans",
-       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaFB6cGdPcVpoLTB1WWJVdHdrWVN1ay1tVWwybnMwOXRncEVJLXc5ZENtR0F3N0ZzVnhDU201cjQySURTLTljU1V2d1hTRXNwejdZandDQlZabGtxcnNyLS0yejh3czdrZlduS0VONjZGZURLNjhOVFpZZ0dRXzVyckJCQk5DdXhNSWdZQmVlVUNzckRXZGk5UXNzaUtSMWRCZEhfdUJGWjlSUVExbXpOU2JoVDBIWWxuSW5TUGR0ZERoQQ?oc=5",
-       "source": "Retail Gazette",
-       "summary": "",
-       "time": "2026-12-03T08:31:48+00:00",
-       "outlets": 2,
-       "new": false,
        "earlier": true
       },
       {
@@ -1219,13 +1219,32 @@
        "new": true
       },
       {
+       "title": "FTSE 100 closes at record high after broad-based rally",
+       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQnROREg2WS16UjNRZUV3bDRJNzNtQVRrZGlIZzNFaFJZbVF0Y19zaDZOa2YtQTMxOHVFTEloUE1sbUM1b3FnVlFNcm5RcFdtWFNoYjdvUlpGTFNHcm9vR3B4NnZRTmVXSXhJU1VCWTlWTjVmYmE5S3ZoTk8tRWtTVzA4eFlkMzB5S0JFcl9ON0hTUkNOVWhBbXlQWFNnUDVQQ3dfaHN5YVA?oc=5",
+       "source": "Reuters",
+       "summary": "",
+       "time": "2026-12-02T19:04:29+00:00",
+       "outlets": 4,
+       "new": false
+      },
+      {
+       "title": "FTSE 100 Hits Record High Above 11,000 as US Tech Stocks Tumble",
+       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObE5iamJTbmtIOFl4RndCUm01WUpsZ0Y1Q3FXUno0YlNYbnBBWWFuZG1TSHZELVN0YVZKNnpXQXdUQWpTSU9LUEZZeHlWaWVHRzRZZ2t2RFVScDBIYTZzSXhUbVd6MzVpZHNvOV9nX0xMdVZoYV92YkVEZlowTTI2bXMyZGpjUWI5VmxvOWo1SFpzbTFRRGc?oc=5",
+       "source": "Coinpaper",
+       "summary": "",
+       "time": "2026-12-04T20:15:23+00:00",
+       "outlets": 7,
+       "new": false
+      },
+      {
        "title": "FTSE 100 ends flat at record high as industrial gains offset banks, energy drag",
        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQanVWekt2Ml8ySUZ1NEhTZWVBcXlFdHloVlU0NnJBVkpSRzVIY242NUhxa05QQXF5R3BDZGh6aHdoRUxmX0JvQXplQ2lBZlNhaEhUWXdBc18xLXNmVEVFLU5sV3RYUmF4RTdEc20yLXdnZlA0QW5iOFBocFJwbDNUcU5TR3owempWVlROMGl5eXJqWmlKZEl3TnNEYmw1RFFiUDA0aFA2RmwtdE9yTmNOXzJFakE1dDQ?oc=5",
        "source": "Reuters",
        "summary": "",
        "time": "2026-12-03T17:35:29+00:00",
        "outlets": 2,
-       "new": false
+       "new": false,
+       "earlier": true
       },
       {
        "title": "FTSE 100 scales all-time high as defensive stocks cushion AI-led global tech rout",
@@ -1234,7 +1253,8 @@
        "summary": "",
        "time": "2026-12-04T18:41:00+00:00",
        "outlets": 1,
-       "new": true
+       "new": true,
+       "earlier": true
       },
       {
        "title": "FTSE 100 Limits November Losses as Global Tech Stocks Slide",
@@ -1253,16 +1273,6 @@
        "summary": "",
        "time": "2026-12-02T17:42:58+00:00",
        "outlets": 5,
-       "new": false,
-       "earlier": true
-      },
-      {
-       "title": "FTSE 100 closes at record high after broad-based rally",
-       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQnROREg2WS16UjNRZUV3bDRJNzNtQVRrZGlIZzNFaFJZbVF0Y19zaDZOa2YtQTMxOHVFTEloUE1sbUM1b3FnVlFNcm5RcFdtWFNoYjdvUlpGTFNHcm9vR3B4NnZRTmVXSXhJU1VCWTlWTjVmYmE5S3ZoTk8tRWtTVzA4eFlkMzB5S0JFcl9ON0hTUkNOVWhBbXlQWFNnUDVQQ3dfaHN5YVA?oc=5",
-       "source": "Reuters",
-       "summary": "",
-       "time": "2026-12-02T19:04:29+00:00",
-       "outlets": 2,
        "new": false,
        "earlier": true
       },
