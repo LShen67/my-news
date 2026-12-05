@@ -151,6 +151,7 @@
     .stamp { color: var(--soft); }
     .share { color: var(--accent); opacity: .8; }
     .glance .wx { grid-column: 1 / -1; }
+    .glance .wx .wx-tmrw { margin-top: 4px; padding-top: 4px; border-top: 1px solid var(--line); color: var(--ink); }
     .read .title { color: var(--soft); }
     .tips { background: var(--card); border: 0; border-radius: 14px; padding: 12px 16px; }
     .tips b { color: var(--accent); }
@@ -170,6 +171,7 @@
       .sec-nav a { flex: 0 0 auto; padding: 9px 14px; border-radius: 999px; background: var(--card); color: var(--accent); font-size: 14px; font-weight: 600; }
       h2 { scroll-margin-top: 64px; }
       .glance { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 10px 0 4px; }
+      #wxLine { display: none !important; }   /* phones: the weather card in the glance strip instead */
       .glance a, .glance div { display: block; background: var(--card); border-radius: 12px; padding: 10px 12px; min-height: 48px; }
       .glance .wx b { font-size: 17px; }
       .glance b { display: block; font-size: 19px; font-weight: 600; }
@@ -190,6 +192,7 @@
   <header>
     <h1 id="title"><span class="long">Consumer credit market report</span><span class="short">Credit report</span></h1>
     <p class="sub" id="updated">Loading…</p>
+    <p class="sub wx-line" id="wxLine" style="display:none"></p>
     <p class="day-nav" id="dayNav"></p>
     <p class="health" id="health" style="display:none"></p>
   </header>
@@ -635,24 +638,42 @@
     if (!MODERN || VIEW_DATE) { return; }
     var xhr = new XMLHttpRequest();
     xhr.open('GET', 'https://api.open-meteo.com/v1/forecast?latitude=51.4975&longitude=-0.1357&current=temperature_2m,weather_code' +
-      '&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max&hourly=precipitation_probability' +
-      '&timezone=Europe%2FLondon&forecast_days=1', true);
+      '&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max&hourly=precipitation_probability,weather_code' +
+      '&timezone=Europe%2FLondon&forecast_days=2', true);
     xhr.onreadystatechange = function () {
       if (xhr.readyState !== 4 || xhr.status !== 200) { return; }
       try {
         var w = JSON.parse(xhr.responseText), c = w.current, d = w.daily;
         // When rain is likely (50%+) for the rest of today, from the hourly forecast
         var hr = (w.hourly && w.hourly.time) || [], pp = (w.hourly && w.hourly.precipitation_probability) || [], nowH = new Date().getHours(), rain = '', peak = 0;
+        var hc = (w.hourly && w.hourly.weather_code) || [], today = d.time[0], tmrw = d.time[1];
         for (var hi = 0; hi < hr.length; hi++) {
           var hh = parseInt(hr[hi].slice(11, 13), 10);
-          if (hh < nowH) { continue; }
+          if (hr[hi].slice(0, 10) !== today || hh < nowH) { continue; }
           if (pp[hi] > peak) { peak = pp[hi]; }
           if (!rain && pp[hi] >= 50) { rain = hh === nowH ? 'Rain likely now (' + pp[hi] + '%)' : 'Rain likely from ' + (hh < 10 ? '0' : '') + hh + ':00 (' + pp[hi] + '%)'; }
         }
         if (!rain) { rain = peak >= 30 ? 'Small chance of rain later (' + peak + '%)' : 'Dry for the rest of today'; }
+        // Tomorrow, from the daytime hours (07:00-20:00) so overnight rain doesn't colour the whole day
+        var tip = '';
+        if (tmrw) {
+          var code = -1, first = '', last = '', tPeak = 0;
+          for (var ti = 0; ti < hr.length; ti++) {
+            var th = parseInt(hr[ti].slice(11, 13), 10);
+            if (hr[ti].slice(0, 10) !== tmrw || th < 7 || th > 20) { continue; }
+            if (hc[ti] > code) { code = hc[ti]; }
+            if (pp[ti] > tPeak) { tPeak = pp[ti]; }
+            if (pp[ti] >= 50) { if (!first) { first = hr[ti].slice(11, 16); } last = hr[ti].slice(11, 16); }
+          }
+          var tRain = first ? 'rain likely ' + (first === last ? 'around ' + first : first + '–' + last) + ' (' + tPeak + '%)' :
+            tPeak >= 30 ? 'small chance of rain (' + tPeak + '%)' : 'dry';
+          tip = 'Tomorrow: ' + (WX[code] || 'Mixed') + ', ' + Math.round(d.temperature_2m_max[1]) + '° / ' + Math.round(d.temperature_2m_min[1]) + '°, ' + tRain;
+        }
         var card = '<div class="wx"><b>' + Math.round(c.temperature_2m) + '° ' +
           (WX[c.weather_code] || '') + '</b><span>Westminster · high ' + Math.round(d.temperature_2m_max[0]) + '° low ' + Math.round(d.temperature_2m_min[0]) +
-          '°</span><span>' + rain + '</span></div>';
+          '°</span><span>' + rain + '</span>' + (tip ? '<span class="wx-tmrw">' + tip + '</span>' : '') + '</div>';
+        $('wxLine').innerHTML = 'Westminster now ' + Math.round(c.temperature_2m) + '° ' + (WX[c.weather_code] || '').toLowerCase() + (tip ? ' · ' + tip : '');
+        $('wxLine').style.display = 'block';
         var g = $('glance'), old = $('glWx');
         if (old) { old.parentNode.removeChild(old); }
         g.insertAdjacentHTML('afterbegin', card.replace('<div class="wx"', '<div class="wx" id="glWx"'));
