@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-12-05T09:54+00:00",
+ "updated": "2026-12-05T10:55+00:00",
  "sections": [
   {
    "name": "0. AI",
@@ -23,35 +23,35 @@
        "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
        "time": "2026-11-12T20:10:59+00:00",
        "channel": "Claude",
-       "views": 1102690
+       "views": 1103418
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
        "time": "2026-11-23T16:56:38+00:00",
        "channel": "Claude",
-       "views": 838285
+       "views": 841452
       },
       {
        "title": "Five brand new ways to use Claude at work",
        "link": "https://www.youtube.com/watch?v=t2Zo3YAJdj4",
        "time": "2026-11-18T18:39:05+00:00",
        "channel": "Claude",
-       "views": 543764
+       "views": 545440
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=qQ6M5neU2ew",
        "time": "2026-11-23T16:45:58+00:00",
        "channel": "Claude",
-       "views": 110399
+       "views": 111786
       },
       {
        "title": "Lessons from building agents on the Claude Platform",
        "link": "https://www.youtube.com/watch?v=8Aoq6mJeAXI",
        "time": "2026-11-24T17:01:50+00:00",
        "channel": "Claude",
-       "views": 97123
+       "views": 97148
       }
      ],
      "video": {
@@ -59,7 +59,7 @@
       "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
       "time": "2026-11-12T20:10:59+00:00",
       "channel": "Claude",
-      "views": 1102690
+      "views": 1103418
      },
      "name": "Claude",
      "type": "claude"
@@ -106,7 +106,7 @@
      "items": [
       {
        "title": "Mortgage lending slows",
-       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaEZHTU5XaXprRDlJN1VvY2czNF8zSDU4LThYMkotYmVVM0FHcmxmMDRoYmhSTDBxWHV3Y2t0SUlMTHhsOGt1d2FfcXRoSHdJRUxFUmVtQ2xNZ2xXZzFEM2cyWnFIU252aFZxOUdiZVlETjVvdWR1blZBWVc0MjFfZzc1emJGRUF6UFhPYkVTaERQRUIyclVtZFhvNG9tUQ?oc=5",
+       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ybTM5NG5ieE5qQ2xNaGJ1V01IbFNNVENmZnJPZE0xWl81Mkp1U29qTm9RLVFqQzJVUEpCVlVyR2dQRnlXb05sVFYzMDRabEVXbEVIY0pJejRadDhoeVZ0eFl5d3FfbVVlb2xFWUQtOWY?oc=5",
        "source": "Credit Connect",
        "summary": "",
        "time": "2026-12-02T08:24:01+00:00",
@@ -366,12 +366,13 @@
        "new": false
       },
       {
-       "title": "PSD3 Adopted, FiDA on Ice: Open Banking's Reset Hits High Gear",
-       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPM3FUYVVOQ0F4WVRKTThLM1FET1JEUmtOSXh3YUZ0WUY4akU4VE1veWJDekt0ZTFTOGxfQi0tWmpXd3ZYbFhtTEdpMEVlYWEwc08yaEJPMHNUZkowWGNvcjg2d25na2doMVViWUY3NGREMkRHSXhUdVZTOU5KUnJmYVNFSG53Ym1LNHhtb1pjN0h0bFhkemwxWF81VHBTSTZpbkZlNnpKSlZJcXlSMDRHVVRhNHJVRnI2ZGFEektwNnA5bWplZnR3?oc=5",
-       "source": "FinanceX Magazine",
+       "title": "Pay by Bank Grows Up: 6 Things Businesses Should Know About Commercial VRPs in 2026",
+       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNV2thS29KZXBIN1BvUVYwcVBpTUdXbUVoNEQwRzAyYTZSUmNyM2Z5TWZmTUl1UWx1eEZ2a0V0WFQyMFZBazVVaTNTZGtFRXZhLVJkcktHVUszZ25maHV5bFNNTFdTUTltaFhsN0RZaGo5UEo4VTRPQ0FhNHc0akc0VGEtRTQybktPd1lDR1lSM1F3RDFmNXVybWlJWldEUDFQOFVyS0huQnNVV0N0cHRPVGhaTDJ6d2JFNXZudEhYei05M2s?oc=5",
+       "source": "Startup Stash",
        "summary": "",
-       "time": "2026-12-03T09:23:36+00:00",
+       "time": "2026-11-25T19:51:01+00:00",
        "outlets": 1,
+       "older": true,
        "new": false
       }
      ],
