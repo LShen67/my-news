@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-12-05T10:55+00:00",
+ "updated": "2026-12-05T11:52+00:00",
  "sections": [
   {
    "name": "0. AI",
@@ -63,35 +63,35 @@
        "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
        "time": "2026-11-12T20:10:59+00:00",
        "channel": "Claude",
-       "views": 1103418
+       "views": 1104013
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
        "time": "2026-11-23T16:56:38+00:00",
        "channel": "Claude",
-       "views": 841452
+       "views": 844287
       },
       {
        "title": "Five brand new ways to use Claude at work",
        "link": "https://www.youtube.com/watch?v=t2Zo3YAJdj4",
        "time": "2026-11-18T18:39:05+00:00",
        "channel": "Claude",
-       "views": 545440
+       "views": 546715
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=qQ6M5neU2ew",
        "time": "2026-11-23T16:45:58+00:00",
        "channel": "Claude",
-       "views": 111786
+       "views": 113003
       },
       {
        "title": "Lessons from building agents on the Claude Platform",
        "link": "https://www.youtube.com/watch?v=8Aoq6mJeAXI",
        "time": "2026-11-24T17:01:50+00:00",
        "channel": "Claude",
-       "views": 97148
+       "views": 97175
       }
      ],
      "video": {
@@ -99,7 +99,7 @@
       "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
       "time": "2026-11-12T20:10:59+00:00",
       "channel": "Claude",
-      "views": 1103418
+      "views": 1104013
      },
      "name": "Claude",
      "type": "claude"
@@ -610,15 +610,6 @@
        "new": false
       },
       {
-       "title": "Norris heads Verstappen in Abu Dhabi practice",
-       "link": "https://www.bbc.co.uk/sport/formula1/articles/cm3vgey1evpxo?at_medium=RSS&at_campaign=rss",
-       "source": "BBC Sport",
-       "summary": "McLaren's Lando Norris is fastest from Red Bull's Max Verstappen in Friday practice at the Abu Dhabi Grand Prix.",
-       "time": "2026-12-04T15:19:52+00:00",
-       "outlets": 3,
-       "new": false
-      },
-      {
        "title": "Verstappen to make debut at Daytona 24-hour race",
        "link": "https://www.bbc.co.uk/sport/formula1/articles/cv4gn9yjxwdro?at_medium=RSS&at_campaign=rss",
        "source": "BBC Sport",
@@ -626,6 +617,25 @@
        "time": "2026-12-02T17:31:31+00:00",
        "outlets": 3,
        "new": false
+      },
+      {
+       "title": "F1 Abu Dhabi GP: Lando Norris leads spinning George Russell in FP3",
+       "link": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-fp3-report/10880637/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+       "source": "Motorsport.com",
+       "summary": "Lando Norris has laid down a marker ahead of Formula 1 qualifying at Abu Dhabi's Yas Marina Circuit. The McLaren driver lapped more than a tenth and a half faster than George…",
+       "time": "2026-12-05T11:41:59+00:00",
+       "outlets": 2,
+       "new": false
+      },
+      {
+       "title": "Norris heads Verstappen in Abu Dhabi practice",
+       "link": "https://www.bbc.co.uk/sport/formula1/articles/cm3vgey1evpxo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Sport",
+       "summary": "McLaren's Lando Norris is fastest from Red Bull's Max Verstappen in Friday practice at the Abu Dhabi Grand Prix.",
+       "time": "2026-12-04T15:19:52+00:00",
+       "outlets": 3,
+       "new": false,
+       "earlier": true
       }
      ],
      "next": {
