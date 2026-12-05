@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-12-05T07:52+00:00",
+ "updated": "2026-12-05T08:19+00:00",
  "sections": [
   {
    "name": "0. AI",
@@ -23,7 +23,8 @@
        "summary": "",
        "time": "2026-12-01T23:25:16+00:00",
        "outlets": 9,
-       "new": false
+       "new": false,
+       "earlier": true
       },
       {
        "title": "Anthropic Launches Claude App for Apple Watch With Voice Conversations",
@@ -32,7 +33,8 @@
        "summary": "",
        "time": "2026-12-02T14:22:37+00:00",
        "outlets": 4,
-       "new": false
+       "new": false,
+       "earlier": true
       },
       {
        "title": "Time spent in your monthly recap",
@@ -41,7 +43,8 @@
        "summary": "The monthly recap on the Reflect page in Settings now shows an estimate of your time with Claude, for days starting from November 22, 2026. For more information, see See your…",
        "time": "2026-12-01T12:00:00+00:00",
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       },
       {
        "title": "Anthropic launches Claude app for Apple Watch across all plans",
@@ -50,7 +53,8 @@
        "summary": "",
        "time": "2026-12-02T19:01:06+00:00",
        "outlets": 5,
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "videos": [
@@ -59,35 +63,35 @@
        "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
        "time": "2026-11-12T20:10:59+00:00",
        "channel": "Claude",
-       "views": 1100389
+       "views": 1100783
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
        "time": "2026-11-23T16:56:38+00:00",
        "channel": "Claude",
-       "views": 829505
+       "views": 830933
       },
       {
        "title": "Five brand new ways to use Claude at work",
        "link": "https://www.youtube.com/watch?v=t2Zo3YAJdj4",
        "time": "2026-11-18T18:39:05+00:00",
        "channel": "Claude",
-       "views": 539649
+       "views": 540181
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=qQ6M5neU2ew",
        "time": "2026-11-23T16:45:58+00:00",
        "channel": "Claude",
-       "views": 106127
+       "views": 106774
       },
       {
        "title": "Lessons from building agents on the Claude Platform",
        "link": "https://www.youtube.com/watch?v=8Aoq6mJeAXI",
        "time": "2026-11-24T17:01:50+00:00",
        "channel": "Claude",
-       "views": 96983
+       "views": 97055
       }
      ],
      "video": {
@@ -95,7 +99,7 @@
       "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
       "time": "2026-11-12T20:10:59+00:00",
       "channel": "Claude",
-      "views": 1100389
+      "views": 1100783
      },
      "name": "Claude",
      "type": "claude"
@@ -475,13 +479,22 @@
     {
      "items": [
       {
-       "title": "Sadiq Khan urges Westminster to speed up Regent Street pedestrianisation plans",
-       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaFB6cGdPcVpoLTB1WWJVdHdrWVN1ay1tVWwybnMwOXRncEVJLXc5ZENtR0F3N0ZzVnhDU201cjQySURTLTljU1V2d1hTRXNwejdZandDQlZabGtxcnNyLS0yejh3czdrZlduS0VONjZGZURLNjhOVFpZZ0dRXzVyckJCQk5DdXhNSWdZQmVlVUNzckRXZGk5UXNzaUtSMWRCZEhfdUJGWjlSUVExbXpOU2JoVDBIWWxuSW5TUGR0ZERoQQ?oc=5",
-       "source": "Retail Gazette",
+       "title": "Luxury housing developer scraps promise to build affordable Westminster homes",
+       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeUJJaHc1TTFPUG12eXVCMVJhWHI3SU1vaXJ4U0lyOE1NelBLSHVFaTk5SHRYVmgzemNmUmU1cHgycjAtRUJGV3FUcmU3b1ozdlZEb21rLWJrNDU4cDlwMUdiUS15Vk9wTTU1bFN1QUJFTkp2ZGRDQXJ3RmZHQTJpZWNRb21zbTNWZ0laRnR4R1JxM1V6UnBQZWRBUdIBmwFBVV95cUxQeUJJaHc1TTFPUG12eXVCMVJhWHI3SU1vaXJ4U0lyOE1NelBLSHVFaTk5SHRYVmgzemNmUmU1cHgycjAtRUJGV3FUcmU3b1ozdlZEb21rLWJrNDU4cDlwMUdiUS15Vk9wTTU1bFN1QUJFTkp2ZGRDQXJ3RmZHQTJpZWNRb21zbTNWZ0laRnR4R1JxM1V6UnBQZWRBUQ?oc=5",
+       "source": "My London",
        "summary": "",
-       "time": "2026-12-03T08:31:48+00:00",
+       "time": "2026-12-04T06:33:45+00:00",
        "outlets": 2,
        "new": false
+      },
+      {
+       "title": "Regent Street's car-free Festive Mile returns",
+       "link": "https://www.bbc.co.uk/news/articles/c804w1wrg597o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News",
+       "summary": "Regent Street will close to traffic from 14:00 to 21:00 on Saturday to encourage Christmas shopping.",
+       "time": "2026-12-05T08:01:37+00:00",
+       "outlets": 1,
+       "new": true
       },
       {
        "title": "Sadiq Khan hints at potential enforcement crackdown on cyclists flouting Oxford Street pedestrianisation rules",
@@ -493,13 +506,24 @@
        "new": true
       },
       {
+       "title": "Sadiq Khan urges Westminster to speed up Regent Street pedestrianisation plans",
+       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaFB6cGdPcVpoLTB1WWJVdHdrWVN1ay1tVWwybnMwOXRncEVJLXc5ZENtR0F3N0ZzVnhDU201cjQySURTLTljU1V2d1hTRXNwejdZandDQlZabGtxcnNyLS0yejh3czdrZlduS0VONjZGZURLNjhOVFpZZ0dRXzVyckJCQk5DdXhNSWdZQmVlVUNzckRXZGk5UXNzaUtSMWRCZEhfdUJGWjlSUVExbXpOU2JoVDBIWWxuSW5TUGR0ZERoQQ?oc=5",
+       "source": "Retail Gazette",
+       "summary": "",
+       "time": "2026-12-03T08:31:48+00:00",
+       "outlets": 2,
+       "new": false,
+       "earlier": true
+      },
+      {
        "title": "‘Watch this space’: Sadiq Khan promises alternative cycle route after Oxford Street traffic ban row",
        "link": "https://www.standard.co.uk/news/london/sadiq-khan-pledge-cycleway-oxford-street-caroline-russell-b1307738.html",
        "source": "Evening Standard",
        "summary": "More details are set to be announced in the New Year as part of wider plans for the pedestrianised stretch",
        "time": "2026-12-04T16:47:36+00:00",
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "Westminster",
@@ -554,7 +578,7 @@
     },
     {
      "items": [],
-     "checked": "2026-12-04",
+     "checked": "2026-12-05",
      "name": "Property sold: Maunsel Street & Nottingham One",
      "type": "sales"
     }
@@ -885,9 +909,7 @@
    ]
   }
  ],
- "kept": [
-  "Claude"
- ],
+ "kept": [],
  "tips": {
   "claude": {
    "tip": "Group related questions into one message rather than sending them one at a time. It cuts back-and-forth and makes your usage limits go further.",
@@ -898,7 +920,6 @@
    "source": "https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online/activate-2-step-verification-on-your-email"
   }
  },
- "recap": null,
  "briefing": {
   "date": "2026-12-05",
   "bullets": [
@@ -911,5 +932,5 @@
   "by": "gemini-3.8-flash",
   "made": "2026-12-05T07:52+00:00"
  },
- "ai_model": "gemini-3.8-flash"
+ "recap": null
 }
