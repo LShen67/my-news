@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-12-05T16:50+00:00",
+ "updated": "2026-12-05T17:46+00:00",
  "sections": [
   {
    "name": "0. AI",
@@ -63,35 +63,35 @@
        "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
        "time": "2026-11-12T20:10:59+00:00",
        "channel": "Claude",
-       "views": 1106879
+       "views": 1107530
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
        "time": "2026-11-23T16:56:38+00:00",
        "channel": "Claude",
-       "views": 855232
+       "views": 857782
       },
       {
        "title": "Five brand new ways to use Claude at work",
        "link": "https://www.youtube.com/watch?v=t2Zo3YAJdj4",
        "time": "2026-11-18T18:39:05+00:00",
        "channel": "Claude",
-       "views": 553224
+       "views": 554236
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=qQ6M5neU2ew",
        "time": "2026-11-23T16:45:58+00:00",
        "channel": "Claude",
-       "views": 117657
+       "views": 118805
       },
       {
        "title": "Lessons from building agents on the Claude Platform",
        "link": "https://www.youtube.com/watch?v=8Aoq6mJeAXI",
        "time": "2026-11-24T17:01:50+00:00",
        "channel": "Claude",
-       "views": 97374
+       "views": 97407
       }
      ],
      "video": {
@@ -99,7 +99,7 @@
       "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
       "time": "2026-11-12T20:10:59+00:00",
       "channel": "Claude",
-      "views": 1106879
+      "views": 1107530
      },
      "name": "Claude",
      "type": "claude"
@@ -234,7 +234,7 @@
        "source": "FF News",
        "summary": "",
        "time": "2026-12-03T17:13:43+00:00",
-       "outlets": 2,
+       "outlets": 1,
        "tag": "Funding Circle",
        "new": false
       },
@@ -529,13 +529,23 @@
        "new": true
       },
       {
+       "title": "After new regulations, is this the end for London’s pedicabs?",
+       "link": "https://www.standard.co.uk/news/london/new-regulations-london-s-pedicabs-soho-licensing-b1307691.html",
+       "source": "Evening Standard",
+       "summary": "New licensing regulations mean that Soho’s garish, ear-blasting rickshaws have suddenly vanished. Will they ever return, Lucy Kenningham asks — and do we even want them to?",
+       "time": "2026-12-05T06:00:18+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "‘Watch this space’: Sadiq Khan promises alternative cycle route after Oxford Street traffic ban row",
        "link": "https://www.standard.co.uk/news/london/sadiq-khan-pledge-cycleway-oxford-street-caroline-russell-b1307738.html",
        "source": "Evening Standard",
        "summary": "More details are set to be announced in the New Year as part of wider plans for the pedestrianised stretch",
        "time": "2026-12-04T16:47:36+00:00",
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       },
       {
        "title": "Luxury housing developer scraps promise to build affordable Westminster homes",
@@ -789,12 +799,6 @@
      },
      "videos": [
       {
-       "title": "Bergvall leveller after controversial disallowed goal | Spurs 1-1 Fulham | Premier League Highlights",
-       "link": "https://www.youtube.com/watch?v=DWj6G0JWc_k",
-       "time": "2026-12-03T22:11:24+00:00",
-       "channel": "Sky Sports Premier League"
-      },
-      {
        "title": "Rodrigo Strike Earns The Point 🇧🇷 | Tottenham Hotspur 1-1 Fulham | Premier League Highlights",
        "link": "https://www.youtube.com/watch?v=n5ScniZlmJM",
        "time": "2026-12-04T02:00:11+00:00",
@@ -814,10 +818,10 @@
       }
      ],
      "video": {
-      "title": "Bergvall leveller after controversial disallowed goal | Spurs 1-1 Fulham | Premier League Highlights",
-      "link": "https://www.youtube.com/watch?v=DWj6G0JWc_k",
-      "time": "2026-12-03T22:11:24+00:00",
-      "channel": "Sky Sports Premier League"
+      "title": "Rodrigo Strike Earns The Point 🇧🇷 | Tottenham Hotspur 1-1 Fulham | Premier League Highlights",
+      "link": "https://www.youtube.com/watch?v=n5ScniZlmJM",
+      "time": "2026-12-04T02:00:11+00:00",
+      "channel": "Fulham FC"
      },
      "name": "Fulham (men's team)",
      "type": "feed"
@@ -965,7 +969,7 @@
        "source": "Reuters",
        "summary": "",
        "time": "2026-12-04T19:17:53+00:00",
-       "outlets": 13,
+       "outlets": 11,
        "new": false
       },
       {
