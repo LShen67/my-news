@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-12-05T14:07+00:00",
+ "updated": "2026-12-05T15:46+00:00",
  "sections": [
   {
    "name": "0. AI",
@@ -63,35 +63,35 @@
        "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
        "time": "2026-11-12T20:10:59+00:00",
        "channel": "Claude",
-       "views": 1105371
+       "views": 1106535
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
        "time": "2026-11-23T16:56:38+00:00",
        "channel": "Claude",
-       "views": 849502
+       "views": 853586
       },
       {
        "title": "Five brand new ways to use Claude at work",
        "link": "https://www.youtube.com/watch?v=t2Zo3YAJdj4",
        "time": "2026-11-18T18:39:05+00:00",
        "channel": "Claude",
-       "views": 550186
+       "views": 552507
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=qQ6M5neU2ew",
        "time": "2026-11-23T16:45:58+00:00",
        "channel": "Claude",
-       "views": 115325
+       "views": 117082
       },
       {
        "title": "Lessons from building agents on the Claude Platform",
        "link": "https://www.youtube.com/watch?v=8Aoq6mJeAXI",
        "time": "2026-11-24T17:01:50+00:00",
        "channel": "Claude",
-       "views": 97271
+       "views": 97338
       }
      ],
      "video": {
@@ -99,7 +99,7 @@
       "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
       "time": "2026-11-12T20:10:59+00:00",
       "channel": "Claude",
-      "views": 1105371
+      "views": 1106535
      },
      "name": "Claude",
      "type": "claude"
@@ -622,6 +622,15 @@
     {
      "items": [
       {
+       "title": "F1 season finale: Isack Hadjar claims maiden pole for Abu Dhabi Grand Prix – live",
+       "link": "https://www.theguardian.com/sport/live/2026/dec/05/f1-season-finale-abu-dhabi-grand-prix-qualifying-updates-live",
+       "source": "The Guardian",
+       "summary": "Qualifying at the Yas Marina Circuit starts at 2pm GMT Verstappen’s rollercoaster ends on high | Email Philip Sky’s buildup has been focused on the midfield and below, a…",
+       "time": "2026-12-05T15:44:01+00:00",
+       "outlets": 4,
+       "new": true
+      },
+      {
        "title": "Qatar Grand Prix: F1 world champion Kimi Antonelli wins 10th race of season – as it happened",
        "link": "https://www.theguardian.com/sport/live/2026/nov/29/qatar-grand-prix-formula-one-race-updates-live",
        "source": "The Guardian",
@@ -646,7 +655,8 @@
        "summary": "Much of the talk in the Formula 1 paddock in recent weeks has centred on the internal tensions at Ferrari. Charles Leclerc and team principal Fred Vasseur both rightly pointed out…",
        "time": "2026-12-05T09:11:00+00:00",
        "outlets": 2,
-       "new": true
+       "new": true,
+       "earlier": true
       },
       {
        "title": "Verstappen to make debut at Daytona 24-hour race",
