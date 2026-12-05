@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-12-05T12:59+00:00",
+ "updated": "2026-12-05T14:07+00:00",
  "sections": [
   {
    "name": "0. AI",
@@ -63,35 +63,35 @@
        "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
        "time": "2026-11-12T20:10:59+00:00",
        "channel": "Claude",
-       "views": 1104769
+       "views": 1105371
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
        "time": "2026-11-23T16:56:38+00:00",
        "channel": "Claude",
-       "views": 847317
+       "views": 849502
       },
       {
        "title": "Five brand new ways to use Claude at work",
        "link": "https://www.youtube.com/watch?v=t2Zo3YAJdj4",
        "time": "2026-11-18T18:39:05+00:00",
        "channel": "Claude",
-       "views": 548503
+       "views": 550186
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=qQ6M5neU2ew",
        "time": "2026-11-23T16:45:58+00:00",
        "channel": "Claude",
-       "views": 114196
+       "views": 115325
       },
       {
        "title": "Lessons from building agents on the Claude Platform",
        "link": "https://www.youtube.com/watch?v=8Aoq6mJeAXI",
        "time": "2026-11-24T17:01:50+00:00",
        "channel": "Claude",
-       "views": 97225
+       "views": 97271
       }
      ],
      "video": {
@@ -99,7 +99,7 @@
       "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
       "time": "2026-11-12T20:10:59+00:00",
       "channel": "Claude",
-      "views": 1104769
+      "views": 1105371
      },
      "name": "Claude",
      "type": "claude"
@@ -163,13 +163,23 @@
        "new": false
       },
       {
+       "title": "Equifax UK and ClearScore add rental data to credit files",
+       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQlhvSGJ0ZkJGZDF1dlhWVjY3emZldVJrd0hsRlBHRC1yRUk2dFFyVXhZMEctOUloYm5LUDE5bUFZXzJqUnIxTWVMRjNydVkyT0FzSmE3dlEwYmxwNkwzdVRUM2N2eTZ2VE1lMS1zeWFrTV9Nc0RlZDZBeXloSFZFM1U2aXo3aEFhSUFKb2c0b0RSTHA3?oc=5",
+       "source": "The Fintech Times",
+       "summary": "",
+       "time": "2026-12-05T08:02:02+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "Best 10 Alternative Credit Data Providers for Lenders in 2026: A Compliance and Credit Stack Guide",
        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWktjblFzUXBHTVd4U1ZLX2sxdFQtYlZYRDBnZjA2eDdVaC1FN3FfXzNPWHlDemJPYkNyYXoxR2VjdVd5RmE1eUxtamhueVU2akMzc2l3RkVvYVNjS1hhZ2U3LWV5cTluU1hvTDZMenVWaDRvWmxnQ2pVQmtyemZXRUhQSWM5QjdkMlkxYUVWMHctanktNjZz?oc=5",
        "source": "PC Tech Magazine",
        "summary": "",
        "time": "2026-12-01T04:48:59+00:00",
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "Regulation & consumer credit",
@@ -364,15 +374,6 @@
        "new": false
       },
       {
-       "title": "Equifax $100 mn settlement: 4 mn consumers eligible for payments up to $280",
-       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVFp2NDBzYXh0eWRiZk5GcFMycWNSVS1HX2Zlemp4QWR3Qlp3R2VlSUZVSFp1cm11TGl5aFhCZmpkUWRWbFpSRE9MRm95R1BTTjhUZnYySDRZc0o4RjE2dHRHWmUwalNCM2hlYThPY3ZfQlJGRHVmcWhQYTcyMEhaTmRIZmhOb01KQVlIc0lTMnZBQ0tPaFJwNUtLVzlLLUM2?oc=5",
-       "source": "Beinsure",
-       "summary": "",
-       "time": "2026-12-01T17:11:09+00:00",
-       "outlets": 1,
-       "new": false
-      },
-      {
        "title": "Which Credit Cards Use TransUnion for Approval? (Dec. 2026)",
        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1WGRXclYtUGl5RkdvS0RnXzgxb0NsTkJlUG51cWpHemZ6NEd5aXdvWS1kdHVqQ0s3a2xPWThIOC01ZVNXSU5nazYyMTFpX0tVTUFHYkNoMGVXcWdrWFJXTGE4WlZ3bXlyUy02QUZ3N0MxSjJRSWc?oc=5",
        "source": "CardRates.com",
@@ -380,6 +381,26 @@
        "time": "2026-12-01T17:06:55+00:00",
        "outlets": 1,
        "new": false
+      },
+      {
+       "title": "Experian Launches Cashflow Data Bureau to Transform UK Affordability Assessments",
+       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTXhfV3JQRHBpc1dpdlUtc2VHMnhkTjVJZjhVYVBWM3hfQjNSVWwtaHJocF9Uak5BY3AtNm02TEh2QU1uNDRLWlg4S2FpM0NTMkQyLUVEM1JESVdKVmpsMkFqSmNsaDgwZE95Wjc3cVR5akpiQVBCa2ZJc0VJWUVpWGhjT2pTbExlM0d3bHY2bW85SU1YRWNHbTNONXZCMjBzLVBjSGdoOHc?oc=5",
+       "source": "FF News",
+       "summary": "",
+       "time": "2026-11-24T13:20:54+00:00",
+       "outlets": 1,
+       "older": true,
+       "new": false
+      },
+      {
+       "title": "Equifax $100 mn settlement: 4 mn consumers eligible for payments up to $280",
+       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVFp2NDBzYXh0eWRiZk5GcFMycWNSVS1HX2Zlemp4QWR3Qlp3R2VlSUZVSFp1cm11TGl5aFhCZmpkUWRWbFpSRE9MRm95R1BTTjhUZnYySDRZc0o4RjE2dHRHWmUwalNCM2hlYThPY3ZfQlJGRHVmcWhQYTcyMEhaTmRIZmhOb01KQVlIc0lTMnZBQ0tPaFJwNUtLVzlLLUM2?oc=5",
+       "source": "Beinsure",
+       "summary": "",
+       "time": "2026-12-01T17:11:09+00:00",
+       "outlets": 1,
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "Credit bureaus",
@@ -490,15 +511,6 @@
     {
      "items": [
       {
-       "title": "Luxury housing developer scraps promise to build affordable Westminster homes",
-       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeUJJaHc1TTFPUG12eXVCMVJhWHI3SU1vaXJ4U0lyOE1NelBLSHVFaTk5SHRYVmgzemNmUmU1cHgycjAtRUJGV3FUcmU3b1ozdlZEb21rLWJrNDU4cDlwMUdiUS15Vk9wTTU1bFN1QUJFTkp2ZGRDQXJ3RmZHQTJpZWNRb21zbTNWZ0laRnR4R1JxM1V6UnBQZWRBUdIBmwFBVV95cUxQeUJJaHc1TTFPUG12eXVCMVJhWHI3SU1vaXJ4U0lyOE1NelBLSHVFaTk5SHRYVmgzemNmUmU1cHgycjAtRUJGV3FUcmU3b1ozdlZEb21rLWJrNDU4cDlwMUdiUS15Vk9wTTU1bFN1QUJFTkp2ZGRDQXJ3RmZHQTJpZWNRb21zbTNWZ0laRnR4R1JxM1V6UnBQZWRBUQ?oc=5",
-       "source": "My London",
-       "summary": "",
-       "time": "2026-12-04T06:33:45+00:00",
-       "outlets": 2,
-       "new": false
-      },
-      {
        "title": "Regent Street's car-free Festive Mile returns",
        "link": "https://www.bbc.co.uk/news/articles/c804w1wrg597o?at_medium=RSS&at_campaign=rss",
        "source": "BBC News",
@@ -517,22 +529,31 @@
        "new": true
       },
       {
-       "title": "Sadiq Khan urges Westminster to speed up Regent Street pedestrianisation plans",
-       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaFB6cGdPcVpoLTB1WWJVdHdrWVN1ay1tVWwybnMwOXRncEVJLXc5ZENtR0F3N0ZzVnhDU201cjQySURTLTljU1V2d1hTRXNwejdZandDQlZabGtxcnNyLS0yejh3czdrZlduS0VONjZGZURLNjhOVFpZZ0dRXzVyckJCQk5DdXhNSWdZQmVlVUNzckRXZGk5UXNzaUtSMWRCZEhfdUJGWjlSUVExbXpOU2JoVDBIWWxuSW5TUGR0ZERoQQ?oc=5",
-       "source": "Retail Gazette",
-       "summary": "",
-       "time": "2026-12-03T08:31:48+00:00",
-       "outlets": 2,
-       "new": false,
-       "earlier": true
-      },
-      {
        "title": "‘Watch this space’: Sadiq Khan promises alternative cycle route after Oxford Street traffic ban row",
        "link": "https://www.standard.co.uk/news/london/sadiq-khan-pledge-cycleway-oxford-street-caroline-russell-b1307738.html",
        "source": "Evening Standard",
        "summary": "More details are set to be announced in the New Year as part of wider plans for the pedestrianised stretch",
        "time": "2026-12-04T16:47:36+00:00",
        "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "Luxury housing developer scraps promise to build affordable Westminster homes",
+       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeUJJaHc1TTFPUG12eXVCMVJhWHI3SU1vaXJ4U0lyOE1NelBLSHVFaTk5SHRYVmgzemNmUmU1cHgycjAtRUJGV3FUcmU3b1ozdlZEb21rLWJrNDU4cDlwMUdiUS15Vk9wTTU1bFN1QUJFTkp2ZGRDQXJ3RmZHQTJpZWNRb21zbTNWZ0laRnR4R1JxM1V6UnBQZWRBUdIBmwFBVV95cUxQeUJJaHc1TTFPUG12eXVCMVJhWHI3SU1vaXJ4U0lyOE1NelBLSHVFaTk5SHRYVmgzemNmUmU1cHgycjAtRUJGV3FUcmU3b1ozdlZEb21rLWJrNDU4cDlwMUdiUS15Vk9wTTU1bFN1QUJFTkp2ZGRDQXJ3RmZHQTJpZWNRb21zbTNWZ0laRnR4R1JxM1V6UnBQZWRBUQ?oc=5",
+       "source": "My London",
+       "summary": "",
+       "time": "2026-12-04T06:33:45+00:00",
+       "outlets": 2,
+       "new": false,
+       "earlier": true
+      },
+      {
+       "title": "Sadiq Khan urges Westminster to speed up Regent Street pedestrianisation plans",
+       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaFB6cGdPcVpoLTB1WWJVdHdrWVN1ay1tVWwybnMwOXRncEVJLXc5ZENtR0F3N0ZzVnhDU201cjQySURTLTljU1V2d1hTRXNwejdZandDQlZabGtxcnNyLS0yejh3czdrZlduS0VONjZGZURLNjhOVFpZZ0dRXzVyckJCQk5DdXhNSWdZQmVlVUNzckRXZGk5UXNzaUtSMWRCZEhfdUJGWjlSUVExbXpOU2JoVDBIWWxuSW5TUGR0ZERoQQ?oc=5",
+       "source": "Retail Gazette",
+       "summary": "",
+       "time": "2026-12-03T08:31:48+00:00",
+       "outlets": 2,
        "new": false,
        "earlier": true
       }
@@ -610,15 +631,6 @@
        "new": false
       },
       {
-       "title": "Verstappen to make debut at Daytona 24-hour race",
-       "link": "https://www.bbc.co.uk/sport/formula1/articles/cv4gn9yjxwdro?at_medium=RSS&at_campaign=rss",
-       "source": "BBC Sport",
-       "summary": "Four-time Formula 1 world champion Max Verstappen will try to win one of American motorsport's biggest events during the F1 off-season.",
-       "time": "2026-12-02T17:31:31+00:00",
-       "outlets": 3,
-       "new": false
-      },
-      {
        "title": "F1 Abu Dhabi GP: Lando Norris leads spinning George Russell in FP3",
        "link": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-fp3-report/10880637/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
        "source": "Motorsport.com",
@@ -626,6 +638,25 @@
        "time": "2026-12-05T11:41:59+00:00",
        "outlets": 2,
        "new": false
+      },
+      {
+       "title": "Why Ferrari boss finds F2 drivers harder to manage than Hamilton and Leclerc",
+       "link": "https://www.autosport.com/f1/news/why-ferraris-boss-finds-f2-drivers-harder-to-manage-than-lewis-hamilton-and-charles-leclerc/10880601/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+       "source": "Autosport",
+       "summary": "Much of the talk in the Formula 1 paddock in recent weeks has centred on the internal tensions at Ferrari. Charles Leclerc and team principal Fred Vasseur both rightly pointed out…",
+       "time": "2026-12-05T09:11:00+00:00",
+       "outlets": 2,
+       "new": true
+      },
+      {
+       "title": "Verstappen to make debut at Daytona 24-hour race",
+       "link": "https://www.bbc.co.uk/sport/formula1/articles/cv4gn9yjxwdro?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Sport",
+       "summary": "Four-time Formula 1 world champion Max Verstappen will try to win one of American motorsport's biggest events during the F1 off-season.",
+       "time": "2026-12-02T17:31:31+00:00",
+       "outlets": 3,
+       "new": false,
+       "earlier": true
       },
       {
        "title": "Norris heads Verstappen in Abu Dhabi practice",
@@ -662,6 +693,12 @@
      },
      "videos": [
       {
+       "title": "FP3 Highlights | 2026 Abu Dhabi Grand Prix",
+       "link": "https://www.youtube.com/watch?v=VZ2URRpmYt8",
+       "time": "2026-12-05T13:17:45+00:00",
+       "channel": "FORMULA 1"
+      },
+      {
        "title": "FP2 Highlights | 2026 Abu Dhabi Grand Prix",
        "link": "https://www.youtube.com/watch?v=8uRld8sRagY",
        "time": "2026-12-04T15:26:49+00:00",
@@ -681,9 +718,9 @@
       }
      ],
      "video": {
-      "title": "FP2 Highlights | 2026 Abu Dhabi Grand Prix",
-      "link": "https://www.youtube.com/watch?v=8uRld8sRagY",
-      "time": "2026-12-04T15:26:49+00:00",
+      "title": "FP3 Highlights | 2026 Abu Dhabi Grand Prix",
+      "link": "https://www.youtube.com/watch?v=VZ2URRpmYt8",
+      "time": "2026-12-05T13:17:45+00:00",
       "channel": "FORMULA 1"
      },
      "name": "Formula 1",
@@ -897,12 +934,12 @@
     {
      "items": [
       {
-       "title": "FTSE 100 Hits Record High Above 11,000 as US Tech Stocks Tumble",
-       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObE5iamJTbmtIOFl4RndCUm01WUpsZ0Y1Q3FXUno0YlNYbnBBWWFuZG1TSHZELVN0YVZKNnpXQXdUQWpTSU9LUEZZeHlWaWVHRzRZZ2t2RFVScDBIYTZzSXhUbVd6MzVpZHNvOV9nX0xMdVZoYV92YkVEZlowTTI2bXMyZGpjUWI5VmxvOWo1SFpzbTFRRGc?oc=5",
-       "source": "Coinpaper",
+       "title": "FTSE 100 scales all-time high as defensive stocks cushion AI-led global tech rout",
+       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWTM1UDRnQ1RFTkUyZ3pXNF85TWtvUzJwRUlFVTJzMWRzeV9iVXhnc2Y5US00bWUzZllOWGdfZ2hyTnZHT3c3MmtGaGVhajJoNWViTjVOLWxrR2dpYmNmeGNlX2dlWmNYbmNtN2ZtY1pGNXhzLUd3N1hTdlVmWE0teExkX1Ftb0xfNlRJRzhyZGpaMnFLR1h1RnRIckdFRjI3WmdETG9WbDZFazF6RTR0cjNhcGxrSlM5UmdsYm13?oc=5",
+       "source": "Reuters",
        "summary": "",
-       "time": "2026-12-04T20:15:23+00:00",
-       "outlets": 7,
+       "time": "2026-12-04T19:17:53+00:00",
+       "outlets": 13,
        "new": false
       },
       {
@@ -915,13 +952,23 @@
        "new": false
       },
       {
-       "title": "FTSE 100 scales all-time high as defensive stocks cushion AI-led global tech rout",
-       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWTM1UDRnQ1RFTkUyZ3pXNF85TWtvUzJwRUlFVTJzMWRzeV9iVXhnc2Y5US00bWUzZllOWGdfZ2hyTnZHT3c3MmtGaGVhajJoNWViTjVOLWxrR2dpYmNmeGNlX2dlWmNYbmNtN2ZtY1pGNXhzLUd3N1hTdlVmWE0teExkX1Ftb0xfNlRJRzhyZGpaMnFLR1h1RnRIckdFRjI3WmdETG9WbDZFazF6RTR0cjNhcGxrSlM5UmdsYm13?oc=5",
-       "source": "Reuters",
+       "title": "FTSE 100 reaches 11,000 milestone for first time",
+       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ETWpNVk9kaWpNNXpkUjR4M0Y2eTRmd1diSFdNdWJPcjRBUTlSTFNGMURoUnFrYnlzWmpyUFVRQ0tlckhnRlVnOHVFcmtFeWN6aE56ZjZCZkFvclY0anZkejk1RFFUM1lwbUdoOXRfMWgzLVh3c2NWN0JtaUs?oc=5",
+       "source": "Yahoo Finance UK",
        "summary": "",
-       "time": "2026-12-04T19:17:53+00:00",
-       "outlets": 2,
-       "new": false
+       "time": "2026-12-04T17:55:14+00:00",
+       "outlets": 3,
+       "new": true
+      },
+      {
+       "title": "FTSE 100 Hits Record High Above 11,000 as US Tech Stocks Tumble",
+       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObE5iamJTbmtIOFl4RndCUm01WUpsZ0Y1Q3FXUno0YlNYbnBBWWFuZG1TSHZELVN0YVZKNnpXQXdUQWpTSU9LUEZZeHlWaWVHRzRZZ2t2RFVScDBIYTZzSXhUbVd6MzVpZHNvOV9nX0xMdVZoYV92YkVEZlowTTI2bXMyZGpjUWI5VmxvOWo1SFpzbTFRRGc?oc=5",
+       "source": "Coinpaper",
+       "summary": "",
+       "time": "2026-12-04T20:15:23+00:00",
+       "outlets": 7,
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "Markets",
