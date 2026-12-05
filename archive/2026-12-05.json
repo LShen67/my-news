@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-12-05T11:52+00:00",
+ "updated": "2026-12-05T12:59+00:00",
  "sections": [
   {
    "name": "0. AI",
@@ -63,35 +63,35 @@
        "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
        "time": "2026-11-12T20:10:59+00:00",
        "channel": "Claude",
-       "views": 1104013
+       "views": 1104769
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
        "time": "2026-11-23T16:56:38+00:00",
        "channel": "Claude",
-       "views": 844287
+       "views": 847317
       },
       {
        "title": "Five brand new ways to use Claude at work",
        "link": "https://www.youtube.com/watch?v=t2Zo3YAJdj4",
        "time": "2026-11-18T18:39:05+00:00",
        "channel": "Claude",
-       "views": 546715
+       "views": 548503
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=qQ6M5neU2ew",
        "time": "2026-11-23T16:45:58+00:00",
        "channel": "Claude",
-       "views": 113003
+       "views": 114196
       },
       {
        "title": "Lessons from building agents on the Claude Platform",
        "link": "https://www.youtube.com/watch?v=8Aoq6mJeAXI",
        "time": "2026-11-24T17:01:50+00:00",
        "channel": "Claude",
-       "views": 97175
+       "views": 97225
       }
      ],
      "video": {
@@ -99,7 +99,7 @@
       "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
       "time": "2026-11-12T20:10:59+00:00",
       "channel": "Claude",
-      "views": 1104013
+      "views": 1104769
      },
      "name": "Claude",
      "type": "claude"
@@ -765,7 +765,7 @@
    "name": "4. Short-term interests",
    "blocks": [
     {
-     "updated": "2026-12-05T07:52+00:00",
+     "updated": "2026-12-05T12:59+00:00",
      "items": [
       {
        "id": "smeg-klf03",
@@ -786,7 +786,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-05T07:52+00:00",
+       "checked": "2026-12-05T12:59+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 109.48,
@@ -818,7 +818,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-05T07:52+00:00",
+       "checked": "2026-12-05T12:59+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 2399.0,
@@ -845,7 +845,7 @@
         "Reiss"
        ],
        "errors": [],
-       "checked": "2026-12-05T07:52+00:00",
+       "checked": "2026-12-05T12:59+00:00",
        "alerted_price": null,
        "history": {}
       },
@@ -868,7 +868,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-05T07:52+00:00",
+       "checked": "2026-12-05T12:59+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 60.0,
