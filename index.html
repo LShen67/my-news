@@ -743,7 +743,10 @@
       return t + '</table></div>';
     }
     if (data.regions && data.regions.length) { h += sliceTable('By region', 'Region', data.regions, 'returns'); }
-    if (data.sectors && data.sectors.length) { h += sliceTable('By sector', 'Sector', data.sectors, 'weight'); }
+    if (data.sectors && data.sectors.length) {
+      h += sliceTable('By sector', 'Sector', data.sectors, 'full') +
+        '<p class="note">A sector\'s change is the blended change of the funds holding it (weighted by how much of each fund is in that sector), so sectors held through the same funds move alike.</p>';
+    }
     var list = data.rows.slice(0);
     if (hasW) { list.sort(function (a, b) { return (b.weight || 0) - (a.weight || 0); }); }  // biggest holding first
     h += '<h4 class="acc-title">Holdings in detail</h4><div class="tbl-scroll"><table class="etf">' + heads('Holding', since, 'returns', hasW);
