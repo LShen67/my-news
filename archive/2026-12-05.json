@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-12-05T21:47+00:00",
+ "updated": "2026-12-05T22:45+00:00",
  "sections": [
   {
    "name": "0. AI",
@@ -63,35 +63,35 @@
        "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
        "time": "2026-11-12T20:10:59+00:00",
        "channel": "Claude",
-       "views": 1112663
+       "views": 1114325
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
        "time": "2026-11-23T16:56:38+00:00",
        "channel": "Claude",
-       "views": 887706
+       "views": 897850
       },
       {
        "title": "Five brand new ways to use Claude at work",
        "link": "https://www.youtube.com/watch?v=t2Zo3YAJdj4",
        "time": "2026-11-18T18:39:05+00:00",
        "channel": "Claude",
-       "views": 566617
+       "views": 569861
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=qQ6M5neU2ew",
        "time": "2026-11-23T16:45:58+00:00",
        "channel": "Claude",
-       "views": 128243
+       "views": 130797
       },
       {
        "title": "Lessons from building agents on the Claude Platform",
        "link": "https://www.youtube.com/watch?v=8Aoq6mJeAXI",
        "time": "2026-11-24T17:01:50+00:00",
        "channel": "Claude",
-       "views": 97655
+       "views": 97701
       }
      ],
      "video": {
@@ -99,7 +99,7 @@
       "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
       "time": "2026-11-12T20:10:59+00:00",
       "channel": "Claude",
-      "views": 1112663
+      "views": 1114325
      },
      "name": "Claude",
      "type": "claude"
@@ -753,12 +753,6 @@
        "link": "https://www.youtube.com/watch?v=VZ2URRpmYt8",
        "time": "2026-12-05T13:17:45+00:00",
        "channel": "FORMULA 1"
-      },
-      {
-       "title": "FP2 Highlights | 2026 Abu Dhabi Grand Prix",
-       "link": "https://www.youtube.com/watch?v=8uRld8sRagY",
-       "time": "2026-12-04T15:26:49+00:00",
-       "channel": "FORMULA 1"
       }
      ],
      "video": {
@@ -810,12 +804,6 @@
        "title": "Rodrigo Strike Earns The Point 🇧🇷 | Tottenham Hotspur 1-1 Fulham | Premier League Highlights",
        "link": "https://www.youtube.com/watch?v=n5ScniZlmJM",
        "time": "2026-12-04T02:00:11+00:00",
-       "channel": "Fulham FC"
-      },
-      {
-       "title": "Muniz penalty, Kluivert winner | Fulham 1-2 Bournemouth | Premier League Highlights",
-       "link": "https://www.youtube.com/watch?v=d6R2f9Qq8QM",
-       "time": "2026-11-29T22:00:20+00:00",
        "channel": "Fulham FC"
       },
       {
