@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-12-05T22:45+00:00",
+ "updated": "2026-12-06T07:51+00:00",
  "sections": [
   {
    "name": "0. AI",
@@ -23,35 +23,35 @@
        "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
        "time": "2026-11-12T20:10:59+00:00",
        "channel": "Claude",
-       "views": 1114325
+       "views": 1124891
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
        "time": "2026-11-23T16:56:38+00:00",
        "channel": "Claude",
-       "views": 897850
+       "views": 974457
       },
       {
        "title": "Five brand new ways to use Claude at work",
        "link": "https://www.youtube.com/watch?v=t2Zo3YAJdj4",
        "time": "2026-11-18T18:39:05+00:00",
        "channel": "Claude",
-       "views": 569861
+       "views": 593972
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=qQ6M5neU2ew",
        "time": "2026-11-23T16:45:58+00:00",
        "channel": "Claude",
-       "views": 130797
+       "views": 142939
       },
       {
        "title": "Lessons from building agents on the Claude Platform",
        "link": "https://www.youtube.com/watch?v=8Aoq6mJeAXI",
        "time": "2026-11-24T17:01:50+00:00",
        "channel": "Claude",
-       "views": 97701
+       "views": 97970
       }
      ],
      "video": {
@@ -59,7 +59,7 @@
       "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
       "time": "2026-11-12T20:10:59+00:00",
       "channel": "Claude",
-      "views": 1114325
+      "views": 1124891
      },
      "name": "Claude",
      "type": "claude"
@@ -72,7 +72,7 @@
        "source": "The Times",
        "summary": "",
        "time": "2026-12-02T09:10:00+00:00",
-       "outlets": 5,
+       "outlets": 7,
        "new": false
       },
       {
@@ -129,7 +129,7 @@
        "summary": "",
        "time": "2026-12-05T08:02:02+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
       }
      ],
      "name": "Regulation & consumer credit",
@@ -268,14 +268,14 @@
     {
      "items": [
       {
-       "title": "ClearScore and Lloyds Banking Group Launch UK’s First AI-Driven Credit Card Application Journey",
-       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc3VXU25DX0V5d3VDUHdQU3U0Y1RrRjNPMXR0YXFNaXJjeFhCbjdkelcwTU5IRjBGdU1VVzBXajJaZUtRLW0tMy1fRDBBODU2RzczTnpIVXFadzU5N1hjU1FjVndxUy1vcnl4X2piSHFDSUVVRzhFM1JrOXZIVlNiNHFkeUwxVGRIXzAtZUgzWU43R05rVlRWYzRkTHVqV0RqUXVQSU4yaWpGZUt1QU9IRlZDRQ?oc=5",
-       "source": "FF News",
+       "title": "ClearScore launches free rent reporting across all three UK bureaus",
+       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORDVSZ2pnZVl4NTh3cnJHcHJRWVpEck9WbUtrbDF2QXhfLUxLcDlEUVdHelpzYXkxWmRldGF4LUR3ZmN6ajlJTVZjTF9fbkhKZUltMExoNUZWaUxqRUJBemx0cUtmSDc2MnhJZEJRQUpBTW05bEJvMEI1MEJrTmR1dWFvT1ppZXFnNGljUEpJUF9vMFR0cWF0cllGYzJZVTQ3aE9BQXZUOUx3RDJu?oc=5",
+       "source": "The Fintech Times",
        "summary": "",
-       "time": "2026-12-01T14:49:36+00:00",
+       "time": "2026-12-04T10:17:02+00:00",
        "outlets": 1,
        "tag": "ClearScore",
-       "new": false
+       "new": true
       },
       {
        "title": "MONY Group Expects FY2026 Adjusted EBITDA Towards Upper End of Market Consensus as Insurance Recovery Continues",
@@ -439,31 +439,31 @@
     {
      "items": [
       {
+       "title": "London council lets luxury housing developer drop promise to build 59 affordable homes",
+       "link": "https://www.standard.co.uk/news/london/st-johns-wood-barracks-luxury-homes-affordable-b1307780.html",
+       "source": "Evening Standard",
+       "summary": "Westminster City Council agreed to instead accept a payment in lieu to its affordable housing fund",
+       "time": "2026-12-06T06:30:42+00:00",
+       "outlets": 2,
+       "new": false
+      },
+      {
        "title": "Regent Street's car-free Festive Mile returns",
        "link": "https://www.bbc.co.uk/news/articles/c804w1wrg597o?at_medium=RSS&at_campaign=rss",
        "source": "BBC News",
        "summary": "Regent Street closes to traffic from 14:00 to 21:00 on Saturday to encourage Christmas shopping.",
        "time": "2026-12-05T17:52:02+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
       },
       {
-       "title": "Sadiq Khan hints at potential enforcement crackdown on cyclists flouting Oxford Street pedestrianisation rules",
-       "link": "https://www.standard.co.uk/news/london/sadiq-khan-oxford-street-cycling-enforcement-b1307751.html",
-       "source": "Evening Standard",
-       "summary": "Enforcement figures suggest more cyclists are following the rules, but TfL is continuing to monitor the situation",
-       "time": "2026-12-05T06:30:17+00:00",
+       "title": "London's Olympia celebrates 140 years with parade",
+       "link": "https://www.bbc.co.uk/news/articles/cqe87epldx8lo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News",
+       "summary": "A free programme of festive entertainment celebrates Olympia's history from Victorian circus to current megastars.",
+       "time": "2026-12-04T10:49:56+00:00",
        "outlets": 1,
-       "new": true
-      },
-      {
-       "title": "After new regulations, is this the end for London’s pedicabs?",
-       "link": "https://www.standard.co.uk/news/london/new-regulations-london-s-pedicabs-soho-licensing-b1307691.html",
-       "source": "Evening Standard",
-       "summary": "New licensing regulations mean that Soho’s garish, ear-blasting rickshaws have suddenly vanished. Will they ever return, Lucy Kenningham asks — and do we even want them to?",
-       "time": "2026-12-05T06:00:18+00:00",
-       "outlets": 1,
-       "new": true
+       "new": false
       }
      ],
      "name": "Westminster",
@@ -512,7 +512,7 @@
       }
      ],
      "updated": "2026-12-03",
-     "checked": "2026-12-05",
+     "checked": "2026-12-06",
      "name": "Home values (estimated)",
      "type": "home_values"
     },
@@ -536,7 +536,7 @@
        "summary": "Lewis Hamilton says he is \"ecstatic\" to see Isack Hadjar take his first pole position in F1 at the season-closing Abu Dhabi Grand Prix.",
        "time": "2026-12-05T18:09:12+00:00",
        "outlets": 4,
-       "new": true
+       "new": false
       },
       {
        "title": "F1 Abu Dhabi GP: Lando Norris leads spinning George Russell in FP3",
@@ -554,7 +554,7 @@
        "summary": "Much of the talk in the Formula 1 paddock in recent weeks has centred on the internal tensions at Ferrari. Charles Leclerc and team principal Fred Vasseur both rightly pointed out…",
        "time": "2026-12-05T09:11:00+00:00",
        "outlets": 2,
-       "new": true
+       "new": false
       }
      ],
      "next": {
@@ -666,7 +666,7 @@
    "name": "4. Short-term interests",
    "blocks": [
     {
-     "updated": "2026-12-05T18:51+00:00",
+     "updated": "2026-12-06T07:51+00:00",
      "items": [
       {
        "id": "smeg-klf03",
@@ -687,7 +687,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-05T18:51+00:00",
+       "checked": "2026-12-06T07:51+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 109.48,
@@ -695,7 +695,8 @@
         "2026-12-02": 119.0,
         "2026-12-03": 119.0,
         "2026-12-04": 119.0,
-        "2026-12-05": 119.95
+        "2026-12-05": 119.95,
+        "2026-12-06": 119.95
        },
        "low": 109.48,
        "low_date": "2026-11-30"
@@ -719,7 +720,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-05T18:51+00:00",
+       "checked": "2026-12-06T07:51+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 2399.0,
@@ -727,7 +728,8 @@
         "2026-12-02": 2399.0,
         "2026-12-03": 2399.0,
         "2026-12-04": 2399.0,
-        "2026-12-05": 2399.0
+        "2026-12-05": 2399.0,
+        "2026-12-06": 2399.0
        },
        "low": 2399.0,
        "low_date": "2026-11-30"
@@ -746,7 +748,7 @@
         "Reiss"
        ],
        "errors": [],
-       "checked": "2026-12-05T18:51+00:00",
+       "checked": "2026-12-06T07:51+00:00",
        "alerted_price": null,
        "history": {}
       },
@@ -769,7 +771,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-05T18:51+00:00",
+       "checked": "2026-12-06T07:51+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 60.0,
@@ -777,7 +779,8 @@
         "2026-12-02": 60.0,
         "2026-12-03": 60.0,
         "2026-12-04": 60.0,
-        "2026-12-05": 60.0
+        "2026-12-05": 60.0,
+        "2026-12-06": 60.0
        },
        "low": 60.0,
        "low_date": "2026-11-30"
@@ -822,7 +825,7 @@
        "summary": "",
        "time": "2026-12-04T17:55:14+00:00",
        "outlets": 3,
-       "new": true
+       "new": false
       }
      ],
      "name": "Markets",
@@ -834,25 +837,84 @@
  "kept": [],
  "tips": {
   "claude": {
-   "tip": "Group related questions into one message rather than sending them one at a time. It cuts back-and-forth and makes your usage limits go further.",
-   "source": "https://support.claude.com/en/articles/9797557-usage-limit-best-practices"
+   "tip": "Ask Claude to create real files: Excel spreadsheets with working formulas, Word documents, PowerPoint decks or PDFs you can download straight away.",
+   "source": "https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude"
   },
   "ai": {
-   "tip": "Protect your AI accounts as you would your email. The NCSC calls turning on 2-step verification one of the most effective ways to secure online accounts.",
-   "source": "https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online/activate-2-step-verification-on-your-email"
+   "tip": "Beware indirect prompt injection: instructions hidden in a web page, email or file can change how an AI tool behaves when it reads that content.",
+   "source": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/"
   }
  },
+ "recap": {
+  "items": [
+   {
+    "title": "Papa John's, TrueLayer test AI-led Pay by Bank",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeUEtdHRxYmdVU25EMTdrOWJKNFA2MEMtU0dfSHBaS09xNHpOaGRKZDVfM3kwX2lQQzBRNEF1N0dwWktqRENoYks2dVdGUVZhX3daaTIxRWc3cE9zUUxCN1hQUEw4cEM5cE0xU3g5SndfLWNJUlBYZDg5YU9KanJsQ2dsaW9yM3dEOWxDSGYxbnNLNkpRU3FjTU1zRkRqdlRMc1JZVVRR?oc=5",
+    "source": "The Paypers",
+    "summary": "",
+    "time": "2026-11-30T11:41:46+00:00",
+    "outlets": 3,
+    "new": false,
+    "box": "Open banking"
+   },
+   {
+    "title": "Revolut launches first UK ATMs at airport",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSGJNWF9OcUxnS3VtSTIya0VIYkFEbHpDdGxKajlBUGlpQkF3YVlxVklaRzNpUU9SLVR3dkJzSXRCSFg2N2tBS09WckpoWUFQUjFHVlVDUGhzSy1ZUzYtYlpOT3VBaGNJMU9UY0lNNnhqekNnNllTUHpmdTVEUnc2Xw?oc=5",
+    "source": "BusinessCloud",
+    "summary": "",
+    "time": "2026-11-30T09:06:13+00:00",
+    "outlets": 4,
+    "tag": "Revolut",
+    "new": false,
+    "box": "Lenders"
+   },
+   {
+    "title": "You can now use Claude by talking to your Apple Watch",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQS2NLMlFfeEFYUWdXci0zUEdlZ3pYSUc4ZjFjNkNxZUV2b1daZlc4WGdaS2RyYVh3Um1QRVVfTTlKUmlqU284ajIxcWhtNnVOX2hOaWRUYVVfZjhmMVpROUJIMldwWVRPQ3Q0ZmpjUXN0Nm1abkk0NWE1bG1iZDEyWXQ5ZllpM19MeEFoY2lZckNUQQ?oc=5",
+    "source": "TechCrunch",
+    "summary": "",
+    "time": "2026-12-01T23:25:16+00:00",
+    "outlets": 9,
+    "new": false,
+    "earlier": true,
+    "box": "Claude"
+   },
+   {
+    "title": "Anthropic delays new Claude update out of fear it would be too dangerous",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWGNTcGxpRGFfRkVPX25WX1hJVmg3WUk1RXY2TkxLRWVpbUxFOHdIRW9jLWhubVpQcFpfckNHRzRXa2NFWFd2bktHU1hoSWd3UjdqQk5mQ2JpajY2WHB2TUo4Rm5sVm9KbE5tTTl4MTdCQVFWVmViX3p4MUxFczNkdVpyYy1iQnNLZVRNT05Walc4a0U?oc=5",
+    "source": "The Independent",
+    "summary": "",
+    "time": "2026-11-30T14:44:00+00:00",
+    "outlets": 2,
+    "new": false,
+    "box": "Claude"
+   },
+   {
+    "title": "Qatar Grand Prix: F1 world champion Kimi Antonelli wins 10th race of season – as it happened",
+    "link": "https://www.theguardian.com/sport/live/2026/nov/29/qatar-grand-prix-formula-one-race-updates-live",
+    "source": "The Guardian",
+    "summary": "Kimi Antonelli eased to victory in Lusail after George Russell’s run off bad luck continued The warm-up lap is under way – the start is imminent; a vital one given how passing…",
+    "time": "2026-11-29T17:55:49+00:00",
+    "outlets": 3,
+    "new": false,
+    "earlier": true,
+    "box": "Formula 1"
+   }
+  ],
+  "portfolio_week": 2.2,
+  "portfolio_days": 5
+ },
  "briefing": {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "bullets": [
-   "The FCA has published good practice and areas for improvement in using personal AI agents. (Lexology)",
-   "ClearScore and Lloyds Banking Group have launched the UK's first AI-driven credit card application journey. (FF News)",
    "The Financial Services and Markets Bill offers an opportunity to modernise consumer credit. (Credit Connect)",
-   "Anthropic has delayed a new Claude update out of fear it would be too dangerous. (The Independent)",
-   "Fulham drew 1-1 against Tottenham in the Premier League after Lucas Bergvall’s deflected goal denied them victory. (The Guardian)"
+   "The FCA published good practice and areas for improvement in using personal AI agents. (Lexology)",
+   "ClearScore will roll out AI agents to help users tap credit. (Bloomberg.com)",
+   "Anthropic delayed a new Claude update out of fear it would be too dangerous. (The Independent)",
+   "A deflected Lucas Bergvall goal denied Fulham victory in a 1-1 draw with Tottenham. (The Guardian)"
   ],
   "by": "gemini-3.8-flash",
-  "made": "2026-12-05T07:52+00:00"
+  "made": "2026-12-06T07:51+00:00"
  },
- "recap": null
+ "ai_model": "gemini-3.8-flash"
 }

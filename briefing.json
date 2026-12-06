@@ -1,12 +1,12 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "bullets": [
-  "The FCA has published good practice and areas for improvement in using personal AI agents. (Lexology)",
-  "ClearScore and Lloyds Banking Group have launched the UK's first AI-driven credit card application journey. (FF News)",
   "The Financial Services and Markets Bill offers an opportunity to modernise consumer credit. (Credit Connect)",
-  "Anthropic has delayed a new Claude update out of fear it would be too dangerous. (The Independent)",
-  "Fulham drew 1-1 against Tottenham in the Premier League after Lucas Bergvall’s deflected goal denied them victory. (The Guardian)"
+  "The FCA published good practice and areas for improvement in using personal AI agents. (Lexology)",
+  "ClearScore will roll out AI agents to help users tap credit. (Bloomberg.com)",
+  "Anthropic delayed a new Claude update out of fear it would be too dangerous. (The Independent)",
+  "A deflected Lucas Bergvall goal denied Fulham victory in a 1-1 draw with Tottenham. (The Guardian)"
  ],
  "by": "gemini-3.8-flash",
- "made": "2026-12-05T07:52+00:00"
+ "made": "2026-12-06T07:51+00:00"
 }
