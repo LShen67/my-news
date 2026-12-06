@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-12-06T18:50+00:00",
+ "updated": "2026-12-06T19:54+00:00",
  "sections": [
   {
    "name": "0. AI",
@@ -23,35 +23,35 @@
        "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
        "time": "2026-11-12T20:10:59+00:00",
        "channel": "Claude",
-       "views": 1138679
+       "views": 1140874
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
        "time": "2026-11-23T16:56:38+00:00",
        "channel": "Claude",
-       "views": 1027598
+       "views": 1032873
       },
       {
        "title": "Five brand new ways to use Claude at work",
        "link": "https://www.youtube.com/watch?v=t2Zo3YAJdj4",
        "time": "2026-11-18T18:39:05+00:00",
        "channel": "Claude",
-       "views": 621862
+       "views": 624900
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=qQ6M5neU2ew",
        "time": "2026-11-23T16:45:58+00:00",
        "channel": "Claude",
-       "views": 155111
+       "views": 156833
       },
       {
        "title": "Lessons from building agents on the Claude Platform",
        "link": "https://www.youtube.com/watch?v=8Aoq6mJeAXI",
        "time": "2026-11-24T17:01:50+00:00",
        "channel": "Claude",
-       "views": 98437
+       "views": 98508
       }
      ],
      "video": {
@@ -59,7 +59,7 @@
       "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
       "time": "2026-11-12T20:10:59+00:00",
       "channel": "Claude",
-      "views": 1138679
+      "views": 1140874
      },
      "name": "Claude",
      "type": "claude"
@@ -712,12 +712,6 @@
        "title": "Race Highlights | 2026 Abu Dhabi Grand Prix",
        "link": "https://www.youtube.com/watch?v=gYVEQWkpIMA",
        "time": "2026-12-06T15:27:19+00:00",
-       "channel": "FORMULA 1"
-      },
-      {
-       "title": "Qualifying Highlights | 2026 Abu Dhabi Grand Prix",
-       "link": "https://www.youtube.com/watch?v=slwwnfLeQyM",
-       "time": "2026-12-05T15:44:26+00:00",
        "channel": "FORMULA 1"
       }
      ],
