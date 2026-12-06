@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-12-06T14:49+00:00",
+ "updated": "2026-12-06T15:46+00:00",
  "sections": [
   {
    "name": "0. AI",
@@ -23,35 +23,35 @@
        "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
        "time": "2026-11-12T20:10:59+00:00",
        "channel": "Claude",
-       "views": 1133916
+       "views": 1134709
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
        "time": "2026-11-23T16:56:38+00:00",
        "channel": "Claude",
-       "views": 1012398
+       "views": 1014996
       },
       {
        "title": "Five brand new ways to use Claude at work",
        "link": "https://www.youtube.com/watch?v=t2Zo3YAJdj4",
        "time": "2026-11-18T18:39:05+00:00",
        "channel": "Claude",
-       "views": 612911
+       "views": 614521
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=qQ6M5neU2ew",
        "time": "2026-11-23T16:45:58+00:00",
        "channel": "Claude",
-       "views": 150264
+       "views": 151103
       },
       {
        "title": "Lessons from building agents on the Claude Platform",
        "link": "https://www.youtube.com/watch?v=8Aoq6mJeAXI",
        "time": "2026-11-24T17:01:50+00:00",
        "channel": "Claude",
-       "views": 98283
+       "views": 98319
       }
      ],
      "video": {
@@ -59,7 +59,7 @@
       "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
       "time": "2026-11-12T20:10:59+00:00",
       "channel": "Claude",
-      "views": 1133916
+      "views": 1134709
      },
      "name": "Claude",
      "type": "claude"
@@ -540,22 +540,22 @@
        "new": false
       },
       {
-       "title": "F1 Abu Dhabi GP: Lando Norris leads spinning George Russell in FP3",
-       "link": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-fp3-report/10880637/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+       "title": "McLaren urges stewards to protect racing room after Lando Norris-George Russell Abu Dhabi battle",
+       "link": "https://www.motorsport.com/f1/news/stella-urges-stewards-to-protect-racing-room-after-norris-russell-flashpoint/10881022/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
        "source": "Motorsport.com",
-       "summary": "Lando Norris has laid down a marker ahead of Formula 1 qualifying at Abu Dhabi's Yas Marina Circuit. The McLaren driver lapped more than a tenth and a half faster than George…",
-       "time": "2026-12-05T11:41:59+00:00",
+       "summary": "McLaren’s celebrations at Yas Marina are officially on hold. After an aggressive soft-tyre gamble briefly put Oscar Piastri and Lando Norris in control of Sunday’s 2026 Abu Dhabi…",
+       "time": "2026-12-06T15:37:13+00:00",
        "outlets": 2,
        "new": false
       },
       {
-       "title": "Why Ferrari boss finds F2 drivers harder to manage than Hamilton and Leclerc",
-       "link": "https://www.autosport.com/f1/news/why-ferraris-boss-finds-f2-drivers-harder-to-manage-than-lewis-hamilton-and-charles-leclerc/10880601/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+       "title": "Norris investigation threatens McLaren's third place in F1 constructors' championship",
+       "link": "https://www.autosport.com/f1/news/norris-investigation-threatens-mclarens-third-place-in-f1-constructors-championship/10881017/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
        "source": "Autosport",
-       "summary": "Much of the talk in the Formula 1 paddock in recent weeks has centred on the internal tensions at Ferrari. Charles Leclerc and team principal Fred Vasseur both rightly pointed out…",
-       "time": "2026-12-05T09:11:00+00:00",
+       "summary": "Despite Max Verstappen’s victory, McLaren provisionally holds third place in the Formula 1 constructors’ championship. That is thanks to a last-lap move by Lando Norris, who…",
+       "time": "2026-12-06T15:07:39+00:00",
        "outlets": 2,
-       "new": false
+       "new": true
       }
      ],
      "next": {
@@ -582,6 +582,12 @@
      },
      "videos": [
       {
+       "title": "Race Highlights | 2026 Abu Dhabi Grand Prix",
+       "link": "https://www.youtube.com/watch?v=gYVEQWkpIMA",
+       "time": "2026-12-06T15:27:19+00:00",
+       "channel": "FORMULA 1"
+      },
+      {
        "title": "Qualifying Highlights | 2026 Abu Dhabi Grand Prix",
        "link": "https://www.youtube.com/watch?v=slwwnfLeQyM",
        "time": "2026-12-05T15:44:26+00:00",
@@ -595,9 +601,9 @@
       }
      ],
      "video": {
-      "title": "Qualifying Highlights | 2026 Abu Dhabi Grand Prix",
-      "link": "https://www.youtube.com/watch?v=slwwnfLeQyM",
-      "time": "2026-12-05T15:44:26+00:00",
+      "title": "Race Highlights | 2026 Abu Dhabi Grand Prix",
+      "link": "https://www.youtube.com/watch?v=gYVEQWkpIMA",
+      "time": "2026-12-06T15:27:19+00:00",
       "channel": "FORMULA 1"
      },
      "name": "Formula 1",
