@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-12-06T07:51+00:00",
+ "updated": "2026-12-06T08:17+00:00",
  "sections": [
   {
    "name": "0. AI",
@@ -23,28 +23,28 @@
        "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
        "time": "2026-11-12T20:10:59+00:00",
        "channel": "Claude",
-       "views": 1124891
+       "views": 1125300
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
        "time": "2026-11-23T16:56:38+00:00",
        "channel": "Claude",
-       "views": 974457
+       "views": 977491
       },
       {
        "title": "Five brand new ways to use Claude at work",
        "link": "https://www.youtube.com/watch?v=t2Zo3YAJdj4",
        "time": "2026-11-18T18:39:05+00:00",
        "channel": "Claude",
-       "views": 593972
+       "views": 595102
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=qQ6M5neU2ew",
        "time": "2026-11-23T16:45:58+00:00",
        "channel": "Claude",
-       "views": 142939
+       "views": 143414
       },
       {
        "title": "Lessons from building agents on the Claude Platform",
@@ -59,7 +59,7 @@
       "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
       "time": "2026-11-12T20:10:59+00:00",
       "channel": "Claude",
-      "views": 1124891
+      "views": 1125300
      },
      "name": "Claude",
      "type": "claude"
@@ -448,6 +448,15 @@
        "new": false
       },
       {
+       "title": "Is Regent Street next for pedestrianisation?",
+       "link": "https://www.bbc.co.uk/news/articles/cqy4jgk72g9do?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News",
+       "summary": "The mayor wants the pedestrianisation of Regent Street to step up a gear, while Westminster Council is more cautious.",
+       "time": "2026-12-06T08:01:32+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "Regent Street's car-free Festive Mile returns",
        "link": "https://www.bbc.co.uk/news/articles/c804w1wrg597o?at_medium=RSS&at_campaign=rss",
        "source": "BBC News",
@@ -463,7 +472,8 @@
        "summary": "A free programme of festive entertainment celebrates Olympia's history from Victorian circus to current megastars.",
        "time": "2026-12-04T10:49:56+00:00",
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "Westminster",
@@ -518,7 +528,7 @@
     },
     {
      "items": [],
-     "checked": "2026-12-05",
+     "checked": "2026-12-06",
      "name": "Property sold: Maunsel Street & Nottingham One",
      "type": "sales"
     }
@@ -845,6 +855,18 @@
    "source": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/"
   }
  },
+ "briefing": {
+  "date": "2026-12-06",
+  "bullets": [
+   "The Financial Services and Markets Bill offers an opportunity to modernise consumer credit. (Credit Connect)",
+   "The FCA published good practice and areas for improvement in using personal AI agents. (Lexology)",
+   "ClearScore will roll out AI agents to help users tap credit. (Bloomberg.com)",
+   "Anthropic delayed a new Claude update out of fear it would be too dangerous. (The Independent)",
+   "A deflected Lucas Bergvall goal denied Fulham victory in a 1-1 draw with Tottenham. (The Guardian)"
+  ],
+  "by": "gemini-3.8-flash",
+  "made": "2026-12-06T07:51+00:00"
+ },
  "recap": {
   "items": [
    {
@@ -903,18 +925,5 @@
   ],
   "portfolio_week": 2.2,
   "portfolio_days": 5
- },
- "briefing": {
-  "date": "2026-12-06",
-  "bullets": [
-   "The Financial Services and Markets Bill offers an opportunity to modernise consumer credit. (Credit Connect)",
-   "The FCA published good practice and areas for improvement in using personal AI agents. (Lexology)",
-   "ClearScore will roll out AI agents to help users tap credit. (Bloomberg.com)",
-   "Anthropic delayed a new Claude update out of fear it would be too dangerous. (The Independent)",
-   "A deflected Lucas Bergvall goal denied Fulham victory in a 1-1 draw with Tottenham. (The Guardian)"
-  ],
-  "by": "gemini-3.8-flash",
-  "made": "2026-12-06T07:51+00:00"
- },
- "ai_model": "gemini-3.8-flash"
+ }
 }
