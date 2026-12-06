@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-12-06T22:31+00:00",
+ "updated": "2026-12-06T22:47+00:00",
  "sections": [
   {
    "name": "0. AI news",
@@ -1117,56 +1117,56 @@
     {
      "lessons": [
       {
-       "title": "Introducing Claude Meetings",
-       "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-11-12",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
+       "source": "Claude on YouTube",
+       "title": "Introducing Claude Meetings",
        "video": true,
        "views": 1145040
       },
       {
-       "title": "Everything new in Claude this month",
-       "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-11-23",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
+       "source": "Claude on YouTube",
+       "title": "Everything new in Claude this month",
        "video": true,
        "views": 1044142
       },
       {
-       "title": "Fable 5.2 or Opus? When to use each model in Claude Code",
-       "link": "https://www.youtube.com/watch?v=C33hJGt-ySg",
-       "kind": "",
-       "source": "Claude on YouTube · Building with Claude",
        "date": "2026-11-11",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=C33hJGt-ySg",
+       "source": "Claude on YouTube · Building with Claude",
+       "title": "Fable 5.2 or Opus? When to use each model in Claude Code",
        "video": true,
        "views": 579611
       },
       {
-       "title": "Lessons from building agents on the Claude Platform",
-       "link": "https://www.youtube.com/watch?v=8Aoq6mJeAXI",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-11-24",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=8Aoq6mJeAXI",
+       "source": "Claude on YouTube",
+       "title": "Lessons from building agents on the Claude Platform",
        "video": true,
        "views": 98530
       },
       {
-       "title": "When to use every Claude model",
-       "link": "https://www.youtube.com/watch?v=Esh-w8QVCpE",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-11-12",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=Esh-w8QVCpE",
+       "source": "Claude on YouTube",
+       "title": "When to use every Claude model",
        "video": true,
        "views": 37820
       },
       {
-       "title": "Building the Claude API for the frontier",
-       "link": "https://www.youtube.com/watch?v=p2xvJAbF-i4",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-11-12",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=p2xvJAbF-i4",
+       "source": "Claude on YouTube",
+       "title": "Building the Claude API for the frontier",
        "video": true,
        "views": 35997
       }
