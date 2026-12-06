@@ -108,6 +108,16 @@
   .step-link { display: block; }
   .step.done .title { text-decoration: line-through; color: #777777; font-weight: 500; }
   .step.done .tick button { background: #111111; border-color: #111111; }
+  .check { display: block; font-size: 13px; font-style: italic; color: #666666; margin-top: 4px; }
+  .check b { font-style: normal; font-weight: 600; }
+  .try { display: inline-block; font-size: 13px; font-weight: 600; margin-top: 6px; }
+  .unfold-btn { font: inherit; border: 0; background: none; padding: 0; color: inherit; text-decoration: underline; cursor: pointer; }
+  /* A finished box folds to one line ("✓ All 3 done · Show") */
+  .done-line { display: none; font-size: 14px; color: #666666; margin: 4px 0 0; }
+  .learn-box.all-done .done-line { display: block; }
+  .learn-box.all-done .step, .learn-box.all-done .note { display: none; }
+  .learn-box.all-done.unfold .step { display: table; }
+  .learn-box.all-done.unfold .note { display: block; }
   footer { font-size: 13px; color: #666666; padding: 18px 0 28px; }
   footer a, .note a { text-decoration: underline; }
 
@@ -139,6 +149,13 @@
     .step.done .title { color: var(--soft); }
     .step-link:hover .title { text-decoration: underline; }
     .tick button:focus-visible, .step-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    .check, .done-line { color: var(--soft); }
+    .check b { color: var(--ink); }
+    .try { padding: 4px 12px; border-radius: 999px; background: var(--tagbg); color: var(--accent); text-decoration: none; }
+    .try:hover { text-decoration: underline; }
+    .try:focus-visible, .unfold-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    .unfold-btn { color: var(--accent); font-weight: 600; text-decoration: none; }
+    .upnext { border-left: 4px solid var(--accent); }
     .pf-row td { border-color: var(--ink); }
     .etf th, .etf-name { color: var(--soft); }
     .tag { background: var(--tagbg); border: 0; color: var(--accent); }
@@ -201,6 +218,8 @@
       .ask, .share { display: inline-block; padding: 12px 10px; margin: -12px -10px; }
       .tick { width: 44px; }
       .tick button { width: 32px; height: 32px; }
+      .try { padding: 8px 14px; }
+      .unfold-btn { padding: 10px 4px; margin: -10px -4px; }
       .etf { font-size: 14px; }
       .etf .num { padding-left: 6px; }
     }
@@ -319,31 +338,101 @@
     }
   }
   // Learn Claude: lessons ticked as done, kept in this browser (no expiry)
-  var LEARNED = {};
+  var LEARNED = {}, LEARN_STEPS = [], LEARN_MSG = '';
   try { LEARNED = JSON.parse(localStorage.getItem('mynews.learned') || '{}') || {}; } catch (e) { LEARNED = {}; }
   function setLearned(link, on) {
     if (on) { LEARNED[link] = new Date().getTime(); } else { delete LEARNED[link]; }
     try { localStorage.setItem('mynews.learned', JSON.stringify(LEARNED)); } catch (e) {}
+  }
+  // Short code for a lesson link; a "progress link" carries your ticks as #learned=code.code… (no account, nothing stored online)
+  function linkCode(s) {
+    var h = 5381;
+    for (var i = 0; i < s.length; i++) { h = ((h << 5) + h + s.charCodeAt(i)) & 0x7fffffff; }
+    return h.toString(36);
+  }
+  var PENDING = (/#learned=([0-9a-z.]*)/.exec(location.hash || '') || [])[1];
+  function applyPending(data) {  // add the ticks from a progress link (never removes any), then tidy the address bar
+    if (PENDING === undefined) { return; }
+    var want = {}, codes = PENDING.split('.'), added = 0;
+    for (var i = 0; i < codes.length; i++) { if (codes[i]) { want[codes[i]] = 1; } }
+    for (var si = 0; si < data.sections.length; si++) {
+      for (var bi = 0; bi < data.sections[si].blocks.length; bi++) {
+        var list = data.sections[si].blocks[bi].steps || data.sections[si].blocks[bi].lessons || [];
+        for (var li = 0; li < list.length; li++) {
+          var l = list[li].link;
+          if (l && want[linkCode(l)] && !LEARNED[l]) { setLearned(l, true); added++; }
+        }
+      }
+    }
+    PENDING = undefined;
+    LEARN_MSG = added ? 'added ' + added + ' tick' + (added === 1 ? '' : 's') + ' from your other device' : 'progress link opened, nothing new to add';
+    try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {}
+  }
+  function progressUrl() {  // only the lessons on today's page, so the link stays short
+    var codes = [], seen = {}, bs = $('report').getElementsByTagName('button');
+    for (var i = 0; i < bs.length; i++) {
+      var k = bs[i].getAttribute('data-learn');
+      if (k && LEARNED[k] && !seen[k]) { seen[k] = 1; codes.push(linkCode(k)); }
+    }
+    return location.protocol + '//' + location.host + location.pathname + '#learned=' + codes.join('.');
   }
   function stepRow(s, n) {
     var done = !!LEARNED[s.link], t = parseIso(s.date), fresh = t && new Date().getTime() - t < 7 * 86400000;
     var parts = [s.source, s.kind, s.length, s.date ? (s.source === 'Claude Academy' ? 'found ' : '') + day(s.date) : ''], meta = [];
     for (var pi = 0; pi < parts.length; pi++) { if (parts[pi]) { meta.push(esc(parts[pi])); } }
     meta = (s.video ? '🎥 ' : '') + meta.join(' · ');
-    return '<div class="step' + (done ? ' done' : '') + '"><span class="tick"><button type="button" data-learn="' + esc(s.link) + '"' + (n ? ' data-step="1"' : '') +
+    var video = s.video && /watch\?v=/.test(s.link);  // a single video (not a playlist) ticks itself when you open it
+    return '<div class="step' + (done ? ' done' : '') + '"' + (video ? ' data-video="1"' : '') + '><span class="tick"><button type="button" data-learn="' + esc(s.link) + '"' + (n ? ' data-step="1"' : '') +
       ' aria-pressed="' + done + '" aria-label="Done: ' + esc(s.title) + '">✓</button></span><span class="step-text">' +
       '<a class="step-link" href="' + esc(s.link) + '" target="_blank" rel="noopener">' + (fresh ? '<span class="new">NEW</span>' : '') +
       '<span class="title">' + (n ? n + '. ' : '') + esc(s.title) + '</span></a>' + (s.why ? '<span class="meta">' + esc(s.why) + '</span>' : '') +
-      '<span class="meta">' + meta + '</span></span></div>';
+      '<span class="meta">' + meta + '</span>' +
+      (s['try'] && MODERN ? '<a class="try" target="_blank" rel="noopener" href="https://claude.ai/new?q=' + encodeURIComponent(s['try']) + '">✦ Try it in Claude</a>' : '') +
+      (s.check ? '<span class="check"><b>Now question it:</b> ' + esc(s.check) + '</span>' : '') + '</span></div>';
   }
+  function markRows(link, on) {  // the same lesson can be listed twice (e.g. in Up next)
+    var bs = $('report').getElementsByTagName('button');
+    for (var i = 0; i < bs.length; i++) {
+      if (bs[i].getAttribute('data-learn') !== link) { continue; }
+      var row = bs[i].parentNode.parentNode;
+      row.className = row.className.replace(/\s*\bdone\b/g, '') + (on ? ' done' : '');
+      bs[i].setAttribute('aria-pressed', on ? 'true' : 'false');
+    }
+  }
+  function byClass(c) { return $('report').getElementsByClassName ? $('report').getElementsByClassName(c) : []; }
+  // The done count, the Up next card, folding finished boxes and refilling "New to try"
   function learnProgress() {
     var el = $('learnProgress'); if (!el) { return; }
-    var btns = $('report').getElementsByTagName('button'), total = 0, done = 0;
-    for (var i = 0; i < btns.length; i++) {
-      if (!btns[i].getAttribute('data-step')) { continue; }
-      total++; if (LEARNED[btns[i].getAttribute('data-learn')]) { done++; }
+    var total = LEARN_STEPS.length, done = 0, next = null;
+    for (var i = 0; i < total; i++) {
+      if (LEARNED[LEARN_STEPS[i].s.link]) { done++; } else if (!next) { next = LEARN_STEPS[i]; }
     }
-    el.innerHTML = done + ' of ' + total + ' done · tap ✓ when you finish one · saved on this device';
+    el.innerHTML = done + ' of ' + total + ' done · tap ✓ when you finish one · saved on this device' + (LEARN_MSG ? ' · <b>' + esc(LEARN_MSG) + '</b>' : '');
+    var up = $('upNext');
+    if (up) {
+      up.innerHTML = '<h3>Up next' + (next ? ' · ' + esc(next.box) : '') + '</h3>' +
+        (next ? stepRow(next.s, next.n) : '<p class="note">All ' + total + ' lessons done. New ones appear in "New to try" below.</p>') +
+        '<p class="note">Move your ticks to another device: <button type="button" class="unfold-btn" data-progress="1">Copy progress link</button></p>';
+    }
+    var boxes = byClass('learn-box');
+    for (var b = 0; b < boxes.length; b++) {
+      var bs = boxes[b].getElementsByTagName('button'), n = 0, d = 0;
+      for (var j = 0; j < bs.length; j++) { if (bs[j].getAttribute('data-step')) { n++; if (LEARNED[bs[j].getAttribute('data-learn')]) { d++; } } }
+      boxes[b].className = boxes[b].className.replace(/\s*\ball-done\b/g, '') + (n && d === n ? ' all-done' : '');
+    }
+    var lists = byClass('nt-list');
+    for (var L = 0; L < lists.length; L++) {
+      var rows = lists[L].getElementsByTagName('div'), max = +lists[L].getAttribute('data-show') || 6, shown = 0;
+      for (var r = 0; r < rows.length; r++) {  // the first `max` lessons you haven't ticked; ticked ones make room for the next
+        if (!/\bstep\b/.test(rows[r].className)) { continue; }
+        var vis = !LEARNED[rows[r].getElementsByTagName('button')[0].getAttribute('data-learn')] && shown < max;
+        rows[r].style.display = vis ? '' : 'none';
+        rows[r].style.borderTop = vis && !shown ? '0' : '';
+        if (vis) { shown++; }
+      }
+      var em = lists[L].nextSibling;
+      if (em && /\bnt-empty\b/.test(em.className || '')) { em.style.display = shown ? 'none' : ''; }
+    }
   }
   // "Next: …" line for F1 and Fulham, in this device's local time
   function nextLine(n) {
@@ -395,7 +484,7 @@
 
   function block(b) {
     var secBox = '';
-    var h = '<div class="block"><h3>' + esc(b.name);
+    var h = '<div class="block' + (b.type === 'learn' ? ' learn-box' : '') + '"><h3>' + esc(b.name);
     if (b.ai_summary && b.ai_summary.length && !b.error) {
       var bid = 'ai' + (aiCount++);
       h += ' ' + aiToggle(bid).replace('class="ai-link"', 'class="ai-link h3-link"');
@@ -460,12 +549,19 @@
           '<span class="meta">Sold ' + day(u.sold) + ' ' + u.sold.slice(0, 4) + (u.rooms ? ' · ' + u.rooms + ' rooms' : '') + (u.area ? ' · ' + u.area + ' m²' : '') + ' · found ' + day(u.found) + '</span></div>';
       }
     } else if (b.type === 'learn') {
-      for (var ls = 0; ls < (b.steps || []).length; ls++) { h += stepRow(b.steps[ls], ls + 1); }
+      var st = b.steps || [];
+      for (var ls = 0; ls < st.length; ls++) { h += stepRow(st[ls], ls + 1); LEARN_STEPS.push({ s: st[ls], n: ls + 1, box: b.name }); }
+      h += '<p class="done-line">✓ All ' + st.length + ' done · <button type="button" class="unfold-btn" data-unfold="1">Show</button></p>';
+      if (/^0\./.test(b.name)) {
+        h += '<p class="note">✦ Try it opens a new Claude chat with a practice prompt. The "Now question it" checks come from <a href="https://academy.claude.com/tutorials/getting-good-at-claude-a-research-backed-curriculum" target="_blank" rel="noopener">Anthropic\'s research</a> on how people get good at Claude.</p>';
+      }
     } else if (b.type === 'learn_new') {
       var nl = b.lessons || [];
       if (!nl.length) { h += '<p class="empty">Nothing new in the last month.</p>'; }
+      h += '<div class="nt-list" data-show="' + (b.show || 6) + '">';
       for (var ln = 0; ln < nl.length; ln++) { h += stepRow(nl[ln], 0); }
-      h += '<p class="note">New lessons on <a href="https://academy.claude.com/tutorials" target="_blank" rel="noopener">Claude Academy</a> first, then the most-watched videos about Claude from the last 30 days on the Claude and Anthropic YouTube channels. Checked daily.</p>';
+      h += '</div>' + (nl.length ? '<p class="empty nt-empty" style="display:none">You\'ve done all the new ones. More appear as they come out.</p>' : '');
+      h += '<p class="note">Opening a video ticks it, and the next one takes its place. New lessons on <a href="https://academy.claude.com/tutorials" target="_blank" rel="noopener">Claude Academy</a> first, then the most-watched videos about Claude from the last 30 days on the Claude and Anthropic YouTube channels. Checked daily.</p>';
     } else if (b.type === 'watchlist') {
       // Daily price watch (scripts/price_watch.py); a hit also opens a "Price alert" issue on GitHub
       var wi = b.items || [];
@@ -564,8 +660,22 @@
   function glanceCard(id, href, big, label) {
     return '<a href="' + href + '" id="' + id + '"><b>' + big + '</b><span>' + label + '</span></a>';
   }
+  var SHOWN = null;  // today's report, so a progress link pasted into an open tab still works
+  if (window.addEventListener) {
+    window.addEventListener('hashchange', function () {
+      var m = /#learned=([0-9a-z.]*)/.exec(location.hash || '');
+      if (!m || !SHOWN) { return; }
+      PENDING = m[1];
+      applyPending(SHOWN);
+      for (var k in LEARNED) { if (LEARNED.hasOwnProperty(k)) { markRows(k, true); } }
+      learnProgress();
+    });
+  }
   function show(data) {
+    SHOWN = data;
     aiCount = 0;
+    LEARN_STEPS = [];
+    applyPending(data);
     var h = '', nav = '', swap = null, swapSec = '#sec0', newCount = 0, newSec = '', watch = null, watchSec = '', moneySec = '', tipsPlaced = false;
     // Today's tips go at the end of Learn Claude (older reports without it: first box of the AI section)
     var learnSec = -1, hasTips = data.tips && (data.tips.claude || data.tips.ai);
@@ -582,6 +692,7 @@
         if (s.blocks[sb].type === 'learn') { secStamp = '<span class="stamp" id="learnProgress"></span>'; }
       }
       h += '<h2 id="sec' + i + '">' + esc(s.name) + secStamp + '</h2><div class="blocks">';
+      if (i === learnSec) { h += '<div class="block wide upnext" id="upNext"></div>'; }  // filled by learnProgress()
       if (hasTips && learnSec < 0 && /\bAI\b/.test(s.name)) { h += tipsBlock(data.tips); tipsPlaced = true; }
       nav += '<a href="#sec' + i + '">' + esc(shortName(s.name)) + '</a>';
       for (var j = 0; j < s.blocks.length; j++) {
@@ -1014,15 +1125,40 @@
     }
     var el = (e || window.event).target || (e || window.event).srcElement;
     if (el && el.getAttribute && el.getAttribute('data-learn')) {  // Learn Claude: tick a lesson as done, or untick it
-      var lrn = el.getAttribute('data-learn'), on = !LEARNED[lrn], bs = this.getElementsByTagName('button');
+      var lrn = el.getAttribute('data-learn'), on = !LEARNED[lrn];
       setLearned(lrn, on);
-      for (var bi = 0; bi < bs.length; bi++) {  // the same lesson can be listed twice
-        if (bs[bi].getAttribute('data-learn') !== lrn) { continue; }
-        var row = bs[bi].parentNode.parentNode;
-        row.className = row.className.replace(/\s*\bdone\b/g, '') + (on ? ' done' : '');
-        bs[bi].setAttribute('aria-pressed', on ? 'true' : 'false');
-      }
+      markRows(lrn, on);
       learnProgress();
+      return;
+    }
+    if (el && el.getAttribute && el.getAttribute('data-unfold')) {  // show or hide the lessons of a finished box
+      var lb = el.parentNode;
+      while (lb && !/\blearn-box\b/.test(lb.className || '')) { lb = lb.parentNode; }
+      if (lb) {
+        var unf = !/\bunfold\b/.test(lb.className);
+        lb.className = lb.className.replace(/\s*\bunfold\b/g, '') + (unf ? ' unfold' : '');
+        el.innerHTML = unf ? 'Hide' : 'Show';
+      }
+      return;
+    }
+    if (el && el.getAttribute && el.getAttribute('data-progress')) {  // copy a link that carries your ticks to another device
+      var purl = progressUrl(), pb = el;
+      var manual = function () { try { window.prompt('Copy this link, then open it on your other device:', purl); } catch (er) {} };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(purl).then(function () {
+          pb.innerHTML = 'Copied ✓ now open it on your other device';
+          setTimeout(function () { pb.innerHTML = 'Copy progress link'; }, 5000);
+        }, manual);
+      } else { manual(); }
+      return;
+    }
+    var sl = el;
+    while (sl && sl !== this && !(sl.className && /\bstep-link\b/.test(sl.className))) { sl = sl.parentNode; }
+    if (sl && sl !== this) {  // a lesson link opens normally; a single video also ticks itself
+      var vrow = sl.parentNode && sl.parentNode.parentNode, vl = sl.getAttribute('href');
+      if (vrow && vrow.getAttribute && vrow.getAttribute('data-video') && !LEARNED[vl]) {
+        setTimeout(function () { setLearned(vl, true); markRows(vl, true); learnProgress(); }, 400);
+      }
       return;
     }
     var vk = el;

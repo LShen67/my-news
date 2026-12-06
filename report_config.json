@@ -1134,6 +1134,30 @@
       "name": "6. Learn Claude",
       "blocks": [
         {
+          "name": "0. The core habit",
+          "type": "learn",
+          "steps": [
+            {
+              "title": "Refine with follow-ups",
+              "link": "https://academy.claude.com/tutorials/getting-good-at-claude-a-research-backed-curriculum",
+              "kind": "Article",
+              "length": "6 min",
+              "why": "Anthropic found people who refine with follow-ups do better on every other skill.",
+              "try": "Let's practise refining an answer. Step 1: in 5 bullets, explain what is driving UK consumer credit demand right now. Step 2: suggest 3 follow-up questions that would make your answer more useful to a credit analyst, then wait for me to pick one. Keep refining until I say the answer is usable.",
+              "check": "Is this response actually usable, or does it need another turn?"
+            },
+            {
+              "title": "Write a clear brief before Claude starts",
+              "link": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices#be-clear-and-direct",
+              "kind": "Guide",
+              "length": "Claude docs",
+              "why": "For agents, the key habit is stating the goal clearly before Claude starts.",
+              "try": "Help me practise writing a clear brief. Here is a vague request: 'Look into the credit market for me.' Rewrite it as a clear brief with: the goal, who it is for, sources to use, output format and length, and how I will judge if it is good. Then list the 3 questions you would ask me before starting.",
+              "check": "Before you use this, ask: what would make it wrong?"
+            }
+          ]
+        },
+        {
           "name": "1. Start here",
           "type": "learn",
           "steps": [
@@ -1142,14 +1166,18 @@
               "link": "https://academy.claude.com/tutorials/getting-started-with-claude",
               "kind": "Tutorial",
               "length": "5 min",
-              "why": "Your first prompt, then a task using your own files."
+              "why": "Your first prompt, then a task using your own files.",
+              "try": "I'm new to Claude and work as an analyst in UK consumer credit. Suggest 5 tasks you could help me with this week. For each, give a one-line example prompt I can copy and say what I should check in your answer.",
+              "check": "Check one fact in the answer against the original source."
             },
             {
               "title": "Claude 101",
               "link": "https://academy.claude.com/courses/claude-101",
               "kind": "Course",
               "length": "13 lessons · 2.5 hr",
-              "why": "From prompting to Projects, skills and connected tools."
+              "why": "From prompting to Projects, skills and connected tools.",
+              "try": "Quiz me on using Claude well: ask 5 multiple-choice questions, one at a time, covering prompting, Projects, skills, artifacts and connectors. After each of my answers, explain the right answer in 2 sentences.",
+              "check": "Read the thinking. Does the reasoning hold, or did Claude just sound confident?"
             },
             {
               "title": "Five brand new ways to use Claude at work",
@@ -1157,7 +1185,9 @@
               "kind": "Claude on YouTube",
               "length": "",
               "why": "Quick tour of new ways to use Claude at work.",
-              "video": true
+              "video": true,
+              "try": "Ask me 3 short questions about my job (I'm an analyst in UK consumer credit). Then suggest one new way to use Claude at work this week, with a ready-to-use prompt and the first step to try.",
+              "check": "Before you use this, ask: what would make it wrong?"
             }
           ]
         },
@@ -1170,14 +1200,18 @@
               "link": "https://academy.claude.com/use-cases/compare-and-analyze-competing-options",
               "kind": "Use case",
               "length": "15 min",
-              "why": "Turn uploaded proposals into a comparison spreadsheet."
+              "why": "Turn uploaded proposals into a comparison spreadsheet.",
+              "try": "Compare three £10,000 personal loans for me: A) 7.9% APR over 3 years, no fee; B) 6.9% APR over 5 years, £150 fee; C) 8.4% APR over 2 years, free early repayment. Make a table with the monthly payment, total cost and flexibility, show how you calculated it, and say which suits which borrower.",
+              "check": "Work out one monthly payment yourself before you trust the table."
             },
             {
               "title": "Forecast and scenario modelling",
               "link": "https://academy.claude.com/use-cases/forecast-scenarios",
               "kind": "Use case",
               "length": "10 min",
-              "why": "Three scenarios plus a memo of the assumptions."
+              "why": "Three scenarios plus a memo of the assumptions.",
+              "try": "Build three scenarios (base, upside, downside) for UK unsecured consumer lending over the next 12 months. For each, list the key assumptions (Bank Rate, unemployment, real wages), the expected growth range and a 3-sentence memo. Then tell me which assumption matters most and why.",
+              "check": "Read the thinking. Does the reasoning hold, or did Claude just sound confident?"
             },
             {
               "title": "Claude Whiteboards, Sheets and Data",
@@ -1185,7 +1219,9 @@
               "kind": "Claude on YouTube",
               "length": "",
               "why": "Launch video for Claude's data and sheets tools.",
-              "video": true
+              "video": true,
+              "try": "Create a small sample table of 12 months of loan applications and approvals for a made-up UK lender (label it as made up), chart the approval rate, and list the 3 things you would investigate first.",
+              "check": "Check one point on the chart against the table."
             }
           ]
         },
@@ -1199,14 +1235,18 @@
               "kind": "Tutorial",
               "length": "4 min",
               "why": "Hand Claude a whole task: folders, connectors, review.",
-              "video": true
+              "video": true,
+              "try": "Help me write a brief for my first delegated task: every Monday, a one-page summary of last week's UK consumer credit news from the FCA and Bank of England websites, with links. Include the goal, sources, format, what to leave out, and how I will check it.",
+              "check": "Before you use this, ask: what would make it wrong?"
             },
             {
               "title": "Introduction to Claude Cowork",
               "link": "https://academy.claude.com/courses/introduction-to-claude-cowork",
               "kind": "Course",
               "length": "14 lessons · 2.5 hr",
-              "why": "Workspaces, context, task loops and plugins."
+              "why": "Workspaces, context, task loops and plugins.",
+              "try": "Explain the difference between chatting with Claude and delegating a task in Claude Cowork, using two examples from a credit analyst's week. Then suggest which task I should delegate first and why.",
+              "check": "Did the connector pull what you actually needed, or just what was easy to find?"
             },
             {
               "title": "Claude Code 101",
@@ -1214,14 +1254,18 @@
               "kind": "YouTube playlist",
               "length": "9 short videos",
               "why": "Claude Code, the tool that builds these pages.",
-              "video": true
+              "video": true,
+              "try": "I'm not a developer. In plain English, explain what Claude Code does and suggest 3 small personal projects I could build with it (for example a news page or a price tracker), from easiest to hardest.",
+              "check": "Before you accept a change, ask Claude what it assumed."
             },
             {
               "title": "Building effective AI agents",
               "link": "https://www.anthropic.com/research/building-effective-agents",
               "kind": "Article",
               "length": "Anthropic",
-              "why": "Start simple: often you don't need an agent at all."
+              "why": "Start simple: often you don't need an agent at all.",
+              "try": "Using Anthropic's advice in 'Building effective agents', tell me whether each of these needs a single prompt, a fixed workflow or an agent: 1) a weekly credit news digest, 2) a monthly portfolio review, 3) replying to routine customer emails. Explain each choice in 2 sentences.",
+              "check": "Could a single prompt do this? Then you don't need an agent."
             }
           ]
         },
@@ -1234,28 +1278,36 @@
               "link": "https://academy.claude.com/courses/ai-fluency-framework-foundations",
               "kind": "Course",
               "length": "14 lessons · 4 hr",
-              "why": "Judge Claude's answers critically and improve them."
+              "why": "Judge Claude's answers critically and improve them.",
+              "try": "Teach me the 4D AI Fluency framework (Delegation, Description, Discernment, Diligence) in under 5 minutes, then give me one short exercise for each D based on work in UK consumer credit.",
+              "check": "Ask Claude what's missing from its answer, then check that yourself."
             },
             {
               "title": "What is sycophancy in AI?",
               "link": "https://academy.claude.com/tutorials/what-is-sycophancy-in-ai-models",
               "kind": "Tutorial",
               "length": "6 min",
-              "why": "How to stop the AI simply agreeing with you."
+              "why": "How to stop the AI simply agreeing with you.",
+              "try": "I believe UK consumer credit arrears will fall next year. Don't agree with me. Give me the strongest case against my view, the evidence that would prove me wrong, and where I could check it.",
+              "check": "If Claude simply agrees with you, ask for the strongest counter-argument."
             },
             {
               "title": "Intro to Projects",
               "link": "https://academy.claude.com/tutorials/intro-to-projects",
               "kind": "Tutorial",
               "length": "7 min",
-              "why": "Keep your files and instructions together for each topic."
+              "why": "Keep your files and instructions together for each topic.",
+              "try": "Help me set up a Claude Project for following the UK credit market. Draft the project instructions (under 150 words), suggest which files to add, and give me 3 starter prompts.",
+              "check": "Is your Project feeding Claude the right context, or just more context?"
             },
             {
               "title": "Teach Claude your way of working with skills",
               "link": "https://academy.claude.com/tutorials/teach-claude-your-way-of-working-using-skills",
               "kind": "Tutorial",
               "length": "10 min",
-              "why": "Package how you work so Claude applies it every time."
+              "why": "Package how you work so Claude applies it every time.",
+              "try": "Interview me one question at a time (5 questions) about how I like reports written: length, tone, structure, charts and sources. Then turn my answers into a short skill Claude can follow every time I ask for a report.",
+              "check": "Test the skill on a case it might get wrong."
             }
           ]
         },
@@ -1269,21 +1321,27 @@
               "kind": "Tutorial",
               "length": "4 min",
               "why": "Let tasks run on a schedule.",
-              "video": true
+              "video": true,
+              "try": "Design a weekly scheduled task for me: every Friday at 4pm, draft a one-page summary of the week's UK consumer credit news with links. Write the full instructions, and list 3 checks I should do before relying on it.",
+              "check": "When did you last check this workflow still produces good work?"
             },
             {
               "title": "Getting started with connectors",
               "link": "https://academy.claude.com/tutorials/getting-started-with-connectors",
               "kind": "Tutorial",
               "length": "4 min",
-              "why": "Link Claude to your calendar, email and other tools."
+              "why": "Link Claude to your calendar, email and other tools.",
+              "try": "Which connectors (for example calendar, email, files) would help me most as a credit analyst? For each, give one example request and one privacy point to think about before connecting it.",
+              "check": "Did the connector pull what you actually needed, or just what was easy to find?"
             },
             {
               "title": "Quickly prep for your week",
               "link": "https://academy.claude.com/use-cases/quickly-prep-for-your-week",
               "kind": "Use case",
               "length": "15 min",
-              "why": "Plan your week from your calendar and email."
+              "why": "Plan your week from your calendar and email.",
+              "try": "Write me a reusable Monday-morning prompt that turns my calendar and inbox into a prioritised plan for the week, with time blocks for deep work. Include the 2 questions you would ask me before making the plan.",
+              "check": "Compare the plan with your real calendar: did anything important get missed?"
             }
           ]
         },
@@ -1326,7 +1384,8 @@
               "name": "Anthropic",
               "must": "claude"
             }
-          ]
+          ],
+          "pool": 15
         }
       ]
     }

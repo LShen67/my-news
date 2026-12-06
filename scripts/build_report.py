@@ -855,7 +855,7 @@ ACADEMY_KIND = {"tutorials": "Tutorial", "courses": "Course", "use-cases": "Use 
 
 
 def block_learn(b):
-    keys = ("title", "link", "kind", "length", "video", "why")
+    keys = ("title", "link", "kind", "length", "video", "why", "try", "check")  # try: practice prompt; check: "Now question it"
     return {"steps": [{k: s[k] for k in keys if k in s} for s in b["steps"]]}
 
 
@@ -949,7 +949,8 @@ def block_learn_new(b):
             continue  # a video can be in more than one playlist, or uploaded twice
         lessons[l["link"]] = l
         titles.add(t)
-    return {"lessons": list(lessons.values())[: b.get("max", 6)], "checked": cache.get("checked", "")}
+    # The page shows the first `max` you haven't ticked; the rest refill the box as you tick or watch them
+    return {"lessons": list(lessons.values())[: b.get("pool", 15)], "show": b.get("max", 6), "checked": cache.get("checked", "")}
 
 
 HANDLERS = {"feed": block_feed, "search": block_search, "companies": block_companies,
