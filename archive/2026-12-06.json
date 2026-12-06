@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-12-06T19:54+00:00",
+ "updated": "2026-12-06T20:50+00:00",
  "sections": [
   {
    "name": "0. AI",
@@ -23,35 +23,35 @@
        "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
        "time": "2026-11-12T20:10:59+00:00",
        "channel": "Claude",
-       "views": 1140874
+       "views": 1142269
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
        "time": "2026-11-23T16:56:38+00:00",
        "channel": "Claude",
-       "views": 1032873
+       "views": 1037146
       },
       {
        "title": "Five brand new ways to use Claude at work",
        "link": "https://www.youtube.com/watch?v=t2Zo3YAJdj4",
        "time": "2026-11-18T18:39:05+00:00",
        "channel": "Claude",
-       "views": 624900
+       "views": 627162
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=qQ6M5neU2ew",
        "time": "2026-11-23T16:45:58+00:00",
        "channel": "Claude",
-       "views": 156833
+       "views": 157974
       },
       {
        "title": "Lessons from building agents on the Claude Platform",
        "link": "https://www.youtube.com/watch?v=8Aoq6mJeAXI",
        "time": "2026-11-24T17:01:50+00:00",
        "channel": "Claude",
-       "views": 98508
+       "views": 98530
       }
      ],
      "video": {
@@ -59,7 +59,7 @@
       "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
       "time": "2026-11-12T20:10:59+00:00",
       "channel": "Claude",
-      "views": 1140874
+      "views": 1142269
      },
      "name": "Claude",
      "type": "claude"
@@ -364,22 +364,22 @@
        "new": false
       },
       {
-       "title": "Equifax $100 mn settlement: 4 mn consumers eligible for payments up to $280",
-       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVFp2NDBzYXh0eWRiZk5GcFMycWNSVS1HX2Zlemp4QWR3Qlp3R2VlSUZVSFp1cm11TGl5aFhCZmpkUWRWbFpSRE9MRm95R1BTTjhUZnYySDRZc0o4RjE2dHRHWmUwalNCM2hlYThPY3ZfQlJGRHVmcWhQYTcyMEhaTmRIZmhOb01KQVlIc0lTMnZBQ0tPaFJwNUtLVzlLLUM2?oc=5",
-       "source": "Beinsure",
-       "summary": "",
-       "time": "2026-12-01T17:11:09+00:00",
-       "outlets": 1,
-       "new": false
-      },
-      {
        "title": "a revised offer from equifax wins over vedas board 2377742015",
        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUEJiRG5wTS1IUUhQeDd2NW5BSDl1SFM1WGxjMlV1cmU4bGNmd0swQ1RtSHVWdzdkSnhzbHU5bnN4cEVGYUs5VjhqV2VRMmhhbU9sd1BUaGtKM3RER1ltR0dMRGhNQnItRGtMbWNKSjdOMXBUVnJpTjliWHZFLXpNaDdIT3ZHcHVYUUxhTTZoYkJBcDdPUWRMTGkyc01ZaE9xTWQ1YlVLTGRMbWRO?oc=5",
        "source": "FOREX.com",
        "summary": "",
        "time": "2026-12-06T01:50:39+00:00",
        "outlets": 1,
-       "new": true,
+       "new": true
+      },
+      {
+       "title": "Equifax $100 mn settlement: 4 mn consumers eligible for payments up to $280",
+       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVFp2NDBzYXh0eWRiZk5GcFMycWNSVS1HX2Zlemp4QWR3Qlp3R2VlSUZVSFp1cm11TGl5aFhCZmpkUWRWbFpSRE9MRm95R1BTTjhUZnYySDRZc0o4RjE2dHRHWmUwalNCM2hlYThPY3ZfQlJGRHVmcWhQYTcyMEhaTmRIZmhOb01KQVlIc0lTMnZBQ0tPaFJwNUtLVzlLLUM2?oc=5",
+       "source": "Beinsure",
+       "summary": "",
+       "time": "2026-12-01T17:11:09+00:00",
+       "outlets": 1,
+       "new": false,
        "earlier": true
       },
       {
@@ -640,13 +640,23 @@
        "new": true
       },
       {
+       "title": "McLaren considering right of review request after \"disappointing\" Lando Norris penalty",
+       "link": "https://www.autosport.com/f1/news/mclaren-considering-right-of-review-request-after-disappointing-lando-norris-penalty/10881140/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+       "source": "Autosport",
+       "summary": "Despite Max Verstappen’s impressive victory in Abu Dhabi, McLaren appeared to have done just enough to secure third place in the Formula 1 constructors’ championship. Lando…",
+       "time": "2026-12-06T20:36:44+00:00",
+       "outlets": 2,
+       "new": true
+      },
+      {
        "title": "Verstappen reflects on emotional Abu Dhabi GP win: \"I thought GP was being sarcastic!\"",
        "link": "https://www.autosport.com/f1/news/max-verstappen-reflects-on-emotional-abu-dhabi-win-i-thought-gp-was-being-sarcastic/10881054/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
        "source": "Autosport",
        "summary": "Max Verstappen has won the Formula 1 Abu Dhabi Grand Prix for the sixth time, although this year’s victory ranks particularly highly for him. The Dutchman fought his way back to…",
        "time": "2026-12-06T16:09:32+00:00",
        "outlets": 2,
-       "new": true
+       "new": true,
+       "earlier": true
       },
       {
        "title": "George Russell defends Lando Norris pass as Abu Dhabi stewards investigation continues",
