@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-12-06T16:48+00:00",
+ "updated": "2026-12-06T17:45+00:00",
  "sections": [
   {
    "name": "0. AI",
@@ -23,35 +23,35 @@
        "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
        "time": "2026-11-12T20:10:59+00:00",
        "channel": "Claude",
-       "views": 1135890
+       "views": 1137138
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
        "time": "2026-11-23T16:56:38+00:00",
        "channel": "Claude",
-       "views": 1018819
+       "views": 1023372
       },
       {
        "title": "Five brand new ways to use Claude at work",
        "link": "https://www.youtube.com/watch?v=t2Zo3YAJdj4",
        "time": "2026-11-18T18:39:05+00:00",
        "channel": "Claude",
-       "views": 616318
+       "views": 618576
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=qQ6M5neU2ew",
        "time": "2026-11-23T16:45:58+00:00",
        "channel": "Claude",
-       "views": 152251
+       "views": 153550
       },
       {
        "title": "Lessons from building agents on the Claude Platform",
        "link": "https://www.youtube.com/watch?v=8Aoq6mJeAXI",
        "time": "2026-11-24T17:01:50+00:00",
        "channel": "Claude",
-       "views": 98361
+       "views": 98408
       }
      ],
      "video": {
@@ -59,7 +59,7 @@
       "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
       "time": "2026-11-12T20:10:59+00:00",
       "channel": "Claude",
-      "views": 1135890
+      "views": 1137138
      },
      "name": "Claude",
      "type": "claude"
@@ -87,7 +87,7 @@
       {
        "title": "UK’s ClearScore to Roll Out AI Agents to Help Users Tap Credit",
        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON0ozcDkzeVYtR1k1MEZiMHFKb2kxVjdIT05obHhVT0tqSFFsQ3JGc0ticy1vN2VpOUFULVNvTEZ6ckVBUHBXMTJXMEZmMmpSb01FSS11MjFtTWtjaDRxS09JYnVCWXIzOWcxVWdHUk9KbEZDT2Z6dEFlSllTM1ZDRTQzc2pnWDdLcGd4ODVrb2Npai1YaWdnWnNqMDlNdDN1VUJhcDJwZ2dJSWdWWEpKdl9OOA?oc=5",
-       "source": "Bloomberg.com",
+       "source": "Bloomberg",
        "summary": "",
        "time": "2026-12-01T07:00:00+00:00",
        "outlets": 1,
@@ -199,6 +199,16 @@
        "new": false
       },
       {
+       "title": "Monzo's new funding round to accelerate European expansion",
+       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOU8wQmpwVjRBR1ZkcVR2NDdtc2JOeGRsZWd1TEc3U1RLTWFDc1p4LUlvMVJScnFZM0NRb3NEWjZpX1pxYWFIeFRsdGZkakNzMnNBUVJRN244eUFRSFFzZ3FlUEFIV3JWVDJpcWJMaVAwcEZWYWg3ZXFJM3F3VmVtdnNYTEZiUVN1SUxkTVMzVQ?oc=5",
+       "source": "AOL.co.uk",
+       "summary": "",
+       "time": "2026-12-02T14:30:00+00:00",
+       "outlets": 2,
+       "tag": "Monzo",
+       "new": false
+      },
+      {
        "title": "Zilch Launches Zilch Pro Premium Tier Featuring Free Railcard and 4% Cashback",
        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV3NDRVgwa2szV1QwaXN1WGpnV1NkSDdyWWZDbDJjMHMzWWFuOXFrWEFaaENaY2gzMGYxenloWFNTNGdCZDVLOVNKb0Y1by1pMWliVXRJRDdnUm43LVFQVkZtWldzRFFDNjRjOFBXMHpHNXprVGRRNVhFNEFRbUxFN2UxdXViV3hYNG5Zb2pCNkY5RHhUb0JVSEx6QjJEdkhaRnVaVHU4RTRHQnpJWmNUWWxPWQ?oc=5",
        "source": "FF News",
@@ -207,17 +217,6 @@
        "outlets": 1,
        "tag": "Zilch",
        "new": false
-      },
-      {
-       "title": "Monzo's new funding round to accelerate European expansion",
-       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOU8wQmpwVjRBR1ZkcVR2NDdtc2JOeGRsZWd1TEc3U1RLTWFDc1p4LUlvMVJScnFZM0NRb3NEWjZpX1pxYWFIeFRsdGZkakNzMnNBUVJRN244eUFRSFFzZ3FlUEFIV3JWVDJpcWJMaVAwcEZWYWg3ZXFJM3F3VmVtdnNYTEZiUVN1SUxkTVMzVQ?oc=5",
-       "source": "AOL.co.uk",
-       "summary": "",
-       "time": "2026-12-02T14:30:00+00:00",
-       "outlets": 2,
-       "tag": "Monzo",
-       "new": false,
-       "earlier": true
       }
      ],
      "note": "No news in the last 14 days for: Abound, Fluro, 118 118 Money, Capital One UK, Upcredit, Carmoola, Vanquis, NewDay, Intriva",
@@ -354,22 +353,22 @@
        "new": false
       },
       {
-       "title": "a revised offer from equifax wins over vedas board 2377742015",
-       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUEJiRG5wTS1IUUhQeDd2NW5BSDl1SFM1WGxjMlV1cmU4bGNmd0swQ1RtSHVWdzdkSnhzbHU5bnN4cEVGYUs5VjhqV2VRMmhhbU9sd1BUaGtKM3RER1ltR0dMRGhNQnItRGtMbWNKSjdOMXBUVnJpTjliWHZFLXpNaDdIT3ZHcHVYUUxhTTZoYkJBcDdPUWRMTGkyc01ZaE9xTWQ1YlVLTGRMbWRO?oc=5",
-       "source": "FOREX.com",
-       "summary": "",
-       "time": "2026-12-06T01:50:39+00:00",
-       "outlets": 1,
-       "new": true
-      },
-      {
        "title": "Equifax $100 mn settlement: 4 mn consumers eligible for payments up to $280",
        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVFp2NDBzYXh0eWRiZk5GcFMycWNSVS1HX2Zlemp4QWR3Qlp3R2VlSUZVSFp1cm11TGl5aFhCZmpkUWRWbFpSRE9MRm95R1BTTjhUZnYySDRZc0o4RjE2dHRHWmUwalNCM2hlYThPY3ZfQlJGRHVmcWhQYTcyMEhaTmRIZmhOb01KQVlIc0lTMnZBQ0tPaFJwNUtLVzlLLUM2?oc=5",
        "source": "Beinsure",
        "summary": "",
        "time": "2026-12-01T17:11:09+00:00",
        "outlets": 1,
-       "new": false,
+       "new": false
+      },
+      {
+       "title": "a revised offer from equifax wins over vedas board 2377742015",
+       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUEJiRG5wTS1IUUhQeDd2NW5BSDl1SFM1WGxjMlV1cmU4bGNmd0swQ1RtSHVWdzdkSnhzbHU5bnN4cEVGYUs5VjhqV2VRMmhhbU9sd1BUaGtKM3RER1ltR0dMRGhNQnItRGtMbWNKSjdOMXBUVnJpTjliWHZFLXpNaDdIT3ZHcHVYUUxhTTZoYkJBcDdPUWRMTGkyc01ZaE9xTWQ1YlVLTGRMbWRO?oc=5",
+       "source": "FOREX.com",
+       "summary": "",
+       "time": "2026-12-06T01:50:39+00:00",
+       "outlets": 1,
+       "new": true,
        "earlier": true
       },
       {
@@ -736,7 +735,7 @@
        "title": "Fulham come from behind twice for battling point as boos ring out at Everton",
        "link": "https://www.theguardian.com/football/2026/dec/06/everton-fulham-premier-league-match-report",
        "source": "The Guardian",
-       "summary": "David Moyes glared at the South Stand of Hill Dickinson Stadium with an icy stare. His Everton team may have dominated Fulham but the home end was not in the mood for applause…",
+       "summary": "David Moyes glared at the South Stand of Hill Dickinson Stadium with an icy stare. His Everton team had dominated Fulham but the home end was not in the mood for applause after…",
        "time": "2026-12-06T16:15:59+00:00",
        "outlets": 2,
        "new": true
@@ -762,11 +761,11 @@
       }
      ],
      "next": {
-      "what": "Everton (A)",
-      "home": "Everton",
-      "away": "Fulham",
-      "where": "Hill Dickinson Stadium",
-      "time": "2026-12-06T14:00:00Z"
+      "what": "Brentford (H)",
+      "home": "Fulham",
+      "away": "Brentford",
+      "where": "Craven Cottage",
+      "time": "2026-12-12T15:00:00Z"
      },
      "standing": {
       "text": "Premier League: 16th of 20 · 12 pts from 13 games (goal difference -3)"
@@ -957,13 +956,23 @@
        "new": false
       },
       {
+       "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+       "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News",
+       "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+       "time": "2026-12-04T21:14:42+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "FTSE 100 ends flat at record high as industrial gains offset banks, energy drag",
        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQanVWekt2Ml8ySUZ1NEhTZWVBcXlFdHloVlU0NnJBVkpSRzVIY242NUhxa05QQXF5R3BDZGh6aHdoRUxmX0JvQXplQ2lBZlNhaEhUWXdBc18xLXNmVEVFLU5sV3RYUmF4RTdEc20yLXdnZlA0QW5iOFBocFJwbDNUcU5TR3owempWVlROMGl5eXJqWmlKZEl3TnNEYmw1RFFiUDA0aFA2RmwtdE9yTmNOXzJFakE1dDQ?oc=5",
        "source": "Reuters",
        "summary": "",
        "time": "2026-12-03T17:35:29+00:00",
        "outlets": 2,
-       "new": false
+       "new": false,
+       "earlier": true
       },
       {
        "title": "FTSE 100 reaches 11,000 milestone for first time",
@@ -982,7 +991,9 @@
    ]
   }
  ],
- "kept": [],
+ "kept": [
+  "Lenders"
+ ],
  "tips": {
   "claude": {
    "tip": "Ask Claude to create real files: Excel spreadsheets with working formulas, Word documents, PowerPoint decks or PDFs you can download straight away.",
