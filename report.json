@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-12-06T21:47+00:00",
+ "updated": "2026-12-06T22:21+00:00",
  "sections": [
   {
    "name": "0. AI",
@@ -23,28 +23,28 @@
        "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
        "time": "2026-11-12T20:10:59+00:00",
        "channel": "Claude",
-       "views": 1143770
+       "views": 1144652
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
        "time": "2026-11-23T16:56:38+00:00",
        "channel": "Claude",
-       "views": 1041562
+       "views": 1043363
       },
       {
        "title": "Five brand new ways to use Claude at work",
        "link": "https://www.youtube.com/watch?v=t2Zo3YAJdj4",
        "time": "2026-11-18T18:39:05+00:00",
        "channel": "Claude",
-       "views": 629572
+       "views": 630357
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=qQ6M5neU2ew",
        "time": "2026-11-23T16:45:58+00:00",
        "channel": "Claude",
-       "views": 159087
+       "views": 159486
       },
       {
        "title": "Lessons from building agents on the Claude Platform",
@@ -59,7 +59,7 @@
       "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
       "time": "2026-11-12T20:10:59+00:00",
       "channel": "Claude",
-      "views": 1143770
+      "views": 1144652
      },
      "name": "Claude",
      "type": "claude"
@@ -626,6 +626,12 @@
        "channel": "Sky Sports Premier League"
       },
       {
+       "title": "King Kenny Levels Late 👑 | Everton 2-2 Fulham | Premier League Highlights",
+       "link": "https://www.youtube.com/watch?v=7YsiJuINmYc",
+       "time": "2026-12-06T22:00:14+00:00",
+       "channel": "Fulham FC"
+      },
+      {
        "title": "Rodrigo Strike Earns The Point 🇧🇷 | Tottenham Hotspur 1-1 Fulham | Premier League Highlights",
        "link": "https://www.youtube.com/watch?v=n5ScniZlmJM",
        "time": "2026-12-04T02:00:11+00:00",
@@ -647,7 +653,7 @@
    "name": "4. Short-term interests",
    "blocks": [
     {
-     "updated": "2026-12-06T18:50+00:00",
+     "updated": "2026-12-06T22:21+00:00",
      "items": [
       {
        "id": "smeg-klf03",
@@ -668,7 +674,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-06T18:50+00:00",
+       "checked": "2026-12-06T22:21+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 109.48,
@@ -701,7 +707,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-06T18:50+00:00",
+       "checked": "2026-12-06T22:21+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 2399.0,
@@ -729,7 +735,7 @@
         "Reiss"
        ],
        "errors": [],
-       "checked": "2026-12-06T18:50+00:00",
+       "checked": "2026-12-06T22:21+00:00",
        "alerted_price": null,
        "history": {}
       },
@@ -752,7 +758,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-06T18:50+00:00",
+       "checked": "2026-12-06T22:21+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 60.0,
@@ -811,6 +817,180 @@
      ],
      "name": "Markets",
      "type": "feed"
+    }
+   ]
+  },
+  {
+   "name": "6. Learn Claude",
+   "blocks": [
+    {
+     "steps": [
+      {
+       "title": "Getting started with Claude",
+       "link": "https://academy.claude.com/tutorials/getting-started-with-claude",
+       "kind": "Tutorial",
+       "length": "5 min",
+       "why": "Your first prompt, then a task using your own files."
+      },
+      {
+       "title": "Claude 101",
+       "link": "https://academy.claude.com/courses/claude-101",
+       "kind": "Course",
+       "length": "13 lessons · 2.5 hr",
+       "why": "From prompting to Projects, skills and connected tools."
+      },
+      {
+       "title": "Five brand new ways to use Claude at work",
+       "link": "https://www.youtube.com/watch?v=t2Zo3YAJdj4",
+       "kind": "Claude on YouTube",
+       "length": "",
+       "video": true,
+       "why": "Quick tour of new ways to use Claude at work."
+      }
+     ],
+     "name": "1. Start here",
+     "type": "learn"
+    },
+    {
+     "steps": [
+      {
+       "title": "Compare and analyse competing options",
+       "link": "https://academy.claude.com/use-cases/compare-and-analyze-competing-options",
+       "kind": "Use case",
+       "length": "15 min",
+       "why": "Turn uploaded proposals into a comparison spreadsheet."
+      },
+      {
+       "title": "Forecast and scenario modelling",
+       "link": "https://academy.claude.com/use-cases/forecast-scenarios",
+       "kind": "Use case",
+       "length": "10 min",
+       "why": "Three scenarios plus a memo of the assumptions."
+      },
+      {
+       "title": "Claude Whiteboards, Sheets and Data",
+       "link": "https://www.youtube.com/watch?v=YewAJPawE7I",
+       "kind": "Claude on YouTube",
+       "length": "",
+       "video": true,
+       "why": "Launch video for Claude's data and sheets tools."
+      }
+     ],
+     "name": "2. Analysis",
+     "type": "learn"
+    },
+    {
+     "steps": [
+      {
+       "title": "Delegating your first task in Cowork",
+       "link": "https://academy.claude.com/tutorials/delegating-your-first-task-in-claude-cowork",
+       "kind": "Tutorial",
+       "length": "4 min",
+       "video": true,
+       "why": "Hand Claude a whole task: folders, connectors, review."
+      },
+      {
+       "title": "Introduction to Claude Cowork",
+       "link": "https://academy.claude.com/courses/introduction-to-claude-cowork",
+       "kind": "Course",
+       "length": "14 lessons · 2.5 hr",
+       "why": "Workspaces, context, task loops and plugins."
+      },
+      {
+       "title": "Claude Code 101",
+       "link": "https://www.youtube.com/playlist?list=PLmWCw1CzcFilebjK89WLb5cAvM8K0cLB3",
+       "kind": "YouTube playlist",
+       "length": "9 short videos",
+       "video": true,
+       "why": "Claude Code, the tool that builds these pages."
+      },
+      {
+       "title": "Building effective AI agents",
+       "link": "https://www.anthropic.com/research/building-effective-agents",
+       "kind": "Article",
+       "length": "Anthropic",
+       "why": "Start simple: often you don't need an agent at all."
+      }
+     ],
+     "name": "3. Agents that do the work",
+     "type": "learn"
+    },
+    {
+     "steps": [
+      {
+       "title": "AI Fluency: Framework and foundations",
+       "link": "https://academy.claude.com/courses/ai-fluency-framework-foundations",
+       "kind": "Course",
+       "length": "14 lessons · 4 hr",
+       "why": "Judge Claude's answers critically and improve them."
+      },
+      {
+       "title": "What is sycophancy in AI?",
+       "link": "https://academy.claude.com/tutorials/what-is-sycophancy-in-ai-models",
+       "kind": "Tutorial",
+       "length": "6 min",
+       "why": "How to stop the AI simply agreeing with you."
+      },
+      {
+       "title": "Intro to Projects",
+       "link": "https://academy.claude.com/tutorials/intro-to-projects",
+       "kind": "Tutorial",
+       "length": "7 min",
+       "why": "Keep your files and instructions together for each topic."
+      },
+      {
+       "title": "Teach Claude your way of working with skills",
+       "link": "https://academy.claude.com/tutorials/teach-claude-your-way-of-working-using-skills",
+       "kind": "Tutorial",
+       "length": "10 min",
+       "why": "Package how you work so Claude applies it every time."
+      }
+     ],
+     "name": "4. Build your thinking, get challenged",
+     "type": "learn"
+    },
+    {
+     "steps": [
+      {
+       "title": "Delegating and scheduling tasks in Cowork",
+       "link": "https://academy.claude.com/tutorials/delegating-and-scheduling-tasks-in-claude-cowork",
+       "kind": "Tutorial",
+       "length": "4 min",
+       "video": true,
+       "why": "Let tasks run on a schedule."
+      },
+      {
+       "title": "Getting started with connectors",
+       "link": "https://academy.claude.com/tutorials/getting-started-with-connectors",
+       "kind": "Tutorial",
+       "length": "4 min",
+       "why": "Link Claude to your calendar, email and other tools."
+      },
+      {
+       "title": "Quickly prep for your week",
+       "link": "https://academy.claude.com/use-cases/quickly-prep-for-your-week",
+       "kind": "Use case",
+       "length": "15 min",
+       "why": "Plan your week from your calendar and email."
+      }
+     ],
+     "name": "5. Automate responses and reminders",
+     "type": "learn"
+    },
+    {
+     "lessons": [
+      {
+       "title": "Fable 5.2 or Opus? When to use each model in Claude Code",
+       "link": "https://www.youtube.com/watch?v=C33hJGt-ySg",
+       "kind": "",
+       "source": "Claude on YouTube · Building with Claude",
+       "date": "2026-11-11",
+       "video": true
+      }
+     ],
+     "checked": "2026-12-06",
+     "name": "New to try",
+     "type": "learn_new"
     }
    ]
   }

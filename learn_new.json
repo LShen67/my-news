@@ -1,0 +1,549 @@
+{
+ "checked": "2026-12-06",
+ "seen": {
+  "https://academy.claude.com/courses/ai-capabilities-and-limitations": {
+   "found": "",
+   "kind": "Course",
+   "length": "3.5 hr",
+   "title": "AI capabilities and limitations"
+  },
+  "https://academy.claude.com/courses/ai-fluency-for-builders": {
+   "found": "",
+   "kind": "Course",
+   "length": "",
+   "title": "AI Fluency for builders"
+  },
+  "https://academy.claude.com/courses/ai-fluency-for-creative-work": {
+   "found": "",
+   "kind": "Course",
+   "length": "",
+   "title": "AI Fluency for creative work"
+  },
+  "https://academy.claude.com/courses/ai-fluency-for-educators": {
+   "found": "",
+   "kind": "Course",
+   "length": "",
+   "title": "AI Fluency for educators"
+  },
+  "https://academy.claude.com/courses/ai-fluency-for-k-12-educators": {
+   "found": "",
+   "kind": "Course",
+   "length": "",
+   "title": "AI Fluency for pK–12 educators"
+  },
+  "https://academy.claude.com/courses/ai-fluency-for-nonprofits": {
+   "found": "",
+   "kind": "Course",
+   "length": "",
+   "title": "AI Fluency for nonprofits"
+  },
+  "https://academy.claude.com/courses/ai-fluency-for-pk-12-train-the-trainer": {
+   "found": "",
+   "kind": "Course",
+   "length": "",
+   "title": "AI Fluency for pK–12 Train the Trainer"
+  },
+  "https://academy.claude.com/courses/ai-fluency-for-small-businesses": {
+   "found": "",
+   "kind": "Course",
+   "length": "",
+   "title": "AI Fluency for small businesses"
+  },
+  "https://academy.claude.com/courses/ai-fluency-for-students": {
+   "found": "",
+   "kind": "Course",
+   "length": "",
+   "title": "AI Fluency for students"
+  },
+  "https://academy.claude.com/courses/ai-fluency-framework-foundations": {
+   "found": "",
+   "kind": "Course",
+   "length": "4 hr",
+   "title": "AI Fluency: Framework and foundations"
+  },
+  "https://academy.claude.com/courses/ai-native-sdlc-playbook": {
+   "found": "",
+   "kind": "Course",
+   "length": "1.5 hr",
+   "title": "The AI-native SDLC playbook"
+  },
+  "https://academy.claude.com/courses/building-effective-human-agent-teams": {
+   "found": "",
+   "kind": "Course",
+   "length": "45 min",
+   "title": "Building effective human-agent teams (beta)"
+  },
+  "https://academy.claude.com/courses/building-with-the-claude-api": {
+   "found": "",
+   "kind": "Course",
+   "length": "9 hr",
+   "title": "Building with the Claude API"
+  },
+  "https://academy.claude.com/courses/claude-101": {
+   "found": "",
+   "kind": "Course",
+   "length": "2.5 hr",
+   "title": "Claude 101"
+  },
+  "https://academy.claude.com/courses/claude-code-101": {
+   "found": "",
+   "kind": "Course",
+   "length": "1.5 hr",
+   "title": "Claude Code 101"
+  },
+  "https://academy.claude.com/courses/claude-code-in-action": {
+   "found": "",
+   "kind": "Course",
+   "length": "1 hr",
+   "title": "Claude Code in action"
+  },
+  "https://academy.claude.com/courses/claude-platform-101": {
+   "found": "",
+   "kind": "Course",
+   "length": "1.5 hr",
+   "title": "Claude Platform 101"
+  },
+  "https://academy.claude.com/courses/claude-with-amazon-bedrock": {
+   "found": "",
+   "kind": "Course",
+   "length": "8 hr",
+   "title": "Claude with Amazon Bedrock"
+  },
+  "https://academy.claude.com/courses/claude-with-google-cloud-s-vertex-ai": {
+   "found": "",
+   "kind": "Course",
+   "length": "8.5 hr",
+   "title": "Claude on Google Cloud"
+  },
+  "https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence": {
+   "found": "",
+   "kind": "Course",
+   "length": "2.5 hr",
+   "title": "Deploying Claude Enterprise with confidence: The five decisions that shape your rollout"
+  },
+  "https://academy.claude.com/courses/introduction-to-agent-skills": {
+   "found": "",
+   "kind": "Course",
+   "length": "1 hr",
+   "title": "Introduction to agent skills"
+  },
+  "https://academy.claude.com/courses/introduction-to-claude-cowork": {
+   "found": "",
+   "kind": "Course",
+   "length": "2.5 hr",
+   "title": "Introduction to Claude Cowork"
+  },
+  "https://academy.claude.com/courses/introduction-to-claude-tag": {
+   "found": "",
+   "kind": "Course",
+   "length": "2.5 hr",
+   "title": "Introduction to Claude Tag"
+  },
+  "https://academy.claude.com/courses/introduction-to-evals": {
+   "found": "",
+   "kind": "Course",
+   "length": "1 hr",
+   "title": "Introduction to evals"
+  },
+  "https://academy.claude.com/courses/introduction-to-model-context-protocol": {
+   "found": "",
+   "kind": "Course",
+   "length": "1 hr",
+   "title": "Introduction to Model Context Protocol"
+  },
+  "https://academy.claude.com/courses/introduction-to-subagents": {
+   "found": "",
+   "kind": "Course",
+   "length": "45 min",
+   "title": "Introduction to subagents"
+  },
+  "https://academy.claude.com/courses/model-context-protocol-advanced-topics": {
+   "found": "",
+   "kind": "Course",
+   "length": "1.5 hr",
+   "title": "Model Context Protocol: Advanced topics"
+  },
+  "https://academy.claude.com/courses/teaching-ai-fluency": {
+   "found": "",
+   "kind": "Course",
+   "length": "",
+   "title": "For facilitators"
+  },
+  "https://academy.claude.com/courses/tool-use-with-the-messages-api": {
+   "found": "",
+   "kind": "Course",
+   "length": "1.5 hr",
+   "title": "Tool use with the Messages API"
+  },
+  "https://academy.claude.com/tutorials/a-discussion-guide-for-the-ai-fluency-index": {
+   "found": "",
+   "kind": "Tutorial",
+   "length": "10 min",
+   "title": "A discussion guide for the AI Fluency Index"
+  },
+  "https://academy.claude.com/tutorials/best-practices-using-claude-tag": {
+   "found": "",
+   "kind": "Tutorial",
+   "length": "10 min",
+   "title": "Best practices for using Claude Tag"
+  },
+  "https://academy.claude.com/tutorials/build-custom-artifacts-with-claude": {
+   "found": "",
+   "kind": "Tutorial",
+   "length": "9 min",
+   "title": "Build and share tools in Claude with custom artifacts"
+  },
+  "https://academy.claude.com/tutorials/building-a-powerpoint-with-claude": {
+   "found": "",
+   "kind": "Tutorial",
+   "length": "4 min",
+   "title": "Building a PowerPoint with Claude"
+  },
+  "https://academy.claude.com/tutorials/can-you-trust-what-ai-tells-you": {
+   "found": "",
+   "kind": "Tutorial",
+   "length": "5 min",
+   "title": "Can you trust what AI tells you?"
+  },
+  "https://academy.claude.com/tutorials/choosing-a-claude-model-for-work": {
+   "found": "",
+   "kind": "Tutorial",
+   "length": "7 min",
+   "title": "Choosing a Claude model for work"
+  },
+  "https://academy.claude.com/tutorials/choosing-between-claude-cowork-or-chat": {
+   "found": "",
+   "kind": "Tutorial",
+   "length": "5 min",
+   "title": "Choosing between Claude Cowork or Chat"
+  },
+  "https://academy.claude.com/tutorials/configuration-and-multi-file-skills": {
+   "found": "",
+   "kind": "Tutorial",
+   "length": "4 min",
+   "title": "Configuration and multi-file skills"
+  },
+  "https://academy.claude.com/tutorials/creating-your-first-skill": {
+   "found": "",
+   "kind": "Tutorial",
+   "length": "4 min",
+   "title": "Creating your first skill"
+  },
+  "https://academy.claude.com/tutorials/customize-claude-cowork": {
+   "found": "",
+   "kind": "Tutorial",
+   "length": "7 min",
+   "title": "Customize Claude"
+  },
+  "https://academy.claude.com/tutorials/delegating-and-scheduling-tasks-in-claude-cowork": {
+   "found": "",
+   "kind": "Tutorial",
+   "length": "4 min",
+   "title": "Delegating and scheduling tasks in Claude Cowork"
+  },
+  "https://academy.claude.com/tutorials/delegating-your-first-task-in-claude-cowork": {
+   "found": "",
+   "kind": "Tutorial",
+   "length": "4 min",
+   "title": "Delegating your first task in Claude Cowork"
+  },
+  "https://academy.claude.com/tutorials/discernment-toolkit": {
+   "found": "",
+   "kind": "Tutorial",
+   "length": "10 min",
+   "title": "Anthropic Education Report: How people check Claude's work"
+  },
+  "https://academy.claude.com/tutorials/get-started-in-claude-cowork-in-three-steps": {
+   "found": "",
+   "kind": "Tutorial",
+   "length": "4 min",
+   "title": "Get started in Claude Cowork in three steps"
+  },
+  "https://academy.claude.com/tutorials/getting-good-at-claude-a-research-backed-curriculum": {
+   "found": "",
+   "kind": "Tutorial",
+   "length": "6 min",
+   "title": "Getting good at Claude: A research-backed curriculum"
+  },
+  "https://academy.claude.com/tutorials/getting-started-with-claude": {
+   "found": "",
+   "kind": "Tutorial",
+   "length": "5 min",
+   "title": "Getting started with Claude"
+  },
+  "https://academy.claude.com/tutorials/getting-started-with-claude-in-excel": {
+   "found": "",
+   "kind": "Tutorial",
+   "length": "7 min",
+   "title": "Getting started with Claude in Excel"
+  },
+  "https://academy.claude.com/tutorials/getting-started-with-claude-security": {
+   "found": "",
+   "kind": "Tutorial",
+   "length": "8 min",
+   "title": "Getting started with Claude Security"
+  },
+  "https://academy.claude.com/tutorials/getting-started-with-connectors": {
+   "found": "",
+   "kind": "Tutorial",
+   "length": "4 min",
+   "title": "Getting started with connectors"
+  },
+  "https://academy.claude.com/tutorials/how-to-customize-plugins-in-cowork": {
+   "found": "",
+   "kind": "Tutorial",
+   "length": "6 min",
+   "title": "How to customize plugins in Claude"
+  },
+  "https://academy.claude.com/tutorials/intro-to-projects": {
+   "found": "",
+   "kind": "Tutorial",
+   "length": "7 min",
+   "title": "Intro to Projects"
+  },
+  "https://academy.claude.com/tutorials/one-request-a-workflow-or-an-agent": {
+   "found": "",
+   "kind": "Tutorial",
+   "length": "10 min",
+   "title": "One request, a workflow, or an agent"
+  },
+  "https://academy.claude.com/tutorials/parametric-memory-and-context": {
+   "found": "",
+   "kind": "Tutorial",
+   "length": "20 min",
+   "title": "How context affects Claude's performance and cost"
+  },
+  "https://academy.claude.com/tutorials/set-up-claude-in-amazon-bedrock": {
+   "found": "",
+   "kind": "Tutorial",
+   "length": "25 min",
+   "title": "Set up Claude in Amazon Bedrock"
+  },
+  "https://academy.claude.com/tutorials/set-up-claude-on-google-cloud-anthropic-managed": {
+   "found": "",
+   "kind": "Tutorial",
+   "length": "30 min",
+   "title": "Set up Claude on Google Cloud (Anthropic managed)"
+  },
+  "https://academy.claude.com/tutorials/set-up-claude-on-google-cloud-google-managed": {
+   "found": "",
+   "kind": "Tutorial",
+   "length": "20 min",
+   "title": "Set up Claude on Google Cloud (Google managed)"
+  },
+  "https://academy.claude.com/tutorials/sharing-skills": {
+   "found": "",
+   "kind": "Tutorial",
+   "length": "4 min",
+   "title": "Sharing skills"
+  },
+  "https://academy.claude.com/tutorials/simplify-your-browsing-experience-with-claude-for-chrome": {
+   "found": "",
+   "kind": "Tutorial",
+   "length": "15 min",
+   "title": "Simplify your browsing experience with Claude in Chrome"
+  },
+  "https://academy.claude.com/tutorials/stream-a-reply-as-it-arrives": {
+   "found": "",
+   "kind": "Tutorial",
+   "length": "10 min",
+   "title": "Stream Claude's replies into your app"
+  },
+  "https://academy.claude.com/tutorials/teach-claude-your-way-of-working-using-skills": {
+   "found": "",
+   "kind": "Tutorial",
+   "length": "10 min",
+   "title": "Teach Claude your way of working using skills"
+  },
+  "https://academy.claude.com/tutorials/the-4-ds-of-ai-fluency-behavioral-indicators": {
+   "found": "",
+   "kind": "Tutorial",
+   "length": "5 min",
+   "title": "The 4 Ds of AI Fluency — Behavioral Indicators"
+  },
+  "https://academy.claude.com/tutorials/the-ai-fluency-index": {
+   "found": "",
+   "kind": "Tutorial",
+   "length": "10 min",
+   "title": "Anthropic Education Report: The AI Fluency Index"
+  },
+  "https://academy.claude.com/tutorials/tokens-and-embeddings": {
+   "found": "",
+   "kind": "Tutorial",
+   "length": "15 min",
+   "title": "Tokens: why some inputs cost more than others"
+  },
+  "https://academy.claude.com/tutorials/troubleshooting-skills": {
+   "found": "",
+   "kind": "Tutorial",
+   "length": "4 min",
+   "title": "Troubleshooting skills"
+  },
+  "https://academy.claude.com/tutorials/using-claude-code-remote-control": {
+   "found": "",
+   "kind": "Tutorial",
+   "length": "3 min",
+   "title": "Using Claude Code Remote Control"
+  },
+  "https://academy.claude.com/tutorials/using-claude-design-for-presentations-and-slide-decks": {
+   "found": "",
+   "kind": "Tutorial",
+   "length": "10 min",
+   "title": "Making slides and presentations with Claude"
+  },
+  "https://academy.claude.com/tutorials/what-are-skills": {
+   "found": "",
+   "kind": "Tutorial",
+   "length": "3 min",
+   "title": "What are skills?"
+  },
+  "https://academy.claude.com/tutorials/what-does-ai-know-about-me": {
+   "found": "",
+   "kind": "Tutorial",
+   "length": "5 min",
+   "title": "What does AI know about me?"
+  },
+  "https://academy.claude.com/tutorials/what-happens-when-you-talk-to-ai": {
+   "found": "",
+   "kind": "Tutorial",
+   "length": "5 min",
+   "title": "What happens when you talk to AI?"
+  },
+  "https://academy.claude.com/tutorials/what-is-claude-managed-agents": {
+   "found": "",
+   "kind": "Tutorial",
+   "length": "4 min",
+   "title": "What is Claude Managed Agents?"
+  },
+  "https://academy.claude.com/tutorials/what-is-sycophancy-in-ai-models": {
+   "found": "",
+   "kind": "Tutorial",
+   "length": "6 min",
+   "title": "What is sycophancy in AI models?"
+  },
+  "https://academy.claude.com/tutorials/writing-an-ai-diligence-statement": {
+   "found": "",
+   "kind": "Tutorial",
+   "length": "15 min",
+   "title": "Writing an AI diligence statement"
+  },
+  "https://academy.claude.com/use-cases/account-research-brief": {
+   "found": "",
+   "kind": "Use case",
+   "length": "10 min",
+   "title": "Account research"
+  },
+  "https://academy.claude.com/use-cases/analyze-patterns-in-user-feedback": {
+   "found": "",
+   "kind": "Use case",
+   "length": "15 min",
+   "title": "Analyze patterns in user feedback"
+  },
+  "https://academy.claude.com/use-cases/answer-requests-in-the-it-help-channel": {
+   "found": "",
+   "kind": "Use case",
+   "length": "10 min",
+   "title": "Answer requests in the IT help channel"
+  },
+  "https://academy.claude.com/use-cases/build-a-daily-briefing-across-your-tools": {
+   "found": "",
+   "kind": "Use case",
+   "length": "15 min",
+   "title": "Build a daily briefing across your tools"
+  },
+  "https://academy.claude.com/use-cases/chart-a-metric-from-your-data-warehouse": {
+   "found": "",
+   "kind": "Use case",
+   "length": "10 min",
+   "title": "Chart a metric from your data warehouse"
+  },
+  "https://academy.claude.com/use-cases/clean-up-promotional-emails": {
+   "found": "",
+   "kind": "Use case",
+   "length": "15 min",
+   "title": "Clean up promotional emails"
+  },
+  "https://academy.claude.com/use-cases/compare-and-analyze-competing-options": {
+   "found": "",
+   "kind": "Use case",
+   "length": "15 min",
+   "title": "Compare and analyze competing options"
+  },
+  "https://academy.claude.com/use-cases/compare-products-across-sites": {
+   "found": "",
+   "kind": "Use case",
+   "length": "15 min",
+   "title": "Compare products across sites"
+  },
+  "https://academy.claude.com/use-cases/create-a-custom-webpage": {
+   "found": "",
+   "kind": "Use case",
+   "length": "15 min",
+   "title": "Create a custom webpage"
+  },
+  "https://academy.claude.com/use-cases/explore-what-claude-can-do-for-you": {
+   "found": "",
+   "kind": "Use case",
+   "length": "15 min",
+   "title": "Explore what Claude can do for you"
+  },
+  "https://academy.claude.com/use-cases/forecast-scenarios": {
+   "found": "",
+   "kind": "Use case",
+   "length": "10 min",
+   "title": "Forecast & scenario modeling"
+  },
+  "https://academy.claude.com/use-cases/incident-postmortem": {
+   "found": "",
+   "kind": "Use case",
+   "length": "10 min",
+   "title": "Draft the incident postmortem"
+  },
+  "https://academy.claude.com/use-cases/meeting-notes-and-filed-tasks-from-a-call-transcript": {
+   "found": "",
+   "kind": "Use case",
+   "length": "10 min",
+   "title": "Create meeting notes and tasks from a call transcript"
+  },
+  "https://academy.claude.com/use-cases/on-brand-content": {
+   "found": "",
+   "kind": "Use case",
+   "length": "10 min",
+   "title": "Create on-brand content"
+  },
+  "https://academy.claude.com/use-cases/organize-files-by-whats-in-them": {
+   "found": "",
+   "kind": "Use case",
+   "length": "15 min",
+   "title": "Organize files across your desktop"
+  },
+  "https://academy.claude.com/use-cases/pull-deal-and-account-state": {
+   "found": "",
+   "kind": "Use case",
+   "length": "10 min",
+   "title": "Answer deal and account questions from the CRM"
+  },
+  "https://academy.claude.com/use-cases/quickly-prep-for-your-week": {
+   "found": "",
+   "kind": "Use case",
+   "length": "15 min",
+   "title": "Quickly prep for your week"
+  },
+  "https://academy.claude.com/use-cases/turn-research-into-presentations": {
+   "found": "",
+   "kind": "Use case",
+   "length": "15 min",
+   "title": "Turn research into presentations"
+  }
+ },
+ "videos": [
+  {
+   "date": "2026-11-11",
+   "kind": "",
+   "link": "https://www.youtube.com/watch?v=C33hJGt-ySg",
+   "source": "Claude on YouTube · Building with Claude",
+   "title": "Fable 5.2 or Opus? When to use each model in Claude Code",
+   "video": true
+  }
+ ]
+}
