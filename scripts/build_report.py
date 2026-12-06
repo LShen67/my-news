@@ -847,8 +847,98 @@ def block_prices(b):
     return {}
 
 
+# Learn Claude: a step-by-step list from report_config.json (ticks are saved in the browser), plus
+# "New to try": lessons that newly appear on Claude Academy and new videos in Claude's tutorial playlists.
+LEARN_FILE = "learn_new.json"  # Academy lessons seen so far (with the day first found) and recent playlist videos
+ACADEMY_KIND = {"tutorials": "Tutorial", "courses": "Course", "use-cases": "Use case"}
+
+
+def block_learn(b):
+    keys = ("title", "link", "kind", "length", "video", "why")
+    return {"steps": [{k: s[k] for k in keys if k in s} for s in b["steps"]]}
+
+
+def academy_lessons(url):
+    """Lessons listed on a Claude Academy page (public pages; its robots.txt allows these)."""
+    page = fetch(url, timeout=30).decode("utf-8", "replace")
+    out, seen = [], set()
+    for m in re.finditer(r'<a\b[^>]*href="/(tutorials|courses|use-cases)/([a-z0-9-]+)"[^>]*>(.*?)</a>', page, re.S):
+        link = "https://academy.claude.com/%s/%s" % (m.group(1), m.group(2))
+        parts = [p for p in (clean(x) for x in re.split(r"<[^>]+>", m.group(3))) if p and p != "·"]
+        if link in seen or not parts:
+            continue
+        seen.add(link)
+        title = parts[0]
+        if title.startswith("For ") and m.group(2).startswith("ai-fluency"):  # "For builders" -> "AI Fluency for builders"
+            title = "AI Fluency f" + title[1:]
+        length = next((p for p in parts if re.fullmatch(r"[\d.]+ (?:min|hr)", p)), "")
+        out.append({"link": link, "title": title, "kind": ACADEMY_KIND[m.group(1)], "length": length})
+    return out
+
+
+def playlist_videos(pid, name, days):
+    xml = fetch("https://www.youtube.com/feeds/videos.xml?playlist_id=" + pid, timeout=30).decode("utf-8", "replace")
+    out = []
+    for e in re.findall(r"(?s)<entry>(.*?)</entry>", xml):
+        vid, title, pub = (re.search(r"<%s>(.*?)</%s>" % (t, t), e) for t in ("yt:videoId", "title", "published"))
+        if not (vid and title and pub):
+            continue
+        when = datetime.fromisoformat(pub.group(1))
+        if when < NOW - timedelta(days=days) or "#shorts" in title.group(1).lower():
+            continue
+        out.append({"title": clean(title.group(1)), "link": "https://www.youtube.com/watch?v=" + vid.group(1),
+                    "kind": "", "source": "Claude on YouTube · " + name, "date": when.date().isoformat(), "video": True})
+    return out
+
+
+def block_learn_new(b):
+    """Checked once a day. Lessons already on Claude Academy at the first check are never shown as new."""
+    from zoneinfo import ZoneInfo
+    today = NOW.astimezone(ZoneInfo("Europe/London")).date().isoformat()
+    days = b.get("days", 30)
+    try:
+        cache = json.load(open(LEARN_FILE, encoding="utf-8"))
+    except (OSError, ValueError):
+        cache = {}
+    if cache.get("checked") != today:
+        seen, first_check, ok = cache.get("seen", {}), not cache.get("seen"), False
+        for url in b.get("academy", []):
+            try:
+                lessons = academy_lessons(url)
+            except Exception as e:
+                print("  Claude Academy page failed:", url, type(e).__name__, e)
+                continue
+            ok = ok or bool(lessons)
+            for l in lessons:
+                if l["link"] not in seen:
+                    seen[l["link"]] = {"found": "" if first_check else today, "title": l["title"],
+                                       "kind": l["kind"], "length": l["length"]}
+        vids, vids_ok = [], False
+        for p in b.get("playlists", []):
+            try:
+                vids += playlist_videos(p["id"], p["name"], days)
+                vids_ok = True
+            except Exception as e:
+                print("  Playlist failed:", p["name"], type(e).__name__, e)
+        cache = {"checked": today if ok else cache.get("checked", ""), "seen": seen,
+                 "videos": vids if vids_ok else cache.get("videos", [])}
+        with open(LEARN_FILE, "w", encoding="utf-8") as f:
+            json.dump(cache, f, indent=1, ensure_ascii=False, sort_keys=True)
+    curated = set(s["link"] for sec in json.load(open("report_config.json", encoding="utf-8"))["sections"]
+                  for x in sec["blocks"] for s in x.get("steps", []))
+    cut = (NOW - timedelta(days=days)).date().isoformat()
+    found = [{"title": v["title"], "link": k, "kind": v["kind"], "length": v.get("length", ""),
+              "source": "Claude Academy", "date": v["found"]} for k, v in cache.get("seen", {}).items() if v.get("found")]
+    lessons = {}
+    for l in sorted(found + cache.get("videos", []), key=lambda l: l["date"], reverse=True):
+        if l["date"] >= cut and l["link"] not in curated:
+            lessons.setdefault(l["link"], l)  # a video can be in more than one playlist
+    return {"lessons": list(lessons.values())[: b.get("max", 6)], "checked": cache.get("checked", "")}
+
+
 HANDLERS = {"feed": block_feed, "search": block_search, "companies": block_companies,
-            "swap": block_swap, "prices": block_prices, "etfs": block_etfs, "manual_prices": block_manual_prices, "sales": block_sales, "home_values": block_home_values, "price": block_price, "watchlist": block_watchlist, "economy": block_economy, "claude": block_claude, "companies_house": block_companies_house}
+            "swap": block_swap, "prices": block_prices, "etfs": block_etfs, "manual_prices": block_manual_prices, "sales": block_sales, "home_values": block_home_values, "price": block_price, "watchlist": block_watchlist, "economy": block_economy, "claude": block_claude, "companies_house": block_companies_house,
+            "learn": block_learn, "learn_new": block_learn_new}
 
 
 def next_event(n):

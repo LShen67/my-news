@@ -98,6 +98,16 @@
   .video-play { display: table-cell; width: 34px; vertical-align: middle; font-size: 22px; }
   .video-text { display: table-cell; vertical-align: middle; }
   .video .title { font-size: 16px; }
+  /* Learn Claude: a lesson with a tick button (saved in this browser) */
+  .step { display: table; width: 100%; padding: 7px 0; }
+  .step + .step { border-top: 1px dotted #CCCCCC; }
+  .tick { display: table-cell; width: 40px; vertical-align: top; }
+  .tick button { font: inherit; font-size: 16px; font-weight: 700; line-height: 1; width: 28px; height: 28px; border: 2px solid #888888; border-radius: 50%;
+                 background: none; color: #FFFFFF; padding: 0; cursor: pointer; }
+  .step-text { display: table-cell; vertical-align: top; }
+  .step-link { display: block; }
+  .step.done .title { text-decoration: line-through; color: #777777; font-weight: 500; }
+  .step.done .tick button { background: #111111; border-color: #111111; }
   footer { font-size: 13px; color: #666666; padding: 18px 0 28px; }
   footer a, .note a { text-decoration: underline; }
 
@@ -123,6 +133,12 @@
     .video { border-color: var(--line); }
     .video-play { color: #E0322B; }
     .video:hover .title { text-decoration: underline; }
+    .step + .step { border-color: var(--line); }
+    .tick button { border-color: var(--soft); color: var(--card); }
+    .step.done .tick button { background: var(--accent); border-color: var(--accent); }
+    .step.done .title { color: var(--soft); }
+    .step-link:hover .title { text-decoration: underline; }
+    .tick button:focus-visible, .step-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
     .pf-row td { border-color: var(--ink); }
     .etf th, .etf-name { color: var(--soft); }
     .tag { background: var(--tagbg); border: 0; color: var(--accent); }
@@ -181,6 +197,8 @@
                   color: var(--accent); font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; }
       .block.open .more-btn { display: none; }
       .ask, .share { display: inline-block; padding: 12px 10px; margin: -12px -10px; }
+      .tick { width: 44px; }
+      .tick button { width: 32px; height: 32px; }
       .etf { font-size: 14px; }
       .etf .num { padding-left: 6px; }
     }
@@ -204,7 +222,7 @@
   <div class="search"><input id="q" type="search" placeholder="Search the last 14 days" aria-label="Search the last 14 days" autocomplete="off"></div>
   <div class="search-res" id="searchRes"></div>
   <main id="report"></main>
-  <footer>Sources: FCA, Bank of England, BBC, MoneySavingExpert, The Guardian, Sky Sports, Autosport, Motorsport.com, MyLondon, Evening Standard, Nottingham Post, Landlord Today and Property Industry Eye feeds, plus Google News search, Bank of England yield curves (OIS spot curve), HM Land Registry Price Paid Data (© Crown copyright, OGL v3.0) with EPC room counts. Headlines link to the original articles. AI summaries are written by Google Gemini, or by Claude when Gemini is unavailable. Tap ✦ Claude under a story for a 3-bullet summary in Claude. Updated every morning, then hourly until late evening.</footer>
+  <footer>Sources: FCA, Bank of England, BBC, MoneySavingExpert, The Guardian, Sky Sports, Autosport, Motorsport.com, MyLondon, Evening Standard, Nottingham Post, Landlord Today and Property Industry Eye feeds, plus Google News search, Bank of England yield curves (OIS spot curve), HM Land Registry Price Paid Data (© Crown copyright, OGL v3.0) with EPC room counts. Learn Claude lessons come from Claude Academy, Anthropic and Claude's YouTube channel. Headlines link to the original articles. AI summaries are written by Google Gemini, or by Claude when Gemini is unavailable. Tap ✦ Claude under a story for a 3-bullet summary in Claude. Updated every morning, then hourly until late evening.</footer>
 </div>
 <script>
 (function () {
@@ -297,6 +315,33 @@
       }
       boxes[i].style.display = shown ? '' : 'none';
     }
+  }
+  // Learn Claude: lessons ticked as done, kept in this browser (no expiry)
+  var LEARNED = {};
+  try { LEARNED = JSON.parse(localStorage.getItem('mynews.learned') || '{}') || {}; } catch (e) { LEARNED = {}; }
+  function setLearned(link, on) {
+    if (on) { LEARNED[link] = new Date().getTime(); } else { delete LEARNED[link]; }
+    try { localStorage.setItem('mynews.learned', JSON.stringify(LEARNED)); } catch (e) {}
+  }
+  function stepRow(s, n) {
+    var done = !!LEARNED[s.link], t = parseIso(s.date), fresh = t && new Date().getTime() - t < 7 * 86400000;
+    var parts = [s.source, s.kind, s.length, s.date ? (s.source === 'Claude Academy' ? 'found ' : '') + day(s.date) : ''], meta = [];
+    for (var pi = 0; pi < parts.length; pi++) { if (parts[pi]) { meta.push(esc(parts[pi])); } }
+    meta = (s.video ? '🎥 ' : '') + meta.join(' · ');
+    return '<div class="step' + (done ? ' done' : '') + '"><span class="tick"><button type="button" data-learn="' + esc(s.link) + '"' + (n ? ' data-step="1"' : '') +
+      ' aria-pressed="' + done + '" aria-label="Done: ' + esc(s.title) + '">✓</button></span><span class="step-text">' +
+      '<a class="step-link" href="' + esc(s.link) + '" target="_blank" rel="noopener">' + (fresh ? '<span class="new">NEW</span>' : '') +
+      '<span class="title">' + (n ? n + '. ' : '') + esc(s.title) + '</span></a>' + (s.why ? '<span class="meta">' + esc(s.why) + '</span>' : '') +
+      '<span class="meta">' + meta + '</span></span></div>';
+  }
+  function learnProgress() {
+    var el = $('learnProgress'); if (!el) { return; }
+    var btns = $('report').getElementsByTagName('button'), total = 0, done = 0;
+    for (var i = 0; i < btns.length; i++) {
+      if (!btns[i].getAttribute('data-step')) { continue; }
+      total++; if (LEARNED[btns[i].getAttribute('data-learn')]) { done++; }
+    }
+    el.innerHTML = done + ' of ' + total + ' done · tap ✓ when you finish one · saved on this device';
   }
   // "Next: …" line for F1 and Fulham, in this device's local time
   function nextLine(n) {
@@ -412,6 +457,13 @@
         h += '<div class="item"><span class="tag">' + esc(u.place.split(',')[0]) + '</span><span class="title">' + (u.found === new Date().toISOString().slice(0, 10) ? '<span class="new">NEW</span>' : '') + esc(u.address.split(',')[0]) + ' · ' + money(u.price) + '</span>' +
           '<span class="meta">Sold ' + day(u.sold) + ' ' + u.sold.slice(0, 4) + (u.rooms ? ' · ' + u.rooms + ' rooms' : '') + (u.area ? ' · ' + u.area + ' m²' : '') + ' · found ' + day(u.found) + '</span></div>';
       }
+    } else if (b.type === 'learn') {
+      for (var ls = 0; ls < (b.steps || []).length; ls++) { h += stepRow(b.steps[ls], ls + 1); }
+    } else if (b.type === 'learn_new') {
+      var nl = b.lessons || [];
+      if (!nl.length) { h += '<p class="empty">Nothing new in the last month.</p>'; }
+      for (var ln = 0; ln < nl.length; ln++) { h += stepRow(nl[ln], 0); }
+      h += '<p class="note">New lessons on <a href="https://academy.claude.com/tutorials" target="_blank" rel="noopener">Claude Academy</a> and new videos in Claude\'s YouTube tutorial playlists, checked daily.</p>';
     } else if (b.type === 'watchlist') {
       // Daily price watch (scripts/price_watch.py); a hit also opens a "Price alert" issue on GitHub
       var wi = b.items || [];
@@ -520,6 +572,7 @@
       for (var sb = 0; sb < s.blocks.length; sb++) {
         if (s.blocks[sb].type === 'watchlist' && s.blocks[sb].updated) { secStamp = '<span class="stamp">' + stamp(s.blocks[sb].updated) + ' (price watch)</span>'; }
         if (s.blocks[sb].type === 'prices') { secStamp = '<span class="stamp" id="stampMoney">News ' + stamp(data.updated).toLowerCase() + '</span>'; }
+        if (s.blocks[sb].type === 'learn') { secStamp = '<span class="stamp" id="learnProgress"></span>'; }
       }
       h += '<h2 id="sec' + i + '">' + esc(s.name) + secStamp + '</h2><div class="blocks">';
       if (/\bAI\b/.test(s.name) && data.tips && (data.tips.claude || data.tips.ai)) { h += tipsBlock(data.tips); tipsPlaced = true; }
@@ -544,6 +597,7 @@
     }
     $('report').innerHTML = h;
     showVideos();
+    learnProgress();
     eventBanner(data);
     $('secNav').innerHTML = nav;
     if (!VIEW_DATE) {
@@ -951,6 +1005,18 @@
       return;
     }
     var el = (e || window.event).target || (e || window.event).srcElement;
+    if (el && el.getAttribute && el.getAttribute('data-learn')) {  // Learn Claude: tick a lesson as done, or untick it
+      var lrn = el.getAttribute('data-learn'), on = !LEARNED[lrn], bs = this.getElementsByTagName('button');
+      setLearned(lrn, on);
+      for (var bi = 0; bi < bs.length; bi++) {  // the same lesson can be listed twice
+        if (bs[bi].getAttribute('data-learn') !== lrn) { continue; }
+        var row = bs[bi].parentNode.parentNode;
+        row.className = row.className.replace(/\s*\bdone\b/g, '') + (on ? ' done' : '');
+        bs[bi].setAttribute('aria-pressed', on ? 'true' : 'false');
+      }
+      learnProgress();
+      return;
+    }
     var vk = el;
     while (vk && vk !== this && !(vk.className && /\bvideo\b/.test(vk.className) && vk.getAttribute && vk.getAttribute('data-vlink'))) { vk = vk.parentNode; }
     if (vk && vk !== this) {  // a YouTube video: remember it, then show the next one (after the link has opened)
