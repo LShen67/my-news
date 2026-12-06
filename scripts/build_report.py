@@ -700,7 +700,8 @@ def claude_release_notes(url, days):
 
 
 def block_claude(b):
-    """What's new in Claude (official release notes, plus news coverage) and a popular official video to learn from."""
+    """What's new in Claude (official release notes, plus news coverage); optionally a popular official video
+    ("videos" in the box's settings; Claude videos now go in Learn Claude's "New to try" instead)."""
     items = []
     try:
         items += claude_release_notes(b["release_notes"], b.get("max_age_days", 14))[: b.get("max_release_notes", 2)]
@@ -876,31 +877,38 @@ def academy_lessons(url):
     return out
 
 
-def playlist_videos(pid, name, days):
-    xml = fetch("https://www.youtube.com/feeds/videos.xml?playlist_id=" + pid, timeout=30).decode("utf-8", "replace")
+def yt_videos(feed, source, days, must=None):
+    """Videos from a YouTube channel or playlist feed in the last `days` (no Shorts)."""
+    xml = fetch("https://www.youtube.com/feeds/videos.xml?" + feed, timeout=30).decode("utf-8", "replace")
     out = []
     for e in re.findall(r"(?s)<entry>(.*?)</entry>", xml):
         vid, title, pub = (re.search(r"<%s>(.*?)</%s>" % (t, t), e) for t in ("yt:videoId", "title", "published"))
         if not (vid and title and pub):
             continue
-        when = datetime.fromisoformat(pub.group(1))
-        if when < NOW - timedelta(days=days) or "#shorts" in title.group(1).lower():
+        when, low = datetime.fromisoformat(pub.group(1)), title.group(1).lower()
+        if when < NOW - timedelta(days=days) or "#shorts" in low or (must and must not in low):
             continue
+        views = re.search(r'views="(\d+)"', e)
         out.append({"title": clean(title.group(1)), "link": "https://www.youtube.com/watch?v=" + vid.group(1),
-                    "kind": "", "source": "Claude on YouTube · " + name, "date": when.date().isoformat(), "video": True})
+                    "kind": "", "source": source, "date": when.date().isoformat(), "video": True,
+                    "views": int(views.group(1)) if views else 0})
     return out
 
 
 def block_learn_new(b):
-    """Checked once a day. Lessons already on Claude Academy at the first check are never shown as new."""
+    """Checked once a day (and again when these settings change). Lessons already on Claude Academy at the
+    first check are never shown as new."""
+    import hashlib
     from zoneinfo import ZoneInfo
     today = NOW.astimezone(ZoneInfo("Europe/London")).date().isoformat()
     days = b.get("days", 30)
+    sig = hashlib.sha256(json.dumps([b.get(k) for k in ("academy", "playlists", "channels", "days")],
+                                    sort_keys=True).encode()).hexdigest()[:12]
     try:
         cache = json.load(open(LEARN_FILE, encoding="utf-8"))
     except (OSError, ValueError):
         cache = {}
-    if cache.get("checked") != today:
+    if cache.get("checked") != today or cache.get("sig") != sig:
         seen, first_check, ok = cache.get("seen", {}), not cache.get("seen"), False
         for url in b.get("academy", []):
             try:
@@ -913,15 +921,17 @@ def block_learn_new(b):
                 if l["link"] not in seen:
                     seen[l["link"]] = {"found": "" if first_check else today, "title": l["title"],
                                        "kind": l["kind"], "length": l["length"]}
-        vids, vids_ok = [], False
-        for p in b.get("playlists", []):
+        vids, vids_ok = [], False  # playlists first, so a video in one is labelled with its playlist
+        feeds = [("playlist_id=" + p["id"], "Claude on YouTube · " + p["name"], None) for p in b.get("playlists", [])] + \
+                [("channel_id=" + c["id"], c["name"] + " on YouTube", c.get("must")) for c in b.get("channels", [])]
+        for feed, source, must in feeds:
             try:
-                vids += playlist_videos(p["id"], p["name"], days)
+                vids += yt_videos(feed, source, days, must)
                 vids_ok = True
             except Exception as e:
-                print("  Playlist failed:", p["name"], type(e).__name__, e)
-        cache = {"checked": today if ok else cache.get("checked", ""), "seen": seen,
-                 "videos": vids if vids_ok else cache.get("videos", [])}
+                print("  YouTube feed failed:", source, type(e).__name__, e)
+        cache = {"checked": today if ok else cache.get("checked", ""), "sig": sig if ok else cache.get("sig", ""),
+                 "seen": seen, "videos": vids if vids_ok else cache.get("videos", [])}
         with open(LEARN_FILE, "w", encoding="utf-8") as f:
             json.dump(cache, f, indent=1, ensure_ascii=False, sort_keys=True)
     curated = set(s["link"] for sec in json.load(open("report_config.json", encoding="utf-8"))["sections"]
@@ -929,10 +939,16 @@ def block_learn_new(b):
     cut = (NOW - timedelta(days=days)).date().isoformat()
     found = [{"title": v["title"], "link": k, "kind": v["kind"], "length": v.get("length", ""),
               "source": "Claude Academy", "date": v["found"]} for k, v in cache.get("seen", {}).items() if v.get("found")]
-    lessons = {}
-    for l in sorted(found + cache.get("videos", []), key=lambda l: l["date"], reverse=True):
-        if l["date"] >= cut and l["link"] not in curated:
-            lessons.setdefault(l["link"], l)  # a video can be in more than one playlist
+    # New Academy lessons first (newest first), then the most-watched videos
+    found.sort(key=lambda l: l["date"], reverse=True)
+    vids = sorted(cache.get("videos", []), key=lambda v: -v.get("views", 0))
+    lessons, titles = {}, set()
+    for l in found + vids:
+        t = l["title"].lower()
+        if l["date"] < cut or l["link"] in curated or l["link"] in lessons or t in titles:
+            continue  # a video can be in more than one playlist, or uploaded twice
+        lessons[l["link"]] = l
+        titles.add(t)
     return {"lessons": list(lessons.values())[: b.get("max", 6)], "checked": cache.get("checked", "")}
 
 

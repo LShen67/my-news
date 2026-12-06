@@ -2,7 +2,7 @@
   "title": "Consumer credit market report",
   "sections": [
     {
-      "name": "0. AI",
+      "name": "0. AI news",
       "blocks": [
         {
           "name": "Claude",
@@ -38,20 +38,6 @@
             "update",
             "model",
             "release"
-          ],
-          "videos": [
-            {
-              "channel": "UCV03SRZXJEz-hchIAogeJOg",
-              "channel_name": "Claude"
-            },
-            {
-              "channel": "UCrDwWp7EBBv4NwvScIpBDOA",
-              "channel_name": "Anthropic"
-            }
-          ],
-          "video_days": 45,
-          "video_exclude": [
-            "#shorts"
           ],
           "news_topic": [
             "launch",
@@ -1327,6 +1313,18 @@
             {
               "id": "PLmWCw1CzcFinE9w1AEkweLcGasG_IRiyW",
               "name": "How Anthropic uses Claude"
+            }
+          ],
+          "channels": [
+            {
+              "id": "UCV03SRZXJEz-hchIAogeJOg",
+              "name": "Claude",
+              "must": "claude"
+            },
+            {
+              "id": "UCrDwWp7EBBv4NwvScIpBDOA",
+              "name": "Anthropic",
+              "must": "claude"
             }
           ]
         }

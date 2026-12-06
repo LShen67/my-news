@@ -463,7 +463,7 @@
       var nl = b.lessons || [];
       if (!nl.length) { h += '<p class="empty">Nothing new in the last month.</p>'; }
       for (var ln = 0; ln < nl.length; ln++) { h += stepRow(nl[ln], 0); }
-      h += '<p class="note">New lessons on <a href="https://academy.claude.com/tutorials" target="_blank" rel="noopener">Claude Academy</a> and new videos in Claude\'s YouTube tutorial playlists, checked daily.</p>';
+      h += '<p class="note">New lessons on <a href="https://academy.claude.com/tutorials" target="_blank" rel="noopener">Claude Academy</a> first, then the most-watched videos about Claude from the last 30 days on the Claude and Anthropic YouTube channels. Checked daily.</p>';
     } else if (b.type === 'watchlist') {
       // Daily price watch (scripts/price_watch.py); a hit also opens a "Price alert" issue on GitHub
       var wi = b.items || [];
@@ -565,6 +565,11 @@
   function show(data) {
     aiCount = 0;
     var h = '', nav = '', swap = null, swapSec = '#sec0', newCount = 0, newSec = '', watch = null, watchSec = '', moneySec = '', tipsPlaced = false;
+    // Today's tips go at the end of Learn Claude (older reports without it: first box of the AI section)
+    var learnSec = -1, hasTips = data.tips && (data.tips.claude || data.tips.ai);
+    for (var q = 0; q < data.sections.length; q++) {
+      for (var qb = 0; qb < data.sections[q].blocks.length; qb++) { if (data.sections[q].blocks[qb].type === 'learn') { learnSec = q; } }
+    }
     for (var i = 0; i < data.sections.length; i++) {
       var s = data.sections[i];
       // When this section's data was last refreshed: news from the report build, price watch and money from their own runs
@@ -575,7 +580,7 @@
         if (s.blocks[sb].type === 'learn') { secStamp = '<span class="stamp" id="learnProgress"></span>'; }
       }
       h += '<h2 id="sec' + i + '">' + esc(s.name) + secStamp + '</h2><div class="blocks">';
-      if (/\bAI\b/.test(s.name) && data.tips && (data.tips.claude || data.tips.ai)) { h += tipsBlock(data.tips); tipsPlaced = true; }
+      if (hasTips && learnSec < 0 && /\bAI\b/.test(s.name)) { h += tipsBlock(data.tips); tipsPlaced = true; }
       nav += '<a href="#sec' + i + '">' + esc(shortName(s.name)) + '</a>';
       for (var j = 0; j < s.blocks.length; j++) {
         var bl = s.blocks[j];
@@ -585,6 +590,7 @@
         if (bl.type === 'prices') { moneySec = '#sec' + i; }
         for (var k = 0; bl.items && bl.items.length && k < bl.items.length; k++) { if (bl.items[k]['new'] && !isGone(bl.items[k])) { newCount++; if (!newSec) { newSec = '#sec' + i; } } }
       }
+      if (hasTips && i === learnSec) { h += tipsBlock(data.tips); tipsPlaced = true; }
       h += '</div>';
     }
     // Sunday: week in review at the top
