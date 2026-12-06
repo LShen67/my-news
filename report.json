@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-12-06T09:53+00:00",
+ "updated": "2026-12-06T10:53+00:00",
  "sections": [
   {
    "name": "0. AI",
@@ -23,35 +23,35 @@
        "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
        "time": "2026-11-12T20:10:59+00:00",
        "channel": "Claude",
-       "views": 1127786
+       "views": 1130170
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
        "time": "2026-11-23T16:56:38+00:00",
        "channel": "Claude",
-       "views": 988707
+       "views": 998865
       },
       {
        "title": "Five brand new ways to use Claude at work",
        "link": "https://www.youtube.com/watch?v=t2Zo3YAJdj4",
        "time": "2026-11-18T18:39:05+00:00",
        "channel": "Claude",
-       "views": 599499
+       "views": 604409
       },
       {
        "title": "Everything new in Claude this month",
        "link": "https://www.youtube.com/watch?v=qQ6M5neU2ew",
        "time": "2026-11-23T16:45:58+00:00",
        "channel": "Claude",
-       "views": 145522
+       "views": 147636
       },
       {
        "title": "Lessons from building agents on the Claude Platform",
        "link": "https://www.youtube.com/watch?v=8Aoq6mJeAXI",
        "time": "2026-11-24T17:01:50+00:00",
        "channel": "Claude",
-       "views": 98037
+       "views": 98089
       }
      ],
      "video": {
@@ -59,7 +59,7 @@
       "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
       "time": "2026-11-12T20:10:59+00:00",
       "channel": "Claude",
-      "views": 1127786
+      "views": 1130170
      },
      "name": "Claude",
      "type": "claude"
@@ -159,12 +159,12 @@
        "new": false
       },
       {
-       "title": "Monzo's new funding round to accelerate European expansion",
-       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOU8wQmpwVjRBR1ZkcVR2NDdtc2JOeGRsZWd1TEc3U1RLTWFDc1p4LUlvMVJScnFZM0NRb3NEWjZpX1pxYWFIeFRsdGZkakNzMnNBUVJRN244eUFRSFFzZ3FlUEFIV3JWVDJpcWJMaVAwcEZWYWg3ZXFJM3F3VmVtdnNYTEZiUVN1SUxkTVMzVQ?oc=5",
-       "source": "AOL.co.uk",
+       "title": "Monzo Pursues New Funding Round to Accelerate European Expansion",
+       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUS1OYWpOYVVldTJPV0xQZHFoQkEyZFhSMVhOby1aeXlxeU1YSlh1N1lQY25tOVkwRHloaEUtRnFaWHp3NEhMdW9RTS1jWDRjcXNDWXpfTG5Sdm9YWWkyZ2Z3ZGd6ejJSMEpRQkJkOFJmbzVuMWNWTFB0SHFfVjVsRS1JRk9Ma0dQd2RCVHZpNzdkbmt3?oc=5",
+       "source": "NewsAffinity",
        "summary": "",
-       "time": "2026-12-02T14:30:00+00:00",
-       "outlets": 2,
+       "time": "2026-12-05T21:03:10+00:00",
+       "outlets": 3,
        "tag": "Monzo",
        "new": false
       },
@@ -324,20 +324,20 @@
        "new": false
       },
       {
+       "title": "a revised offer from equifax wins over vedas board 2377742015",
+       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUEJiRG5wTS1IUUhQeDd2NW5BSDl1SFM1WGxjMlV1cmU4bGNmd0swQ1RtSHVWdzdkSnhzbHU5bnN4cEVGYUs5VjhqV2VRMmhhbU9sd1BUaGtKM3RER1ltR0dMRGhNQnItRGtMbWNKSjdOMXBUVnJpTjliWHZFLXpNaDdIT3ZHcHVYUUxhTTZoYkJBcDdPUWRMTGkyc01ZaE9xTWQ1YlVLTGRMbWRO?oc=5",
+       "source": "FOREX.com",
+       "summary": "",
+       "time": "2026-12-06T01:50:39+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "Equifax $100 mn settlement: 4 mn consumers eligible for payments up to $280",
        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVFp2NDBzYXh0eWRiZk5GcFMycWNSVS1HX2Zlemp4QWR3Qlp3R2VlSUZVSFp1cm11TGl5aFhCZmpkUWRWbFpSRE9MRm95R1BTTjhUZnYySDRZc0o4RjE2dHRHWmUwalNCM2hlYThPY3ZfQlJGRHVmcWhQYTcyMEhaTmRIZmhOb01KQVlIc0lTMnZBQ0tPaFJwNUtLVzlLLUM2?oc=5",
        "source": "Beinsure",
        "summary": "",
        "time": "2026-12-01T17:11:09+00:00",
-       "outlets": 1,
-       "new": false
-      },
-      {
-       "title": "Which Credit Cards Use TransUnion for Approval? (Dec. 2026)",
-       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1WGRXclYtUGl5RkdvS0RnXzgxb0NsTkJlUG51cWpHemZ6NEd5aXdvWS1kdHVqQ0s3a2xPWThIOC01ZVNXSU5nazYyMTFpX0tVTUFHYkNoMGVXcWdrWFJXTGE4WlZ3bXlyUy02QUZ3N0MxSjJRSWc?oc=5",
-       "source": "CardRates.com",
-       "summary": "",
-       "time": "2026-12-01T17:06:55+00:00",
        "outlets": 1,
        "new": false
       }
@@ -347,15 +347,6 @@
     },
     {
      "items": [
-      {
-       "title": "Papa John's, TrueLayer test AI-led Pay by Bank",
-       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeUEtdHRxYmdVU25EMTdrOWJKNFA2MEMtU0dfSHBaS09xNHpOaGRKZDVfM3kwX2lQQzBRNEF1N0dwWktqRENoYks2dVdGUVZhX3daaTIxRWc3cE9zUUxCN1hQUEw4cEM5cE0xU3g5SndfLWNJUlBYZDg5YU9KanJsQ2dsaW9yM3dEOWxDSGYxbnNLNkpRU3FjTU1zRkRqdlRMc1JZVVRR?oc=5",
-       "source": "The Paypers",
-       "summary": "",
-       "time": "2026-11-30T11:41:46+00:00",
-       "outlets": 3,
-       "new": false
-      },
       {
        "title": "Token.io report finds UK charities could save £38m a year by adopting Pay by Bank",
        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRGlVT2h0MUpaS2hGS0ExMURVREpwSl9EbF9HVUxmM2RRUWNlaWEwRVpjX05GX0ZEbjk4MTBGbWNXRGVTTG1WckNTemhJaEhrNlRWWmZNaXVFdG1ZbTMyY1dKeG1SLW9MLS1LWmxQSk1yY3FHNUxFVFN3THMwY3Qxd1J6aFBwSGltcmJSNkJqa1RKeUJLRXo5Ml85aUFhVXJvei1ya0RQMU55MV9iazNNblRpXzFwWTM3M0E?oc=5",
@@ -372,6 +363,16 @@
        "summary": "",
        "time": "2026-12-02T11:02:59+00:00",
        "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "Truelayer and Papa John’s transact AI-powered agentic Pay by Bank payment",
+       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNU0tUSV9TRlljdFhXMzZ0WGIxYXFBNlkyVG8tUUIyWkhkT1pENGJ2a0xqbndJRWxJX0xpWWJ4X3FrTTAtM1RiZE5DZFhwcDBfTjdSZm9sQjd0NHZmdHNrR1o1em1aYTVtX1dMRkVmcDFPdU1qc1N1Yy03SmJwWXRqeVpQdEd5V3EtWWY4WnlSVjRjN3lNbGk0T0kyT0EtdF9SSEFXY3NSckwzSlFXbGdoSmd3SEc5UQ?oc=5",
+       "source": "Finextra Research",
+       "summary": "",
+       "time": "2026-11-27T10:28:00+00:00",
+       "outlets": 4,
+       "older": true,
        "new": false
       }
      ],
@@ -806,7 +807,7 @@
        "source": "Reuters",
        "summary": "",
        "time": "2026-12-04T19:17:53+00:00",
-       "outlets": 8,
+       "outlets": 6,
        "new": false
       },
       {
