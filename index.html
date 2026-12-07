@@ -2,7 +2,7 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="News">
 <meta name="theme-color" content="#F2F3F5" media="(prefers-color-scheme: light)">
@@ -130,7 +130,7 @@
       .up { color: #F28B82; } .down { color: #6FCF97; }
     }
     body { background: var(--bg); color: var(--ink); }
-    .wrap { max-width: 1180px; margin: 0 auto; padding: 24px max(16px, env(safe-area-inset-left)); }
+    .wrap { max-width: 1180px; margin: 0 auto; padding: 24px max(16px, env(safe-area-inset-left)); padding-bottom: calc(24px + env(safe-area-inset-bottom)); }
     header { border-color: var(--ink); display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px; }
     .sub, .meta, .note, .empty, footer, h3 { color: var(--soft); }
     h2 { color: var(--accent); }
@@ -239,8 +239,8 @@
       .etf { font-size: 14px; }
       .etf .num { padding-left: 6px; }
     }
-    /* Installed app on a phone or tablet (up to a 13-inch iPad Air in landscape, 1366px): News, Money, Price watch and Learn are separate screens */
-    @media (max-width: 1400px) {
+    /* Installed app on a phone, tablet or computer (e.g. Chromebook): News, Money, Price watch and Learn are separate screens */
+    @media all {
       .app.scr-news #report > [data-screen="money"], .app.scr-news #report > [data-screen="watch"], .app.scr-news #report > [data-screen="learn"],
       .app.scr-money #report > :not([data-screen="money"]), .app.scr-watch #report > :not([data-screen="watch"]),
       .app.scr-learn #report > :not([data-screen="learn"]) { display: none; }
@@ -250,8 +250,16 @@
       .app.scr-sub .sec-app { display: inline; }
       .app-badge.info { background: var(--accent); color: var(--card); }   /* NEW stories, new lessons (price hits stay red) */
     }
-    /* Tablet (e.g. iPad): the tab bar is centred, icon beside the label */
-    @media (min-width: 701px) and (max-width: 1400px) {
+    /* Tablet or computer (iPad, Chromebook): the tab bar is centred, icon beside the label */
+    @media (min-width: 701px) {
+      /* the at-a-glance cards from the phone, in one row: weather, swap rate, portfolio, new stories, price alerts */
+      .app .glance { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin: 12px 0 6px; }
+      .app .glance .wx { grid-column: span 2; }
+      .app .glance a, .app .glance div { display: block; background: var(--card); border-radius: 12px; padding: 12px 14px; min-height: 48px; }
+      .app .glance b { display: block; font-size: 20px; font-weight: 600; }
+      .app .glance .wx b { font-size: 18px; }
+      .app .glance span { display: block; font-size: 13px; color: var(--soft); }
+      .app #wxLine { display: none !important; }   /* the weather card in the glance row instead */
       .app .app-nav { display: flex; justify-content: center; gap: 12px; position: fixed; left: 0; right: 0; bottom: 0; z-index: 10; background: var(--card);
                       border-top: 1px solid var(--line); padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); }
       .app-nav a { flex: 0 1 200px; display: flex; align-items: center; justify-content: center; gap: 10px; padding: 10px 0; border-radius: 999px;
@@ -736,7 +744,6 @@
     var q = location.search.replace(/[?&]screen=\w+/g, '').replace(/^&/, '?');
     return location.pathname + (s === 'news' ? q : q + (q ? '&' : '?') + 'screen=' + s);
   }
-  function tabsShown() { return !window.matchMedia || matchMedia('(max-width: 1400px)').matches; }  // phones and tablets, up to a 13-inch iPad in landscape
   function setScreen(s, push) {
     SCROLL[SCREEN] = window.pageYOffset || 0;
     var changed = s !== SCREEN, r = document.documentElement, links = $('appNav').getElementsByTagName('a');
@@ -757,7 +764,6 @@
     setScreen(screenFromUrl(), false);
     window.addEventListener('popstate', function () { var s = screenFromUrl(); if (s !== SCREEN) { setScreen(s, false); } });  // Back button
     document.addEventListener('click', function (e) {
-      if (!tabsShown()) { return; }
       var a = e.target;
       while (a && a.nodeName !== 'A') { a = a.parentNode; }
       if (!a || !a.getAttribute) { return; }
