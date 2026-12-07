@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="News">
-<meta name="theme-color" content="#1E5BC6">
+<meta name="theme-color" content="#F2F3F5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#11151D" media="(prefers-color-scheme: dark)">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -31,9 +32,9 @@
   .item.swiping { transition: none; }
   .item.gone { transform: translateX(-110%); opacity: 0; transition: transform 0.2s ease, opacity 0.2s ease; }
   .item.back { transform: none; opacity: 1; transition: transform 0.2s ease, opacity 0.2s ease; }
-  #undoBar { position: fixed; left: 50%; bottom: max(16px, env(safe-area-inset-bottom)); transform: translateX(-50%); z-index: 50;
+  #undoBar, #updateBar { position: fixed; left: 50%; bottom: max(16px, env(safe-area-inset-bottom)); transform: translateX(-50%); z-index: 50;
     background: #222222; color: #FFFFFF; border-radius: 999px; padding: 10px 18px; font-size: 15px; box-shadow: 0 4px 16px rgba(0,0,0,0.25); display: none; white-space: nowrap; }
-  #undoBar button { background: none; border: 0; color: #9EC1FF; font: inherit; font-weight: 600; margin-left: 12px; padding: 0; cursor: pointer; }
+  #undoBar button, #updateBar button { background: none; border: 0; color: #9EC1FF; font: inherit; font-weight: 600; margin-left: 12px; padding: 0; cursor: pointer; }
   .short, .sec-nav, .glance, .more-btn, .app-nav, .sec-app { display: none; }
   .info { display: inline; }
   .info summary { cursor: pointer; display: inline; list-style: none; }
@@ -231,6 +232,7 @@
       .app-badge { position: absolute; top: -2px; left: 50%; margin-left: 8px; min-width: 18px; height: 18px; padding: 0 5px; box-sizing: border-box;
                    border-radius: 9px; background: #D93025; color: #FFFFFF; font-size: 11px; font-weight: 700; line-height: 18px; text-align: center; }
       .app .wrap { padding-bottom: calc(88px + env(safe-area-inset-bottom)); }
+      .app #undoBar, .app #updateBar { bottom: calc(84px + env(safe-area-inset-bottom)); }
       .app .sec-nav a[data-screen="money"], .app .sec-nav a[data-screen="watch"], .app .sec-nav a[data-screen="learn"] { display: none; }
       .app.scr-sub h2 { font-size: 28px; margin-top: 4px; }
       .unfold-btn { padding: 10px 4px; margin: -10px -4px; }
@@ -246,6 +248,7 @@
       .app.scr-sub .search, .app.scr-sub .search-res, .app.scr-sub footer { display: none !important; }
       .app.scr-sub .sec-name, .app.scr-watch #report .block > h3 { display: none; }
       .app.scr-sub .sec-app { display: inline; }
+      .app-badge.info { background: var(--accent); color: var(--card); }   /* NEW stories, new lessons (price hits stay red) */
     }
     /* Tablet (e.g. iPad): the tab bar is centred, icon beside the label */
     @media (min-width: 701px) and (max-width: 1400px) {
@@ -258,6 +261,15 @@
       .app-badge { min-width: 20px; height: 20px; padding: 0 6px; box-sizing: border-box; border-radius: 10px; background: #D93025; color: #FFFFFF;
                    font-size: 12px; font-weight: 700; line-height: 20px; text-align: center; }
       .app .wrap { padding-bottom: calc(96px + env(safe-area-inset-bottom)); }
+      .app #undoBar, .app #updateBar { bottom: calc(92px + env(safe-area-inset-bottom)); }
+      /* Section buttons along the top of the News screen, as on the phone */
+      .app .sec-nav { display: flex; gap: 8px; overflow-x: auto; position: sticky; top: 0; z-index: 5; background: var(--bg); margin: 0 -16px 4px;
+                      padding: 10px 16px; scrollbar-width: none; }
+      .app .sec-nav::-webkit-scrollbar { display: none; }
+      .app .sec-nav a { flex: 0 0 auto; padding: 9px 18px; border-radius: 999px; background: var(--card); color: var(--accent); font-size: 15px;
+                        font-weight: 600; white-space: nowrap; text-decoration: none; }
+      .app .sec-nav a[data-screen="money"], .app .sec-nav a[data-screen="watch"], .app .sec-nav a[data-screen="learn"] { display: none; }
+      .app h2 { scroll-margin-top: 72px; }
       .app.scr-sub .wrap { padding-top: 28px; }
       .app.scr-sub h2 { font-size: 34px; margin-top: 0; }
       .app.scr-watch .blocks { grid-template-columns: minmax(0, 860px); }
@@ -283,10 +295,10 @@
   <div class="search-res" id="searchRes"></div>
   <main id="report"></main>
   <nav class="app-nav" id="appNav" aria-label="Screens">
-    <a href="./" data-go="news"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h12v16H6.5A2.5 2.5 0 0 1 4 17.5V4z"/><path d="M16 8h4v9.5a2.5 2.5 0 0 1-2.5 2.5H16"/><path d="M7.5 8h5M7.5 12h5M7.5 16h3"/></svg><span>News</span></a>
+    <a href="./" data-go="news"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h12v16H6.5A2.5 2.5 0 0 1 4 17.5V4z"/><path d="M16 8h4v9.5a2.5 2.5 0 0 1-2.5 2.5H16"/><path d="M7.5 8h5M7.5 12h5M7.5 16h3"/></svg><span>News</span><b class="app-badge info" id="newsBadge" style="display:none"></b></a>
     <a href="./?screen=money" data-go="money"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M14.5 8.6A2.6 2.6 0 0 0 10 10.3V16M8.5 12.6h4.6M8.5 16h7"/></svg><span>Money</span></a>
     <a href="./?screen=watch" data-go="watch"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h8l10 10-8 8L3 11V3z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg><span>Price watch</span><b class="app-badge" id="watchBadge" style="display:none"></b></a>
-    <a href="./?screen=learn" data-go="learn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5L2 9z"/><path d="M6 11.5V16c3.5 3 8.5 3 12 0v-4.5"/><path d="M22 9v5"/></svg><span>Learn</span></a>
+    <a href="./?screen=learn" data-go="learn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5L2 9z"/><path d="M6 11.5V16c3.5 3 8.5 3 12 0v-4.5"/><path d="M22 9v5"/></svg><span>Learn</span><b class="app-badge info" id="learnBadge" style="display:none"></b></a>
   </nav>
   <footer>Sources: FCA, Bank of England, BBC, MoneySavingExpert, The Guardian, Sky Sports, Autosport, Motorsport.com, MyLondon, Evening Standard, Nottingham Post, Landlord Today and Property Industry Eye feeds, plus Google News search, Bank of England yield curves (OIS spot curve), HM Land Registry Price Paid Data (© Crown copyright, OGL v3.0) with EPC room counts. Learn Claude lessons come from Claude Academy, Anthropic and Claude's YouTube channel. Headlines link to the original articles. AI summaries are written by Google Gemini, or by Claude when Gemini is unavailable. Tap ✦ Claude under a story for a 3-bullet summary in Claude. Updated every morning, then hourly until late evening.</footer>
 </div>
@@ -478,6 +490,14 @@
       var em = lists[L].nextSibling;
       if (em && /\bnt-empty\b/.test(em.className || '')) { em.style.display = shown ? 'none' : ''; }
     }
+    var fresh = 0, ntr = byClass('nt-list');
+    for (var F = 0; F < ntr.length; F++) {
+      var rs = ntr[F].getElementsByTagName('div');
+      for (var q = 0; q < rs.length; q++) {
+        if (/\bstep\b/.test(rs[q].className) && rs[q].style.display !== 'none' && !/\bdone\b/.test(rs[q].className) && rs[q].getElementsByClassName('new').length) { fresh++; }
+      }
+    }
+    setBadge('learnBadge', fresh);
   }
   // "Next: …" line for F1 and Fulham, in this device's local time
   function nextLine(n) {
@@ -757,6 +777,30 @@
     }, false);
   }
   var SHOWN = null;  // today's report, so a progress link pasted into an open tab still works
+  var SEC_SCREEN = [];  // which app screen each section is on (news, money, watch or learn)
+  function setBadge(id, n) { var b = $(id); if (b) { b.innerHTML = n ? String(n) : ''; b.style.display = n ? '' : 'none'; } }
+  function newsBadge() {  // app tab: NEW stories on the News screen you haven't opened or swiped away
+    if (!SHOWN) { return; }
+    var n = 0;
+    for (var i = 0; i < SHOWN.sections.length; i++) {
+      if (SEC_SCREEN[i] !== 'news') { continue; }
+      for (var j = 0; j < SHOWN.sections[i].blocks.length; j++) {
+        var its = SHOWN.sections[i].blocks[j].items || [];
+        for (var k = 0; k < its.length; k++) { if (its[k]['new'] && !isGone(its[k]) && !(its[k].link && READ[its[k].link])) { n++; } }
+      }
+    }
+    setBadge('newsBadge', n);
+    var gl = APP && $('glNew');  // in the app, the "new stories" card counts the same stories as the News tab
+    if (gl) { gl.getElementsByTagName('b')[0].innerHTML = String(n); gl.getElementsByTagName('span')[0].innerHTML = n === 1 ? 'new story' : 'new stories'; }
+  }
+  var NET = 'ok';  // 'wait' while today's report loads over the network, 'fail' if it couldn't
+  function statusLine() {
+    if (!SHOWN) { return; }
+    if (VIEW_DATE) { $('updated').innerHTML = 'News from ' + day(VIEW_DATE) + ' · report built ' + ago(SHOWN.updated); return; }
+    var now = new Date();
+    $('updated').innerHTML = DAYS[now.getDay()] + ' ' + now.getDate() + ' ' + MON[now.getMonth()] + ' · report built ' + ago(SHOWN.updated) +
+      (NET === 'wait' ? ' · updating…' : NET === 'fail' ? ' · saved copy, no connection' : navigator.onLine === false ? ' · offline copy' : '');
+  }
   if (window.addEventListener) {
     window.addEventListener('hashchange', function () {
       var m = /#learned=([0-9a-z.]*)/.exec(location.hash || '');
@@ -769,6 +813,7 @@
   }
   function show(data) {
     SHOWN = data;
+    SEC_SCREEN = [];
     aiCount = 0;
     LEARN_STEPS = [];
     applyPending(data);
@@ -790,6 +835,7 @@
       // Installed app on a phone or tablet: Money, Price watch and Learn are separate screens (bottom tabs); everything else is the News screen
       var scr = i === learnSec ? 'learn' : 'news';
       for (var wsb = 0; wsb < s.blocks.length; wsb++) { if (s.blocks[wsb].type === 'watchlist') { scr = 'watch'; } else if (s.blocks[wsb].type === 'prices') { scr = 'money'; } }
+      SEC_SCREEN[i] = scr;
       var appName = scr === 'money' ? 'Money' : s.blocks.length === 1 ? s.blocks[0].name : s.name.replace(/^\d+\.\s*/, '');
       h += '<div class="sec" data-screen="' + scr + '"><h2 id="sec' + i + '"><span class="sec-name">' + esc(s.name) + '</span><span class="sec-app">' + esc(appName) + '</span>' +
         secStamp + '</h2><div class="blocks">';
@@ -855,13 +901,8 @@
     var wb = $('watchBadge');  // app tab: how many price alerts hit their target
     if (wb) { wb.innerHTML = hits ? String(hits) : ''; wb.style.display = hits ? '' : 'none'; }
     loadWeather();
-    if (VIEW_DATE) {
-      $('updated').innerHTML = 'News from ' + day(VIEW_DATE) + ' · report built ' + ago(data.updated);
-    } else {
-      var now = new Date();
-      $('updated').innerHTML = DAYS[now.getDay()] + ' ' + now.getDate() + ' ' + MON[now.getMonth()] + ' · report built ' + ago(data.updated) +
-        (navigator.onLine === false ? ' · offline copy' : '');
-    }
+    newsBadge();
+    statusLine();
   }
 
   // ETF & fund prices come from prices.json (refreshed every 12 hours)
@@ -1081,14 +1122,24 @@
     h += '</table></div>' + (list.length > 6 ? '<button class="more-btn" type="button" data-more="1">Show ' + (list.length - 6) + ' more holdings ▾</button>' : '');
     box.innerHTML = h + '<p class="note">Weights are shares of the whole portfolio; no £ amounts are shown. 3M / 1Y are total returns (FT Markets). Shares: FT Markets, delayed. Exchange rates: European Central Bank reference rates (once a day). Updated ' + ago(data.updated) + '.</p>';
   }
+  var LAST_PRICES = null, PRICES_NET = false;
   function loadPrices() {
     var xhr = new XMLHttpRequest();
     xhr.open('GET', 'prices.json?t=' + new Date().getTime(), true);
     xhr.onreadystatechange = function () {
       if (xhr.readyState !== 4) { return; }
-      if (xhr.status === 200) { try { showPrices(JSON.parse(xhr.responseText)); } catch (e) {} }
+      if (xhr.status === 200) { try { LAST_PRICES = JSON.parse(xhr.responseText); PRICES_NET = true; showPrices(LAST_PRICES); } catch (e) {} }
     };
     xhr.send();
+  }
+  // The copy of a file saved on this device by sw.js (modern browsers), so the app can open without waiting for the network
+  function cachedJSON(path, cb) {
+    if (!window.caches || !window.Promise || !caches.match) { cb(null); return; }
+    try {
+      caches.match(location.href.replace(/[?#].*$/, '').replace(/[^\/]*$/, '') + path)
+        .then(function (r) { return r ? r.json() : null; })
+        .then(function (d) { cb(d); }, function () { cb(null); });
+    } catch (e) { cb(null); }
   }
 
   // ?date=YYYY-MM-DD shows that day's archived report; the header links to the previous day / back to today
@@ -1108,15 +1159,59 @@
     };
     xhr.send();
   }
+  var LOADING = false, LAST_LOAD = 0;
   function load() {
+    if (LOADING) { return; }
+    LOADING = true;
+    if (!SHOWN && !VIEW_DATE) {  // open instantly: show the copy saved on this device while today's report loads
+      cachedJSON('report.json', function (d) {
+        if (!d || !d.sections || SHOWN) { return; }
+        NET = 'wait';
+        try { show(d); } catch (e) { return; }
+        cachedJSON('prices.json', function (pr) { if (pr && !PRICES_NET) { LAST_PRICES = pr; try { showPrices(pr); } catch (e) {} } });
+      });
+    } else if (SHOWN) { NET = 'wait'; statusLine(); }
     var xhr = new XMLHttpRequest();
     xhr.open('GET', (VIEW_DATE ? 'archive/' + VIEW_DATE + '.json' : 'report.json') + '?t=' + new Date().getTime(), true);
+    try { xhr.timeout = 20000; } catch (e) {}
     xhr.onreadystatechange = function () {
       if (xhr.readyState !== 4) { return; }
-      if (xhr.status === 200) { try { show(JSON.parse(xhr.responseText)); loadPrices(); return; } catch (e) {} }
-      $('updated').innerHTML = 'Report unavailable. Trying again soon.';
+      LOADING = false;
+      var d = null;
+      if (xhr.status === 200) { try { d = JSON.parse(xhr.responseText); } catch (e) {} }
+      if (d && d.sections) {
+        LAST_LOAD = new Date().getTime();
+        NET = 'ok';
+        if (SHOWN && SHOWN.updated === d.updated) { statusLine(); } else {  // newer news: redraw, keeping your place
+          var y = window.pageYOffset || 0, had = !!SHOWN;
+          try { show(d); } catch (e) {}
+          if (LAST_PRICES) { try { showPrices(LAST_PRICES); } catch (e) {} }
+          if (had) { window.scrollTo(0, y); }
+        }
+        loadPrices();
+        return;
+      }
+      if (SHOWN) { NET = 'fail'; statusLine(); } else { $('updated').innerHTML = 'Report unavailable. Trying again soon.'; }
     };
     xhr.send();
+  }
+  // Back in the app after a while: fetch the latest news (the half-hourly refresh can't run while the app is in the background)
+  function refreshIfOld() { if (!VIEW_DATE && SHOWN && new Date().getTime() - LAST_LOAD > 10 * 60 * 1000) { load(); } }
+  if (document.addEventListener) {
+    document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') { refreshIfOld(); } });
+    window.addEventListener('pageshow', function (e) { if (e.persisted) { refreshIfOld(); } });
+    window.addEventListener('online', function () { if (NET === 'fail') { load(); } });
+  }
+  // A new version of the page itself was saved in the background (sw.js): offer to switch to it now
+  function updateBar() {
+    var bar = $('updateBar');
+    if (!bar) {
+      bar = document.createElement('div'); bar.id = 'updateBar';
+      bar.innerHTML = 'News has been updated<button type="button">Reload</button>';
+      document.body.appendChild(bar);
+      bar.getElementsByTagName('button')[0].onclick = function () { location.reload(); };
+    }
+    bar.style.display = 'block';
   }
 
   /* ---------- Swipe a story left: mark it read and hide it from this and later updates ---------- */
@@ -1135,6 +1230,7 @@
         if (lastGone) {
           for (var i = 0; i < lastGone.keys.length; i++) { delete GONE[lastGone.keys[i]]; }
           saveGone();
+          newsBadge();
           lastGone.parent.insertBefore(lastGone.el, lastGone.next);
           lastGone.el.className = lastGone.el.className.replace(/\s*\b(gone|swiping)\b/g, '') + ' back';
           lastGone.el.style.transform = ''; lastGone.el.style.opacity = '';
@@ -1169,6 +1265,7 @@
     for (var i = 0; i < keys.length; i++) { if (keys[i]) { GONE[keys[i]] = now; } }
     saveGone();
     if (el.getAttribute('data-link')) { markRead(el.getAttribute('data-link')); }
+    newsBadge();
     el.className = el.className.replace(/\s*\b(swiping|back)\b/g, '') + ' gone';
     el.style.transform = ''; el.style.opacity = '';
     var wasShown = !/\bextra\b/.test(el.className);
@@ -1275,6 +1372,7 @@
     while (lk && lk !== this && !(lk.className && /\bitem-link\b/.test(lk.className))) { lk = lk.parentNode; }
     if (lk && lk !== this && lk.getAttribute) {
       markRead(lk.getAttribute('href'));
+      newsBadge();
       var itemEl = lk.parentNode; if (itemEl && !/\bread\b/.test(itemEl.className)) { itemEl.className += ' read'; }
     }
     if (el && el.getAttribute && el.getAttribute('data-share')) {  // phone share sheet (WhatsApp, email…)
@@ -1351,7 +1449,12 @@
   if (MODERN && $('q')) {
     $('q').oninput = function () { var v = this.value; clearTimeout(searchTimer); searchTimer = setTimeout(function () { runSearch(v); }, 250); };
   }
-  if (MODERN && 'serviceWorker' in navigator) { try { navigator.serviceWorker.register('sw.js'); } catch (e) {} }
+  if (MODERN && 'serviceWorker' in navigator) {
+    try {
+      navigator.serviceWorker.onmessage = function (e) { if (e.data && e.data.type === 'new-version') { updateBar(); } };
+      navigator.serviceWorker.register('sw.js');
+    } catch (e) {}
+  }
   load();
   dayNav();
   if (!VIEW_DATE) { setInterval(load, 30 * 60 * 1000); }
