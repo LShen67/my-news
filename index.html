@@ -34,7 +34,7 @@
   #undoBar { position: fixed; left: 50%; bottom: max(16px, env(safe-area-inset-bottom)); transform: translateX(-50%); z-index: 50;
     background: #222222; color: #FFFFFF; border-radius: 999px; padding: 10px 18px; font-size: 15px; box-shadow: 0 4px 16px rgba(0,0,0,0.25); display: none; white-space: nowrap; }
   #undoBar button { background: none; border: 0; color: #9EC1FF; font: inherit; font-weight: 600; margin-left: 12px; padding: 0; cursor: pointer; }
-  .short, .sec-nav, .glance, .more-btn { display: none; }
+  .short, .sec-nav, .glance, .more-btn, .app-nav, .sec-app { display: none; }
   .info { display: inline; }
   .info summary { cursor: pointer; display: inline; list-style: none; }
   .info summary::-webkit-details-marker { display: none; }
@@ -219,6 +219,26 @@
       .tick { width: 44px; }
       .tick button { width: 32px; height: 32px; }
       .try { padding: 8px 14px; }
+      /* Installed app: bottom tabs (News, Price watch, Learn), each its own screen */
+      .app .app-nav { display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 10; background: var(--card); border-top: 1px solid var(--line);
+                      padding: 8px 4px calc(10px + env(safe-area-inset-bottom)); }
+      .app-nav a { flex: 1 1 0; display: flex; flex-direction: column; align-items: center; gap: 4px; position: relative; font-size: 12px; font-weight: 600;
+                   color: var(--soft); text-decoration: none; -webkit-tap-highlight-color: transparent; }
+      .app-nav svg { width: 24px; height: 24px; padding: 4px 20px; border-radius: 999px; fill: none; stroke: currentColor; stroke-width: 1.8;
+                     stroke-linecap: round; stroke-linejoin: round; }
+      .app-nav a.on { color: var(--ink); }
+      .app-nav a.on svg { background: var(--tagbg); color: var(--accent); }
+      .app-badge { position: absolute; top: -2px; left: 50%; margin-left: 8px; min-width: 18px; height: 18px; padding: 0 5px; box-sizing: border-box;
+                   border-radius: 9px; background: #D93025; color: #FFFFFF; font-size: 11px; font-weight: 700; line-height: 18px; text-align: center; }
+      .app .wrap { padding-bottom: calc(88px + env(safe-area-inset-bottom)); }
+      .app .sec-nav a[data-screen="watch"], .app .sec-nav a[data-screen="learn"] { display: none; }
+      .app.scr-news #report > [data-screen="watch"], .app.scr-news #report > [data-screen="learn"],
+      .app.scr-watch #report > :not([data-screen="watch"]), .app.scr-learn #report > :not([data-screen="learn"]) { display: none; }
+      .app.scr-sub header, .app.scr-sub #matchday, .app.scr-sub .sec-nav, .app.scr-sub .glance, .app.scr-sub #tips, .app.scr-sub #briefing,
+      .app.scr-sub .search, .app.scr-sub .search-res, .app.scr-sub footer { display: none !important; }
+      .app.scr-sub .sec-name, .app.scr-watch #report .block > h3 { display: none; }
+      .app.scr-sub .sec-app { display: inline; }
+      .app.scr-sub h2 { font-size: 28px; margin-top: 4px; }
       .unfold-btn { padding: 10px 4px; margin: -10px -4px; }
       .etf { font-size: 14px; }
       .etf .num { padding-left: 6px; }
@@ -243,6 +263,11 @@
   <div class="search"><input id="q" type="search" placeholder="Search the last 14 days" aria-label="Search the last 14 days" autocomplete="off"></div>
   <div class="search-res" id="searchRes"></div>
   <main id="report"></main>
+  <nav class="app-nav" id="appNav" aria-label="Screens">
+    <a href="./" data-go="news"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h12v16H6.5A2.5 2.5 0 0 1 4 17.5V4z"/><path d="M16 8h4v9.5a2.5 2.5 0 0 1-2.5 2.5H16"/><path d="M7.5 8h5M7.5 12h5M7.5 16h3"/></svg><span>News</span></a>
+    <a href="./?screen=watch" data-go="watch"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h8l10 10-8 8L3 11V3z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg><span>Price watch</span><b class="app-badge" id="watchBadge" style="display:none"></b></a>
+    <a href="./?screen=learn" data-go="learn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5L2 9z"/><path d="M6 11.5V16c3.5 3 8.5 3 12 0v-4.5"/><path d="M22 9v5"/></svg><span>Learn</span></a>
+  </nav>
   <footer>Sources: FCA, Bank of England, BBC, MoneySavingExpert, The Guardian, Sky Sports, Autosport, Motorsport.com, MyLondon, Evening Standard, Nottingham Post, Landlord Today and Property Industry Eye feeds, plus Google News search, Bank of England yield curves (OIS spot curve), HM Land Registry Price Paid Data (© Crown copyright, OGL v3.0) with EPC room counts. Learn Claude lessons come from Claude Academy, Anthropic and Claude's YouTube channel. Headlines link to the original articles. AI summaries are written by Google Gemini, or by Claude when Gemini is unavailable. Tap ✦ Claude under a story for a 3-bullet summary in Claude. Updated every morning, then hourly until late evening.</footer>
 </div>
 <script>
@@ -660,6 +685,56 @@
   function glanceCard(id, href, big, label) {
     return '<a href="' + href + '" id="' + id + '"><b>' + big + '</b><span>' + label + '</span></a>';
   }
+  // Installed app (opened from the home screen icon, or ?app=1 to preview): bottom tabs switch between three screens.
+  // The screen is in the address (?screen=watch / ?screen=learn), so the icon's long-press shortcuts and the Back button work.
+  var APP = /[?&]app=1/.test(location.search) || navigator.standalone === true ||
+    !!(window.matchMedia && (matchMedia('(display-mode: standalone)').matches || matchMedia('(display-mode: fullscreen)').matches));
+  var SCREEN = 'news', SCROLL = {}, TITLES = { news: 'News', watch: 'Price watch', learn: 'Learn Claude' };
+  function screenFromUrl() { var m = /[?&]screen=(\w+)/.exec(location.search); return m && TITLES[m[1]] ? m[1] : 'news'; }
+  function screenUrl(s) {
+    var q = location.search.replace(/[?&]screen=\w+/g, '').replace(/^&/, '?');
+    return location.pathname + (s === 'news' ? q : q + (q ? '&' : '?') + 'screen=' + s);
+  }
+  function phone() { return !window.matchMedia || matchMedia('(max-width: 700px)').matches; }
+  function setScreen(s, push) {
+    SCROLL[SCREEN] = window.pageYOffset || 0;
+    var changed = s !== SCREEN, r = document.documentElement, links = $('appNav').getElementsByTagName('a');
+    SCREEN = s;
+    r.className = r.className.replace(/\s*\bscr-\w+/g, '') + ' scr-' + s + (s === 'news' ? '' : ' scr-sub');
+    for (var i = 0; i < links.length; i++) {
+      var on = links[i].getAttribute('data-go') === s;
+      links[i].className = on ? 'on' : '';
+      if (on) { links[i].setAttribute('aria-current', 'page'); } else { links[i].removeAttribute('aria-current'); }
+    }
+    if (push) { try { history.pushState({ screen: s }, '', screenUrl(s)); } catch (e) {} }
+    document.title = TITLES[s];
+    if (changed) { window.scrollTo(0, SCROLL[s] || 0); }  // each screen keeps its own scroll position
+  }
+  if (APP) {
+    document.documentElement.className += ' app';
+    try { history.scrollRestoration = 'manual'; } catch (e) {}
+    setScreen(screenFromUrl(), false);
+    window.addEventListener('popstate', function () { var s = screenFromUrl(); if (s !== SCREEN) { setScreen(s, false); } });  // Back button
+    document.addEventListener('click', function (e) {
+      if (!phone()) { return; }
+      var a = e.target;
+      while (a && a.nodeName !== 'A') { a = a.parentNode; }
+      if (!a || !a.getAttribute) { return; }
+      var go = a.getAttribute('data-go');
+      if (go) {  // a bottom tab: open its screen, or back to the top if you're already on it
+        e.preventDefault();
+        if (go === SCREEN) { window.scrollTo(0, 0); } else { setScreen(go, true); }
+        return;
+      }
+      var m = /^#(sec\w+)$/.exec(a.getAttribute('href') || ''), t = m && $(m[1]);
+      var to = t && t.parentNode && t.parentNode.getAttribute ? t.parentNode.getAttribute('data-screen') || 'news' : '';
+      if (to && to !== SCREEN) {  // e.g. the "Price alerts" card opens the Price watch screen
+        e.preventDefault();
+        setScreen(to, true);
+        if (to === 'news') { t.scrollIntoView(); } else { window.scrollTo(0, 0); }
+      }
+    }, false);
+  }
   var SHOWN = null;  // today's report, so a progress link pasted into an open tab still works
   if (window.addEventListener) {
     window.addEventListener('hashchange', function () {
@@ -691,10 +766,15 @@
         if (s.blocks[sb].type === 'prices') { secStamp = '<span class="stamp" id="stampMoney">News ' + stamp(data.updated).toLowerCase() + '</span>'; }
         if (s.blocks[sb].type === 'learn') { secStamp = '<span class="stamp" id="learnProgress"></span>'; }
       }
-      h += '<h2 id="sec' + i + '">' + esc(s.name) + secStamp + '</h2><div class="blocks">';
+      // Installed app on a phone: Price watch and Learn are separate screens (bottom tabs); everything else is the News screen
+      var scr = i === learnSec ? 'learn' : 'news';
+      for (var wsb = 0; wsb < s.blocks.length; wsb++) { if (s.blocks[wsb].type === 'watchlist') { scr = 'watch'; } }
+      var appName = s.blocks.length === 1 ? s.blocks[0].name : s.name.replace(/^\d+\.\s*/, '');
+      h += '<div class="sec" data-screen="' + scr + '"><h2 id="sec' + i + '"><span class="sec-name">' + esc(s.name) + '</span><span class="sec-app">' + esc(appName) + '</span>' +
+        secStamp + '</h2><div class="blocks">';
       if (i === learnSec) { h += '<div class="block wide upnext" id="upNext"></div>'; }  // filled by learnProgress()
       if (hasTips && learnSec < 0 && /\bAI\b/.test(s.name)) { h += tipsBlock(data.tips); tipsPlaced = true; }
-      nav += '<a href="#sec' + i + '">' + esc(shortName(s.name)) + '</a>';
+      nav += '<a href="#sec' + i + '" data-screen="' + scr + '">' + esc(shortName(s.name)) + '</a>';
       for (var j = 0; j < s.blocks.length; j++) {
         var bl = s.blocks[j];
         h += block(bl);
@@ -704,12 +784,12 @@
         for (var k = 0; bl.items && bl.items.length && k < bl.items.length; k++) { if (bl.items[k]['new'] && !isGone(bl.items[k])) { newCount++; if (!newSec) { newSec = '#sec' + i; } } }
       }
       if (hasTips && i === learnSec) { h += tipsBlock(data.tips); tipsPlaced = true; }
-      h += '</div>';
+      h += '</div></div>';
     }
     // Sunday: week in review at the top
     if (data.recap && data.recap.items && data.recap.items.length) {
       var rc = data.recap, pw = rc.portfolio_week;
-      h = '<div class="recap"><h2 id="secR">Week in review</h2><div class="blocks"><div class="block"><h3>Biggest stories of the week</h3>' +
+      h = '<div class="recap" data-screen="news"><h2 id="secR">Week in review</h2><div class="blocks"><div class="block"><h3>Biggest stories of the week</h3>' +
         items(rc.items) + (pw !== undefined ? '<p class="note">Portfolio over the week: <b class="' + (pw > 0 ? 'down' : pw < 0 ? 'up' : '') + '">' +
         (pw > 0 ? '+' : '') + pw.toFixed(1) + '%</b> (' + rc.portfolio_days + ' trading days)</p>' : '') + '</div></div></div>' + h;
       nav = '<a href="#secR">Week</a>' + nav;
@@ -751,6 +831,8 @@
       glanceCard('glPf', moneySec || '#', '…', 'Portfolio today') +
       glanceCard('glNew', newSec || '#sec0', String(newCount), newCount === 1 ? 'new story' : 'new stories') +
       (watch ? glanceCard('glWatch', watchSec, hits ? hits + ' hit' : 'None', 'Price alerts') : '');
+    var wb = $('watchBadge');  // app tab: how many price alerts hit their target
+    if (wb) { wb.innerHTML = hits ? String(hits) : ''; wb.style.display = hits ? '' : 'none'; }
     loadWeather();
     if (VIEW_DATE) {
       $('updated').innerHTML = 'News from ' + day(VIEW_DATE) + ' · report built ' + ago(data.updated);
