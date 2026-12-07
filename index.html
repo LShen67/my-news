@@ -123,10 +123,12 @@
   footer a, .note a { text-decoration: underline; }
 
   @supports (display: grid) {
-    :root { --bg: #F2F3F5; --card: #FFFFFF; --ink: #16213A; --soft: #61697A; --line: #E2E5EA; --accent: #1E5BC6; --tagbg: #E8EEFA; }
+    :root { --bg: #F2F3F5; --card: #FFFFFF; --ink: #16213A; --soft: #61697A; --line: #E2E5EA; --accent: #1E5BC6; --tagbg: #E8EEFA;
+            --wx-sun: #F4B400; --wx-moon: #E9B949; --wx-cloud: #AEBACB; --wx-cloud2: #D3DAE4; --wx-rain: #2F80ED; --wx-snow: #6AA9E9; --wx-fog: #9AA6B6; }
     @media (prefers-color-scheme: dark) {
       .trend { background: #4A3410 !important; color: #F5C97A !important; }
-      :root { --bg: #11151D; --card: #1A202B; --ink: #E6EAF2; --soft: #98A1B3; --line: #2A3140; --accent: #7EA6F5; --tagbg: #24314B; color-scheme: dark; }
+      :root { --bg: #11151D; --card: #1A202B; --ink: #E6EAF2; --soft: #98A1B3; --line: #2A3140; --accent: #7EA6F5; --tagbg: #24314B; color-scheme: dark;
+              --wx-sun: #FFC93C; --wx-moon: #F3D77A; --wx-cloud: #C7D0DC; --wx-cloud2: #7F8B9D; --wx-rain: #6CB4FF; --wx-snow: #CFE5FF; --wx-fog: #8C98AA; }
       .up { color: #F28B82; } .down { color: #6FCF97; }
     }
     body { background: var(--bg); color: var(--ink); }
@@ -185,7 +187,18 @@
     .stamp { color: var(--soft); }
     .share { color: var(--accent); opacity: .8; }
     .glance .wx { grid-column: 1 / -1; }
-    .glance .wx .wx-tmrw { margin-top: 4px; padding-top: 4px; border-top: 1px solid var(--line); color: var(--ink); }
+    .glance .wx .wx-tmrw { margin-top: 4px; padding-top: 4px; border-top: 1px solid var(--line); color: var(--ink); clear: both; }
+    /* Weather card: a picture of the current weather (drawn by wxIcon) */
+    .wx-ic { float: right; width: 56px; height: 56px; margin: -6px -6px 0 10px; }
+    .wx-ic .s { fill: var(--wx-sun); stroke: var(--wx-sun); stroke-width: 3.5; stroke-linecap: round; }
+    .wx-ic .m { fill: var(--wx-moon); }
+    .wx-ic .c { fill: var(--wx-cloud); }
+    .wx-ic .c2 { fill: var(--wx-cloud2); }
+    .wx-ic .r { fill: none; stroke: var(--wx-rain); stroke-width: 3.5; stroke-linecap: round; }
+    .wx-ic .d { fill: var(--wx-rain); }
+    .wx-ic .f { fill: none; stroke: var(--wx-snow); stroke-width: 2.4; stroke-linecap: round; }
+    .wx-ic .b { fill: var(--wx-sun); }
+    .wx-ic .g { fill: none; stroke: var(--wx-fog); stroke-width: 3.5; stroke-linecap: round; }
     .read .title { color: var(--soft); }
     .tips { background: var(--card); border: 0; border-radius: 14px; padding: 12px 16px; }
     .tips b { color: var(--accent); }
@@ -956,11 +969,49 @@
   function hoursOld(s) { var t = parseIso(s); return t ? (new Date().getTime() - t) / 3600000 : 0; }
   // Weather for the phone glance strip (Open-Meteo, fetched by your own browser)
   var WX = { 0: 'Clear', 1: 'Mostly clear', 2: 'Partly cloudy', 3: 'Cloudy', 45: 'Fog', 48: 'Fog', 51: 'Drizzle', 53: 'Drizzle', 55: 'Drizzle',
-    61: 'Light rain', 63: 'Rain', 65: 'Heavy rain', 71: 'Light snow', 73: 'Snow', 75: 'Heavy snow', 80: 'Showers', 81: 'Showers', 82: 'Heavy showers', 95: 'Thunderstorm' };
+    56: 'Freezing drizzle', 57: 'Freezing drizzle', 61: 'Light rain', 63: 'Rain', 65: 'Heavy rain', 66: 'Freezing rain', 67: 'Freezing rain',
+    71: 'Light snow', 73: 'Snow', 75: 'Heavy snow', 77: 'Snow grains', 80: 'Showers', 81: 'Showers', 82: 'Heavy showers', 85: 'Snow showers',
+    86: 'Heavy snow showers', 95: 'Thunderstorm', 96: 'Thunderstorm with hail', 97: 'Heavy thunderstorm', 99: 'Thunderstorm with hail' };
+  // A small picture of the current weather for the weather card (WMO weather codes from Open-Meteo; a moon at night)
+  function wxIcon(code, day) {
+    function cloud(cls, x, y, k) {
+      return '<g class="' + cls + '" transform="translate(' + x + ' ' + y + ') scale(' + k + ')"><circle cx="22" cy="40" r="9"/><circle cx="33" cy="32" r="12"/>' +
+        '<circle cx="45" cy="40" r="9"/><rect x="22" y="38" width="23" height="11"/></g>';
+    }
+    function sun(x, y, r) {
+      var h = '<g class="s"><circle cx="' + x + '" cy="' + y + '" r="' + r + '"/>';
+      for (var i = 0; i < 8; i++) {
+        var a = i * Math.PI / 4, co = Math.cos(a), si = Math.sin(a);
+        h += '<line x1="' + (x + co * (r + 4)).toFixed(1) + '" y1="' + (y + si * (r + 4)).toFixed(1) + '" x2="' + (x + co * (r + 8)).toFixed(1) + '" y2="' + (y + si * (r + 8)).toFixed(1) + '"/>';
+      }
+      return h + '</g>';
+    }
+    function moon(x, y, k) { return '<path class="m" transform="translate(' + x + ' ' + y + ') scale(' + k + ')" d="M29.4 18A15 15 0 1 0 44.4 37.3A12.5 12.5 0 0 1 29.4 18Z"/>'; }
+    function flake(x, y) {
+      var h = '';
+      for (var i = 0; i < 3; i++) {
+        var a = i * Math.PI / 3, dx = Math.cos(a) * 3.6, dy = Math.sin(a) * 3.6;
+        h += '<line x1="' + (x - dx).toFixed(1) + '" y1="' + (y - dy).toFixed(1) + '" x2="' + (x + dx).toFixed(1) + '" y2="' + (y + dy).toFixed(1) + '"/>';
+      }
+      return h;
+    }
+    var c = code, b;
+    if (c === 0) { b = day ? sun(32, 32, 11) : moon(1, -1, 1); }
+    else if (c === 1 || c === 2) { b = (day ? sun(24, 23, 8) : moon(-7, -9, 0.8)) + cloud('c', 4, 5, 0.94); }
+    else if (c === 45 || c === 48) { b = cloud('c', 2, -8, 0.95) + '<g class="g"><line x1="14" y1="50" x2="50" y2="50"/><line x1="20" y1="57" x2="44" y2="57"/></g>'; }
+    else if (c >= 51 && c <= 57) { b = cloud('c', 0, -8, 1) + '<g class="d"><circle cx="24" cy="51" r="2.4"/><circle cx="33" cy="56" r="2.4"/><circle cx="42" cy="51" r="2.4"/></g>'; }
+    else if ((c >= 61 && c <= 67) || (c >= 80 && c <= 82)) {
+      b = cloud('c', 0, -8, 1) + '<g class="r"><line x1="25" y1="47" x2="21" y2="57"/><line x1="34" y1="47" x2="30" y2="57"/><line x1="43" y1="47" x2="39" y2="57"/></g>';
+    }
+    else if ((c >= 71 && c <= 77) || c === 85 || c === 86) { b = cloud('c', 0, -8, 1) + '<g class="f">' + flake(23, 51) + flake(33, 57) + flake(43, 51) + '</g>'; }
+    else if (c >= 95) { b = cloud('c', 0, -8, 1) + '<path class="b" d="M35 43L26 55H32L28 63L40 50H34L38 43Z"/>'; }
+    else { b = cloud('c2', 20, 2, 0.7) + cloud('c', -3, 6, 1); }   // 3 (cloudy) and anything unknown
+    return '<svg class="wx-ic" viewBox="0 0 64 64" aria-hidden="true">' + b + '</svg>';
+  }
   function loadWeather() {
     if (!MODERN || VIEW_DATE) { return; }
     var xhr = new XMLHttpRequest();
-    xhr.open('GET', 'https://api.open-meteo.com/v1/forecast?latitude=51.4975&longitude=-0.1357&current=temperature_2m,weather_code' +
+    xhr.open('GET', 'https://api.open-meteo.com/v1/forecast?latitude=51.4975&longitude=-0.1357&current=temperature_2m,weather_code,is_day' +
       '&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max&hourly=precipitation_probability,weather_code' +
       '&timezone=Europe%2FLondon&forecast_days=2', true);
     xhr.onreadystatechange = function () {
@@ -992,7 +1043,7 @@
             tPeak >= 30 ? 'small chance of rain (' + tPeak + '%)' : 'dry';
           tip = 'Tomorrow: ' + (WX[code] || 'Mixed') + ', ' + Math.round(d.temperature_2m_max[1]) + '° / ' + Math.round(d.temperature_2m_min[1]) + '°, ' + tRain;
         }
-        var card = '<div class="wx"><b>' + Math.round(c.temperature_2m) + '° ' +
+        var card = '<div class="wx">' + wxIcon(c.weather_code, c.is_day !== 0) + '<b>' + Math.round(c.temperature_2m) + '° ' +
           (WX[c.weather_code] || '') + '</b><span>Westminster · high ' + Math.round(d.temperature_2m_max[0]) + '° low ' + Math.round(d.temperature_2m_min[0]) +
           '°</span><span>' + rain + '</span>' + (tip ? '<span class="wx-tmrw">' + tip + '</span>' : '') + '</div>';
         $('wxLine').innerHTML = 'Westminster now ' + Math.round(c.temperature_2m) + '° ' + (WX[c.weather_code] || '').toLowerCase() + (tip ? ' · ' + tip : '');
