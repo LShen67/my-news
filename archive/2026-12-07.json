@@ -1,20 +1,20 @@
 {
  "title": "News",
- "updated": "2026-12-07T13:16+00:00",
+ "updated": "2026-12-07T14:47+00:00",
  "sections": [
   {
-   "name": "0. AI news",
+   "name": "1. AI and credit news",
    "blocks": [
     {
      "items": [
       {
-       "title": "Anthropic delays new Claude update out of fear it would be too dangerous",
-       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWGNTcGxpRGFfRkVPX25WX1hJVmg3WUk1RXY2TkxLRWVpbUxFOHdIRW9jLWhubVpQcFpfckNHRzRXa2NFWFd2bktHU1hoSWd3UjdqQk5mQ2JpajY2WHB2TUo4Rm5sVm9KbE5tTTl4MTdCQVFWVmViX3p4MUxFczNkdVpyYy1iQnNLZVRNT05Walc4a0U?oc=5",
-       "source": "The Independent",
+       "title": "Anthropic's Claude now lets you turn artifacts into apps",
+       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lOEh5SzRKaG8yT3M1czlwM09oU1gxQlFrdFB6b3lBQ0RmdkxyeG5XUXNUY01CcmdMT0lpS0o1YUx2TXNJTUhjeFJaR0RuRkNVcmJERnk3a0tnQ00?oc=5",
+       "source": "Mashable",
        "summary": "",
-       "time": "2026-11-30T14:44:00+00:00",
-       "outlets": 3,
-       "new": false
+       "time": "2026-12-04T16:37:34+00:00",
+       "outlets": 4,
+       "new": true
       }
      ],
      "name": "Claude",
@@ -52,12 +52,7 @@
      ],
      "name": "AI in lending & fintech",
      "type": "feed"
-    }
-   ]
-  },
-  {
-   "name": "1. Credit market update",
-   "blocks": [
+    },
     {
      "items": [
       {
@@ -86,26 +81,6 @@
        "time": "2026-12-06T12:32:02+00:00",
        "outlets": 1,
        "new": false
-      },
-      {
-       "title": "Equifax UK and ClearScore add rental data to credit files",
-       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQlhvSGJ0ZkJGZDF1dlhWVjY3emZldVJrd0hsRlBHRC1yRUk2dFFyVXhZMEctOUloYm5LUDE5bUFZXzJqUnIxTWVMRjNydVkyT0FzSmE3dlEwYmxwNkwzdVRUM2N2eTZ2VE1lMS1zeWFrTV9Nc0RlZDZBeXloSFZFM1U2aXo3aEFhSUFKb2c0b0RSTHA3?oc=5",
-       "source": "The Fintech Times",
-       "summary": "",
-       "time": "2026-12-05T08:02:02+00:00",
-       "outlets": 1,
-       "new": false,
-       "earlier": true
-      },
-      {
-       "title": "Financial Services and Markets Bill offers opportunity to modernise consumer credit",
-       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbU1nemlyVkIyTEpMdmxKTzZiUkQ4bmktT1BEcGwyR1dPNUxnT25McW9PQUN1dDhiV1R2WklMQWU2cmpUMjVOel9iTXJxVnlDUGNvRFNxcVVzeXRyT1NWTzdUVnphbEp5Qnc1QjJQaVEyTUFZbXpDMVg5SDVsVHNrWnJwaWZPdlJkcTdZelRzT0NNd0ExOWROSW5wU21xMlNDQU5YZTQtb2psbFJwSUhrd005a2JBd3E5dW9ySXRjRzFrdlp2UGVRLWZrQmJUTUVJUGpROWNxdUtYWm9NT09lNHdjOGFaNENu?oc=5",
-       "source": "Credit Connect",
-       "summary": "",
-       "time": "2026-11-30T09:17:24+00:00",
-       "outlets": 1,
-       "new": false,
-       "earlier": true
       }
      ],
      "name": "Regulation & consumer credit",
@@ -164,39 +139,6 @@
        "outlets": 1,
        "tag": "Funding Circle",
        "new": false
-      },
-      {
-       "title": "Jaidev Janardana, Zopa",
-       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1nWHhZV3BkcGg4eDU0VzB2WTB0UE1lSUdMN2tPS0lqZVlHR2RpUWtEOC1PNEx4a1YwUG9RbnZ6N1d6NmNJeGJudlBrYVdWSzVqbURCQWJoMGVNRFA1cGpMQnFGc1dYWlZfUVQtb2pBcll3QQ?oc=5",
-       "source": "Investment Reports",
-       "summary": "",
-       "time": "2026-12-01T22:14:45+00:00",
-       "outlets": 1,
-       "tag": "Zopa",
-       "new": true,
-       "earlier": true
-      },
-      {
-       "title": "Revolut Says Won’t Offer French Mortgages in Current Rate Cycle",
-       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYXVGRW1jUC1NOEUzU2s3dVJKZDRzMnlhb01UMFBZYnRMQmdGQmE5SGtxZnpZVjNiODI3cDVoYmNjeFRHNnhZdEhaMl9mc3RfUmdPdGt4cng2Nno3cnY3QkQ3WnJHUEhISlZhU2JZd2RiY0FYWDhvb3lRSkVrNUduV2dtSS13dHBqT01xbEdBSnA3SEoxMl83bDYzZlR1YUYxcE1TTHgtYUNwZTFFOXZ5cVZveS0?oc=5",
-       "source": "Bloomberg",
-       "summary": "",
-       "time": "2026-12-03T14:14:40+00:00",
-       "outlets": 1,
-       "tag": "Revolut",
-       "new": true,
-       "earlier": true
-      },
-      {
-       "title": "Revolut launches first UK ATMs at airport",
-       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSGJNWF9OcUxnS3VtSTIya0VIYkFEbHpDdGxKajlBUGlpQkF3YVlxVklaRzNpUU9SLVR3dkJzSXRCSFg2N2tBS09WckpoWUFQUjFHVlVDUGhzSy1ZUzYtYlpOT3VBaGNJMU9UY0lNNnhqekNnNllTUHpmdTVEUnc2Xw?oc=5",
-       "source": "BusinessCloud",
-       "summary": "",
-       "time": "2026-11-30T09:06:13+00:00",
-       "outlets": 4,
-       "tag": "Revolut",
-       "new": false,
-       "earlier": true
       }
      ],
      "note": "No news in the last 14 days for: Abound, Fluro, 118 118 Money, Capital One UK, Upcredit, Carmoola, Vanquis, NewDay, Intriva",
@@ -340,36 +282,6 @@
        "time": "2026-12-06T01:50:39+00:00",
        "outlets": 1,
        "new": false
-      },
-      {
-       "title": "Equifax $100 mn settlement: 4 mn consumers eligible for payments up to $280",
-       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVFp2NDBzYXh0eWRiZk5GcFMycWNSVS1HX2Zlemp4QWR3Qlp3R2VlSUZVSFp1cm11TGl5aFhCZmpkUWRWbFpSRE9MRm95R1BTTjhUZnYySDRZc0o4RjE2dHRHWmUwalNCM2hlYThPY3ZfQlJGRHVmcWhQYTcyMEhaTmRIZmhOb01KQVlIc0lTMnZBQ0tPaFJwNUtLVzlLLUM2?oc=5",
-       "source": "Beinsure",
-       "summary": "",
-       "time": "2026-12-01T17:11:09+00:00",
-       "outlets": 1,
-       "new": false,
-       "earlier": true
-      },
-      {
-       "title": "Deadline nears to claim payment from Equifax's $100M credit score settlement",
-       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdG1WbXFGeFpTaGlDZDF1MEdqd2ZQaGhDU3lEazIyaFJqMGF4ZlVkaFZRTUxBVmhUbXBXb2NkMlVBSGFLbnAxZDd1VElySm50bVVHY3pQbzc2UnVHLTAwNi1LVzZXUEVTLVE3a0txV3hQLUUwbDJEQjV5Mm9DM0lJOHUzYkZNOGVJ?oc=5",
-       "source": "AOL.com",
-       "summary": "",
-       "time": "2026-11-30T20:33:47+00:00",
-       "outlets": 1,
-       "new": false,
-       "earlier": true
-      },
-      {
-       "title": "Which Credit Cards Use TransUnion for Approval? (Dec. 2026)",
-       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1WGRXclYtUGl5RkdvS0RnXzgxb0NsTkJlUG51cWpHemZ6NEd5aXdvWS1kdHVqQ0s3a2xPWThIOC01ZVNXSU5nazYyMTFpX0tVTUFHYkNoMGVXcWdrWFJXTGE4WlZ3bXlyUy02QUZ3N0MxSjJRSWc?oc=5",
-       "source": "CardRates.com",
-       "summary": "",
-       "time": "2026-12-01T17:06:55+00:00",
-       "outlets": 1,
-       "new": false,
-       "earlier": true
       }
      ],
      "name": "Credit bureaus",
@@ -403,16 +315,6 @@
        "time": "2026-12-02T14:02:59+00:00",
        "outlets": 1,
        "new": false
-      },
-      {
-       "title": "NatWest warns Open Banking needs fairer risk and reward model to drive investment",
-       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPY3dGdnkzRnpMT0dHTnFhZUdZdFgxemhPRHhKQ19samI2TldlRy13cGcydm9Zd0Z6YTR5eE1kZmFoWEVlTUNaRXR0Z3FnUTVYdmdRYkNfR285WjdlNko0dU5rMm41SG1YRUgwZTRWb2psUDdRVGM0b0lCWGZDcHBZVlNjWmtNRmNmU0x3cG1PYXVzcVRGT2tfMWtHR2ZmN0VTX2J4aklSM2NQZmVSQXVGbjhkSW1FRGotUUQ0?oc=5",
-       "source": "Open Banking Expo",
-       "summary": "",
-       "time": "2026-12-02T11:02:59+00:00",
-       "outlets": 1,
-       "new": false,
-       "earlier": true
       }
      ],
      "name": "Open banking",
@@ -488,15 +390,6 @@
        "new": false
       },
       {
-       "title": "Oxford Street ‘chaos’ as Christmas shoppers flood traffic-filled road",
-       "link": "https://www.standard.co.uk/news/london/oxford-street-christmas-shopping-pedestrianisation-traffic-b1307872.html",
-       "source": "Evening Standard",
-       "summary": "Crowds of shoppers filmed walking in the road in non-pedestrianised section of Oxford Street as debate over traffic-free scheme continues",
-       "time": "2026-12-06T13:46:28+00:00",
-       "outlets": 1,
-       "new": false
-      },
-      {
        "title": "Is Regent Street next for pedestrianisation?",
        "link": "https://www.bbc.co.uk/news/articles/cqy4jgk72g9do?at_medium=RSS&at_campaign=rss",
        "source": "BBC News",
@@ -504,6 +397,25 @@
        "time": "2026-12-06T08:01:32+00:00",
        "outlets": 1,
        "new": false
+      },
+      {
+       "title": "Thousands donated to save Walthamstow Pumphouse",
+       "link": "https://www.bbc.co.uk/news/articles/cmgj3w8vnwexo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News",
+       "summary": "The Victorian museum faces paying more than £40,000 a year for electricity, which it cannot afford.",
+       "time": "2026-12-06T08:03:23+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
+       "title": "Oxford Street ‘chaos’ as Christmas shoppers flood traffic-filled road",
+       "link": "https://www.standard.co.uk/news/london/oxford-street-christmas-shopping-pedestrianisation-traffic-b1307872.html",
+       "source": "Evening Standard",
+       "summary": "Crowds of shoppers filmed walking in the road in non-pedestrianised section of Oxford Street as debate over traffic-free scheme continues",
+       "time": "2026-12-06T13:46:28+00:00",
+       "outlets": 1,
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "Westminster",
@@ -692,7 +604,7 @@
    "name": "4. Short-term interests",
    "blocks": [
     {
-     "updated": "2026-12-07T13:16+00:00",
+     "updated": "2026-12-07T14:47+00:00",
      "items": [
       {
        "id": "smeg-klf03",
@@ -713,7 +625,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-07T13:16+00:00",
+       "checked": "2026-12-07T14:47+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 109.48,
@@ -748,7 +660,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-07T13:16+00:00",
+       "checked": "2026-12-07T14:47+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 2399.0,
@@ -778,7 +690,7 @@
         "Reiss"
        ],
        "errors": [],
-       "checked": "2026-12-07T13:16+00:00",
+       "checked": "2026-12-07T14:47+00:00",
        "alerted_price": null,
        "history": {}
       },
@@ -801,7 +713,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-07T13:16+00:00",
+       "checked": "2026-12-07T14:47+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 60.0,

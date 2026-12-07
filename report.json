@@ -1,20 +1,20 @@
 {
  "title": "News",
- "updated": "2026-12-07T13:16+00:00",
+ "updated": "2026-12-07T14:47+00:00",
  "sections": [
   {
-   "name": "0. AI news",
+   "name": "1. AI and credit news",
    "blocks": [
     {
      "items": [
       {
-       "title": "Anthropic delays new Claude update out of fear it would be too dangerous",
-       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWGNTcGxpRGFfRkVPX25WX1hJVmg3WUk1RXY2TkxLRWVpbUxFOHdIRW9jLWhubVpQcFpfckNHRzRXa2NFWFd2bktHU1hoSWd3UjdqQk5mQ2JpajY2WHB2TUo4Rm5sVm9KbE5tTTl4MTdCQVFWVmViX3p4MUxFczNkdVpyYy1iQnNLZVRNT05Walc4a0U?oc=5",
-       "source": "The Independent",
+       "title": "Anthropic's Claude now lets you turn artifacts into apps",
+       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lOEh5SzRKaG8yT3M1czlwM09oU1gxQlFrdFB6b3lBQ0RmdkxyeG5XUXNUY01CcmdMT0lpS0o1YUx2TXNJTUhjeFJaR0RuRkNVcmJERnk3a0tnQ00?oc=5",
+       "source": "Mashable",
        "summary": "",
-       "time": "2026-11-30T14:44:00+00:00",
-       "outlets": 3,
-       "new": false
+       "time": "2026-12-04T16:37:34+00:00",
+       "outlets": 4,
+       "new": true
       }
      ],
      "name": "Claude",
@@ -52,12 +52,7 @@
      ],
      "name": "AI in lending & fintech",
      "type": "feed"
-    }
-   ]
-  },
-  {
-   "name": "1. Credit market update",
-   "blocks": [
+    },
     {
      "items": [
       {
@@ -395,15 +390,6 @@
        "new": false
       },
       {
-       "title": "Oxford Street ‘chaos’ as Christmas shoppers flood traffic-filled road",
-       "link": "https://www.standard.co.uk/news/london/oxford-street-christmas-shopping-pedestrianisation-traffic-b1307872.html",
-       "source": "Evening Standard",
-       "summary": "Crowds of shoppers filmed walking in the road in non-pedestrianised section of Oxford Street as debate over traffic-free scheme continues",
-       "time": "2026-12-06T13:46:28+00:00",
-       "outlets": 1,
-       "new": false
-      },
-      {
        "title": "Is Regent Street next for pedestrianisation?",
        "link": "https://www.bbc.co.uk/news/articles/cqy4jgk72g9do?at_medium=RSS&at_campaign=rss",
        "source": "BBC News",
@@ -411,6 +397,15 @@
        "time": "2026-12-06T08:01:32+00:00",
        "outlets": 1,
        "new": false
+      },
+      {
+       "title": "Thousands donated to save Walthamstow Pumphouse",
+       "link": "https://www.bbc.co.uk/news/articles/cmgj3w8vnwexo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News",
+       "summary": "The Victorian museum faces paying more than £40,000 a year for electricity, which it cannot afford.",
+       "time": "2026-12-06T08:03:23+00:00",
+       "outlets": 1,
+       "new": true
       }
      ],
      "name": "Westminster",
@@ -599,7 +594,7 @@
    "name": "4. Short-term interests",
    "blocks": [
     {
-     "updated": "2026-12-07T13:16+00:00",
+     "updated": "2026-12-07T14:47+00:00",
      "items": [
       {
        "id": "smeg-klf03",
@@ -620,7 +615,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-07T13:16+00:00",
+       "checked": "2026-12-07T14:47+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 109.48,
@@ -655,7 +650,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-07T13:16+00:00",
+       "checked": "2026-12-07T14:47+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 2399.0,
@@ -685,7 +680,7 @@
         "Reiss"
        ],
        "errors": [],
-       "checked": "2026-12-07T13:16+00:00",
+       "checked": "2026-12-07T14:47+00:00",
        "alerted_price": null,
        "history": {}
       },
@@ -708,7 +703,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-07T13:16+00:00",
+       "checked": "2026-12-07T14:47+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 60.0,
