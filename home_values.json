@@ -1,29 +1,42 @@
 {
- "cfg": "36214736d040",
+ "cfg": "b7e8c8fa765b",
  "csv": "https://publicdata.landregistry.gov.uk/market-trend-data/house-price-index-data/Average-prices-Property-Type-2026-09.csv",
  "link": "https://www.gov.uk/government/statistical-data-sets/uk-house-price-index-data-downloads-september-2026",
  "rows": [
   {
    "label": "London home",
-   "pct": 1.1,
-   "annual": -15.1,
-   "area": "Westminster, terraced houses",
-   "as_of": "Sep 2026"
+   "pct": 0.2,
+   "annual": -8.0,
+   "area": "Westminster & Inner London terraced houses",
+   "how": "moved with a blend of the Westminster (3-month average) and Inner London terraced-house indices",
+   "annual_of": null,
+   "as_of": "Sep 2026",
+   "range": [
+    -11,
+    11
+   ]
   },
   {
    "label": "Nottingham flat",
-   "pct": 28.7,
-   "annual": -5.0,
-   "area": "Nottingham, flats",
+   "pct": 2.9,
+   "annual": -5.1,
+   "area": "Nottingham city-centre (NG1) flats",
+   "how": "moved with an index built from 1,235 resales of Nottingham city-centre (NG1) flats in HM Land Registry's Price Paid Data to 2025, then the official Nottingham flats index since",
+   "annual_of": "Nottingham flats",
    "as_of": "Sep 2026",
+   "range": [
+    -7,
+    13
+   ],
    "comps": [
     {
      "label": "Based on a same-floor flat sold in 2021",
-     "pct": 9.1
+     "pct": -0.4
     }
    ]
   }
  ],
- "updated": "2026-12-03",
+ "updated": "2026-12-07",
+ "ppd": "https://www.gov.uk/guidance/about-the-price-paid-data",
  "checked": "2026-12-07"
 }
