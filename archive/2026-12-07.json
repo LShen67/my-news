@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-07T14:47+00:00",
+ "updated": "2026-12-07T15:04+00:00",
  "sections": [
   {
    "name": "1. AI and credit news",
@@ -8,13 +8,23 @@
     {
      "items": [
       {
+       "title": "Amazon launches new AI model to undercut Anthropic and OpenAI",
+       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbF9oTnh2Q1hBVjZyQ1d4Y3UtWlVjRzJKTFBfaTAxUGdzaWdzeTZROGVkRlVwMWw5M2YxZFVxeEtGWnZ6ZlpubG1ULVdjRXFXV3ZWSExkMF9oOTdpTmFFc25uamR2TDZBZEpSSU5Sc1NpNk16Q1FOYUthNEppRlFLcVVsSUdGamlUMlFtTjdMUms0WDJDb0tIS0FONVZpZzlUMTFxV0kycG9uck0?oc=5",
+       "source": "The Telegraph",
+       "summary": "",
+       "time": "2026-12-01T20:38:00+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "Anthropic's Claude now lets you turn artifacts into apps",
        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lOEh5SzRKaG8yT3M1czlwM09oU1gxQlFrdFB6b3lBQ0RmdkxyeG5XUXNUY01CcmdMT0lpS0o1YUx2TXNJTUhjeFJaR0RuRkNVcmJERnk3a0tnQ00?oc=5",
        "source": "Mashable",
        "summary": "",
        "time": "2026-12-04T16:37:34+00:00",
        "outlets": 4,
-       "new": true
+       "new": true,
+       "earlier": true
       }
      ],
      "name": "Claude",
@@ -69,7 +79,7 @@
        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaVNqcHBlZTA5THNHeHB4M1kweEtHZ0VJcTc4M1l0cFhOSEZib0M4cXJPWVY2M3RROEJ6Mm1LZG9Fdlh2OHFicGM1Tl82a0NqNjZUNUlKQjJ5MmRwSmlQYTFMbEFNb3Z4aU1yQ195a1RYQUx2WWNCUWVXWUlfUWR2b09ETE8wUVQ1MzRRLVVmLW45M05sVEt4b1BYQ0wyOU0?oc=5",
        "source": "Quantisnow",
        "summary": "",
-       "time": "2026-12-07T09:10:03+00:00",
+       "time": "2026-12-07T11:04:39+00:00",
        "outlets": 1,
        "new": true
       },
@@ -89,15 +99,14 @@
     {
      "items": [
       {
-       "title": "Zopa Bank joins Warm Homes Loan Scheme",
-       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT2hVcmFuRWF5Rmt6aDdxLW1OMVZXYXQ0b0tjZW40TUpLSnFKcEVpRWgycGpXR2gyc0NJaFl0UFF3SThUNWRQVndPeEdEYjB0S29WQld0aDBWWFEwMDhxdkRNOG13MzRBcFRQdDk0R3M5UDhtZG95ekdmaW1MV0ljeERITQ?oc=5",
-       "source": "The Intermediary",
+       "title": "Should you use Chase, Zopa, Monzo or Revolut? The differences which cost you money",
+       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaGs3YzYxN1FhbTdZMGVFeHR5U0VFckxzNjNqVFU0bV91OXl6SkVrOUltMENzTGhyTGM5eElLeGVxaGtBQVFadElGU2QyNVBCcXotSjBQTGlGeDkwM2RsbWlFZy1sUkF5M3Q3NmlKQ1h3eHFaeVd1VmU1QXV1LUNHd1ZjZ2dhWHg1OU1TeW9n?oc=5",
+       "source": "Yahoo Finance UK",
        "summary": "",
-       "time": "2026-11-24T09:15:58+00:00",
+       "time": "2026-12-01T09:56:44+00:00",
        "outlets": 1,
-       "older": true,
        "tag": "Zopa",
-       "new": true
+       "new": false
       },
       {
        "title": "Hull named cheapest UK location for moving costs – Zable",
@@ -139,6 +148,18 @@
        "outlets": 1,
        "tag": "Funding Circle",
        "new": false
+      },
+      {
+       "title": "Zopa Bank joins Warm Homes Loan Scheme",
+       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT2hVcmFuRWF5Rmt6aDdxLW1OMVZXYXQ0b0tjZW40TUpLSnFKcEVpRWgycGpXR2gyc0NJaFl0UFF3SThUNWRQVndPeEdEYjB0S29WQld0aDBWWFEwMDhxdkRNOG13MzRBcFRQdDk0R3M5UDhtZG95ekdmaW1MV0ljeERITQ?oc=5",
+       "source": "The Intermediary",
+       "summary": "",
+       "time": "2026-11-24T09:15:58+00:00",
+       "outlets": 1,
+       "older": true,
+       "tag": "Zopa",
+       "new": true,
+       "earlier": true
       }
      ],
      "note": "No news in the last 14 days for: Abound, Fluro, 118 118 Money, Capital One UK, Upcredit, Carmoola, Vanquis, NewDay, Intriva",
@@ -231,10 +252,10 @@
       },
       {
        "title": "Experian Credit Report Now Easily Accessible to Maybank Customers in Malaysia via MAE App",
-       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPM3BoX1N1dGZqWjNhZl9YeE9waEpOYkFZQXMzZHY1UVR4dGNUU29waWhHTmZJdXNFVzVtNmNaZlRGU2JyZUhQekJXN3h4VDNEc0xGOXhQWEo4Ykx4WS01eW9wU2FqSEEwaGdMa2tiS3FJdVlsWEY2UGFkb2VSTDRfa1FieFVSNDBxVllXMTE1dDM3TkVSVWVZOXZlU2xnQzJJY0NxSU42dldhdTFZRkthU3BsMDg5UjgwaTNiMXhsaGRmNzZNNFdR?oc=5",
-       "source": "DagangNews",
+       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRmJtZ0ZraEVma0I2UTZjaVhhb085X2lidG4tSmpfelNWakNvRXhHQ29fbkJyUURZNkFiaU50SGNncTVIN296OEZmSXpvbEdsampNdXBSMmg2ZzVOaUJ1R0ROTTZkX25hSE5LX1AxMDZvOE9ScXpHdzROTHV2VFFURGctTTdRY240YnJxbG9iNUxtdU5DRHRiRHpyQlI0ZVQ5Qzc3RlNCdE9ER0JZUnFfNHFqNXZrVDZON3lfQWR1Q1lLSkpheGVzRXpoUUdEdjIyNEhseDk0T2dYaTdEeTFR?oc=5",
+       "source": "Alvinology",
        "summary": "",
-       "time": "2026-12-07T07:49:46+00:00",
+       "time": "2026-12-06T23:45:00+00:00",
        "outlets": 1,
        "tag": "Experian",
        "new": true
@@ -257,21 +278,21 @@
     {
      "items": [
       {
-       "title": "Equifax $100M credit score settlement: who qualifies by Dec. 28",
-       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV2NjUDhDUExBNE5EemJHdUpoS2E2TlhtXzJFaFJpRExFM3BqZ3ZQY294X2hZbEEtVDJlYjZuZm9MbWxoYlJaaFcxc2NCV0hrdkZiTDM1RGtjZ192eUNRSElzbkZDT3NOaG43UFFFOW1MVDl6QXkybTFaV3FfcXBYZzY3eVhKQjFX?oc=5",
-       "source": "MLQ.ai",
-       "summary": "",
-       "time": "2026-12-06T19:17:06+00:00",
-       "outlets": 3,
-       "new": false
-      },
-      {
        "title": "Equifax UK and ClearScore add rental data to credit files",
        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQlhvSGJ0ZkJGZDF1dlhWVjY3emZldVJrd0hsRlBHRC1yRUk2dFFyVXhZMEctOUloYm5LUDE5bUFZXzJqUnIxTWVMRjNydVkyT0FzSmE3dlEwYmxwNkwzdVRUM2N2eTZ2VE1lMS1zeWFrTV9Nc0RlZDZBeXloSFZFM1U2aXo3aEFhSUFKb2c0b0RSTHA3?oc=5",
        "source": "The Fintech Times",
        "summary": "",
        "time": "2026-12-05T08:02:02+00:00",
        "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "Equifax $100M credit score settlement: who qualifies by Dec. 28",
+       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV2NjUDhDUExBNE5EemJHdUpoS2E2TlhtXzJFaFJpRExFM3BqZ3ZQY294X2hZbEEtVDJlYjZuZm9MbWxoYlJaaFcxc2NCV0hrdkZiTDM1RGtjZ192eUNRSElzbkZDT3NOaG43UFFFOW1MVDl6QXkybTFaV3FfcXBYZzY3eVhKQjFX?oc=5",
+       "source": "MLQ.ai",
+       "summary": "",
+       "time": "2026-12-06T19:17:06+00:00",
+       "outlets": 2,
        "new": false
       },
       {
@@ -571,12 +592,6 @@
      },
      "videos": [
       {
-       "title": "Late Tete header earns Fulham point! 💪 | Everton 2-2 Fulham | Premier League Highlights",
-       "link": "https://www.youtube.com/watch?v=PAmpOJ7VRMA",
-       "time": "2026-12-06T16:14:24+00:00",
-       "channel": "Sky Sports Premier League"
-      },
-      {
        "title": "King Kenny Levels Late 👑 | Everton 2-2 Fulham | Premier League Highlights",
        "link": "https://www.youtube.com/watch?v=7YsiJuINmYc",
        "time": "2026-12-06T22:00:14+00:00",
@@ -590,10 +605,10 @@
       }
      ],
      "video": {
-      "title": "Late Tete header earns Fulham point! 💪 | Everton 2-2 Fulham | Premier League Highlights",
-      "link": "https://www.youtube.com/watch?v=PAmpOJ7VRMA",
-      "time": "2026-12-06T16:14:24+00:00",
-      "channel": "Sky Sports Premier League"
+      "title": "King Kenny Levels Late 👑 | Everton 2-2 Fulham | Premier League Highlights",
+      "link": "https://www.youtube.com/watch?v=7YsiJuINmYc",
+      "time": "2026-12-06T22:00:14+00:00",
+      "channel": "Fulham FC"
      },
      "name": "Fulham (men's team)",
      "type": "feed"
@@ -750,7 +765,7 @@
        "source": "Reuters",
        "summary": "",
        "time": "2026-12-04T19:17:53+00:00",
-       "outlets": 3,
+       "outlets": 4,
        "new": false
       },
       {
@@ -763,13 +778,23 @@
        "new": true
       },
       {
+       "title": "FTSE 100 today: Stocks slide as MidEast risks weigh despite in-line U.S. inflation",
+       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYW1zYTRVRDhEZjRSbmU5RnpycGtjdG5xRW9TTVJCbV9zVmgxRzEwNlpxMl9VVFVlUEptdXRlR0FxQkNDdGExN1Zhem9VdVUtUkNBRm4wNmwtRVFKaklRRU9CSUdQZnV4NWhtd0dKalJ5dFBHWjF3NUQyUmVMbEYyWWRHMmpmUHZtWEFyT3oybXhjYWdudXh5R1ZKY2tqZTJrbXlJRnhIUmFZMTFtY1hBN1FLYlhvS3BXREtDbA?oc=5",
+       "source": "Investing.com UK",
+       "summary": "",
+       "time": "2026-12-07T12:24:01+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "UK Stock Market Rally Lifts FTSE 100 Above 11,000",
        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObm1ZRkVuWXVPZDRZV0syaHBYcHM1bTQ1MFBVTGgwZFh4WFQ3QnB3S25hOHlvUTRwTE5wX3E0U3lfcWRIWGxzMDFPVWtGbXlvdnBNV3pPektTMzA2RU03cTZwOTRQQ1ktRTNQTlk4NGJHdzA1WWxUR29FNFVSRjl4Y2pJY1g5TU9tYnBjY3cxdVM5NVJXRG1HaHdTbHRoa0dCX3BNVE9n?oc=5",
        "source": "Bloomberg.com",
        "summary": "",
        "time": "2026-12-07T07:36:45+00:00",
        "outlets": 1,
-       "new": true
+       "new": true,
+       "earlier": true
       },
       {
        "title": "FTSE 100 reaches 11,000 milestone for first time",
