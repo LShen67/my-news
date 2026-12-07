@@ -35,7 +35,7 @@
   #undoBar, #updateBar { position: fixed; left: 50%; bottom: max(16px, env(safe-area-inset-bottom)); transform: translateX(-50%); z-index: 50;
     background: #222222; color: #FFFFFF; border-radius: 999px; padding: 10px 18px; font-size: 15px; box-shadow: 0 4px 16px rgba(0,0,0,0.25); display: none; white-space: nowrap; }
   #undoBar button, #updateBar button { background: none; border: 0; color: #9EC1FF; font: inherit; font-weight: 600; margin-left: 12px; padding: 0; cursor: pointer; }
-  .short, .sec-nav, .glance, .more-btn, .app-nav, .sec-app { display: none; }
+  .short, .sec-nav, .glance, .more-btn, .app-nav, .sec-app, .app-actions, #searchClose { display: none; }
   .info { display: inline; }
   .info summary { cursor: pointer; display: inline; list-style: none; }
   .info summary::-webkit-details-marker { display: none; }
@@ -185,6 +185,8 @@
     .search-res { background: var(--card); border-radius: 14px; padding: 8px 16px; }
     .search-res:empty { display: none; }
     .stamp { color: var(--soft); }
+    #updated { cursor: pointer; }   /* tap to refresh */
+    @keyframes spin { to { transform: rotate(360deg); } }
     .share { color: var(--accent); opacity: .8; }
     .glance .wx { grid-column: 1 / -1; }
     .glance .wx .wx-tmrw { margin-top: 4px; padding-top: 4px; border-top: 1px solid var(--line); color: var(--ink); clear: both; }
@@ -262,6 +264,24 @@
       .app.scr-sub .sec-name, .app.scr-watch #report .block > h3 { display: none; }
       .app.scr-sub .sec-app { display: inline; }
       .app-badge.info { background: var(--accent); color: var(--card); }   /* NEW stories, new lessons (price hits stay red) */
+      /* Search and refresh buttons at the top right of every screen */
+      .app .wrap { position: relative; }
+      .app .app-actions { display: flex; gap: 8px; position: absolute; top: 10px; right: max(16px, env(safe-area-inset-right)); z-index: 6; }
+      .app-actions button { display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; padding: 0; border: 0; border-radius: 50%;
+                            background: var(--card); color: var(--accent); cursor: pointer; -webkit-tap-highlight-color: transparent; }
+      .app-actions svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+      .app-actions button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+      .app.loading #refreshBtn svg { animation: spin 0.9s linear infinite; }
+      .app.scr-news header, .app.scr-sub h2 { padding-right: 100px; }
+      /* The search panel opens over whichever screen you're on */
+      .app.searching .search { display: flex !important; gap: 8px; position: fixed; top: 0; left: 0; right: 0; z-index: 30; margin: 0;
+                               padding: 12px max(16px, calc((100% - 1148px) / 2)); background: var(--bg); box-shadow: 0 4px 16px rgba(0,0,0,0.18); }
+      .app.searching .search input { flex: 1 1 auto; width: auto; }
+      .app.searching #searchClose { display: block; flex: 0 0 auto; padding: 0 14px; border: 0; border-radius: 12px; background: var(--card); color: var(--accent);
+                                    font: inherit; font-size: 15px; font-weight: 600; cursor: pointer; }
+      .app.searching .search-res { display: block !important; position: fixed; top: 68px; left: 0; right: 0; bottom: 0; z-index: 29; overflow-y: auto; margin: 0;
+                                   border-radius: 0; padding: 8px max(16px, calc((100% - 1148px) / 2)) 110px; }
+      .app.searching .search-res:empty { display: none !important; }
     }
     /* Tablet or computer (iPad, Chromebook): the tab bar is centred, icon beside the label */
     @media (min-width: 701px) {
@@ -292,6 +312,7 @@
       .app .sec-nav a[data-screen="money"], .app .sec-nav a[data-screen="watch"], .app .sec-nav a[data-screen="learn"] { display: none; }
       .app h2 { scroll-margin-top: 72px; }
       .app.scr-sub .wrap { padding-top: 28px; }
+      .app .app-actions { top: 22px; }
       .app.scr-sub h2 { font-size: 34px; margin-top: 0; }
       .app.scr-watch .blocks { grid-template-columns: minmax(0, 860px); }
     }
@@ -307,12 +328,16 @@
     <p class="day-nav" id="dayNav"></p>
     <p class="health" id="health" style="display:none"></p>
   </header>
+  <div class="app-actions" id="appActions">
+    <button type="button" id="searchBtn" aria-label="Search the last 14 days" title="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></button>
+    <button type="button" id="refreshBtn" aria-label="Refresh" title="Refresh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 4v4.5h-4.5"/></svg></button>
+  </div>
   <div class="matchday" id="matchday" style="display:none"></div>
   <nav class="sec-nav" id="secNav" aria-label="Sections"></nav>
   <div class="glance" id="glance"></div>
   <div class="tips" id="tips" style="display:none"></div>
   <div class="briefing" id="briefing" style="display:none"></div>
-  <div class="search"><input id="q" type="search" placeholder="Search the last 14 days" aria-label="Search the last 14 days" autocomplete="off"></div>
+  <div class="search"><input id="q" type="search" placeholder="Search the last 14 days" aria-label="Search the last 14 days" autocomplete="off"><button type="button" id="searchClose" aria-label="Close search">Close</button></div>
   <div class="search-res" id="searchRes"></div>
   <main id="report"></main>
   <nav class="app-nav" id="appNav" aria-label="Screens">
@@ -761,7 +786,7 @@
     SCROLL[SCREEN] = window.pageYOffset || 0;
     var changed = s !== SCREEN, r = document.documentElement, links = $('appNav').getElementsByTagName('a');
     SCREEN = s;
-    r.className = r.className.replace(/\s*\bscr-\w+/g, '') + ' scr-' + s + (s === 'news' ? '' : ' scr-sub');
+    r.className = r.className.replace(/\s*\bsearching\b/g, '').replace(/\s*\bscr-\w+/g, '') + ' scr-' + s + (s === 'news' ? '' : ' scr-sub');
     for (var i = 0; i < links.length; i++) {
       var on = links[i].getAttribute('data-go') === s;
       links[i].className = on ? 'on' : '';
@@ -814,11 +839,14 @@
   }
   var NET = 'ok';  // 'wait' while today's report loads over the network, 'fail' if it couldn't
   function statusLine() {
+    var rt = document.documentElement;
+    rt.className = rt.className.replace(/\s*\bloading\b/g, '') + (NET === 'wait' ? ' loading' : '');
     if (!SHOWN) { return; }
     if (VIEW_DATE) { $('updated').innerHTML = 'News from ' + day(VIEW_DATE) + ' · report built ' + ago(SHOWN.updated); return; }
     var now = new Date();
     $('updated').innerHTML = DAYS[now.getDay()] + ' ' + now.getDate() + ' ' + MON[now.getMonth()] + ' · report built ' + ago(SHOWN.updated) +
-      (NET === 'wait' ? ' · updating…' : NET === 'fail' ? ' · saved copy, no connection' : navigator.onLine === false ? ' · offline copy' : '');
+      (NET === 'wait' ? ' · updating…' : NET === 'fail' ? ' · saved copy, no connection' : navigator.onLine === false ? ' · offline copy' : '') +
+      (MODERN && NET !== 'wait' ? ' · ↻' : '');
   }
   if (window.addEventListener) {
     window.addEventListener('hashchange', function () {
@@ -1506,6 +1534,20 @@
   if (MODERN && $('q')) {
     $('q').oninput = function () { var v = this.value; clearTimeout(searchTimer); searchTimer = setTimeout(function () { runSearch(v); }, 250); };
   }
+  // Refresh by hand: tap the "report built … ago" line, or the ↻ button in the app
+  function refreshNow() { if (!LOADING) { load(); } }
+  $('updated').onclick = refreshNow;
+  $('refreshBtn').onclick = refreshNow;
+  // Search from any screen in the app: the search box opens as a panel over the current screen
+  function closeSearch() { var r = document.documentElement; r.className = r.className.replace(/\s*\bsearching\b/g, ''); }
+  $('searchBtn').onclick = function () {
+    var r = document.documentElement;
+    if (/\bsearching\b/.test(r.className)) { closeSearch(); return; }
+    r.className += ' searching';
+    try { $('q').focus(); } catch (e) {}
+  };
+  $('searchClose').onclick = closeSearch;
+  if (document.addEventListener) { document.addEventListener('keydown', function (e) { if ((e.key === 'Escape' || e.keyCode === 27) && /\bsearching\b/.test(document.documentElement.className)) { closeSearch(); } }); }
   if (MODERN && 'serviceWorker' in navigator) {
     try {
       navigator.serviceWorker.onmessage = function (e) { if (e.data && e.data.type === 'new-version') { updateBar(); } };
