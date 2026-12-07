@@ -219,28 +219,29 @@
       .tick { width: 44px; }
       .tick button { width: 32px; height: 32px; }
       .try { padding: 8px 14px; }
-      /* Installed app: bottom tabs (News, Price watch, Learn), each its own screen */
+      /* Installed app: bottom tabs (News, Money, Price watch, Learn), each its own screen */
       .app .app-nav { display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 10; background: var(--card); border-top: 1px solid var(--line);
                       padding: 8px 4px calc(10px + env(safe-area-inset-bottom)); }
       .app-nav a { flex: 1 1 0; display: flex; flex-direction: column; align-items: center; gap: 4px; position: relative; font-size: 12px; font-weight: 600;
                    color: var(--soft); text-decoration: none; -webkit-tap-highlight-color: transparent; }
-      .app-nav svg { width: 24px; height: 24px; padding: 4px 20px; border-radius: 999px; fill: none; stroke: currentColor; stroke-width: 1.8;
+      .app-nav svg { width: 24px; height: 24px; padding: 4px 18px; border-radius: 999px; fill: none; stroke: currentColor; stroke-width: 1.8;
                      stroke-linecap: round; stroke-linejoin: round; }
       .app-nav a.on { color: var(--ink); }
       .app-nav a.on svg { background: var(--tagbg); color: var(--accent); }
       .app-badge { position: absolute; top: -2px; left: 50%; margin-left: 8px; min-width: 18px; height: 18px; padding: 0 5px; box-sizing: border-box;
                    border-radius: 9px; background: #D93025; color: #FFFFFF; font-size: 11px; font-weight: 700; line-height: 18px; text-align: center; }
       .app .wrap { padding-bottom: calc(88px + env(safe-area-inset-bottom)); }
-      .app .sec-nav a[data-screen="watch"], .app .sec-nav a[data-screen="learn"] { display: none; }
+      .app .sec-nav a[data-screen="money"], .app .sec-nav a[data-screen="watch"], .app .sec-nav a[data-screen="learn"] { display: none; }
       .app.scr-sub h2 { font-size: 28px; margin-top: 4px; }
       .unfold-btn { padding: 10px 4px; margin: -10px -4px; }
       .etf { font-size: 14px; }
       .etf .num { padding-left: 6px; }
     }
-    /* Installed app on a phone or tablet (up to a 13-inch iPad Air in landscape, 1366px): News, Price watch and Learn are separate screens */
+    /* Installed app on a phone or tablet (up to a 13-inch iPad Air in landscape, 1366px): News, Money, Price watch and Learn are separate screens */
     @media (max-width: 1400px) {
-      .app.scr-news #report > [data-screen="watch"], .app.scr-news #report > [data-screen="learn"],
-      .app.scr-watch #report > :not([data-screen="watch"]), .app.scr-learn #report > :not([data-screen="learn"]) { display: none; }
+      .app.scr-news #report > [data-screen="money"], .app.scr-news #report > [data-screen="watch"], .app.scr-news #report > [data-screen="learn"],
+      .app.scr-money #report > :not([data-screen="money"]), .app.scr-watch #report > :not([data-screen="watch"]),
+      .app.scr-learn #report > :not([data-screen="learn"]) { display: none; }
       .app.scr-sub header, .app.scr-sub #matchday, .app.scr-sub .sec-nav, .app.scr-sub .glance, .app.scr-sub #tips, .app.scr-sub #briefing,
       .app.scr-sub .search, .app.scr-sub .search-res, .app.scr-sub footer { display: none !important; }
       .app.scr-sub .sec-name, .app.scr-watch #report .block > h3 { display: none; }
@@ -250,7 +251,7 @@
     @media (min-width: 701px) and (max-width: 1400px) {
       .app .app-nav { display: flex; justify-content: center; gap: 12px; position: fixed; left: 0; right: 0; bottom: 0; z-index: 10; background: var(--card);
                       border-top: 1px solid var(--line); padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); }
-      .app-nav a { flex: 0 1 220px; display: flex; align-items: center; justify-content: center; gap: 10px; padding: 10px 0; border-radius: 999px;
+      .app-nav a { flex: 0 1 200px; display: flex; align-items: center; justify-content: center; gap: 10px; padding: 10px 0; border-radius: 999px;
                    font-size: 16px; font-weight: 600; color: var(--soft); text-decoration: none; -webkit-tap-highlight-color: transparent; }
       .app-nav svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
       .app-nav a.on { background: var(--tagbg); color: var(--accent); }
@@ -283,6 +284,7 @@
   <main id="report"></main>
   <nav class="app-nav" id="appNav" aria-label="Screens">
     <a href="./" data-go="news"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h12v16H6.5A2.5 2.5 0 0 1 4 17.5V4z"/><path d="M16 8h4v9.5a2.5 2.5 0 0 1-2.5 2.5H16"/><path d="M7.5 8h5M7.5 12h5M7.5 16h3"/></svg><span>News</span></a>
+    <a href="./?screen=money" data-go="money"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M14.5 8.6A2.6 2.6 0 0 0 10 10.3V16M8.5 12.6h4.6M8.5 16h7"/></svg><span>Money</span></a>
     <a href="./?screen=watch" data-go="watch"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h8l10 10-8 8L3 11V3z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg><span>Price watch</span><b class="app-badge" id="watchBadge" style="display:none"></b></a>
     <a href="./?screen=learn" data-go="learn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5L2 9z"/><path d="M6 11.5V16c3.5 3 8.5 3 12 0v-4.5"/><path d="M22 9v5"/></svg><span>Learn</span></a>
   </nav>
@@ -703,11 +705,11 @@
   function glanceCard(id, href, big, label) {
     return '<a href="' + href + '" id="' + id + '"><b>' + big + '</b><span>' + label + '</span></a>';
   }
-  // Installed app (opened from the home screen icon, or ?app=1 to preview): bottom tabs switch between three screens.
-  // The screen is in the address (?screen=watch / ?screen=learn), so the icon's long-press shortcuts and the Back button work.
+  // Installed app (opened from the home screen icon, or ?app=1 to preview): bottom tabs switch between four screens.
+  // The screen is in the address (?screen=money / watch / learn), so the icon's long-press shortcuts and the Back button work.
   var APP = /[?&]app=1/.test(location.search) || navigator.standalone === true ||
     !!(window.matchMedia && (matchMedia('(display-mode: standalone)').matches || matchMedia('(display-mode: fullscreen)').matches));
-  var SCREEN = 'news', SCROLL = {}, TITLES = { news: 'News', watch: 'Price watch', learn: 'Learn Claude' };
+  var SCREEN = 'news', SCROLL = {}, TITLES = { news: 'News', money: 'Money', watch: 'Price watch', learn: 'Learn Claude' };
   function screenFromUrl() { var m = /[?&]screen=(\w+)/.exec(location.search); return m && TITLES[m[1]] ? m[1] : 'news'; }
   function screenUrl(s) {
     var q = location.search.replace(/[?&]screen=\w+/g, '').replace(/^&/, '?');
@@ -784,10 +786,10 @@
         if (s.blocks[sb].type === 'prices') { secStamp = '<span class="stamp" id="stampMoney">News ' + stamp(data.updated).toLowerCase() + '</span>'; }
         if (s.blocks[sb].type === 'learn') { secStamp = '<span class="stamp" id="learnProgress"></span>'; }
       }
-      // Installed app on a phone: Price watch and Learn are separate screens (bottom tabs); everything else is the News screen
+      // Installed app on a phone or tablet: Money, Price watch and Learn are separate screens (bottom tabs); everything else is the News screen
       var scr = i === learnSec ? 'learn' : 'news';
-      for (var wsb = 0; wsb < s.blocks.length; wsb++) { if (s.blocks[wsb].type === 'watchlist') { scr = 'watch'; } }
-      var appName = s.blocks.length === 1 ? s.blocks[0].name : s.name.replace(/^\d+\.\s*/, '');
+      for (var wsb = 0; wsb < s.blocks.length; wsb++) { if (s.blocks[wsb].type === 'watchlist') { scr = 'watch'; } else if (s.blocks[wsb].type === 'prices') { scr = 'money'; } }
+      var appName = scr === 'money' ? 'Money' : s.blocks.length === 1 ? s.blocks[0].name : s.name.replace(/^\d+\.\s*/, '');
       h += '<div class="sec" data-screen="' + scr + '"><h2 id="sec' + i + '"><span class="sec-name">' + esc(s.name) + '</span><span class="sec-app">' + esc(appName) + '</span>' +
         secStamp + '</h2><div class="blocks">';
       if (i === learnSec) { h += '<div class="block wide upnext" id="upNext"></div>'; }  // filled by learnProgress()
