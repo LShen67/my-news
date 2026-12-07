@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-12-07T08:18+00:00",
+ "updated": "2026-12-07T08:44+00:00",
  "sections": [
   {
    "name": "0. AI news",
@@ -261,6 +261,15 @@
     {
      "items": [
       {
+       "title": "Equifax $100M credit score settlement: who qualifies by Dec. 28",
+       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV2NjUDhDUExBNE5EemJHdUpoS2E2TlhtXzJFaFJpRExFM3BqZ3ZQY294X2hZbEEtVDJlYjZuZm9MbWxoYlJaaFcxc2NCV0hrdkZiTDM1RGtjZ192eUNRSElzbkZDT3NOaG43UFFFOW1MVDl6QXkybTFaV3FfcXBYZzY3eVhKQjFX?oc=5",
+       "source": "MLQ.ai",
+       "summary": "",
+       "time": "2026-12-06T19:17:06+00:00",
+       "outlets": 3,
+       "new": false
+      },
+      {
        "title": "Equifax UK and ClearScore add rental data to credit files",
        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQlhvSGJ0ZkJGZDF1dlhWVjY3emZldVJrd0hsRlBHRC1yRUk2dFFyVXhZMEctOUloYm5LUDE5bUFZXzJqUnIxTWVMRjNydVkyT0FzSmE3dlEwYmxwNkwzdVRUM2N2eTZ2VE1lMS1zeWFrTV9Nc0RlZDZBeXloSFZFM1U2aXo3aEFhSUFKb2c0b0RSTHA3?oc=5",
        "source": "The Fintech Times",
@@ -270,38 +279,11 @@
        "new": false
       },
       {
-       "title": "Deadline nears to claim payment from Equifax's $100M credit score settlement",
-       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdG1WbXFGeFpTaGlDZDF1MEdqd2ZQaGhDU3lEazIyaFJqMGF4ZlVkaFZRTUxBVmhUbXBXb2NkMlVBSGFLbnAxZDd1VElySm50bVVHY3pQbzc2UnVHLTAwNi1LVzZXUEVTLVE3a0txV3hQLUUwbDJEQjV5Mm9DM0lJOHUzYkZNOGVJ?oc=5",
-       "source": "AOL.com",
-       "summary": "",
-       "time": "2026-11-30T20:33:47+00:00",
-       "outlets": 1,
-       "new": false
-      },
-      {
        "title": "a revised offer from equifax wins over vedas board 2377742015",
        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUEJiRG5wTS1IUUhQeDd2NW5BSDl1SFM1WGxjMlV1cmU4bGNmd0swQ1RtSHVWdzdkSnhzbHU5bnN4cEVGYUs5VjhqV2VRMmhhbU9sd1BUaGtKM3RER1ltR0dMRGhNQnItRGtMbWNKSjdOMXBUVnJpTjliWHZFLXpNaDdIT3ZHcHVYUUxhTTZoYkJBcDdPUWRMTGkyc01ZaE9xTWQ1YlVLTGRMbWRO?oc=5",
        "source": "FOREX.com",
        "summary": "",
        "time": "2026-12-06T01:50:39+00:00",
-       "outlets": 1,
-       "new": false
-      },
-      {
-       "title": "Equifax $100 mn settlement: 4 mn consumers eligible for payments up to $280",
-       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVFp2NDBzYXh0eWRiZk5GcFMycWNSVS1HX2Zlemp4QWR3Qlp3R2VlSUZVSFp1cm11TGl5aFhCZmpkUWRWbFpSRE9MRm95R1BTTjhUZnYySDRZc0o4RjE2dHRHWmUwalNCM2hlYThPY3ZfQlJGRHVmcWhQYTcyMEhaTmRIZmhOb01KQVlIc0lTMnZBQ0tPaFJwNUtLVzlLLUM2?oc=5",
-       "source": "Beinsure",
-       "summary": "",
-       "time": "2026-12-01T17:11:09+00:00",
-       "outlets": 1,
-       "new": false
-      },
-      {
-       "title": "Which Credit Cards Use TransUnion for Approval? (Dec. 2026)",
-       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1WGRXclYtUGl5RkdvS0RnXzgxb0NsTkJlUG51cWpHemZ6NEd5aXdvWS1kdHVqQ0s3a2xPWThIOC01ZVNXSU5nazYyMTFpX0tVTUFHYkNoMGVXcWdrWFJXTGE4WlZ3bXlyUy02QUZ3N0MxSjJRSWc?oc=5",
-       "source": "CardRates.com",
-       "summary": "",
-       "time": "2026-12-01T17:06:55+00:00",
        "outlets": 1,
        "new": false
       }
@@ -482,7 +464,7 @@
     },
     {
      "items": [],
-     "checked": "2026-12-06",
+     "checked": "2026-12-07",
      "name": "Property sold: Maunsel Street & Nottingham One",
      "type": "sales"
     }
@@ -1007,92 +989,92 @@
     {
      "lessons": [
       {
-       "title": "Introducing Claude Meetings",
-       "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-11-12",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
+       "source": "Claude on YouTube",
+       "title": "Introducing Claude Meetings",
        "video": true,
        "views": 1168471
       },
       {
-       "title": "Everything new in Claude this month",
-       "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-11-23",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
+       "source": "Claude on YouTube",
+       "title": "Everything new in Claude this month",
        "video": true,
        "views": 1114227
       },
       {
-       "title": "Fable 5.2 or Opus? When to use each model in Claude Code",
-       "link": "https://www.youtube.com/watch?v=C33hJGt-ySg",
-       "kind": "",
-       "source": "Claude on YouTube · Building with Claude",
        "date": "2026-11-11",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=C33hJGt-ySg",
+       "source": "Claude on YouTube · Building with Claude",
+       "title": "Fable 5.2 or Opus? When to use each model in Claude Code",
        "video": true,
        "views": 580054
       },
       {
-       "title": "Lessons from building agents on the Claude Platform",
-       "link": "https://www.youtube.com/watch?v=8Aoq6mJeAXI",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-11-24",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=8Aoq6mJeAXI",
+       "source": "Claude on YouTube",
+       "title": "Lessons from building agents on the Claude Platform",
        "video": true,
        "views": 98967
       },
       {
-       "title": "When to use every Claude model",
-       "link": "https://www.youtube.com/watch?v=Esh-w8QVCpE",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-11-12",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=Esh-w8QVCpE",
+       "source": "Claude on YouTube",
+       "title": "When to use every Claude model",
        "video": true,
        "views": 37849
       },
       {
-       "title": "Building the Claude API for the frontier",
-       "link": "https://www.youtube.com/watch?v=p2xvJAbF-i4",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-11-12",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=p2xvJAbF-i4",
+       "source": "Claude on YouTube",
+       "title": "Building the Claude API for the frontier",
        "video": true,
        "views": 36043
       },
       {
-       "title": "The Claude founders playbook",
-       "link": "https://www.youtube.com/watch?v=K2IxihMHFZ8",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-11-30",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=K2IxihMHFZ8",
+       "source": "Claude on YouTube",
+       "title": "The Claude founders playbook",
        "video": true,
        "views": 26179
       },
       {
-       "title": "Explaining Claude’s CRISPR-like discovery",
-       "link": "https://www.youtube.com/watch?v=ANcPabMDH14",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-11-23",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=ANcPabMDH14",
+       "source": "Claude on YouTube",
+       "title": "Explaining Claude’s CRISPR-like discovery",
        "video": true,
        "views": 18378
       },
       {
-       "title": "How Expedia Group builds with Claude managed agents",
-       "link": "https://www.youtube.com/watch?v=Up_Z9sVQdy0",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-11-16",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=Up_Z9sVQdy0",
+       "source": "Claude on YouTube",
+       "title": "How Expedia Group builds with Claude managed agents",
        "video": true,
        "views": 9704
       },
       {
-       "title": "Dance as Waves with Claude",
-       "link": "https://www.youtube.com/watch?v=Fp1P03610wM",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-11-24",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=Fp1P03610wM",
+       "source": "Claude on YouTube",
+       "title": "Dance as Waves with Claude",
        "video": true,
        "views": 8975
       }
@@ -1105,9 +1087,7 @@
    ]
   }
  ],
- "kept": [
-  "Credit bureaus"
- ],
+ "kept": [],
  "tips": {
   "claude": {
    "tip": "Don't treat Claude as a single source of truth. Scrutinise high-stakes answers and check them against the original sources before relying on them.",
@@ -1118,7 +1098,6 @@
    "source": "https://www.ncsc.gov.uk/blog-post/prompt-injection-is-not-sql-injection"
   }
  },
- "recap": null,
  "briefing": {
   "date": "2026-12-07",
   "bullets": [
@@ -1131,5 +1110,5 @@
   "by": "gemini-3.6-flash",
   "made": "2026-12-07T08:18+00:00"
  },
- "ai_model": "gemini-3.6-flash"
+ "recap": null
 }
