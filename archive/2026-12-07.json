@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-07T11:57+00:00",
+ "updated": "2026-12-07T13:16+00:00",
  "sections": [
   {
    "name": "0. AI news",
@@ -692,7 +692,7 @@
    "name": "4. Short-term interests",
    "blocks": [
     {
-     "updated": "2026-12-07T08:18+00:00",
+     "updated": "2026-12-07T13:16+00:00",
      "items": [
       {
        "id": "smeg-klf03",
@@ -713,7 +713,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-07T08:18+00:00",
+       "checked": "2026-12-07T13:16+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 109.48,
@@ -748,7 +748,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-07T08:18+00:00",
+       "checked": "2026-12-07T13:16+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 2399.0,
@@ -778,7 +778,7 @@
         "Reiss"
        ],
        "errors": [],
-       "checked": "2026-12-07T08:18+00:00",
+       "checked": "2026-12-07T13:16+00:00",
        "alerted_price": null,
        "history": {}
       },
@@ -801,7 +801,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-07T08:18+00:00",
+       "checked": "2026-12-07T13:16+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 60.0,
@@ -838,7 +838,7 @@
        "source": "Reuters",
        "summary": "",
        "time": "2026-12-04T19:17:53+00:00",
-       "outlets": 4,
+       "outlets": 3,
        "new": false
       },
       {
@@ -851,13 +851,23 @@
        "new": true
       },
       {
+       "title": "UK Stock Market Rally Lifts FTSE 100 Above 11,000",
+       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObm1ZRkVuWXVPZDRZV0syaHBYcHM1bTQ1MFBVTGgwZFh4WFQ3QnB3S25hOHlvUTRwTE5wX3E0U3lfcWRIWGxzMDFPVWtGbXlvdnBNV3pPektTMzA2RU03cTZwOTRQQ1ktRTNQTlk4NGJHdzA1WWxUR29FNFVSRjl4Y2pJY1g5TU9tYnBjY3cxdVM5NVJXRG1HaHdTbHRoa0dCX3BNVE9n?oc=5",
+       "source": "Bloomberg.com",
+       "summary": "",
+       "time": "2026-12-07T07:36:45+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "FTSE 100 reaches 11,000 milestone for first time",
        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ETWpNVk9kaWpNNXpkUjR4M0Y2eTRmd1diSFdNdWJPcjRBUTlSTFNGMURoUnFrYnlzWmpyUFVRQ0tlckhnRlVnOHVFcmtFeWN6aE56ZjZCZkFvclY0anZkejk1RFFUM1lwbUdoOXRfMWgzLVh3c2NWN0JtaUs?oc=5",
        "source": "Yahoo Finance UK",
        "summary": "",
        "time": "2026-12-04T17:55:14+00:00",
        "outlets": 3,
-       "new": false
+       "new": false,
+       "earlier": true
       },
       {
        "title": "London’s FTSE 100 breaks through 11,000-point barrier for first time",
@@ -867,16 +877,6 @@
        "time": "2026-12-04T11:19:00+00:00",
        "outlets": 4,
        "new": false,
-       "earlier": true
-      },
-      {
-       "title": "UK Stock Market Rally Lifts FTSE 100 Above 11,000",
-       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObm1ZRkVuWXVPZDRZV0syaHBYcHM1bTQ1MFBVTGgwZFh4WFQ3QnB3S25hOHlvUTRwTE5wX3E0U3lfcWRIWGxzMDFPVWtGbXlvdnBNV3pPektTMzA2RU03cTZwOTRQQ1ktRTNQTlk4NGJHdzA1WWxUR29FNFVSRjl4Y2pJY1g5TU9tYnBjY3cxdVM5NVJXRG1HaHdTbHRoa0dCX3BNVE9n?oc=5",
-       "source": "Bloomberg.com",
-       "summary": "",
-       "time": "2026-12-07T07:33:43+00:00",
-       "outlets": 1,
-       "new": true,
        "earlier": true
       }
      ],
