@@ -8,6 +8,7 @@ import base64
 import html
 import io
 import json
+import math
 import os
 import re
 import time
@@ -22,8 +23,8 @@ UA = "my-news/1.0 (personal report)"
 NOW = datetime.now(timezone.utc)
 
 
-def fetch(url, timeout=40):
-    req = urllib.request.Request(url, headers={"User-Agent": UA})
+def fetch(url, timeout=40, headers=None):
+    req = urllib.request.Request(url, headers=dict({"User-Agent": UA}, **(headers or {})))
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return r.read()
 
@@ -500,15 +501,94 @@ def hpi_release():
     raise RuntimeError("No UK HPI release found on GOV.UK")
 
 
+PPD_SPARQL = "https://landregistry.data.gov.uk/landregistry/query"
+
+
+def ppd_sales(district, ptype, prefix=""):
+    """Every sale of one property type in a local authority (optionally one postcode area, e.g. "NG1 "),
+    from HM Land Registry Price Paid Data (Open Government Licence), via its public SPARQL service."""
+    rows, off = [], 0
+    pc_filter = 'FILTER(STRSTARTS(?pc, "%s"))' % prefix if prefix else ""
+    while True:
+        q = ("PREFIX lrppi: <http://landregistry.data.gov.uk/def/ppi/>\nPREFIX lrcommon: <http://landregistry.data.gov.uk/def/common/>\n"
+             "SELECT ?date ?amount ?paon ?saon ?street ?pc ?new ?cat WHERE { ?tx lrppi:propertyAddress ?a ; "
+             "lrppi:propertyType lrcommon:%s ; lrppi:pricePaid ?amount ; lrppi:transactionDate ?date ; lrppi:newBuild ?new ; "
+             'lrppi:transactionCategory ?cat . ?a lrcommon:district "%s" ; lrcommon:postcode ?pc . %s '
+             "OPTIONAL { ?a lrcommon:paon ?paon } OPTIONAL { ?a lrcommon:saon ?saon } OPTIONAL { ?a lrcommon:street ?street } } "
+             "ORDER BY ?tx LIMIT 5000 OFFSET %d") % (ptype, district, pc_filter, off)
+        data = json.loads(fetch(PPD_SPARQL + "?" + urllib.parse.urlencode({"query": q}), timeout=300,
+                                headers={"Accept": "application/sparql-results+json"}))
+        page = [{k: v["value"] for k, v in r.items()} for r in data["results"]["bindings"]]
+        rows += page
+        if len(page) < 5000:
+            return rows
+        off += 5000
+        time.sleep(2)
+
+
+def resale_index(sales):
+    """Yearly repeat-sales index from homes that sold twice, resale to resale (the Bailey-Muth-Nourse method behind
+    Case-Shiller): log(second price / first price) = level[second year] - level[first year], fitted by least squares.
+    Returns ({year: log level}, number of pairs). Pairs whose first sale was a new build are left out (new-build premium)."""
+    homes = {}
+    for r in sales:
+        if not r.get("cat", "").endswith("standardPricePaidTransaction"):
+            continue
+        key = tuple(r.get(k, "").strip().upper() for k in ("saon", "paon", "street", "pc"))
+        homes.setdefault(key, []).append((r["date"][:10], float(r["amount"]), r.get("new") == "true"))
+    pairs = []
+    for ss in homes.values():
+        ss.sort()
+        for (d0, p0, new0), (d1, p1, _) in zip(ss, ss[1:]):
+            yrs = int(d1[:4]) - int(d0[:4]) + (int(d1[5:7]) - int(d0[5:7])) / 12.0
+            if not new0 and 0.5 <= yrs <= 25 and p0 >= 20000 and 0.33 <= p1 / p0 <= 5 and d0[:4] != d1[:4]:
+                pairs.append((d0[:4], d1[:4], math.log(p1 / p0)))
+    years = sorted({y for a, b, _ in pairs for y in (a, b)})
+    if len(years) < 2:
+        return {}, 0
+    col = {y: i - 1 for i, y in enumerate(years)}  # the first year is the base (level 0)
+    k = len(years) - 1
+    A = [[0.0] * k for _ in range(k)]
+    v = [0.0] * k
+    for a, b, g in pairs:
+        x = {}
+        if col[b] >= 0:
+            x[col[b]] = 1.0
+        if col[a] >= 0:
+            x[col[a]] = x.get(col[a], 0.0) - 1.0
+        for i, xi in x.items():
+            v[i] += xi * g
+            for j, xj in x.items():
+                A[i][j] += xi * xj
+    for i in range(k):  # Gaussian elimination with partial pivoting
+        piv = max(range(i, k), key=lambda r: abs(A[r][i]))
+        A[i], A[piv], v[i], v[piv] = A[piv], A[i], v[piv], v[i]
+        for r in range(k):
+            if r != i and A[i][i]:
+                f = A[r][i] / A[i][i]
+                A[r] = [a - f * c for a, c in zip(A[r], A[i])]
+                v[r] -= f * v[i]
+    level = {years[0]: 0.0}
+    for y, i in col.items():
+        if i >= 0:
+            level[y] = v[i] / A[i][i]
+    return level, len(pairs)
+
+
 def block_home_values(b):
-    """Estimated change in value of the family's homes since purchase, from the official UK House Price Index.
+    """Estimated change in value of the family's homes since purchase (labels and percentages only).
 
     The homes are in the HOME_VALUES secret, never in this public repo, e.g.
     [{"label": "London home", "month": "2026-03", "region": "City of Westminster", "type": "Terraced"},
      {"label": "Nottingham flat", "month": "2017-05", "region": "City of Nottingham", "type": "Flat",
       "comps": [{"label": "same-floor flat", "month": "2021-06", "rel": 1.0595}]}]
     month = purchase month; type = Detached, Semi_Detached, Terraced or Flat; a comp's rel = its sale price / the purchase price.
-    Only labels and percentages are published. The index CSV is downloaded only when a new monthly release appears.
+    How each home is estimated is in report_config.json ("methods", by label), chosen by testing on homes that sold twice:
+      "blend": several UK House Price Index series averaged (geometric mean), optionally smoothed over 3 months;
+      "local": a repeat-sales index from Land Registry resales in the home's postcode area, up to the last full year,
+               then the home's official index for the months since.
+    Without a method a home follows the official index for its area and type. "typical_error" (%) gives the likely range.
+    The data is downloaded only when a new monthly UK HPI release appears.
     """
     import csv
     import hashlib
@@ -516,7 +596,8 @@ def block_home_values(b):
     if not raw:
         return {"error": "Add the HOME_VALUES secret to show home values."}
     homes = json.loads(raw)
-    cfg = hashlib.sha256(raw.encode()).hexdigest()[:12]
+    methods = b.get("methods", {})
+    cfg = hashlib.sha256((raw + json.dumps(methods, sort_keys=True)).encode()).hexdigest()[:12]
     try:
         cache = json.load(open(HOME_FILE, encoding="utf-8"))
     except Exception:
@@ -527,32 +608,77 @@ def block_home_values(b):
     page, url = hpi_release()
     if cache.get("cfg") != cfg or cache.get("csv") != url:
         wanted = {(h["region"], h["type"]) for h in homes}
+        for m in methods.values():
+            wanted |= {(x["region"], x["type"]) for x in m.get("blend", [])}
         series = {}
         for row in csv.DictReader(io.StringIO(fetch(url, timeout=180).decode("utf-8-sig"))):
             for region, typ in wanted:
                 if row["Region_Name"] == region and row.get(typ + "_Index"):
-                    series.setdefault((region, typ), {})[row["Date"][:7]] = (
-                        float(row[typ + "_Index"]), row.get(typ + "_Annual_Change") or "")
-        rows = []
+                    series.setdefault((region, typ), {})[row["Date"][:7]] = float(row[typ + "_Index"])
+        type_name = {"Flat": "flats", "Terraced": "terraced houses", "Semi_Detached": "semi-detached houses", "Detached": "detached houses"}
+        rows, retry = [], False
+        prev = {r.get("label"): r for r in cache.get("rows", []) if r.get("range")}   # last good estimates, if the data is down
         for h in homes:
             sr = series.get((h["region"], h["type"]))
             if not sr or h["month"] not in sr:
                 rows.append({"label": h["label"], "error": "No index for this area or month"})
                 continue
+            m = methods.get(h["label"], {})
             last = max(sr)
-            idx, annual = sr[last]
-            r = {"label": h["label"], "pct": round((idx / sr[h["month"]][0] - 1) * 100, 1),
-                 "annual": round(float(annual), 1) if annual else None,
-                 "area": "%s, %s" % (h["region"].replace("City of ", ""),
-                                     {"Flat": "flats", "Terraced": "terraced houses", "Semi_Detached": "semi-detached houses",
-                                      "Detached": "detached houses"}.get(h["type"], h["type"])),
+            ago = "%d-%s" % (int(last[:4]) - 1, last[5:])
+            area = "%s, %s" % (h["region"].replace("City of ", ""), type_name.get(h["type"], h["type"]))
+            official = "%s %s" % (h["region"].replace("City of ", ""), type_name.get(h["type"], h["type"]))   # e.g. "Nottingham flats"
+            how = "moved with the official %s index" % official
+            annual_of = None   # set when the 12-month figure comes from a different index than the estimate
+            applied = False    # True when the home's tested method could be used (else the official index, with no range)
+            growth = lambda month, rel=1.0: rel * sr[last] / sr[month] - 1   # default: the home's own official index
+            annual = sr[last] / sr[ago] - 1 if ago in sr else None
+            if m.get("blend"):
+                parts = []
+                for x in m["blend"]:
+                    s1 = series[(x["region"], x["type"])]
+                    if x.get("smooth"):
+                        ks = sorted(s1)
+                        s1 = {k2: sum(s1[j] for j in ks[max(0, i - x["smooth"] + 1):i + 1]) / len(ks[max(0, i - x["smooth"] + 1):i + 1])
+                              for i, k2 in enumerate(ks)}
+                    parts.append(s1)
+                bl = {k2: math.exp(sum(math.log(p[k2]) for p in parts) / len(parts)) for k2 in parts[0] if all(k2 in p for p in parts)}
+                growth = lambda month, rel=1.0, bl=bl: rel * bl[last] / bl[month] - 1
+                annual = bl[last] / bl[ago] - 1 if ago in bl else None
+                how = "moved with " + m.get("how", "a blend of house price indices")
+                area, applied = m.get("area", area), True
+            elif m.get("local"):
+                lo = m["local"]
+                full = str(int(last[:4]) - 1)   # the last full year; the official index covers the months since
+                try:
+                    level, n = resale_index(ppd_sales(lo["district"], lo["ptype"], lo.get("postcode_prefix", "")))
+                except Exception as e:
+                    print("  Land Registry sales unavailable:", type(e).__name__, e)
+                    level, n, retry = {}, 0, True
+                    if h["label"] in prev:   # keep last month's estimate rather than a less accurate one; retried tomorrow
+                        rows.append(prev[h["label"]])
+                        continue
+                months_full = [sr[k2] for k2 in sr if k2.startswith(full)]
+                if full in level and h["month"][:4] in level and len(months_full) == 12 and h["month"][:4] < full:
+                    base = sum(months_full) / 12.0
+                    growth = lambda month, rel=1.0, level=level, base=base, full=full: (
+                        rel * math.exp(level[full] - level[month[:4]]) * sr[last] / base - 1 if month[:4] in level else rel * sr[last] / sr[month] - 1)
+                    how = ("moved with an index built from %s resales of %s in HM Land Registry's Price Paid Data to %s, "
+                           "then the official %s index since") % ("{:,}".format(n), m.get("area", "nearby homes"), full, official)
+                    area, annual_of, applied = m.get("area", area), official, True
+            pct = growth(h["month"])
+            r = {"label": h["label"], "pct": round(pct * 100, 1), "annual": round(annual * 100, 1) if annual is not None else None,
+                 "area": area, "how": how, "annual_of": annual_of,
                  "as_of": datetime.strptime(last, "%Y-%m").strftime("%b %Y")}
+            if applied and m.get("typical_error"):
+                e = m["typical_error"] / 100.0
+                r["range"] = [round(((1 + pct) * (1 - e) - 1) * 100), round(((1 + pct) * (1 + e) - 1) * 100)]
             comps = [c for c in h.get("comps", []) if c["month"] in sr]
             if comps:
-                r["comps"] = [{"label": c["label"], "pct": round((c["rel"] * idx / sr[c["month"]][0] - 1) * 100, 1)}
-                              for c in comps]
+                r["comps"] = [{"label": c["label"], "pct": round(growth(c["month"], c["rel"]) * 100, 1)} for c in comps]
             rows.append(r)
-        cache = {"cfg": cfg, "csv": url, "link": page, "rows": rows, "updated": today}
+        cache = {"cfg": cfg, "csv": "" if retry else url, "link": page, "rows": rows, "updated": today,
+                 "ppd": "https://www.gov.uk/guidance/about-the-price-paid-data"}
     cache["checked"] = today
     with open(HOME_FILE, "w", encoding="utf-8") as f:
         json.dump(cache, f, indent=1)

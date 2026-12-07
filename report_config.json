@@ -899,7 +899,34 @@
         },
         {
           "name": "Home values (estimated)",
-          "type": "home_values"
+          "type": "home_values",
+          "methods": {
+            "London home": {
+              "blend": [
+                {
+                  "region": "City of Westminster",
+                  "type": "Terraced",
+                  "smooth": 3
+                },
+                {
+                  "region": "Inner London",
+                  "type": "Terraced"
+                }
+              ],
+              "area": "Westminster & Inner London terraced houses",
+              "how": "a blend of the Westminster (3-month average) and Inner London terraced-house indices",
+              "typical_error": 11
+            },
+            "Nottingham flat": {
+              "local": {
+                "district": "CITY OF NOTTINGHAM",
+                "ptype": "flat-maisonette",
+                "postcode_prefix": "NG1 "
+              },
+              "area": "Nottingham city-centre (NG1) flats",
+              "typical_error": 10
+            }
+          }
         },
         {
           "name": "Property sold: Maunsel Street & Nottingham One",
