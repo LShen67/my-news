@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-07T18:02+00:00",
+ "updated": "2026-12-07T19:08+00:00",
  "sections": [
   {
    "name": "1. AI and credit news",
@@ -41,13 +41,13 @@
        "new": false
       },
       {
-       "title": "UK’s ClearScore to Roll Out AI Agents to Help Users Tap Credit",
-       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON0ozcDkzeVYtR1k1MEZiMHFKb2kxVjdIT05obHhVT0tqSFFsQ3JGc0ticy1vN2VpOUFULVNvTEZ6ckVBUHBXMTJXMEZmMmpSb01FSS11MjFtTWtjaDRxS09JYnVCWXIzOWcxVWdHUk9KbEZDT2Z6dEFlSllTM1ZDRTQzc2pnWDdLcGd4ODVrb2Npai1YaWdnWnNqMDlNdDN1VUJhcDJwZ2dJSWdWWEpKdl9OOA?oc=5",
-       "source": "Bloomberg",
+       "title": "Fintech Leaders Warn AI Risks Accelerating Financial Exclusion Over Fairer Lending",
+       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNUlHS0swU2VSSWgtVER5UkdOc1Y2LUgzM2daTkRkdS1HUlJjWmhVVnlVMXZwOG9ZeE1RTHZCaGo3MlppREFJUmllYktzU2k1OUN2S3pYLVhHcG9INDNnT3NiY3doYWhoR2NVMVdQMDlqeFFuRnpDWW5ZMHM2cjRJaTZKT0NPTlhsZ2hkSk9rMW1IdlN6enpBbFNnNkxtLUpEa3VSVjE4WjVvSFU?oc=5",
+       "source": "FF News",
        "summary": "",
-       "time": "2026-12-01T07:00:00+00:00",
-       "outlets": 1,
-       "new": false
+       "time": "2026-12-07T16:18:45+00:00",
+       "outlets": 2,
+       "new": true
       }
      ],
      "name": "AI in lending & fintech",
@@ -219,14 +219,14 @@
        "new": false
       },
       {
-       "title": "MONY Group Expects FY2026 Adjusted EBITDA Towards Upper End of Market Consensus as Insurance Recovery Continues",
-       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONnp6Y1BKWmU0dlQ1X2FULURsWUFleGlscGVmRkRhcmRDUi1MSmdJRFdUNWJOTjdJaXY4b2xUMjIxWG5OMGVWblFKV0RDa1BYOUNIbGtLY2NwUVphQ0RVa0tqeVJ5YXJTMi1ic1JxcjM5SC1wLUZTdXpDNU1MSzFEeVJiNkpwZjVucE9V?oc=5",
-       "source": "Yahoo Finance UK",
+       "title": "MoneySuperMarket owners’ shares lift amid strong second half of 2026",
+       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZHVFbWpzalVmcFRoQ1c4RVU0UGhldzZkbDQ5MzI4OHcwcTVDX1RpSlpmTDg2SGNjSmhtbmc3TnZxTW9oQzYzclYtSmJrR3BuVldPbkl3bGJFWXVDeHFIM3BSdlRpUDhCLTJRVzNvU0NrR240aTVKU2prODFiTDkwYWNpaGV2UkhnZURQNDdqVzdOTTAxeUFzdjRDYkF6czB5aUVONWNiQW9lVlE?oc=5",
+       "source": "The Independent",
        "summary": "",
-       "time": "2026-12-03T08:11:59+00:00",
-       "outlets": 2,
+       "time": "2026-12-03T08:59:00+00:00",
+       "outlets": 1,
        "tag": "MONY Group",
-       "new": false
+       "new": true
       },
       {
        "title": "Experian Credit Report Now Easily Accessible to Maybank Customers in Malaysia via MAE App",
