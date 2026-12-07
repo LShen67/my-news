@@ -1,12 +1,12 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "bullets": [
+  "ClearScore is rolling out AI agents to help UK users tap credit. (Bloomberg)",
+  "The FCA has published good practice and areas for improvement regarding the use of personal AI agents. (Lexology)",
   "The Financial Services and Markets Bill offers an opportunity to modernise consumer credit. (Credit Connect)",
-  "The FCA published good practice and areas for improvement in using personal AI agents. (Lexology)",
-  "ClearScore will roll out AI agents to help users tap credit. (Bloomberg.com)",
-  "Anthropic delayed a new Claude update out of fear it would be too dangerous. (The Independent)",
-  "A deflected Lucas Bergvall goal denied Fulham victory in a 1-1 draw with Tottenham. (The Guardian)"
+  "Equifax UK and ClearScore are adding rental data to credit files. (The Fintech Times)",
+  "The Mayor and Westminster Council remain at odds over plans for a traffic-free Regent Street. (BBC)"
  ],
- "by": "gemini-3.8-flash",
- "made": "2026-12-06T07:51+00:00"
+ "by": "gemini-3.6-flash",
+ "made": "2026-12-07T08:18+00:00"
 }

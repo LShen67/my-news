@@ -1,0 +1,1135 @@
+{
+ "title": "Consumer credit market report",
+ "updated": "2026-12-07T08:18+00:00",
+ "sections": [
+  {
+   "name": "0. AI news",
+   "blocks": [
+    {
+     "items": [
+      {
+       "title": "Anthropic delays new Claude update out of fear it would be too dangerous",
+       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWGNTcGxpRGFfRkVPX25WX1hJVmg3WUk1RXY2TkxLRWVpbUxFOHdIRW9jLWhubVpQcFpfckNHRzRXa2NFWFd2bktHU1hoSWd3UjdqQk5mQ2JpajY2WHB2TUo4Rm5sVm9KbE5tTTl4MTdCQVFWVmViX3p4MUxFczNkdVpyYy1iQnNLZVRNT05Walc4a0U?oc=5",
+       "source": "The Independent",
+       "summary": "",
+       "time": "2026-11-30T14:44:00+00:00",
+       "outlets": 2,
+       "new": false
+      }
+     ],
+     "name": "Claude",
+     "type": "claude"
+    },
+    {
+     "items": [
+      {
+       "title": "Open second bank account in case of cyberattacks, AI minister urges public",
+       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOamxIaHkyZEtIb3VOdGRBMzV4TVRwcEcyZWlzWmhQQUFQNXQ2SHVuQ080aHdLcmZodlJDNlFHWGVyWVAzUnUyOEc4MU81cFNkdjNKNkdpLUxDQU5pMkZad05xZ3BQcTNSNldaVmkwN0xpM3hUWEU2Tl9IS1NSVFJlQjlNdkV1NEN5Y0FHU0c4QlBHTE5SOVc4cFBJZ3Y3aHJzUm9PaXpUWQ?oc=5",
+       "source": "The Times",
+       "summary": "",
+       "time": "2026-12-02T09:10:00+00:00",
+       "outlets": 3,
+       "new": false
+      },
+      {
+       "title": "UK: FCA publishes good practice and areas for improvement in using personal AI agents",
+       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQU29YZkJGTUJpV3FaeGlGUlBGc1JuLU90TFFZRzh3RXlCVm1rYlMwR0R1RnVBeFFmUjU0aTJwNE1GLWRZWGpYTmV1Y3JLYV95a2xqTFR1NjZfbjNBQ2gzRGo3ZUpsY1ZJSHJrWFBhajd6ZjdxLXZtQzU4TlN5VGIxUlFjMmV3SVJqTFpZ?oc=5",
+       "source": "Lexology",
+       "summary": "",
+       "time": "2026-12-04T10:22:39+00:00",
+       "outlets": 2,
+       "new": false
+      },
+      {
+       "title": "UK’s ClearScore to Roll Out AI Agents to Help Users Tap Credit",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON0ozcDkzeVYtR1k1MEZiMHFKb2kxVjdIT05obHhVT0tqSFFsQ3JGc0ticy1vN2VpOUFULVNvTEZ6ckVBUHBXMTJXMEZmMmpSb01FSS11MjFtTWtjaDRxS09JYnVCWXIzOWcxVWdHUk9KbEZDT2Z6dEFlSllTM1ZDRTQzc2pnWDdLcGd4ODVrb2Npai1YaWdnWnNqMDlNdDN1VUJhcDJwZ2dJSWdWWEpKdl9OOA?oc=5",
+       "source": "Bloomberg",
+       "summary": "",
+       "time": "2026-12-01T07:00:00+00:00",
+       "outlets": 1,
+       "new": false
+      }
+     ],
+     "name": "AI in lending & fintech",
+     "type": "feed"
+    }
+   ]
+  },
+  {
+   "name": "1. Credit market update",
+   "blocks": [
+    {
+     "items": [
+      {
+       "title": "Mortgage lending slows",
+       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ybTM5NG5ieE5qQ2xNaGJ1V01IbFNNVENmZnJPZE0xWl81Mkp1U29qTm9RLVFqQzJVUEpCVlVyR2dQRnlXb05sVFYzMDRabEVXbEVIY0pJejRadDhoeVZ0eFl5d3FfbVVlb2xFWUQtOWY?oc=5",
+       "source": "Credit Connect",
+       "summary": "",
+       "time": "2026-12-02T08:24:01+00:00",
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "Financial Services and Markets Bill offers opportunity to modernise consumer credit",
+       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbU1nemlyVkIyTEpMdmxKTzZiUkQ4bmktT1BEcGwyR1dPNUxnT25McW9PQUN1dDhiV1R2WklMQWU2cmpUMjVOel9iTXJxVnlDUGNvRFNxcVVzeXRyT1NWTzdUVnphbEp5Qnc1QjJQaVEyTUFZbXpDMVg5SDVsVHNrWnJwaWZPdlJkcTdZelRzT0NNd0ExOWROSW5wU21xMlNDQU5YZTQtb2psbFJwSUhrd005a2JBd3E5dW9ySXRjRzFrdlp2UGVRLWZrQmJUTUVJUGpROWNxdUtYWm9NT09lNHdjOGFaNENu?oc=5",
+       "source": "Credit Connect",
+       "summary": "",
+       "time": "2026-11-30T09:17:24+00:00",
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "Snap Finance UK hires Reeshi Harania as Chief Risk Officer",
+       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcWN1U2J1OFAwZ2VKTU9Vb2s0TVFQNUdHMXBwaVp4d0hFZlZmN3ZCYU9CbWNRMmFOSV9na3VsOEJrcmdMZnhVZEdpZ1d6YzF5S3dlNUJuUllMb1NtRGZjOXFUeWx5eTAzTXJFY3R0RlpDR1NzR1Y2VTBCa2taMGNHMUluNUM1ZFJ4WjJBN2NST0J6YVBkM3c?oc=5",
+       "source": "The Fintech Times",
+       "summary": "",
+       "time": "2026-12-06T12:32:02+00:00",
+       "outlets": 1,
+       "new": false
+      }
+     ],
+     "name": "Regulation & consumer credit",
+     "type": "feed"
+    },
+    {
+     "items": [
+      {
+       "title": "Jaidev Janardana, Zopa",
+       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1nWHhZV3BkcGg4eDU0VzB2WTB0UE1lSUdMN2tPS0lqZVlHR2RpUWtEOC1PNEx4a1YwUG9RbnZ6N1d6NmNJeGJudlBrYVdWSzVqbURCQWJoMGVNRFA1cGpMQnFGc1dYWlZfUVQtb2pBcll3QQ?oc=5",
+       "source": "Investment Reports",
+       "summary": "",
+       "time": "2026-12-01T22:14:45+00:00",
+       "outlets": 1,
+       "tag": "Zopa",
+       "new": true
+      },
+      {
+       "title": "Hull named cheapest UK location for moving costs – Zable",
+       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQjJnbFdFdkpCZTdiUnVSRHlRdV9ZVFQ5WEYwaTNWaE5WUS1tZ2xmS2hqWFV1bEg1V3ZZTF8xOU02TzE0SEE4QnowY0dyQWtGLW4wb29tVENuYUxZd3JHZFRkaHFnVWRFT0JRZUNsbF8xcUlnMnduTTI2b0NFd28yT1owZllwMmw4SjVDc1Y4cWJQLWRYa3lvVQ?oc=5",
+       "source": "The Intermediary",
+       "summary": "",
+       "time": "2026-11-26T09:29:00+00:00",
+       "outlets": 1,
+       "older": true,
+       "tag": "Zable (Lendable)",
+       "new": false
+      },
+      {
+       "title": "Monzo Pursues New Funding Round to Accelerate European Expansion",
+       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUS1OYWpOYVVldTJPV0xQZHFoQkEyZFhSMVhOby1aeXlxeU1YSlh1N1lQY25tOVkwRHloaEUtRnFaWHp3NEhMdW9RTS1jWDRjcXNDWXpfTG5Sdm9YWWkyZ2Z3ZGd6ejJSMEpRQkJkOFJmbzVuMWNWTFB0SHFfVjVsRS1JRk9Ma0dQd2RCVHZpNzdkbmt3?oc=5",
+       "source": "NewsAffinity",
+       "summary": "",
+       "time": "2026-12-05T11:49:51+00:00",
+       "outlets": 3,
+       "tag": "Monzo",
+       "new": false
+      },
+      {
+       "title": "Revolut launches first UK ATMs at airport",
+       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSGJNWF9OcUxnS3VtSTIya0VIYkFEbHpDdGxKajlBUGlpQkF3YVlxVklaRzNpUU9SLVR3dkJzSXRCSFg2N2tBS09WckpoWUFQUjFHVlVDUGhzSy1ZUzYtYlpOT3VBaGNJMU9UY0lNNnhqekNnNllTUHpmdTVEUnc2Xw?oc=5",
+       "source": "BusinessCloud",
+       "summary": "",
+       "time": "2026-11-30T09:06:13+00:00",
+       "outlets": 4,
+       "tag": "Revolut",
+       "new": false
+      },
+      {
+       "title": "Funding Circle Expands TNT Sports Partnership to Back Emirates FA Cup and Women’s FA Cup",
+       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaXF0Y251YW12YXl2V01ZcS1YQ0djTlNrX1pFb2NfZlFraWFXdzVpeHpFa0lOMkpmZFVkdlJwY0NGOU8teWJMbWZTalJFU2xhS3J5Wk14NERNUEdSb0FOY2VWS1NvTDhVQkc1YjZTVXhtWnNzNm55UFRBY04xZlRFc0VLVUJxZEVUU3Y2NEt4V2JsRURRcDJSUXFEMlVkaXVXWnpaMDd0RkhEckUwTW5YcA?oc=5",
+       "source": "FF News",
+       "summary": "",
+       "time": "2026-12-03T17:13:43+00:00",
+       "outlets": 1,
+       "tag": "Funding Circle",
+       "new": false
+      }
+     ],
+     "note": "No news in the last 14 days for: Abound, Fluro, 118 118 Money, Capital One UK, Upcredit, Carmoola, Vanquis, NewDay, Intriva",
+     "name": "Lenders",
+     "type": "companies"
+    },
+    {
+     "items": [
+      {
+       "title": "Termination of appointment of Paul Alexander Cutter as a director on 27 November 2026",
+       "link": "",
+       "key": "ch:10627575:MzU1ODU2MDM0OGFkaXF6a2N4",
+       "source": "Companies House · Zopa Bank Limited",
+       "summary": "TM01",
+       "time": "2026-11-30T12:00:00+00:00",
+       "tag": "Zopa",
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "Termination of appointment of Michael Charles Woodburn as a director on 9 November 2026",
+       "link": "",
+       "key": "ch:10627575:MzU1NzU2MjQ2MWFkaXF6a2N4",
+       "source": "Companies House · Zopa Bank Limited",
+       "summary": "TM01",
+       "time": "2026-11-23T12:00:00+00:00",
+       "tag": "Zopa",
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "Appointment of Mr John Natalizia as a director on 11 November 2026",
+       "link": "",
+       "key": "ch:02558509:MzU1NTQwNzY1OGFkaXF6a2N4",
+       "source": "Companies House · Vanquis Bank Limited",
+       "summary": "AP01",
+       "time": "2026-11-11T12:00:00+00:00",
+       "tag": "Vanquis",
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "Termination of appointment of Ian Michael Brian Mclaughlin as a director on 10 November 2026",
+       "link": "",
+       "key": "ch:02558509:MzU1NTM2MTE5M2FkaXF6a2N4",
+       "source": "Companies House · Vanquis Bank Limited",
+       "summary": "TM01",
+       "time": "2026-11-11T12:00:00+00:00",
+       "tag": "Vanquis",
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "Total exemption full accounts made up to 31 December 2025",
+       "link": "https://find-and-update.company-information.service.gov.uk/company/OC420590/filing-history/MzU1NDc4MjE2N2FkaXF6a2N4/document?format=pdf&download=0",
+       "key": "ch:OC420590:MzU1NDc4MjE2N2FkaXF6a2N4",
+       "source": "Companies House · Intriva Capital Advisors LLP",
+       "summary": "AA",
+       "time": "2026-11-10T12:00:00+00:00",
+       "tag": "Intriva",
+       "outlets": 1,
+       "new": false
+      }
+     ],
+     "note": "Last 30 days: director changes for each company; every filing, with links, for Intriva and Fluro.",
+     "name": "Companies House filings",
+     "type": "companies_house"
+    },
+    {
+     "items": [
+      {
+       "title": "ClearScore launches free rent reporting across all three UK bureaus",
+       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORDVSZ2pnZVl4NTh3cnJHcHJRWVpEck9WbUtrbDF2QXhfLUxLcDlEUVdHelpzYXkxWmRldGF4LUR3ZmN6ajlJTVZjTF9fbkhKZUltMExoNUZWaUxqRUJBemx0cUtmSDc2MnhJZEJRQUpBTW05bEJvMEI1MEJrTmR1dWFvT1ppZXFnNGljUEpJUF9vMFR0cWF0cllGYzJZVTQ3aE9BQXZUOUx3RDJu?oc=5",
+       "source": "The Fintech Times",
+       "summary": "",
+       "time": "2026-12-04T10:17:02+00:00",
+       "outlets": 1,
+       "tag": "ClearScore",
+       "new": false
+      },
+      {
+       "title": "MONY Group Expects FY2026 Adjusted EBITDA Towards Upper End of Market Consensus as Insurance Recovery Continues",
+       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONnp6Y1BKWmU0dlQ1X2FULURsWUFleGlscGVmRkRhcmRDUi1MSmdJRFdUNWJOTjdJaXY4b2xUMjIxWG5OMGVWblFKV0RDa1BYOUNIbGtLY2NwUVphQ0RVa0tqeVJ5YXJTMi1ic1JxcjM5SC1wLUZTdXpDNU1MSzFEeVJiNkpwZjVucE9V?oc=5",
+       "source": "Yahoo Finance UK",
+       "summary": "",
+       "time": "2026-12-03T08:11:59+00:00",
+       "outlets": 2,
+       "tag": "MONY Group",
+       "new": false
+      },
+      {
+       "title": "Experian Credit Report Now Easily Accessible to Maybank Customers in Malaysia via MAE App",
+       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPM3BoX1N1dGZqWjNhZl9YeE9waEpOYkFZQXMzZHY1UVR4dGNUU29waWhHTmZJdXNFVzVtNmNaZlRGU2JyZUhQekJXN3h4VDNEc0xGOXhQWEo4Ykx4WS01eW9wU2FqSEEwaGdMa2tiS3FJdVlsWEY2UGFkb2VSTDRfa1FieFVSNDBxVllXMTE1dDM3TkVSVWVZOXZlU2xnQzJJY0NxSU42dldhdTFZRkthU3BsMDg5UjgwaTNiMXhsaGRmNzZNNFdR?oc=5",
+       "source": "DagangNews",
+       "summary": "",
+       "time": "2026-12-07T07:49:46+00:00",
+       "outlets": 1,
+       "tag": "Experian",
+       "new": true
+      },
+      {
+       "title": "November's Compare the Market Goal Hero of the Month nominees",
+       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYVBsdDU1SFVLWWNYaVhaZWZ5Z1Y0YV9SMjZ1aklvS2h3cXJWZWJrVVE2ZFE3MlNfakUxV2IzNUNVemVNa2psT1BIUUJlakRneXdNaFY4dVNqQlpnTFFxQVBtV0JzT1RrSC1nUGFfaDBzZjBfeF9nZVN1VzJMRUhDWXByeVRxdGh2QXVROUFhV3gwOUFqSUZoN3ZqeFkzeTlUYkRKeXFxZw?oc=5",
+       "source": "EFL",
+       "summary": "",
+       "time": "2026-12-04T15:00:00+00:00",
+       "outlets": 1,
+       "tag": "Compare the Market",
+       "new": false
+      }
+     ],
+     "note": "No news in the last 14 days for: none",
+     "name": "Price comparison & credit marketplaces",
+     "type": "companies"
+    },
+    {
+     "items": [
+      {
+       "title": "Equifax UK and ClearScore add rental data to credit files",
+       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQlhvSGJ0ZkJGZDF1dlhWVjY3emZldVJrd0hsRlBHRC1yRUk2dFFyVXhZMEctOUloYm5LUDE5bUFZXzJqUnIxTWVMRjNydVkyT0FzSmE3dlEwYmxwNkwzdVRUM2N2eTZ2VE1lMS1zeWFrTV9Nc0RlZDZBeXloSFZFM1U2aXo3aEFhSUFKb2c0b0RSTHA3?oc=5",
+       "source": "The Fintech Times",
+       "summary": "",
+       "time": "2026-12-05T08:02:02+00:00",
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "Deadline nears to claim payment from Equifax's $100M credit score settlement",
+       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdG1WbXFGeFpTaGlDZDF1MEdqd2ZQaGhDU3lEazIyaFJqMGF4ZlVkaFZRTUxBVmhUbXBXb2NkMlVBSGFLbnAxZDd1VElySm50bVVHY3pQbzc2UnVHLTAwNi1LVzZXUEVTLVE3a0txV3hQLUUwbDJEQjV5Mm9DM0lJOHUzYkZNOGVJ?oc=5",
+       "source": "AOL.com",
+       "summary": "",
+       "time": "2026-11-30T20:33:47+00:00",
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "a revised offer from equifax wins over vedas board 2377742015",
+       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUEJiRG5wTS1IUUhQeDd2NW5BSDl1SFM1WGxjMlV1cmU4bGNmd0swQ1RtSHVWdzdkSnhzbHU5bnN4cEVGYUs5VjhqV2VRMmhhbU9sd1BUaGtKM3RER1ltR0dMRGhNQnItRGtMbWNKSjdOMXBUVnJpTjliWHZFLXpNaDdIT3ZHcHVYUUxhTTZoYkJBcDdPUWRMTGkyc01ZaE9xTWQ1YlVLTGRMbWRO?oc=5",
+       "source": "FOREX.com",
+       "summary": "",
+       "time": "2026-12-06T01:50:39+00:00",
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "Equifax $100 mn settlement: 4 mn consumers eligible for payments up to $280",
+       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVFp2NDBzYXh0eWRiZk5GcFMycWNSVS1HX2Zlemp4QWR3Qlp3R2VlSUZVSFp1cm11TGl5aFhCZmpkUWRWbFpSRE9MRm95R1BTTjhUZnYySDRZc0o4RjE2dHRHWmUwalNCM2hlYThPY3ZfQlJGRHVmcWhQYTcyMEhaTmRIZmhOb01KQVlIc0lTMnZBQ0tPaFJwNUtLVzlLLUM2?oc=5",
+       "source": "Beinsure",
+       "summary": "",
+       "time": "2026-12-01T17:11:09+00:00",
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "Which Credit Cards Use TransUnion for Approval? (Dec. 2026)",
+       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1WGRXclYtUGl5RkdvS0RnXzgxb0NsTkJlUG51cWpHemZ6NEd5aXdvWS1kdHVqQ0s3a2xPWThIOC01ZVNXSU5nazYyMTFpX0tVTUFHYkNoMGVXcWdrWFJXTGE4WlZ3bXlyUy02QUZ3N0MxSjJRSWc?oc=5",
+       "source": "CardRates.com",
+       "summary": "",
+       "time": "2026-12-01T17:06:55+00:00",
+       "outlets": 1,
+       "new": false
+      }
+     ],
+     "name": "Credit bureaus",
+     "type": "feed"
+    },
+    {
+     "items": [
+      {
+       "title": "Moneyhub Named Among Top 10 Open Banking Platforms by Fintech Magazine",
+       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeGlTd1YwZVI3RExNRlhrT3VJV2xGRDREdWpSY0g3QlJla0U3LVFRWEZzTm9pYzJjdWxMdUNySy1nSEZ4ZTR2RGc1RHAwZEphOFVnS1ZWRTdtaUIyUXdQdDN2RkExenprTS1RRV9aSkdDSDVkWTFlLVUwOXlRWFdTMnRWVTlKbkhJZmxIaVZmQ2VkYkJockxlSEk1QTdwS2VlLXo4b29n?oc=5",
+       "source": "FF News",
+       "summary": "",
+       "time": "2026-12-07T07:59:47+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
+       "title": "Token.io report finds UK charities could save £38m a year by adopting Pay by Bank",
+       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRGlVT2h0MUpaS2hGS0ExMURVREpwSl9EbF9HVUxmM2RRUWNlaWEwRVpjX05GX0ZEbjk4MTBGbWNXRGVTTG1WckNTemhJaEhrNlRWWmZNaXVFdG1ZbTMyY1dKeG1SLW9MLS1LWmxQSk1yY3FHNUxFVFN3THMwY3Qxd1J6aFBwSGltcmJSNkJqa1RKeUJLRXo5Ml85aUFhVXJvei1ya0RQMU55MV9iazNNblRpXzFwWTM3M0E?oc=5",
+       "source": "Open Banking Expo",
+       "summary": "",
+       "time": "2026-12-02T14:02:59+00:00",
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "NatWest warns Open Banking needs fairer risk and reward model to drive investment",
+       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPY3dGdnkzRnpMT0dHTnFhZUdZdFgxemhPRHhKQ19samI2TldlRy13cGcydm9Zd0Z6YTR5eE1kZmFoWEVlTUNaRXR0Z3FnUTVYdmdRYkNfR285WjdlNko0dU5rMm41SG1YRUgwZTRWb2psUDdRVGM0b0lCWGZDcHBZVlNjWmtNRmNmU0x3cG1PYXVzcVRGT2tfMWtHR2ZmN0VTX2J4aklSM2NQZmVSQXVGbjhkSW1FRGotUUQ0?oc=5",
+       "source": "Open Banking Expo",
+       "summary": "",
+       "time": "2026-12-02T11:02:59+00:00",
+       "outlets": 1,
+       "new": false
+      }
+     ],
+     "name": "Open banking",
+     "type": "feed"
+    },
+    {
+     "rate": 4.748,
+     "date": "2026-12-03",
+     "change_day_bp": 0.3,
+     "change_month_bp": -1.6,
+     "month_start": "2026-12-01",
+     "source": "Bank of England UK OIS (SONIA) spot curve, 2-year point",
+     "link": "https://www.bankofengland.co.uk/statistics/yield-curves",
+     "name": "2-year swap rate",
+     "type": "swap"
+    },
+    {
+     "rows": [
+      {
+       "name": "Bank Rate",
+       "value": 4.0,
+       "prev": 3.75,
+       "when": "since 5 Nov 2026",
+       "link": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
+      },
+      {
+       "name": "Consumer credit growth",
+       "value": 9.8,
+       "prev": 9.8,
+       "when": "Oct 2026, annual",
+       "link": "https://www.bankofengland.co.uk/statistics/money-and-credit/2026/october-2026"
+      },
+      {
+       "name": "Consumer credit borrowing",
+       "value": 1.9,
+       "prev": null,
+       "unit": "bn",
+       "when": "Oct 2026, net, seasonally adjusted",
+       "link": "https://www.bankofengland.co.uk/statistics/money-and-credit/2026/october-2026"
+      },
+      {
+       "name": "CPI inflation",
+       "value": 3.6,
+       "prev": 3.5,
+       "when": "2026 Oct",
+       "link": "https://www.ons.gov.uk/economy/inflationandpriceindices"
+      },
+      {
+       "name": "Unemployment",
+       "value": 4.6,
+       "prev": 4.7,
+       "when": "2026 Jul-Sep",
+       "link": "https://www.ons.gov.uk/employmentandlabourmarket/peoplenotinwork/unemployment"
+      }
+     ],
+     "name": "UK economy",
+     "type": "economy"
+    }
+   ]
+  },
+  {
+   "name": "2. Local news and house market",
+   "blocks": [
+    {
+     "items": [
+      {
+       "title": "Mayor and Westminster Council at odds over traffic-free Regent St",
+       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92ZXRIdkJVUVc0WE1waE56SjNWRjVWUWlfQXl0UDQ2bTFIYkZQOFphNFZ1ck1KSVpyZlpYTjZRc1ZJSEdfRTBrNTA2SzR2NkllTkk0MUxic19NV0k?oc=5",
+       "source": "BBC",
+       "summary": "",
+       "time": "2026-12-06T08:01:32+00:00",
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "Oxford Street ‘chaos’ as Christmas shoppers flood traffic-filled road",
+       "link": "https://www.standard.co.uk/news/london/oxford-street-christmas-shopping-pedestrianisation-traffic-b1307872.html",
+       "source": "Evening Standard",
+       "summary": "Crowds of shoppers filmed walking in the road in non-pedestrianised section of Oxford Street as debate over traffic-free scheme continues",
+       "time": "2026-12-06T13:46:28+00:00",
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "Is Regent Street next for pedestrianisation?",
+       "link": "https://www.bbc.co.uk/news/articles/cqy4jgk72g9do?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News",
+       "summary": "The mayor wants the pedestrianisation of Regent Street to step up a gear, while Westminster Council is more cautious.",
+       "time": "2026-12-06T08:01:32+00:00",
+       "outlets": 1,
+       "new": false
+      }
+     ],
+     "name": "Westminster",
+     "type": "feed"
+    },
+    {
+     "items": [
+      {
+       "title": "Could the law be changed to force landlords to turn HMOs into normal homes?",
+       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORHJhYnNIeGRwUjJNYU9GRER5bXVYREpvT0l1Q29GSWhxNnFsMnYybGVyekhxR2Rta0VFaURnNDIybmY5ZlViZTdDVGJEWDBRSzFtUmc4OWs1N3pLMkZNWjNvXzBOMWVCRXl3MEhQajd1TGtVZUdFQTloc2drd2hzajJvVFUyeWdHYkh6bjZ5SkhVRVHSAZgBQVVfeXFMTkZ1RUtxN3JvWXRqTC1jUGQ1NWZBeWpRYXBocGVuVzVJUURDT3JmTkFnMGx5d0pBT1J4VEpmNHN1eHU5YjNBTFpfeHQzc00yaUZUeHlLUmJEU2JJWVZsOTJOalpFMmVUc0NpdUtKTFctdk1Zd2NuQUFScnBGMzlnbDZKLUJ1LW8wRXFXdE8taW84dXVIamI1T1g?oc=5",
+       "source": "Nottingham Post",
+       "summary": "",
+       "time": "2026-11-11T08:00:00+00:00",
+       "outlets": 1,
+       "older": true,
+       "new": false
+      }
+     ],
+     "name": "Nottingham: landlord news",
+     "type": "feed"
+    },
+    {
+     "cfg": "36214736d040",
+     "csv": "https://publicdata.landregistry.gov.uk/market-trend-data/house-price-index-data/Average-prices-Property-Type-2026-09.csv",
+     "link": "https://www.gov.uk/government/statistical-data-sets/uk-house-price-index-data-downloads-september-2026",
+     "rows": [
+      {
+       "label": "London home",
+       "pct": 1.1,
+       "annual": -15.1,
+       "area": "Westminster, terraced houses",
+       "as_of": "Sep 2026"
+      },
+      {
+       "label": "Nottingham flat",
+       "pct": 28.7,
+       "annual": -5.0,
+       "area": "Nottingham, flats",
+       "as_of": "Sep 2026",
+       "comps": [
+        {
+         "label": "Based on a same-floor flat sold in 2021",
+         "pct": 9.1
+        }
+       ]
+      }
+     ],
+     "updated": "2026-12-03",
+     "checked": "2026-12-07",
+     "name": "Home values (estimated)",
+     "type": "home_values"
+    },
+    {
+     "items": [],
+     "checked": "2026-12-06",
+     "name": "Property sold: Maunsel Street & Nottingham One",
+     "type": "sales"
+    }
+   ]
+  },
+  {
+   "name": "3. Always-on hobbies",
+   "blocks": [
+    {
+     "items": [
+      {
+       "title": "Hamilton 'ecstatic' for Hadjar after stellar Abu Dhabi pole",
+       "link": "https://www.bbc.co.uk/sport/formula1/articles/c6vg2jdj55q4o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Sport",
+       "summary": "Lewis Hamilton says he is \"ecstatic\" to see Isack Hadjar take his first pole position in F1 at the season-closing Abu Dhabi Grand Prix.",
+       "time": "2026-12-05T18:09:12+00:00",
+       "outlets": 4,
+       "new": false
+      },
+      {
+       "title": "McLaren loses third place in F1 constructors' championship after Norris penalty",
+       "link": "https://www.autosport.com/f1/news/mclaren-loses-third-place-in-f1-constructors-championship-after-norris-penalty/10881109/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+       "source": "Autosport",
+       "summary": "Lando Norris has been handed a five-second penalty following the Formula 1 Abu Dhabi Grand Prix, which has lost McLaren third place in the world constructors' championship to Red…",
+       "time": "2026-12-06T17:51:59+00:00",
+       "outlets": 2,
+       "new": false
+      },
+      {
+       "title": "McLaren considering right of review request after \"disappointing\" Lando Norris penalty",
+       "link": "https://www.autosport.com/f1/news/mclaren-considering-right-of-review-request-after-disappointing-lando-norris-penalty/10881140/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+       "source": "Autosport",
+       "summary": "Despite Max Verstappen’s impressive victory in Abu Dhabi, McLaren appeared to have done just enough to secure third place in the Formula 1 constructors’ championship. Lando…",
+       "time": "2026-12-06T20:36:44+00:00",
+       "outlets": 2,
+       "new": false
+      }
+     ],
+     "next": null,
+     "standing": {
+      "text": "Drivers' standings after round 23: 1. Antonelli 442 · 2. Verstappen 341 · 3. Russell 294"
+     },
+     "last": {
+      "text": "Last race: Abu Dhabi Grand Prix – 1. Verstappen 2. Piastri 3. Antonelli",
+      "date": "2026-12-06"
+     },
+     "videos": [
+      {
+       "title": "Race Highlights | 2026 Abu Dhabi Grand Prix",
+       "link": "https://www.youtube.com/watch?v=gYVEQWkpIMA",
+       "time": "2026-12-06T15:27:19+00:00",
+       "channel": "FORMULA 1"
+      }
+     ],
+     "video": {
+      "title": "Race Highlights | 2026 Abu Dhabi Grand Prix",
+      "link": "https://www.youtube.com/watch?v=gYVEQWkpIMA",
+      "time": "2026-12-06T15:27:19+00:00",
+      "channel": "FORMULA 1"
+     },
+     "name": "Formula 1",
+     "type": "feed"
+    },
+    {
+     "items": [
+      {
+       "title": "Tottenham 1-1 Fulham: Premier League – as it happened",
+       "link": "https://www.theguardian.com/football/live/2026/dec/03/tottenham-hotspur-v-fulham-premier-league-live-score-updates",
+       "source": "The Guardian",
+       "summary": "Lucas Bergvall’s deflected goal denied Fulham a fourth straight victory over Tottenham Álvaro Arbeloa speaks to Sky. “We want to perform really well tonight … we need goals … also…",
+       "time": "2026-12-03T22:40:05+00:00",
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "Fulham fan 'fuming' over Mykolenko's 'disgraceful' tackle",
+       "link": "https://www.bbc.co.uk/sport/football/videos/c95y1vmr6g77o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Sport",
+       "summary": "Fulham fan John Charles believes Vitaliy Mykolenko's challenge on Josh King should have been a red card.",
+       "time": "2026-12-06T17:34:11+00:00",
+       "outlets": 1,
+       "new": false
+      }
+     ],
+     "next": {
+      "what": "Brentford (H)",
+      "home": "Fulham",
+      "away": "Brentford",
+      "where": "Craven Cottage",
+      "time": "2026-12-12T15:00:00Z"
+     },
+     "standing": {
+      "text": "Premier League: 16th of 20 · 12 pts from 13 games (goal difference -3)"
+     },
+     "last": {
+      "text": "Last: Spurs 1–1 Fulham (Drew)",
+      "date": "2026-12-03"
+     },
+     "videos": [
+      {
+       "title": "Late Tete header earns Fulham point! 💪 | Everton 2-2 Fulham | Premier League Highlights",
+       "link": "https://www.youtube.com/watch?v=PAmpOJ7VRMA",
+       "time": "2026-12-06T16:14:24+00:00",
+       "channel": "Sky Sports Premier League"
+      },
+      {
+       "title": "King Kenny Levels Late 👑 | Everton 2-2 Fulham | Premier League Highlights",
+       "link": "https://www.youtube.com/watch?v=7YsiJuINmYc",
+       "time": "2026-12-06T22:00:14+00:00",
+       "channel": "Fulham FC"
+      },
+      {
+       "title": "Rodrigo Strike Earns The Point 🇧🇷 | Tottenham Hotspur 1-1 Fulham | Premier League Highlights",
+       "link": "https://www.youtube.com/watch?v=n5ScniZlmJM",
+       "time": "2026-12-04T02:00:11+00:00",
+       "channel": "Fulham FC"
+      }
+     ],
+     "video": {
+      "title": "Late Tete header earns Fulham point! 💪 | Everton 2-2 Fulham | Premier League Highlights",
+      "link": "https://www.youtube.com/watch?v=PAmpOJ7VRMA",
+      "time": "2026-12-06T16:14:24+00:00",
+      "channel": "Sky Sports Premier League"
+     },
+     "name": "Fulham (men's team)",
+     "type": "feed"
+    }
+   ]
+  },
+  {
+   "name": "4. Short-term interests",
+   "blocks": [
+    {
+     "updated": "2026-12-07T08:18+00:00",
+     "items": [
+      {
+       "id": "smeg-klf03",
+       "name": "Smeg KLF03 1.7L kettle (new, any colour)",
+       "rule": "below",
+       "target": 105,
+       "regular": null,
+       "note": null,
+       "link": "https://pricespy.co.uk/product.php?p=4566568",
+       "best": {
+        "retailer": "Amazon.co.uk",
+        "price": 119.95,
+        "was": null,
+        "delivery": "free delivery",
+        "link": "https://pricespy.co.uk/go-to-shop/1751/offer/B0752SX4N7?client_id=1551",
+        "detail": "50’s Style Jug Kettle, Soft Opening, 360 Swivel Base, Anti-Slip Feet, 300W, 1.7L, Pastel G"
+       },
+       "hits": [],
+       "blocked": [],
+       "errors": [],
+       "checked": "2026-12-07T08:18+00:00",
+       "alerted_price": null,
+       "history": {
+        "2026-11-30": 109.48,
+        "2026-12-01": 109.48,
+        "2026-12-02": 119.0,
+        "2026-12-03": 119.0,
+        "2026-12-04": 119.0,
+        "2026-12-05": 119.95,
+        "2026-12-06": 119.95,
+        "2026-12-07": 119.95
+       },
+       "low": 109.48,
+       "low_date": "2026-11-30",
+       "week_change": 10.47
+      },
+      {
+       "id": "brompton-p-line",
+       "name": "Brompton P Line folding bike (non-electric, via Cyclescheme)",
+       "rule": "below",
+       "target": 2000,
+       "regular": null,
+       "note": "Cyclescheme certificate ready by 20 Feb 2027 - deals before then are the priority. Only Cyclescheme retailers are checked (Brompton direct, Condor Cycles); used bikes can't be watched automatically.",
+       "link": "https://www.condorcycles.com/collections/brompton-p-line-bikes",
+       "best": {
+        "retailer": "Condor Cycles",
+        "price": 2399.0,
+        "was": null,
+        "delivery": "delivery: see checkout",
+        "link": "https://www.condorcycles.com/products/brompton-p-line-v2-folding-bike-4-speed",
+        "detail": "Brompton P Line V2 Folding Bike - 4-Speed"
+       },
+       "hits": [],
+       "blocked": [],
+       "errors": [],
+       "checked": "2026-12-07T08:18+00:00",
+       "alerted_price": null,
+       "history": {
+        "2026-11-30": 2399.0,
+        "2026-12-01": 2399.0,
+        "2026-12-02": 2399.0,
+        "2026-12-03": 2399.0,
+        "2026-12-04": 2399.0,
+        "2026-12-05": 2399.0,
+        "2026-12-06": 2399.0,
+        "2026-12-07": 2399.0
+       },
+       "low": 2399.0,
+       "low_date": "2026-11-30",
+       "week_change": 0.0
+      },
+      {
+       "id": "reiss-dayton",
+       "name": "Reiss Dayton tailored cotton V-neck, small (navy 3-pack was £78)",
+       "rule": "promotion",
+       "target": null,
+       "regular": 78,
+       "note": null,
+       "link": "https://www.reiss.com/style/sv089064/y60981",
+       "best": null,
+       "hits": [],
+       "blocked": [
+        "Reiss"
+       ],
+       "errors": [],
+       "checked": "2026-12-07T08:18+00:00",
+       "alerted_price": null,
+       "history": {}
+      },
+      {
+       "id": "paul-james-high-v",
+       "name": "Paul James ultra-fine cotton high V-neck, small",
+       "rule": "promotion",
+       "target": null,
+       "regular": 60,
+       "note": null,
+       "link": "https://pauljamesknitwear.com/products/mens-cotton-high-v-neck-knitted-t-shirt",
+       "best": {
+        "retailer": "Paul James Knitwear",
+        "price": 60.0,
+        "was": null,
+        "delivery": "delivery: see checkout",
+        "link": "https://pauljamesknitwear.com/products/mens-cotton-high-v-neck-knitted-t-shirt?variant=45256427634942",
+        "detail": "Mens Ultra Fine Cotton High V Neck Knitted T-Shirt (Blue Melange / S)"
+       },
+       "hits": [],
+       "blocked": [],
+       "errors": [],
+       "checked": "2026-12-07T08:18+00:00",
+       "alerted_price": null,
+       "history": {
+        "2026-11-30": 60.0,
+        "2026-12-01": 60.0,
+        "2026-12-02": 60.0,
+        "2026-12-03": 60.0,
+        "2026-12-04": 60.0,
+        "2026-12-05": 60.0,
+        "2026-12-06": 60.0,
+        "2026-12-07": 60.0
+       },
+       "low": 60.0,
+       "low_date": "2026-11-30",
+       "week_change": 0.0
+      }
+     ],
+     "name": "Price watch",
+     "type": "watchlist"
+    }
+   ]
+  },
+  {
+   "name": "5. Financial story",
+   "blocks": [
+    {
+     "name": "ETFs & funds",
+     "type": "prices"
+    },
+    {
+     "items": [
+      {
+       "title": "FTSE 100 scales all-time high as defensive stocks cushion AI-led global tech rout",
+       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWTM1UDRnQ1RFTkUyZ3pXNF85TWtvUzJwRUlFVTJzMWRzeV9iVXhnc2Y5US00bWUzZllOWGdfZ2hyTnZHT3c3MmtGaGVhajJoNWViTjVOLWxrR2dpYmNmeGNlX2dlWmNYbmNtN2ZtY1pGNXhzLUd3N1hTdlVmWE0teExkX1Ftb0xfNlRJRzhyZGpaMnFLR1h1RnRIckdFRjI3WmdETG9WbDZFazF6RTR0cjNhcGxrSlM5UmdsYm13?oc=5",
+       "source": "Reuters",
+       "summary": "",
+       "time": "2026-12-04T19:17:53+00:00",
+       "outlets": 8,
+       "new": false
+      },
+      {
+       "title": "London’s FTSE 100 breaks through 11,000-point barrier for first time",
+       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOU0xYmlKNFRnb0loYjJYRVJnZExPREM4MVh5VjRZSWE2VUMwVHphQmRKODBVZEhVd1hfbXFkR2RFaUZLTDFTSld1UFJzcDVXd21McEdid04yWm00V0JWTTg2WFlFb1JnWWw5blFkczJPUFZ0a0JwdDZfaU41bVhoWEtQcnBMSDlFanBNVHAwcVJ6bUdtYWxWODlXVFdOaTJoUThCaQ?oc=5",
+       "source": "The Guardian",
+       "summary": "",
+       "time": "2026-12-04T11:19:00+00:00",
+       "outlets": 4,
+       "new": false
+      },
+      {
+       "title": "UK Stock Market Rally Lifts FTSE 100 Above 11,000",
+       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObm1ZRkVuWXVPZDRZV0syaHBYcHM1bTQ1MFBVTGgwZFh4WFQ3QnB3S25hOHlvUTRwTE5wX3E0U3lfcWRIWGxzMDFPVWtGbXlvdnBNV3pPektTMzA2RU03cTZwOTRQQ1ktRTNQTlk4NGJHdzA1WWxUR29FNFVSRjl4Y2pJY1g5TU9tYnBjY3cxdVM5NVJXRG1HaHdTbHRoa0dCX3BNVE9n?oc=5",
+       "source": "Bloomberg.com",
+       "summary": "",
+       "time": "2026-12-07T07:33:43+00:00",
+       "outlets": 1,
+       "new": true
+      }
+     ],
+     "name": "Markets",
+     "type": "feed"
+    }
+   ]
+  },
+  {
+   "name": "6. Learn Claude",
+   "blocks": [
+    {
+     "steps": [
+      {
+       "title": "Refine with follow-ups",
+       "link": "https://academy.claude.com/tutorials/getting-good-at-claude-a-research-backed-curriculum",
+       "kind": "Article",
+       "length": "6 min",
+       "why": "Anthropic found people who refine with follow-ups do better on every other skill.",
+       "try": "Let's practise refining an answer. Step 1: in 5 bullets, explain what is driving UK consumer credit demand right now. Step 2: suggest 3 follow-up questions that would make your answer more useful to a credit analyst, then wait for me to pick one. Keep refining until I say the answer is usable.",
+       "check": "Is this response actually usable, or does it need another turn?"
+      },
+      {
+       "title": "Write a clear brief before Claude starts",
+       "link": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices#be-clear-and-direct",
+       "kind": "Guide",
+       "length": "Claude docs",
+       "why": "For agents, the key habit is stating the goal clearly before Claude starts.",
+       "try": "Help me practise writing a clear brief. Here is a vague request: 'Look into the credit market for me.' Rewrite it as a clear brief with: the goal, who it is for, sources to use, output format and length, and how I will judge if it is good. Then list the 3 questions you would ask me before starting.",
+       "check": "Before you use this, ask: what would make it wrong?"
+      }
+     ],
+     "name": "0. The core habit",
+     "type": "learn"
+    },
+    {
+     "steps": [
+      {
+       "title": "Getting started with Claude",
+       "link": "https://academy.claude.com/tutorials/getting-started-with-claude",
+       "kind": "Tutorial",
+       "length": "5 min",
+       "why": "Your first prompt, then a task using your own files.",
+       "try": "I'm new to Claude and work as an analyst in UK consumer credit. Suggest 5 tasks you could help me with this week. For each, give a one-line example prompt I can copy and say what I should check in your answer.",
+       "check": "Check one fact in the answer against the original source."
+      },
+      {
+       "title": "Claude 101",
+       "link": "https://academy.claude.com/courses/claude-101",
+       "kind": "Course",
+       "length": "13 lessons · 2.5 hr",
+       "why": "From prompting to Projects, skills and connected tools.",
+       "try": "Quiz me on using Claude well: ask 5 multiple-choice questions, one at a time, covering prompting, Projects, skills, artifacts and connectors. After each of my answers, explain the right answer in 2 sentences.",
+       "check": "Read the thinking. Does the reasoning hold, or did Claude just sound confident?"
+      },
+      {
+       "title": "Five brand new ways to use Claude at work",
+       "link": "https://www.youtube.com/watch?v=t2Zo3YAJdj4",
+       "kind": "Claude on YouTube",
+       "length": "",
+       "video": true,
+       "why": "Quick tour of new ways to use Claude at work.",
+       "try": "Ask me 3 short questions about my job (I'm an analyst in UK consumer credit). Then suggest one new way to use Claude at work this week, with a ready-to-use prompt and the first step to try.",
+       "check": "Before you use this, ask: what would make it wrong?"
+      }
+     ],
+     "name": "1. Start here",
+     "type": "learn"
+    },
+    {
+     "steps": [
+      {
+       "title": "Compare and analyse competing options",
+       "link": "https://academy.claude.com/use-cases/compare-and-analyze-competing-options",
+       "kind": "Use case",
+       "length": "15 min",
+       "why": "Turn uploaded proposals into a comparison spreadsheet.",
+       "try": "Compare three £10,000 personal loans for me: A) 7.9% APR over 3 years, no fee; B) 6.9% APR over 5 years, £150 fee; C) 8.4% APR over 2 years, free early repayment. Make a table with the monthly payment, total cost and flexibility, show how you calculated it, and say which suits which borrower.",
+       "check": "Work out one monthly payment yourself before you trust the table."
+      },
+      {
+       "title": "Forecast and scenario modelling",
+       "link": "https://academy.claude.com/use-cases/forecast-scenarios",
+       "kind": "Use case",
+       "length": "10 min",
+       "why": "Three scenarios plus a memo of the assumptions.",
+       "try": "Build three scenarios (base, upside, downside) for UK unsecured consumer lending over the next 12 months. For each, list the key assumptions (Bank Rate, unemployment, real wages), the expected growth range and a 3-sentence memo. Then tell me which assumption matters most and why.",
+       "check": "Read the thinking. Does the reasoning hold, or did Claude just sound confident?"
+      },
+      {
+       "title": "Claude Whiteboards, Sheets and Data",
+       "link": "https://www.youtube.com/watch?v=YewAJPawE7I",
+       "kind": "Claude on YouTube",
+       "length": "",
+       "video": true,
+       "why": "Launch video for Claude's data and sheets tools.",
+       "try": "Create a small sample table of 12 months of loan applications and approvals for a made-up UK lender (label it as made up), chart the approval rate, and list the 3 things you would investigate first.",
+       "check": "Check one point on the chart against the table."
+      }
+     ],
+     "name": "2. Analysis",
+     "type": "learn"
+    },
+    {
+     "steps": [
+      {
+       "title": "Delegating your first task in Cowork",
+       "link": "https://academy.claude.com/tutorials/delegating-your-first-task-in-claude-cowork",
+       "kind": "Tutorial",
+       "length": "4 min",
+       "video": true,
+       "why": "Hand Claude a whole task: folders, connectors, review.",
+       "try": "Help me write a brief for my first delegated task: every Monday, a one-page summary of last week's UK consumer credit news from the FCA and Bank of England websites, with links. Include the goal, sources, format, what to leave out, and how I will check it.",
+       "check": "Before you use this, ask: what would make it wrong?"
+      },
+      {
+       "title": "Introduction to Claude Cowork",
+       "link": "https://academy.claude.com/courses/introduction-to-claude-cowork",
+       "kind": "Course",
+       "length": "14 lessons · 2.5 hr",
+       "why": "Workspaces, context, task loops and plugins.",
+       "try": "Explain the difference between chatting with Claude and delegating a task in Claude Cowork, using two examples from a credit analyst's week. Then suggest which task I should delegate first and why.",
+       "check": "Did the connector pull what you actually needed, or just what was easy to find?"
+      },
+      {
+       "title": "Claude Code 101",
+       "link": "https://www.youtube.com/playlist?list=PLmWCw1CzcFilebjK89WLb5cAvM8K0cLB3",
+       "kind": "YouTube playlist",
+       "length": "9 short videos",
+       "video": true,
+       "why": "Claude Code, the tool that builds these pages.",
+       "try": "I'm not a developer. In plain English, explain what Claude Code does and suggest 3 small personal projects I could build with it (for example a news page or a price tracker), from easiest to hardest.",
+       "check": "Before you accept a change, ask Claude what it assumed."
+      },
+      {
+       "title": "Building effective AI agents",
+       "link": "https://www.anthropic.com/research/building-effective-agents",
+       "kind": "Article",
+       "length": "Anthropic",
+       "why": "Start simple: often you don't need an agent at all.",
+       "try": "Using Anthropic's advice in 'Building effective agents', tell me whether each of these needs a single prompt, a fixed workflow or an agent: 1) a weekly credit news digest, 2) a monthly portfolio review, 3) replying to routine customer emails. Explain each choice in 2 sentences.",
+       "check": "Could a single prompt do this? Then you don't need an agent."
+      }
+     ],
+     "name": "3. Agents that do the work",
+     "type": "learn"
+    },
+    {
+     "steps": [
+      {
+       "title": "AI Fluency: Framework and foundations",
+       "link": "https://academy.claude.com/courses/ai-fluency-framework-foundations",
+       "kind": "Course",
+       "length": "14 lessons · 4 hr",
+       "why": "Judge Claude's answers critically and improve them.",
+       "try": "Teach me the 4D AI Fluency framework (Delegation, Description, Discernment, Diligence) in under 5 minutes, then give me one short exercise for each D based on work in UK consumer credit.",
+       "check": "Ask Claude what's missing from its answer, then check that yourself."
+      },
+      {
+       "title": "What is sycophancy in AI?",
+       "link": "https://academy.claude.com/tutorials/what-is-sycophancy-in-ai-models",
+       "kind": "Tutorial",
+       "length": "6 min",
+       "why": "How to stop the AI simply agreeing with you.",
+       "try": "I believe UK consumer credit arrears will fall next year. Don't agree with me. Give me the strongest case against my view, the evidence that would prove me wrong, and where I could check it.",
+       "check": "If Claude simply agrees with you, ask for the strongest counter-argument."
+      },
+      {
+       "title": "Intro to Projects",
+       "link": "https://academy.claude.com/tutorials/intro-to-projects",
+       "kind": "Tutorial",
+       "length": "7 min",
+       "why": "Keep your files and instructions together for each topic.",
+       "try": "Help me set up a Claude Project for following the UK credit market. Draft the project instructions (under 150 words), suggest which files to add, and give me 3 starter prompts.",
+       "check": "Is your Project feeding Claude the right context, or just more context?"
+      },
+      {
+       "title": "Teach Claude your way of working with skills",
+       "link": "https://academy.claude.com/tutorials/teach-claude-your-way-of-working-using-skills",
+       "kind": "Tutorial",
+       "length": "10 min",
+       "why": "Package how you work so Claude applies it every time.",
+       "try": "Interview me one question at a time (5 questions) about how I like reports written: length, tone, structure, charts and sources. Then turn my answers into a short skill Claude can follow every time I ask for a report.",
+       "check": "Test the skill on a case it might get wrong."
+      }
+     ],
+     "name": "4. Build your thinking, get challenged",
+     "type": "learn"
+    },
+    {
+     "steps": [
+      {
+       "title": "Delegating and scheduling tasks in Cowork",
+       "link": "https://academy.claude.com/tutorials/delegating-and-scheduling-tasks-in-claude-cowork",
+       "kind": "Tutorial",
+       "length": "4 min",
+       "video": true,
+       "why": "Let tasks run on a schedule.",
+       "try": "Design a weekly scheduled task for me: every Friday at 4pm, draft a one-page summary of the week's UK consumer credit news with links. Write the full instructions, and list 3 checks I should do before relying on it.",
+       "check": "When did you last check this workflow still produces good work?"
+      },
+      {
+       "title": "Getting started with connectors",
+       "link": "https://academy.claude.com/tutorials/getting-started-with-connectors",
+       "kind": "Tutorial",
+       "length": "4 min",
+       "why": "Link Claude to your calendar, email and other tools.",
+       "try": "Which connectors (for example calendar, email, files) would help me most as a credit analyst? For each, give one example request and one privacy point to think about before connecting it.",
+       "check": "Did the connector pull what you actually needed, or just what was easy to find?"
+      },
+      {
+       "title": "Quickly prep for your week",
+       "link": "https://academy.claude.com/use-cases/quickly-prep-for-your-week",
+       "kind": "Use case",
+       "length": "15 min",
+       "why": "Plan your week from your calendar and email.",
+       "try": "Write me a reusable Monday-morning prompt that turns my calendar and inbox into a prioritised plan for the week, with time blocks for deep work. Include the 2 questions you would ask me before making the plan.",
+       "check": "Compare the plan with your real calendar: did anything important get missed?"
+      }
+     ],
+     "name": "5. Automate responses and reminders",
+     "type": "learn"
+    },
+    {
+     "lessons": [
+      {
+       "title": "Introducing Claude Meetings",
+       "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-11-12",
+       "video": true,
+       "views": 1168471
+      },
+      {
+       "title": "Everything new in Claude this month",
+       "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-11-23",
+       "video": true,
+       "views": 1114227
+      },
+      {
+       "title": "Fable 5.2 or Opus? When to use each model in Claude Code",
+       "link": "https://www.youtube.com/watch?v=C33hJGt-ySg",
+       "kind": "",
+       "source": "Claude on YouTube · Building with Claude",
+       "date": "2026-11-11",
+       "video": true,
+       "views": 580054
+      },
+      {
+       "title": "Lessons from building agents on the Claude Platform",
+       "link": "https://www.youtube.com/watch?v=8Aoq6mJeAXI",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-11-24",
+       "video": true,
+       "views": 98967
+      },
+      {
+       "title": "When to use every Claude model",
+       "link": "https://www.youtube.com/watch?v=Esh-w8QVCpE",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-11-12",
+       "video": true,
+       "views": 37849
+      },
+      {
+       "title": "Building the Claude API for the frontier",
+       "link": "https://www.youtube.com/watch?v=p2xvJAbF-i4",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-11-12",
+       "video": true,
+       "views": 36043
+      },
+      {
+       "title": "The Claude founders playbook",
+       "link": "https://www.youtube.com/watch?v=K2IxihMHFZ8",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-11-30",
+       "video": true,
+       "views": 26179
+      },
+      {
+       "title": "Explaining Claude’s CRISPR-like discovery",
+       "link": "https://www.youtube.com/watch?v=ANcPabMDH14",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-11-23",
+       "video": true,
+       "views": 18378
+      },
+      {
+       "title": "How Expedia Group builds with Claude managed agents",
+       "link": "https://www.youtube.com/watch?v=Up_Z9sVQdy0",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-11-16",
+       "video": true,
+       "views": 9704
+      },
+      {
+       "title": "Dance as Waves with Claude",
+       "link": "https://www.youtube.com/watch?v=Fp1P03610wM",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-11-24",
+       "video": true,
+       "views": 8975
+      }
+     ],
+     "show": 6,
+     "checked": "2026-12-07",
+     "name": "New to try",
+     "type": "learn_new"
+    }
+   ]
+  }
+ ],
+ "kept": [
+  "Credit bureaus"
+ ],
+ "tips": {
+  "claude": {
+   "tip": "Don't treat Claude as a single source of truth. Scrutinise high-stakes answers and check them against the original sources before relying on them.",
+   "source": "https://support.claude.com/en/articles/8525154-claude-is-providing-incorrect-or-misleading-responses-what-s-going-on"
+  },
+  "ai": {
+   "tip": "The NCSC warns prompt injection may never be fully mitigated, because language models make no inherent distinction between instructions and data.",
+   "source": "https://www.ncsc.gov.uk/blog-post/prompt-injection-is-not-sql-injection"
+  }
+ },
+ "recap": null,
+ "briefing": {
+  "date": "2026-12-07",
+  "bullets": [
+   "ClearScore is rolling out AI agents to help UK users tap credit. (Bloomberg)",
+   "The FCA has published good practice and areas for improvement regarding the use of personal AI agents. (Lexology)",
+   "The Financial Services and Markets Bill offers an opportunity to modernise consumer credit. (Credit Connect)",
+   "Equifax UK and ClearScore are adding rental data to credit files. (The Fintech Times)",
+   "The Mayor and Westminster Council remain at odds over plans for a traffic-free Regent Street. (BBC)"
+  ],
+  "by": "gemini-3.6-flash",
+  "made": "2026-12-07T08:18+00:00"
+ },
+ "ai_model": "gemini-3.6-flash"
+}

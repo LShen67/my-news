@@ -1,6 +1,6 @@
 {
  "title": "Consumer credit market report",
- "updated": "2026-12-06T22:58+00:00",
+ "updated": "2026-12-07T08:18+00:00",
  "sections": [
   {
    "name": "0. AI news",
@@ -41,12 +41,12 @@
        "new": false
       },
       {
-       "title": "UK regulator warns AI models may break banks’ encryption",
-       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZkFmS3NDTVV4S1JDUVBkcHROQktBemhCSWJkWDJxNE41VjIyeDFhYmlHbURGYjBDSGgwc09rWUM5WG9KbkRneERhWTJ5aEV3aUJQVFpBSFNYQlVST3EydkxZZENGRFdocF9qQXFQc0twdHNkbHFkU1Q0UjRiZGNjb2xudXJiMm1jbF8tdEN3QUduTjl6SFE?oc=5",
-       "source": "American Banker",
+       "title": "UK’s ClearScore to Roll Out AI Agents to Help Users Tap Credit",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON0ozcDkzeVYtR1k1MEZiMHFKb2kxVjdIT05obHhVT0tqSFFsQ3JGc0ticy1vN2VpOUFULVNvTEZ6ckVBUHBXMTJXMEZmMmpSb01FSS11MjFtTWtjaDRxS09JYnVCWXIzOWcxVWdHUk9KbEZDT2Z6dEFlSllTM1ZDRTQzc2pnWDdLcGd4ODVrb2Npai1YaWdnWnNqMDlNdDN1VUJhcDJwZ2dJSWdWWEpKdl9OOA?oc=5",
+       "source": "Bloomberg",
        "summary": "",
-       "time": "2026-12-02T18:31:40+00:00",
-       "outlets": 2,
+       "time": "2026-12-01T07:00:00+00:00",
+       "outlets": 1,
        "new": false
       }
      ],
@@ -85,7 +85,7 @@
        "summary": "",
        "time": "2026-12-06T12:32:02+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
       }
      ],
      "name": "Regulation & consumer credit",
@@ -94,14 +94,14 @@
     {
      "items": [
       {
-       "title": "Should you use Chase, Zopa, Monzo or Revolut? The differences which cost you money",
-       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaGs3YzYxN1FhbTdZMGVFeHR5U0VFckxzNjNqVFU0bV91OXl6SkVrOUltMENzTGhyTGM5eElLeGVxaGtBQVFadElGU2QyNVBCcXotSjBQTGlGeDkwM2RsbWlFZy1sUkF5M3Q3NmlKQ1h3eHFaeVd1VmU1QXV1LUNHd1ZjZ2dhWHg1OU1TeW9n?oc=5",
-       "source": "Yahoo Finance UK",
+       "title": "Jaidev Janardana, Zopa",
+       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1nWHhZV3BkcGg4eDU0VzB2WTB0UE1lSUdMN2tPS0lqZVlHR2RpUWtEOC1PNEx4a1YwUG9RbnZ6N1d6NmNJeGJudlBrYVdWSzVqbURCQWJoMGVNRFA1cGpMQnFGc1dYWlZfUVQtb2pBcll3QQ?oc=5",
+       "source": "Investment Reports",
        "summary": "",
-       "time": "2026-12-01T09:56:44+00:00",
+       "time": "2026-12-01T22:14:45+00:00",
        "outlets": 1,
        "tag": "Zopa",
-       "new": false
+       "new": true
       },
       {
        "title": "Hull named cheapest UK location for moving costs – Zable",
@@ -119,7 +119,7 @@
        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUS1OYWpOYVVldTJPV0xQZHFoQkEyZFhSMVhOby1aeXlxeU1YSlh1N1lQY25tOVkwRHloaEUtRnFaWHp3NEhMdW9RTS1jWDRjcXNDWXpfTG5Sdm9YWWkyZ2Z3ZGd6ejJSMEpRQkJkOFJmbzVuMWNWTFB0SHFfVjVsRS1JRk9Ma0dQd2RCVHZpNzdkbmt3?oc=5",
        "source": "NewsAffinity",
        "summary": "",
-       "time": "2026-12-05T21:03:10+00:00",
+       "time": "2026-12-05T11:49:51+00:00",
        "outlets": 3,
        "tag": "Monzo",
        "new": false
@@ -142,16 +142,6 @@
        "time": "2026-12-03T17:13:43+00:00",
        "outlets": 1,
        "tag": "Funding Circle",
-       "new": false
-      },
-      {
-       "title": "Zilch Launches Zilch Pro Premium Tier Featuring Free Railcard and 4% Cashback",
-       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV3NDRVgwa2szV1QwaXN1WGpnV1NkSDdyWWZDbDJjMHMzWWFuOXFrWEFaaENaY2gzMGYxenloWFNTNGdCZDVLOVNKb0Y1by1pMWliVXRJRDdnUm43LVFQVkZtWldzRFFDNjRjOFBXMHpHNXprVGRRNVhFNEFRbUxFN2UxdXViV3hYNG5Zb2pCNkY5RHhUb0JVSEx6QjJEdkhaRnVaVHU4RTRHQnpJWmNUWWxPWQ?oc=5",
-       "source": "FF News",
-       "summary": "",
-       "time": "2026-12-01T15:39:36+00:00",
-       "outlets": 1,
-       "tag": "Zilch",
        "new": false
       }
      ],
@@ -231,7 +221,7 @@
        "time": "2026-12-04T10:17:02+00:00",
        "outlets": 1,
        "tag": "ClearScore",
-       "new": true
+       "new": false
       },
       {
        "title": "MONY Group Expects FY2026 Adjusted EBITDA Towards Upper End of Market Consensus as Insurance Recovery Continues",
@@ -244,14 +234,14 @@
        "new": false
       },
       {
-       "title": "How to freeze your credit for free at the three US credit bureaus: Equifax, Experian and TransUnion",
-       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1yN1dobVVGdXVTb3dBLTNPWkxwS3YtZ1hrbFNjek14ZkJxVEpnRThuWktHMVAwVU90SUgtdmllcXdtQ1B3Z2JmMHdoWWJxYVJzSHJPbWpnYjVNcW5TakttN2MwTFdEVkFBcE94ekRKUQ?oc=5",
-       "source": "TechCity",
+       "title": "Experian Credit Report Now Easily Accessible to Maybank Customers in Malaysia via MAE App",
+       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPM3BoX1N1dGZqWjNhZl9YeE9waEpOYkFZQXMzZHY1UVR4dGNUU29waWhHTmZJdXNFVzVtNmNaZlRGU2JyZUhQekJXN3h4VDNEc0xGOXhQWEo4Ykx4WS01eW9wU2FqSEEwaGdMa2tiS3FJdVlsWEY2UGFkb2VSTDRfa1FieFVSNDBxVllXMTE1dDM3TkVSVWVZOXZlU2xnQzJJY0NxSU42dldhdTFZRkthU3BsMDg5UjgwaTNiMXhsaGRmNzZNNFdR?oc=5",
+       "source": "DagangNews",
        "summary": "",
-       "time": "2026-12-04T19:01:35+00:00",
-       "outlets": 2,
+       "time": "2026-12-07T07:49:46+00:00",
+       "outlets": 1,
        "tag": "Experian",
-       "new": false
+       "new": true
       },
       {
        "title": "November's Compare the Market Goal Hero of the Month nominees",
@@ -295,7 +285,25 @@
        "summary": "",
        "time": "2026-12-06T01:50:39+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
+      },
+      {
+       "title": "Equifax $100 mn settlement: 4 mn consumers eligible for payments up to $280",
+       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVFp2NDBzYXh0eWRiZk5GcFMycWNSVS1HX2Zlemp4QWR3Qlp3R2VlSUZVSFp1cm11TGl5aFhCZmpkUWRWbFpSRE9MRm95R1BTTjhUZnYySDRZc0o4RjE2dHRHWmUwalNCM2hlYThPY3ZfQlJGRHVmcWhQYTcyMEhaTmRIZmhOb01KQVlIc0lTMnZBQ0tPaFJwNUtLVzlLLUM2?oc=5",
+       "source": "Beinsure",
+       "summary": "",
+       "time": "2026-12-01T17:11:09+00:00",
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "Which Credit Cards Use TransUnion for Approval? (Dec. 2026)",
+       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1WGRXclYtUGl5RkdvS0RnXzgxb0NsTkJlUG51cWpHemZ6NEd5aXdvWS1kdHVqQ0s3a2xPWThIOC01ZVNXSU5nazYyMTFpX0tVTUFHYkNoMGVXcWdrWFJXTGE4WlZ3bXlyUy02QUZ3N0MxSjJRSWc?oc=5",
+       "source": "CardRates.com",
+       "summary": "",
+       "time": "2026-12-01T17:06:55+00:00",
+       "outlets": 1,
+       "new": false
       }
      ],
      "name": "Credit bureaus",
@@ -303,6 +311,15 @@
     },
     {
      "items": [
+      {
+       "title": "Moneyhub Named Among Top 10 Open Banking Platforms by Fintech Magazine",
+       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeGlTd1YwZVI3RExNRlhrT3VJV2xGRDREdWpSY0g3QlJla0U3LVFRWEZzTm9pYzJjdWxMdUNySy1nSEZ4ZTR2RGc1RHAwZEphOFVnS1ZWRTdtaUIyUXdQdDN2RkExenprTS1RRV9aSkdDSDVkWTFlLVUwOXlRWFdTMnRWVTlKbkhJZmxIaVZmQ2VkYkJockxlSEk1QTdwS2VlLXo4b29n?oc=5",
+       "source": "FF News",
+       "summary": "",
+       "time": "2026-12-07T07:59:47+00:00",
+       "outlets": 1,
+       "new": true
+      },
       {
        "title": "Token.io report finds UK charities could save £38m a year by adopting Pay by Bank",
        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRGlVT2h0MUpaS2hGS0ExMURVREpwSl9EbF9HVUxmM2RRUWNlaWEwRVpjX05GX0ZEbjk4MTBGbWNXRGVTTG1WckNTemhJaEhrNlRWWmZNaXVFdG1ZbTMyY1dKeG1SLW9MLS1LWmxQSk1yY3FHNUxFVFN3THMwY3Qxd1J6aFBwSGltcmJSNkJqa1RKeUJLRXo5Ml85aUFhVXJvei1ya0RQMU55MV9iazNNblRpXzFwWTM3M0E?oc=5",
@@ -319,16 +336,6 @@
        "summary": "",
        "time": "2026-12-02T11:02:59+00:00",
        "outlets": 1,
-       "new": false
-      },
-      {
-       "title": "Truelayer and Papa John’s transact AI-powered agentic Pay by Bank payment",
-       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNU0tUSV9TRlljdFhXMzZ0WGIxYXFBNlkyVG8tUUIyWkhkT1pENGJ2a0xqbndJRWxJX0xpWWJ4X3FrTTAtM1RiZE5DZFhwcDBfTjdSZm9sQjd0NHZmdHNrR1o1em1aYTVtX1dMRkVmcDFPdU1qc1N1Yy03SmJwWXRqeVpQdEd5V3EtWWY4WnlSVjRjN3lNbGk0T0kyT0EtdF9SSEFXY3NSckwzSlFXbGdoSmd3SEc5UQ?oc=5",
-       "source": "Finextra Research",
-       "summary": "",
-       "time": "2026-11-27T10:28:00+00:00",
-       "outlets": 4,
-       "older": true,
        "new": false
       }
      ],
@@ -396,22 +403,13 @@
     {
      "items": [
       {
-       "title": "London council lets luxury housing developer drop promise to build 59 affordable homes",
-       "link": "https://www.standard.co.uk/news/london/st-johns-wood-barracks-luxury-homes-affordable-b1307780.html",
-       "source": "Evening Standard",
-       "summary": "Westminster City Council agreed to instead accept a payment in lieu to its affordable housing fund",
-       "time": "2026-12-06T06:30:42+00:00",
-       "outlets": 2,
-       "new": false
-      },
-      {
        "title": "Mayor and Westminster Council at odds over traffic-free Regent St",
        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92ZXRIdkJVUVc0WE1waE56SjNWRjVWUWlfQXl0UDQ2bTFIYkZQOFphNFZ1ck1KSVpyZlpYTjZRc1ZJSEdfRTBrNTA2SzR2NkllTkk0MUxic19NV0k?oc=5",
        "source": "BBC",
        "summary": "",
        "time": "2026-12-06T08:01:32+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
       },
       {
        "title": "Oxford Street ‘chaos’ as Christmas shoppers flood traffic-filled road",
@@ -420,7 +418,16 @@
        "summary": "Crowds of shoppers filmed walking in the road in non-pedestrianised section of Oxford Street as debate over traffic-free scheme continues",
        "time": "2026-12-06T13:46:28+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
+      },
+      {
+       "title": "Is Regent Street next for pedestrianisation?",
+       "link": "https://www.bbc.co.uk/news/articles/cqy4jgk72g9do?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News",
+       "summary": "The mayor wants the pedestrianisation of Regent Street to step up a gear, while Westminster Council is more cautious.",
+       "time": "2026-12-06T08:01:32+00:00",
+       "outlets": 1,
+       "new": false
       }
      ],
      "name": "Westminster",
@@ -469,7 +476,7 @@
       }
      ],
      "updated": "2026-12-03",
-     "checked": "2026-12-06",
+     "checked": "2026-12-07",
      "name": "Home values (estimated)",
      "type": "home_values"
     },
@@ -502,7 +509,7 @@
        "summary": "Lando Norris has been handed a five-second penalty following the Formula 1 Abu Dhabi Grand Prix, which has lost McLaren third place in the world constructors' championship to Red…",
        "time": "2026-12-06T17:51:59+00:00",
        "outlets": 2,
-       "new": true
+       "new": false
       },
       {
        "title": "McLaren considering right of review request after \"disappointing\" Lando Norris penalty",
@@ -511,12 +518,12 @@
        "summary": "Despite Max Verstappen’s impressive victory in Abu Dhabi, McLaren appeared to have done just enough to secure third place in the Formula 1 constructors’ championship. Lando…",
        "time": "2026-12-06T20:36:44+00:00",
        "outlets": 2,
-       "new": true
+       "new": false
       }
      ],
      "next": null,
      "standing": {
-      "text": "Drivers' standings after round 23: 1. Antonelli 442 · 2. Verstappen 341 · 3. Russell 292"
+      "text": "Drivers' standings after round 23: 1. Antonelli 442 · 2. Verstappen 341 · 3. Russell 294"
      },
      "last": {
       "text": "Last race: Abu Dhabi Grand Prix – 1. Verstappen 2. Piastri 3. Antonelli",
@@ -557,7 +564,7 @@
        "summary": "Fulham fan John Charles believes Vitaliy Mykolenko's challenge on Josh King should have been a red card.",
        "time": "2026-12-06T17:34:11+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
       }
      ],
      "next": {
@@ -609,7 +616,7 @@
    "name": "4. Short-term interests",
    "blocks": [
     {
-     "updated": "2026-12-06T22:58+00:00",
+     "updated": "2026-12-07T08:18+00:00",
      "items": [
       {
        "id": "smeg-klf03",
@@ -630,7 +637,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-06T22:58+00:00",
+       "checked": "2026-12-07T08:18+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 109.48,
@@ -639,10 +646,12 @@
         "2026-12-03": 119.0,
         "2026-12-04": 119.0,
         "2026-12-05": 119.95,
-        "2026-12-06": 119.95
+        "2026-12-06": 119.95,
+        "2026-12-07": 119.95
        },
        "low": 109.48,
-       "low_date": "2026-11-30"
+       "low_date": "2026-11-30",
+       "week_change": 10.47
       },
       {
        "id": "brompton-p-line",
@@ -663,7 +672,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-06T22:58+00:00",
+       "checked": "2026-12-07T08:18+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 2399.0,
@@ -672,10 +681,12 @@
         "2026-12-03": 2399.0,
         "2026-12-04": 2399.0,
         "2026-12-05": 2399.0,
-        "2026-12-06": 2399.0
+        "2026-12-06": 2399.0,
+        "2026-12-07": 2399.0
        },
        "low": 2399.0,
-       "low_date": "2026-11-30"
+       "low_date": "2026-11-30",
+       "week_change": 0.0
       },
       {
        "id": "reiss-dayton",
@@ -691,7 +702,7 @@
         "Reiss"
        ],
        "errors": [],
-       "checked": "2026-12-06T22:58+00:00",
+       "checked": "2026-12-07T08:18+00:00",
        "alerted_price": null,
        "history": {}
       },
@@ -714,7 +725,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-06T22:58+00:00",
+       "checked": "2026-12-07T08:18+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 60.0,
@@ -723,10 +734,12 @@
         "2026-12-03": 60.0,
         "2026-12-04": 60.0,
         "2026-12-05": 60.0,
-        "2026-12-06": 60.0
+        "2026-12-06": 60.0,
+        "2026-12-07": 60.0
        },
        "low": 60.0,
-       "low_date": "2026-11-30"
+       "low_date": "2026-11-30",
+       "week_change": 0.0
       }
      ],
      "name": "Price watch",
@@ -749,7 +762,7 @@
        "source": "Reuters",
        "summary": "",
        "time": "2026-12-04T19:17:53+00:00",
-       "outlets": 6,
+       "outlets": 8,
        "new": false
       },
       {
@@ -762,11 +775,11 @@
        "new": false
       },
       {
-       "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-       "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-       "source": "BBC News",
-       "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
-       "time": "2026-12-04T21:14:42+00:00",
+       "title": "UK Stock Market Rally Lifts FTSE 100 Above 11,000",
+       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObm1ZRkVuWXVPZDRZV0syaHBYcHM1bTQ1MFBVTGgwZFh4WFQ3QnB3S25hOHlvUTRwTE5wX3E0U3lfcWRIWGxzMDFPVWtGbXlvdnBNV3pPektTMzA2RU03cTZwOTRQQ1ktRTNQTlk4NGJHdzA1WWxUR29FNFVSRjl4Y2pJY1g5TU9tYnBjY3cxdVM5NVJXRG1HaHdTbHRoa0dCX3BNVE9n?oc=5",
+       "source": "Bloomberg.com",
+       "summary": "",
+       "time": "2026-12-07T07:33:43+00:00",
        "outlets": 1,
        "new": true
       }
@@ -994,184 +1007,129 @@
     {
      "lessons": [
       {
-       "date": "2026-11-12",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
-       "source": "Claude on YouTube",
        "title": "Introducing Claude Meetings",
+       "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-11-12",
        "video": true,
-       "views": 1145040
+       "views": 1168471
       },
       {
-       "date": "2026-11-23",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
-       "source": "Claude on YouTube",
        "title": "Everything new in Claude this month",
-       "video": true,
-       "views": 1044142
-      },
-      {
-       "date": "2026-11-11",
+       "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
        "kind": "",
-       "link": "https://www.youtube.com/watch?v=C33hJGt-ySg",
-       "source": "Claude on YouTube · Building with Claude",
-       "title": "Fable 5.2 or Opus? When to use each model in Claude Code",
-       "video": true,
-       "views": 579611
-      },
-      {
-       "date": "2026-11-24",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=8Aoq6mJeAXI",
        "source": "Claude on YouTube",
-       "title": "Lessons from building agents on the Claude Platform",
-       "video": true,
-       "views": 98530
-      },
-      {
-       "date": "2026-11-12",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=Esh-w8QVCpE",
-       "source": "Claude on YouTube",
-       "title": "When to use every Claude model",
-       "video": true,
-       "views": 37820
-      },
-      {
-       "date": "2026-11-12",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=p2xvJAbF-i4",
-       "source": "Claude on YouTube",
-       "title": "Building the Claude API for the frontier",
-       "video": true,
-       "views": 35997
-      },
-      {
-       "date": "2026-11-30",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=K2IxihMHFZ8",
-       "source": "Claude on YouTube",
-       "title": "The Claude founders playbook",
-       "video": true,
-       "views": 25927
-      },
-      {
        "date": "2026-11-23",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=ANcPabMDH14",
-       "source": "Claude on YouTube",
-       "title": "Explaining Claude’s CRISPR-like discovery",
        "video": true,
-       "views": 18350
+       "views": 1114227
       },
       {
-       "date": "2026-11-16",
+       "title": "Fable 5.2 or Opus? When to use each model in Claude Code",
+       "link": "https://www.youtube.com/watch?v=C33hJGt-ySg",
        "kind": "",
-       "link": "https://www.youtube.com/watch?v=Up_Z9sVQdy0",
-       "source": "Claude on YouTube",
-       "title": "How Expedia Group builds with Claude managed agents",
+       "source": "Claude on YouTube · Building with Claude",
+       "date": "2026-11-11",
        "video": true,
-       "views": 9693
+       "views": 580054
       },
       {
+       "title": "Lessons from building agents on the Claude Platform",
+       "link": "https://www.youtube.com/watch?v=8Aoq6mJeAXI",
+       "kind": "",
+       "source": "Claude on YouTube",
        "date": "2026-11-24",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=Fp1P03610wM",
-       "source": "Claude on YouTube",
-       "title": "Dance as Waves with Claude",
        "video": true,
-       "views": 8953
+       "views": 98967
+      },
+      {
+       "title": "When to use every Claude model",
+       "link": "https://www.youtube.com/watch?v=Esh-w8QVCpE",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-11-12",
+       "video": true,
+       "views": 37849
+      },
+      {
+       "title": "Building the Claude API for the frontier",
+       "link": "https://www.youtube.com/watch?v=p2xvJAbF-i4",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-11-12",
+       "video": true,
+       "views": 36043
+      },
+      {
+       "title": "The Claude founders playbook",
+       "link": "https://www.youtube.com/watch?v=K2IxihMHFZ8",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-11-30",
+       "video": true,
+       "views": 26179
+      },
+      {
+       "title": "Explaining Claude’s CRISPR-like discovery",
+       "link": "https://www.youtube.com/watch?v=ANcPabMDH14",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-11-23",
+       "video": true,
+       "views": 18378
+      },
+      {
+       "title": "How Expedia Group builds with Claude managed agents",
+       "link": "https://www.youtube.com/watch?v=Up_Z9sVQdy0",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-11-16",
+       "video": true,
+       "views": 9704
+      },
+      {
+       "title": "Dance as Waves with Claude",
+       "link": "https://www.youtube.com/watch?v=Fp1P03610wM",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-11-24",
+       "video": true,
+       "views": 8975
       }
      ],
      "show": 6,
-     "checked": "2026-12-06",
+     "checked": "2026-12-07",
      "name": "New to try",
      "type": "learn_new"
     }
    ]
   }
  ],
- "kept": [],
+ "kept": [
+  "Credit bureaus"
+ ],
  "tips": {
   "claude": {
-   "tip": "Ask Claude to create real files: Excel spreadsheets with working formulas, Word documents, PowerPoint decks or PDFs you can download straight away.",
-   "source": "https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude"
+   "tip": "Don't treat Claude as a single source of truth. Scrutinise high-stakes answers and check them against the original sources before relying on them.",
+   "source": "https://support.claude.com/en/articles/8525154-claude-is-providing-incorrect-or-misleading-responses-what-s-going-on"
   },
   "ai": {
-   "tip": "Beware indirect prompt injection: instructions hidden in a web page, email or file can change how an AI tool behaves when it reads that content.",
-   "source": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/"
+   "tip": "The NCSC warns prompt injection may never be fully mitigated, because language models make no inherent distinction between instructions and data.",
+   "source": "https://www.ncsc.gov.uk/blog-post/prompt-injection-is-not-sql-injection"
   }
  },
+ "recap": null,
  "briefing": {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "bullets": [
+   "ClearScore is rolling out AI agents to help UK users tap credit. (Bloomberg)",
+   "The FCA has published good practice and areas for improvement regarding the use of personal AI agents. (Lexology)",
    "The Financial Services and Markets Bill offers an opportunity to modernise consumer credit. (Credit Connect)",
-   "The FCA published good practice and areas for improvement in using personal AI agents. (Lexology)",
-   "ClearScore will roll out AI agents to help users tap credit. (Bloomberg.com)",
-   "Anthropic delayed a new Claude update out of fear it would be too dangerous. (The Independent)",
-   "A deflected Lucas Bergvall goal denied Fulham victory in a 1-1 draw with Tottenham. (The Guardian)"
+   "Equifax UK and ClearScore are adding rental data to credit files. (The Fintech Times)",
+   "The Mayor and Westminster Council remain at odds over plans for a traffic-free Regent Street. (BBC)"
   ],
-  "by": "gemini-3.8-flash",
-  "made": "2026-12-06T07:51+00:00"
+  "by": "gemini-3.6-flash",
+  "made": "2026-12-07T08:18+00:00"
  },
- "recap": {
-  "items": [
-   {
-    "title": "Papa John's, TrueLayer test AI-led Pay by Bank",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeUEtdHRxYmdVU25EMTdrOWJKNFA2MEMtU0dfSHBaS09xNHpOaGRKZDVfM3kwX2lQQzBRNEF1N0dwWktqRENoYks2dVdGUVZhX3daaTIxRWc3cE9zUUxCN1hQUEw4cEM5cE0xU3g5SndfLWNJUlBYZDg5YU9KanJsQ2dsaW9yM3dEOWxDSGYxbnNLNkpRU3FjTU1zRkRqdlRMc1JZVVRR?oc=5",
-    "source": "The Paypers",
-    "summary": "",
-    "time": "2026-11-30T11:41:46+00:00",
-    "outlets": 3,
-    "new": false,
-    "box": "Open banking"
-   },
-   {
-    "title": "Revolut launches first UK ATMs at airport",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSGJNWF9OcUxnS3VtSTIya0VIYkFEbHpDdGxKajlBUGlpQkF3YVlxVklaRzNpUU9SLVR3dkJzSXRCSFg2N2tBS09WckpoWUFQUjFHVlVDUGhzSy1ZUzYtYlpOT3VBaGNJMU9UY0lNNnhqekNnNllTUHpmdTVEUnc2Xw?oc=5",
-    "source": "BusinessCloud",
-    "summary": "",
-    "time": "2026-11-30T09:06:13+00:00",
-    "outlets": 4,
-    "tag": "Revolut",
-    "new": false,
-    "box": "Lenders"
-   },
-   {
-    "title": "You can now use Claude by talking to your Apple Watch",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQS2NLMlFfeEFYUWdXci0zUEdlZ3pYSUc4ZjFjNkNxZUV2b1daZlc4WGdaS2RyYVh3Um1QRVVfTTlKUmlqU284ajIxcWhtNnVOX2hOaWRUYVVfZjhmMVpROUJIMldwWVRPQ3Q0ZmpjUXN0Nm1abkk0NWE1bG1iZDEyWXQ5ZllpM19MeEFoY2lZckNUQQ?oc=5",
-    "source": "TechCrunch",
-    "summary": "",
-    "time": "2026-12-01T23:25:16+00:00",
-    "outlets": 9,
-    "new": false,
-    "earlier": true,
-    "box": "Claude"
-   },
-   {
-    "title": "Anthropic delays new Claude update out of fear it would be too dangerous",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWGNTcGxpRGFfRkVPX25WX1hJVmg3WUk1RXY2TkxLRWVpbUxFOHdIRW9jLWhubVpQcFpfckNHRzRXa2NFWFd2bktHU1hoSWd3UjdqQk5mQ2JpajY2WHB2TUo4Rm5sVm9KbE5tTTl4MTdCQVFWVmViX3p4MUxFczNkdVpyYy1iQnNLZVRNT05Walc4a0U?oc=5",
-    "source": "The Independent",
-    "summary": "",
-    "time": "2026-11-30T14:44:00+00:00",
-    "outlets": 2,
-    "new": false,
-    "box": "Claude"
-   },
-   {
-    "title": "Qatar Grand Prix: F1 world champion Kimi Antonelli wins 10th race of season – as it happened",
-    "link": "https://www.theguardian.com/sport/live/2026/nov/29/qatar-grand-prix-formula-one-race-updates-live",
-    "source": "The Guardian",
-    "summary": "Kimi Antonelli eased to victory in Lusail after George Russell’s run off bad luck continued The warm-up lap is under way – the start is imminent; a vital one given how passing…",
-    "time": "2026-11-29T17:55:49+00:00",
-    "outlets": 3,
-    "new": false,
-    "earlier": true,
-    "box": "Formula 1"
-   }
-  ],
-  "portfolio_week": 2.2,
-  "portfolio_days": 5
- }
+ "ai_model": "gemini-3.6-flash"
 }
