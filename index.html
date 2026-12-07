@@ -232,16 +232,34 @@
                    border-radius: 9px; background: #D93025; color: #FFFFFF; font-size: 11px; font-weight: 700; line-height: 18px; text-align: center; }
       .app .wrap { padding-bottom: calc(88px + env(safe-area-inset-bottom)); }
       .app .sec-nav a[data-screen="watch"], .app .sec-nav a[data-screen="learn"] { display: none; }
+      .app.scr-sub h2 { font-size: 28px; margin-top: 4px; }
+      .unfold-btn { padding: 10px 4px; margin: -10px -4px; }
+      .etf { font-size: 14px; }
+      .etf .num { padding-left: 6px; }
+    }
+    /* Installed app on a phone or tablet (up to a 13-inch iPad Air in landscape, 1366px): News, Price watch and Learn are separate screens */
+    @media (max-width: 1400px) {
       .app.scr-news #report > [data-screen="watch"], .app.scr-news #report > [data-screen="learn"],
       .app.scr-watch #report > :not([data-screen="watch"]), .app.scr-learn #report > :not([data-screen="learn"]) { display: none; }
       .app.scr-sub header, .app.scr-sub #matchday, .app.scr-sub .sec-nav, .app.scr-sub .glance, .app.scr-sub #tips, .app.scr-sub #briefing,
       .app.scr-sub .search, .app.scr-sub .search-res, .app.scr-sub footer { display: none !important; }
       .app.scr-sub .sec-name, .app.scr-watch #report .block > h3 { display: none; }
       .app.scr-sub .sec-app { display: inline; }
-      .app.scr-sub h2 { font-size: 28px; margin-top: 4px; }
-      .unfold-btn { padding: 10px 4px; margin: -10px -4px; }
-      .etf { font-size: 14px; }
-      .etf .num { padding-left: 6px; }
+    }
+    /* Tablet (e.g. iPad): the tab bar is centred, icon beside the label */
+    @media (min-width: 701px) and (max-width: 1400px) {
+      .app .app-nav { display: flex; justify-content: center; gap: 12px; position: fixed; left: 0; right: 0; bottom: 0; z-index: 10; background: var(--card);
+                      border-top: 1px solid var(--line); padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); }
+      .app-nav a { flex: 0 1 220px; display: flex; align-items: center; justify-content: center; gap: 10px; padding: 10px 0; border-radius: 999px;
+                   font-size: 16px; font-weight: 600; color: var(--soft); text-decoration: none; -webkit-tap-highlight-color: transparent; }
+      .app-nav svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+      .app-nav a.on { background: var(--tagbg); color: var(--accent); }
+      .app-badge { min-width: 20px; height: 20px; padding: 0 6px; box-sizing: border-box; border-radius: 10px; background: #D93025; color: #FFFFFF;
+                   font-size: 12px; font-weight: 700; line-height: 20px; text-align: center; }
+      .app .wrap { padding-bottom: calc(96px + env(safe-area-inset-bottom)); }
+      .app.scr-sub .wrap { padding-top: 28px; }
+      .app.scr-sub h2 { font-size: 34px; margin-top: 0; }
+      .app.scr-watch .blocks { grid-template-columns: minmax(0, 860px); }
     }
   }
 </style>
@@ -695,7 +713,7 @@
     var q = location.search.replace(/[?&]screen=\w+/g, '').replace(/^&/, '?');
     return location.pathname + (s === 'news' ? q : q + (q ? '&' : '?') + 'screen=' + s);
   }
-  function phone() { return !window.matchMedia || matchMedia('(max-width: 700px)').matches; }
+  function tabsShown() { return !window.matchMedia || matchMedia('(max-width: 1400px)').matches; }  // phones and tablets, up to a 13-inch iPad in landscape
   function setScreen(s, push) {
     SCROLL[SCREEN] = window.pageYOffset || 0;
     var changed = s !== SCREEN, r = document.documentElement, links = $('appNav').getElementsByTagName('a');
@@ -716,7 +734,7 @@
     setScreen(screenFromUrl(), false);
     window.addEventListener('popstate', function () { var s = screenFromUrl(); if (s !== SCREEN) { setScreen(s, false); } });  // Back button
     document.addEventListener('click', function (e) {
-      if (!phone()) { return; }
+      if (!tabsShown()) { return; }
       var a = e.target;
       while (a && a.nodeName !== 'A') { a = a.parentNode; }
       if (!a || !a.getAttribute) { return; }
