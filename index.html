@@ -355,6 +355,12 @@
   var DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
   var MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
   function $(id) { return document.getElementById(id); }
+  // Ask the server whether a file has changed instead of downloading it again: GitHub Pages answers "not modified"
+  // (no data) when it hasn't. Old browsers (Kindle) add ?t= instead, so they never show an out-of-date copy.
+  function openFresh(xhr, path) {
+    xhr.open('GET', path + (MODERN ? '' : (path.indexOf('?') < 0 ? '?' : '&') + 't=' + new Date().getTime()), true);
+    if (MODERN) { try { xhr.setRequestHeader('Cache-Control', 'max-age=0'); } catch (e) {} }  // max-age=0 = check first (Chrome re-downloads on no-cache)
+  }
   function esc(s) { return String(s === undefined || s === null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
   function parseIso(s) { var m = /^(\d{4})-(\d\d)-(\d\d)(?:T(\d\d):(\d\d))?/.exec(s || ''); return m ? Date.UTC(+m[1], +m[2] - 1, +m[3], +(m[4] || 0), +(m[5] || 0)) : null; }
   function day(s) { var t = parseIso(s); if (!t) { return ''; } var d = new Date(t); return d.getUTCDate() + ' ' + MON[d.getUTCMonth()]; }
@@ -947,7 +953,7 @@
       (watch ? glanceCard('glWatch', watchSec, hits ? hits + ' hit' : 'None', 'Price alerts') : '');
     var wb = $('watchBadge');  // app tab: how many price alerts hit their target
     if (wb) { wb.innerHTML = hits ? String(hits) : ''; wb.style.display = hits ? '' : 'none'; }
-    loadWeather();
+    weather();
     newsBadge();
     statusLine();
   }
@@ -1036,13 +1042,27 @@
     else { b = cloud('c2', 20, 2, 0.7) + cloud('c', -3, 6, 1); }   // 3 (cloudy) and anything unknown
     return '<svg class="wx-ic" viewBox="0 0 64 64" aria-hidden="true">' + b + '</svg>';
   }
+  // The forecast is asked for at most every 30 minutes; redrawing the page puts the last one back
+  var WX_CARD = '', WX_AT = 0, WX_BUSY = false;
+  function putWxCard() {
+    var g = $('glance'), old = $('glWx');
+    if (!g || !WX_CARD) { return; }
+    if (old) { old.parentNode.removeChild(old); }
+    g.insertAdjacentHTML('afterbegin', WX_CARD);
+  }
+  function weather() {
+    if (WX_CARD) { putWxCard(); }
+    if (!WX_BUSY && new Date().getTime() - WX_AT > 30 * 60 * 1000) { loadWeather(); }
+  }
   function loadWeather() {
     if (!MODERN || VIEW_DATE) { return; }
+    WX_BUSY = true; WX_AT = new Date().getTime();
     var xhr = new XMLHttpRequest();
     xhr.open('GET', 'https://api.open-meteo.com/v1/forecast?latitude=51.4975&longitude=-0.1357&current=temperature_2m,weather_code,is_day' +
       '&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max&hourly=precipitation_probability,weather_code' +
       '&timezone=Europe%2FLondon&forecast_days=2', true);
     xhr.onreadystatechange = function () {
+      if (xhr.readyState === 4) { WX_BUSY = false; }
       if (xhr.readyState !== 4 || xhr.status !== 200) { return; }
       try {
         var w = JSON.parse(xhr.responseText), c = w.current, d = w.daily;
@@ -1076,9 +1096,8 @@
           '°</span><span>' + rain + '</span>' + (tip ? '<span class="wx-tmrw">' + tip + '</span>' : '') + '</div>';
         $('wxLine').innerHTML = 'Westminster now ' + Math.round(c.temperature_2m) + '° ' + (WX[c.weather_code] || '').toLowerCase() + (tip ? ' · ' + tip : '');
         $('wxLine').style.display = 'block';
-        var g = $('glance'), old = $('glWx');
-        if (old) { old.parentNode.removeChild(old); }
-        g.insertAdjacentHTML('afterbegin', card.replace('<div class="wx"', '<div class="wx" id="glWx"'));
+        WX_CARD = card.replace('<div class="wx"', '<div class="wx" id="glWx"');
+        putWxCard();
       } catch (e) {}
     };
     xhr.send();
@@ -1210,7 +1229,7 @@
   var LAST_PRICES = null, PRICES_NET = false;
   function loadPrices() {
     var xhr = new XMLHttpRequest();
-    xhr.open('GET', 'prices.json?t=' + new Date().getTime(), true);
+    openFresh(xhr, 'prices.json');
     xhr.onreadystatechange = function () {
       if (xhr.readyState !== 4) { return; }
       if (xhr.status === 200) { try { LAST_PRICES = JSON.parse(xhr.responseText); PRICES_NET = true; showPrices(LAST_PRICES); } catch (e) {} }
@@ -1231,7 +1250,7 @@
   var VIEW_DATE = (/[?&]date=(\d{4}-\d{2}-\d{2})/.exec(location.search) || [])[1] || '';
   function dayNav() {
     var xhr = new XMLHttpRequest();
-    xhr.open('GET', 'archive/index.json?t=' + new Date().getTime(), true);
+    openFresh(xhr, 'archive/index.json');
     xhr.onreadystatechange = function () {
       if (xhr.readyState !== 4 || xhr.status !== 200) { return; }
       var dates = [], prev = '', h = '';
@@ -1244,10 +1263,11 @@
     };
     xhr.send();
   }
-  var LOADING = false, LAST_LOAD = 0;
+  var LOADING = false, LAST_TRY = 0;
   function load() {
     if (LOADING) { return; }
     LOADING = true;
+    LAST_TRY = new Date().getTime();
     if (!SHOWN && !VIEW_DATE) {  // open instantly: show the copy saved on this device while today's report loads
       cachedJSON('report.json', function (d) {
         if (!d || !d.sections || SHOWN) { return; }
@@ -1257,7 +1277,7 @@
       });
     } else if (SHOWN) { NET = 'wait'; statusLine(); }
     var xhr = new XMLHttpRequest();
-    xhr.open('GET', (VIEW_DATE ? 'archive/' + VIEW_DATE + '.json' : 'report.json') + '?t=' + new Date().getTime(), true);
+    openFresh(xhr, VIEW_DATE ? 'archive/' + VIEW_DATE + '.json' : 'report.json');
     try { xhr.timeout = 20000; } catch (e) {}
     xhr.onreadystatechange = function () {
       if (xhr.readyState !== 4) { return; }
@@ -1265,7 +1285,6 @@
       var d = null;
       if (xhr.status === 200) { try { d = JSON.parse(xhr.responseText); } catch (e) {} }
       if (d && d.sections) {
-        LAST_LOAD = new Date().getTime();
         NET = 'ok';
         if (SHOWN && SHOWN.updated === d.updated) { statusLine(); } else {  // newer news: redraw, keeping your place
           var y = window.pageYOffset || 0, had = !!SHOWN;
@@ -1281,11 +1300,16 @@
     xhr.send();
   }
   // Back in the app after a while: fetch the latest news (the half-hourly refresh can't run while the app is in the background)
-  function refreshIfOld() { if (!VIEW_DATE && SHOWN && new Date().getTime() - LAST_LOAD > 10 * 60 * 1000) { load(); } }
+  // Every refresh goes through here. maxAge 0: now (↻, tapping the date line, the connection coming back);
+  // otherwise only if the last try is older than that (back in the app: 10 minutes; on screen: every 30 minutes)
+  function refresh(maxAge) {
+    if (LOADING || (maxAge && (VIEW_DATE || !SHOWN || new Date().getTime() - LAST_TRY < maxAge))) { return; }
+    load();
+  }
   if (document.addEventListener) {
-    document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') { refreshIfOld(); } });
-    window.addEventListener('pageshow', function (e) { if (e.persisted) { refreshIfOld(); } });
-    window.addEventListener('online', function () { if (NET === 'fail') { load(); } });
+    document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') { refresh(10 * 60 * 1000); } });
+    window.addEventListener('pageshow', function (e) { if (e.persisted) { refresh(10 * 60 * 1000); } });
+    window.addEventListener('online', function () { if (NET === 'fail') { refresh(0); } });
   }
   // A new version of the page itself was saved in the background (sw.js): offer to switch to it now
   function updateBar() {
@@ -1485,22 +1509,22 @@
   }
   // Search the last 14 days (today's report plus the daily archive), in this browser
   var SEARCH_DAYS = null, searchTimer = null;
-  function getJSON(url, cb) {
+  function getJSON(url, cb, fresh) {  // fresh: check for changes (today's files); past days never change
     var x = new XMLHttpRequest();
-    x.open('GET', url, true);
+    if (fresh) { openFresh(x, url); } else { x.open('GET', url, true); }
     x.onreadystatechange = function () { if (x.readyState === 4) { var d = null; try { d = x.status === 200 ? JSON.parse(x.responseText) : null; } catch (e) {} cb(d); } };
     x.send();
   }
   function loadSearchDays(cb) {
     if (SEARCH_DAYS) { cb(SEARCH_DAYS); return; }
-    getJSON('archive/index.json?t=' + new Date().getTime(), function (ix) {
+    getJSON('archive/index.json', function (ix) {
       var dates = (ix && ix.dates) || [], got = [], left = dates.length + 1;
       function done() { left--; if (left === 0) { SEARCH_DAYS = got; cb(got); } }
-      getJSON('report.json?t=' + new Date().getTime(), function (r) { if (r) { got.push({ date: 'today', r: r }); } done(); });
+      getJSON('report.json', function (r) { if (r) { got.push({ date: 'today', r: r }); } done(); }, true);
       for (var i = 0; i < dates.length; i++) {
         (function (d) { getJSON('archive/' + d + '.json', function (r) { if (r) { got.push({ date: d, r: r }); } done(); }); })(dates[i]);
       }
-    });
+    }, true);
   }
   function runSearch(q) {
     var out = $('searchRes');
@@ -1535,9 +1559,7 @@
     $('q').oninput = function () { var v = this.value; clearTimeout(searchTimer); searchTimer = setTimeout(function () { runSearch(v); }, 250); };
   }
   // Refresh by hand: tap the "report built … ago" line, or the ↻ button in the app
-  function refreshNow() { if (!LOADING) { load(); } }
-  $('updated').onclick = refreshNow;
-  $('refreshBtn').onclick = refreshNow;
+  $('updated').onclick = $('refreshBtn').onclick = function () { refresh(0); };
   // Search from any screen in the app: the search box opens as a panel over the current screen
   function closeSearch() { var r = document.documentElement; r.className = r.className.replace(/\s*\bsearching\b/g, ''); }
   $('searchBtn').onclick = function () {
@@ -1556,7 +1578,7 @@
   }
   load();
   dayNav();
-  if (!VIEW_DATE) { setInterval(load, 30 * 60 * 1000); }
+  if (!VIEW_DATE) { setInterval(function () { if (!document.hidden) { refresh(30 * 60 * 1000); } }, 60 * 1000); }  // only while on screen
 })();
 </script>
 </body>
