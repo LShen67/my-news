@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-07T21:58+00:00",
+ "updated": "2026-12-07T22:33+00:00",
  "sections": [
   {
    "name": "1. AI and credit news",
@@ -42,11 +42,11 @@
        "new": false
       },
       {
-       "title": "UK: FCA publishes good practice and areas for improvement in using personal AI agents",
-       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQU29YZkJGTUJpV3FaeGlGUlBGc1JuLU90TFFZRzh3RXlCVm1rYlMwR0R1RnVBeFFmUjU0aTJwNE1GLWRZWGpYTmV1Y3JLYV95a2xqTFR1NjZfbjNBQ2gzRGo3ZUpsY1ZJSHJrWFBhajd6ZjdxLXZtQzU4TlN5VGIxUlFjMmV3SVJqTFpZ?oc=5",
-       "source": "Lexology",
+       "title": "UK regulator warns AI models may break banks’ encryption",
+       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZkFmS3NDTVV4S1JDUVBkcHROQktBemhCSWJkWDJxNE41VjIyeDFhYmlHbURGYjBDSGgwc09rWUM5WG9KbkRneERhWTJ5aEV3aUJQVFpBSFNYQlVST3EydkxZZENGRFdocF9qQXFQc0twdHNkbHFkU1Q0UjRiZGNjb2xudXJiMm1jbF8tdEN3QUduTjl6SFE?oc=5",
+       "source": "American Banker",
        "summary": "",
-       "time": "2026-12-04T10:22:39+00:00",
+       "time": "2026-12-02T18:31:40+00:00",
        "outlets": 2,
        "new": false
       },
@@ -55,9 +55,19 @@
        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNUlHS0swU2VSSWgtVER5UkdOc1Y2LUgzM2daTkRkdS1HUlJjWmhVVnlVMXZwOG9ZeE1RTHZCaGo3MlppREFJUmllYktzU2k1OUN2S3pYLVhHcG9INDNnT3NiY3doYWhoR2NVMVdQMDlqeFFuRnpDWW5ZMHM2cjRJaTZKT0NPTlhsZ2hkSk9rMW1IdlN6enpBbFNnNkxtLUpEa3VSVjE4WjVvSFU?oc=5",
        "source": "FF News",
        "summary": "",
-       "time": "2026-12-07T16:18:45+00:00",
+       "time": "2026-12-07T16:24:43+00:00",
        "outlets": 2,
        "new": true
+      },
+      {
+       "title": "UK: FCA publishes good practice and areas for improvement in using personal AI agents",
+       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQU29YZkJGTUJpV3FaeGlGUlBGc1JuLU90TFFZRzh3RXlCVm1rYlMwR0R1RnVBeFFmUjU0aTJwNE1GLWRZWGpYTmV1Y3JLYV95a2xqTFR1NjZfbjNBQ2gzRGo3ZUpsY1ZJSHJrWFBhajd6ZjdxLXZtQzU4TlN5VGIxUlFjMmV3SVJqTFpZ?oc=5",
+       "source": "Lexology",
+       "summary": "",
+       "time": "2026-12-04T10:22:39+00:00",
+       "outlets": 2,
+       "new": false,
+       "earlier": true
       },
       {
        "title": "UK’s ClearScore to Roll Out AI Agents to Help Users Tap Credit",
@@ -317,13 +327,23 @@
        "new": false
       },
       {
+       "title": "Equifax buys Mexico’s Círculo de Crédito for $750M By Investing.com",
+       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWU15ZVBHVHRvTVJSbGZRSmlwOVFLYmV4RFZXMlFTSWFRMkhhVm5EV0xHVDkxeXU4cDRDUjdTOUZYUTVJMllLZ3FCbzJ5emdOQlNwbWR1aFhsWlBYVUhIY0h2RHpjYTRQVGFDMXNsTk5ZODk4S1N6dl9FcWZwMnplWHJzcXJWeXRUMmhUU1Y5QWVDRU5LS0loNkFQQy1aMW83NVdNcWdOUk9pTXYtcVE?oc=5",
+       "source": "Investing.com UK",
+       "summary": "",
+       "time": "2026-12-07T21:22:00+00:00",
+       "outlets": 2,
+       "new": true
+      },
+      {
        "title": "a revised offer from equifax wins over vedas board 2377742015",
        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUEJiRG5wTS1IUUhQeDd2NW5BSDl1SFM1WGxjMlV1cmU4bGNmd0swQ1RtSHVWdzdkSnhzbHU5bnN4cEVGYUs5VjhqV2VRMmhhbU9sd1BUaGtKM3RER1ltR0dMRGhNQnItRGtMbWNKSjdOMXBUVnJpTjliWHZFLXpNaDdIT3ZHcHVYUUxhTTZoYkJBcDdPUWRMTGkyc01ZaE9xTWQ1YlVLTGRMbWRO?oc=5",
        "source": "FOREX.com",
        "summary": "",
        "time": "2026-12-06T01:50:39+00:00",
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "Credit bureaus",
@@ -538,6 +558,87 @@
      "checked": "2026-12-07",
      "name": "Property sold: Maunsel Street & Nottingham One",
      "type": "sales"
+    },
+    {
+     "checked": "2026-12-07",
+     "listings": [
+      {
+       "place": "Maunsel Street",
+       "id": "20688331",
+       "link": "https://www.onthemarket.com/details/20688331/",
+       "title": "3-bed terraced house",
+       "price": 1900000,
+       "qualifier": "Guide price",
+       "sqft": 1141,
+       "per_sqft": 1665,
+       "agents": [
+        "Knight Frank"
+       ],
+       "epc": "C",
+       "status": "live",
+       "top_floor": false,
+       "found": "",
+       "ids": [
+        "20688331"
+       ]
+      },
+      {
+       "place": "Maunsel Street",
+       "id": "20378330",
+       "link": "https://www.onthemarket.com/details/20378330/",
+       "title": "3-bed terraced house",
+       "price": 1950000,
+       "qualifier": "Guide price",
+       "sqft": 1206,
+       "per_sqft": 1617,
+       "agents": [
+        "Knight Frank"
+       ],
+       "epc": "C",
+       "status": "live",
+       "top_floor": false,
+       "found": "",
+       "ids": [
+        "20378330"
+       ]
+      },
+      {
+       "place": "Maunsel Street",
+       "id": "19842335",
+       "link": "https://www.onthemarket.com/details/19842335/",
+       "title": "3-bed terraced house",
+       "price": 2100000,
+       "qualifier": "Offers in excess of",
+       "sqft": 1365,
+       "per_sqft": 1538,
+       "agents": [
+        "John D Wood & Co",
+        "Knight Frank"
+       ],
+       "epc": "D",
+       "status": "live",
+       "top_floor": false,
+       "found": "",
+       "ids": [
+        "19842335",
+        "19894568"
+       ]
+      }
+     ],
+     "gone": [],
+     "seen": {
+      "20688331": "",
+      "20378330": "",
+      "19842335": "",
+      "19894568": ""
+     },
+     "source": "https://www.onthemarket.com/",
+     "places": [
+      "Maunsel Street",
+      "Nottingham One"
+     ],
+     "name": "On the market: Maunsel Street & Nottingham One",
+     "type": "listings"
     }
    ]
   },
@@ -663,7 +764,7 @@
    "name": "4. Short-term interests",
    "blocks": [
     {
-     "updated": "2026-12-07T21:45+00:00",
+     "updated": "2026-12-07T22:33+00:00",
      "items": [
       {
        "id": "smeg-klf03",
@@ -684,7 +785,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-07T21:45+00:00",
+       "checked": "2026-12-07T22:33+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 109.48,
@@ -719,7 +820,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-07T21:45+00:00",
+       "checked": "2026-12-07T22:33+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 2399.0,
@@ -749,7 +850,7 @@
         "Reiss"
        ],
        "errors": [],
-       "checked": "2026-12-07T21:45+00:00",
+       "checked": "2026-12-07T22:33+00:00",
        "alerted_price": null,
        "history": {}
       },
@@ -772,7 +873,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-07T21:45+00:00",
+       "checked": "2026-12-07T22:33+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 60.0,
@@ -804,20 +905,11 @@
     {
      "items": [
       {
-       "title": "FTSE 100 near record highs as energy stocks gain ahead of central bank decisions",
-       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeFNXZTJ2VlZ0di1jbE9BbExOT1FhOHJBUzBDazlGU1h6dkd2SVNFb0xPcVh2T0JhaWMwcktiMk1YNXJpQlVYcUhwT3hOSUZGMnYtSkVXZzZ3NEc3UXJBUkJuVmdBSDQzRUlfU3RkYWtHcnBSTGY3VGhSMDNTUmpnUXFyRU1jSTZUekYtOVRIVTVCRjFPdDJXSWtZckF2TXRNalN1UmhTWHlYUnQ0MUE4QVdXdlFQSlFSNGkw?oc=5",
-       "source": "Reuters",
-       "summary": "",
-       "time": "2026-12-07T11:04:18+00:00",
-       "outlets": 2,
-       "new": true
-      },
-      {
        "title": "FTSE 100 today: Stocks slide as MidEast risks weigh despite in-line U.S. inflation",
        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYW1zYTRVRDhEZjRSbmU5RnpycGtjdG5xRW9TTVJCbV9zVmgxRzEwNlpxMl9VVFVlUEptdXRlR0FxQkNDdGExN1Zhem9VdVUtUkNBRm4wNmwtRVFKaklRRU9CSUdQZnV4NWhtd0dKalJ5dFBHWjF3NUQyUmVMbEYyWWRHMmpmUHZtWEFyT3oybXhjYWdudXh5R1ZKY2tqZTJrbXlJRnhIUmFZMTFtY1hBN1FLYlhvS3BXREtDbA?oc=5",
        "source": "Investing.com UK",
        "summary": "",
-       "time": "2026-12-07T12:24:01+00:00",
+       "time": "2026-12-07T20:58:17+00:00",
        "outlets": 1,
        "new": true
       },
@@ -837,6 +929,15 @@
        "summary": "",
        "time": "2026-12-07T07:36:45+00:00",
        "outlets": 1,
+       "new": true
+      },
+      {
+       "title": "FTSE 100 near record highs as energy stocks gain ahead of central bank decisions",
+       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeFNXZTJ2VlZ0di1jbE9BbExOT1FhOHJBUzBDazlGU1h6dkd2SVNFb0xPcVh2T0JhaWMwcktiMk1YNXJpQlVYcUhwT3hOSUZGMnYtSkVXZzZ3NEc3UXJBUkJuVmdBSDQzRUlfU3RkYWtHcnBSTGY3VGhSMDNTUmpnUXFyRU1jSTZUekYtOVRIVTVCRjFPdDJXSWtZckF2TXRNalN1UmhTWHlYUnQ0MUE4QVdXdlFQSlFSNGkw?oc=5",
+       "source": "Reuters",
+       "summary": "",
+       "time": "2026-12-07T11:04:18+00:00",
+       "outlets": 2,
        "new": true,
        "earlier": true
       },

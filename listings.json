@@ -1,0 +1,79 @@
+{
+ "checked": "2026-12-07",
+ "listings": [
+  {
+   "place": "Maunsel Street",
+   "id": "20688331",
+   "link": "https://www.onthemarket.com/details/20688331/",
+   "title": "3-bed terraced house",
+   "price": 1900000,
+   "qualifier": "Guide price",
+   "sqft": 1141,
+   "per_sqft": 1665,
+   "agents": [
+    "Knight Frank"
+   ],
+   "epc": "C",
+   "status": "live",
+   "top_floor": false,
+   "found": "",
+   "ids": [
+    "20688331"
+   ]
+  },
+  {
+   "place": "Maunsel Street",
+   "id": "20378330",
+   "link": "https://www.onthemarket.com/details/20378330/",
+   "title": "3-bed terraced house",
+   "price": 1950000,
+   "qualifier": "Guide price",
+   "sqft": 1206,
+   "per_sqft": 1617,
+   "agents": [
+    "Knight Frank"
+   ],
+   "epc": "C",
+   "status": "live",
+   "top_floor": false,
+   "found": "",
+   "ids": [
+    "20378330"
+   ]
+  },
+  {
+   "place": "Maunsel Street",
+   "id": "19842335",
+   "link": "https://www.onthemarket.com/details/19842335/",
+   "title": "3-bed terraced house",
+   "price": 2100000,
+   "qualifier": "Offers in excess of",
+   "sqft": 1365,
+   "per_sqft": 1538,
+   "agents": [
+    "John D Wood & Co",
+    "Knight Frank"
+   ],
+   "epc": "D",
+   "status": "live",
+   "top_floor": false,
+   "found": "",
+   "ids": [
+    "19842335",
+    "19894568"
+   ]
+  }
+ ],
+ "gone": [],
+ "seen": {
+  "20688331": "",
+  "20378330": "",
+  "19842335": "",
+  "19894568": ""
+ },
+ "source": "https://www.onthemarket.com/",
+ "places": [
+  "Maunsel Street",
+  "Nottingham One"
+ ]
+}
