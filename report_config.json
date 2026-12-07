@@ -2,7 +2,7 @@
   "title": "News",
   "sections": [
     {
-      "name": "0. AI news",
+      "name": "1. AI and credit news",
       "blocks": [
         {
           "name": "Claude",
@@ -134,12 +134,7 @@
             "consumer"
           ],
           "uk_only": true
-        }
-      ]
-    },
-    {
-      "name": "1. Credit market update",
-      "blocks": [
+        },
         {
           "name": "Regulation & consumer credit",
           "type": "feed",

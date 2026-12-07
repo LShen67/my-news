@@ -657,6 +657,7 @@
   var aiCount = 0;
   function shortName(n) {
     var t = n.replace(/^\d+\.\s*/, '');
+    if (/^AI\b/.test(t) && /credit/i.test(t)) { return 'AI & credit'; }
     if (/^AI\b/.test(t)) { return 'AI'; }
     if (/credit/i.test(t)) { return 'Credit'; } if (/local/i.test(t)) { return 'Local'; } if (/hobb/i.test(t)) { return 'Hobbies'; }
     if (/short-term|interest/i.test(t)) { return 'Watch'; } if (/financ/i.test(t)) { return 'Money'; }
