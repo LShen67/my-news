@@ -15,7 +15,7 @@ if not topic:
 r = json.load(open("report.json", encoding="utf-8"))
 items = []
 for sec in r["sections"]:
-    if sec["name"].startswith(("4.", "5.")):
+    if sec["name"].startswith(("4.", "5.")) or sec.get("screen"):  # not price watch, money or the C-suite reading list
         continue
     for b in sec["blocks"]:
         for i in b.get("items") or []:

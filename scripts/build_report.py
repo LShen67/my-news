@@ -37,7 +37,8 @@ def clean(text, limit=None):
 
 
 def parse_date(text):
-    """RSS dates: the standard 'Fri, 27 Nov 2026 09:34:00 GMT', or the FCA's 'Friday, November 27, 2026 - 09:34' (UK time)."""
+    """RSS dates: the standard 'Fri, 27 Nov 2026 09:34:00 GMT', the FCA's 'Friday, November 27, 2026 - 09:34' (UK time),
+    or McKinsey's date only, 'Mon, 07 Dec 2026' (taken as midday UTC)."""
     text = (text or "").strip()
     try:
         return parsedate_to_datetime(text).astimezone(timezone.utc)
@@ -47,6 +48,10 @@ def parse_date(text):
         from zoneinfo import ZoneInfo
         local = datetime.strptime(text, "%A, %B %d, %Y - %H:%M").replace(tzinfo=ZoneInfo("Europe/London"))
         return local.astimezone(timezone.utc)
+    except Exception:
+        pass
+    try:
+        return datetime.strptime(text, "%a, %d %b %Y").replace(hour=12, tzinfo=timezone.utc)
     except Exception:
         return None
 
@@ -1135,8 +1140,11 @@ ACADEMY_KIND = {"tutorials": "Tutorial", "courses": "Course", "use-cases": "Use 
 
 
 def block_learn(b):
-    keys = ("title", "link", "kind", "length", "video", "why", "try", "check")  # try: practice prompt; check: "Now question it"
-    return {"steps": [{k: s[k] for k in keys if k in s} for s in b["steps"]]}
+    keys = ("title", "link", "source", "kind", "length", "video", "why", "try", "check")  # try: practice prompt; check: a question to ask yourself
+    out = {"steps": [{k: s[k] for k in keys if k in s} for s in b["steps"]]}
+    if b.get("check_label"):   # label for the check line (default on the page: "Now question it")
+        out["check_label"] = b["check_label"]
+    return out
 
 
 def academy_lessons(url):
@@ -1426,6 +1434,8 @@ def main():
     good = last_good_blocks()
     for sec in cfg["sections"]:
         s = {"name": sec["name"], "blocks": []}
+        if sec.get("screen"):   # its own screen (tab) in the installed app, e.g. "board"
+            s["screen"] = sec["screen"]
         for b in sec["blocks"]:
             fails_before = FETCH_FAILS[0]
             try:

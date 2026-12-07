@@ -13,6 +13,7 @@
   "shortcuts": [
     {"name": "Money", "short_name": "Money", "description": "Your ETFs and funds, and markets news", "url": "./?screen=money", "icons": [{"src": "shortcut-money.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"}]},
     {"name": "Price watch", "short_name": "Price watch", "description": "Prices of things you're watching, and any that hit your target", "url": "./?screen=watch", "icons": [{"src": "shortcut-watch.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"}]},
-    {"name": "Learn Claude", "short_name": "Learn", "description": "Your next Claude lesson", "url": "./?screen=learn", "icons": [{"src": "shortcut-learn.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"}]}
+    {"name": "Learn Claude", "short_name": "Learn", "description": "Your next Claude lesson", "url": "./?screen=learn", "icons": [{"src": "shortcut-learn.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"}]},
+    {"name": "C-suite & board", "short_name": "C-suite", "description": "Your next C-suite and board lesson", "url": "./?screen=board", "icons": [{"src": "shortcut-board.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"}]}
   ]
 }

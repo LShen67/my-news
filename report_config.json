@@ -1428,6 +1428,212 @@
           "pool": 15
         }
       ]
+    },
+    {
+      "name": "7. C-suite & board transition",
+      "screen": "board",
+      "blocks": [
+        {
+          "name": "0. The shift to enterprise leader",
+          "type": "learn",
+          "check_label": "Reflect",
+          "steps": [
+            {
+              "title": "Seven transitions good leaders must make",
+              "link": "https://www.imd.org/research-knowledge/articles/seven-transitions-good-leaders-must-make/",
+              "source": "IMD",
+              "kind": "Article",
+              "why": "Michael Watkins's seven shifts from leading a function to leading the enterprise, such as specialist to generalist and supporting cast to lead role.",
+              "try": "I'm moving from leading one function to an enterprise-wide executive role. Using Michael Watkins's seven shifts (specialist to generalist, analyst to integrator, tactician to strategist, bricklayer to architect, problem solver to agenda setter, warrior to diplomat, supporting cast to lead role), ask me one question per shift, one at a time, to find my strongest and weakest. Then suggest one habit to build for the weakest.",
+              "check": "Which shift will be hardest for you, and what will you stop doing to make room for it?"
+            },
+            {
+              "title": "Ascending to the C-suite",
+              "link": "https://www.mckinsey.com/featured-insights/leadership/ascending-to-the-c-suite",
+              "source": "McKinsey",
+              "kind": "Article",
+              "why": "A McKinsey survey of 1,195 C-level executives: more than half say they spent too little time preparing for the demands of their new roles.",
+              "try": "Help me prepare for a new C-suite role. Interview me with 5 questions, one at a time, about the role and the organisation. Then list what I should learn before day one, who I should meet first, and how I'll win support for my first new idea.",
+              "check": "What will you do in the next month to prepare, before the role starts?"
+            },
+            {
+              "title": "Successfully transitioning to new leadership roles",
+              "link": "https://www.mckinsey.com/capabilities/people-and-organizational-performance/our-insights/successfully-transitioning-to-new-leadership-roles",
+              "source": "McKinsey",
+              "kind": "Article",
+              "why": "Between 27% and 46% of executive transitions are seen as failures or disappointments two years in.",
+              "try": "Draft a transition plan for my first year in a new executive role, split into the first 30 days, 90 days and 12 months: what to learn, who to build relationships with, early wins, and what not to change yet. Ask me 3 questions first.",
+              "check": "Who are the five people whose support you most need in your first 90 days?"
+            }
+          ]
+        },
+        {
+          "name": "1. Your first months",
+          "type": "learn",
+          "check_label": "Reflect",
+          "steps": [
+            {
+              "title": "How to make a strong start as a CEO",
+              "link": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/how-to-make-a-strong-start-as-a-ceo",
+              "source": "McKinsey",
+              "kind": "Podcast",
+              "why": "An Inside the Strategy Room episode on how new CEOs can make the most of their first 12 months.",
+              "try": "Act as an experienced chair. I'm about to start as CEO of a mid-sized UK lender. Ask me what I plan to do in my first 100 days, then challenge the plan with the three questions a good chair would ask, one at a time.",
+              "check": "What are the two or three things only you can do in this role?"
+            },
+            {
+              "title": "Starting strong: Making your CEO transition a catalyst for renewal",
+              "link": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/starting-strong-making-your-ceo-transition-a-catalyst-for-renewal",
+              "source": "McKinsey Quarterly",
+              "kind": "Article",
+              "why": "Start with a broad listening tour and build a fact-based 'one version of the truth' about the business.",
+              "try": "Help me write a one-page 'listening tour' plan for a new executive role: who to meet (inside and outside the company), the 5 questions to ask everyone, and how I'll play back what I heard.",
+              "check": "What would you want people to say about your first 100 days?"
+            }
+          ]
+        },
+        {
+          "name": "2. Board papers and the boardroom",
+          "type": "learn",
+          "check_label": "Reflect",
+          "steps": [
+            {
+              "title": "Effective board reporting",
+              "link": "https://cgi.org.uk/knowledge/effective-board-reporting",
+              "source": "Chartered Governance Institute",
+              "kind": "Free guide",
+              "why": "Free guidance on effective board reporting from the Chartered Governance Institute, with Board Intelligence.",
+              "try": "Teach me to write a one-page board paper. Show a weak and a strong version for a made-up decision (approving a new credit policy at a UK lender), explain the differences, then give me a checklist for my next paper.",
+              "check": "Could a director tell in 30 seconds what your last paper asked them to do?"
+            },
+            {
+              "title": "Writing board papers",
+              "link": "https://www.good-governance.org.uk/publications/insights/writing-board-papers",
+              "source": "Good Governance Institute",
+              "kind": "Article",
+              "why": "Say whether a paper is for decision, discussion or assurance, and write it in plain English.",
+              "try": "Quiz me: give me 3 short made-up board paper openings, one at a time. For each, ask me whether it is for decision, discussion or assurance and how I'd make it clearer. Then show your answer.",
+              "check": "Is your next paper for decision, discussion or assurance, and does its first line say so?"
+            },
+            {
+              "title": "UK Corporate Governance Code guidance",
+              "link": "https://www.frc.org.uk/library/standards-codes-policy/corporate-governance/corporate-governance-code-guidance",
+              "source": "FRC",
+              "kind": "Guidance",
+              "why": "The FRC's guidance for the 2024 Code, which now includes its former Guidance on Board Effectiveness. The Code applies to financial years from 1 January 2025.",
+              "try": "Explain the main principles of the UK Corporate Governance Code 2024 in plain English. Then give me 4 situations at a mid-sized UK lender, one at a time, and ask what a good board would do in each.",
+              "check": "Which Code principle does your organisation find hardest to live up to?"
+            }
+          ]
+        },
+        {
+          "name": "3. Duties and accountability",
+          "type": "learn",
+          "check_label": "Reflect",
+          "steps": [
+            {
+              "title": "Being a company director",
+              "link": "https://www.gov.uk/guidance/being-a-company-director",
+              "source": "GOV.UK",
+              "kind": "Guidance",
+              "why": "Your legal responsibilities as a director, including the seven general duties set out in the Companies Act 2006.",
+              "try": "Explain the seven general duties of a company director under the Companies Act 2006 in plain English. Then test me with 4 short scenarios, one at a time, and tell me which duty each one is about.",
+              "check": "Which duty would be hardest to show you met if something went wrong?"
+            },
+            {
+              "title": "Senior Managers Regime",
+              "link": "https://www.fca.org.uk/firms/senior-managers-and-certification-regime/senior-managers-regime",
+              "source": "FCA",
+              "kind": "Guidance",
+              "why": "Every Senior Manager needs a Statement of Responsibilities and has a duty of responsibility under FSMA. It applies to FCA solo-regulated firms too.",
+              "try": "Explain the FCA's Senior Managers Regime and the duty of responsibility in plain English. Then give me 3 scenarios, one at a time, where a Senior Manager must show they took 'reasonable steps', and ask what evidence I'd keep.",
+              "check": "If asked tomorrow, what evidence would show you took reasonable steps in your area?"
+            },
+            {
+              "title": "Consumer Duty board reports: good practice",
+              "link": "https://www.fca.org.uk/publications/good-and-poor-practice/consumer-duty-board-reports-good-practice-and-areas-improvement",
+              "source": "FCA",
+              "kind": "Review",
+              "why": "The FCA reviewed Consumer Duty board reports from 180 firms: the board shouldn't be a 'rubber stamp', and challenge wasn't always evident.",
+              "try": "Act as a sceptical non-executive director reading a UK consumer lender's annual Consumer Duty board report. Ask me 5 challenging questions, one at a time, and after each answer say what good evidence would look like.",
+              "check": "Where would a sceptical director push back on your outcomes evidence?"
+            }
+          ]
+        },
+        {
+          "name": "4. Presence and influence",
+          "type": "learn",
+          "check_label": "Reflect",
+          "steps": [
+            {
+              "title": "Improve your executive presence",
+              "link": "https://www.gsb.stanford.edu/insights/improve-your-executive-presence",
+              "source": "Stanford GSB",
+              "kind": "Article",
+              "why": "Executive presence is about how you control a room, with four tips from Allison Kluger of Stanford GSB.",
+              "try": "Role-play a tense board meeting: you are a sceptical non-executive director challenging my proposal to tighten lending criteria. Push back three times. After each of my answers, rate my clarity, composure and brevity out of 5 and say how to improve.",
+              "check": "In your last big meeting, did you speak in headlines or in detail?"
+            },
+            {
+              "title": "Building executive presence",
+              "link": "https://executive.mit.edu/blog/building-executive-presence-in-todays-workplace.html",
+              "source": "MIT Sloan",
+              "kind": "Article",
+              "why": "What executive presence is made of, including gravitas: keeping your composure when the stakes are high.",
+              "try": "Help me prepare a 2-minute opening for my first executive committee meeting in a new role. Ask me 4 questions about my priorities, one at a time, then draft it in plain, confident language.",
+              "check": "What do people say about you when you're not in the room, and what do you want them to say?"
+            }
+          ]
+        },
+        {
+          "name": "5. Getting a board seat",
+          "type": "learn",
+          "check_label": "Reflect",
+          "steps": [
+            {
+              "title": "How to be a non-executive director",
+              "link": "https://www.iod.com/app/uploads/2024/07/How-to-be-a-non-executive-director-41424de3e7791458a1fd45e0ef3580d8.pdf",
+              "source": "Institute of Directors",
+              "kind": "Free guide (PDF)",
+              "why": "The Institute of Directors' free guide to becoming a non-executive director.",
+              "try": "Help me plan a route to a first non-executive director role. Ask me 5 questions about my experience, one at a time. Then suggest the kinds of boards that fit (charity, start-up, mutual, larger company) and my first 3 steps.",
+              "check": "What would you bring to a board that its executives can't?"
+            },
+            {
+              "title": "Getting started as a non-executive director",
+              "link": "https://www.icaew.com/technical/corporate-governance/roles/non-executive-directors/ned-articles/getting-started-as-a-non-executive-director",
+              "source": "ICAEW",
+              "kind": "Article",
+              "why": "How to get started as a NED. Its key point: \"The most important skill though is independence.\"",
+              "try": "Interview me as a nominations committee would for a non-executive role on a UK fintech board: 5 questions, one at a time, with honest feedback on each answer.",
+              "check": "Which board would you join first, and why would they choose you?"
+            }
+          ]
+        },
+        {
+          "name": "Latest boardroom reading",
+          "type": "feed",
+          "max_age_days": 14,
+          "limit": 4,
+          "max_per_source": 3,
+          "feeds": [
+            "https://boardagenda.com/feed/",
+            "https://sloanreview.mit.edu/feed/"
+          ],
+          "feed_must": [
+            "board agenda",
+            "leader",
+            "c-suite",
+            "ceo",
+            "chief executive",
+            "boardroom"
+          ],
+          "exclude": [
+            " appoints ",
+            " joins "
+          ]
+        }
+      ]
     }
   ]
 }

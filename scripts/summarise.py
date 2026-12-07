@@ -141,6 +141,8 @@ DAILY_INSTRUCTIONS = (
 def daily_text(report):
     lines = []
     for sec in report["sections"]:
+        if sec.get("screen"):  # the C-suite reading list is not news
+            continue
         for b in sec["blocks"]:
             its = [i for i in (b.get("items") or []) if i.get("title")]
             if not its:
