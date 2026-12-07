@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-07T16:10+00:00",
+ "updated": "2026-12-07T18:02+00:00",
  "sections": [
   {
    "name": "1. AI and credit news",
@@ -411,6 +411,15 @@
        "new": false
       },
       {
+       "title": "‘Chaos’ or a success? What’s actually going on with Oxford Street after pedestrianisation",
+       "link": "https://www.standard.co.uk/news/london/oxford-street-pedestrianisation-chaos-buses-crowding-b1308001.html",
+       "source": "Evening Standard",
+       "summary": "One of London’s biggest shake-ups in years is being tested in the build-up to Christmas",
+       "time": "2026-12-07T17:45:00+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "Is Regent Street next for pedestrianisation?",
        "link": "https://www.bbc.co.uk/news/articles/cqy4jgk72g9do?at_medium=RSS&at_campaign=rss",
        "source": "BBC News",
@@ -426,7 +435,8 @@
        "summary": "The Victorian museum faces paying more than £40,000 a year for electricity, which it cannot afford.",
        "time": "2026-12-06T08:03:23+00:00",
        "outlets": 1,
-       "new": true
+       "new": true,
+       "earlier": true
       },
       {
        "title": "Oxford Street ‘chaos’ as Christmas shoppers flood traffic-filled road",
@@ -503,15 +513,6 @@
     {
      "items": [
       {
-       "title": "Hamilton 'ecstatic' for Hadjar after stellar Abu Dhabi pole",
-       "link": "https://www.bbc.co.uk/sport/formula1/articles/c6vg2jdj55q4o?at_medium=RSS&at_campaign=rss",
-       "source": "BBC Sport",
-       "summary": "Lewis Hamilton says he is \"ecstatic\" to see Isack Hadjar take his first pole position in F1 at the season-closing Abu Dhabi Grand Prix.",
-       "time": "2026-12-05T18:09:12+00:00",
-       "outlets": 4,
-       "new": false
-      },
-      {
        "title": "McLaren loses third place in F1 constructors' championship after Norris penalty",
        "link": "https://www.autosport.com/f1/news/mclaren-loses-third-place-in-f1-constructors-championship-after-norris-penalty/10881109/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
        "source": "Autosport",
@@ -526,6 +527,15 @@
        "source": "Autosport",
        "summary": "Despite Max Verstappen’s impressive victory in Abu Dhabi, McLaren appeared to have done just enough to secure third place in the Formula 1 constructors’ championship. Lando…",
        "time": "2026-12-06T20:36:44+00:00",
+       "outlets": 2,
+       "new": false
+      },
+      {
+       "title": "Hamilton 'ecstatic' for Hadjar after stellar Abu Dhabi pole",
+       "link": "https://www.bbc.co.uk/sport/formula1/articles/c6vg2jdj55q4o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Sport",
+       "summary": "Lewis Hamilton says he is \"ecstatic\" to see Isack Hadjar take his first pole position in F1 at the season-closing Abu Dhabi Grand Prix.",
+       "time": "2026-12-05T18:09:12+00:00",
        "outlets": 2,
        "new": false
       }
@@ -619,7 +629,7 @@
    "name": "4. Short-term interests",
    "blocks": [
     {
-     "updated": "2026-12-07T14:47+00:00",
+     "updated": "2026-12-07T18:02+00:00",
      "items": [
       {
        "id": "smeg-klf03",
@@ -640,7 +650,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-07T14:47+00:00",
+       "checked": "2026-12-07T18:02+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 109.48,
@@ -675,7 +685,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-07T14:47+00:00",
+       "checked": "2026-12-07T18:02+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 2399.0,
@@ -705,7 +715,7 @@
         "Reiss"
        ],
        "errors": [],
-       "checked": "2026-12-07T14:47+00:00",
+       "checked": "2026-12-07T18:02+00:00",
        "alerted_price": null,
        "history": {}
       },
@@ -728,7 +738,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-07T14:47+00:00",
+       "checked": "2026-12-07T18:02+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 60.0,
