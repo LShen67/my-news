@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-07T19:08+00:00",
+ "updated": "2026-12-07T20:56+00:00",
  "sections": [
   {
    "name": "1. AI and credit news",
@@ -791,15 +791,6 @@
     {
      "items": [
       {
-       "title": "FTSE 100 scales all-time high as defensive stocks cushion AI-led global tech rout",
-       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWTM1UDRnQ1RFTkUyZ3pXNF85TWtvUzJwRUlFVTJzMWRzeV9iVXhnc2Y5US00bWUzZllOWGdfZ2hyTnZHT3c3MmtGaGVhajJoNWViTjVOLWxrR2dpYmNmeGNlX2dlWmNYbmNtN2ZtY1pGNXhzLUd3N1hTdlVmWE0teExkX1Ftb0xfNlRJRzhyZGpaMnFLR1h1RnRIckdFRjI3WmdETG9WbDZFazF6RTR0cjNhcGxrSlM5UmdsYm13?oc=5",
-       "source": "Reuters",
-       "summary": "",
-       "time": "2026-12-04T19:17:53+00:00",
-       "outlets": 4,
-       "new": false
-      },
-      {
        "title": "FTSE 100 near record highs as energy stocks gain ahead of central bank decisions",
        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeFNXZTJ2VlZ0di1jbE9BbExOT1FhOHJBUzBDazlGU1h6dkd2SVNFb0xPcVh2T0JhaWMwcktiMk1YNXJpQlVYcUhwT3hOSUZGMnYtSkVXZzZ3NEc3UXJBUkJuVmdBSDQzRUlfU3RkYWtHcnBSTGY3VGhSMDNTUmpnUXFyRU1jSTZUekYtOVRIVTVCRjFPdDJXSWtZckF2TXRNalN1UmhTWHlYUnQ0MUE4QVdXdlFQSlFSNGkw?oc=5",
        "source": "Reuters",
@@ -816,6 +807,15 @@
        "time": "2026-12-07T12:24:01+00:00",
        "outlets": 1,
        "new": true
+      },
+      {
+       "title": "FTSE 100 scales all-time high as defensive stocks cushion AI-led global tech rout",
+       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUW0yMkhSbnhlNEtfck5xQ0ZnUEJWcGVRaHFlRjVTaHRZX1hrdDhlWGNCb0ZUblRtYkMtXzY3RzAxSXpBOGJLRTVfbHBuVzdVcHl6cXBJR1FEcUxxUjRGYWNGNlVmLTdvLWxOUHBETkFpbXZtbVhjTFo3NDA2ZmlwdDRGaVlKelBDSXM2U29WM0ltNkpDQi1zZ3NVcnVlSTJueHhiOXg0bDJzLWp4OXFGUGJhNzNKZ0M1YmlMeWRn0gFWQVVfeXFMT2NKSUoycm53YWRScW9jaGFhQ0F0SF9tM1gyeWNiaTdMcHhFNmlFUW9TMkhSbEVwVDZ1VDlzUDFLVDhBeTZZUWNPR19DS2hlR1MyY1ZlUUE?oc=5",
+       "source": "Business Recorder",
+       "summary": "",
+       "time": "2026-12-06T23:43:28+00:00",
+       "outlets": 2,
+       "new": false
       },
       {
        "title": "UK Stock Market Rally Lifts FTSE 100 Above 11,000",
