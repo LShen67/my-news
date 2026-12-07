@@ -685,6 +685,160 @@ def block_home_values(b):
     return cache
 
 
+LISTINGS_FILE = "listings.json"   # public: homes for sale (public listing data) and when each was first seen
+LISTINGS_UA = "my-news-listings/1.0 (personal daily check of two places)"   # identifies this program uniquely
+_ROBOTS = {}
+
+
+def robots_allowed(url, agent):
+    """Robots Exclusion Protocol check, with * and $ wildcards: the longest matching rule wins, Allow wins a tie.
+    Uses the group for this agent if robots.txt names it, otherwise the * group."""
+    p = urllib.parse.urlsplit(url)
+    site = p.scheme + "://" + p.netloc
+    if site not in _ROBOTS:
+        groups, last_ua = [], False
+        for line in fetch(site + "/robots.txt", headers={"User-Agent": agent}).decode("utf-8", "replace").splitlines():
+            line = line.split("#", 1)[0].strip()
+            if ":" not in line:
+                continue
+            k, v = (x.strip() for x in line.split(":", 1))
+            if k.lower() == "user-agent":
+                if not last_ua:
+                    groups.append({"agents": [], "rules": []})
+                groups[-1]["agents"].append(v.lower())
+                last_ua = True
+                continue
+            last_ua = False
+            if k.lower() in ("allow", "disallow") and groups:
+                groups[-1]["rules"].append((k.lower() == "allow", v))
+        _ROBOTS[site] = groups
+    token = agent.split("/")[0].lower()
+    groups = _ROBOTS[site]
+    mine = [g for g in groups if any(a != "*" and a in token for a in g["agents"])] or [g for g in groups if "*" in g["agents"]]
+    path = (p.path or "/") + ("?" + p.query if p.query else "")
+    best = None
+    for g in mine:
+        for allow, rule in g["rules"]:
+            if not rule:
+                continue
+            rx = "^" + re.escape(rule).replace(r"\*", ".*")
+            if rx.endswith(r"\$"):
+                rx = rx[:-2] + "$"
+            if re.match(rx, path) and (best is None or len(rule) > best[0] or (len(rule) == best[0] and allow)):
+                best = (len(rule), allow)
+    return best is None or best[1]
+
+
+def otm_state(url):
+    """The data behind an OnTheMarket page (only if its robots.txt allows the page)."""
+    if not robots_allowed(url, LISTINGS_UA):
+        raise RuntimeError("robots.txt does not allow " + url)
+    page = fetch(url, timeout=60, headers={"User-Agent": LISTINGS_UA}).decode("utf-8", "replace")
+    m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', page, re.S)
+    if not m:
+        raise RuntimeError("no listing data on " + url)
+    return json.loads(m.group(1))["props"]["pageProps"]["initialReduxState"]
+
+
+def block_listings(b):
+    """Homes for sale in chosen places, from OnTheMarket, checked once a day.
+
+    OnTheMarket's terms (3.3) allow an automated program that identifies itself in its User Agent and follows
+    robots.txt; Rightmove and Zoopla don't allow automated access, so homes listed only there won't appear.
+    Each search in report_config.json: place, url (an OnTheMarket search page), match (text that must appear in the
+    address or the listing), optional min_beds, and also_check (address text that sends us to the listing page to
+    look for the match, e.g. the street a building is on). A home listed by two agents (same place, price and floor
+    area) is shown once. Listings that disappear are kept under "no longer listed" for 30 days.
+    """
+    try:
+        cache = json.load(open(LISTINGS_FILE, encoding="utf-8"))
+    except Exception:
+        cache = {}
+    today = NOW.date().isoformat()
+    if cache.get("checked") == today:
+        return cache
+    first_run = not cache
+    seen = cache.get("seen", {})   # listing id -> date first seen
+    items, failed = [], []
+    for s in b["searches"]:
+        try:
+            results = otm_state(s["url"])["results"]["list"]
+        except Exception as e:
+            print("  listings failed:", s["place"], type(e).__name__, e)
+            failed.append(s["place"])
+            continue
+        uniq = {}
+        for it in results:   # the top result can appear twice (as a highlighted listing)
+            uniq.setdefault(str(it["id"]), it)
+        for lid, it in uniq.items():
+            addr = it.get("address") or ""
+            if s.get("min_beds") and (it.get("bedrooms") or 0) < s["min_beds"]:
+                continue
+            if s["match"].lower() not in addr.lower() and not (s.get("also_check") and s["also_check"].lower() in addr.lower()):
+                continue
+            time.sleep(2)
+            try:
+                d = otm_state("https://www.onthemarket.com" + it["details-url"])
+            except Exception as e:
+                print("  listing page failed:", lid, type(e).__name__, e)
+                d = {}
+            prop = d.get("property") or {}
+            status = ((d.get("metadata") or {}).get("dataLayer") or {}).get("status") or ""
+            text = " ".join([addr, it.get("property-title") or "", re.sub(r"<[^>]+>", " ", prop.get("description") or "")])
+            if s["match"].lower() not in text.lower() or status == "retracted":
+                continue
+            sqft = None
+            for f in it.get("features") or []:
+                m = re.search(r"([\d,]+)\s*sq\.?\s*ft", f)
+                if m:
+                    sqft = int(m.group(1).replace(",", ""))
+            if not sqft and prop.get("minimumAreaSqM"):
+                sqft = int(round(prop["minimumAreaSqM"] * 10.7639))
+            price = int(re.sub(r"[^\d]", "", it.get("price") or "") or 0)
+            beds = it.get("bedrooms")
+            kind = (prop.get("humanisedPropertyType") or it.get("humanised-property-type") or "home").lower()
+            items.append({"place": s["place"], "id": lid, "link": "https://www.onthemarket.com" + it["details-url"],
+                          "title": ("%s-bed %s" % (beds, kind)) if beds else kind.capitalize(),
+                          "price": price, "qualifier": it.get("price-qualifier") or "", "sqft": sqft,
+                          "per_sqft": int(round(price / sqft)) if price and sqft else None,
+                          "agents": [((it.get("agent") or {}).get("name") or "").split(" - ")[0]],
+                          "epc": (prop.get("epc") or {}).get("rating"), "status": status,
+                          "top_floor": bool(re.search(r"penthouse|top[- ]floor", text, re.I)),
+                          "found": seen.get(lid, "" if first_run else today), "ids": [lid]})
+    if failed and not items and cache.get("listings"):   # couldn't check today: keep the last list, try again next run
+        cache["error"] = "OnTheMarket couldn't be checked just now; this is the last list."
+        return cache
+    items += [x for x in cache.get("listings", []) if x["place"] in failed]   # a search that failed keeps its last results
+    merged = []
+    for it in items:   # one home listed by two agents: same place and price, floor area within 2% (sq ft vs m² rounding)
+        m = next((m for m in merged if m["place"] == it["place"] and m["price"] == it["price"] and
+                  (m["sqft"] == it["sqft"] or (m["sqft"] and it["sqft"] and abs(m["sqft"] - it["sqft"]) <= 0.02 * m["sqft"]))), None)
+        if m:
+            m["agents"] += [a for a in it["agents"] if a not in m["agents"]]
+            m["ids"] += [i for i in it["ids"] if i not in m["ids"]]
+            m["found"] = min(m["found"], it["found"])
+            m["top_floor"] = m["top_floor"] or it["top_floor"]
+        else:
+            merged.append(it)
+    listings = sorted(merged, key=lambda x: (x["place"], x["price"]))
+    now_ids = {i for x in listings for i in x["ids"]}
+    cut = (NOW - timedelta(days=30)).date().isoformat()
+    gone = [g for g in cache.get("gone", []) if g["gone"] >= cut and not set(g["ids"]) & now_ids]
+    for old in cache.get("listings", []):
+        if old["place"] not in failed and not set(old["ids"]) & now_ids and all(g["ids"] != old["ids"] for g in gone):
+            gone.append(dict(old, gone=today))
+    keep = now_ids | {i for g in gone for i in g["ids"]}
+    seen = {i: d for i, d in seen.items() if i in keep}
+    for x in listings:
+        for i in x["ids"]:
+            seen.setdefault(i, x["found"])
+    cache = {"checked": today, "listings": listings, "gone": gone, "seen": seen, "source": "https://www.onthemarket.com/",
+             "places": [x["place"] for x in b["searches"]]}
+    with open(LISTINGS_FILE, "w", encoding="utf-8") as f:
+        json.dump(cache, f, indent=1)
+    return cache
+
+
 def block_price(b):
     """Read the price from the product page if the shop allows it; never work around a block."""
     try:
@@ -1080,7 +1234,7 @@ def block_learn_new(b):
 
 
 HANDLERS = {"feed": block_feed, "search": block_search, "companies": block_companies,
-            "swap": block_swap, "prices": block_prices, "etfs": block_etfs, "manual_prices": block_manual_prices, "sales": block_sales, "home_values": block_home_values, "price": block_price, "watchlist": block_watchlist, "economy": block_economy, "claude": block_claude, "companies_house": block_companies_house,
+            "swap": block_swap, "prices": block_prices, "etfs": block_etfs, "manual_prices": block_manual_prices, "sales": block_sales, "home_values": block_home_values, "listings": block_listings, "price": block_price, "watchlist": block_watchlist, "economy": block_economy, "claude": block_claude, "companies_house": block_companies_house,
             "learn": block_learn, "learn_new": block_learn_new}
 
 

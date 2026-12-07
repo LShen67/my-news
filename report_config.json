@@ -933,6 +933,24 @@
           "type": "sales",
           "url": "https://lshen67.github.io/Family-board/sales.json",
           "days": 30
+        },
+        {
+          "name": "On the market: Maunsel Street & Nottingham One",
+          "type": "listings",
+          "searches": [
+            {
+              "place": "Maunsel Street",
+              "url": "https://www.onthemarket.com/for-sale/property/maunsel-street-london-central-sw1p/",
+              "match": "Maunsel Street"
+            },
+            {
+              "place": "Nottingham One",
+              "url": "https://www.onthemarket.com/for-sale/3-bed-property/ng1/",
+              "match": "Nottingham One",
+              "min_beds": 3,
+              "also_check": "Canal Street"
+            }
+          ]
         }
       ]
     },

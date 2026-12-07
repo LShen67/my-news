@@ -665,6 +665,40 @@
         'Data: <a href="' + esc(b.link || '') + '" target="_blank" rel="noopener">UK House Price Index</a>' + (asOf ? ' (latest month ' + esc(asOf) + ')' : '') +
         (b.ppd ? ' and <a href="' + esc(b.ppd) + '" target="_blank" rel="noopener">Land Registry Price Paid Data</a>' : '') + '. ' +
         'Methods chosen by testing on homes that sold twice; in that test half of homes sold within the likely range. Doesn\'t allow for size, condition or improvements. Updated monthly.</p>';
+    } else if (b.type === 'listings') {
+      // Homes for sale in chosen places, from OnTheMarket, checked each morning (block_listings in scripts/build_report.py)
+      var lst = b.listings || [], gn = b.gone || [];
+      if (b.error) { h += '<p class="note">' + esc(b.error) + '</p>'; }
+      if (!lst.length) { h += '<p class="empty">Nothing for sale on OnTheMarket right now.</p>'; }
+      else {
+        var none = [];   // places checked with nothing for sale today
+        for (var pq = 0; pq < (b.places || []).length; pq++) {
+          var any = false;
+          for (var lr = 0; lr < lst.length; lr++) { if (lst[lr].place === b.places[pq]) { any = true; } }
+          if (!any) { none.push(esc(b.places[pq])); }
+        }
+        if (none.length) { h += '<p class="empty">' + none.join(', ') + ': nothing for sale right now.</p>'; }
+      }
+      for (var lq = 0; lq < lst.length; lq++) {
+        var L = lst[lq], tf = L.found ? parseIso(L.found) : 0, isNew = tf && new Date().getTime() - tf < 7 * 86400000, lm = [];
+        if (L.sqft) { lm.push(String(L.sqft).replace(/\B(?=(\d{3})+(?!\d))/g, ',') + ' sq ft'); }
+        if (L.per_sqft) { lm.push(money(L.per_sqft) + ' per sq ft'); }
+        if (L.agents && L.agents.length) { lm.push(esc(L.agents.join(' & '))); }
+        if (L.epc) { lm.push('EPC ' + esc(L.epc)); }
+        if (L.found) { lm.push('first seen ' + day(L.found)); }
+        h += '<div class="item"><a class="item-link" href="' + esc(L.link) + '" target="_blank" rel="noopener"><span class="tag">' + esc(L.place) + '</span>' +
+          '<span class="title">' + (isNew ? '<span class="new">NEW</span>' : '') + esc(L.title) + (L.top_floor ? ' (top floor)' : '') + ' · ' +
+          (L.qualifier ? esc(L.qualifier) + ' ' : '') + money(L.price) + (L.status && L.status !== 'live' ? ' · ' + esc(L.status.replace(/-/g, ' ')) : '') + '</span>' +
+          '<span class="meta">' + lm.join(' · ') + '</span></a></div>';
+      }
+      if (gn.length) {
+        var gl = [];
+        for (var gq = 0; gq < gn.length; gq++) { gl.push(esc(gn[gq].place) + ': ' + esc(gn[gq].title) + ', ' + money(gn[gq].price) + ' (gone ' + day(gn[gq].gone) + ')'); }
+        h += '<p class="note">No longer listed: ' + gl.join('; ') + '</p>';
+      }
+      h += '<p class="note">Checked each morning on <a href="' + esc(b.source || 'https://www.onthemarket.com/') + '" target="_blank" rel="noopener">OnTheMarket</a>: ' +
+        'homes on Maunsel Street, and 3-bed flats in Nottingham One ("top floor" when the listing says penthouse or top floor). ' +
+        'Rightmove and Zoopla don\'t allow automated checks, so homes listed only there won\'t show.</p>';
     } else if (b.type === 'sales') {
       if (!b.items.length) { h += '<p class="empty">No new sales recorded in the last 30 days. Land Registry publishes monthly.</p>'; }
       for (var i = 0; i < b.items.length; i++) {

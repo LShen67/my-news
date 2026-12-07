@@ -1,7 +1,7 @@
 """Morning push notification to your phone via ntfy (https://ntfy.sh).
 
 Needs the NTFY_TOPIC repository secret: the private topic name you subscribe to in the ntfy app.
-Sends the day's AI briefing (or, without one, the top 3 stories, NEW first), any price-watch hits, nearby house sales, the monthly home-value update (%, no £) and the portfolio's last daily change (%, no £).
+Sends the day's AI briefing (or, without one, the top 3 stories, NEW first), any price-watch hits, nearby house sales, homes newly for sale on Maunsel Street and in Nottingham One, the monthly home-value update (%, no £) and the portfolio's last daily change (%, no £).
 """
 import json
 import os
@@ -43,6 +43,10 @@ for sec in r["sections"]:
             for u in b.get("items", []):
                 if u.get("found") == yesterday:
                     lines.append("🏠 Sold near %s: %s £{:,}".format(u["price"]) % (u["place"].split(",")[0], u["address"].split(",")[0]))
+        if b.get("type") == "listings":  # homes newly on the market (first seen today; checked once each morning)
+            for x in b.get("listings", []):
+                if x.get("found") == date.today().isoformat():
+                    lines.append("🏡 For sale, %s: %s, %s £%s" % (x["place"], x["title"], (x.get("qualifier") or "asking").lower(), "{:,}".format(x["price"])))
         if b.get("type") == "home_values" and b.get("updated") == date.today().isoformat():  # new monthly index
             vals = ["%s %+.1f%%" % (h["label"], h["pct"]) for h in b.get("rows", []) if "pct" in h]
             if vals:
