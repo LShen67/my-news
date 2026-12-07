@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F2F3F5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#11151D" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Chess Coach">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<title>Chess Coach</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fredoka:wght@600&display=swap">
+<style>
+  :root { --bg: #F2F3F5; --card: #FFFFFF; --ink: #16213A; --soft: #61697A; --line: #E2E5EA; --accent: #1E5BC6; --tagbg: #E8EEFA;
+          --good: #1B8A4B; --bad: #C0392B; --light-sq: #DEE3E6; --dark-sq: #8CA2AD; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #11151D; --card: #1A202B; --ink: #E6EAF2; --soft: #98A1B3; --line: #2A3140; --accent: #7EA6F5; --tagbg: #24314B;
+            --good: #6FCF97; --bad: #F28B82; --light-sq: #C8D1D6; --dark-sq: #6F8794; color-scheme: dark; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.45 "Inter", system-ui, sans-serif; -webkit-text-size-adjust: 100%; }
+  .wrap { max-width: 1100px; margin: 0 auto; padding: max(14px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) calc(40px + env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left)); }
+  h1 { font: 600 32px/1.1 "Fredoka", system-ui, sans-serif; margin: 6px 0 2px; }
+  h2 { font: 600 22px/1.2 "Fredoka", system-ui, sans-serif; color: var(--accent); margin: 22px 0 10px; }
+  h3 { font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--soft); margin: 0 0 8px; }
+  .sub, .note { color: var(--soft); }
+  .note { font-size: 13px; margin: 8px 0 0; }
+  a { color: var(--accent); }
+  .card { background: var(--card); border-radius: 14px; padding: 14px 16px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 14px; align-items: start; }
+  .wide { grid-column: 1 / -1; }
+  /* set-up form */
+  .setup { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px 14px; align-items: end; }
+  label { display: block; font-size: 13px; font-weight: 600; color: var(--soft); }
+  input, select { display: block; width: 100%; margin-top: 4px; font: inherit; font-size: 16px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); color: var(--ink); }
+  button { font: inherit; cursor: pointer; }
+  .btn { display: inline-block; border: 0; border-radius: 999px; padding: 11px 18px; background: var(--accent); color: var(--card); font-weight: 600; font-size: 15px; }
+  .btn.ghost { background: var(--tagbg); color: var(--accent); }
+  .btn:disabled { opacity: .5; cursor: default; }
+  .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  /* tabs */
+  .tabs { position: sticky; top: 0; z-index: 5; display: flex; gap: 6px; padding: 10px 0; background: var(--bg); margin-top: 14px; }
+  .tabs button { flex: 1 1 0; border: 0; border-radius: 999px; padding: 10px 6px; background: var(--card); color: var(--soft); font-weight: 600; font-size: 15px; }
+  .tabs button.on { background: var(--accent); color: var(--card); }
+  .tab { display: none; }
+  .tab.on { display: block; }
+  /* numbers */
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; }
+  .stat b { display: block; font-size: 24px; font-weight: 700; }
+  .stat span { font-size: 13px; color: var(--soft); }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th { text-align: left; font-size: 12px; font-weight: 600; color: var(--soft); padding: 4px 6px 6px 0; }
+  td { padding: 6px 6px 6px 0; border-top: 1px solid var(--line); vertical-align: top; }
+  td.num, th.num { text-align: right; white-space: nowrap; }
+  .bar { height: 6px; border-radius: 3px; background: var(--line); overflow: hidden; margin-top: 4px; min-width: 60px; }
+  .bar i { display: block; height: 100%; background: var(--accent); }
+  .good { color: var(--good); font-weight: 600; }
+  .bad { color: var(--bad); font-weight: 600; }
+  .tag { display: inline-block; font-size: 12px; font-weight: 600; padding: 1px 8px; border-radius: 999px; background: var(--tagbg); color: var(--accent); margin-left: 6px; }
+  ul.insights { margin: 0; padding-left: 20px; }
+  ul.insights li { margin: 6px 0; }
+  .progress { height: 8px; border-radius: 4px; background: var(--line); overflow: hidden; margin: 10px 0 4px; }
+  .progress i { display: block; height: 100%; width: 0; background: var(--accent); transition: width .3s; }
+  .empty { color: var(--soft); }
+  .chart { width: 100%; height: 130px; display: block; }
+  .chart .ln { fill: none; stroke: var(--accent); stroke-width: 2; }
+  .chart text { fill: var(--soft); font-size: 11px; }
+  /* puzzle board */
+  .puzzle { display: grid; grid-template-columns: minmax(0, 480px) minmax(0, 1fr); gap: 18px; align-items: start; }
+  @media (max-width: 760px) { .puzzle { grid-template-columns: 1fr; } }
+  .board { display: grid; grid-template-columns: repeat(8, 1fr); width: 100%; max-width: 480px; aspect-ratio: 1; border-radius: 6px; overflow: hidden; user-select: none; -webkit-user-select: none; touch-action: manipulation; }
+  .sq { position: relative; border: 0; padding: 0; margin: 0; background: var(--light-sq); display: flex; align-items: center; justify-content: center; }
+  .sq.dk { background: var(--dark-sq); }
+  .sq img { width: 92%; height: 92%; pointer-events: none; }
+  .sq.sel { box-shadow: inset 0 0 0 3px rgba(20, 85, 30, .75); }
+  .sq.last { background-image: linear-gradient(rgba(155, 199, 0, .42), rgba(155, 199, 0, .42)); }
+  .sq.hint { background-image: linear-gradient(rgba(30, 91, 198, .45), rgba(30, 91, 198, .45)); }
+  .sq.dot::after { content: ""; position: absolute; width: 28%; height: 28%; border-radius: 50%; background: rgba(20, 85, 30, .45); }
+  .sq.cap::after { content: ""; position: absolute; inset: 4%; border-radius: 50%; border: 5px solid rgba(20, 85, 30, .45); }
+  .sq .co { position: absolute; font-size: 10px; font-weight: 600; opacity: .7; color: #16213A; }
+  .sq .co.f { right: 3px; bottom: 1px; } .sq .co.r { left: 3px; top: 1px; }
+  .verdict { font-weight: 700; font-size: 18px; margin: 10px 0 4px; min-height: 26px; }
+  .verdict.ok { color: var(--good); } .verdict.no { color: var(--bad); }
+  footer { color: var(--soft); font-size: 13px; margin-top: 26px; }
+  @media (max-width: 700px) { h1 { font-size: 28px; } .stat b { font-size: 21px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Chess Coach</h1>
+    <p class="sub">Patterns across all your games, and puzzles made from your own mistakes. No ads and no account: your games stay on this device.</p>
+  </header>
+
+  <section class="card" id="setupSummary" hidden>
+    <div class="row" style="justify-content:space-between"><span id="summaryText"></span><button class="btn ghost" type="button" id="change">Change or reload</button></div>
+  </section>
+  <section class="card" id="setupCard">
+    <div class="setup">
+      <label>Chess.com username<input id="cc" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="optional"></label>
+      <label>Lichess username<input id="li" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="optional"></label>
+      <label>Games to look at<select id="max"><option value="100">Last 100</option><option value="300" selected>Last 300</option><option value="1000">Last 1,000</option></select></label>
+      <div><button class="btn" id="load" type="button">Load my games</button></div>
+    </div>
+    <p class="note" id="loadStatus" aria-live="polite"></p>
+  </section>
+
+  <nav class="tabs" aria-label="Sections">
+    <button type="button" class="on" data-tab="report">Report</button>
+    <button type="button" data-tab="mistakes">Mistakes</button>
+    <button type="button" data-tab="puzzles">Puzzles</button>
+  </nav>
+
+  <section class="tab on" id="tab-report"><p class="empty">Enter a Chess.com and/or Lichess username and tap <b>Load my games</b>.</p></section>
+
+  <section class="tab" id="tab-mistakes">
+    <div class="card">
+      <h3>Check your games with Stockfish</h3>
+      <p class="sub" style="margin:0 0 10px">Stockfish (the strongest free chess engine) runs on this device and checks every move of your most recent games. It finds blunders, missed mates and winning positions that slipped away, and turns them into puzzles.</p>
+      <div class="row">
+        <label style="min-width:180px">Games to check<select id="nAnalyse"><option value="10">Last 10</option><option value="20" selected>Last 20</option><option value="50">Last 50</option><option value="100">Last 100</option></select></label>
+        <button class="btn" id="analyse" type="button">Check my games</button>
+        <button class="btn ghost" id="stop" type="button" disabled>Stop</button>
+      </div>
+      <div class="progress"><i id="bar"></i></div>
+      <p class="note" id="anStatus" aria-live="polite">Games already checked are remembered, so you can stop and carry on later.</p>
+    </div>
+    <div id="mistakesOut"></div>
+  </section>
+
+  <section class="tab" id="tab-puzzles"><div id="puzzleOut"><p class="empty">Puzzles appear here after <b>Check my games</b> on the Mistakes tab finds positions where a better move was there.</p></div></section>
+
+  <footer>
+    Games come from the <a href="https://www.chess.com/news/view/published-data-api" target="_blank" rel="noopener">Chess.com Published-Data API</a> and the
+    <a href="https://lichess.org/api" target="_blank" rel="noopener">Lichess API</a>, straight to this device. Analysis by
+    <a href="https://stockfishchess.org/" target="_blank" rel="noopener">Stockfish</a> 19 lite (GPL-3, via stockfish.js), running in your browser. Move rules by chess.js (BSD-2).
+    Pieces by Colin M.L. Burnett (GPLv2+). Mistake sizes use Lichess's win-percentage scale. See <a href="LICENSES.md">licences</a>.
+    <br><a href="../">← News</a>
+  </footer>
+</div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

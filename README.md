@@ -51,3 +51,12 @@ Setup (free): sign in at developer.company-information.service.gov.uk, "Your app
 
 ## When a news source is busy
 Google News searches are cached for 3 hours (`google_cache.json`), so the hourly refresh asks Google about a third as often. If Google refuses, the last saved results (up to 2 days old) are used, and after 3 refusals in a run it stops asking until the next run. If a box still comes out thinner than earlier in the day, it keeps today's earlier stories (from `archive/`) and the page notes "Some stories are from an earlier update".
+
+## Chess Coach (`chess/`)
+
+An ad-free chess analysis app at <https://lshen67.github.io/my-news/chess/> (installable like News). Type a Chess.com and/or Lichess username and it downloads your games straight to your device (Chess.com Published-Data API, monthly archives; Lichess API game export, streamed), then shows:
+- **Report**: score overall, as White and as Black; openings by colour (best and weakest with 5+ games); results by time control, opponent rating (100+ below, within 100, 100+ above) and game length; how games end; how you do when short of time (under 10% of the clock, from the clock times in the games); a rating chart; and a "What to work on" list worked out from these numbers.
+- **Mistakes**: Stockfish 19 lite (WebAssembly, single-threaded, about 1.8 MB, runs in the browser) checks every move of your last 10 to 100 games at depth 10. Moves are graded with Lichess's win-percentage scale (inaccuracy 10+, mistake 20+, blunder 30+ points). It shows blunders per game, when (opening, middlegame, endgame) and with which piece, missed mates, and winning positions (80%+) that weren't won. Lichess games that were already analysed on Lichess use that analysis. Checked games are remembered, so you can stop and carry on.
+- **Puzzles**: positions from your own games where you blundered or missed a mate or a winning move: tap a piece, then its square; the engine's move, or any move Stockfish rates as good, counts as solved; "Show answer" highlights the move.
+
+Nothing is sent anywhere except those two APIs; games are kept in the browser (IndexedDB) and analysis and solved puzzles in localStorage. Licences: Stockfish (GPL-3), chess.js (BSD-2), cburnett pieces (GPLv2+); see `chess/LICENSES.md`. Note: Chess.com and Lichess can refuse downloads from some networks (for example cloud servers); the app then says so.
