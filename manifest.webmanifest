@@ -1,6 +1,6 @@
 {
-  "name": "Consumer credit market report",
-  "short_name": "Credit report",
+  "name": "News",
+  "short_name": "News",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
