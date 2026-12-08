@@ -1184,7 +1184,12 @@
               "kind": "Article",
               "length": "6 min",
               "why": "Anthropic found people who refine with follow-ups do better on every other skill.",
-              "try": "Let's practise refining an answer. Step 1: in 5 bullets, explain what is driving UK consumer credit demand right now. Step 2: suggest 3 follow-up questions that would make your answer more useful to a credit analyst, then wait for me to pick one. Keep refining until I say the answer is usable.",
+              "tips": [
+                "In Chat, the signature move is iterating: refine with follow-up turns.",
+                "Send one message and leave, and you check almost nothing critically.",
+                "In Claude Code and Cowork, the move is stating the goal clearly first."
+              ],
+              "try": "Let's practise refining an answer. Step 1: in 5 bullets, explain what is driving UK consumer credit demand right now. Step 2: suggest 3 follow-up questions that would make your answer more useful to a credit analyst, then wait for me to pick one. Keep refining until I say the answer is usable. Be direct: short bullets, no fluff.",
               "check": "Is this response actually usable, or does it need another turn?"
             },
             {
@@ -1193,7 +1198,12 @@
               "kind": "Guide",
               "length": "Claude docs",
               "why": "For agents, the key habit is stating the goal clearly before Claude starts.",
-              "try": "Help me practise writing a clear brief. Here is a vague request: 'Look into the credit market for me.' Rewrite it as a clear brief with: the goal, who it is for, sources to use, output format and length, and how I will judge if it is good. Then list the 3 questions you would ask me before starting.",
+              "tips": [
+                "Be specific about the output you want.",
+                "Want more than the bare task? Ask for it explicitly.",
+                "Test: would a colleague with little context follow it? If not, Claude won't either."
+              ],
+              "try": "Help me practise writing a clear brief. Here is a vague request: 'Look into the credit market for me.' Rewrite it as a clear brief with: the goal, who it is for, sources to use, output format and length, and how I will judge if it is good. Then list the 3 questions you would ask me before starting. Be direct: short bullets, no fluff.",
               "check": "Before you use this, ask: what would make it wrong?"
             }
           ]
@@ -1209,7 +1219,12 @@
               "kind": "Tutorial",
               "length": "5 min",
               "why": "Your first prompt, then a task using your own files.",
-              "try": "I'm new to Claude and work as an analyst in UK consumer credit. Suggest 5 tasks you could help me with this week. For each, give a one-line example prompt I can copy and say what I should check in your answer.",
+              "tips": [
+                "Write in plain language; your first prompt needn't be perfect.",
+                "Request unclear? Ask Claude to ask you questions before it starts.",
+                "Ask for the thing you need: an answer, a chart, a deck, a doc or a sheet."
+              ],
+              "try": "I'm new to Claude and work as an analyst in UK consumer credit. Suggest 5 tasks you could help me with this week. For each, give a one-line example prompt I can copy and say what I should check in your answer. Be direct: short bullets, no fluff.",
               "check": "Check one fact in the answer against the original source."
             },
             {
@@ -1218,7 +1233,12 @@
               "kind": "Course",
               "length": "13 lessons · 2.5 hr",
               "why": "From prompting to Projects, skills and connected tools.",
-              "try": "Quiz me on using Claude well: ask 5 multiple-choice questions, one at a time, covering prompting, Projects, skills, artifacts and connectors. After each of my answers, explain the right answer in 2 sentences.",
+              "tips": [
+                "Three shapes of work: turn by turn, handing work off, building software.",
+                "Use Projects and Skills for context you reuse.",
+                "Connect your tools, company knowledge and the web."
+              ],
+              "try": "Quiz me on using Claude well: ask 5 multiple-choice questions, one at a time, covering prompting, Projects, skills, artifacts and connectors. After each of my answers, explain the right answer in 2 sentences. Be direct: short bullets, no fluff.",
               "check": "Read the thinking. Does the reasoning hold, or did Claude just sound confident?"
             },
             {
@@ -1228,7 +1248,7 @@
               "length": "",
               "why": "Quick tour of new ways to use Claude at work.",
               "video": true,
-              "try": "Ask me 3 short questions about my job (I'm an analyst in UK consumer credit). Then suggest one new way to use Claude at work this week, with a ready-to-use prompt and the first step to try.",
+              "try": "Ask me 3 short questions about my job (I'm an analyst in UK consumer credit). Then suggest one new way to use Claude at work this week, with a ready-to-use prompt and the first step to try. Be direct: short bullets, no fluff.",
               "check": "Before you use this, ask: what would make it wrong?"
             }
           ]
@@ -1244,7 +1264,12 @@
               "kind": "Use case",
               "length": "15 min",
               "why": "Turn uploaded proposals into a comparison spreadsheet.",
-              "try": "Compare three £10,000 personal loans for me: A) 7.9% APR over 3 years, no fee; B) 6.9% APR over 5 years, £150 fee; C) 8.4% APR over 2 years, free early repayment. Make a table with the monthly payment, total cost and flexibility, show how you calculated it, and say which suits which borrower.",
+              "tips": [
+                "Tell Claude what matters for your decision.",
+                "Ask it to flag hidden fees, worrying terms and feature gaps.",
+                "Open the downloaded spreadsheet: it has colour-coding and notes the preview lacks."
+              ],
+              "try": "Compare three £10,000 personal loans for me: A) 7.9% APR over 3 years, no fee; B) 6.9% APR over 5 years, £150 fee; C) 8.4% APR over 2 years, free early repayment. Make a table with the monthly payment, total cost and flexibility, show how you calculated it, and say which suits which borrower. Be direct: short bullets, no fluff.",
               "check": "Work out one monthly payment yourself before you trust the table."
             },
             {
@@ -1253,7 +1278,12 @@
               "kind": "Use case",
               "length": "10 min",
               "why": "Three scenarios plus a memo of the assumptions.",
-              "try": "Build three scenarios (base, upside, downside) for UK unsecured consumer lending over the next 12 months. For each, list the key assumptions (Bank Rate, unemployment, real wages), the expected growth range and a 3-sentence memo. Then tell me which assumption matters most and why.",
+              "tips": [
+                "Run base, upside and downside in one go, on the same drivers.",
+                "Ask it to list the assumptions it changed, and by how much.",
+                "Add: \"flag anything you're not confident about\"."
+              ],
+              "try": "Build three scenarios (base, upside, downside) for UK unsecured consumer lending over the next 12 months. For each, list the key assumptions (Bank Rate, unemployment, real wages), the expected growth range and a 3-sentence memo. Then tell me which assumption matters most and why. Be direct: short bullets, no fluff.",
               "check": "Read the thinking. Does the reasoning hold, or did Claude just sound confident?"
             },
             {
@@ -1263,7 +1293,7 @@
               "length": "",
               "why": "Launch video for Claude's data and sheets tools.",
               "video": true,
-              "try": "Create a small sample table of 12 months of loan applications and approvals for a made-up UK lender (label it as made up), chart the approval rate, and list the 3 things you would investigate first.",
+              "try": "Create a small sample table of 12 months of loan applications and approvals for a made-up UK lender (label it as made up), chart the approval rate, and list the 3 things you would investigate first. Be direct: short bullets, no fluff.",
               "check": "Check one point on the chart against the table."
             }
           ]
@@ -1279,8 +1309,13 @@
               "kind": "Tutorial",
               "length": "4 min",
               "why": "Hand Claude a whole task: folders, connectors, review.",
+              "tips": [
+                "Give Claude a folder, then describe the whole task.",
+                "Ask to see the plan first, and adjust it before it starts.",
+                "Check what it flags; redirect anything you want to keep."
+              ],
               "video": true,
-              "try": "Help me write a brief for my first delegated task: every Monday, a one-page summary of last week's UK consumer credit news from the FCA and Bank of England websites, with links. Include the goal, sources, format, what to leave out, and how I will check it.",
+              "try": "Help me write a brief for my first delegated task: every Monday, a one-page summary of last week's UK consumer credit news from the FCA and Bank of England websites, with links. Include the goal, sources, format, what to leave out, and how I will check it. Be direct: short bullets, no fluff.",
               "check": "Before you use this, ask: what would make it wrong?"
             },
             {
@@ -1289,7 +1324,12 @@
               "kind": "Course",
               "length": "14 lessons · 2.5 hr",
               "why": "Workspaces, context, task loops and plugins.",
-              "try": "Explain the difference between chatting with Claude and delegating a task in Claude Cowork, using two examples from a credit analyst's week. Then suggest which task I should delegate first and why.",
+              "tips": [
+                "Set up a working folder, connectors and permission mode first.",
+                "Answer its questions, steer mid-task, then review the result.",
+                "Scheduled tasks for recurring work; skills for repeat processes."
+              ],
+              "try": "Explain the difference between chatting with Claude and delegating a task in Claude Cowork, using two examples from a credit analyst's week. Then suggest which task I should delegate first and why. Be direct: short bullets, no fluff.",
               "check": "Did the connector pull what you actually needed, or just what was easy to find?"
             },
             {
@@ -1298,8 +1338,13 @@
               "kind": "YouTube playlist",
               "length": "9 short videos",
               "why": "Claude Code, the tool that builds these pages.",
+              "tips": [
+                "It works in a loop: gather context, take action, verify results.",
+                "Give it project memory in a CLAUDE.md file.",
+                "Explore, plan, code, commit: let it research before it codes."
+              ],
               "video": true,
-              "try": "I'm not a developer. In plain English, explain what Claude Code does and suggest 3 small personal projects I could build with it (for example a news page or a price tracker), from easiest to hardest.",
+              "try": "I'm not a developer. In plain English, explain what Claude Code does and suggest 3 small personal projects I could build with it (for example a news page or a price tracker), from easiest to hardest. Be direct: short bullets, no fluff.",
               "check": "Before you accept a change, ask Claude what it assumed."
             },
             {
@@ -1308,7 +1353,12 @@
               "kind": "Article",
               "length": "Anthropic",
               "why": "Start simple: often you don't need an agent at all.",
-              "try": "Using Anthropic's advice in 'Building effective agents', tell me whether each of these needs a single prompt, a fixed workflow or an agent: 1) a weekly credit news digest, 2) a monthly portfolio review, 3) replying to routine customer emails. Explain each choice in 2 sentences.",
+              "tips": [
+                "Find the simplest solution; add complexity only when needed.",
+                "Workflows follow set paths; agents direct their own steps.",
+                "Agents trade speed and cost for better results on hard tasks."
+              ],
+              "try": "Using Anthropic's advice in 'Building effective agents', tell me whether each of these needs a single prompt, a fixed workflow or an agent: 1) a weekly credit news digest, 2) a monthly portfolio review, 3) replying to routine customer emails. Explain each choice in 2 sentences. Be direct: short bullets, no fluff.",
               "check": "Could a single prompt do this? Then you don't need an agent."
             }
           ]
@@ -1324,7 +1374,12 @@
               "kind": "Course",
               "length": "14 lessons · 4 hr",
               "why": "Judge Claude's answers critically and improve them.",
-              "try": "Teach me the 4D AI Fluency framework (Delegation, Description, Discernment, Diligence) in under 5 minutes, then give me one short exercise for each D based on work in UK consumer credit.",
+              "tips": [
+                "The 4Ds: Delegation, Description, Discernment, Diligence.",
+                "Loop: describe, judge the output, refine.",
+                "Diligence: you own the AI-assisted work."
+              ],
+              "try": "Teach me the 4D AI Fluency framework (Delegation, Description, Discernment, Diligence) in under 5 minutes, then give me one short exercise for each D based on work in UK consumer credit. Be direct: short bullets, no fluff.",
               "check": "Ask Claude what's missing from its answer, then check that yourself."
             },
             {
@@ -1333,7 +1388,12 @@
               "kind": "Tutorial",
               "length": "6 min",
               "why": "How to stop the AI simply agreeing with you.",
-              "try": "I believe UK consumer credit arrears will fall next year. Don't agree with me. Give me the strongest case against my view, the evidence that would prove me wrong, and where I could check it.",
+              "tips": [
+                "Sycophancy: telling you what you want to hear, not what's true.",
+                "Use neutral, fact-seeking language; ask for counter-arguments.",
+                "Cross-check trusted sources, rephrase, or start a new chat."
+              ],
+              "try": "I believe UK consumer credit arrears will fall next year. Don't agree with me. Give me the strongest case against my view, the evidence that would prove me wrong, and where I could check it. Be direct: short bullets, no fluff.",
               "check": "If Claude simply agrees with you, ask for the strongest counter-argument."
             },
             {
@@ -1342,7 +1402,12 @@
               "kind": "Tutorial",
               "length": "7 min",
               "why": "Keep your files and instructions together for each topic.",
-              "try": "Help me set up a Claude Project for following the UK credit market. Draft the project instructions (under 150 words), suggest which files to add, and give me 3 starter prompts.",
+              "tips": [
+                "Upload files once; every chat in the project uses them.",
+                "Set tone, expertise level and response style in project instructions.",
+                "Large projects still work: Claude retrieves what it needs."
+              ],
+              "try": "Help me set up a Claude Project for following the UK credit market. Draft the project instructions (under 150 words), suggest which files to add, and give me 3 starter prompts. Be direct: short bullets, no fluff.",
               "check": "Is your Project feeding Claude the right context, or just more context?"
             },
             {
@@ -1351,7 +1416,12 @@
               "kind": "Tutorial",
               "length": "10 min",
               "why": "Package how you work so Claude applies it every time.",
-              "try": "Interview me one question at a time (5 questions) about how I like reports written: length, tone, structure, charts and sources. Then turn my answers into a short skill Claude can follow every time I ask for a report.",
+              "tips": [
+                "Package your approach once; Claude applies it when the context matches.",
+                "A good skill names the format, the tone and an example of a good result.",
+                "Write your standards down once instead of repeating them every chat."
+              ],
+              "try": "Interview me one question at a time (5 questions) about how I like reports written: length, tone, structure, charts and sources. Then turn my answers into a short skill Claude can follow every time I ask for a report. Be direct: short bullets, no fluff.",
               "check": "Test the skill on a case it might get wrong."
             }
           ]
@@ -1367,8 +1437,13 @@
               "kind": "Tutorial",
               "length": "4 min",
               "why": "Let tasks run on a schedule.",
+              "tips": [
+                "Connect calendar, Slack and email, then ask it to prep you for a call.",
+                "On most plans, scheduled tasks now run in the cloud.",
+                "It matches your existing format, e.g. your agenda's headings."
+              ],
               "video": true,
-              "try": "Design a weekly scheduled task for me: every Friday at 4pm, draft a one-page summary of the week's UK consumer credit news with links. Write the full instructions, and list 3 checks I should do before relying on it.",
+              "try": "Design a weekly scheduled task for me: every Friday at 4pm, draft a one-page summary of the week's UK consumer credit news with links. Write the full instructions, and list 3 checks I should do before relying on it. Be direct: short bullets, no fluff.",
               "check": "When did you last check this workflow still produces good work?"
             },
             {
@@ -1377,7 +1452,12 @@
               "kind": "Tutorial",
               "length": "4 min",
               "why": "Link Claude to your calendar, email and other tools.",
-              "try": "Which connectors (for example calendar, email, files) would help me most as a credit analyst? For each, give one example request and one privacy point to think about before connecting it.",
+              "tips": [
+                "Add them from Search and tools, then Add connectors.",
+                "Check one works: ask Claude if it can access that tool.",
+                "Open a connector to see, and switch off, each permission."
+              ],
+              "try": "Which connectors (for example calendar, email, files) would help me most as a credit analyst? For each, give one example request and one privacy point to think about before connecting it. Be direct: short bullets, no fluff.",
               "check": "Did the connector pull what you actually needed, or just what was easy to find?"
             },
             {
@@ -1386,7 +1466,12 @@
               "kind": "Use case",
               "length": "15 min",
               "why": "Plan your week from your calendar and email.",
-              "try": "Write me a reusable Monday-morning prompt that turns my calendar and inbox into a prioritised plan for the week, with time blocks for deep work. Include the 2 questions you would ask me before making the plan.",
+              "tips": [
+                "Ask it to find meetings that need prep or where you're deciding.",
+                "Ask where you're overbooked and where you have real focus time.",
+                "Get one page: must-dos, prep, deep-work blocks, email triage."
+              ],
+              "try": "Write me a reusable Monday-morning prompt that turns my calendar and inbox into a prioritised plan for the week, with time blocks for deep work. Include the 2 questions you would ask me before making the plan. Be direct: short bullets, no fluff.",
               "check": "Compare the plan with your real calendar: did anything important get missed?"
             }
           ]

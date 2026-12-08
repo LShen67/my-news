@@ -112,6 +112,8 @@
   .check { display: block; font-size: 13px; font-style: italic; color: #666666; margin-top: 4px; }
   .check b { font-style: normal; font-weight: 600; }
   .try { display: inline-block; font-size: 13px; font-weight: 600; margin-top: 6px; }
+  .tips { margin: 4px 0 2px; padding-left: 18px; font-size: 14px; line-height: 1.35; }
+  .tips li { margin: 2px 0; }
   .unfold-btn { font: inherit; border: 0; background: none; padding: 0; color: inherit; text-decoration: underline; cursor: pointer; }
   /* A finished box folds to one line ("✓ All 3 done · Show") */
   .done-line { display: none; font-size: 14px; color: #666666; margin: 4px 0 0; }
@@ -504,6 +506,12 @@
     }
     return location.protocol + '//' + location.host + location.pathname + '#learned=' + codes.join('.');
   }
+  function tipList(t) {  // a lesson's 2-3 short tips, as bullets
+    if (!t || !t.length) { return ''; }
+    var h = '<ul class="tips">';
+    for (var i = 0; i < t.length; i++) { h += '<li>' + esc(t[i]) + '</li>'; }
+    return h + '</ul>';
+  }
   function stepRow(s, n, label) {  // label: the check line's lead-in ("Now question it" for Claude, "Reflect" for C-suite)
     var done = !!LEARNED[s.link], t = parseIso(s.date), fresh = t && new Date().getTime() - t < 7 * 86400000;
     var parts = [s.source, s.kind, s.length, s.date ? (s.source === 'Claude Academy' ? 'found ' : '') + day(s.date) : ''], meta = [];
@@ -513,7 +521,7 @@
     return '<div class="step' + (done ? ' done' : '') + '"' + (video ? ' data-video="1"' : '') + '><span class="tick"><button type="button" data-learn="' + esc(s.link) + '"' + (n ? ' data-step="1"' : '') +
       ' aria-pressed="' + done + '" aria-label="Done: ' + esc(s.title) + '">✓</button></span><span class="step-text">' +
       '<a class="step-link" href="' + esc(s.link) + '" target="_blank" rel="noopener">' + (fresh ? '<span class="new">NEW</span>' : '') +
-      '<span class="title">' + (n ? n + '. ' : '') + esc(s.title) + '</span></a>' + (s.why ? '<span class="meta">' + esc(s.why) + '</span>' : '') +
+      '<span class="title">' + (n ? n + '. ' : '') + esc(s.title) + '</span></a>' + (s.why ? '<span class="meta">' + esc(s.why) + '</span>' : '') + tipList(s.tips) +
       '<span class="meta">' + meta + '</span>' +
       (s['try'] && MODERN ? '<a class="try" target="_blank" rel="noopener" href="https://claude.ai/new?q=' + encodeURIComponent(s['try']) + '">✦ Try it in Claude</a>' : '') +
       (s.check ? '<span class="check"><b>' + esc(label || 'Now question it') + ':</b> ' + esc(s.check) + '</span>' : '') + '</span></div>';

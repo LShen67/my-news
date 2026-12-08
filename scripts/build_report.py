@@ -1145,7 +1145,7 @@ ACADEMY_KIND = {"tutorials": "Tutorial", "courses": "Course", "use-cases": "Use 
 
 
 def block_learn(b):
-    keys = ("title", "link", "source", "kind", "length", "video", "why", "try", "check")  # try: practice prompt; check: a question to ask yourself
+    keys = ("title", "link", "source", "kind", "length", "video", "why", "tips", "try", "check")  # tips: 2-3 short bullets from the lesson  # try: practice prompt; check: a question to ask yourself
     out = {"steps": [{k: s[k] for k in keys if k in s} for s in b["steps"]]}
     if b.get("check_label"):   # label for the check line (default on the page: "Now question it")
         out["check_label"] = b["check_label"]
