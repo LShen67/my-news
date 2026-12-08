@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-08T16:04+00:00",
+ "updated": "2026-12-08T17:13+00:00",
  "sections": [
   {
    "name": "1. AI and credit news",
@@ -86,6 +86,15 @@
     {
      "items": [
       {
+       "title": "World on borrowed time with AI safety, Microsoft warns",
+       "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News",
+       "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+       "time": "2026-12-08T16:51:37+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "Fintech Leaders Warn AI Risks Accelerating Financial Exclusion Over Fairer Lending",
        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNUlHS0swU2VSSWgtVER5UkdOc1Y2LUgzM2daTkRkdS1HUlJjWmhVVnlVMXZwOG9ZeE1RTHZCaGo3MlppREFJUmllYktzU2k1OUN2S3pYLVhHcG9INDNnT3NiY3doYWhoR2NVMVdQMDlqeFFuRnpDWW5ZMHM2cjRJaTZKT0NPTlhsZ2hkSk9rMW1IdlN6enpBbFNnNkxtLUpEa3VSVjE4WjVvSFU?oc=5",
        "source": "FF News",
@@ -110,7 +119,8 @@
        "summary": "",
        "time": "2026-12-02T08:24:01+00:00",
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "Regulation & consumer credit",
