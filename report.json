@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-08T13:35+00:00",
+ "updated": "2026-12-08T15:02+00:00",
  "sections": [
   {
    "name": "1. AI and credit news",
@@ -23,15 +23,6 @@
     {
      "items": [
       {
-       "title": "Worrying trend? AI encryption risks prompt UK consumers to open backup bank accounts, GlobalData finds",
-       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMDcwcWJSWGRKMmVNUmx5RXd5TjM0NGdvOUdUbGlSRlVndVJCRHFUam9JYU5EcUxVVGpjNHJpSjJna2VTSzRfaFBSallNSXRBY1V0QXA1bkJ3RzhXYXUyX3pxREYtVmppcVBxamFfZHlWU3BoUjdzZ0FtVTd4WThHOUl0TWxmLXZqeWhMcFpHeFNpZjljTm9QQ2ZFc1BDTlJOWFBHbmc5dTM4d28yWHJhME9tbTdKQmdUVUdsUXVpQzRuaVdHbVZkZ2FPaXhmMmhwLUNtcktjT01xWjRDNnpUTA?oc=5",
-       "source": "Cape Argus",
-       "summary": "",
-       "time": "2026-12-07T01:37:01+00:00",
-       "outlets": 3,
-       "new": true
-      },
-      {
        "title": "Open second bank account in case of cyberattacks, AI minister urges public",
        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOamxIaHkyZEtIb3VOdGRBMzV4TVRwcEcyZWlzWmhQQUFQNXQ2SHVuQ080aHdLcmZodlJDNlFHWGVyWVAzUnUyOEc4MU81cFNkdjNKNkdpLUxDQU5pMkZad05xZ3BQcTNSNldaVmkwN0xpM3hUWEU2Tl9IS1NSVFJlQjlNdkV1NEN5Y0FHU0c4QlBHTE5SOVc4cFBJZ3Y3aHJzUm9PaXpUWQ?oc=5",
        "source": "The Times",
@@ -46,6 +37,15 @@
        "source": "FF News",
        "summary": "",
        "time": "2026-12-08T08:04:43+00:00",
+       "outlets": 2,
+       "new": true
+      },
+      {
+       "title": "Worrying trend? AI encryption risks prompt UK consumers to open backup bank accounts, GlobalData finds",
+       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMDcwcWJSWGRKMmVNUmx5RXd5TjM0NGdvOUdUbGlSRlVndVJCRHFUam9JYU5EcUxVVGpjNHJpSjJna2VTSzRfaFBSallNSXRBY1V0QXA1bkJ3RzhXYXUyX3pxREYtVmppcVBxamFfZHlWU3BoUjdzZ0FtVTd4WThHOUl0TWxmLXZqeWhMcFpHeFNpZjljTm9QQ2ZFc1BDTlJOWFBHbmc5dTM4d28yWHJhME9tbTdKQmdUVUdsUXVpQzRuaVdHbVZkZ2FPaXhmMmhwLUNtcktjT01xWjRDNnpUTA?oc=5",
+       "source": "Cape Argus",
+       "summary": "",
+       "time": "2026-12-07T01:37:01+00:00",
        "outlets": 2,
        "new": true
       }
@@ -257,6 +257,15 @@
     {
      "items": [
       {
+       "title": "Equifax buys Mexico’s Círculo de Crédito for $750M By Investing.com",
+       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWU15ZVBHVHRvTVJSbGZRSmlwOVFLYmV4RFZXMlFTSWFRMkhhVm5EV0xHVDkxeXU4cDRDUjdTOUZYUTVJMllLZ3FCbzJ5emdOQlNwbWR1aFhsWlBYVUhIY0h2RHpjYTRQVGFDMXNsTk5ZODk4S1N6dl9FcWZwMnplWHJzcXJWeXRUMmhUU1Y5QWVDRU5LS0loNkFQQy1aMW83NVdNcWdOUk9pTXYtcVE?oc=5",
+       "source": "Investing.com UK",
+       "summary": "",
+       "time": "2026-12-07T21:22:00+00:00",
+       "outlets": 3,
+       "new": false
+      },
+      {
        "title": "Equifax UK and ClearScore add rental data to credit files",
        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQlhvSGJ0ZkJGZDF1dlhWVjY3emZldVJrd0hsRlBHRC1yRUk2dFFyVXhZMEctOUloYm5LUDE5bUFZXzJqUnIxTWVMRjNydVkyT0FzSmE3dlEwYmxwNkwzdVRUM2N2eTZ2VE1lMS1zeWFrTV9Nc0RlZDZBeXloSFZFM1U2aXo3aEFhSUFKb2c0b0RSTHA3?oc=5",
        "source": "The Fintech Times",
@@ -266,20 +275,11 @@
        "new": false
       },
       {
-       "title": "Equifax buys Mexico’s Círculo de Crédito for $750M By Investing.com",
-       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWU15ZVBHVHRvTVJSbGZRSmlwOVFLYmV4RFZXMlFTSWFRMkhhVm5EV0xHVDkxeXU4cDRDUjdTOUZYUTVJMllLZ3FCbzJ5emdOQlNwbWR1aFhsWlBYVUhIY0h2RHpjYTRQVGFDMXNsTk5ZODk4S1N6dl9FcWZwMnplWHJzcXJWeXRUMmhUU1Y5QWVDRU5LS0loNkFQQy1aMW83NVdNcWdOUk9pTXYtcVE?oc=5",
-       "source": "Investing.com UK",
+       "title": "Experian target raised by RBC as AI growth strengthens outlook",
+       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYkhnTmlGWHJrV3BwVUJYYjd4OTVPNkVaZDByM0xlelRwQzU5TWhtN0s3WXpvNWN4Uzl4VlQ5YS04Tnp3bU00RHpWUE94VVlfeUx4anRtUjRwTmxYNkJuNjAySXFMMmVuaTlJMTlRa1hTT01Sb2FiZWo1c3FnWFBzaUhVWWo?oc=5",
+       "source": "Yahoo Finance UK",
        "summary": "",
-       "time": "2026-12-07T21:22:00+00:00",
-       "outlets": 1,
-       "new": false
-      },
-      {
-       "title": "Equifax Completes Acquisition of Círculo de Crédito",
-       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQd1BSZ2xna1ltdXM2Q3FVbVFPa1JBYWdrTktNTWVCZXBTMHhZa2xCbnZ5TE85cWdRZWlJdy1vYnE0Sl9TUGtOVVVOV0RVUkJXWUJ3NkttN29rLTNfS2o5SnF2WnlWZ1VtLTJpRTRkcjZpR0ZoeTVwbE9GMW1JSXNlMnFxV2haSUxSSVE0TzlPcEpmZllGMjlB?oc=5",
-       "source": "Quantisnow",
-       "summary": "",
-       "time": "2026-12-08T04:57:18+00:00",
+       "time": "2026-12-08T14:30:00+00:00",
        "outlets": 1,
        "new": true
       }
@@ -607,6 +607,12 @@
        "link": "https://www.youtube.com/watch?v=gYVEQWkpIMA",
        "time": "2026-12-06T15:27:19+00:00",
        "channel": "FORMULA 1"
+      },
+      {
+       "title": "Top 10 Onboards | 2026 Abu Dhabi Grand Prix | Qatar Airways",
+       "link": "https://www.youtube.com/watch?v=tanMSD59hc8",
+       "time": "2026-12-08T15:00:39+00:00",
+       "channel": "FORMULA 1"
       }
      ],
      "video": {
@@ -826,6 +832,15 @@
     {
      "items": [
       {
+       "title": "FTSE 100 hits record intraday high ahead of central bank decisions",
+       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeFNXZTJ2VlZ0di1jbE9BbExOT1FhOHJBUzBDazlGU1h6dkd2SVNFb0xPcVh2T0JhaWMwcktiMk1YNXJpQlVYcUhwT3hOSUZGMnYtSkVXZzZ3NEc3UXJBUkJuVmdBSDQzRUlfU3RkYWtHcnBSTGY3VGhSMDNTUmpnUXFyRU1jSTZUekYtOVRIVTVCRjFPdDJXSWtZckF2TXRNalN1UmhTWHlYUnQ0MUE4QVdXdlFQSlFSNGkw?oc=5",
+       "source": "Reuters",
+       "summary": "",
+       "time": "2026-12-07T17:48:24+00:00",
+       "outlets": 3,
+       "new": false
+      },
+      {
        "title": "FTSE 100 flat as banks, miners offset consumer staples ahead of Fed decision",
        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYWJnNzRORjZIRURteHRYMS1zUThlOVg3aFFVVTFiUmtSWW1faHJWNC1HbFVndW9CelVJVTFPeW10Nk9LQV9wb1pmWXh2TjQ4aFFlbEg2X21mcW9WeXB4VWtRcmNDTlptNHlIdk02UzdXSTVlUTRrUlNwcGVPTWJXMHA3cGF0V2Y3M2VGYjhESS1oUWUzc2FRT3JYM1FxalNmMjNiTXNQUUh6VDlhSGhZSXZSNGI?oc=5",
        "source": "Reuters",
@@ -835,20 +850,11 @@
        "new": true
       },
       {
-       "title": "FTSE 100 hits record intraday high ahead of central bank decisions",
-       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeFNXZTJ2VlZ0di1jbE9BbExOT1FhOHJBUzBDazlGU1h6dkd2SVNFb0xPcVh2T0JhaWMwcktiMk1YNXJpQlVYcUhwT3hOSUZGMnYtSkVXZzZ3NEc3UXJBUkJuVmdBSDQzRUlfU3RkYWtHcnBSTGY3VGhSMDNTUmpnUXFyRU1jSTZUekYtOVRIVTVCRjFPdDJXSWtZckF2TXRNalN1UmhTWHlYUnQ0MUE4QVdXdlFQSlFSNGkw?oc=5",
-       "source": "Reuters",
-       "summary": "",
-       "time": "2026-12-07T17:48:24+00:00",
-       "outlets": 2,
-       "new": false
-      },
-      {
        "title": "FTSE 100 today: Stocks slide as MidEast risks weigh despite in-line U.S. inflation",
        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYW1zYTRVRDhEZjRSbmU5RnpycGtjdG5xRW9TTVJCbV9zVmgxRzEwNlpxMl9VVFVlUEptdXRlR0FxQkNDdGExN1Zhem9VdVUtUkNBRm4wNmwtRVFKaklRRU9CSUdQZnV4NWhtd0dKalJ5dFBHWjF3NUQyUmVMbEYyWWRHMmpmUHZtWEFyT3oybXhjYWdudXh5R1ZKY2tqZTJrbXlJRnhIUmFZMTFtY1hBN1FLYlhvS3BXREtDbA?oc=5",
        "source": "Investing.com UK",
        "summary": "",
-       "time": "2026-12-07T20:58:17+00:00",
+       "time": "2026-12-08T08:26:00+00:00",
        "outlets": 1,
        "new": false
       }
