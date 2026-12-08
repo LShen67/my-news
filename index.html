@@ -121,7 +121,7 @@
   .learn-box.all-done .step, .learn-box.all-done .note { display: none; }
   .learn-box.all-done.unfold .step { display: table; }
   .learn-box.all-done.unfold .note { display: block; }
-  /* Learn and C-suite sub-tabs: All, then one per area; tap one to see only that area (a finished area shows its lessons again) */
+  /* Learn and Career sub-tabs: All, then one per area; tap one to see only that area (a finished area shows its lessons again) */
   .sub-nav { margin: 6px 0 4px; }
   .sub-nav button { font: inherit; font-size: 14px; font-weight: 600; border: 1px solid #888888; border-radius: 999px; background: none; color: inherit;
                     padding: 6px 12px; margin: 0 6px 6px 0; cursor: pointer; }
@@ -253,7 +253,7 @@
       .tick { width: 44px; }
       .tick button { width: 32px; height: 32px; }
       .try { padding: 8px 14px; }
-      /* Installed app: bottom tabs (News, Money, Price watch, Learn, C-suite), each its own screen */
+      /* Installed app: bottom tabs (News, Money, Price watch, Learn, Career), each its own screen */
       .app .app-nav { display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 10; background: var(--card); border-top: 1px solid var(--line);
                       padding: 8px 4px calc(10px + env(safe-area-inset-bottom)); }
       .app-nav a { flex: 1 1 0; display: flex; flex-direction: column; align-items: center; gap: 4px; position: relative; font-size: 12px; font-weight: 600;
@@ -272,7 +272,7 @@
       .etf { font-size: 14px; }
       .etf .num { padding-left: 6px; }
     }
-    /* Installed app on a phone, tablet or computer (e.g. Chromebook): News, Money, Price watch, Learn and C-suite are separate screens */
+    /* Installed app on a phone, tablet or computer (e.g. Chromebook): News, Money, Price watch, Learn and Career are separate screens */
     @media all {
       .app.scr-news #report > [data-screen="money"], .app.scr-news #report > [data-screen="watch"], .app.scr-news #report > [data-screen="learn"],
       .app.scr-news #report > [data-screen="board"],
@@ -365,9 +365,9 @@
     <a href="./?screen=money" data-go="money"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M14.5 8.6A2.6 2.6 0 0 0 10 10.3V16M8.5 12.6h4.6M8.5 16h7"/></svg><span>Money</span></a>
     <a href="./?screen=watch" data-go="watch"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h8l10 10-8 8L3 11V3z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg><span>Price watch</span><b class="app-badge" id="watchBadge" style="display:none"></b></a>
     <a href="./?screen=learn" data-go="learn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5L2 9z"/><path d="M6 11.5V16c3.5 3 8.5 3 12 0v-4.5"/><path d="M22 9v5"/></svg><span>Learn</span><b class="app-badge info" id="learnBadge" style="display:none"></b></a>
-    <a href="./?screen=board" data-go="board"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8.5 7V5.5A1.5 1.5 0 0 1 10 4h4a1.5 1.5 0 0 1 1.5 1.5V7M3 12.5h18"/></svg><span>C-suite</span><b class="app-badge info" id="boardBadge" style="display:none"></b></a>
+    <a href="./?screen=board" data-go="board"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8.5 7V5.5A1.5 1.5 0 0 1 10 4h4a1.5 1.5 0 0 1 1.5 1.5V7M3 12.5h18"/></svg><span>Career</span><b class="app-badge info" id="boardBadge" style="display:none"></b></a>
   </nav>
-  <footer>Sources: FCA, Bank of England, BBC, MoneySavingExpert, The Guardian, Sky Sports, Autosport, Motorsport.com, MyLondon, Evening Standard, Nottingham Post, Landlord Today and Property Industry Eye feeds, plus Google News search, Bank of England yield curves (OIS spot curve), HM Land Registry Price Paid Data (© Crown copyright, OGL v3.0) with EPC room counts. Learn Claude lessons come from Claude Academy, Anthropic and Claude's YouTube channel. C-suite lessons lead with short, direct pieces, starting with Deepali Vyas's The Elite Edge newsletter, then IMD, Harvard Business School, Board Intelligence, ICAEW, the Good Governance Institute, GOV.UK, the FCA, Nurole, Odgers, McKinsey, Stanford GSB and MIT Sloan; the reading comes from The Elite Edge, Board Agenda and MIT Sloan Management Review feeds. Headlines link to the original articles. AI summaries are written by Google Gemini, or by Claude when Gemini is unavailable. Tap ✦ Claude under a story for a 3-bullet summary in Claude. Updated every morning, then hourly until late evening. Also: <a href="chess/">Chess Coach</a> (your games, mistakes and puzzles, no ads).</footer>
+  <footer>Sources: FCA, Bank of England, BBC, MoneySavingExpert, The Guardian, Sky Sports, Autosport, Motorsport.com, MyLondon, Evening Standard, Nottingham Post, Landlord Today and Property Industry Eye feeds, plus Google News search, Bank of England yield curves (OIS spot curve), HM Land Registry Price Paid Data (© Crown copyright, OGL v3.0) with EPC room counts. Learn Claude lessons come from Claude Academy, Anthropic and Claude's YouTube channel. Career lessons lead with short, direct pieces, starting with Deepali Vyas's The Elite Edge newsletter, then IMD, Harvard Business School, Board Intelligence, ICAEW, the Good Governance Institute, GOV.UK, the FCA, Nurole, Odgers, McKinsey, Stanford GSB and MIT Sloan; the reading comes from The Elite Edge, Board Agenda and MIT Sloan Management Review feeds. Headlines link to the original articles. AI summaries are written by Google Gemini, or by Claude when Gemini is unavailable. Tap ✦ Claude under a story for a 3-bullet summary in Claude. Updated every morning, then hourly until late evening. Also: <a href="chess/">Chess Coach</a> (your games, mistakes and puzzles, no ads).</footer>
 </div>
 <script>
 (function () {
@@ -512,7 +512,7 @@
     for (var i = 0; i < t.length; i++) { h += '<li>' + esc(t[i]) + '</li>'; }
     return h + '</ul>';
   }
-  function stepRow(s, n, label) {  // label: the check line's lead-in ("Now question it" for Claude, "Reflect" for C-suite)
+  function stepRow(s, n, label) {  // label: the check line's lead-in ("Now question it" for Claude, "Reflect" for Career)
     var done = !!LEARNED[s.link], t = parseIso(s.date), fresh = t && new Date().getTime() - t < 7 * 86400000;
     var parts = [s.source, s.kind, s.length, s.date ? (s.source === 'Claude Academy' ? 'found ' : '') + day(s.date) : ''], meta = [];
     for (var pi = 0; pi < parts.length; pi++) { if (parts[pi]) { meta.push(esc(parts[pi])); } }
@@ -536,7 +536,7 @@
     }
   }
   function byClass(c) { return $('report').getElementsByClassName ? $('report').getElementsByClassName(c) : []; }
-  // Learn and C-suite sub-tabs (All, then one per area). The one you pick is kept until the app is closed.
+  // Learn and Career sub-tabs (All, then one per area). The one you pick is kept until the app is closed.
   var AREA = {};
   try { AREA = JSON.parse(sessionStorage.getItem('mynews.area') || '{}') || {}; } catch (e) { AREA = {}; }
   function subBtn(area, label) { return '<button type="button" data-sub="' + area + '" aria-pressed="false">' + esc(label) + '</button>'; }
@@ -572,7 +572,7 @@
     if (jump && APP && (window.pageYOffset || 0) > 0) { window.scrollTo(0, 0); }  // in the app: the start of the area, under the screen title
   }
   function trackId(base, t) { return t === 'learn' ? base : base + '-' + t; }  // Learn Claude keeps its old ids (learnProgress, upNext)
-  // For each set of lessons (Learn Claude, C-suite): the done count and the Up next card. Then folding finished boxes and refilling "New to try"
+  // For each set of lessons (Learn Claude, Career): the done count and the Up next card. Then folding finished boxes and refilling "New to try"
   function learnProgress() {
     var tracks = [], seenT = {};
     for (var i = 0; i < LEARN_STEPS.length; i++) { if (!seenT[LEARN_STEPS[i].track]) { seenT[LEARN_STEPS[i].track] = 1; tracks.push(LEARN_STEPS[i].track); } }
@@ -673,7 +673,7 @@
     return h;
   }
 
-  function block(b, area) {  // area: the box's place in its section (used by the Learn and C-suite sub-tabs)
+  function block(b, area) {  // area: the box's place in its section (used by the Learn and Career sub-tabs)
     var secBox = '';
     var h = '<div class="block' + (b.type === 'learn' ? ' learn-box' : '') + '"' + (area !== undefined ? ' data-area="' + area + '"' : '') + '><h3>' + esc(b.name);
     if (b.ai_summary && b.ai_summary.length && !b.error) {
@@ -900,7 +900,7 @@
   // The screen is in the address (?screen=money / watch / learn / board), so the icon's long-press shortcuts and the Back button work.
   var APP = /[?&]app=1/.test(location.search) || navigator.standalone === true ||
     !!(window.matchMedia && (matchMedia('(display-mode: standalone)').matches || matchMedia('(display-mode: fullscreen)').matches));
-  var SCREEN = 'news', SCROLL = {}, TITLES = { news: 'News', money: 'Money', watch: 'Price watch', learn: 'Learn Claude', board: 'C-suite & board' };
+  var SCREEN = 'news', SCROLL = {}, TITLES = { news: 'News', money: 'Money', watch: 'Price watch', learn: 'Learn Claude', board: 'Career' };
   function screenFromUrl() { var m = /[?&]screen=(\w+)/.exec(location.search); return m && TITLES[m[1]] ? m[1] : 'news'; }
   function screenUrl(s) {
     var q = location.search.replace(/[?&]screen=\w+/g, '').replace(/^&/, '?');
@@ -947,7 +947,7 @@
   var SHOWN = null;  // today's report, so a progress link pasted into an open tab still works
   var SEC_SCREEN = [];  // which app screen each section is on (news, money, watch, learn or board)
   function setBadge(id, n) { var b = $(id); if (b) { b.innerHTML = n ? String(n) : ''; b.style.display = n ? '' : 'none'; } }
-  function newsBadge() {  // app tabs: NEW stories on the News (and C-suite) screens you haven't opened or swiped away
+  function newsBadge() {  // app tabs: NEW stories on the News (and Career) screens you haven't opened or swiped away
     if (!SHOWN) { return; }
     var n = 0, nb = 0;
     for (var i = 0; i < SHOWN.sections.length; i++) {
@@ -996,7 +996,7 @@
     // Today's tips go at the end of Learn Claude (older reports without it: first box of the AI section)
     var learnSec = -1, hasTips = data.tips && (data.tips.claude || data.tips.ai);
     for (var q = 0; q < data.sections.length; q++) {
-      if (data.sections[q].screen) { continue; }  // lessons with their own screen (C-suite) aren't Learn Claude
+      if (data.sections[q].screen) { continue; }  // lessons with their own screen (Career) aren't Learn Claude
       for (var qb = 0; qb < data.sections[q].blocks.length; qb++) { if (data.sections[q].blocks[qb].type === 'learn') { learnSec = q; } }
     }
     for (var i = 0; i < data.sections.length; i++) {
@@ -1010,7 +1010,7 @@
         if (s.blocks[sb].type === 'prices') { secStamp = '<span class="stamp" id="stampMoney">News ' + stamp(data.updated).toLowerCase() + '</span>'; }
         if (s.blocks[sb].type === 'learn') { secStamp = '<span class="stamp" id="' + trackId('learnProgress', TRACK) + '"></span>'; }
       }
-      // Installed app: Money, Price watch, Learn and C-suite are separate screens (bottom tabs); everything else is the News screen
+      // Installed app: Money, Price watch, Learn and Career are separate screens (bottom tabs); everything else is the News screen
       var scr = s.screen && TITLES[s.screen] ? s.screen : i === learnSec ? 'learn' : 'news';
       for (var wsb = 0; wsb < s.blocks.length; wsb++) { if (s.blocks[wsb].type === 'watchlist') { scr = 'watch'; } else if (s.blocks[wsb].type === 'prices') { scr = 'money'; } }
       SEC_SCREEN[i] = scr;
@@ -1048,7 +1048,7 @@
     $('report').innerHTML = h;
     showVideos();
     learnProgress();
-    var rkids = $('report').childNodes;  // Learn and C-suite: back on the sub-tab you picked (e.g. after the hourly refresh)
+    var rkids = $('report').childNodes;  // Learn and Career: back on the sub-tab you picked (e.g. after the hourly refresh)
     for (var rk = 0; rk < rkids.length; rk++) { var rtr = rkids[rk].getAttribute && rkids[rk].getAttribute('data-track'); if (rtr) { setArea(rkids[rk], AREA[rtr] || 'all', false); } }
     eventBanner(data);
     $('secNav').innerHTML = nav;
@@ -1573,7 +1573,7 @@
       learnProgress();
       return;
     }
-    if (el && el.getAttribute && el.getAttribute('data-sub')) {  // a Learn or C-suite sub-tab: show only that area
+    if (el && el.getAttribute && el.getAttribute('data-sub')) {  // a Learn or Career sub-tab: show only that area
       if (el.parentNode && el.parentNode.parentNode) { setArea(el.parentNode.parentNode, el.getAttribute('data-sub'), true); }
       return;
     }
