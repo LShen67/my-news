@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-08T02:07+00:00",
+ "updated": "2026-12-08T07:59+00:00",
  "sections": [
   {
    "name": "1. AI and credit news",
@@ -32,22 +32,22 @@
        "new": false
       },
       {
-       "title": "UK’s ClearScore to Roll Out AI Agents to Help Users Tap Credit",
-       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON0ozcDkzeVYtR1k1MEZiMHFKb2kxVjdIT05obHhVT0tqSFFsQ3JGc0ticy1vN2VpOUFULVNvTEZ6ckVBUHBXMTJXMEZmMmpSb01FSS11MjFtTWtjaDRxS09JYnVCWXIzOWcxVWdHUk9KbEZDT2Z6dEFlSllTM1ZDRTQzc2pnWDdLcGd4ODVrb2Npai1YaWdnWnNqMDlNdDN1VUJhcDJwZ2dJSWdWWEpKdl9OOA?oc=5",
-       "source": "Bloomberg.com",
-       "summary": "",
-       "time": "2026-12-01T07:00:00+00:00",
-       "outlets": 2,
-       "new": false
-      },
-      {
        "title": "Worrying trend? AI encryption risks prompt UK consumers to open backup bank accounts, GlobalData finds",
-       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZGxhVWhWZEIxMklMUnFWOGZ0bFFGdG5DaDNyTGUzRmVTWkNuQnpkY2huZnV0TDJPZVV4aGV6Q3FoZS1WSXlxY0ZaQmxHZmNIU1p5eUtRTk9uYVRBVzcyQmJVZ1hSeXFNaDAyQ01hZENJU1JsRml2NjRMdkJ4TFc5SnJTbVkzRTJTeFVZRFhGS1dpRXY4aExZTFlfWFZaTFl5eFRLbU1ITzNWVG1GZWZKRXVEX21famV1blZ4eGp6S0FxSEt3M2d5b3dKSDhOUkxtTmg4SjZ5N19SaHFCbXVGdQ?oc=5",
-       "source": "dailynews.co.za",
+       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMDcwcWJSWGRKMmVNUmx5RXd5TjM0NGdvOUdUbGlSRlVndVJCRHFUam9JYU5EcUxVVGpjNHJpSjJna2VTSzRfaFBSallNSXRBY1V0QXA1bkJ3RzhXYXUyX3pxREYtVmppcVBxamFfZHlWU3BoUjdzZ0FtVTd4WThHOUl0TWxmLXZqeWhMcFpHeFNpZjljTm9QQ2ZFc1BDTlJOWFBHbmc5dTM4d28yWHJhME9tbTdKQmdUVUdsUXVpQzRuaVdHbVZkZ2FPaXhmMmhwLUNtcktjT01xWjRDNnpUTA?oc=5",
+       "source": "Cape Argus",
        "summary": "",
-       "time": "2026-12-07T00:08:54+00:00",
+       "time": "2026-12-07T01:37:01+00:00",
        "outlets": 2,
        "new": true
+      },
+      {
+       "title": "UK regulator warns AI models may break banks’ encryption",
+       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZkFmS3NDTVV4S1JDUVBkcHROQktBemhCSWJkWDJxNE41VjIyeDFhYmlHbURGYjBDSGgwc09rWUM5WG9KbkRneERhWTJ5aEV3aUJQVFpBSFNYQlVST3EydkxZZENGRFdocF9qQXFQc0twdHNkbHFkU1Q0UjRiZGNjb2xudXJiMm1jbF8tdEN3QUduTjl6SFE?oc=5",
+       "source": "American Banker",
+       "summary": "",
+       "time": "2026-12-02T18:31:40+00:00",
+       "outlets": 2,
+       "new": false
       }
      ],
      "name": "AI in lending & fintech",
@@ -229,12 +229,12 @@
        "new": false
       },
       {
-       "title": "Experian Credit Report Now Easily Accessible to Maybank Customers in Malaysia via MAE App",
-       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRmJtZ0ZraEVma0I2UTZjaVhhb085X2lidG4tSmpfelNWakNvRXhHQ29fbkJyUURZNkFiaU50SGNncTVIN296OEZmSXpvbEdsampNdXBSMmg2ZzVOaUJ1R0ROTTZkX25hSE5LX1AxMDZvOE9ScXpHdzROTHV2VFFURGctTTdRY240YnJxbG9iNUxtdU5DRHRiRHpyQlI0ZVQ5Qzc3RlNCdE9ER0JZUnFfNHFqNXZrVDZON3lfQWR1Q1lLSkpheGVzRXpoUUdEdjIyNEhseDk0T2dYaTdEeTFR?oc=5",
-       "source": "Alvinology",
+       "title": "Experian Brings Credit Reports to Maybank’s MAE App",
+       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLUgzWnkwZmNiekE3Ul93Vmw2VFBNSHRCY2w1Nk5wa3Nub3hvNnpjU2xjYWhrczlyYmZwQ2RRdkZlOU1WVGo2MUpMWF84eXJnaS02QkpreXlVQkdtbHlvQmVDZm9mR0R2MHlUMVhWWWptWWpHN09uWXJRU2pNaHF5NmFLS3ZOQ0JKQmFnUXZ6b0xCLUtC?oc=5",
+       "source": "Fintech News Malaysia",
        "summary": "",
-       "time": "2026-12-06T23:45:00+00:00",
-       "outlets": 1,
+       "time": "2026-12-08T06:26:11+00:00",
+       "outlets": 3,
        "tag": "Experian",
        "new": false
       },
@@ -265,15 +265,6 @@
        "new": false
       },
       {
-       "title": "Equifax $100M credit score settlement: who qualifies by Dec. 28",
-       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV2NjUDhDUExBNE5EemJHdUpoS2E2TlhtXzJFaFJpRExFM3BqZ3ZQY294X2hZbEEtVDJlYjZuZm9MbWxoYlJaaFcxc2NCV0hrdkZiTDM1RGtjZ192eUNRSElzbkZDT3NOaG43UFFFOW1MVDl6QXkybTFaV3FfcXBYZzY3eVhKQjFX?oc=5",
-       "source": "MLQ.ai",
-       "summary": "",
-       "time": "2026-12-06T19:17:06+00:00",
-       "outlets": 2,
-       "new": false
-      },
-      {
        "title": "Equifax buys Mexico’s Círculo de Crédito for $750M By Investing.com",
        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWU15ZVBHVHRvTVJSbGZRSmlwOVFLYmV4RFZXMlFTSWFRMkhhVm5EV0xHVDkxeXU4cDRDUjdTOUZYUTVJMllLZ3FCbzJ5emdOQlNwbWR1aFhsWlBYVUhIY0h2RHpjYTRQVGFDMXNsTk5ZODk4S1N6dl9FcWZwMnplWHJzcXJWeXRUMmhUU1Y5QWVDRU5LS0loNkFQQy1aMW83NVdNcWdOUk9pTXYtcVE?oc=5",
        "source": "Investing.com UK",
@@ -281,6 +272,15 @@
        "time": "2026-12-07T21:22:00+00:00",
        "outlets": 2,
        "new": false
+      },
+      {
+       "title": "Equifax Completes Acquisition of Círculo de Crédito",
+       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQd1BSZ2xna1ltdXM2Q3FVbVFPa1JBYWdrTktNTWVCZXBTMHhZa2xCbnZ5TE85cWdRZWlJdy1vYnE0Sl9TUGtOVVVOV0RVUkJXWUJ3NkttN29rLTNfS2o5SnF2WnlWZ1VtLTJpRTRkcjZpR0ZoeTVwbE9GMW1JSXNlMnFxV2haSUxSSVE0TzlPcEpmZllGMjlB?oc=5",
+       "source": "Quantisnow",
+       "summary": "",
+       "time": "2026-12-08T04:57:18+00:00",
+       "outlets": 1,
+       "new": true
       }
      ],
      "name": "Credit bureaus",
@@ -307,11 +307,11 @@
        "new": false
       },
       {
-       "title": "Token.io report finds UK charities could save £38m a year by adopting Pay by Bank",
-       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRGlVT2h0MUpaS2hGS0ExMURVREpwSl9EbF9HVUxmM2RRUWNlaWEwRVpjX05GX0ZEbjk4MTBGbWNXRGVTTG1WckNTemhJaEhrNlRWWmZNaXVFdG1ZbTMyY1dKeG1SLW9MLS1LWmxQSk1yY3FHNUxFVFN3THMwY3Qxd1J6aFBwSGltcmJSNkJqa1RKeUJLRXo5Ml85aUFhVXJvei1ya0RQMU55MV9iazNNblRpXzFwWTM3M0E?oc=5",
+       "title": "NatWest warns Open Banking needs fairer risk and reward model to drive investment",
+       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPY3dGdnkzRnpMT0dHTnFhZUdZdFgxemhPRHhKQ19samI2TldlRy13cGcydm9Zd0Z6YTR5eE1kZmFoWEVlTUNaRXR0Z3FnUTVYdmdRYkNfR285WjdlNko0dU5rMm41SG1YRUgwZTRWb2psUDdRVGM0b0lCWGZDcHBZVlNjWmtNRmNmU0x3cG1PYXVzcVRGT2tfMWtHR2ZmN0VTX2J4aklSM2NQZmVSQXVGbjhkSW1FRGotUUQ0?oc=5",
        "source": "Open Banking Expo",
        "summary": "",
-       "time": "2026-12-02T14:02:59+00:00",
+       "time": "2026-12-02T11:02:59+00:00",
        "outlets": 1,
        "new": false
       }
@@ -393,7 +393,7 @@
        "link": "https://www.standard.co.uk/news/london/oxford-street-pedestrianisation-chaos-buses-crowding-b1308001.html",
        "source": "Evening Standard",
        "summary": "One of London’s biggest shake-ups in years is being tested in the build-up to Christmas",
-       "time": "2026-12-07T17:45:00+00:00",
+       "time": "2026-12-08T06:08:40+00:00",
        "outlets": 1,
        "new": false
       },
@@ -681,7 +681,7 @@
    "name": "4. Short-term interests",
    "blocks": [
     {
-     "updated": "2026-12-08T02:07+00:00",
+     "updated": "2026-12-08T07:59+00:00",
      "items": [
       {
        "id": "smeg-klf03",
@@ -702,7 +702,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-08T02:07+00:00",
+       "checked": "2026-12-08T07:59+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 109.48,
@@ -738,7 +738,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-08T02:07+00:00",
+       "checked": "2026-12-08T07:59+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 2399.0,
@@ -769,7 +769,7 @@
         "Reiss"
        ],
        "errors": [],
-       "checked": "2026-12-08T02:07+00:00",
+       "checked": "2026-12-08T07:59+00:00",
        "alerted_price": null,
        "history": {}
       },
@@ -792,7 +792,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-08T02:07+00:00",
+       "checked": "2026-12-08T07:59+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 60.0,
@@ -1551,5 +1551,18 @@
    "source": "https://genai.owasp.org/llmrisk/llm062025-excessive-agency/"
   }
  },
- "recap": null
+ "recap": null,
+ "briefing": {
+  "date": "2026-12-08",
+  "bullets": [
+   "A UK regulator has warned that AI models may break banks' encryption. (American Banker)",
+   "Fintech leaders warned that AI risks accelerating financial exclusion over delivering fairer lending. (FF News)",
+   "September UK credit card data will ring alarm bells for risk teams ahead of the festive season. (Quantisnow)",
+   "ClearScore has launched free rent reporting across all three UK credit bureaus. (The Fintech Times)",
+   "The Mayor and Westminster Council are at odds over making Regent Street traffic-free. (BBC)"
+  ],
+  "by": "gemini-3.6-flash",
+  "made": "2026-12-08T07:59+00:00"
+ },
+ "ai_model": "gemini-3.6-flash"
 }
