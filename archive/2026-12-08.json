@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-08T12:02+00:00",
+ "updated": "2026-12-08T13:17+00:00",
  "sections": [
   {
    "name": "1. AI and credit news",
@@ -1622,7 +1622,8 @@
        "summary": "With UK listings open to founder-led companies, boards can learn from the Gulf and European markets’ long experience of family control. The post What price succession in a…",
        "time": "2026-12-07T09:46:24+00:00",
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       },
       {
        "title": "News round-up: this week in governance",
@@ -1631,7 +1632,8 @@
        "summary": "A sample of responses to the modernising corporate reporting consultation: the Institute of Directors, ICAEW, ACCA and ICAS Scotland. The post News round-up: this week in…",
        "time": "2026-12-04T08:49:03+00:00",
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "Latest reading",
