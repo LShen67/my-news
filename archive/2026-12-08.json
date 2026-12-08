@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-08T10:11+00:00",
+ "updated": "2026-12-08T12:02+00:00",
  "sections": [
   {
    "name": "1. AI and credit news",
@@ -8,13 +8,23 @@
     {
      "items": [
       {
+       "title": "Anthropic Model 4: Inside the Unreleased Claude at 178.6",
+       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kQ3ZZNnhQVVIzUlFTNy1EdGVmdWNiTTNlRW1YR0stZmNFcmNGZVh1Q0RMd090V3BJSkx1eEV2QkcwclNKQW1ERjZCTm51ZGx5UzFlbzRiWWVuWnc5bG9tNjJ6Rk9SZzhtek1R?oc=5",
+       "source": "OrcaRouter",
+       "summary": "",
+       "time": "2026-12-05T02:07:56+00:00",
+       "outlets": 2,
+       "new": true
+      },
+      {
        "title": "Amazon launches new AI model to undercut Anthropic and OpenAI",
        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbF9oTnh2Q1hBVjZyQ1d4Y3UtWlVjRzJKTFBfaTAxUGdzaWdzeTZROGVkRlVwMWw5M2YxZFVxeEtGWnZ6ZlpubG1ULVdjRXFXV3ZWSExkMF9oOTdpTmFFc25uamR2TDZBZEpSSU5Sc1NpNk16Q1FOYUthNEppRlFLcVVsSUdGamlUMlFtTjdMUms0WDJDb0tIS0FONVZpZzlUMTFxV0kycG9uck0?oc=5",
        "source": "The Telegraph",
        "summary": "",
        "time": "2026-12-01T20:38:00+00:00",
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "Claude",
@@ -22,6 +32,15 @@
     },
     {
      "items": [
+      {
+       "title": "Worrying trend? AI encryption risks prompt UK consumers to open backup bank accounts, GlobalData finds",
+       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMDcwcWJSWGRKMmVNUmx5RXd5TjM0NGdvOUdUbGlSRlVndVJCRHFUam9JYU5EcUxVVGpjNHJpSjJna2VTSzRfaFBSallNSXRBY1V0QXA1bkJ3RzhXYXUyX3pxREYtVmppcVBxamFfZHlWU3BoUjdzZ0FtVTd4WThHOUl0TWxmLXZqeWhMcFpHeFNpZjljTm9QQ2ZFc1BDTlJOWFBHbmc5dTM4d28yWHJhME9tbTdKQmdUVUdsUXVpQzRuaVdHbVZkZ2FPaXhmMmhwLUNtcktjT01xWjRDNnpUTA?oc=5",
+       "source": "Cape Argus",
+       "summary": "",
+       "time": "2026-12-07T01:37:01+00:00",
+       "outlets": 3,
+       "new": true
+      },
       {
        "title": "Open second bank account in case of cyberattacks, AI minister urges public",
        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOamxIaHkyZEtIb3VOdGRBMzV4TVRwcEcyZWlzWmhQQUFQNXQ2SHVuQ080aHdLcmZodlJDNlFHWGVyWVAzUnUyOEc4MU81cFNkdjNKNkdpLUxDQU5pMkZad05xZ3BQcTNSNldaVmkwN0xpM3hUWEU2Tl9IS1NSVFJlQjlNdkV1NEN5Y0FHU0c4QlBHTE5SOVc4cFBJZ3Y3aHJzUm9PaXpUWQ?oc=5",
@@ -32,11 +51,11 @@
        "new": false
       },
       {
-       "title": "Worrying trend? AI encryption risks prompt UK consumers to open backup bank accounts, GlobalData finds",
-       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMDcwcWJSWGRKMmVNUmx5RXd5TjM0NGdvOUdUbGlSRlVndVJCRHFUam9JYU5EcUxVVGpjNHJpSjJna2VTSzRfaFBSallNSXRBY1V0QXA1bkJ3RzhXYXUyX3pxREYtVmppcVBxamFfZHlWU3BoUjdzZ0FtVTd4WThHOUl0TWxmLXZqeWhMcFpHeFNpZjljTm9QQ2ZFc1BDTlJOWFBHbmc5dTM4d28yWHJhME9tbTdKQmdUVUdsUXVpQzRuaVdHbVZkZ2FPaXhmMmhwLUNtcktjT01xWjRDNnpUTA?oc=5",
-       "source": "Cape Argus",
+       "title": "GoCardless and helloBill Launch UK’s First Consumer Agentic Payments for Household Bills",
+       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNlBOcHNUWGtoc3BPRi1TTkd0SzVFd3MtVlphampmSDlZNEFDZDJnRTg1cUFnVkFiNHhzMFdSN052alJFT1pUd29VYzdLRV9aZmYxLVpOeUNDWmMwclBqemdOcDFGbTNKcnBUX1VHMDBtbTR2Y3hsUVNnY2l0QzRaZTE3Z1hVSjFzNzRCbklRR1g1amE4bDNEcVIzRHYzRVVsS0ZvcmRB?oc=5",
+       "source": "FF News",
        "summary": "",
-       "time": "2026-12-07T01:37:01+00:00",
+       "time": "2026-12-08T08:04:43+00:00",
        "outlets": 2,
        "new": true
       },
@@ -47,7 +66,8 @@
        "summary": "",
        "time": "2026-12-02T18:31:40+00:00",
        "outlets": 2,
-       "new": false
+       "new": false,
+       "earlier": true
       },
       {
        "title": "UK’s ClearScore to Roll Out AI Agents to Help Users Tap Credit",
@@ -75,20 +95,20 @@
        "new": false
       },
       {
+       "title": "September UK Credit Card Data Will Ring Alarm Bells for Risk Teams Ahead of Festive Season",
+       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdGhSWFVPNU5xMmVwZVh6bUhxVzBaOGxYaVBPZGRNeFpKeTRmY2M4MXh4SmI3c1ZYZGQ0b0NBeHJBTUNqQkNNT2ktT3pNbEdacGw5dldoNkJhSlV4alVEcjh0bE9HSmJ4QkVCQ2lhajFUOWtHTDBPSGphNlF6bTRSRDdIbjdqaG1OMC1UcENmXzE?oc=5",
+       "source": "Yahoo Finance",
+       "summary": "",
+       "time": "2026-12-07T09:00:00+00:00",
+       "outlets": 1,
+       "new": false
+      },
+      {
        "title": "Mortgage lending slows",
        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ybTM5NG5ieE5qQ2xNaGJ1V01IbFNNVENmZnJPZE0xWl81Mkp1U29qTm9RLVFqQzJVUEpCVlVyR2dQRnlXb05sVFYzMDRabEVXbEVIY0pJejRadDhoeVZ0eFl5d3FfbVVlb2xFWUQtOWY?oc=5",
        "source": "Credit Connect",
        "summary": "",
        "time": "2026-12-02T08:24:01+00:00",
-       "outlets": 1,
-       "new": false
-      },
-      {
-       "title": "September UK Credit Card Data Will Ring Alarm Bells for Risk Teams Ahead of Festive Season",
-       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaVNqcHBlZTA5THNHeHB4M1kweEtHZ0VJcTc4M1l0cFhOSEZib0M4cXJPWVY2M3RROEJ6Mm1LZG9Fdlh2OHFicGM1Tl82a0NqNjZUNUlKQjJ5MmRwSmlQYTFMbEFNb3Z4aU1yQ195a1RYQUx2WWNCUWVXWUlfUWR2b09ETE8wUVQ1MzRRLVVmLW45M05sVEt4b1BYQ0wyOU0?oc=5",
-       "source": "Quantisnow",
-       "summary": "",
-       "time": "2026-12-07T11:04:39+00:00",
        "outlets": 1,
        "new": false
       }
@@ -114,7 +134,7 @@
        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQjJnbFdFdkpCZTdiUnVSRHlRdV9ZVFQ5WEYwaTNWaE5WUS1tZ2xmS2hqWFV1bEg1V3ZZTF8xOU02TzE0SEE4QnowY0dyQWtGLW4wb29tVENuYUxZd3JHZFRkaHFnVWRFT0JRZUNsbF8xcUlnMnduTTI2b0NFd28yT1owZllwMmw4SjVDc1Y4cWJQLWRYa3lvVQ?oc=5",
        "source": "The Intermediary",
        "summary": "",
-       "time": "2026-11-26T09:29:00+00:00",
+       "time": "2026-11-26T08:00:00+00:00",
        "outlets": 1,
        "older": true,
        "tag": "Zable (Lendable)",
@@ -292,7 +312,7 @@
        "source": "Investing.com UK",
        "summary": "",
        "time": "2026-12-07T21:22:00+00:00",
-       "outlets": 2,
+       "outlets": 1,
        "new": false
       },
       {
@@ -362,10 +382,10 @@
      "type": "feed"
     },
     {
-     "rate": 4.703,
-     "date": "2026-12-04",
-     "change_day_bp": -4.5,
-     "change_month_bp": -6.1,
+     "rate": 4.671,
+     "date": "2026-12-07",
+     "change_day_bp": -3.2,
+     "change_month_bp": -9.3,
      "month_start": "2026-12-01",
      "source": "Bank of England UK OIS (SONIA) spot curve, 2-year point",
      "link": "https://www.bankofengland.co.uk/statistics/yield-curves",
@@ -723,7 +743,7 @@
    "name": "4. Short-term interests",
    "blocks": [
     {
-     "updated": "2026-12-08T07:59+00:00",
+     "updated": "2026-12-08T12:02+00:00",
      "items": [
       {
        "id": "smeg-klf03",
@@ -744,7 +764,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-08T07:59+00:00",
+       "checked": "2026-12-08T12:02+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 109.48,
@@ -780,7 +800,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-08T07:59+00:00",
+       "checked": "2026-12-08T12:02+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 2399.0,
@@ -811,7 +831,7 @@
         "Reiss"
        ],
        "errors": [],
-       "checked": "2026-12-08T07:59+00:00",
+       "checked": "2026-12-08T12:02+00:00",
        "alerted_price": null,
        "history": {}
       },
@@ -834,7 +854,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-08T07:59+00:00",
+       "checked": "2026-12-08T12:02+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 60.0,
@@ -867,6 +887,24 @@
     {
      "items": [
       {
+       "title": "FTSE 100 flat as banks, miners offset consumer staples ahead of Fed decision",
+       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYWJnNzRORjZIRURteHRYMS1zUThlOVg3aFFVVTFiUmtSWW1faHJWNC1HbFVndW9CelVJVTFPeW10Nk9LQV9wb1pmWXh2TjQ4aFFlbEg2X21mcW9WeXB4VWtRcmNDTlptNHlIdk02UzdXSTVlUTRrUlNwcGVPTWJXMHA3cGF0V2Y3M2VGYjhESS1oUWUzc2FRT3JYM1FxalNmMjNiTXNQUUh6VDlhSGhZSXZSNGI?oc=5",
+       "source": "Reuters",
+       "summary": "",
+       "time": "2026-12-08T11:03:27+00:00",
+       "outlets": 2,
+       "new": true
+      },
+      {
+       "title": "FTSE 100 hits record intraday high ahead of central bank decisions",
+       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeFNXZTJ2VlZ0di1jbE9BbExOT1FhOHJBUzBDazlGU1h6dkd2SVNFb0xPcVh2T0JhaWMwcktiMk1YNXJpQlVYcUhwT3hOSUZGMnYtSkVXZzZ3NEc3UXJBUkJuVmdBSDQzRUlfU3RkYWtHcnBSTGY3VGhSMDNTUmpnUXFyRU1jSTZUekYtOVRIVTVCRjFPdDJXSWtZckF2TXRNalN1UmhTWHlYUnQ0MUE4QVdXdlFQSlFSNGkw?oc=5",
+       "source": "Reuters",
+       "summary": "",
+       "time": "2026-12-07T17:48:24+00:00",
+       "outlets": 2,
+       "new": false
+      },
+      {
        "title": "FTSE 100 today: Stocks slide as MidEast risks weigh despite in-line U.S. inflation",
        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYW1zYTRVRDhEZjRSbmU5RnpycGtjdG5xRW9TTVJCbV9zVmgxRzEwNlpxMl9VVFVlUEptdXRlR0FxQkNDdGExN1Zhem9VdVUtUkNBRm4wNmwtRVFKaklRRU9CSUdQZnV4NWhtd0dKalJ5dFBHWjF3NUQyUmVMbEYyWWRHMmpmUHZtWEFyT3oybXhjYWdudXh5R1ZKY2tqZTJrbXlJRnhIUmFZMTFtY1hBN1FLYlhvS3BXREtDbA?oc=5",
        "source": "Investing.com UK",
@@ -882,7 +920,8 @@
        "summary": "",
        "time": "2026-12-08T07:40:12+00:00",
        "outlets": 1,
-       "new": true
+       "new": true,
+       "earlier": true
       },
       {
        "title": "MARKETS LIVE: FTSE 100 faces cautious open as retail sales weaken",
@@ -891,7 +930,8 @@
        "summary": "",
        "time": "2026-12-08T07:02:00+00:00",
        "outlets": 1,
-       "new": true
+       "new": true,
+       "earlier": true
       },
       {
        "title": "FTSE 100 scales all-time high as defensive stocks cushion AI-led global tech rout",
