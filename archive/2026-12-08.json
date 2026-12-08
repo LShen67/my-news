@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-08T18:59+00:00",
+ "updated": "2026-12-08T20:05+00:00",
  "sections": [
   {
    "name": "1. AI and credit news",
@@ -944,24 +944,6 @@
     {
      "items": [
       {
-       "title": "FTSE 100 hits record intraday high ahead of central bank decisions",
-       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeFNXZTJ2VlZ0di1jbE9BbExOT1FhOHJBUzBDazlGU1h6dkd2SVNFb0xPcVh2T0JhaWMwcktiMk1YNXJpQlVYcUhwT3hOSUZGMnYtSkVXZzZ3NEc3UXJBUkJuVmdBSDQzRUlfU3RkYWtHcnBSTGY3VGhSMDNTUmpnUXFyRU1jSTZUekYtOVRIVTVCRjFPdDJXSWtZckF2TXRNalN1UmhTWHlYUnQ0MUE4QVdXdlFQSlFSNGkw?oc=5",
-       "source": "Reuters",
-       "summary": "",
-       "time": "2026-12-07T17:48:24+00:00",
-       "outlets": 3,
-       "new": false
-      },
-      {
-       "title": "FTSE 100 flat as banks, miners offset consumer staples ahead of Fed decision",
-       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYWJnNzRORjZIRURteHRYMS1zUThlOVg3aFFVVTFiUmtSWW1faHJWNC1HbFVndW9CelVJVTFPeW10Nk9LQV9wb1pmWXh2TjQ4aFFlbEg2X21mcW9WeXB4VWtRcmNDTlptNHlIdk02UzdXSTVlUTRrUlNwcGVPTWJXMHA3cGF0V2Y3M2VGYjhESS1oUWUzc2FRT3JYM1FxalNmMjNiTXNQUUh6VDlhSGhZSXZSNGI?oc=5",
-       "source": "Reuters",
-       "summary": "",
-       "time": "2026-12-08T11:03:27+00:00",
-       "outlets": 2,
-       "new": true
-      },
-      {
        "title": "FTSE 100 today: Stocks slide as MidEast risks weigh despite in-line U.S. inflation",
        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYW1zYTRVRDhEZjRSbmU5RnpycGtjdG5xRW9TTVJCbV9zVmgxRzEwNlpxMl9VVFVlUEptdXRlR0FxQkNDdGExN1Zhem9VdVUtUkNBRm4wNmwtRVFKaklRRU9CSUdQZnV4NWhtd0dKalJ5dFBHWjF3NUQyUmVMbEYyWWRHMmpmUHZtWEFyT3oybXhjYWdudXh5R1ZKY2tqZTJrbXlJRnhIUmFZMTFtY1hBN1FLYlhvS3BXREtDbA?oc=5",
        "source": "Investing.com UK",
@@ -969,6 +951,15 @@
        "time": "2026-12-08T08:26:00+00:00",
        "outlets": 1,
        "new": false
+      },
+      {
+       "title": "FTSE 100 closes down as financials and homebuilders fall ahead of Fed decision",
+       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYWJnNzRORjZIRURteHRYMS1zUThlOVg3aFFVVTFiUmtSWW1faHJWNC1HbFVndW9CelVJVTFPeW10Nk9LQV9wb1pmWXh2TjQ4aFFlbEg2X21mcW9WeXB4VWtRcmNDTlptNHlIdk02UzdXSTVlUTRrUlNwcGVPTWJXMHA3cGF0V2Y3M2VGYjhESS1oUWUzc2FRT3JYM1FxalNmMjNiTXNQUUh6VDlhSGhZSXZSNGI?oc=5",
+       "source": "Reuters",
+       "summary": "",
+       "time": "2026-12-08T18:16:49+00:00",
+       "outlets": 1,
+       "new": true
       },
       {
        "title": "British American Tobacco’s £1.5 Billion Buyback and the ‘Old Economy’ FTSE 100",
@@ -980,13 +971,24 @@
        "new": true
       },
       {
+       "title": "FTSE 100 hits record intraday high ahead of central bank decisions",
+       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeFNXZTJ2VlZ0di1jbE9BbExOT1FhOHJBUzBDazlGU1h6dkd2SVNFb0xPcVh2T0JhaWMwcktiMk1YNXJpQlVYcUhwT3hOSUZGMnYtSkVXZzZ3NEc3UXJBUkJuVmdBSDQzRUlfU3RkYWtHcnBSTGY3VGhSMDNTUmpnUXFyRU1jSTZUekYtOVRIVTVCRjFPdDJXSWtZckF2TXRNalN1UmhTWHlYUnQ0MUE4QVdXdlFQSlFSNGkw?oc=5",
+       "source": "Reuters",
+       "summary": "",
+       "time": "2026-12-07T17:48:24+00:00",
+       "outlets": 3,
+       "new": false,
+       "earlier": true
+      },
+      {
        "title": "MARKETS LIVE: FTSE 100 faces cautious open as retail sales weaken",
        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMHBCNk5wRmpkZXRyV3RjRGthalcyMTZKQzFuSlY2MEkxMjlxb3Jpc1RHSmd3OFdHZHkzQWZPWVg1dkt3clQ2bjdUR3ZEQTVhcHp3ZjFPUUFGVzFKaTRWUl95NTF1RklVSk9qZURLRDN5aUp3SlE3SmR1Um5KMWZLUWR3?oc=5",
        "source": "Yahoo Finance UK",
        "summary": "",
        "time": "2026-12-08T07:02:00+00:00",
        "outlets": 1,
-       "new": true
+       "new": true,
+       "earlier": true
       },
       {
        "title": "FTSE 100 scales all-time high as defensive stocks cushion AI-led global tech rout",
@@ -995,7 +997,8 @@
        "summary": "",
        "time": "2026-12-06T23:43:28+00:00",
        "outlets": 2,
-       "new": false
+       "new": false,
+       "earlier": true
       },
       {
        "title": "UK Stock Market Rally Lifts FTSE 100 Above 11,000",
@@ -1004,7 +1007,8 @@
        "summary": "",
        "time": "2026-12-07T07:36:45+00:00",
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "Markets",
@@ -1695,9 +1699,7 @@
    "screen": "board"
   }
  ],
- "kept": [
-  "Markets"
- ],
+ "kept": [],
  "tips": {
   "claude": {
    "tip": "If Claude says it has emailed someone or sent a file, be sceptical: it cannot use tools that have not been connected, and it may be mistaken about what it can do.",
