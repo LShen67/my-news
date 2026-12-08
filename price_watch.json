@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:59+00:00",
+ "updated": "2026-12-08T22:32+00:00",
  "items": [
   {
    "id": "smeg-klf03",
@@ -20,7 +20,7 @@
    "hits": [],
    "blocked": [],
    "errors": [],
-   "checked": "2026-12-08T18:59+00:00",
+   "checked": "2026-12-08T22:32+00:00",
    "alerted_price": null,
    "history": {
     "2026-11-30": 109.48,
@@ -46,17 +46,19 @@
    "note": "Cyclescheme certificate ready by 20 Feb 2027 - deals before then are the priority. Only Cyclescheme retailers are checked (Brompton direct, Condor Cycles); used bikes can't be watched automatically.",
    "link": "https://www.condorcycles.com/collections/brompton-p-line-bikes",
    "best": {
-    "retailer": "Condor Cycles",
+    "retailer": "Brompton",
     "price": 2399.0,
     "was": null,
     "delivery": "delivery: see checkout",
-    "link": "https://www.condorcycles.com/products/brompton-p-line-v2-folding-bike-4-speed",
-    "detail": "Brompton P Line V2 Folding Bike - 4-Speed"
+    "link": "https://www.brompton.com/p/1845/p-line-4-speed-v2-uk",
+    "detail": "P Line - 4-speed | Brompton UK"
    },
    "hits": [],
-   "blocked": [],
+   "blocked": [
+    "Condor Cycles"
+   ],
    "errors": [],
-   "checked": "2026-12-08T18:59+00:00",
+   "checked": "2026-12-08T22:32+00:00",
    "alerted_price": null,
    "history": {
     "2026-11-30": 2399.0,
@@ -87,7 +89,7 @@
     "Reiss"
    ],
    "errors": [],
-   "checked": "2026-12-08T18:59+00:00",
+   "checked": "2026-12-08T22:32+00:00",
    "alerted_price": null,
    "history": {}
   },
@@ -110,7 +112,7 @@
    "hits": [],
    "blocked": [],
    "errors": [],
-   "checked": "2026-12-08T18:59+00:00",
+   "checked": "2026-12-08T22:32+00:00",
    "alerted_price": null,
    "history": {
     "2026-11-30": 60.0,

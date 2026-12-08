@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-08T21:57+00:00",
+ "updated": "2026-12-08T22:32+00:00",
  "sections": [
   {
    "name": "1. AI and credit news",
@@ -8,13 +8,23 @@
     {
      "items": [
       {
+       "title": "Anthropic bars Claude use for new methods to break encryption",
+       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd1p4MDMydFNTcGt2WEZaWFA2OW9FbklWbEVHLVhWR0RBMEdVTTNFYktqZXZfbXF2QnA5MFJidUloYi1WQnR3dXVvSkdUaXdFYlJfZVhGRzNINm1RbWR5QXQ2MWRnUjFZLWZzZHZkcHZwWm5hWV9lbEE4dDdFWS0zdlRFclRwTVo3eG85dXdsWTdUUFljdWUtT0NRUjNuMENyTFAxanNhQVM1SW8?oc=5",
+       "source": "Reuters",
+       "summary": "",
+       "time": "2026-12-08T18:36:16+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "Anthropic Model 4: Inside the Unreleased Claude at 178.6",
        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kQ3ZZNnhQVVIzUlFTNy1EdGVmdWNiTTNlRW1YR0stZmNFcmNGZVh1Q0RMd090V3BJSkx1eEV2QkcwclNKQW1ERjZCTm51ZGx5UzFlbzRiWWVuWnc5bG9tNjJ6Rk9SZzhtek1R?oc=5",
        "source": "OrcaRouter",
        "summary": "",
        "time": "2026-12-05T02:07:56+00:00",
        "outlets": 2,
-       "new": true
+       "new": true,
+       "earlier": true
       },
       {
        "title": "Amazon launches new AI model to undercut Anthropic and OpenAI",
@@ -181,12 +191,12 @@
        "new": false
       },
       {
-       "title": "Revolut denies pushing out staff for raising money laundering concerns",
-       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1GLVo3MWtOSHRWaE5aaGJkZ1JnbnJCWThiZVJQZUx2X0xMbHI1RTY2Tko3eU1TZE9sN2tUZy0tb2Z3LWtXR09JZjVkdnhYSmdkcW0xNUtxZGc0ek1LbTJoTmNqQWhST0MyY2I5Vks4MzZrZjg?oc=5",
-       "source": "Sifted",
+       "title": "Muhammad Mokaev says Revolut sold his Bitcoin a...",
+       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRFJ5b0Nxb2g1SjU4QTUycjljTEVLY1otaUJreDVuaUwyd2VsNjBLc0JXNlZZSWl5cm5hemNQZktsWlo0QzBTMk9qYU1zdVFwUWZOQ19jWEtQOTg0SFlONXQ4X3BKbjRQOU95bnBQQXphY2thUEctQnl6bjk5TWhWdWFSeHJ0UFRna2Zqd3NaeUxrb09iTzZERWl2ZzI?oc=5",
+       "source": "Pluang",
        "summary": "",
-       "time": "2026-12-07T17:30:24+00:00",
-       "outlets": 2,
+       "time": "2026-12-08T20:26:24+00:00",
+       "outlets": 4,
        "tag": "Revolut",
        "new": true
       },
@@ -199,6 +209,17 @@
        "outlets": 1,
        "tag": "Funding Circle",
        "new": false
+      },
+      {
+       "title": "Revolut denies pushing out staff for raising money laundering concerns",
+       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1GLVo3MWtOSHRWaE5aaGJkZ1JnbnJCWThiZVJQZUx2X0xMbHI1RTY2Tko3eU1TZE9sN2tUZy0tb2Z3LWtXR09JZjVkdnhYSmdkcW0xNUtxZGc0ek1LbTJoTmNqQWhST0MyY2I5Vks4MzZrZjg?oc=5",
+       "source": "Sifted",
+       "summary": "",
+       "time": "2026-12-07T17:30:24+00:00",
+       "outlets": 2,
+       "tag": "Revolut",
+       "new": true,
+       "earlier": true
       },
       {
        "title": "IHG, Revolut and Visa Launch Co-Branded Debit Cards with Hotel Rewards",
@@ -410,13 +431,23 @@
        "new": false
       },
       {
+       "title": "UK Charities Could Save £38m Annually by Adopting Pay by Bank Technology",
+       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNT2J2c0VWa3RVZUViWFdhYW9DRnZqcWRyTnREV0pQTDhual82dElPbjJqLUYyZWZ3VWlQanNzMnNPRm90UkJTZm4zZXBJZTk5MENHdUJaN0dERjVhbEhxX3pKam5wTXhFalhYTGVURmY1VFZBTXh4dGYxX2loQVlyX1RWenlFOXdGQm5reDFlNXhLU214cS1mdVhSUnpLVHJIc1BZZ2dfQQ?oc=5",
+       "source": "FF News",
+       "summary": "",
+       "time": "2026-12-02T13:04:40+00:00",
+       "outlets": 1,
+       "new": false
+      },
+      {
        "title": "NatWest warns Open Banking needs fairer risk and reward model to drive investment",
        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPY3dGdnkzRnpMT0dHTnFhZUdZdFgxemhPRHhKQ19samI2TldlRy13cGcydm9Zd0Z6YTR5eE1kZmFoWEVlTUNaRXR0Z3FnUTVYdmdRYkNfR285WjdlNko0dU5rMm41SG1YRUgwZTRWb2psUDdRVGM0b0lCWGZDcHBZVlNjWmtNRmNmU0x3cG1PYXVzcVRGT2tfMWtHR2ZmN0VTX2J4aklSM2NQZmVSQXVGbjhkSW1FRGotUUQ0?oc=5",
        "source": "Open Banking Expo",
        "summary": "",
        "time": "2026-12-02T11:02:59+00:00",
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       },
       {
        "title": "Token.io report finds UK charities could save £38m a year by adopting Pay by Bank",
@@ -764,9 +795,6 @@
       "where": "Craven Cottage",
       "time": "2026-12-12T15:00:00Z"
      },
-     "standing": {
-      "text": "Premier League: 16th of 20 · 13 pts from 14 games (goal difference -3)"
-     },
      "last": {
       "text": "Last: Everton 2–2 Fulham (Drew)",
       "date": "2026-12-06"
@@ -800,7 +828,7 @@
    "name": "4. Short-term interests",
    "blocks": [
     {
-     "updated": "2026-12-08T18:59+00:00",
+     "updated": "2026-12-08T22:32+00:00",
      "items": [
       {
        "id": "smeg-klf03",
@@ -821,7 +849,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-08T18:59+00:00",
+       "checked": "2026-12-08T22:32+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 109.48,
@@ -847,17 +875,19 @@
        "note": "Cyclescheme certificate ready by 20 Feb 2027 - deals before then are the priority. Only Cyclescheme retailers are checked (Brompton direct, Condor Cycles); used bikes can't be watched automatically.",
        "link": "https://www.condorcycles.com/collections/brompton-p-line-bikes",
        "best": {
-        "retailer": "Condor Cycles",
+        "retailer": "Brompton",
         "price": 2399.0,
         "was": null,
         "delivery": "delivery: see checkout",
-        "link": "https://www.condorcycles.com/products/brompton-p-line-v2-folding-bike-4-speed",
-        "detail": "Brompton P Line V2 Folding Bike - 4-Speed"
+        "link": "https://www.brompton.com/p/1845/p-line-4-speed-v2-uk",
+        "detail": "P Line - 4-speed | Brompton UK"
        },
        "hits": [],
-       "blocked": [],
+       "blocked": [
+        "Condor Cycles"
+       ],
        "errors": [],
-       "checked": "2026-12-08T18:59+00:00",
+       "checked": "2026-12-08T22:32+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 2399.0,
@@ -888,7 +918,7 @@
         "Reiss"
        ],
        "errors": [],
-       "checked": "2026-12-08T18:59+00:00",
+       "checked": "2026-12-08T22:32+00:00",
        "alerted_price": null,
        "history": {}
       },
@@ -911,7 +941,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-08T18:59+00:00",
+       "checked": "2026-12-08T22:32+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 60.0,
@@ -1454,6 +1484,7 @@
       }
      ],
      "check_label": "Reflect",
+     "claude_summary": true,
      "name": "0. Landing the role",
      "type": "learn",
      "tab": "Get the role"
@@ -1486,6 +1517,7 @@
       }
      ],
      "check_label": "Reflect",
+     "claude_summary": true,
      "name": "1. The shift to enterprise leader",
      "type": "learn",
      "tab": "Enterprise leader"
@@ -1518,6 +1550,7 @@
       }
      ],
      "check_label": "Reflect",
+     "claude_summary": true,
      "name": "2. Your first months",
      "type": "learn",
      "tab": "First months"
@@ -1551,6 +1584,7 @@
       }
      ],
      "check_label": "Reflect",
+     "claude_summary": true,
      "name": "3. Board papers and the boardroom",
      "type": "learn",
      "tab": "Board papers"
@@ -1583,6 +1617,7 @@
       }
      ],
      "check_label": "Reflect",
+     "claude_summary": true,
      "name": "4. Duties and accountability",
      "type": "learn",
      "tab": "Duties"
@@ -1615,6 +1650,7 @@
       }
      ],
      "check_label": "Reflect",
+     "claude_summary": true,
      "name": "5. Presence and influence",
      "type": "learn",
      "tab": "Presence"
@@ -1647,6 +1683,7 @@
       }
      ],
      "check_label": "Reflect",
+     "claude_summary": true,
      "name": "6. Getting a board seat",
      "type": "learn",
      "tab": "Board seat"
@@ -1679,7 +1716,8 @@
        "summary": "With UK listings open to founder-led companies, boards can learn from the Gulf and European markets’ long experience of family control. The post What price succession in a…",
        "time": "2026-12-07T09:46:24+00:00",
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       },
       {
        "title": "News round-up: this week in governance",
@@ -1688,7 +1726,8 @@
        "summary": "A sample of responses to the modernising corporate reporting consultation: the Institute of Directors, ICAEW, ACCA and ICAS Scotland. The post News round-up: this week in…",
        "time": "2026-12-04T08:49:03+00:00",
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "Latest reading",
