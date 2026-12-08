@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-08T13:17+00:00",
+ "updated": "2026-12-08T13:35+00:00",
  "sections": [
   {
    "name": "1. AI and credit news",
@@ -743,7 +743,7 @@
    "name": "4. Short-term interests",
    "blocks": [
     {
-     "updated": "2026-12-08T12:02+00:00",
+     "updated": "2026-12-08T13:35+00:00",
      "items": [
       {
        "id": "smeg-klf03",
@@ -764,7 +764,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-08T12:02+00:00",
+       "checked": "2026-12-08T13:35+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 109.48,
@@ -800,7 +800,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-08T12:02+00:00",
+       "checked": "2026-12-08T13:35+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 2399.0,
@@ -831,7 +831,7 @@
         "Reiss"
        ],
        "errors": [],
-       "checked": "2026-12-08T12:02+00:00",
+       "checked": "2026-12-08T13:35+00:00",
        "alerted_price": null,
        "history": {}
       },
@@ -854,7 +854,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-08T12:02+00:00",
+       "checked": "2026-12-08T13:35+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 60.0,
@@ -1367,7 +1367,7 @@
    ]
   },
   {
-   "name": "7. C-suite & board transition",
+   "name": "7. Career",
    "blocks": [
     {
      "steps": [
@@ -1622,8 +1622,7 @@
        "summary": "With UK listings open to founder-led companies, boards can learn from the Gulf and European markets’ long experience of family control. The post What price succession in a…",
        "time": "2026-12-07T09:46:24+00:00",
        "outlets": 1,
-       "new": false,
-       "earlier": true
+       "new": false
       },
       {
        "title": "News round-up: this week in governance",
@@ -1632,8 +1631,7 @@
        "summary": "A sample of responses to the modernising corporate reporting consultation: the Institute of Directors, ICAEW, ACCA and ICAS Scotland. The post News round-up: this week in…",
        "time": "2026-12-04T08:49:03+00:00",
        "outlets": 1,
-       "new": false,
-       "earlier": true
+       "new": false
       }
      ],
      "name": "Latest reading",
