@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-08T17:13+00:00",
+ "updated": "2026-12-08T18:59+00:00",
  "sections": [
   {
    "name": "1. AI and credit news",
@@ -33,6 +33,15 @@
     {
      "items": [
       {
+       "title": "AI could speed up financial exclusion, warn UK lending leaders",
+       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaGFQRGRJMVZuclhaU1htTHhLOVJoeUcwVkVHSV9UUGtmbXA0bm41blhBbE81OTJrUjVHeUJZTGdmMkRVLWVWbHJ6QUd1UXgycU0xVTVyRlNqeTRkZmNRLTh3dmVJSWJ5UFJDWEJsTUllcUkybW1mX0pfNU5ZSVV6T2FXSVR4Y3RGQk5nUUJCajhzek82ZEV0cnVR?oc=5",
+       "source": "The Fintech Times",
+       "summary": "",
+       "time": "2026-12-08T18:02:02+00:00",
+       "outlets": 3,
+       "new": false
+      },
+      {
        "title": "Open second bank account in case of cyberattacks, AI minister urges public",
        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOamxIaHkyZEtIb3VOdGRBMzV4TVRwcEcyZWlzWmhQQUFQNXQ2SHVuQ080aHdLcmZodlJDNlFHWGVyWVAzUnUyOEc4MU81cFNkdjNKNkdpLUxDQU5pMkZad05xZ3BQcTNSNldaVmkwN0xpM3hUWEU2Tl9IS1NSVFJlQjlNdkV1NEN5Y0FHU0c4QlBHTE5SOVc4cFBJZ3Y3aHJzUm9PaXpUWQ?oc=5",
        "source": "The Times",
@@ -57,7 +66,8 @@
        "summary": "",
        "time": "2026-12-07T01:37:01+00:00",
        "outlets": 2,
-       "new": true
+       "new": true,
+       "earlier": true
       },
       {
        "title": "UK regulator warns AI models may break banks’ encryption",
@@ -90,18 +100,9 @@
        "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
        "source": "BBC News",
        "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
-       "time": "2026-12-08T16:51:37+00:00",
+       "time": "2026-12-08T17:47:05+00:00",
        "outlets": 1,
        "new": true
-      },
-      {
-       "title": "Fintech Leaders Warn AI Risks Accelerating Financial Exclusion Over Fairer Lending",
-       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNUlHS0swU2VSSWgtVER5UkdOc1Y2LUgzM2daTkRkdS1HUlJjWmhVVnlVMXZwOG9ZeE1RTHZCaGo3MlppREFJUmllYktzU2k1OUN2S3pYLVhHcG9INDNnT3NiY3doYWhoR2NVMVdQMDlqeFFuRnpDWW5ZMHM2cjRJaTZKT0NPTlhsZ2hkSk9rMW1IdlN6enpBbFNnNkxtLUpEa3VSVjE4WjVvSFU?oc=5",
-       "source": "FF News",
-       "summary": "",
-       "time": "2026-12-07T16:24:43+00:00",
-       "outlets": 1,
-       "new": false
       },
       {
        "title": "September UK Credit Card Data Will Ring Alarm Bells for Risk Teams Ahead of Festive Season",
@@ -114,10 +115,19 @@
       },
       {
        "title": "Mortgage lending slows",
-       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ybTM5NG5ieE5qQ2xNaGJ1V01IbFNNVENmZnJPZE0xWl81Mkp1U29qTm9RLVFqQzJVUEpCVlVyR2dQRnlXb05sVFYzMDRabEVXbEVIY0pJejRadDhoeVZ0eFl5d3FfbVVlb2xFWUQtOWY?oc=5",
+       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaEZHTU5XaXprRDlJN1VvY2czNF8zSDU4LThYMkotYmVVM0FHcmxmMDRoYmhSTDBxWHV3Y2t0SUlMTHhsOGt1d2FfcXRoSHdJRUxFUmVtQ2xNZ2xXZzFEM2cyWnFIU252aFZxOUdiZVlETjVvdWR1blZBWVc0MjFfZzc1emJGRUF6UFhPYkVTaERQRUIyclVtZFhvNG9tUQ?oc=5",
        "source": "Credit Connect",
        "summary": "",
        "time": "2026-12-02T08:24:01+00:00",
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "Fintech Leaders Warn AI Risks Accelerating Financial Exclusion Over Fairer Lending",
+       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNUlHS0swU2VSSWgtVER5UkdOc1Y2LUgzM2daTkRkdS1HUlJjWmhVVnlVMXZwOG9ZeE1RTHZCaGo3MlppREFJUmllYktzU2k1OUN2S3pYLVhHcG9INDNnT3NiY3doYWhoR2NVMVdQMDlqeFFuRnpDWW5ZMHM2cjRJaTZKT0NPTlhsZ2hkSk9rMW1IdlN6enpBbFNnNkxtLUpEa3VSVjE4WjVvSFU?oc=5",
+       "source": "FF News",
+       "summary": "",
+       "time": "2026-12-07T16:24:43+00:00",
        "outlets": 1,
        "new": false,
        "earlier": true
@@ -151,6 +161,16 @@
        "new": false
       },
       {
+       "title": "Domain Money Appoints Chris Larkin as VP of Partnerships as Its Partner Network, Including Abound Wealth and Money with Katie, Continues to Grow",
+       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeGlMbFdpQk9zZElsMDBvQ1lhT1FkM3VRUmxScVZzSHFERmZ2NDdXdFZpTEtLaXFtUHo0eUF0V3N6TFV0aGdCQ1lPakI1RVNMNE1RNXFTQmdDZnc0Z0I4WlVQcHdtTVNSQlZUV1ltVlBLMnlGLURFSk5PMkRPVGlaQWdEbEpRRG1PQUFuSjJJajkzOXNTQzVKVmZwVGVGVm81?oc=5",
+       "source": "Yahoo Finance",
+       "summary": "",
+       "time": "2026-12-08T15:00:00+00:00",
+       "outlets": 1,
+       "tag": "Abound",
+       "new": true
+      },
+      {
        "title": "Monzo Pursues New Funding Round to Accelerate European Expansion",
        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUS1OYWpOYVVldTJPV0xQZHFoQkEyZFhSMVhOby1aeXlxeU1YSlh1N1lQY25tOVkwRHloaEUtRnFaWHp3NEhMdW9RTS1jWDRjcXNDWXpfTG5Sdm9YWWkyZ2Z3ZGd6ejJSMEpRQkJkOFJmbzVuMWNWTFB0SHFfVjVsRS1JRk9Ma0dQd2RCVHZpNzdkbmt3?oc=5",
        "source": "NewsAffinity",
@@ -161,14 +181,14 @@
        "new": false
       },
       {
-       "title": "IHG, Revolut and Visa Launch Co-Branded Debit Cards with Hotel Rewards",
-       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE55ZmVnNGVqRjY1M1o3WkZ1czJaQnF4czVLalFaWHBiaVdSeDZHbU9zcjlNUTlYMUVJb2RjN0tQOVR2d3hBeTAySm1QTUl6cFNlb2pHbHN3TF9nUVZoelh6ZUp5Z3AwckoxSXF1eGVfNGhpQQ?oc=5",
-       "source": "https://safariindia.com/",
+       "title": "Revolut denies pushing out staff for raising money laundering concerns",
+       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1GLVo3MWtOSHRWaE5aaGJkZ1JnbnJCWThiZVJQZUx2X0xMbHI1RTY2Tko3eU1TZE9sN2tUZy0tb2Z3LWtXR09JZjVkdnhYSmdkcW0xNUtxZGc0ek1LbTJoTmNqQWhST0MyY2I5Vks4MzZrZjg?oc=5",
+       "source": "Sifted",
        "summary": "",
-       "time": "2026-12-04T18:24:16+00:00",
-       "outlets": 1,
+       "time": "2026-12-07T17:30:24+00:00",
+       "outlets": 2,
        "tag": "Revolut",
-       "new": false
+       "new": true
       },
       {
        "title": "Funding Circle Expands TNT Sports Partnership to Back Emirates FA Cup and Women’s FA Cup",
@@ -179,9 +199,20 @@
        "outlets": 1,
        "tag": "Funding Circle",
        "new": false
+      },
+      {
+       "title": "IHG, Revolut and Visa Launch Co-Branded Debit Cards with Hotel Rewards",
+       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE55ZmVnNGVqRjY1M1o3WkZ1czJaQnF4czVLalFaWHBiaVdSeDZHbU9zcjlNUTlYMUVJb2RjN0tQOVR2d3hBeTAySm1QTUl6cFNlb2pHbHN3TF9nUVZoelh6ZUp5Z3AwckoxSXF1eGVfNGhpQQ?oc=5",
+       "source": "https://safariindia.com/",
+       "summary": "",
+       "time": "2026-12-04T18:24:16+00:00",
+       "outlets": 1,
+       "tag": "Revolut",
+       "new": false,
+       "earlier": true
       }
      ],
-     "note": "No news in the last 14 days for: Abound, Fluro, 118 118 Money, Capital One UK, Upcredit, Carmoola, Vanquis, NewDay, Intriva",
+     "note": "No news in the last 14 days for: Fluro, 118 118 Money, Capital One UK, Upcredit, Carmoola, Vanquis, NewDay, Intriva",
      "name": "Lenders",
      "type": "companies"
     },
@@ -326,13 +357,23 @@
        "new": false
       },
       {
+       "title": "Equifax $100M credit score settlement: who qualifies by Dec. 28",
+       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV2NjUDhDUExBNE5EemJHdUpoS2E2TlhtXzJFaFJpRExFM3BqZ3ZQY294X2hZbEEtVDJlYjZuZm9MbWxoYlJaaFcxc2NCV0hrdkZiTDM1RGtjZ192eUNRSElzbkZDT3NOaG43UFFFOW1MVDl6QXkybTFaV3FfcXBYZzY3eVhKQjFX?oc=5",
+       "source": "MLQ.ai",
+       "summary": "",
+       "time": "2026-12-06T19:17:06+00:00",
+       "outlets": 2,
+       "new": false
+      },
+      {
        "title": "Experian target raised by RBC as AI growth strengthens outlook",
        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYkhnTmlGWHJrV3BwVUJYYjd4OTVPNkVaZDByM0xlelRwQzU5TWhtN0s3WXpvNWN4Uzl4VlQ5YS04Tnp3bU00RHpWUE94VVlfeUx4anRtUjRwTmxYNkJuNjAySXFMMmVuaTlJMTlRa1hTT01Sb2FiZWo1c3FnWFBzaUhVWWo?oc=5",
        "source": "Yahoo Finance UK",
        "summary": "",
        "time": "2026-12-08T14:30:00+00:00",
        "outlets": 1,
-       "new": true
+       "new": true,
+       "earlier": true
       },
       {
        "title": "Equifax Completes Acquisition of Círculo de Crédito",
@@ -342,16 +383,6 @@
        "time": "2026-12-08T04:57:18+00:00",
        "outlets": 1,
        "new": true,
-       "earlier": true
-      },
-      {
-       "title": "Equifax $100M credit score settlement: who qualifies by Dec. 28",
-       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV2NjUDhDUExBNE5EemJHdUpoS2E2TlhtXzJFaFJpRExFM3BqZ3ZQY294X2hZbEEtVDJlYjZuZm9MbWxoYlJaaFcxc2NCV0hrdkZiTDM1RGtjZ192eUNRSElzbkZDT3NOaG43UFFFOW1MVDl6QXkybTFaV3FfcXBYZzY3eVhKQjFX?oc=5",
-       "source": "MLQ.ai",
-       "summary": "",
-       "time": "2026-12-06T19:17:06+00:00",
-       "outlets": 2,
-       "new": false,
        "earlier": true
       }
      ],
@@ -769,7 +800,7 @@
    "name": "4. Short-term interests",
    "blocks": [
     {
-     "updated": "2026-12-08T13:35+00:00",
+     "updated": "2026-12-08T18:59+00:00",
      "items": [
       {
        "id": "smeg-klf03",
@@ -790,7 +821,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-08T13:35+00:00",
+       "checked": "2026-12-08T18:59+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 109.48,
@@ -826,7 +857,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-08T13:35+00:00",
+       "checked": "2026-12-08T18:59+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 2399.0,
@@ -857,7 +888,7 @@
         "Reiss"
        ],
        "errors": [],
-       "checked": "2026-12-08T13:35+00:00",
+       "checked": "2026-12-08T18:59+00:00",
        "alerted_price": null,
        "history": {}
       },
@@ -880,7 +911,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-08T13:35+00:00",
+       "checked": "2026-12-08T18:59+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 60.0,
@@ -946,8 +977,7 @@
        "summary": "",
        "time": "2026-12-08T07:40:12+00:00",
        "outlets": 1,
-       "new": true,
-       "earlier": true
+       "new": true
       },
       {
        "title": "MARKETS LIVE: FTSE 100 faces cautious open as retail sales weaken",
@@ -956,8 +986,7 @@
        "summary": "",
        "time": "2026-12-08T07:02:00+00:00",
        "outlets": 1,
-       "new": true,
-       "earlier": true
+       "new": true
       },
       {
        "title": "FTSE 100 scales all-time high as defensive stocks cushion AI-led global tech rout",
@@ -966,8 +995,7 @@
        "summary": "",
        "time": "2026-12-06T23:43:28+00:00",
        "outlets": 2,
-       "new": false,
-       "earlier": true
+       "new": false
       },
       {
        "title": "UK Stock Market Rally Lifts FTSE 100 Above 11,000",
@@ -976,8 +1004,7 @@
        "summary": "",
        "time": "2026-12-07T07:36:45+00:00",
        "outlets": 1,
-       "new": false,
-       "earlier": true
+       "new": false
       }
      ],
      "name": "Markets",
@@ -1668,7 +1695,9 @@
    "screen": "board"
   }
  ],
- "kept": [],
+ "kept": [
+  "Markets"
+ ],
  "tips": {
   "claude": {
    "tip": "If Claude says it has emailed someone or sent a file, be sceptical: it cannot use tools that have not been connected, and it may be mistaken about what it can do.",
