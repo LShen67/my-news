@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-08T22:32+00:00",
+ "updated": "2026-12-08T22:58+00:00",
  "sections": [
   {
    "name": "1. AI and credit news",
@@ -661,6 +661,9 @@
       "away": "Brentford",
       "where": "Craven Cottage",
       "time": "2026-12-12T15:00:00Z"
+     },
+     "standing": {
+      "text": "Premier League: 16th of 20 · 13 pts from 14 games (goal difference -3)"
      },
      "last": {
       "text": "Last: Everton 2–2 Fulham (Drew)",
@@ -1535,6 +1538,24 @@
        "outlets": 1,
        "older": true,
        "new": true
+      },
+      {
+       "title": "What price succession in a founder-controlled business?",
+       "link": "https://boardagenda.com/2026/12/07/what-price-succession-in-a-founder-controlled-business/",
+       "source": "Board Agenda",
+       "summary": "With UK listings open to founder-led companies, boards can learn from the Gulf and European markets’ long experience of family control. The post What price succession in a…",
+       "time": "2026-12-07T09:46:24+00:00",
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "News round-up: this week in governance",
+       "link": "https://boardagenda.com/2026/12/04/news-round-up-this-week-in-governance-233/",
+       "source": "Board Agenda",
+       "summary": "A sample of responses to the modernising corporate reporting consultation: the Institute of Directors, ICAEW, ACCA and ICAS Scotland. The post News round-up: this week in…",
+       "time": "2026-12-04T08:49:03+00:00",
+       "outlets": 1,
+       "new": false
       }
      ],
      "name": "Latest reading",
