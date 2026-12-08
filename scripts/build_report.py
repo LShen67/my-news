@@ -67,6 +67,8 @@ def rss(url):
         source = clean(src.text) if src is not None and src.text else source_name(url, channel)
         if source and title.endswith(" - " + source):
             title = title[: -len(source) - 3]
+        if source and title.lower().startswith(source.lower() + ":"):  # e.g. "The Elite Edge: ..." from The Elite Edge
+            title = title[len(source) + 1:].strip()
         dt = parse_date(it.findtext("pubDate"))
         if title and link:
             out.append({"title": title, "link": link, "source": source,
@@ -369,8 +371,11 @@ def block_feed(b):
         items = [i for i in items if any(re.search(r"\b%s\b" % re.escape(w), i["title"].lower()) for w in b["title_words"])]
     if b.get("title_topic"):
         items = [i for i in items if any(k in i["title"].lower() for k in b["title_topic"])]
-    out = {"items": cap_per_source(fresh_first(recent(items, b["max_age_days"], b.get("rank_keywords") or b.get("keywords")),
-                                               b.get("fresh_days", 7)), b["limit"], b.get("max_per_source", 99))}
+    ranked = fresh_first(recent(items, b["max_age_days"], b.get("rank_keywords") or b.get("keywords")), b.get("fresh_days", 7))
+    if b.get("prefer_sources"):  # favourite outlets first, e.g. The Elite Edge in the C-suite reading
+        pref = [x.lower() for x in b["prefer_sources"]]
+        ranked.sort(key=lambda i: not any(x in (i.get("source") or "").lower() for x in pref))
+    out = {"items": cap_per_source(ranked, b["limit"], b.get("max_per_source", 99))}
     if b.get("next"):
         try:
             out["next"] = next_event(b["next"])
