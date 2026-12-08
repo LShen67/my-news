@@ -1467,6 +1467,8 @@ def main():
                 out["kept"].append(b["name"])
                 print("  kept earlier stories for", b["name"], "(a source was unavailable)")
             data.update({"name": b["name"], "type": b["type"]})
+            if b.get("tab"):  # short name for the Learn and C-suite sub-tabs
+                data["tab"] = b["tab"]
             SHOWN.extend(headline_words(i["title"]) for i in data.get("items") or [] if i.get("title"))
             s["blocks"].append(data)
             print(b["name"], "->", len(data.get("items", [])) if "items" in data else

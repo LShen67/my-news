@@ -119,6 +119,16 @@
   .learn-box.all-done .step, .learn-box.all-done .note { display: none; }
   .learn-box.all-done.unfold .step { display: table; }
   .learn-box.all-done.unfold .note { display: block; }
+  /* Learn and C-suite sub-tabs: All, then one per area; tap one to see only that area (a finished area shows its lessons again) */
+  .sub-nav { margin: 6px 0 4px; }
+  .sub-nav button { font: inherit; font-size: 14px; font-weight: 600; border: 1px solid #888888; border-radius: 999px; background: none; color: inherit;
+                    padding: 6px 12px; margin: 0 6px 6px 0; cursor: pointer; }
+  .sub-nav button.on { background: #111111; border-color: #111111; color: #FFFFFF; }
+  .sub-nav button.done:after { content: " \2713"; }
+  .area-off { display: none !important; }
+  .area-one .learn-box.all-done .step { display: table; }
+  .area-one .learn-box.all-done .note { display: block; }
+  .area-one .learn-box.all-done .done-line { display: none; }
   footer { font-size: 13px; color: #666666; padding: 18px 0 28px; }
   footer a, .note a { text-decoration: underline; }
 
@@ -159,6 +169,12 @@
     .try:focus-visible, .unfold-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
     .unfold-btn { color: var(--accent); font-weight: 600; text-decoration: none; }
     .upnext { border-left: 4px solid var(--accent); }
+    .sub-nav { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; margin: 4px 0 12px; padding: 2px 0; }
+    .sub-nav::-webkit-scrollbar { display: none; }
+    .sub-nav button { flex: 0 0 auto; margin: 0; border: 0; padding: 8px 14px; background: var(--card); color: var(--accent); white-space: nowrap; }
+    .sub-nav button.on { background: var(--accent); color: var(--card); }
+    .sub-nav button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    .area-one .blocks { grid-template-columns: minmax(0, 860px); }
     .pf-row td { border-color: var(--ink); }
     .etf th, .etf-name { color: var(--soft); }
     .tag { background: var(--tagbg); border: 0; color: var(--accent); }
@@ -264,6 +280,7 @@
       .app.scr-sub .search, .app.scr-sub .search-res, .app.scr-sub footer { display: none !important; }
       .app.scr-sub .sec-name, .app.scr-watch #report .block > h3 { display: none; }
       .app.scr-sub .sec-app { display: inline; }
+      .app .sub-nav { position: sticky; top: 0; z-index: 5; background: var(--bg); margin: 0 -16px 6px; padding: 10px 16px; }  /* stays at the top as you scroll */
       .app-badge.info { background: var(--accent); color: var(--card); }   /* NEW stories, new lessons (price hits stay red) */
       /* Search and refresh buttons at the top right of every screen */
       .app .wrap { position: relative; }
@@ -511,6 +528,41 @@
     }
   }
   function byClass(c) { return $('report').getElementsByClassName ? $('report').getElementsByClassName(c) : []; }
+  // Learn and C-suite sub-tabs (All, then one per area). The one you pick is kept until the app is closed.
+  var AREA = {};
+  try { AREA = JSON.parse(sessionStorage.getItem('mynews.area') || '{}') || {}; } catch (e) { AREA = {}; }
+  function subBtn(area, label) { return '<button type="button" data-sub="' + area + '" aria-pressed="false">' + esc(label) + '</button>'; }
+  function childWith(el, cls) {  // el's first child with this class
+    var re = new RegExp('(^|\\s)' + cls + '(\\s|$)'), k = el ? el.childNodes : [];
+    for (var i = 0; i < k.length; i++) { if (re.test(k[i].className || '')) { return k[i]; } }
+    return null;
+  }
+  function setArea(sec, area, jump) {
+    var nav = childWith(sec, 'sub-nav'), blocks = childWith(sec, 'blocks'), i, known = false;
+    if (!nav || !blocks) { return; }
+    var bs = nav.getElementsByTagName('button');
+    for (i = 0; i < bs.length; i++) { if (bs[i].getAttribute('data-sub') === area) { known = true; } }
+    if (!known) { area = 'all'; }  // an area that isn't in today's report
+    for (i = 0; i < bs.length; i++) {
+      var on = bs[i].getAttribute('data-sub') === area;
+      bs[i].className = bs[i].className.replace(/\s*\bon\b/g, '') + (on ? ' on' : '');
+      bs[i].setAttribute('aria-pressed', on ? 'true' : 'false');
+      if (on && bs[i].getBoundingClientRect) {  // keep the chosen tab in view when the row scrolls sideways
+        var nr = nav.getBoundingClientRect(), br = bs[i].getBoundingClientRect();
+        if (br.left < nr.left || br.right > nr.right) { nav.scrollLeft += br.left - nr.left - 16; }
+      }
+    }
+    var kids = blocks.childNodes;
+    for (i = 0; i < kids.length; i++) {
+      if (kids[i].nodeType !== 1) { continue; }
+      var off = area !== 'all' && kids[i].getAttribute('data-area') !== area;
+      kids[i].className = kids[i].className.replace(/\s*\barea-off\b/g, '') + (off ? ' area-off' : '');
+    }
+    sec.className = sec.className.replace(/\s*\barea-one\b/g, '') + (area !== 'all' ? ' area-one' : '');
+    AREA[sec.getAttribute('data-track')] = area;
+    try { sessionStorage.setItem('mynews.area', JSON.stringify(AREA)); } catch (e) {}
+    if (jump && APP && (window.pageYOffset || 0) > 0) { window.scrollTo(0, 0); }  // in the app: the start of the area, under the screen title
+  }
   function trackId(base, t) { return t === 'learn' ? base : base + '-' + t; }  // Learn Claude keeps its old ids (learnProgress, upNext)
   // For each set of lessons (Learn Claude, C-suite): the done count and the Up next card. Then folding finished boxes and refilling "New to try"
   function learnProgress() {
@@ -536,7 +588,12 @@
     for (var b = 0; b < boxes.length; b++) {
       var bs = boxes[b].getElementsByTagName('button'), n = 0, d = 0;
       for (var j = 0; j < bs.length; j++) { if (bs[j].getAttribute('data-step')) { n++; if (LEARNED[bs[j].getAttribute('data-learn')]) { d++; } } }
-      boxes[b].className = boxes[b].className.replace(/\s*\ball-done\b/g, '') + (n && d === n ? ' all-done' : '');
+      var fin = n && d === n, snav = childWith(boxes[b].parentNode && boxes[b].parentNode.parentNode, 'sub-nav'), sa = boxes[b].getAttribute('data-area');
+      boxes[b].className = boxes[b].className.replace(/\s*\ball-done\b/g, '') + (fin ? ' all-done' : '');
+      if (snav) {  // ✓ on the sub-tab of a finished area
+        var sbs = snav.getElementsByTagName('button');
+        for (var sq = 0; sq < sbs.length; sq++) { if (sbs[sq].getAttribute('data-sub') === sa) { sbs[sq].className = sbs[sq].className.replace(/\s*\bdone\b/g, '') + (fin ? ' done' : ''); } }
+      }
     }
     var lists = byClass('nt-list');
     for (var L = 0; L < lists.length; L++) {
@@ -608,9 +665,9 @@
     return h;
   }
 
-  function block(b) {
+  function block(b, area) {  // area: the box's place in its section (used by the Learn and C-suite sub-tabs)
     var secBox = '';
-    var h = '<div class="block' + (b.type === 'learn' ? ' learn-box' : '') + '"><h3>' + esc(b.name);
+    var h = '<div class="block' + (b.type === 'learn' ? ' learn-box' : '') + '"' + (area !== undefined ? ' data-area="' + area + '"' : '') + '><h3>' + esc(b.name);
     if (b.ai_summary && b.ai_summary.length && !b.error) {
       var bid = 'ai' + (aiCount++);
       h += ' ' + aiToggle(bid).replace('class="ai-link"', 'class="ai-link h3-link"');
@@ -798,8 +855,8 @@
     return 'Updated ' + when + ' ' + hm;
   }
   // Today's Claude tip and AI tip, shown as the first box of the AI section
-  function tipsBlock(tp) {
-    return '<div class="block"><h3>Today\'s AI tips</h3>' +
+  function tipsBlock(tp, area) {
+    return '<div class="block"' + (area ? ' data-area="' + area + '"' : '') + '><h3>Today\'s AI tips</h3>' +
       (tp.claude ? '<div class="item"><span class="title">✦ Claude tip</span><span class="meta">' + esc(tp.claude.tip) + ' <a href="' + esc(tp.claude.source) + '" target="_blank" rel="noopener">source</a></span></div>' : '') +
       (tp.ai ? '<div class="item"><span class="title">AI tip</span><span class="meta">' + esc(tp.ai.tip) + ' <a href="' + esc(tp.ai.source) + '" target="_blank" rel="noopener">source</a></span></div>' : '') + '</div>';
   }
@@ -950,20 +1007,26 @@
       for (var wsb = 0; wsb < s.blocks.length; wsb++) { if (s.blocks[wsb].type === 'watchlist') { scr = 'watch'; } else if (s.blocks[wsb].type === 'prices') { scr = 'money'; } }
       SEC_SCREEN[i] = scr;
       var appName = scr === 'money' ? 'Money' : s.blocks.length === 1 ? s.blocks[0].name : s.name.replace(/^\d+\.\s*/, '');
-      h += '<div class="sec" data-screen="' + scr + '"><h2 id="sec' + i + '"><span class="sec-name">' + esc(s.name) + '</span><span class="sec-app">' + esc(appName) + '</span>' +
-        secStamp + '</h2><div class="blocks">';
-      if (TRACK) { h += '<div class="block wide upnext" id="' + trackId('upNext', TRACK) + '"></div>'; }  // filled by learnProgress()
+      h += '<div class="sec" data-screen="' + scr + '"' + (TRACK ? ' data-track="' + TRACK + '"' : '') + '><h2 id="sec' + i + '"><span class="sec-name">' + esc(s.name) + '</span><span class="sec-app">' + esc(appName) + '</span>' +
+        secStamp + '</h2>';
+      if (TRACK) {  // sub-tabs: All, then each area (short names from "tab" in report_config.json)
+        h += '<div class="sub-nav" role="group" aria-label="Areas">' + subBtn('all', 'All');
+        for (var sj = 0; sj < s.blocks.length; sj++) { h += subBtn(String(sj), s.blocks[sj].tab || s.blocks[sj].name.replace(/^\d+\.\s*/, '')); }
+        h += (hasTips && i === learnSec ? subBtn('tips', 'Tips') : '') + '</div>';
+      }
+      h += '<div class="blocks">';
+      if (TRACK) { h += '<div class="block wide upnext" data-area="next" id="' + trackId('upNext', TRACK) + '"></div>'; }  // filled by learnProgress()
       if (hasTips && learnSec < 0 && /\bAI\b/.test(s.name)) { h += tipsBlock(data.tips); tipsPlaced = true; }
       nav += '<a href="#sec' + i + '" data-screen="' + scr + '">' + esc(shortName(s.name)) + '</a>';
       for (var j = 0; j < s.blocks.length; j++) {
         var bl = s.blocks[j];
-        h += block(bl);
+        h += block(bl, j);
         if (bl.type === 'swap' && !bl.error) { swap = bl; swapSec = '#sec' + i; }
         if (bl.type === 'watchlist' && !bl.error) { watch = bl; watchSec = '#sec' + i; }
         if (bl.type === 'prices') { moneySec = '#sec' + i; }
         for (var k = 0; bl.items && bl.items.length && k < bl.items.length; k++) { if (bl.items[k]['new'] && !isGone(bl.items[k])) { newCount++; if (!newSec) { newSec = '#sec' + i; } } }
       }
-      if (hasTips && i === learnSec) { h += tipsBlock(data.tips); tipsPlaced = true; }
+      if (hasTips && i === learnSec) { h += tipsBlock(data.tips, 'tips'); tipsPlaced = true; }
       h += '</div></div>';
     }
     // Sunday: week in review at the top
@@ -977,6 +1040,8 @@
     $('report').innerHTML = h;
     showVideos();
     learnProgress();
+    var rkids = $('report').childNodes;  // Learn and C-suite: back on the sub-tab you picked (e.g. after the hourly refresh)
+    for (var rk = 0; rk < rkids.length; rk++) { var rtr = rkids[rk].getAttribute && rkids[rk].getAttribute('data-track'); if (rtr) { setArea(rkids[rk], AREA[rtr] || 'all', false); } }
     eventBanner(data);
     $('secNav').innerHTML = nav;
     if (!VIEW_DATE) {
@@ -1498,6 +1563,10 @@
       setLearned(lrn, on);
       markRows(lrn, on);
       learnProgress();
+      return;
+    }
+    if (el && el.getAttribute && el.getAttribute('data-sub')) {  // a Learn or C-suite sub-tab: show only that area
+      if (el.parentNode && el.parentNode.parentNode) { setArea(el.parentNode.parentNode, el.getAttribute('data-sub'), true); }
       return;
     }
     if (el && el.getAttribute && el.getAttribute('data-unfold')) {  // show or hide the lessons of a finished box

@@ -1175,6 +1175,7 @@
       "blocks": [
         {
           "name": "0. The core habit",
+          "tab": "Core habit",
           "type": "learn",
           "steps": [
             {
@@ -1199,6 +1200,7 @@
         },
         {
           "name": "1. Start here",
+          "tab": "Start here",
           "type": "learn",
           "steps": [
             {
@@ -1233,6 +1235,7 @@
         },
         {
           "name": "2. Analysis",
+          "tab": "Analysis",
           "type": "learn",
           "steps": [
             {
@@ -1267,6 +1270,7 @@
         },
         {
           "name": "3. Agents that do the work",
+          "tab": "Agents",
           "type": "learn",
           "steps": [
             {
@@ -1311,6 +1315,7 @@
         },
         {
           "name": "4. Build your thinking, get challenged",
+          "tab": "Thinking",
           "type": "learn",
           "steps": [
             {
@@ -1353,6 +1358,7 @@
         },
         {
           "name": "5. Automate responses and reminders",
+          "tab": "Automate",
           "type": "learn",
           "steps": [
             {
@@ -1387,6 +1393,7 @@
         },
         {
           "name": "New to try",
+          "tab": "New",
           "type": "learn_new",
           "days": 30,
           "max": 6,
@@ -1435,6 +1442,7 @@
       "blocks": [
         {
           "name": "0. The shift to enterprise leader",
+          "tab": "Enterprise leader",
           "type": "learn",
           "check_label": "Reflect",
           "steps": [
@@ -1469,6 +1477,7 @@
         },
         {
           "name": "1. Your first months",
+          "tab": "First months",
           "type": "learn",
           "check_label": "Reflect",
           "steps": [
@@ -1494,6 +1503,7 @@
         },
         {
           "name": "2. Board papers and the boardroom",
+          "tab": "Board papers",
           "type": "learn",
           "check_label": "Reflect",
           "steps": [
@@ -1528,6 +1538,7 @@
         },
         {
           "name": "3. Duties and accountability",
+          "tab": "Duties",
           "type": "learn",
           "check_label": "Reflect",
           "steps": [
@@ -1562,6 +1573,7 @@
         },
         {
           "name": "4. Presence and influence",
+          "tab": "Presence",
           "type": "learn",
           "check_label": "Reflect",
           "steps": [
@@ -1587,6 +1599,7 @@
         },
         {
           "name": "5. Getting a board seat",
+          "tab": "Board seat",
           "type": "learn",
           "check_label": "Reflect",
           "steps": [
@@ -1612,6 +1625,7 @@
         },
         {
           "name": "Latest boardroom reading",
+          "tab": "Reading",
           "type": "feed",
           "max_age_days": 14,
           "limit": 4,
