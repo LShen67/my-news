@@ -416,6 +416,15 @@
     return '<a class="ask" target="_blank" rel="noopener" title="Ask Claude for a 3-bullet summary" href="https://claude.ai/new?q=' + encodeURIComponent(q) + '">✦ Claude</a>';
   }
 
+  // "✦ Claude" on a Career lesson: the same 3-bullet summary, for an article or guide
+  function askLesson(s) {
+    if (!MODERN || !s.link) { return ''; }
+    var q = 'Summarise this article in 3 short bullet points: the key advice, so I can decide whether to read it. ' +
+      'Give the source link after each bullet. If the link does not open, search the web for the title from this source.\n' +
+      'Title: ' + s.title + (s.source ? '\nSource: ' + s.source : '') + '\nLink: ' + s.link;
+    return ' · <a class="ask" target="_blank" rel="noopener" title="Ask Claude for a 3-bullet summary" href="https://claude.ai/new?q=' + encodeURIComponent(q) + '">✦ Claude</a>';
+  }
+
   // Stories you've opened are greyed out (stored only in this browser)
   var READ = {};
   try { READ = JSON.parse(localStorage.getItem('mynews.read') || '{}') || {}; } catch (e) { READ = {}; }
@@ -512,7 +521,7 @@
     for (var i = 0; i < t.length; i++) { h += '<li>' + esc(t[i]) + '</li>'; }
     return h + '</ul>';
   }
-  function stepRow(s, n, label) {  // label: the check line's lead-in ("Now question it" for Claude, "Reflect" for Career)
+  function stepRow(s, n, label, ask) {  // ask: add a "✦ Claude" summary link (Career lessons)  // label: the check line's lead-in ("Now question it" for Claude, "Reflect" for Career)
     var done = !!LEARNED[s.link], t = parseIso(s.date), fresh = t && new Date().getTime() - t < 7 * 86400000;
     var parts = [s.source, s.kind, s.length, s.date ? (s.source === 'Claude Academy' ? 'found ' : '') + day(s.date) : ''], meta = [];
     for (var pi = 0; pi < parts.length; pi++) { if (parts[pi]) { meta.push(esc(parts[pi])); } }
@@ -522,7 +531,7 @@
       ' aria-pressed="' + done + '" aria-label="Done: ' + esc(s.title) + '">✓</button></span><span class="step-text">' +
       '<a class="step-link" href="' + esc(s.link) + '" target="_blank" rel="noopener">' + (fresh ? '<span class="new">NEW</span>' : '') +
       '<span class="title">' + (n ? n + '. ' : '') + esc(s.title) + '</span></a>' + (s.why ? '<span class="meta">' + esc(s.why) + '</span>' : '') + tipList(s.tips) +
-      '<span class="meta">' + meta + '</span>' +
+      '<span class="meta">' + meta + (ask ? askLesson(s) : '') + '</span>' +
       (s['try'] && MODERN ? '<a class="try" target="_blank" rel="noopener" href="https://claude.ai/new?q=' + encodeURIComponent(s['try']) + '">✦ Try it in Claude</a>' : '') +
       (s.check ? '<span class="check"><b>' + esc(label || 'Now question it') + ':</b> ' + esc(s.check) + '</span>' : '') + '</span></div>';
   }
@@ -588,7 +597,7 @@
       var up = $(trackId('upNext', tracks[t]));
       if (up) {
         up.innerHTML = '<h3>Up next' + (next ? ' · ' + esc(next.box) : '') + '</h3>' +
-          (next ? stepRow(next.s, next.n, next.label) : '<p class="note">All ' + total + ' lessons done.' + (tracks[t] === 'learn' ? ' New ones appear in "New to try" below.' : '') + '</p>') +
+          (next ? stepRow(next.s, next.n, next.label, next.ask) : '<p class="note">All ' + total + ' lessons done.' + (tracks[t] === 'learn' ? ' New ones appear in "New to try" below.' : '') + '</p>') +
           '<p class="note">Move your ticks to another device: <button type="button" class="unfold-btn" data-progress="1">Copy progress link</button></p>';
       }
     }
@@ -783,8 +792,8 @@
     } else if (b.type === 'learn') {
       var st = b.steps || [];
       for (var ls = 0; ls < st.length; ls++) {
-        h += stepRow(st[ls], ls + 1, b.check_label);
-        LEARN_STEPS.push({ s: st[ls], n: ls + 1, box: b.name, track: TRACK || 'learn', label: b.check_label });
+        h += stepRow(st[ls], ls + 1, b.check_label, b.claude_summary);
+        LEARN_STEPS.push({ s: st[ls], n: ls + 1, box: b.name, track: TRACK || 'learn', label: b.check_label, ask: b.claude_summary });
       }
       h += '<p class="done-line">✓ All ' + st.length + ' done · <button type="button" class="unfold-btn" data-unfold="1">Show</button></p>';
       if (/^0\./.test(b.name) && !b.check_label) {  // Learn Claude's first box

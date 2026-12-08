@@ -1530,6 +1530,7 @@
           "tab": "Get the role",
           "type": "learn",
           "check_label": "Reflect",
+          "claude_summary": true,
           "steps": [
             {
               "title": "The best jobs never hit the job boards (part 1 of 2)",
@@ -1562,6 +1563,7 @@
           "tab": "Enterprise leader",
           "type": "learn",
           "check_label": "Reflect",
+          "claude_summary": true,
           "steps": [
             {
               "title": "The $200K professional vs. the $2M executive",
@@ -1594,6 +1596,7 @@
           "tab": "First months",
           "type": "learn",
           "check_label": "Reflect",
+          "claude_summary": true,
           "steps": [
             {
               "title": "The seven biggest traps in the first 90 days",
@@ -1626,6 +1629,7 @@
           "tab": "Board papers",
           "type": "learn",
           "check_label": "Reflect",
+          "claude_summary": true,
           "steps": [
             {
               "title": "Writing board papers",
@@ -1659,6 +1663,7 @@
           "tab": "Duties",
           "type": "learn",
           "check_label": "Reflect",
+          "claude_summary": true,
           "steps": [
             {
               "title": "Being a company director",
@@ -1691,6 +1696,7 @@
           "tab": "Presence",
           "type": "learn",
           "check_label": "Reflect",
+          "claude_summary": true,
           "steps": [
             {
               "title": "Confident vs. intimidating: the truth about executive presence",
@@ -1723,6 +1729,7 @@
           "tab": "Board seat",
           "type": "learn",
           "check_label": "Reflect",
+          "claude_summary": true,
           "steps": [
             {
               "title": "How to become a non-executive director: 10 tips",

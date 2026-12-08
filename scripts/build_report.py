@@ -1149,6 +1149,8 @@ def block_learn(b):
     out = {"steps": [{k: s[k] for k in keys if k in s} for s in b["steps"]]}
     if b.get("check_label"):   # label for the check line (default on the page: "Now question it")
         out["check_label"] = b["check_label"]
+    if b.get("claude_summary"):  # a "✦ Claude" link on each lesson for a 3-bullet summary, as on news stories
+        out["claude_summary"] = True
     return out
 
 
