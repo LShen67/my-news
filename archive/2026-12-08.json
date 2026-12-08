@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-08T01:55+00:00",
+ "updated": "2026-12-08T01:59+00:00",
  "sections": [
   {
    "name": "1. AI and credit news",
@@ -681,7 +681,7 @@
    "name": "4. Short-term interests",
    "blocks": [
     {
-     "updated": "2026-12-08T01:55+00:00",
+     "updated": "2026-12-08T01:59+00:00",
      "items": [
       {
        "id": "smeg-klf03",
@@ -702,7 +702,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-08T01:55+00:00",
+       "checked": "2026-12-08T01:59+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 109.48,
@@ -738,7 +738,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-08T01:55+00:00",
+       "checked": "2026-12-08T01:59+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 2399.0,
@@ -769,7 +769,7 @@
         "Reiss"
        ],
        "errors": [],
-       "checked": "2026-12-08T01:55+00:00",
+       "checked": "2026-12-08T01:59+00:00",
        "alerted_price": null,
        "history": {}
       },
@@ -792,7 +792,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-08T01:55+00:00",
+       "checked": "2026-12-08T01:59+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 60.0,
@@ -1190,7 +1190,6 @@
        "source": "Deepali Vyas · The Elite Edge",
        "kind": "Newsletter",
        "why": "Senior roles are filled from a \"Who do we know?\" list before they're posted. How that list is made, and how to get on it.",
-       "try": "I'm a UK consumer-credit executive aiming for a C-suite role. Help me build a target list of 25 companies: ask me 4 questions, one at a time, about my sector, function and level. Then list the kinds of companies likely to hire for that role in the next 6 months, the signals to watch, and the role of the person who would make the call. Be direct: short bullets, no fluff.",
        "check": "If a C-suite role opened tomorrow, whose \"Who do we know?\" list would you be on?"
       },
       {
@@ -1199,7 +1198,6 @@
        "source": "Deepali Vyas · The Elite Edge",
        "kind": "Newsletter",
        "why": "Why most outreach is ignored: it's about you, asks for a job, is too long, has no proof and gets no follow-up.",
-       "try": "Write a 5-line message from me to a CEO who has just announced a new strategy, offering a conversation about their priorities, not asking for a job. Ask me for one result with a number first. Then write 2 short follow-ups. Be direct: short bullets, no fluff.",
        "check": "Does your last outreach message include one number that proves what you do?"
       },
       {
@@ -1208,7 +1206,6 @@
        "source": "Deepali Vyas · The Elite Edge",
        "kind": "Newsletter",
        "why": "The room where your title changes is a confirmation room. The decision was made months earlier, in calibration.",
-       "try": "I want to be promoted into a C-suite role internally. Help me write a one-page case my sponsor can use: 3 wins with numbers, the bigger scope I've taken on and what I want next. Ask me 4 questions first, one at a time. Be direct: short bullets, no fluff.",
        "check": "Who will argue for you in the room you're not in, and what evidence will they have?"
       }
      ],
@@ -1225,7 +1222,6 @@
        "source": "Deepali Vyas · The Elite Edge",
        "kind": "Newsletter",
        "why": "Professionals are paid for output, executives for outcomes. A side-by-side table, e.g. make the call at 70% of the data and own it.",
-       "try": "Using the idea that professionals are paid for output and executives for outcomes, ask me 6 quick questions, one at a time, about how I spend my week, run meetings and make decisions. Then tell me which side I'm on and the 3 habits to change first. Be direct: short bullets, no fluff.",
        "check": "Which column does your calendar say you live in?"
       },
       {
@@ -1234,7 +1230,6 @@
        "source": "IMD",
        "kind": "Article",
        "why": "Michael Watkins's seven shifts, e.g. specialist to generalist, problem solver to agenda setter.",
-       "try": "I'm moving from leading one function to an enterprise-wide executive role. Using Michael Watkins's seven shifts (specialist to generalist, analyst to integrator, tactician to strategist, bricklayer to architect, problem solver to agenda setter, warrior to diplomat, supporting cast to lead role), ask me one question per shift, one at a time, to find my strongest and weakest. Then suggest one habit to build for the weakest. Be direct: short bullets, no fluff.",
        "check": "Which shift will be hardest for you, and what will you stop doing to make room for it?"
       },
       {
@@ -1243,7 +1238,6 @@
        "source": "McKinsey",
        "kind": "Article",
        "why": "A survey of 1,195 C-level executives: more than half say they spent too little time preparing.",
-       "try": "Help me prepare for a new C-suite role. Interview me with 5 questions, one at a time, about the role and the organisation. Then list what I should learn before day one, who I should meet first, and how I'll win support for my first new idea. Be direct: short bullets, no fluff.",
        "check": "What will you do in the next month to prepare, before the role starts?"
       }
      ],
@@ -1260,7 +1254,6 @@
        "source": "IMD",
        "kind": "Article",
        "why": "Michael Watkins's list, from not adapting to the culture and coming in with \"the answer\" to attempting too much.",
-       "try": "I start a new executive role soon. Go through these 7 first-90-days traps: not adapting to the culture, not engaging in social learning, coming in with \"the answer\", staying too long with the existing team, attempting too much, getting captured by the wrong people, setting unrealistic expectations. For each, ask me one question to test my risk, one at a time, then give me one action. Be direct: short bullets, no fluff.",
        "check": "Which of the seven traps are you most likely to fall into?"
       },
       {
@@ -1269,7 +1262,6 @@
        "source": "IMD",
        "kind": "Article",
        "why": "Eight priorities for year one. First: resist the pressure to make immediate changes; listen and learn.",
-       "try": "Draft my first-year plan for a new C-suite role at a UK lender: the first 30, 60 and 90 days, then the rest of the year. Include who to meet, the questions to ask and what not to change yet. Ask me 3 questions first. Be direct: short bullets, no fluff.",
        "check": "What will you deliberately not change in your first 90 days?"
       },
       {
@@ -1278,7 +1270,6 @@
        "source": "Harvard Business School",
        "kind": "Article",
        "why": "John Quelch: forget the 90-day listening tour. Seven steps for your first 90 hours, and three missteps to avoid.",
-       "try": "Act as an experienced chair. I start as CEO of a mid-sized UK lender in two weeks. Help me plan my first 90 hours (about two weeks): who to see, what to say and the first signal I'll send. Then challenge the plan with 3 tough questions, one at a time. Be direct: short bullets, no fluff.",
        "check": "What do you want people to say about you after your first two weeks?"
       }
      ],
@@ -1295,7 +1286,6 @@
        "source": "Good Governance Institute",
        "kind": "Article",
        "why": "Say whether a paper is for decision, discussion or assurance, and write it in plain English.",
-       "try": "Quiz me: give me 3 short made-up board paper openings, one at a time. For each, ask me whether it is for decision, discussion or assurance and how I'd make it clearer. Then show your answer. Be direct: short bullets, no fluff.",
        "check": "Is your next paper for decision, discussion or assurance, and does its first line say so?"
       },
       {
@@ -1305,7 +1295,6 @@
        "kind": "Article",
        "length": "5 min read",
        "why": "Data without the insight behind it; packs nearly 300 pages long on average. Each mistake with its fix, and a checklist.",
-       "try": "Write a weak one-paragraph summary for a made-up board paper (a UK lender changing its affordability rules). Then point out the common board pack mistakes in it, including data without insight, and rewrite it well. Be direct: short bullets, no fluff.",
        "check": "Does your next paper say what the numbers mean, not just what happened?"
       },
       {
@@ -1314,7 +1303,6 @@
        "source": "ICAEW",
        "kind": "Article",
        "why": "One NED read the pack on a 30-minute train ride; anything past that was wasted. Brevity is the key.",
-       "try": "Give me a one-page board paper template for a decision at a UK consumer lender, readable in 5 minutes. Then quiz me with 3 questions, one at a time, on what to leave out. Be direct: short bullets, no fluff.",
        "check": "Could your board read your whole pack in 30 minutes?"
       }
      ],
@@ -1331,7 +1319,6 @@
        "source": "GOV.UK",
        "kind": "Guidance",
        "why": "Your legal responsibilities as a director, including the seven general duties set out in the Companies Act 2006.",
-       "try": "Explain the seven general duties of a company director under the Companies Act 2006 in plain English. Then test me with 4 short scenarios, one at a time, and tell me which duty each one is about. Be direct: short bullets, no fluff.",
        "check": "Which duty would be hardest to show you met if something went wrong?"
       },
       {
@@ -1340,7 +1327,6 @@
        "source": "FCA",
        "kind": "Guidance",
        "why": "Every Senior Manager needs a Statement of Responsibilities and has a duty of responsibility under FSMA. It applies to FCA solo-regulated firms too.",
-       "try": "Explain the FCA's Senior Managers Regime and the duty of responsibility in plain English. Then give me 3 scenarios, one at a time, where a Senior Manager must show they took 'reasonable steps', and ask what evidence I'd keep. Be direct: short bullets, no fluff.",
        "check": "If asked tomorrow, what evidence would show you took reasonable steps in your area?"
       },
       {
@@ -1349,7 +1335,6 @@
        "source": "FCA",
        "kind": "Review",
        "why": "The FCA reviewed Consumer Duty board reports from 180 firms: the board shouldn't be a 'rubber stamp', and challenge wasn't always evident.",
-       "try": "Act as a sceptical non-executive director reading a UK consumer lender's annual Consumer Duty board report. Ask me 5 challenging questions, one at a time, and after each answer say what good evidence would look like. Be direct: short bullets, no fluff.",
        "check": "Where would a sceptical director push back on your outcomes evidence?"
       }
      ],
@@ -1366,7 +1351,6 @@
        "source": "Deepali Vyas · The Elite Edge",
        "kind": "Newsletter",
        "why": "Confident people leave others feeling seen; intimidating people leave them feeling small. Presence: 67% gravitas, 28% communication, 5% appearance.",
-       "try": "Role-play my first executive committee meeting in a new C-suite role. Play a sceptical peer. After each of my answers, tell me whether I came across as confident or intimidating, and why: silence, eye contact, disagreement, saying less, composure. 3 rounds. Be direct: short bullets, no fluff.",
        "check": "After your last tough meeting, did people leave feeling seen or feeling small?"
       },
       {
@@ -1375,7 +1359,6 @@
        "source": "Stanford GSB",
        "kind": "Article",
        "why": "Executive presence is about how you control a room, with four tips from Allison Kluger of Stanford GSB.",
-       "try": "Role-play a tense board meeting: you are a sceptical non-executive director challenging my proposal to tighten lending criteria. Push back three times. After each of my answers, rate my clarity, composure and brevity out of 5 and say how to improve. Be direct: short bullets, no fluff.",
        "check": "In your last big meeting, did you speak in headlines or in detail?"
       },
       {
@@ -1384,7 +1367,6 @@
        "source": "MIT Sloan",
        "kind": "Article",
        "why": "What executive presence is made of, including gravitas: keeping your composure when the stakes are high.",
-       "try": "Help me prepare a 2-minute opening for my first executive committee meeting in a new role. Ask me 4 questions about my priorities, one at a time, then draft it in plain, confident language. Be direct: short bullets, no fluff.",
        "check": "What do people say about you when you're not in the room, and what do you want them to say?"
       }
      ],
@@ -1401,7 +1383,6 @@
        "source": "Nurole",
        "kind": "Guide",
        "why": "Tip 1: confront the brutal facts. Successful applicants make about three applications per role won; over 30% are first-timers.",
-       "try": "Help me stand out for a first non-executive director role. Ask me 5 questions, one at a time, about my experience. Then write my 3-line board pitch and name the 3 kinds of boards where I'd be an exceptional fit, not just a good one. Be direct: short bullets, no fluff.",
        "check": "For which boards would you be an exceptional fit, not just a good one?"
       },
       {
@@ -1410,7 +1391,6 @@
        "source": "Odgers",
        "kind": "Article",
        "why": "Competitive, but a clear, consistent approach helps. Public sector and charity boards are useful entry points.",
-       "try": "Interview me as a nominations committee would for a non-executive role on a UK fintech board: 5 questions, one at a time, with honest feedback on each answer. Be direct: short bullets, no fluff.",
        "check": "Which charity or public board could give you board experience this year?"
       },
       {
@@ -1419,7 +1399,6 @@
        "source": "Deepali Vyas · The Elite Edge",
        "kind": "Newsletter",
        "why": "Five lanes, from consulting to advisory. Board seats run on relationships and reputation: you can't cold-pitch your way in.",
-       "try": "I want board and advisory roles alongside my executive career. Ask me 4 questions, one at a time, about my network and track record. Then tell me which of the five portfolio lanes (consulting, advisory, fractional, project-based, digital products) fits me first, and my next 3 steps. Be direct: short bullets, no fluff.",
        "check": "Who in your network could put your name forward for a board seat?"
       }
      ],
