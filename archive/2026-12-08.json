@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-08T07:59+00:00",
+ "updated": "2026-12-08T08:32+00:00",
  "sections": [
   {
    "name": "1. AI and credit news",
@@ -513,7 +513,7 @@
     },
     {
      "items": [],
-     "checked": "2026-12-07",
+     "checked": "2026-12-08",
      "name": "Property sold: Maunsel Street & Nottingham One",
      "type": "sales"
     },
@@ -875,13 +875,32 @@
        "new": false
       },
       {
+       "title": "British American Tobacco’s £1.5 Billion Buyback and the ‘Old Economy’ FTSE 100",
+       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT3FVUjJ6NU15LUVPc2ltX0dja1ZVd1FCQ1pXN3NxTjlsVkpXTWxLY21MOE1xZjlFZFBmV29SYWw5RTZaZHA0YjJaekpkNVBmSDZidXJLUHBPNENTVlVlX0lCWHRuSHlTRWktdVk5cTd0TjVuM3UtRTlvRXdFaVZobXlRNDI0VWI4c0JlcVhiX2E2Rnh0dS00YVA3d0lKTnJSdFgxODB4S1JVc0NFMXpDNE5VeHg?oc=5",
+       "source": "Bloomberg.com",
+       "summary": "",
+       "time": "2026-12-08T07:40:12+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
+       "title": "MARKETS LIVE: FTSE 100 faces cautious open as retail sales weaken",
+       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMHBCNk5wRmpkZXRyV3RjRGthalcyMTZKQzFuSlY2MEkxMjlxb3Jpc1RHSmd3OFdHZHkzQWZPWVg1dkt3clQ2bjdUR3ZEQTVhcHp3ZjFPUUFGVzFKaTRWUl95NTF1RklVSk9qZURLRDN5aUp3SlE3SmR1Um5KMWZLUWR3?oc=5",
+       "source": "Yahoo Finance UK",
+       "summary": "",
+       "time": "2026-12-08T07:02:00+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "FTSE 100 scales all-time high as defensive stocks cushion AI-led global tech rout",
        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUW0yMkhSbnhlNEtfck5xQ0ZnUEJWcGVRaHFlRjVTaHRZX1hrdDhlWGNCb0ZUblRtYkMtXzY3RzAxSXpBOGJLRTVfbHBuVzdVcHl6cXBJR1FEcUxxUjRGYWNGNlVmLTdvLWxOUHBETkFpbXZtbVhjTFo3NDA2ZmlwdDRGaVlKelBDSXM2U29WM0ltNkpDQi1zZ3NVcnVlSTJueHhiOXg0bDJzLWp4OXFGUGJhNzNKZ0M1YmlMeWRn0gFWQVVfeXFMT2NKSUoycm53YWRScW9jaGFhQ0F0SF9tM1gyeWNiaTdMcHhFNmlFUW9TMkhSbEVwVDZ1VDlzUDFLVDhBeTZZUWNPR19DS2hlR1MyY1ZlUUE?oc=5",
        "source": "Business Recorder",
        "summary": "",
        "time": "2026-12-06T23:43:28+00:00",
        "outlets": 2,
-       "new": false
+       "new": false,
+       "earlier": true
       },
       {
        "title": "UK Stock Market Rally Lifts FTSE 100 Above 11,000",
@@ -890,7 +909,8 @@
        "summary": "",
        "time": "2026-12-07T07:36:45+00:00",
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "Markets",
@@ -1592,7 +1612,6 @@
    "source": "https://genai.owasp.org/llmrisk/llm062025-excessive-agency/"
   }
  },
- "recap": null,
  "briefing": {
   "date": "2026-12-08",
   "bullets": [
@@ -1605,5 +1624,5 @@
   "by": "gemini-3.6-flash",
   "made": "2026-12-08T07:59+00:00"
  },
- "ai_model": "gemini-3.6-flash"
+ "recap": null
 }
