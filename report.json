@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-09T08:40+00:00",
+ "updated": "2026-12-09T09:05+00:00",
  "sections": [
   {
    "name": "1. AI and credit news",
@@ -148,26 +148,6 @@
        "time": "2026-12-03T17:13:43+00:00",
        "outlets": 1,
        "tag": "Funding Circle",
-       "new": false
-      },
-      {
-       "title": "Revolut denies pushing out staff for raising money laundering concerns",
-       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1GLVo3MWtOSHRWaE5aaGJkZ1JnbnJCWThiZVJQZUx2X0xMbHI1RTY2Tko3eU1TZE9sN2tUZy0tb2Z3LWtXR09JZjVkdnhYSmdkcW0xNUtxZGc0ek1LbTJoTmNqQWhST0MyY2I5Vks4MzZrZjg?oc=5",
-       "source": "Sifted",
-       "summary": "",
-       "time": "2026-12-07T17:30:24+00:00",
-       "outlets": 2,
-       "tag": "Revolut",
-       "new": false
-      },
-      {
-       "title": "IHG, Revolut and Visa Launch Co-Branded Debit Cards with Hotel Rewards",
-       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE55ZmVnNGVqRjY1M1o3WkZ1czJaQnF4czVLalFaWHBiaVdSeDZHbU9zcjlNUTlYMUVJb2RjN0tQOVR2d3hBeTAySm1QTUl6cFNlb2pHbHN3TF9nUVZoelh6ZUp5Z3AwckoxSXF1eGVfNGhpQQ?oc=5",
-       "source": "https://safariindia.com/",
-       "summary": "",
-       "time": "2026-12-04T18:24:16+00:00",
-       "outlets": 1,
-       "tag": "Revolut",
        "new": false
       }
      ],
@@ -503,7 +483,7 @@
     },
     {
      "items": [],
-     "checked": "2026-12-08",
+     "checked": "2026-12-09",
      "name": "Property sold: Maunsel Street & Nottingham One",
      "type": "sales"
     },
@@ -1214,92 +1194,92 @@
        "date": "2026-12-09"
       },
       {
-       "title": "Everything new in Claude this month",
-       "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-11-23",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
+       "source": "Claude on YouTube",
+       "title": "Everything new in Claude this month",
        "video": true,
        "views": 1265013
       },
       {
-       "title": "Introducing Claude Meetings",
-       "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-11-12",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
+       "source": "Claude on YouTube",
+       "title": "Introducing Claude Meetings",
        "video": true,
        "views": 1263506
       },
       {
-       "title": "Fable 5.2 or Opus? When to use each model in Claude Code",
-       "link": "https://www.youtube.com/watch?v=C33hJGt-ySg",
-       "kind": "",
-       "source": "Claude on YouTube · Building with Claude",
        "date": "2026-11-11",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=C33hJGt-ySg",
+       "source": "Claude on YouTube · Building with Claude",
+       "title": "Fable 5.2 or Opus? When to use each model in Claude Code",
        "video": true,
        "views": 582413
       },
       {
-       "title": "Lessons from building agents on the Claude Platform",
-       "link": "https://www.youtube.com/watch?v=8Aoq6mJeAXI",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-11-24",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=8Aoq6mJeAXI",
+       "source": "Claude on YouTube",
+       "title": "Lessons from building agents on the Claude Platform",
        "video": true,
        "views": 100668
       },
       {
-       "title": "When to use every Claude model",
-       "link": "https://www.youtube.com/watch?v=Esh-w8QVCpE",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-11-12",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=Esh-w8QVCpE",
+       "source": "Claude on YouTube",
+       "title": "When to use every Claude model",
        "video": true,
        "views": 38062
       },
       {
-       "title": "Building the Claude API for the frontier",
-       "link": "https://www.youtube.com/watch?v=p2xvJAbF-i4",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-11-12",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=p2xvJAbF-i4",
+       "source": "Claude on YouTube",
+       "title": "Building the Claude API for the frontier",
        "video": true,
        "views": 36241
       },
       {
-       "title": "The Claude founders playbook",
-       "link": "https://www.youtube.com/watch?v=K2IxihMHFZ8",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-11-30",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=K2IxihMHFZ8",
+       "source": "Claude on YouTube",
+       "title": "The Claude founders playbook",
        "video": true,
        "views": 26889
       },
       {
-       "title": "Explaining Claude’s CRISPR-like discovery",
-       "link": "https://www.youtube.com/watch?v=ANcPabMDH14",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-11-23",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=ANcPabMDH14",
+       "source": "Claude on YouTube",
+       "title": "Explaining Claude’s CRISPR-like discovery",
        "video": true,
        "views": 18547
       },
       {
-       "title": "How Expedia Group builds with Claude managed agents",
-       "link": "https://www.youtube.com/watch?v=Up_Z9sVQdy0",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-11-16",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=Up_Z9sVQdy0",
+       "source": "Claude on YouTube",
+       "title": "How Expedia Group builds with Claude managed agents",
        "video": true,
        "views": 9784
       },
       {
-       "title": "Dance as Waves with Claude",
-       "link": "https://www.youtube.com/watch?v=Fp1P03610wM",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-11-24",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=Fp1P03610wM",
+       "source": "Claude on YouTube",
+       "title": "Dance as Waves with Claude",
        "video": true,
        "views": 9109
       }
@@ -1595,9 +1575,7 @@
    "screen": "board"
   }
  ],
- "kept": [
-  "Lenders"
- ],
+ "kept": [],
  "tips": {
   "claude": {
    "tip": "Every Claude model has a training cut-off date. For anything more recent, use web search or paste in the up-to-date information yourself.",
@@ -1608,7 +1586,6 @@
    "source": "https://www.ncsc.gov.uk/guidance/ai-and-cyber-security-what-you-need-to-know"
   }
  },
- "recap": null,
  "briefing": {
   "date": "2026-12-09",
   "bullets": [
@@ -1621,5 +1598,5 @@
   "by": "gemini-3.8-flash",
   "made": "2026-12-09T08:40+00:00"
  },
- "ai_model": "gemini-3.8-flash"
+ "recap": null
 }
