@@ -479,9 +479,99 @@
   // Learn Claude: lessons ticked as done, kept in this browser (no expiry)
   var LEARNED = {}, LEARN_STEPS = [], LEARN_MSG = '', TRACK = '';  // TRACK: 'learn' (Learn Claude) or a section's own screen, e.g. 'board'
   try { LEARNED = JSON.parse(localStorage.getItem('mynews.learned') || '{}') || {}; } catch (e) { LEARNED = {}; }
+  var UNLEARNED = {};  // when a tick was taken off, so an untick also reaches your other devices
+  try { UNLEARNED = JSON.parse(localStorage.getItem('mynews.unlearned') || '{}') || {}; } catch (e) { UNLEARNED = {}; }
+  function saveLearned() {
+    try { localStorage.setItem('mynews.learned', JSON.stringify(LEARNED)); localStorage.setItem('mynews.unlearned', JSON.stringify(UNLEARNED)); } catch (e) {}
+  }
   function setLearned(link, on) {
-    if (on) { LEARNED[link] = new Date().getTime(); } else { delete LEARNED[link]; }
-    try { localStorage.setItem('mynews.learned', JSON.stringify(LEARNED)); } catch (e) {}
+    var now = new Date().getTime();
+    if (on) { LEARNED[link] = now; delete UNLEARNED[link]; } else { delete LEARNED[link]; UNLEARNED[link] = now; }
+    saveLearned();
+    syncSoon();
+  }
+  // Sync ticks across your devices (Learn and Career) through a private gist on your own GitHub account.
+  // Set up once per device with a token that can only use gists; the token stays in this browser.
+  var SYNC = null, SYNCING = false, SYNC_AGAIN = false, SYNC_TIMER = null, SYNC_MSG = '', SYNC_FILE = 'my-news-learned.json';
+  try { SYNC = JSON.parse(localStorage.getItem('mynews.sync') || 'null'); } catch (e) { SYNC = null; }
+  function gh(method, path, body, cb) {
+    var x = new XMLHttpRequest();
+    x.open(method, 'https://api.github.com' + path, true);
+    x.setRequestHeader('Accept', 'application/vnd.github+json');
+    x.setRequestHeader('Authorization', 'Bearer ' + SYNC.token);
+    if (body) { x.setRequestHeader('Content-Type', 'application/json'); }
+    x.onreadystatechange = function () {
+      if (x.readyState !== 4) { return; }
+      var j = null; try { j = JSON.parse(x.responseText); } catch (e) {}
+      cb(x.status >= 200 && x.status < 300 ? 0 : (x.status || 1), j);
+    };
+    x.send(body ? JSON.stringify(body) : null);
+  }
+  function syncLine() {
+    var els = byClass('sync-msg');
+    for (var i = 0; i < els.length; i++) { els[i].innerHTML = esc(SYNC_MSG); }
+  }
+  function setSyncMsg(m) { SYNC_MSG = m; syncLine(); }
+  function mergeRemote(on, off) {  // the latest change wins, tick or untick; returns the lessons that changed here
+    var changed = [], l;
+    for (l in on) { if (on.hasOwnProperty(l) && !(LEARNED[l] >= on[l]) && !(UNLEARNED[l] >= on[l])) { LEARNED[l] = on[l]; delete UNLEARNED[l]; changed.push([l, true]); } }
+    for (l in off) { if (off.hasOwnProperty(l) && !(UNLEARNED[l] >= off[l]) && !(LEARNED[l] > off[l])) { var had = !!LEARNED[l]; delete LEARNED[l]; UNLEARNED[l] = off[l]; if (had) { changed.push([l, false]); } } }
+    return changed;
+  }
+  function sameMap(a, b) {
+    var k;
+    for (k in a) { if (a.hasOwnProperty(k) && a[k] !== b[k]) { return false; } }
+    for (k in b) { if (b.hasOwnProperty(k) && !a.hasOwnProperty(k)) { return false; } }
+    return true;
+  }
+  function syncSoon() { if (SYNC) { clearTimeout(SYNC_TIMER); SYNC_TIMER = setTimeout(syncNow, 1500); } }
+  function syncNow() {
+    if (!SYNC || !MODERN) { return; }
+    if (SYNCING) { SYNC_AGAIN = true; return; }
+    SYNCING = true;
+    var done = function (msg) { SYNCING = false; setSyncMsg(msg); if (SYNC_AGAIN) { SYNC_AGAIN = false; syncNow(); } };
+    gh('GET', '/gists/' + SYNC.gist, null, function (err, g) {
+      if (err) { return done(err === 401 || err === 403 || err === 404 ? 'sync stopped: the token or gist no longer works, turn sync off and on again' : 'not synced (offline?), will try again'); }
+      var remote = {}; try { remote = JSON.parse(g.files[SYNC_FILE].content) || {}; } catch (e) {}
+      var ron = remote.on || {}, roff = remote.off || {}, changed = mergeRemote(ron, roff);
+      if (changed.length) {
+        saveLearned();
+        for (var c = 0; c < changed.length; c++) { markRows(changed[c][0], changed[c][1]); }
+        learnProgress();
+      }
+      var t = new Date(), hm = t.getHours() + ':' + (t.getMinutes() < 10 ? '0' : '') + t.getMinutes();
+      if (sameMap(LEARNED, ron) && sameMap(UNLEARNED, roff)) { return done('synced ' + hm); }
+      var files = {}; files[SYNC_FILE] = { content: JSON.stringify({ on: LEARNED, off: UNLEARNED }) };
+      gh('PATCH', '/gists/' + SYNC.gist, { files: files }, function (err2) { done(err2 ? 'not synced (offline?), will try again' : 'synced ' + hm); });
+    });
+  }
+  function syncOn() {
+    var token = window.prompt('Paste a GitHub token that can only use gists (see the README: "Sync across devices"). It stays in this browser.', '');
+    if (!token) { return; }
+    SYNC = { token: token.replace(/\s/g, '') };
+    setSyncMsg('connecting…');
+    gh('GET', '/gists?per_page=100', null, function (err, list) {  // use your existing progress gist if another device made one
+      if (err) { SYNC = null; return setSyncMsg(err === 401 || err === 403 ? 'that token didn\'t work: it needs Gists read and write' : 'couldn\'t reach GitHub, try again'); }
+      for (var i = 0; list && i < list.length; i++) { if (list[i].files && list[i].files[SYNC_FILE]) { SYNC.gist = list[i].id; } }
+      var ready = function () {
+        try { localStorage.setItem('mynews.sync', JSON.stringify(SYNC)); } catch (e) {}
+        learnProgress();
+        syncNow();
+      };
+      if (SYNC.gist) { return ready(); }
+      var files = {}; files[SYNC_FILE] = { content: JSON.stringify({ on: LEARNED, off: UNLEARNED }) };
+      gh('POST', '/gists', { description: 'News app: learning progress (synced between my devices)', 'public': false, files: files }, function (err2, g) {
+        if (err2 || !g || !g.id) { SYNC = null; return setSyncMsg('couldn\'t create the sync gist: the token needs Gists read and write'); }
+        SYNC.gist = g.id;
+        ready();
+      });
+    });
+  }
+  function syncOff() {
+    if (!window.confirm('Stop syncing ticks on this device? Your ticks stay here and on your other devices.')) { return; }
+    SYNC = null; SYNC_MSG = '';
+    try { localStorage.removeItem('mynews.sync'); } catch (e) {}
+    learnProgress();
   }
   // Short code for a lesson link; a "progress link" carries your ticks as #learned=code.code… (no account, nothing stored online)
   function linkCode(s) {
@@ -598,7 +688,9 @@
       if (up) {
         up.innerHTML = '<h3>Up next' + (next ? ' · ' + esc(next.box) : '') + '</h3>' +
           (next ? stepRow(next.s, next.n, next.label, next.ask) : '<p class="note">All ' + total + ' lessons done.' + (tracks[t] === 'learn' ? ' New ones appear in "New to try" below.' : '') + '</p>') +
-          '<p class="note">Move your ticks to another device: <button type="button" class="unfold-btn" data-progress="1">Copy progress link</button></p>';
+          (SYNC ? '<p class="note">✓ Synced across your devices · <span class="sync-msg">' + esc(SYNC_MSG) + '</span> · <button type="button" class="unfold-btn" data-sync="off">Turn off</button></p>'
+            : MODERN ? '<p class="note">Keep ticks in step on all your devices: <button type="button" class="unfold-btn" data-sync="on">Turn on sync</button> · or <button type="button" class="unfold-btn" data-progress="1">copy a progress link</button> <b class="sync-msg">' + esc(SYNC_MSG) + '</b></p>'
+            : '<p class="note">Move your ticks to another device: <button type="button" class="unfold-btn" data-progress="1">Copy progress link</button></p>');
       }
     }
     var boxes = byClass('learn-box');
@@ -995,7 +1087,9 @@
       learnProgress();
     });
   }
+  var SYNCED_ONCE = false;
   function show(data) {
+    if (!SYNCED_ONCE) { SYNCED_ONCE = true; setTimeout(syncNow, 300); }
     SHOWN = data;
     SEC_SCREEN = [];
     aiCount = 0;
@@ -1449,7 +1543,7 @@
     load();
   }
   if (document.addEventListener) {
-    document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') { refresh(10 * 60 * 1000); } });
+    document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') { refresh(10 * 60 * 1000); syncNow(); } });
     window.addEventListener('pageshow', function (e) { if (e.persisted) { refresh(10 * 60 * 1000); } });
     window.addEventListener('online', function () { if (NET === 'fail') { refresh(0); } });
   }
@@ -1580,6 +1674,10 @@
       setLearned(lrn, on);
       markRows(lrn, on);
       learnProgress();
+      return;
+    }
+    if (el && el.getAttribute && el.getAttribute('data-sync')) {  // sync ticks across devices: on or off
+      if (el.getAttribute('data-sync') === 'on') { syncOn(); } else { syncOff(); }
       return;
     }
     if (el && el.getAttribute && el.getAttribute('data-sub')) {  // a Learn or Career sub-tab: show only that area
