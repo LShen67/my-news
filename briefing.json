@@ -1,12 +1,12 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "bullets": [
-  "A UK regulator has warned that AI models may break banks' encryption. (American Banker)",
-  "Fintech leaders warned that AI risks accelerating financial exclusion over delivering fairer lending. (FF News)",
-  "September UK credit card data will ring alarm bells for risk teams ahead of the festive season. (Quantisnow)",
-  "ClearScore has launched free rent reporting across all three UK credit bureaus. (The Fintech Times)",
-  "The Mayor and Westminster Council are at odds over making Regent Street traffic-free. (BBC)"
+  "September UK credit card data will ring alarm bells for risk teams ahead of the festive season. (Yahoo Finance)",
+  "UK lending leaders warn that AI could speed up financial exclusion. (The Fintech Times)",
+  "ClearScore has launched free rent reporting across all three UK bureaus. (The Fintech Times)",
+  "Anthropic has restricted new AI models over hacking fears as cyber-security warnings grow. (BBC)",
+  "McLaren lost third place in the Formula 1 constructors' championship after Lando Norris received a five-second penalty in Abu Dhabi. (Autosport)"
  ],
- "by": "gemini-3.6-flash",
- "made": "2026-12-08T07:59+00:00"
+ "by": "gemini-3.8-flash",
+ "made": "2026-12-09T08:40+00:00"
 }

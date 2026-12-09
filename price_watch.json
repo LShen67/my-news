@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T22:32+00:00",
+ "updated": "2026-12-09T08:40+00:00",
  "items": [
   {
    "id": "smeg-klf03",
@@ -20,7 +20,7 @@
    "hits": [],
    "blocked": [],
    "errors": [],
-   "checked": "2026-12-08T22:32+00:00",
+   "checked": "2026-12-09T08:40+00:00",
    "alerted_price": null,
    "history": {
     "2026-11-30": 109.48,
@@ -31,11 +31,12 @@
     "2026-12-05": 119.95,
     "2026-12-06": 119.95,
     "2026-12-07": 119.95,
-    "2026-12-08": 119.95
+    "2026-12-08": 119.95,
+    "2026-12-09": 119.95
    },
    "low": 109.48,
    "low_date": "2026-11-30",
-   "week_change": 10.47
+   "week_change": 0.95
   },
   {
    "id": "brompton-p-line",
@@ -46,19 +47,17 @@
    "note": "Cyclescheme certificate ready by 20 Feb 2027 - deals before then are the priority. Only Cyclescheme retailers are checked (Brompton direct, Condor Cycles); used bikes can't be watched automatically.",
    "link": "https://www.condorcycles.com/collections/brompton-p-line-bikes",
    "best": {
-    "retailer": "Brompton",
+    "retailer": "Condor Cycles",
     "price": 2399.0,
     "was": null,
     "delivery": "delivery: see checkout",
-    "link": "https://www.brompton.com/p/1845/p-line-4-speed-v2-uk",
-    "detail": "P Line - 4-speed | Brompton UK"
+    "link": "https://www.condorcycles.com/products/brompton-p-line-v2-folding-bike-4-speed",
+    "detail": "Brompton P Line V2 Folding Bike - 4-Speed"
    },
    "hits": [],
-   "blocked": [
-    "Condor Cycles"
-   ],
+   "blocked": [],
    "errors": [],
-   "checked": "2026-12-08T22:32+00:00",
+   "checked": "2026-12-09T08:40+00:00",
    "alerted_price": null,
    "history": {
     "2026-11-30": 2399.0,
@@ -69,7 +68,8 @@
     "2026-12-05": 2399.0,
     "2026-12-06": 2399.0,
     "2026-12-07": 2399.0,
-    "2026-12-08": 2399.0
+    "2026-12-08": 2399.0,
+    "2026-12-09": 2399.0
    },
    "low": 2399.0,
    "low_date": "2026-11-30",
@@ -89,7 +89,7 @@
     "Reiss"
    ],
    "errors": [],
-   "checked": "2026-12-08T22:32+00:00",
+   "checked": "2026-12-09T08:40+00:00",
    "alerted_price": null,
    "history": {}
   },
@@ -112,7 +112,7 @@
    "hits": [],
    "blocked": [],
    "errors": [],
-   "checked": "2026-12-08T22:32+00:00",
+   "checked": "2026-12-09T08:40+00:00",
    "alerted_price": null,
    "history": {
     "2026-11-30": 60.0,
@@ -123,7 +123,8 @@
     "2026-12-05": 60.0,
     "2026-12-06": 60.0,
     "2026-12-07": 60.0,
-    "2026-12-08": 60.0
+    "2026-12-08": 60.0,
+    "2026-12-09": 60.0
    },
    "low": 60.0,
    "low_date": "2026-11-30",

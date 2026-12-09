@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-08T22:58+00:00",
+ "updated": "2026-12-09T08:40+00:00",
  "sections": [
   {
    "name": "1. AI and credit news",
@@ -8,11 +8,11 @@
     {
      "items": [
       {
-       "title": "Anthropic bars Claude use for new methods to break encryption",
-       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd1p4MDMydFNTcGt2WEZaWFA2OW9FbklWbEVHLVhWR0RBMEdVTTNFYktqZXZfbXF2QnA5MFJidUloYi1WQnR3dXVvSkdUaXdFYlJfZVhGRzNINm1RbWR5QXQ2MWRnUjFZLWZzZHZkcHZwWm5hWV9lbEE4dDdFWS0zdlRFclRwTVo3eG85dXdsWTdUUFljdWUtT0NRUjNuMENyTFAxanNhQVM1SW8?oc=5",
-       "source": "Reuters",
+       "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
+       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oRGlzRndJdGdzZDI4d3l3eC1YZGJ1YlpybHhzU3NDaTBSakIzelJ2TU94djlSMGxIa1lGS1RoT3paVXhLODNRdXk5Umc2Qmw5b3NsTy1OWGk3TTA?oc=5",
+       "source": "BBC",
        "summary": "",
-       "time": "2026-12-08T18:36:16+00:00",
+       "time": "2026-12-09T06:36:58+00:00",
        "outlets": 1,
        "new": true
       }
@@ -47,7 +47,7 @@
        "summary": "",
        "time": "2026-12-08T08:04:43+00:00",
        "outlets": 2,
-       "new": true
+       "new": false
       }
      ],
      "name": "AI in lending & fintech",
@@ -62,7 +62,7 @@
        "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
        "time": "2026-12-08T17:47:05+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
       },
       {
        "title": "September UK Credit Card Data Will Ring Alarm Bells for Risk Teams Ahead of Festive Season",
@@ -74,13 +74,13 @@
        "new": false
       },
       {
-       "title": "Mortgage lending slows",
-       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaEZHTU5XaXprRDlJN1VvY2czNF8zSDU4LThYMkotYmVVM0FHcmxmMDRoYmhSTDBxWHV3Y2t0SUlMTHhsOGt1d2FfcXRoSHdJRUxFUmVtQ2xNZ2xXZzFEM2cyWnFIU252aFZxOUdiZVlETjVvdWR1blZBWVc0MjFfZzc1emJGRUF6UFhPYkVTaERQRUIyclVtZFhvNG9tUQ?oc=5",
-       "source": "Credit Connect",
+       "title": "FOS 2027/28 plans: what higher fees and earlier resolution mean for firms",
+       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSHE2QldjVjZON2pIdEJKYkZmcHhFZHlhVEpIeExrT2N2aGxSRWFRdk9sQVhGa0ZnODEzUUVtNWRzbTRGRl9lQld4TWhDNWwwQ05fZ3ZuaVBEMGxfTFFkelNLZFdyTl8tTzdneVlxelRDLXl0dHVDNkgwTFMxeEFacWNScHVCZk1CdXBEYm9WbmNRa0hpVDk4TTVOSEo4M2s0ZG52MU51ekJRaG5TcHk2OFJvZWU2UWxpVW4ydA?oc=5",
+       "source": "TLT LLP",
        "summary": "",
-       "time": "2026-12-02T08:24:01+00:00",
+       "time": "2026-12-08T09:30:09+00:00",
        "outlets": 1,
-       "new": false
+       "new": true
       }
      ],
      "name": "Regulation & consumer credit",
@@ -118,14 +118,14 @@
        "time": "2026-12-08T15:00:00+00:00",
        "outlets": 1,
        "tag": "Abound",
-       "new": true
+       "new": false
       },
       {
        "title": "Monzo Pursues New Funding Round to Accelerate European Expansion",
        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUS1OYWpOYVVldTJPV0xQZHFoQkEyZFhSMVhOby1aeXlxeU1YSlh1N1lQY25tOVkwRHloaEUtRnFaWHp3NEhMdW9RTS1jWDRjcXNDWXpfTG5Sdm9YWWkyZ2Z3ZGd6ejJSMEpRQkJkOFJmbzVuMWNWTFB0SHFfVjVsRS1JRk9Ma0dQd2RCVHZpNzdkbmt3?oc=5",
        "source": "NewsAffinity",
        "summary": "",
-       "time": "2026-12-05T11:49:51+00:00",
+       "time": "2026-12-05T21:03:10+00:00",
        "outlets": 3,
        "tag": "Monzo",
        "new": false
@@ -138,7 +138,7 @@
        "time": "2026-12-08T20:26:24+00:00",
        "outlets": 4,
        "tag": "Revolut",
-       "new": true
+       "new": false
       },
       {
        "title": "Funding Circle Expands TNT Sports Partnership to Back Emirates FA Cup and Women’s FA Cup",
@@ -148,6 +148,26 @@
        "time": "2026-12-03T17:13:43+00:00",
        "outlets": 1,
        "tag": "Funding Circle",
+       "new": false
+      },
+      {
+       "title": "Revolut denies pushing out staff for raising money laundering concerns",
+       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1GLVo3MWtOSHRWaE5aaGJkZ1JnbnJCWThiZVJQZUx2X0xMbHI1RTY2Tko3eU1TZE9sN2tUZy0tb2Z3LWtXR09JZjVkdnhYSmdkcW0xNUtxZGc0ek1LbTJoTmNqQWhST0MyY2I5Vks4MzZrZjg?oc=5",
+       "source": "Sifted",
+       "summary": "",
+       "time": "2026-12-07T17:30:24+00:00",
+       "outlets": 2,
+       "tag": "Revolut",
+       "new": false
+      },
+      {
+       "title": "IHG, Revolut and Visa Launch Co-Branded Debit Cards with Hotel Rewards",
+       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE55ZmVnNGVqRjY1M1o3WkZ1czJaQnF4czVLalFaWHBiaVdSeDZHbU9zcjlNUTlYMUVJb2RjN0tQOVR2d3hBeTAySm1QTUl6cFNlb2pHbHN3TF9nUVZoelh6ZUp5Z3AwckoxSXF1eGVfNGhpQQ?oc=5",
+       "source": "https://safariindia.com/",
+       "summary": "",
+       "time": "2026-12-04T18:24:16+00:00",
+       "outlets": 1,
+       "tag": "Revolut",
        "new": false
       }
      ],
@@ -267,30 +287,30 @@
     {
      "items": [
       {
-       "title": "Equifax buys Mexico’s Círculo de Crédito for $750M By Investing.com",
-       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWU15ZVBHVHRvTVJSbGZRSmlwOVFLYmV4RFZXMlFTSWFRMkhhVm5EV0xHVDkxeXU4cDRDUjdTOUZYUTVJMllLZ3FCbzJ5emdOQlNwbWR1aFhsWlBYVUhIY0h2RHpjYTRQVGFDMXNsTk5ZODk4S1N6dl9FcWZwMnplWHJzcXJWeXRUMmhUU1Y5QWVDRU5LS0loNkFQQy1aMW83NVdNcWdOUk9pTXYtcVE?oc=5",
-       "source": "Investing.com UK",
-       "summary": "",
-       "time": "2026-12-07T21:22:00+00:00",
-       "outlets": 3,
-       "new": false
-      },
-      {
-       "title": "Equifax UK and ClearScore add rental data to credit files",
-       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQlhvSGJ0ZkJGZDF1dlhWVjY3emZldVJrd0hsRlBHRC1yRUk2dFFyVXhZMEctOUloYm5LUDE5bUFZXzJqUnIxTWVMRjNydVkyT0FzSmE3dlEwYmxwNkwzdVRUM2N2eTZ2VE1lMS1zeWFrTV9Nc0RlZDZBeXloSFZFM1U2aXo3aEFhSUFKb2c0b0RSTHA3?oc=5",
-       "source": "The Fintech Times",
-       "summary": "",
-       "time": "2026-12-05T08:02:02+00:00",
-       "outlets": 1,
-       "new": false
-      },
-      {
        "title": "Equifax $100M credit score settlement: who qualifies by Dec. 28",
        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV2NjUDhDUExBNE5EemJHdUpoS2E2TlhtXzJFaFJpRExFM3BqZ3ZQY294X2hZbEEtVDJlYjZuZm9MbWxoYlJaaFcxc2NCV0hrdkZiTDM1RGtjZ192eUNRSElzbkZDT3NOaG43UFFFOW1MVDl6QXkybTFaV3FfcXBYZzY3eVhKQjFX?oc=5",
        "source": "MLQ.ai",
        "summary": "",
        "time": "2026-12-06T19:17:06+00:00",
        "outlets": 2,
+       "new": false
+      },
+      {
+       "title": "Equifax buys Mexico’s Círculo de Crédito for $750M By Investing.com",
+       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWU15ZVBHVHRvTVJSbGZRSmlwOVFLYmV4RFZXMlFTSWFRMkhhVm5EV0xHVDkxeXU4cDRDUjdTOUZYUTVJMllLZ3FCbzJ5emdOQlNwbWR1aFhsWlBYVUhIY0h2RHpjYTRQVGFDMXNsTk5ZODk4S1N6dl9FcWZwMnplWHJzcXJWeXRUMmhUU1Y5QWVDRU5LS0loNkFQQy1aMW83NVdNcWdOUk9pTXYtcVE?oc=5",
+       "source": "Investing.com UK",
+       "summary": "",
+       "time": "2026-12-07T21:22:00+00:00",
+       "outlets": 2,
+       "new": false
+      },
+      {
+       "title": "Experian target raised by RBC as AI growth strengthens outlook",
+       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYkhnTmlGWHJrV3BwVUJYYjd4OTVPNkVaZDByM0xlelRwQzU5TWhtN0s3WXpvNWN4Uzl4VlQ5YS04Tnp3bU00RHpWUE94VVlfeUx4anRtUjRwTmxYNkJuNjAySXFMMmVuaTlJMTlRa1hTT01Sb2FiZWo1c3FnWFBzaUhVWWo?oc=5",
+       "source": "Yahoo Finance UK",
+       "summary": "",
+       "time": "2026-12-08T14:30:00+00:00",
+       "outlets": 1,
        "new": false
       }
      ],
@@ -400,15 +420,6 @@
        "new": false
       },
       {
-       "title": "‘Chaos’ or a success? What’s actually going on with Oxford Street after pedestrianisation",
-       "link": "https://www.standard.co.uk/news/london/oxford-street-pedestrianisation-chaos-buses-crowding-b1308001.html",
-       "source": "Evening Standard",
-       "summary": "One of London’s biggest shake-ups in years is being tested in the build-up to Christmas",
-       "time": "2026-12-08T06:08:40+00:00",
-       "outlets": 1,
-       "new": false
-      },
-      {
        "title": "Is Regent Street next for pedestrianisation?",
        "link": "https://www.bbc.co.uk/news/articles/cqy4jgk72g9do?at_medium=RSS&at_campaign=rss",
        "source": "BBC News",
@@ -416,6 +427,15 @@
        "time": "2026-12-06T08:01:32+00:00",
        "outlets": 1,
        "new": false
+      },
+      {
+       "title": "Arrest warrant for footballer who ‘dined and dashed’ at luxury London venues as he skips trial",
+       "link": "https://www.standard.co.uk/news/crime/footballer-who-dined-and-dashed-leaves-court-early-and-misses-trial-b1308082.html",
+       "source": "Evening Standard",
+       "summary": "The centre forward was found guilty in his absence at Westminster Magistrates’ Court on Monday - after he left court early ‘to go to the dentist’",
+       "time": "2026-12-08T11:46:47+00:00",
+       "outlets": 1,
+       "new": true
       }
      ],
      "name": "Westminster",
@@ -477,7 +497,7 @@
      ],
      "updated": "2026-12-07",
      "ppd": "https://www.gov.uk/guidance/about-the-price-paid-data",
-     "checked": "2026-12-08",
+     "checked": "2026-12-09",
      "name": "Home values (estimated)",
      "type": "home_values"
     },
@@ -488,7 +508,7 @@
      "type": "sales"
     },
     {
-     "checked": "2026-12-08",
+     "checked": "2026-12-09",
      "listings": [
       {
        "place": "Maunsel Street",
@@ -698,7 +718,7 @@
    "name": "4. Short-term interests",
    "blocks": [
     {
-     "updated": "2026-12-08T22:32+00:00",
+     "updated": "2026-12-09T08:40+00:00",
      "items": [
       {
        "id": "smeg-klf03",
@@ -719,7 +739,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-08T22:32+00:00",
+       "checked": "2026-12-09T08:40+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 109.48,
@@ -730,11 +750,12 @@
         "2026-12-05": 119.95,
         "2026-12-06": 119.95,
         "2026-12-07": 119.95,
-        "2026-12-08": 119.95
+        "2026-12-08": 119.95,
+        "2026-12-09": 119.95
        },
        "low": 109.48,
        "low_date": "2026-11-30",
-       "week_change": 10.47
+       "week_change": 0.95
       },
       {
        "id": "brompton-p-line",
@@ -745,19 +766,17 @@
        "note": "Cyclescheme certificate ready by 20 Feb 2027 - deals before then are the priority. Only Cyclescheme retailers are checked (Brompton direct, Condor Cycles); used bikes can't be watched automatically.",
        "link": "https://www.condorcycles.com/collections/brompton-p-line-bikes",
        "best": {
-        "retailer": "Brompton",
+        "retailer": "Condor Cycles",
         "price": 2399.0,
         "was": null,
         "delivery": "delivery: see checkout",
-        "link": "https://www.brompton.com/p/1845/p-line-4-speed-v2-uk",
-        "detail": "P Line - 4-speed | Brompton UK"
+        "link": "https://www.condorcycles.com/products/brompton-p-line-v2-folding-bike-4-speed",
+        "detail": "Brompton P Line V2 Folding Bike - 4-Speed"
        },
        "hits": [],
-       "blocked": [
-        "Condor Cycles"
-       ],
+       "blocked": [],
        "errors": [],
-       "checked": "2026-12-08T22:32+00:00",
+       "checked": "2026-12-09T08:40+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 2399.0,
@@ -768,7 +787,8 @@
         "2026-12-05": 2399.0,
         "2026-12-06": 2399.0,
         "2026-12-07": 2399.0,
-        "2026-12-08": 2399.0
+        "2026-12-08": 2399.0,
+        "2026-12-09": 2399.0
        },
        "low": 2399.0,
        "low_date": "2026-11-30",
@@ -788,7 +808,7 @@
         "Reiss"
        ],
        "errors": [],
-       "checked": "2026-12-08T22:32+00:00",
+       "checked": "2026-12-09T08:40+00:00",
        "alerted_price": null,
        "history": {}
       },
@@ -811,7 +831,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-08T22:32+00:00",
+       "checked": "2026-12-09T08:40+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 60.0,
@@ -822,7 +842,8 @@
         "2026-12-05": 60.0,
         "2026-12-06": 60.0,
         "2026-12-07": 60.0,
-        "2026-12-08": 60.0
+        "2026-12-08": 60.0,
+        "2026-12-09": 60.0
        },
        "low": 60.0,
        "low_date": "2026-11-30",
@@ -844,6 +865,24 @@
     {
      "items": [
       {
+       "title": "FTSE 100 closes down as financials and homebuilders fall ahead of Fed decision",
+       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYWJnNzRORjZIRURteHRYMS1zUThlOVg3aFFVVTFiUmtSWW1faHJWNC1HbFVndW9CelVJVTFPeW10Nk9LQV9wb1pmWXh2TjQ4aFFlbEg2X21mcW9WeXB4VWtRcmNDTlptNHlIdk02UzdXSTVlUTRrUlNwcGVPTWJXMHA3cGF0V2Y3M2VGYjhESS1oUWUzc2FRT3JYM1FxalNmMjNiTXNQUUh6VDlhSGhZSXZSNGI?oc=5",
+       "source": "Reuters",
+       "summary": "",
+       "time": "2026-12-08T18:16:49+00:00",
+       "outlets": 2,
+       "new": false
+      },
+      {
+       "title": "FTSE 100 hits record intraday high ahead of central bank decisions",
+       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeFNXZTJ2VlZ0di1jbE9BbExOT1FhOHJBUzBDazlGU1h6dkd2SVNFb0xPcVh2T0JhaWMwcktiMk1YNXJpQlVYcUhwT3hOSUZGMnYtSkVXZzZ3NEc3UXJBUkJuVmdBSDQzRUlfU3RkYWtHcnBSTGY3VGhSMDNTUmpnUXFyRU1jSTZUekYtOVRIVTVCRjFPdDJXSWtZckF2TXRNalN1UmhTWHlYUnQ0MUE4QVdXdlFQSlFSNGkw?oc=5",
+       "source": "Reuters",
+       "summary": "",
+       "time": "2026-12-07T17:48:24+00:00",
+       "outlets": 2,
+       "new": false
+      },
+      {
        "title": "FTSE 100 today: Stocks slide as MidEast risks weigh despite in-line U.S. inflation",
        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYW1zYTRVRDhEZjRSbmU5RnpycGtjdG5xRW9TTVJCbV9zVmgxRzEwNlpxMl9VVFVlUEptdXRlR0FxQkNDdGExN1Zhem9VdVUtUkNBRm4wNmwtRVFKaklRRU9CSUdQZnV4NWhtd0dKalJ5dFBHWjF3NUQyUmVMbEYyWWRHMmpmUHZtWEFyT3oybXhjYWdudXh5R1ZKY2tqZTJrbXlJRnhIUmFZMTFtY1hBN1FLYlhvS3BXREtDbA?oc=5",
        "source": "Investing.com UK",
@@ -851,24 +890,6 @@
        "time": "2026-12-08T08:26:00+00:00",
        "outlets": 1,
        "new": false
-      },
-      {
-       "title": "FTSE 100 closes down as financials and homebuilders fall ahead of Fed decision",
-       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYWJnNzRORjZIRURteHRYMS1zUThlOVg3aFFVVTFiUmtSWW1faHJWNC1HbFVndW9CelVJVTFPeW10Nk9LQV9wb1pmWXh2TjQ4aFFlbEg2X21mcW9WeXB4VWtRcmNDTlptNHlIdk02UzdXSTVlUTRrUlNwcGVPTWJXMHA3cGF0V2Y3M2VGYjhESS1oUWUzc2FRT3JYM1FxalNmMjNiTXNQUUh6VDlhSGhZSXZSNGI?oc=5",
-       "source": "Reuters",
-       "summary": "",
-       "time": "2026-12-08T18:16:49+00:00",
-       "outlets": 1,
-       "new": true
-      },
-      {
-       "title": "British American Tobacco’s £1.5 Billion Buyback and the ‘Old Economy’ FTSE 100",
-       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT3FVUjJ6NU15LUVPc2ltX0dja1ZVd1FCQ1pXN3NxTjlsVkpXTWxLY21MOE1xZjlFZFBmV29SYWw5RTZaZHA0YjJaekpkNVBmSDZidXJLUHBPNENTVlVlX0lCWHRuSHlTRWktdVk5cTd0TjVuM3UtRTlvRXdFaVZobXlRNDI0VWI4c0JlcVhiX2E2Rnh0dS00YVA3d0lKTnJSdFgxODB4S1JVc0NFMXpDNE5VeHg?oc=5",
-       "source": "Bloomberg.com",
-       "summary": "",
-       "time": "2026-12-08T07:40:12+00:00",
-       "outlets": 1,
-       "new": true
       }
      ],
      "name": "Markets",
@@ -1185,98 +1206,106 @@
     {
      "lessons": [
       {
-       "date": "2026-11-12",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
-       "source": "Claude on YouTube",
-       "title": "Introducing Claude Meetings",
-       "video": true,
-       "views": 1189993
+       "title": "AI Fluency for Scientists (beta)",
+       "link": "https://academy.claude.com/courses/ai-fluency-for-scientists",
+       "kind": "Course",
+       "length": "3 hr",
+       "source": "Claude Academy",
+       "date": "2026-12-09"
       },
       {
-       "date": "2026-11-23",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
-       "source": "Claude on YouTube",
        "title": "Everything new in Claude this month",
-       "video": true,
-       "views": 1154391
-      },
-      {
-       "date": "2026-11-11",
+       "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
        "kind": "",
-       "link": "https://www.youtube.com/watch?v=C33hJGt-ySg",
-       "source": "Claude on YouTube · Building with Claude",
-       "title": "Fable 5.2 or Opus? When to use each model in Claude Code",
-       "video": true,
-       "views": 580911
-      },
-      {
-       "date": "2026-11-24",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=8Aoq6mJeAXI",
        "source": "Claude on YouTube",
-       "title": "Lessons from building agents on the Claude Platform",
-       "video": true,
-       "views": 99605
-      },
-      {
-       "date": "2026-11-12",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=Esh-w8QVCpE",
-       "source": "Claude on YouTube",
-       "title": "When to use every Claude model",
-       "video": true,
-       "views": 37913
-      },
-      {
-       "date": "2026-11-12",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=p2xvJAbF-i4",
-       "source": "Claude on YouTube",
-       "title": "Building the Claude API for the frontier",
-       "video": true,
-       "views": 36104
-      },
-      {
-       "date": "2026-11-30",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=K2IxihMHFZ8",
-       "source": "Claude on YouTube",
-       "title": "The Claude founders playbook",
-       "video": true,
-       "views": 26603
-      },
-      {
        "date": "2026-11-23",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=ANcPabMDH14",
-       "source": "Claude on YouTube",
-       "title": "Explaining Claude’s CRISPR-like discovery",
        "video": true,
-       "views": 18460
+       "views": 1265013
       },
       {
-       "date": "2026-11-16",
+       "title": "Introducing Claude Meetings",
+       "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
        "kind": "",
-       "link": "https://www.youtube.com/watch?v=Up_Z9sVQdy0",
        "source": "Claude on YouTube",
-       "title": "How Expedia Group builds with Claude managed agents",
+       "date": "2026-11-12",
        "video": true,
-       "views": 9745
+       "views": 1263506
       },
       {
+       "title": "Fable 5.2 or Opus? When to use each model in Claude Code",
+       "link": "https://www.youtube.com/watch?v=C33hJGt-ySg",
+       "kind": "",
+       "source": "Claude on YouTube · Building with Claude",
+       "date": "2026-11-11",
+       "video": true,
+       "views": 582413
+      },
+      {
+       "title": "Lessons from building agents on the Claude Platform",
+       "link": "https://www.youtube.com/watch?v=8Aoq6mJeAXI",
+       "kind": "",
+       "source": "Claude on YouTube",
        "date": "2026-11-24",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=Fp1P03610wM",
-       "source": "Claude on YouTube",
-       "title": "Dance as Waves with Claude",
        "video": true,
-       "views": 9051
+       "views": 100668
+      },
+      {
+       "title": "When to use every Claude model",
+       "link": "https://www.youtube.com/watch?v=Esh-w8QVCpE",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-11-12",
+       "video": true,
+       "views": 38062
+      },
+      {
+       "title": "Building the Claude API for the frontier",
+       "link": "https://www.youtube.com/watch?v=p2xvJAbF-i4",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-11-12",
+       "video": true,
+       "views": 36241
+      },
+      {
+       "title": "The Claude founders playbook",
+       "link": "https://www.youtube.com/watch?v=K2IxihMHFZ8",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-11-30",
+       "video": true,
+       "views": 26889
+      },
+      {
+       "title": "Explaining Claude’s CRISPR-like discovery",
+       "link": "https://www.youtube.com/watch?v=ANcPabMDH14",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-11-23",
+       "video": true,
+       "views": 18547
+      },
+      {
+       "title": "How Expedia Group builds with Claude managed agents",
+       "link": "https://www.youtube.com/watch?v=Up_Z9sVQdy0",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-11-16",
+       "video": true,
+       "views": 9784
+      },
+      {
+       "title": "Dance as Waves with Claude",
+       "link": "https://www.youtube.com/watch?v=Fp1P03610wM",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-11-24",
+       "video": true,
+       "views": 9109
       }
      ],
      "show": 6,
-     "checked": "2026-12-08",
+     "checked": "2026-12-09",
      "name": "New to try",
      "type": "learn_new",
      "tab": "New"
@@ -1527,7 +1556,7 @@
        "summary": "Doing The Research For You.",
        "time": "2026-12-07T12:00:00+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
       },
       {
        "title": "🎄 December Is the Best Month to Job Search (and Nobody Believes Me) 📆",
@@ -1537,25 +1566,25 @@
        "time": "2026-11-30T12:00:00+00:00",
        "outlets": 1,
        "older": true,
+       "new": false
+      },
+      {
+       "title": "Who is accountable when AI acts?",
+       "link": "https://boardagenda.com/2026/12/09/who-is-accountable-when-ai-acts/",
+       "source": "Board Agenda",
+       "summary": "Governance is the art of decision-making at the top. Increasingly, decisions are taken by systems the board has authorised but cannot see. The post Who is accountable when AI…",
+       "time": "2026-12-09T06:09:28+00:00",
+       "outlets": 1,
        "new": true
       },
       {
-       "title": "What price succession in a founder-controlled business?",
-       "link": "https://boardagenda.com/2026/12/07/what-price-succession-in-a-founder-controlled-business/",
+       "title": "Only four UK companies reach top tier in tackling modern slavery",
+       "link": "https://boardagenda.com/2026/12/08/only-four-uk-companies-reach-top-tier-in-tackling-modern-slavery/",
        "source": "Board Agenda",
-       "summary": "With UK listings open to founder-led companies, boards can learn from the Gulf and European markets’ long experience of family control. The post What price succession in a…",
-       "time": "2026-12-07T09:46:24+00:00",
+       "summary": "CCLA research reveals ‘significant room for improvement’, as many companies disclose finding labour abuses in their supply chains. The post Only four UK companies reach top tier…",
+       "time": "2026-12-08T14:07:54+00:00",
        "outlets": 1,
-       "new": false
-      },
-      {
-       "title": "News round-up: this week in governance",
-       "link": "https://boardagenda.com/2026/12/04/news-round-up-this-week-in-governance-233/",
-       "source": "Board Agenda",
-       "summary": "A sample of responses to the modernising corporate reporting consultation: the Institute of Directors, ICAEW, ACCA and ICAS Scotland. The post News round-up: this week in…",
-       "time": "2026-12-04T08:49:03+00:00",
-       "outlets": 1,
-       "new": false
+       "new": true
       }
      ],
      "name": "Latest reading",
@@ -1566,28 +1595,31 @@
    "screen": "board"
   }
  ],
- "kept": [],
+ "kept": [
+  "Lenders"
+ ],
  "tips": {
   "claude": {
-   "tip": "If Claude says it has emailed someone or sent a file, be sceptical: it cannot use tools that have not been connected, and it may be mistaken about what it can do.",
-   "source": "https://support.claude.com/en/articles/8241188-claude-is-producing-links-that-don-t-work-and-falsely-claiming-that-it-has-sent-emails-or-produced-external-documents-what-s-going-on"
+   "tip": "Every Claude model has a training cut-off date. For anything more recent, use web search or paste in the up-to-date information yourself.",
+   "source": "https://support.claude.com/en/articles/8114494-how-up-to-date-is-claude-s-training-data"
   },
   "ai": {
-   "tip": "Give AI agents the least access they need. OWASP recommends limiting their permissions and requiring human approval before high-impact actions.",
-   "source": "https://genai.owasp.org/llmrisk/llm062025-excessive-agency/"
+   "tip": "An AI tool is only as good as its data. The NCSC notes models can even be deliberately corrupted by tampering with training data, known as data poisoning.",
+   "source": "https://www.ncsc.gov.uk/guidance/ai-and-cyber-security-what-you-need-to-know"
   }
  },
+ "recap": null,
  "briefing": {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "bullets": [
-   "A UK regulator has warned that AI models may break banks' encryption. (American Banker)",
-   "Fintech leaders warned that AI risks accelerating financial exclusion over delivering fairer lending. (FF News)",
-   "September UK credit card data will ring alarm bells for risk teams ahead of the festive season. (Quantisnow)",
-   "ClearScore has launched free rent reporting across all three UK credit bureaus. (The Fintech Times)",
-   "The Mayor and Westminster Council are at odds over making Regent Street traffic-free. (BBC)"
+   "September UK credit card data will ring alarm bells for risk teams ahead of the festive season. (Yahoo Finance)",
+   "UK lending leaders warn that AI could speed up financial exclusion. (The Fintech Times)",
+   "ClearScore has launched free rent reporting across all three UK bureaus. (The Fintech Times)",
+   "Anthropic has restricted new AI models over hacking fears as cyber-security warnings grow. (BBC)",
+   "McLaren lost third place in the Formula 1 constructors' championship after Lando Norris received a five-second penalty in Abu Dhabi. (Autosport)"
   ],
-  "by": "gemini-3.6-flash",
-  "made": "2026-12-08T07:59+00:00"
+  "by": "gemini-3.8-flash",
+  "made": "2026-12-09T08:40+00:00"
  },
- "recap": null
+ "ai_model": "gemini-3.8-flash"
 }
