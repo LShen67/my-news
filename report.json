@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-09T09:05+00:00",
+ "updated": "2026-12-09T10:53+00:00",
  "sections": [
   {
    "name": "1. AI and credit news",
@@ -32,20 +32,20 @@
        "new": false
       },
       {
-       "title": "Open second bank account in case of cyberattacks, AI minister urges public",
-       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOamxIaHkyZEtIb3VOdGRBMzV4TVRwcEcyZWlzWmhQQUFQNXQ2SHVuQ080aHdLcmZodlJDNlFHWGVyWVAzUnUyOEc4MU81cFNkdjNKNkdpLUxDQU5pMkZad05xZ3BQcTNSNldaVmkwN0xpM3hUWEU2Tl9IS1NSVFJlQjlNdkV1NEN5Y0FHU0c4QlBHTE5SOVc4cFBJZ3Y3aHJzUm9PaXpUWQ?oc=5",
-       "source": "The Times",
-       "summary": "",
-       "time": "2026-12-02T09:10:00+00:00",
-       "outlets": 3,
-       "new": false
-      },
-      {
        "title": "GoCardless and helloBill Launch UK’s First Consumer Agentic Payments for Household Bills",
        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNlBOcHNUWGtoc3BPRi1TTkd0SzVFd3MtVlphampmSDlZNEFDZDJnRTg1cUFnVkFiNHhzMFdSN052alJFT1pUd29VYzdLRV9aZmYxLVpOeUNDWmMwclBqemdOcDFGbTNKcnBUX1VHMDBtbTR2Y3hsUVNnY2l0QzRaZTE3Z1hVSjFzNzRCbklRR1g1amE4bDNEcVIzRHYzRVVsS0ZvcmRB?oc=5",
        "source": "FF News",
        "summary": "",
        "time": "2026-12-08T08:04:43+00:00",
+       "outlets": 2,
+       "new": false
+      },
+      {
+       "title": "Worrying trend? AI encryption risks prompt UK consumers to open backup bank accounts, GlobalData finds",
+       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMDcwcWJSWGRKMmVNUmx5RXd5TjM0NGdvOUdUbGlSRlVndVJCRHFUam9JYU5EcUxVVGpjNHJpSjJna2VTSzRfaFBSallNSXRBY1V0QXA1bkJ3RzhXYXUyX3pxREYtVmppcVBxamFfZHlWU3BoUjdzZ0FtVTd4WThHOUl0TWxmLXZqeWhMcFpHeFNpZjljTm9QQ2ZFc1BDTlJOWFBHbmc5dTM4d28yWHJhME9tbTdKQmdUVUdsUXVpQzRuaVdHbVZkZ2FPaXhmMmhwLUNtcktjT01xWjRDNnpUTA?oc=5",
+       "source": "Cape Argus",
+       "summary": "",
+       "time": "2026-12-07T01:37:01+00:00",
        "outlets": 2,
        "new": false
       }
@@ -400,6 +400,15 @@
        "new": false
       },
       {
+       "title": "East London council warned of High Court risk over four-year All Points East deal",
+       "link": "https://www.standard.co.uk/news/london/all-points-east-festival-victoria-park-judicial-review-licence-b1308289.html",
+       "source": "Evening Standard",
+       "summary": "Locals hit out after council leaders approved a four-year contract for the Victoria Park event before the festival has secured planning permission",
+       "time": "2026-12-09T10:00:59+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "Is Regent Street next for pedestrianisation?",
        "link": "https://www.bbc.co.uk/news/articles/cqy4jgk72g9do?at_medium=RSS&at_campaign=rss",
        "source": "BBC News",
@@ -407,15 +416,6 @@
        "time": "2026-12-06T08:01:32+00:00",
        "outlets": 1,
        "new": false
-      },
-      {
-       "title": "Arrest warrant for footballer who ‘dined and dashed’ at luxury London venues as he skips trial",
-       "link": "https://www.standard.co.uk/news/crime/footballer-who-dined-and-dashed-leaves-court-early-and-misses-trial-b1308082.html",
-       "source": "Evening Standard",
-       "summary": "The centre forward was found guilty in his absence at Westminster Magistrates’ Court on Monday - after he left court early ‘to go to the dentist’",
-       "time": "2026-12-08T11:46:47+00:00",
-       "outlets": 1,
-       "new": true
       }
      ],
      "name": "Westminster",
@@ -585,13 +585,13 @@
        "new": false
       },
       {
-       "title": "McLaren considering right of review request after Norris penalty",
-       "link": "https://www.autosport.com/f1/news/mclaren-considering-right-of-review-request-after-disappointing-lando-norris-penalty/10881140/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+       "title": "Hamilton: Abu Dhabi GP showed Leclerc and I can race cleanly",
+       "link": "https://www.autosport.com/f1/news/hamilton-abu-dhabi-gp-showed-leclerc-and-i-can-race-cleanly/10881721/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
        "source": "Autosport",
-       "summary": "Despite Max Verstappen’s impressive victory in Abu Dhabi, McLaren appeared to have done just enough to secure third place in the Formula 1 constructors’ championship. Lando…",
-       "time": "2026-12-06T20:36:44+00:00",
+       "summary": "Lewis Hamilton reckons the Abu Dhabi Grand Prix clearly showed that he can race fairly with his Ferrari Formula 1 team-mate Charles Leclerc, following several clashes in 2026. The…",
+       "time": "2026-12-09T10:06:58+00:00",
        "outlets": 2,
-       "new": false
+       "new": true
       },
       {
        "title": "Hamilton 'ecstatic' for Hadjar after stellar Abu Dhabi pole",
