@@ -435,10 +435,12 @@
       for (var k in READ) { if (READ.hasOwnProperty(k)) { if (READ[k] < cut) { delete READ[k]; } else { keys.push(k); } } }
       localStorage.setItem('mynews.read', JSON.stringify(READ));
     } catch (e) {}
+    syncSoon();
   }
   // Stories swiped away (swipe left): marked as read and not shown again, here or in later updates (stored only in this browser)
-  var GONE = {};
+  var GONE = {}, UNGONE = {};  // UNGONE: when "Undo" brought a story back, so that reaches your other devices too
   try { GONE = JSON.parse(localStorage.getItem('mynews.hidden') || '{}') || {}; } catch (e) { GONE = {}; }
+  try { UNGONE = JSON.parse(localStorage.getItem('mynews.unhidden') || '{}') || {}; } catch (e) { UNGONE = {}; }
   function goneKeys(it) {  // by link and by headline, so the same story is still hidden if its link changes
     var k = [];
     if (it.link || it.key) { k.push(it.link || it.key); }
@@ -450,8 +452,11 @@
     try {
       var cut = new Date().getTime() - 30 * 86400000;
       for (var k in GONE) { if (GONE.hasOwnProperty(k) && GONE[k] < cut) { delete GONE[k]; } }
+      for (var u in UNGONE) { if (UNGONE.hasOwnProperty(u) && UNGONE[u] < cut) { delete UNGONE[u]; } }
       localStorage.setItem('mynews.hidden', JSON.stringify(GONE));
+      localStorage.setItem('mynews.unhidden', JSON.stringify(UNGONE));
     } catch (e) {}
+    syncSoon();
   }
   // YouTube videos you've opened are not shown again; the next unwatched one takes its place (stored only in this browser)
   var WATCHED = {};
@@ -463,6 +468,7 @@
       for (var k in WATCHED) { if (WATCHED.hasOwnProperty(k) && WATCHED[k] < cut) { delete WATCHED[k]; } }
       localStorage.setItem('mynews.watched', JSON.stringify(WATCHED));
     } catch (e) {}
+    syncSoon();
   }
   function showVideos() {
     var boxes = document.getElementsByClassName ? document.getElementsByClassName('vids') : [];
@@ -524,6 +530,18 @@
     for (k in b) { if (b.hasOwnProperty(k) && !a.hasOwnProperty(k)) { return false; } }
     return true;
   }
+  function mergeTimes(local, remote, tomb) {  // newest time wins; tomb: when it was undone here. Returns true if anything changed here
+    var ch = false;
+    for (var k in remote) {
+      if (remote.hasOwnProperty(k) && !(local[k] >= remote[k]) && !(tomb && tomb[k] >= remote[k])) {
+        if (!local[k]) { ch = true; }
+        local[k] = remote[k];
+        if (tomb) { delete tomb[k]; }
+      }
+    }
+    return ch;
+  }
+  function syncState() { return JSON.stringify({ on: LEARNED, off: UNLEARNED, read: READ, gone: GONE, ungone: UNGONE, watched: WATCHED }); }
   function syncSoon() { if (SYNC) { clearTimeout(SYNC_TIMER); SYNC_TIMER = setTimeout(syncNow, 1500); } }
   function syncNow() {
     if (!SYNC || !MODERN) { return; }
@@ -539,9 +557,27 @@
         for (var c = 0; c < changed.length; c++) { markRows(changed[c][0], changed[c][1]); }
         learnProgress();
       }
+      // the rest of the app: stories opened, stories swiped away (and brought back), videos watched
+      var rread = remote.read || {}, rgone = remote.gone || {}, rungone = remote.ungone || {}, rwatched = remote.watched || {};
+      var more = mergeTimes(READ, rread, null);
+      more = mergeTimes(WATCHED, rwatched, null) || more;
+      more = mergeTimes(GONE, rgone, UNGONE) || more;
+      for (var uk in rungone) {
+        if (rungone.hasOwnProperty(uk) && !(UNGONE[uk] >= rungone[uk]) && !(GONE[uk] > rungone[uk])) {
+          if (GONE[uk]) { delete GONE[uk]; more = true; }
+          UNGONE[uk] = rungone[uk];
+        }
+      }
+      if (more) {
+        try {
+          localStorage.setItem('mynews.read', JSON.stringify(READ)); localStorage.setItem('mynews.watched', JSON.stringify(WATCHED));
+          localStorage.setItem('mynews.hidden', JSON.stringify(GONE)); localStorage.setItem('mynews.unhidden', JSON.stringify(UNGONE));
+        } catch (e) {}
+        if (SHOWN) { show(SHOWN); }  // grey out, hide and recount on this screen too
+      }
       var t = new Date(), hm = t.getHours() + ':' + (t.getMinutes() < 10 ? '0' : '') + t.getMinutes();
-      if (sameMap(LEARNED, ron) && sameMap(UNLEARNED, roff)) { return done('synced ' + hm); }
-      var files = {}; files[SYNC_FILE] = { content: JSON.stringify({ on: LEARNED, off: UNLEARNED }) };
+      if (sameMap(LEARNED, ron) && sameMap(UNLEARNED, roff) && sameMap(READ, rread) && sameMap(GONE, rgone) && sameMap(UNGONE, rungone) && sameMap(WATCHED, rwatched)) { return done('synced ' + hm); }
+      var files = {}; files[SYNC_FILE] = { content: syncState() };
       gh('PATCH', '/gists/' + SYNC.gist, { files: files }, function (err2) { done(err2 ? 'not synced (offline?), will try again' : 'synced ' + hm); });
     });
   }
@@ -559,7 +595,7 @@
         syncNow();
       };
       if (SYNC.gist) { return ready(); }
-      var files = {}; files[SYNC_FILE] = { content: JSON.stringify({ on: LEARNED, off: UNLEARNED }) };
+      var files = {}; files[SYNC_FILE] = { content: syncState() };
       gh('POST', '/gists', { description: 'News app: learning progress (synced between my devices)', 'public': false, files: files }, function (err2, g) {
         if (err2 || !g || !g.id) { SYNC = null; return setSyncMsg('couldn\'t create the sync gist: the token needs Gists read and write'); }
         SYNC.gist = g.id;
@@ -688,7 +724,7 @@
       if (up) {
         up.innerHTML = '<h3>Up next' + (next ? ' · ' + esc(next.box) : '') + '</h3>' +
           (next ? stepRow(next.s, next.n, next.label, next.ask) : '<p class="note">All ' + total + ' lessons done.' + (tracks[t] === 'learn' ? ' New ones appear in "New to try" below.' : '') + '</p>') +
-          (SYNC ? '<p class="note">✓ Synced across your devices · <span class="sync-msg">' + esc(SYNC_MSG) + '</span> · <button type="button" class="unfold-btn" data-sync="off">Turn off</button></p>'
+          (SYNC ? '<p class="note">✓ Synced across your devices (ticks, stories read and hidden, videos) · <span class="sync-msg">' + esc(SYNC_MSG) + '</span> · <button type="button" class="unfold-btn" data-sync="off">Turn off</button></p>'
             : MODERN ? '<p class="note">Keep ticks in step on all your devices: <button type="button" class="unfold-btn" data-sync="on">Turn on sync</button> · or <button type="button" class="unfold-btn" data-progress="1">copy a progress link</button> <b class="sync-msg">' + esc(SYNC_MSG) + '</b></p>'
             : '<p class="note">Move your ticks to another device: <button type="button" class="unfold-btn" data-progress="1">Copy progress link</button></p>');
       }
@@ -1573,7 +1609,7 @@
       document.body.appendChild(bar);
       bar.getElementsByTagName('button')[0].onclick = function () {
         if (lastGone) {
-          for (var i = 0; i < lastGone.keys.length; i++) { delete GONE[lastGone.keys[i]]; }
+          for (var i = 0, unow = new Date().getTime(); i < lastGone.keys.length; i++) { delete GONE[lastGone.keys[i]]; UNGONE[lastGone.keys[i]] = unow; }
           saveGone();
           newsBadge();
           lastGone.parent.insertBefore(lastGone.el, lastGone.next);
@@ -1607,7 +1643,7 @@
   }
   function hideItem(el) {
     var keys = el.getAttribute('data-gone').split('\n'), now = new Date().getTime();
-    for (var i = 0; i < keys.length; i++) { if (keys[i]) { GONE[keys[i]] = now; } }
+    for (var i = 0; i < keys.length; i++) { if (keys[i]) { GONE[keys[i]] = now; delete UNGONE[keys[i]]; } }
     saveGone();
     if (el.getAttribute('data-link')) { markRead(el.getAttribute('data-link')); }
     newsBadge();
