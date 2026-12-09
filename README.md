@@ -33,6 +33,15 @@ A personal daily report: <https://lshen67.github.io/my-news/>
 - `scripts/summarise.py`: adds a short AI summary to each news box using Google Gemini (needs the `GEMINI_API_KEY` repository secret from Google AI Studio; skipped without it; optional `GEMINI_MODEL` variable pins a model). If Gemini is unavailable or out of quota, `scripts/claude_backup.py` takes over using the Claude API (needs the `ANTHROPIC_API_KEY` secret). The page shows a "Section summary" button per box (made each morning). Each story has a "✦ Claude" link (iPad/modern browsers only) that opens Claude with a ready-made prompt for a 3-bullet summary with source links; it runs on your own free account there, so no API key or quota is used. The older GitHub-issue route (`summary-request.yml`, `scripts/summarise_one.py`, `summaries_cache.json`) is still in the repo; cached summaries still show as "Summary".
 - `index.html`: the page (works on modern browsers and the Kindle browser).
 
+## Sync across devices (Learn and Career ticks)
+
+Ticks are saved in each device's browser. To keep them in step on your phone, iPad and Chromebook, tap **Turn on sync** in an Up next card (Learn or Career) on each device and paste a GitHub token. Ticks and unticks then sync on their own: when you tick, when you open the app, and when you come back to it (the latest change wins).
+
+- **Make the token once** on GitHub: Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token. Give it no repository access and one account permission: **Gists: Read and write** ([GitHub docs](https://docs.github.com/en/rest/authentication/permissions-required-for-fine-grained-personal-access-tokens)). Paste the same token on each device.
+- **Where progress is kept:** a private (secret) gist on your account, `my-news-learned.json`, made by the first device; the others find it. It holds only the lesson links you ticked or unticked, with times.
+- **The token stays in the browser** of each device (`localStorage`); it is never in this repository or the website. **Turn off** in the Up next card removes it from that device and keeps your ticks. If the token expires, the card says so: turn sync off and on again with a new token.
+- Not on the Kindle; the **progress link** still works everywhere as a manual alternative.
+
 ## How the portfolio figures work
 - Weights are shares of the whole portfolio (Investment ISA, Pension and Junior ISA together); no £ amounts are shown. Liquid = Investment ISA; Long-term = Pension and Junior ISA.
 - Day = latest daily change. 3M / 1Y = total return from FT Markets (FutureWise Class 7 uses Class 9; IUSA uses VUSA). Since (Summary only) = change from the prices on 29 Nov 2026. Group figures assume today's holdings throughout.
