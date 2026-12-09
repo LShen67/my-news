@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-09T10:53+00:00",
+ "updated": "2026-12-09T12:36+00:00",
  "sections": [
   {
    "name": "1. AI and credit news",
@@ -8,12 +8,12 @@
     {
      "items": [
       {
-       "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
-       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oRGlzRndJdGdzZDI4d3l3eC1YZGJ1YlpybHhzU3NDaTBSakIzelJ2TU94djlSMGxIa1lGS1RoT3paVXhLODNRdXk5Umc2Qmw5b3NsTy1OWGk3TTA?oc=5",
-       "source": "BBC",
+       "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9lbFhpNzFpRFFkYkVXcy0zbjlZX3BGTnZ1N2tncUs5bDduVjlIMmFjbFJoNG53ZmlFQ0dTY0Ffd0JzOGpaOGV6QktUV3pRa0JHOGpGRHM0Q3BUTGNOSDhqZnRueUFvcUJyQkpYTUx1U2FCTjl0cDBSVHA4ZHBIUQ?oc=5",
+       "source": "The Hacker News",
        "summary": "",
-       "time": "2026-12-09T06:36:58+00:00",
-       "outlets": 1,
+       "time": "2026-12-09T04:52:00+00:00",
+       "outlets": 3,
        "new": true
       }
      ],
@@ -32,12 +32,12 @@
        "new": false
       },
       {
-       "title": "GoCardless and helloBill Launch UK’s First Consumer Agentic Payments for Household Bills",
-       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNlBOcHNUWGtoc3BPRi1TTkd0SzVFd3MtVlphampmSDlZNEFDZDJnRTg1cUFnVkFiNHhzMFdSN052alJFT1pUd29VYzdLRV9aZmYxLVpOeUNDWmMwclBqemdOcDFGbTNKcnBUX1VHMDBtbTR2Y3hsUVNnY2l0QzRaZTE3Z1hVSjFzNzRCbklRR1g1amE4bDNEcVIzRHYzRVVsS0ZvcmRB?oc=5",
-       "source": "FF News",
+       "title": "GoCardless Brings Agentic Payments to UK Household Bills in Partnership With AI Startup helloBill",
+       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYzBLcmdCWnYtbElaZXpZc0Q2N08yNnkzb2pJQWtiZ2g2bGVqYk0yUlNrRHcxaU50Y05CVWpETGdYXzdKcFp3MFhCLURtb081N21OZTdMckd0dGdMMno1bGZsRmxxQ0hwNnplc1VUSW1rVzdYWHNEdWs5bnJiVnJPZ1lmcFRvdEgyVGRybkxJV1V1QUdaaFB0OFZxVmJiYjlMZVRuYlNGQWtXNVhaOXl6blZ6WXBsVkk5NVNSRF9n?oc=5",
+       "source": "Financial IT",
        "summary": "",
-       "time": "2026-12-08T08:04:43+00:00",
-       "outlets": 2,
+       "time": "2026-12-08T12:31:41+00:00",
+       "outlets": 3,
        "new": false
       },
       {
@@ -74,11 +74,11 @@
        "new": false
       },
       {
-       "title": "FOS 2027/28 plans: what higher fees and earlier resolution mean for firms",
-       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSHE2QldjVjZON2pIdEJKYkZmcHhFZHlhVEpIeExrT2N2aGxSRWFRdk9sQVhGa0ZnODEzUUVtNWRzbTRGRl9lQld4TWhDNWwwQ05fZ3ZuaVBEMGxfTFFkelNLZFdyTl8tTzdneVlxelRDLXl0dHVDNkgwTFMxeEFacWNScHVCZk1CdXBEYm9WbmNRa0hpVDk4TTVOSEo4M2s0ZG52MU51ekJRaG5TcHk2OFJvZWU2UWxpVW4ydA?oc=5",
-       "source": "TLT LLP",
+       "title": "Consumer credit financial promotions – reducing the rules without reducing consumer protection",
+       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPVXVNMmlKck9sSFNvbEFBTUc3cmVaQXdmVTZjaVZKWnFrRkYxY2xVc2dPQzRyZ21lT0lTdC1Tc2dnbmdNZGQ4ZFJkcW9RalYxV08wWHl2ZFgxR19KenZadXJwRzRqbVlKT0xSQS1ncXFlODM5OEc3WVNzRlE0eHNKOFNCTXRoWTRKejF1ejZ1ZjBvUE9HTTRGc2JBZmtyQjJPRUg1cVZtaFU0cUZITHo3Mkk3dUx2cjhsN19rMWFRM3hNTmRnTUlhRDhTdlNXSy0tZWVGTnY4X3g2VW0ySkhBNWw4bjZkNWF1?oc=5",
+       "source": "Dentons",
        "summary": "",
-       "time": "2026-12-08T09:30:09+00:00",
+       "time": "2026-12-09T09:52:48+00:00",
        "outlets": 1,
        "new": true
       }
@@ -89,15 +89,14 @@
     {
      "items": [
       {
-       "title": "Should you use Chase, Zopa, Monzo or Revolut? The differences which cost you money",
-       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaGs3YzYxN1FhbTdZMGVFeHR5U0VFckxzNjNqVFU0bV91OXl6SkVrOUltMENzTGhyTGM5eElLeGVxaGtBQVFadElGU2QyNVBCcXotSjBQTGlGeDkwM2RsbWlFZy1sUkF5M3Q3NmlKQ1h3eHFaeVd1VmU1QXV1LUNHd1ZjZ2dhWHg1OU1TeW9n?oc=5",
-       "source": "Yahoo Finance UK",
+       "title": "Zopa Bank Research: 38% of UK Consumers Ignore Main Bank Benefits as 'Second Account' Demand Rises",
+       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMzlKb1V2VXdGWkJ6U0t2cVpYQnpoYV9JWG9pVTg4NlNNTktOejR4b2lqc25IcGdOaGM4T291LWo0a3BIMkxaTXBHbGtCU192anc5cjRlNXVLanZ6cTJvRWcyRDZDR0lERjdkMmtXVmh1a19sa2liTHctWnVRSWlTOGtuaWRwZXBWdU50eFNTc1dJMnJlYXJoal85clhpaTZn?oc=5",
+       "source": "FF News",
        "summary": "",
-       "time": "2026-12-01T09:56:44+00:00",
+       "time": "2026-12-09T12:21:36+00:00",
        "outlets": 1,
-       "older": true,
        "tag": "Zopa",
-       "new": false
+       "new": true
       },
       {
        "title": "Hull named cheapest UK location for moving costs – Zable",
@@ -148,6 +147,27 @@
        "time": "2026-12-03T17:13:43+00:00",
        "outlets": 1,
        "tag": "Funding Circle",
+       "new": false
+      },
+      {
+       "title": "Should you use Chase, Zopa, Monzo or Revolut? The differences which cost you money",
+       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaGs3YzYxN1FhbTdZMGVFeHR5U0VFckxzNjNqVFU0bV91OXl6SkVrOUltMENzTGhyTGM5eElLeGVxaGtBQVFadElGU2QyNVBCcXotSjBQTGlGeDkwM2RsbWlFZy1sUkF5M3Q3NmlKQ1h3eHFaeVd1VmU1QXV1LUNHd1ZjZ2dhWHg1OU1TeW9n?oc=5",
+       "source": "Yahoo Finance UK",
+       "summary": "",
+       "time": "2026-12-01T09:56:44+00:00",
+       "outlets": 1,
+       "older": true,
+       "tag": "Zopa",
+       "new": false
+      },
+      {
+       "title": "Revolut denies pushing out staff for raising money laundering concerns",
+       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1GLVo3MWtOSHRWaE5aaGJkZ1JnbnJCWThiZVJQZUx2X0xMbHI1RTY2Tko3eU1TZE9sN2tUZy0tb2Z3LWtXR09JZjVkdnhYSmdkcW0xNUtxZGc0ek1LbTJoTmNqQWhST0MyY2I5Vks4MzZrZjg?oc=5",
+       "source": "Sifted",
+       "summary": "",
+       "time": "2026-12-07T17:30:24+00:00",
+       "outlets": 2,
+       "tag": "Revolut",
        "new": false
       }
      ],
@@ -220,14 +240,14 @@
     {
      "items": [
       {
-       "title": "ClearScore launches free rent reporting across all three UK bureaus",
-       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORDVSZ2pnZVl4NTh3cnJHcHJRWVpEck9WbUtrbDF2QXhfLUxLcDlEUVdHelpzYXkxWmRldGF4LUR3ZmN6ajlJTVZjTF9fbkhKZUltMExoNUZWaUxqRUJBemx0cUtmSDc2MnhJZEJRQUpBTW05bEJvMEI1MEJrTmR1dWFvT1ppZXFnNGljUEpJUF9vMFR0cWF0cllGYzJZVTQ3aE9BQXZUOUx3RDJu?oc=5",
-       "source": "The Fintech Times",
+       "title": "ClearScore Group Launches D•One Risk Score to Expand Credit Access via Open Banking",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNWpoQUNlUnVHa29GWnh3djNEd0ZhdGdyeFJOcGVjenZSLTFRS2p3MGpjeFdRZWdua3N5WllLZ0MyUE1JZW9QSl80MzdZdzhmUlJRTV9OTXBpV3FBQVRnVFlPcUVkaGlCbDFCRkd2U2NDWXZVblppY25LaVNsQTN1N3pqSEFscGRkRU1vSmtRSlBfRTJ0eWxKOXNia0dqVjhIUWJBWTluTzJJdHlxM1RBbGI1SQ?oc=5",
+       "source": "FF News",
        "summary": "",
-       "time": "2026-12-04T10:17:02+00:00",
+       "time": "2026-12-09T11:41:36+00:00",
        "outlets": 1,
        "tag": "ClearScore",
-       "new": false
+       "new": true
       },
       {
        "title": "MONY Group Expects FY2026 Adjusted EBITDA Towards Upper End of Market Consensus as Insurance Recovery Continues",
@@ -250,14 +270,14 @@
        "new": false
       },
       {
-       "title": "November's Compare the Market Goal Hero of the Month nominees",
-       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYVBsdDU1SFVLWWNYaVhaZWZ5Z1Y0YV9SMjZ1aklvS2h3cXJWZWJrVVE2ZFE3MlNfakUxV2IzNUNVemVNa2psT1BIUUJlakRneXdNaFY4dVNqQlpnTFFxQVBtV0JzT1RrSC1nUGFfaDBzZjBfeF9nZVN1VzJMRUhDWXByeVRxdGh2QXVROUFhV3gwOUFqSUZoN3ZqeFkzeTlUYkRKeXFxZw?oc=5",
-       "source": "EFL",
+       "title": "Net gains! Compare the Market's Goals For Goals fund turns every EFL goal into £100",
+       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYVNaZmJsYm4zdmVWQlNRS2RHOFZoX00yb0c4b3FHNjhTb3hRWUJhWUJvcGNHV1IzUlZTMFpMQkVOZ1FiUGYtLVA4UnYzQUE0Vnh6WkVvN1RHM2ZWaFB2cXlVdnBDWXJoYlR3RnRoXzFPTlJqUDgxWEg5S2llbzM2OHQ5aF84T19LMVZkRTAydmI?oc=5",
+       "source": "East Renfrewshire News",
        "summary": "",
-       "time": "2026-12-04T15:00:00+00:00",
-       "outlets": 1,
+       "time": "2026-12-09T10:05:21+00:00",
+       "outlets": 3,
        "tag": "Compare the Market",
-       "new": false
+       "new": true
       }
      ],
      "note": "No news in the last 14 days for: none",
@@ -300,6 +320,15 @@
     {
      "items": [
       {
+       "title": "Rightmove cuts tenant referencing time to one day using Open Finance",
+       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNM1B6NVlvUWJtMld6V0U4aC16VWZmMl9yd21xQ1hpcUtNeFFEUGdqS1c4MUV0SWp5X05wQmVpQWlpUW1CSFNSMnZrREhtbEdReEs0eERidTVmblc4OEFOdUdjWHBYLVBmeWQyQkFCdEJoLVYzRkp2QjFfVDJpakUtUWlsZGFNdVBnZ1JTM1ZXb0x5cFlyZnB4Vng1TDJlazZrVy1Vc25EOTROQQ?oc=5",
+       "source": "Open Banking Expo",
+       "summary": "",
+       "time": "2026-12-09T10:33:05+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "Santander says Open Banking strategy is bringing hundreds of millions of pounds back to the bank",
        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVkRMWUwyYXhYVllZekRUVDBxNW04YVg0TGxMX0pCMEtlWTB1cVhyamoxS3FEYy1CSkJBYi12ZzRlU2ZkOHlLTzNSalZaWVdxeDY3WnZfbmFvUlFqQ0xETktMLXFmWVJSVGd0ZVRpUmhtRFZqMXdxR1hERURScnNRS3E3N1JZb1VOSm5Wd3A1YUdLRE5HRkM4QUFzdWVhaTZsVTl5YzI4V2U0a18zdVNMZTlkRmljWGZQUWoyZW1scHlpZW56WVU2TXJTMDFsMVE?oc=5",
        "source": "Open Banking Expo",
@@ -316,25 +345,16 @@
        "time": "2026-12-07T08:19:43+00:00",
        "outlets": 1,
        "new": false
-      },
-      {
-       "title": "UK Charities Could Save £38m Annually by Adopting Pay by Bank Technology",
-       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNT2J2c0VWa3RVZUViWFdhYW9DRnZqcWRyTnREV0pQTDhual82dElPbjJqLUYyZWZ3VWlQanNzMnNPRm90UkJTZm4zZXBJZTk5MENHdUJaN0dERjVhbEhxX3pKam5wTXhFalhYTGVURmY1VFZBTXh4dGYxX2loQVlyX1RWenlFOXdGQm5reDFlNXhLU214cS1mdVhSUnpLVHJIc1BZZ2dfQQ?oc=5",
-       "source": "FF News",
-       "summary": "",
-       "time": "2026-12-02T13:04:40+00:00",
-       "outlets": 1,
-       "new": false
       }
      ],
      "name": "Open banking",
      "type": "feed"
     },
     {
-     "rate": 4.671,
-     "date": "2026-12-07",
-     "change_day_bp": -3.2,
-     "change_month_bp": -9.3,
+     "rate": 4.687,
+     "date": "2026-12-08",
+     "change_day_bp": 1.5,
+     "change_month_bp": -7.7,
      "month_start": "2026-12-01",
      "source": "Bank of England UK OIS (SONIA) spot curve, 2-year point",
      "link": "https://www.bankofengland.co.uk/statistics/yield-curves",
@@ -698,7 +718,7 @@
    "name": "4. Short-term interests",
    "blocks": [
     {
-     "updated": "2026-12-09T08:40+00:00",
+     "updated": "2026-12-09T12:36+00:00",
      "items": [
       {
        "id": "smeg-klf03",
@@ -719,7 +739,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-09T08:40+00:00",
+       "checked": "2026-12-09T12:36+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 109.48,
@@ -756,7 +776,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-09T08:40+00:00",
+       "checked": "2026-12-09T12:36+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 2399.0,
@@ -788,7 +808,7 @@
         "Reiss"
        ],
        "errors": [],
-       "checked": "2026-12-09T08:40+00:00",
+       "checked": "2026-12-09T12:36+00:00",
        "alerted_price": null,
        "history": {}
       },
@@ -811,7 +831,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-09T08:40+00:00",
+       "checked": "2026-12-09T12:36+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 60.0,
@@ -845,20 +865,20 @@
     {
      "items": [
       {
+       "title": "FTSE 100 nears record high as Melrose surges on takeover interest",
+       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQnVSWXRDQmxQUlVLUmxPd0UtUjk3NWxwck5GNlJyN25vQ1hBNThfR1dMSUdXUWtDdnhrV3d1ckgwSHl3eTk5UjhRYlNkUDBjWk5BUTJDTDVVQWhNZkdqZDEzemQza0ZRdXg0NVNKckdhUXlfTm1mUnlyRzBsOGdCbnExdnctcmg3V3VkeGlOa3FoYkVBYnhEb2ZoR3BnRUpMdHlLbXVRaUhhZWdyRFVWbXVodENKQQ?oc=5",
+       "source": "Reuters",
+       "summary": "",
+       "time": "2026-12-09T11:29:35+00:00",
+       "outlets": 3,
+       "new": true
+      },
+      {
        "title": "FTSE 100 closes down as financials and homebuilders fall ahead of Fed decision",
        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYWJnNzRORjZIRURteHRYMS1zUThlOVg3aFFVVTFiUmtSWW1faHJWNC1HbFVndW9CelVJVTFPeW10Nk9LQV9wb1pmWXh2TjQ4aFFlbEg2X21mcW9WeXB4VWtRcmNDTlptNHlIdk02UzdXSTVlUTRrUlNwcGVPTWJXMHA3cGF0V2Y3M2VGYjhESS1oUWUzc2FRT3JYM1FxalNmMjNiTXNQUUh6VDlhSGhZSXZSNGI?oc=5",
        "source": "Reuters",
        "summary": "",
        "time": "2026-12-08T18:16:49+00:00",
-       "outlets": 2,
-       "new": false
-      },
-      {
-       "title": "FTSE 100 hits record intraday high ahead of central bank decisions",
-       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeFNXZTJ2VlZ0di1jbE9BbExOT1FhOHJBUzBDazlGU1h6dkd2SVNFb0xPcVh2T0JhaWMwcktiMk1YNXJpQlVYcUhwT3hOSUZGMnYtSkVXZzZ3NEc3UXJBUkJuVmdBSDQzRUlfU3RkYWtHcnBSTGY3VGhSMDNTUmpnUXFyRU1jSTZUekYtOVRIVTVCRjFPdDJXSWtZckF2TXRNalN1UmhTWHlYUnQ0MUE4QVdXdlFQSlFSNGkw?oc=5",
-       "source": "Reuters",
-       "summary": "",
-       "time": "2026-12-07T17:48:24+00:00",
        "outlets": 2,
        "new": false
       },
@@ -1549,20 +1569,20 @@
        "new": false
       },
       {
+       "title": "M&S boosts pay for non-executive directors",
+       "link": "https://boardagenda.com/2026/12/09/ms-boosts-pay-for-non-executive-directors/",
+       "source": "Board Agenda",
+       "summary": "NEDs will receive an extra £35,000 to buy M&S shares to ensure ‘commitment’, says company chair Archie Norman. The post M&S boosts pay for non-executive directors appeared first…",
+       "time": "2026-12-09T11:57:18+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "Who is accountable when AI acts?",
        "link": "https://boardagenda.com/2026/12/09/who-is-accountable-when-ai-acts/",
        "source": "Board Agenda",
        "summary": "Governance is the art of decision-making at the top. Increasingly, decisions are taken by systems the board has authorised but cannot see. The post Who is accountable when AI…",
        "time": "2026-12-09T06:09:28+00:00",
-       "outlets": 1,
-       "new": true
-      },
-      {
-       "title": "Only four UK companies reach top tier in tackling modern slavery",
-       "link": "https://boardagenda.com/2026/12/08/only-four-uk-companies-reach-top-tier-in-tackling-modern-slavery/",
-       "source": "Board Agenda",
-       "summary": "CCLA research reveals ‘significant room for improvement’, as many companies disclose finding labour abuses in their supply chains. The post Only four UK companies reach top tier…",
-       "time": "2026-12-08T14:07:54+00:00",
        "outlets": 1,
        "new": true
       }
@@ -1575,7 +1595,9 @@
    "screen": "board"
   }
  ],
- "kept": [],
+ "kept": [
+  "Lenders"
+ ],
  "tips": {
   "claude": {
    "tip": "Every Claude model has a training cut-off date. For anything more recent, use web search or paste in the up-to-date information yourself.",
