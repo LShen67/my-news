@@ -419,7 +419,8 @@
   // "✦ Claude" on a Career lesson: the same 3-bullet summary, for an article or guide
   function askLesson(s) {
     if (!MODERN || !s.link) { return ''; }
-    var q = 'Summarise this article in 3 short bullet points: the key advice, so I can decide whether to read it. ' +
+    var pod = s.kind === 'Podcast';
+    var q = 'Summarise this ' + (pod ? 'podcast episode' : 'article') + ' in 3 short bullet points: the key advice, so I can decide whether to ' + (pod ? 'listen' : 'read it') + '. ' + (pod ? 'Use its show notes or transcript. ' : '') +
       'Give the source link after each bullet. If the link does not open, search the web for the title from this source.\n' +
       'Title: ' + s.title + (s.source ? '\nSource: ' + s.source : '') + '\nLink: ' + s.link;
     return ' · <a class="ask" target="_blank" rel="noopener" title="Ask Claude for a 3-bullet summary" href="https://claude.ai/new?q=' + encodeURIComponent(q) + '">✦ Claude</a>';
