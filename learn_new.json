@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-09",
+ "checked": "2026-12-10",
  "seen": {
   "https://academy.claude.com/courses/ai-capabilities-and-limitations": {
    "found": "",
@@ -551,7 +551,7 @@
    "source": "Claude on YouTube · Building with Claude",
    "title": "Fable 5.2 or Opus? When to use each model in Claude Code",
    "video": true,
-   "views": 582413
+   "views": 583443
   },
   {
    "date": "2026-11-30",
@@ -560,7 +560,7 @@
    "source": "Claude on YouTube",
    "title": "The Claude founders playbook",
    "video": true,
-   "views": 26889
+   "views": 27055
   },
   {
    "date": "2026-11-24",
@@ -569,7 +569,7 @@
    "source": "Claude on YouTube",
    "title": "Lessons from building agents on the Claude Platform",
    "video": true,
-   "views": 100668
+   "views": 101390
   },
   {
    "date": "2026-11-24",
@@ -578,7 +578,7 @@
    "source": "Claude on YouTube",
    "title": "Dance as Waves with Claude",
    "video": true,
-   "views": 9109
+   "views": 9152
   },
   {
    "date": "2026-11-23",
@@ -587,7 +587,7 @@
    "source": "Claude on YouTube",
    "title": "Explaining Claude’s CRISPR-like discovery",
    "video": true,
-   "views": 18547
+   "views": 18616
   },
   {
    "date": "2026-11-23",
@@ -596,7 +596,7 @@
    "source": "Claude on YouTube",
    "title": "Everything new in Claude this month",
    "video": true,
-   "views": 1265013
+   "views": 1307033
   },
   {
    "date": "2026-11-23",
@@ -605,7 +605,7 @@
    "source": "Claude on YouTube",
    "title": "Everything new in Claude this month",
    "video": true,
-   "views": 217225
+   "views": 228796
   },
   {
    "date": "2026-11-18",
@@ -614,7 +614,7 @@
    "source": "Claude on YouTube",
    "title": "Five brand new ways to use Claude at work",
    "video": true,
-   "views": 778221
+   "views": 812096
   },
   {
    "date": "2026-11-16",
@@ -623,7 +623,7 @@
    "source": "Claude on YouTube",
    "title": "How Expedia Group builds with Claude managed agents",
    "video": true,
-   "views": 9784
+   "views": 9815
   },
   {
    "date": "2026-11-12",
@@ -632,7 +632,7 @@
    "source": "Claude on YouTube",
    "title": "Introducing Claude Meetings",
    "video": true,
-   "views": 1263506
+   "views": 1284375
   },
   {
    "date": "2026-11-12",
@@ -641,16 +641,7 @@
    "source": "Claude on YouTube",
    "title": "Building the Claude API for the frontier",
    "video": true,
-   "views": 36241
-  },
-  {
-   "date": "2026-11-12",
-   "kind": "",
-   "link": "https://www.youtube.com/watch?v=Esh-w8QVCpE",
-   "source": "Claude on YouTube",
-   "title": "When to use every Claude model",
-   "video": true,
-   "views": 38062
+   "views": 36320
   }
  ]
 }
