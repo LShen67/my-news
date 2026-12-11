@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10",
+ "checked": "2026-12-11",
  "seen": {
   "https://academy.claude.com/courses/ai-capabilities-and-limitations": {
    "found": "",
@@ -545,13 +545,49 @@
  "sig": "aab1088940e1",
  "videos": [
   {
+   "date": "2026-12-10",
+   "kind": "",
+   "link": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
+   "source": "Claude on YouTube · Building with Claude",
+   "title": "Claude Code Review, explained",
+   "video": true,
+   "views": 220015
+  },
+  {
    "date": "2026-11-11",
    "kind": "",
    "link": "https://www.youtube.com/watch?v=C33hJGt-ySg",
    "source": "Claude on YouTube · Building with Claude",
    "title": "Fable 5.2 or Opus? When to use each model in Claude Code",
    "video": true,
-   "views": 583443
+   "views": 584674
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "",
+   "link": "https://www.youtube.com/watch?v=Gydc63v6a5I",
+   "source": "Claude on YouTube",
+   "title": "Claude Duet: Work has a new rhythm",
+   "video": true,
+   "views": 10668
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "",
+   "link": "https://www.youtube.com/watch?v=EGV79NQS7O0",
+   "source": "Claude on YouTube",
+   "title": "Claude Duet: Work has a new rhythm",
+   "video": true,
+   "views": 186139
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "",
+   "link": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
+   "source": "Claude on YouTube",
+   "title": "Claude Code Review, explained",
+   "video": true,
+   "views": 218320
   },
   {
    "date": "2026-11-30",
@@ -560,7 +596,7 @@
    "source": "Claude on YouTube",
    "title": "The Claude founders playbook",
    "video": true,
-   "views": 27055
+   "views": 27292
   },
   {
    "date": "2026-11-24",
@@ -569,7 +605,7 @@
    "source": "Claude on YouTube",
    "title": "Lessons from building agents on the Claude Platform",
    "video": true,
-   "views": 101390
+   "views": 102251
   },
   {
    "date": "2026-11-24",
@@ -578,7 +614,7 @@
    "source": "Claude on YouTube",
    "title": "Dance as Waves with Claude",
    "video": true,
-   "views": 9152
+   "views": 9225
   },
   {
    "date": "2026-11-23",
@@ -587,7 +623,7 @@
    "source": "Claude on YouTube",
    "title": "Explaining Claude’s CRISPR-like discovery",
    "video": true,
-   "views": 18616
+   "views": 18733
   },
   {
    "date": "2026-11-23",
@@ -596,7 +632,7 @@
    "source": "Claude on YouTube",
    "title": "Everything new in Claude this month",
    "video": true,
-   "views": 1307033
+   "views": 1355183
   },
   {
    "date": "2026-11-23",
@@ -605,7 +641,7 @@
    "source": "Claude on YouTube",
    "title": "Everything new in Claude this month",
    "video": true,
-   "views": 228796
+   "views": 242914
   },
   {
    "date": "2026-11-18",
@@ -614,34 +650,7 @@
    "source": "Claude on YouTube",
    "title": "Five brand new ways to use Claude at work",
    "video": true,
-   "views": 812096
-  },
-  {
-   "date": "2026-11-16",
-   "kind": "",
-   "link": "https://www.youtube.com/watch?v=Up_Z9sVQdy0",
-   "source": "Claude on YouTube",
-   "title": "How Expedia Group builds with Claude managed agents",
-   "video": true,
-   "views": 9815
-  },
-  {
-   "date": "2026-11-12",
-   "kind": "",
-   "link": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
-   "source": "Claude on YouTube",
-   "title": "Introducing Claude Meetings",
-   "video": true,
-   "views": 1284375
-  },
-  {
-   "date": "2026-11-12",
-   "kind": "",
-   "link": "https://www.youtube.com/watch?v=p2xvJAbF-i4",
-   "source": "Claude on YouTube",
-   "title": "Building the Claude API for the frontier",
-   "video": true,
-   "views": 36320
+   "views": 860824
   }
  ]
 }
