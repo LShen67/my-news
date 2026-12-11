@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-11T03:05+00:00",
+ "updated": "2026-12-11T03:08+00:00",
  "sections": [
   {
    "name": "1. AI and credit news",
@@ -685,7 +685,7 @@
    "name": "4. Short-term interests",
    "blocks": [
     {
-     "updated": "2026-12-11T03:05+00:00",
+     "updated": "2026-12-11T03:08+00:00",
      "items": [
       {
        "id": "smeg-klf03",
@@ -706,7 +706,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-11T03:05+00:00",
+       "checked": "2026-12-11T03:08+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 109.48,
@@ -745,7 +745,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-11T03:05+00:00",
+       "checked": "2026-12-11T03:08+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 2399.0,
@@ -779,7 +779,7 @@
         "Reiss"
        ],
        "errors": [],
-       "checked": "2026-12-11T03:05+00:00",
+       "checked": "2026-12-11T03:08+00:00",
        "alerted_price": null,
        "history": {}
       },
@@ -802,7 +802,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-11T03:05+00:00",
+       "checked": "2026-12-11T03:08+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 60.0,
@@ -1401,12 +1401,45 @@
        "new": false
       },
       {
+       "title": "Innovation Summit 2026: IDEO’s Mike Peng on How to Lead Innovation",
+       "link": "https://hbr.org/podcast/2026/12/innovation-summit-2026-ideos-mike-peng-on-how-to-lead-innovation",
+       "source": "HBR IdeaCast",
+       "summary": "In this special bonus episode, recorded live at HBR’s Innovation Summit, Mike Peng, CEO of IDEO, talks with Adi Ignatius about how leaders anticipate change, how they empower…",
+       "time": "2026-12-10T11:03:51+00:00",
+       "mins": 25,
+       "outlets": 1,
+       "pocketcasts": "https://pca.st/episode/9f02be01-cbbd-440d-b7e9-c132d1b56f19",
+       "new": false
+      },
+      {
        "title": "The AI boom’s next activist target",
        "link": "https://boardagenda.com/2026/12/10/the-ai-booms-next-activist-target/",
        "source": "Board Agenda",
        "summary": "Activists have spent 2026 asking companies what AI will do to their business. Next, they may ask what it is doing to their balance sheets. The post The AI boom’s next activist…",
        "time": "2026-12-10T08:33:28+00:00",
        "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "333. Building an always-on strategy",
+       "link": "https://omny.fm/shows/inside-the-strategy-room/333-building-an-always-on-strategy",
+       "source": "Inside the Strategy Room",
+       "summary": "In an increasingly dynamic environment, winning strategists are moving from periodic strategy reviews to continuous, value-focused decision-making. Matt Banholzer , Sebastien…",
+       "time": "2026-12-10T03:09:36+00:00",
+       "mins": 47,
+       "outlets": 1,
+       "pocketcasts": "https://pca.st/episode/a533b9da-3d05-4f3c-9bc3-17732575c129",
+       "new": false
+      },
+      {
+       "title": "812: How AI Can Make You a More Human Leader, with Jonathan Raymond",
+       "link": "https://coachingforleaders.com/podcast/how-ai-can-make-you-a-more-human-leader-jonathan-raymond/",
+       "source": "Coaching for Leaders",
+       "summary": "Jonathan Raymond: Ren Jonathan Raymond is the founder and CEO of Ren , a coach for the conversations that people dread. Jonathan is the author of Good Authority and the creator of…",
+       "time": "2026-12-07T04:00:57+00:00",
+       "mins": 39,
+       "outlets": 1,
+       "pocketcasts": "https://pca.st/episode/3846e63b-7546-481e-bd8e-476fcfcef176",
        "new": false
       }
      ],
