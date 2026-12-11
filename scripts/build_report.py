@@ -72,10 +72,29 @@ def rss(url):
             title = title[len(source) + 1:].strip()
         dt = parse_date(it.findtext("pubDate"))
         if title and link:
-            out.append({"title": title, "link": link, "source": source,
-                        "summary": clean(it.findtext("description"), 180) if "news.google" not in url else "",
-                        "time": dt.isoformat() if dt else None})
+            item = {"title": title, "link": link, "source": source,
+                    "summary": clean(it.findtext("description"), 180) if "news.google" not in url else "",
+                    "time": dt.isoformat() if dt else None}
+            mins = item_minutes(it)
+            if mins:
+                item["mins"] = mins
+            out.append(item)
     return out
+
+
+def item_minutes(it):
+    """Minutes to listen (a podcast's itunes:duration) or to read (full text in the feed, at 230 words a minute)."""
+    d = (it.findtext("{http://www.itunes.com/dtds/podcast-1.0.dtd}duration") or "").strip()
+    if d:
+        try:
+            parts = [int(float(x)) for x in d.split(":")]
+            secs = parts[0] if len(parts) == 1 else sum(v * 60 ** (len(parts) - 1 - k) for k, v in enumerate(parts))
+            return max(1, round(secs / 60))
+        except ValueError:
+            pass
+    body = it.findtext("{http://purl.org/rss/1.0/modules/content/}encoded") or ""
+    words = len(re.sub(r"<[^>]+>", " ", body).split())
+    return max(1, math.ceil(words / 230)) if words >= 150 else None
 
 
 NAMES = {"bbc.co.uk/sport": "BBC Sport", "bbci.co.uk/sport": "BBC Sport", "bbci.co.uk/news": "BBC News",
@@ -361,11 +380,17 @@ def pocketcasts_episode(podcast_uuid, title):
 def block_feed(b):
     items = []
     for f in b["feeds"]:
+        opts = f if isinstance(f, dict) else {}  # a feed can carry its own filters: {"url", "must", "title_topic"}
+        f = opts.get("url", f)
         try:
             got = rss(f)
         except Exception as e:  # one broken feed shouldn't empty the box
             print("  feed failed:", f, type(e).__name__)
             continue
+        if opts.get("must"):
+            got = [i for i in got if any(k in (i["title"] + " " + i["summary"] + " " + i["source"]).lower() for k in opts["must"])]
+        if opts.get("title_topic"):
+            got = [i for i in got if any(k in i["title"].lower() for k in opts["title_topic"])]
         if b.get("keywords"):
             got = [i for i in got if any(k in (i["title"] + " " + i["summary"]).lower() for k in b["keywords"])]
         if b.get("feed_must"):
@@ -393,9 +418,15 @@ def block_feed(b):
     if b.get("title_topic"):
         items = [i for i in items if any(k in i["title"].lower() for k in b["title_topic"])]
     ranked = fresh_first(recent(items, b["max_age_days"], b.get("rank_keywords") or b.get("keywords")), b.get("fresh_days", 7))
-    if b.get("prefer_sources"):  # favourite outlets first, e.g. The Elite Edge in the C-suite reading
+    if b.get("prefer_sources"):  # favourite outlets first, in the order listed (e.g. The Elite Edge, then Level Up)
         pref = [x.lower() for x in b["prefer_sources"]]
-        ranked.sort(key=lambda i: not any(x in (i.get("source") or "").lower() for x in pref))
+        ranked.sort(key=lambda i: next((k for k, x in enumerate(pref) if x in (i.get("source") or "").lower()), len(pref)))
+    if b.get("not_suggested"):  # not the pieces already in this week's "⭐ Suggested" box
+        try:
+            picked = {x["link"] for x in json.load(open("suggestions.json", encoding="utf-8")).get("items", [])}
+        except Exception:
+            picked = set()
+        ranked = [i for i in ranked if i["link"] not in picked]
     out = {"items": cap_per_source(ranked, b["limit"], b.get("max_per_source", 99))}
     if b.get("pocketcasts"):  # podcast feeds: a link that opens the episode in the Pocket Casts app
         for i in out["items"]:
@@ -1170,6 +1201,15 @@ LEARN_FILE = "learn_new.json"  # Academy lessons seen so far (with the day first
 ACADEMY_KIND = {"tutorials": "Tutorial", "courses": "Course", "use-cases": "Use case"}
 
 
+def block_suggestions(b):
+    """This week's suggested Career pieces, made once a week by scripts/career_suggest.py (you keep or dismiss them in the app)."""
+    try:
+        data = json.load(open("suggestions.json", encoding="utf-8"))
+    except Exception:
+        return {"items": []}
+    return {"items": data.get("items", []), "week": data.get("week"), "by": data.get("by")}
+
+
 def block_learn(b):
     keys = ("title", "link", "source", "kind", "length", "video", "why", "tips", "try", "check", "pocketcasts")  # tips: 2-3 short bullets from the lesson  # try: practice prompt; check: a question to ask yourself
     out = {"steps": [{k: s[k] for k in keys if k in s} for s in b["steps"]]}
@@ -1278,7 +1318,7 @@ def block_learn_new(b):
 
 HANDLERS = {"feed": block_feed, "search": block_search, "companies": block_companies,
             "swap": block_swap, "prices": block_prices, "etfs": block_etfs, "manual_prices": block_manual_prices, "sales": block_sales, "home_values": block_home_values, "listings": block_listings, "price": block_price, "watchlist": block_watchlist, "economy": block_economy, "claude": block_claude, "companies_house": block_companies_house,
-            "learn": block_learn, "learn_new": block_learn_new}
+            "learn": block_learn, "learn_new": block_learn_new, "suggestions": block_suggestions}
 
 
 def next_event(n):
@@ -1471,6 +1511,8 @@ def main():
         s = {"name": sec["name"], "blocks": []}
         if sec.get("screen"):   # its own screen (tab) in the installed app, e.g. "board"
             s["screen"] = sec["screen"]
+        if sec.get("time_filter"):  # "I have 5 / 15 / 30 min" buttons (Career)
+            s["time_filter"] = sec["time_filter"]
         for b in sec["blocks"]:
             fails_before = FETCH_FAILS[0]
             try:
@@ -1502,8 +1544,10 @@ def main():
                 out["kept"].append(b["name"])
                 print("  kept earlier stories for", b["name"], "(a source was unavailable)")
             data.update({"name": b["name"], "type": b["type"]})
-            if b.get("tab"):  # short name for the Learn and C-suite sub-tabs
+            if b.get("tab"):  # short name for the Learn and Career sub-tabs
                 data["tab"] = b["tab"]
+            if b.get("tab_only"):  # shown only on its sub-tab, not under All (e.g. new episodes, also in New this week)
+                data["tab_only"] = True
             SHOWN.extend(headline_words(i["title"]) for i in data.get("items") or [] if i.get("title"))
             s["blocks"].append(data)
             print(b["name"], "->", len(data.get("items", [])) if "items" in data else

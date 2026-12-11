@@ -1623,11 +1623,142 @@
               "show": "https://pca.st/itunes/1422814215",
               "uuid": "51310b40-8028-0136-7b90-27f978dac4db"
             }
-          }
+          },
+          "tab_only": true
+        },
+        {
+          "name": "⭐ Suggested this week",
+          "tab": "🆕 New",
+          "type": "suggestions"
+        },
+        {
+          "name": "🆕 New this week",
+          "tab": "🆕 New",
+          "type": "feed",
+          "max_age_days": 7,
+          "limit": 8,
+          "max_per_source": 2,
+          "feeds": [
+            {
+              "url": "https://rss.beehiiv.com/feeds/uERao00Jsv.xml"
+            },
+            {
+              "url": "https://levelupwithethanevans.substack.com/feed"
+            },
+            {
+              "url": "https://newsletter.weskao.com/feed"
+            },
+            {
+              "url": "https://boardagenda.com/feed/"
+            },
+            {
+              "url": "https://sloanreview.mit.edu/feed/",
+              "must": [
+                "leader",
+                "c-suite",
+                "ceo",
+                "chief executive",
+                "boardroom"
+              ]
+            },
+            {
+              "url": "https://www.fca.org.uk/publications/rss.xml",
+              "must": [
+                "consumer credit",
+                "consumer finance",
+                "lending",
+                "lender",
+                "dear ceo",
+                "motor finance",
+                "buy now",
+                "bnpl",
+                "debt",
+                "borrower",
+                "consumer duty",
+                "affordab",
+                "arrears",
+                "forbearance"
+              ]
+            },
+            {
+              "url": "https://feeds.feedburner.com/harvardbusiness/ideacast",
+              "title_topic": [
+                "lead",
+                "ceo",
+                "board",
+                "career",
+                "influence",
+                "executive",
+                "promot",
+                "power",
+                "manag",
+                "team",
+                "strategy"
+              ]
+            },
+            {
+              "url": "https://coachingforleaders.com/feed/podcast/",
+              "title_topic": [
+                "lead",
+                "ceo",
+                "board",
+                "career",
+                "influence",
+                "executive",
+                "promot",
+                "power",
+                "manag",
+                "team",
+                "strategy"
+              ]
+            },
+            {
+              "url": "https://www.omnycontent.com/d/playlist/708664bd-6843-4623-8066-aede00ce0c8a/a7ee33f2-d500-4226-b99c-af04013945d6/36587f70-89f9-4631-ac19-af04013945e0/podcast.rss",
+              "title_topic": [
+                "lead",
+                "ceo",
+                "board",
+                "career",
+                "influence",
+                "executive",
+                "promot",
+                "power",
+                "manag",
+                "team",
+                "strategy"
+              ]
+            }
+          ],
+          "prefer_sources": [
+            "the elite edge",
+            "level up",
+            "wes kao"
+          ],
+          "exclude": [
+            " appoints ",
+            " joins ",
+            "mortgage lending statistics",
+            "mortgage charter"
+          ],
+          "pocketcasts": {
+            "HBR IdeaCast": {
+              "show": "https://pca.st/itunes/152022135",
+              "uuid": "e82671e0-0423-012e-f9a0-00163e1b201c"
+            },
+            "Coaching for Leaders": {
+              "show": "https://pca.st/itunes/458827716",
+              "uuid": "ef42ce70-ad0d-012e-59ec-00163e1b201c"
+            },
+            "Inside the Strategy Room": {
+              "show": "https://pca.st/itunes/1422814215",
+              "uuid": "51310b40-8028-0136-7b90-27f978dac4db"
+            }
+          },
+          "not_suggested": true
         },
         {
           "name": "0. Landing the role",
-          "tab": "Get the role",
+          "tab": "Get there",
           "type": "learn",
           "check_label": "Reflect",
           "claude_summary": true,
@@ -1637,6 +1768,7 @@
               "link": "https://eliterecruiter-newsletter.beehiiv.com/p/vol-2-week-41",
               "source": "Deepali Vyas · The Elite Edge",
               "kind": "Newsletter",
+              "length": "~12 min read",
               "why": "Senior roles are filled from a \"Who do we know?\" list before they're posted. How that list is made, and how to get on it.",
               "check": "If a C-suite role opened tomorrow, whose \"Who do we know?\" list would you be on?"
             },
@@ -1645,6 +1777,7 @@
               "link": "https://eliterecruiter-newsletter.beehiiv.com/p/vol-2-week-42",
               "source": "Deepali Vyas · The Elite Edge",
               "kind": "Newsletter",
+              "length": "~8 min read",
               "why": "Why most outreach is ignored: it's about you, asks for a job, is too long, has no proof and gets no follow-up.",
               "check": "Does your last outreach message include one number that proves what you do?"
             },
@@ -1653,6 +1786,7 @@
               "link": "https://eliterecruiter-newsletter.beehiiv.com/p/vol-2-week-37",
               "source": "Deepali Vyas · The Elite Edge",
               "kind": "Newsletter",
+              "length": "~5 min read",
               "why": "The room where your title changes is a confirmation room. The decision was made months earlier, in calibration.",
               "check": "Who will argue for you in the room you're not in, and what evidence will they have?"
             }
@@ -1660,7 +1794,7 @@
         },
         {
           "name": "1. The shift to enterprise leader",
-          "tab": "Enterprise leader",
+          "tab": "Get there",
           "type": "learn",
           "check_label": "Reflect",
           "claude_summary": true,
@@ -1670,6 +1804,7 @@
               "link": "https://eliterecruiter-newsletter.beehiiv.com/p/vol-2-week-39",
               "source": "Deepali Vyas · The Elite Edge",
               "kind": "Newsletter",
+              "length": "~6 min read",
               "why": "Professionals are paid for output, executives for outcomes. A side-by-side table, e.g. make the call at 70% of the data and own it.",
               "check": "Which column does your calendar say you live in?"
             },
@@ -1678,6 +1813,7 @@
               "link": "https://www.imd.org/research-knowledge/articles/seven-transitions-good-leaders-must-make/",
               "source": "IMD",
               "kind": "Article",
+              "length": "~7 min read",
               "why": "Michael Watkins's seven shifts, e.g. specialist to generalist, problem solver to agenda setter.",
               "check": "Which shift will be hardest for you, and what will you stop doing to make room for it?"
             },
@@ -1693,7 +1829,7 @@
         },
         {
           "name": "2. Your first months",
-          "tab": "First months",
+          "tab": "First year",
           "type": "learn",
           "check_label": "Reflect",
           "claude_summary": true,
@@ -1703,6 +1839,7 @@
               "link": "https://www.imd.org/research-knowledge/articles/the-seven-biggest-traps-in-the-first-90-days-and-how-to-avoid-them/",
               "source": "IMD",
               "kind": "Article",
+              "length": "~7 min read",
               "why": "Michael Watkins's list, from not adapting to the culture and coming in with \"the answer\" to attempting too much.",
               "check": "Which of the seven traps are you most likely to fall into?"
             },
@@ -1711,6 +1848,7 @@
               "link": "https://www.imd.org/blog/management/first-year-c-suite-executive/",
               "source": "IMD",
               "kind": "Article",
+              "length": "~7 min read",
               "why": "Eight priorities for year one. First: resist the pressure to make immediate changes; listen and learn.",
               "check": "What will you deliberately not change in your first 90 days?"
             },
@@ -1719,14 +1857,51 @@
               "link": "https://www.library.hbs.edu/working-knowledge/the-first-90-hours-what-new-ceos-should-and-shouldnt-do",
               "source": "Harvard Business School",
               "kind": "Article",
+              "length": "~9 min read",
               "why": "John Quelch: forget the 90-day listening tour. Seven steps for your first 90 hours, and three missteps to avoid.",
               "check": "What do you want people to say about you after your first two weeks?"
             }
           ]
         },
         {
-          "name": "3. Board papers and the boardroom",
-          "tab": "Board papers",
+          "name": "3. Presence and influence",
+          "tab": "First year",
+          "type": "learn",
+          "check_label": "Reflect",
+          "claude_summary": true,
+          "steps": [
+            {
+              "title": "Confident vs. intimidating: the truth about executive presence",
+              "link": "https://eliterecruiter-newsletter.beehiiv.com/p/the-elite-edge-confident-vs-intimidating-the-truth-about-executive-presence",
+              "source": "Deepali Vyas · The Elite Edge",
+              "kind": "Newsletter",
+              "length": "~11 min read",
+              "why": "Confident people leave others feeling seen; intimidating people leave them feeling small. Presence: 67% gravitas, 28% communication, 5% appearance.",
+              "check": "After your last tough meeting, did people leave feeling seen or feeling small?"
+            },
+            {
+              "title": "Improve your executive presence",
+              "link": "https://www.gsb.stanford.edu/insights/improve-your-executive-presence",
+              "source": "Stanford GSB",
+              "kind": "Article",
+              "length": "~8 min read",
+              "why": "Executive presence is about how you control a room, with four tips from Allison Kluger of Stanford GSB.",
+              "check": "In your last big meeting, did you speak in headlines or in detail?"
+            },
+            {
+              "title": "Building executive presence",
+              "link": "https://executive.mit.edu/blog/building-executive-presence-in-todays-workplace.html",
+              "source": "MIT Sloan",
+              "kind": "Article",
+              "length": "~7 min read",
+              "why": "What executive presence is made of, including gravitas: keeping your composure when the stakes are high.",
+              "check": "What do people say about you when you're not in the room, and what do you want them to say?"
+            }
+          ]
+        },
+        {
+          "name": "4. Board papers and the boardroom",
+          "tab": "Boardroom",
           "type": "learn",
           "check_label": "Reflect",
           "claude_summary": true,
@@ -1736,6 +1911,7 @@
               "link": "https://www.good-governance.org.uk/publications/insights/writing-board-papers",
               "source": "Good Governance Institute",
               "kind": "Article",
+              "length": "~8 min read",
               "why": "Say whether a paper is for decision, discussion or assurance, and write it in plain English.",
               "check": "Is your next paper for decision, discussion or assurance, and does its first line say so?"
             },
@@ -1753,14 +1929,15 @@
               "link": "https://www.icaew.com/technical/charity-community/resources/volunteering-and-governance/charity-board-papers-nine-tips-and-one-rule",
               "source": "ICAEW",
               "kind": "Article",
+              "length": "~11 min read",
               "why": "One NED read the pack on a 30-minute train ride; anything past that was wasted. Brevity is the key.",
               "check": "Could your board read your whole pack in 30 minutes?"
             }
           ]
         },
         {
-          "name": "4. Duties and accountability",
-          "tab": "Duties",
+          "name": "5. Duties and accountability",
+          "tab": "Boardroom",
           "type": "learn",
           "check_label": "Reflect",
           "claude_summary": true,
@@ -1770,6 +1947,7 @@
               "link": "https://www.gov.uk/guidance/being-a-company-director",
               "source": "GOV.UK",
               "kind": "Guidance",
+              "length": "~7 min read",
               "why": "Your legal responsibilities as a director, including the seven general duties set out in the Companies Act 2006.",
               "check": "Which duty would be hardest to show you met if something went wrong?"
             },
@@ -1778,6 +1956,7 @@
               "link": "https://www.fca.org.uk/firms/senior-managers-and-certification-regime/senior-managers-regime",
               "source": "FCA",
               "kind": "Guidance",
+              "length": "~7 min read",
               "why": "Every Senior Manager needs a Statement of Responsibilities and has a duty of responsibility under FSMA. It applies to FCA solo-regulated firms too.",
               "check": "If asked tomorrow, what evidence would show you took reasonable steps in your area?"
             },
@@ -1786,47 +1965,15 @@
               "link": "https://www.fca.org.uk/publications/good-and-poor-practice/consumer-duty-board-reports-good-practice-and-areas-improvement",
               "source": "FCA",
               "kind": "Review",
+              "length": "~27 min read",
               "why": "The FCA reviewed Consumer Duty board reports from 180 firms: the board shouldn't be a 'rubber stamp', and challenge wasn't always evident.",
               "check": "Where would a sceptical director push back on your outcomes evidence?"
             }
           ]
         },
         {
-          "name": "5. Presence and influence",
-          "tab": "Presence",
-          "type": "learn",
-          "check_label": "Reflect",
-          "claude_summary": true,
-          "steps": [
-            {
-              "title": "Confident vs. intimidating: the truth about executive presence",
-              "link": "https://eliterecruiter-newsletter.beehiiv.com/p/the-elite-edge-confident-vs-intimidating-the-truth-about-executive-presence",
-              "source": "Deepali Vyas · The Elite Edge",
-              "kind": "Newsletter",
-              "why": "Confident people leave others feeling seen; intimidating people leave them feeling small. Presence: 67% gravitas, 28% communication, 5% appearance.",
-              "check": "After your last tough meeting, did people leave feeling seen or feeling small?"
-            },
-            {
-              "title": "Improve your executive presence",
-              "link": "https://www.gsb.stanford.edu/insights/improve-your-executive-presence",
-              "source": "Stanford GSB",
-              "kind": "Article",
-              "why": "Executive presence is about how you control a room, with four tips from Allison Kluger of Stanford GSB.",
-              "check": "In your last big meeting, did you speak in headlines or in detail?"
-            },
-            {
-              "title": "Building executive presence",
-              "link": "https://executive.mit.edu/blog/building-executive-presence-in-todays-workplace.html",
-              "source": "MIT Sloan",
-              "kind": "Article",
-              "why": "What executive presence is made of, including gravitas: keeping your composure when the stakes are high.",
-              "check": "What do people say about you when you're not in the room, and what do you want them to say?"
-            }
-          ]
-        },
-        {
           "name": "6. Getting a board seat",
-          "tab": "Board seat",
+          "tab": "Boardroom",
           "type": "learn",
           "check_label": "Reflect",
           "claude_summary": true,
@@ -1836,6 +1983,7 @@
               "link": "https://nurole.com/news-and-guides/how-to-become-a-non-executive-director",
               "source": "Nurole",
               "kind": "Guide",
+              "length": "~13 min read",
               "why": "Tip 1: confront the brutal facts. Successful applicants make about three applications per role won; over 30% are first-timers.",
               "check": "For which boards would you be an exceptional fit, not just a good one?"
             },
@@ -1844,6 +1992,7 @@
               "link": "https://www.odgers.com/insights/how-to-step-up-to-your-first-non-executive-director-role",
               "source": "Odgers",
               "kind": "Article",
+              "length": "~6 min read",
               "why": "Competitive, but a clear, consistent approach helps. Public sector and charity boards are useful entry points.",
               "check": "Which charity or public board could give you board experience this year?"
             },
@@ -1852,40 +2001,53 @@
               "link": "https://eliterecruiter-newsletter.beehiiv.com/p/vol-2-week-34",
               "source": "Deepali Vyas · The Elite Edge",
               "kind": "Newsletter",
+              "length": "~3 min read",
               "why": "Five lanes, from consulting to advisory. Board seats run on relationships and reputation: you can't cold-pitch your way in.",
               "check": "Who in your network could put your name forward for a board seat?"
             }
           ]
         },
         {
-          "name": "Latest reading",
-          "tab": "Reading",
-          "type": "feed",
-          "max_age_days": 14,
-          "limit": 4,
-          "max_per_source": 2,
-          "feeds": [
-            "https://rss.beehiiv.com/feeds/uERao00Jsv.xml",
-            "https://boardagenda.com/feed/",
-            "https://sloanreview.mit.edu/feed/"
-          ],
-          "prefer_sources": [
-            "the elite edge"
-          ],
-          "feed_must": [
-            "elite edge",
-            "board agenda",
-            "leader",
-            "c-suite",
-            "ceo",
-            "chief executive",
-            "boardroom"
-          ],
-          "exclude": [
-            " appoints ",
-            " joins "
+          "name": "7. From the regulator",
+          "tab": "Boardroom",
+          "type": "learn",
+          "check_label": "Reflect",
+          "claude_summary": true,
+          "steps": [
+            {
+              "title": "Regulatory Priorities: Consumer finance",
+              "link": "https://www.fca.org.uk/publication/regulatory-priorities/consumer-finance-report.pdf",
+              "source": "FCA",
+              "kind": "Report (PDF)",
+              "length": "~15 min read",
+              "why": "The FCA's priorities for lenders this year: credit that meets needs, support for people in debt, complaints and redress. Replaces the old portfolio letters.",
+              "check": "Which of the three priorities would your board find hardest to evidence?"
+            },
+            {
+              "title": "Motor finance commission redress: action we expect firms to take now",
+              "link": "https://www.fca.org.uk/publication/dear-ceo-letters/motor-finance-action-lenders-brokers.pdf",
+              "source": "FCA · Dear CEO letter",
+              "kind": "Letter (PDF)",
+              "length": "~10 min read",
+              "why": "Prepare now for complaints and a possible redress scheme; motor finance is the UK's second-largest consumer credit market.",
+              "check": "If a redress scheme hit your market, could your firm act before the rules are final?"
+            },
+            {
+              "title": "FCA simplifies supervisory letters",
+              "link": "https://www.fca.org.uk/news/news-stories/fca-simplifies-supervisory-letters",
+              "source": "FCA",
+              "kind": "News",
+              "length": "~1 min read",
+              "why": "Portfolio letters stopped in April 2025 and market reports replace them; Dear CEO letters stay for significant issues that need action.",
+              "check": "Who in your firm reads the FCA's priorities report each year and briefs the board?"
+            }
           ]
         }
+      ],
+      "time_filter": [
+        5,
+        15,
+        30
       ]
     }
   ]

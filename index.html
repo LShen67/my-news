@@ -128,6 +128,15 @@
   .sub-nav button.on { background: #111111; border-color: #111111; color: #FFFFFF; }
   .sub-nav button.done:after { content: " \2713"; }
   .area-off { display: none !important; }
+  /* Career: "I have 5 / 15 / 30 min", counts on the sub-tabs, weekly suggestions you keep or dismiss */
+  .time-nav { margin: 0 0 8px; font-size: 14px; }
+  .time-nav button { font: inherit; font-size: 13px; border: 1px solid #888888; border-radius: 999px; background: none; color: inherit; padding: 4px 10px; margin: 0 4px 4px 0; cursor: pointer; }
+  .time-nav button.on { background: #111111; border-color: #111111; color: #FFFFFF; }
+  .time-off, .time-empty { display: none !important; }
+  .sub-count { font-weight: 500; opacity: 0.8; }
+  .keep-row { display: block; margin: 2px 0 8px 40px; }
+  .keep-row button { font: inherit; font-size: 13px; font-weight: 600; border: 1px solid #888888; border-radius: 999px; background: none; color: inherit; padding: 4px 12px; margin: 0 6px 4px 0; cursor: pointer; }
+  .sugg + .sugg { border-top: 1px dotted #CCCCCC; }
   .area-one .learn-box.all-done .step { display: table; }
   .area-one .learn-box.all-done .note { display: block; }
   .area-one .learn-box.all-done .done-line { display: none; }
@@ -177,6 +186,11 @@
     .sub-nav button.on { background: var(--accent); color: var(--card); }
     .sub-nav button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
     .area-one .blocks { grid-template-columns: minmax(0, 860px); }
+    .time-nav { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; color: var(--soft); }
+    .time-nav button { margin: 0; border: 0; padding: 6px 12px; background: var(--card); color: var(--accent); }
+    .time-nav button.on { background: var(--accent); color: var(--card); }
+    .keep-row button { border: 0; background: var(--tagbg); color: var(--accent); }
+    .sugg + .sugg { border-color: var(--line); }
     .pf-row td { border-color: var(--ink); }
     .etf th, .etf-name { color: var(--soft); }
     .tag { background: var(--tagbg); border: 0; color: var(--accent); }
@@ -499,6 +513,23 @@
   }
   // Sync ticks across your devices (Learn and Career) through a private gist on your own GitHub account.
   // Set up once per device with a token that can only use gists; the token stays in this browser.
+  // Career suggestions you kept (they join your lessons) or dismissed
+  var KEPT = {}, UNKEPT = {}, DISMISSED = {}, SUGG = [];
+  try { KEPT = JSON.parse(localStorage.getItem('mynews.kept') || '{}') || {}; } catch (e) { KEPT = {}; }
+  try { UNKEPT = JSON.parse(localStorage.getItem('mynews.unkept') || '{}') || {}; } catch (e) { UNKEPT = {}; }
+  try { DISMISSED = JSON.parse(localStorage.getItem('mynews.dismissed') || '{}') || {}; } catch (e) { DISMISSED = {}; }
+  function saveKept() {
+    try {
+      localStorage.setItem('mynews.kept', JSON.stringify(KEPT)); localStorage.setItem('mynews.unkept', JSON.stringify(UNKEPT));
+      localStorage.setItem('mynews.dismissed', JSON.stringify(DISMISSED));
+    } catch (e) {}
+  }
+  function sameKept(a, b) {
+    var k;
+    for (k in a) { if (a.hasOwnProperty(k) && (!b[k] || a[k].t !== b[k].t)) { return false; } }
+    for (k in b) { if (b.hasOwnProperty(k) && !a.hasOwnProperty(k)) { return false; } }
+    return true;
+  }
   var SYNC = null, SYNCING = false, SYNC_AGAIN = false, SYNC_TIMER = null, SYNC_MSG = '', SYNC_FILE = 'my-news-learned.json';
   try { SYNC = JSON.parse(localStorage.getItem('mynews.sync') || 'null'); } catch (e) { SYNC = null; }
   function gh(method, path, body, cb) {
@@ -542,7 +573,7 @@
     }
     return ch;
   }
-  function syncState() { return JSON.stringify({ on: LEARNED, off: UNLEARNED, read: READ, gone: GONE, ungone: UNGONE, watched: WATCHED }); }
+  function syncState() { return JSON.stringify({ on: LEARNED, off: UNLEARNED, read: READ, gone: GONE, ungone: UNGONE, watched: WATCHED, kept: KEPT, unkept: UNKEPT, dismissed: DISMISSED }); }
   function syncSoon() { if (SYNC) { clearTimeout(SYNC_TIMER); SYNC_TIMER = setTimeout(syncNow, 1500); } }
   function syncNow() {
     if (!SYNC || !MODERN) { return; }
@@ -563,6 +594,14 @@
       var more = mergeTimes(READ, rread, null);
       more = mergeTimes(WATCHED, rwatched, null) || more;
       more = mergeTimes(GONE, rgone, UNGONE) || more;
+      var rkept = remote.kept || {}, runkept = remote.unkept || {}, rdis = remote.dismissed || {};
+      more = mergeTimes(DISMISSED, rdis, null) || more;
+      for (var kk in rkept) {
+        if (rkept.hasOwnProperty(kk) && rkept[kk] && !(KEPT[kk] && KEPT[kk].t >= rkept[kk].t) && !(UNKEPT[kk] >= rkept[kk].t)) { KEPT[kk] = rkept[kk]; delete UNKEPT[kk]; more = true; }
+      }
+      for (var ku in runkept) {
+        if (runkept.hasOwnProperty(ku) && !(UNKEPT[ku] >= runkept[ku]) && !(KEPT[ku] && KEPT[ku].t > runkept[ku])) { if (KEPT[ku]) { delete KEPT[ku]; more = true; } UNKEPT[ku] = runkept[ku]; }
+      }
       for (var uk in rungone) {
         if (rungone.hasOwnProperty(uk) && !(UNGONE[uk] >= rungone[uk]) && !(GONE[uk] > rungone[uk])) {
           if (GONE[uk]) { delete GONE[uk]; more = true; }
@@ -574,10 +613,12 @@
           localStorage.setItem('mynews.read', JSON.stringify(READ)); localStorage.setItem('mynews.watched', JSON.stringify(WATCHED));
           localStorage.setItem('mynews.hidden', JSON.stringify(GONE)); localStorage.setItem('mynews.unhidden', JSON.stringify(UNGONE));
         } catch (e) {}
+        saveKept();
         if (SHOWN) { show(SHOWN); }  // grey out, hide and recount on this screen too
       }
       var t = new Date(), hm = t.getHours() + ':' + (t.getMinutes() < 10 ? '0' : '') + t.getMinutes();
-      if (sameMap(LEARNED, ron) && sameMap(UNLEARNED, roff) && sameMap(READ, rread) && sameMap(GONE, rgone) && sameMap(UNGONE, rungone) && sameMap(WATCHED, rwatched)) { return done('synced ' + hm); }
+      if (sameMap(LEARNED, ron) && sameMap(UNLEARNED, roff) && sameMap(READ, rread) && sameMap(GONE, rgone) && sameMap(UNGONE, rungone) && sameMap(WATCHED, rwatched) &&
+          sameKept(KEPT, rkept) && sameMap(UNKEPT, runkept) && sameMap(DISMISSED, rdis)) { return done('synced ' + hm); }
       var files = {}; files[SYNC_FILE] = { content: syncState() };
       gh('PATCH', '/gists/' + SYNC.gist, { files: files }, function (err2) { done(err2 ? 'not synced (offline?), will try again' : 'synced ' + hm); });
     });
@@ -648,13 +689,18 @@
     for (var i = 0; i < t.length; i++) { h += '<li>' + esc(t[i]) + '</li>'; }
     return h + '</ul>';
   }
+  function minsOf(len) {  // "21 min", "~6 min read", "2.5 hr" -> minutes (0 if unknown)
+    var m = /([\d.]+)\s*(min|hr)/.exec(len || '');
+    return m ? Math.round(parseFloat(m[1]) * (m[2] === 'hr' ? 60 : 1)) : 0;
+  }
   function stepRow(s, n, label, ask) {  // ask: add a "✦ Claude" summary link (Career lessons)  // label: the check line's lead-in ("Now question it" for Claude, "Reflect" for Career)
     var done = !!LEARNED[s.link], t = parseIso(s.date), fresh = t && new Date().getTime() - t < 7 * 86400000;
     var parts = [s.source, s.kind, s.length, s.date ? (s.source === 'Claude Academy' ? 'found ' : '') + day(s.date) : ''], meta = [];
     for (var pi = 0; pi < parts.length; pi++) { if (parts[pi]) { meta.push(esc(parts[pi])); } }
     meta = (s.video ? '🎥 ' : '') + meta.join(' · ');
     var video = s.video && /watch\?v=/.test(s.link);  // a single video (not a playlist) ticks itself when you open it
-    return '<div class="step' + (done ? ' done' : '') + '"' + (video ? ' data-video="1"' : '') + '><span class="tick"><button type="button" data-learn="' + esc(s.link) + '"' + (n ? ' data-step="1"' : '') +
+    var mins = minsOf(s.length);
+    return '<div class="step' + (done ? ' done' : '') + '"' + (video ? ' data-video="1"' : '') + (mins ? ' data-min="' + mins + '"' : '') + '><span class="tick"><button type="button" data-learn="' + esc(s.link) + '"' + (n ? ' data-step="1"' : '') +
       ' aria-pressed="' + done + '" aria-label="Done: ' + esc(s.title) + '">✓</button></span><span class="step-text">' +
       '<a class="step-link" href="' + esc(s.link) + '" target="_blank" rel="noopener">' + (fresh ? '<span class="new">NEW</span>' : '') +
       '<span class="title">' + (n ? n + '. ' : '') + esc(s.title) + '</span></a>' + (s.why ? '<span class="meta">' + esc(s.why) + '</span>' : '') + tipList(s.tips) +
@@ -674,14 +720,26 @@
   }
   function byClass(c) { return $('report').getElementsByClassName ? $('report').getElementsByClassName(c) : []; }
   // Learn and Career sub-tabs (All, then one per area). The one you pick is kept until the app is closed.
-  var AREA = {};
+  var AREA = {}, TRACK_COUNTS = { board: true };  // TRACK_COUNTS: which screens show "done/total" on their sub-tabs (Career)
   try { AREA = JSON.parse(sessionStorage.getItem('mynews.area') || '{}') || {}; } catch (e) { AREA = {}; }
+  function keptBox(tab, area) {  // Career suggestions you kept, as lessons in their tab
+    var list = [], l;
+    for (l in KEPT) { if (KEPT.hasOwnProperty(l) && KEPT[l] && KEPT[l].item && KEPT[l].item.area === tab) { list.push(KEPT[l]); } }
+    if (!list.length) { return ''; }
+    list.sort(function (a, b) { return a.t - b.t; });
+    var h = '<div class="block learn-box" data-area="' + area + '"><h3>⭐ Your picks</h3>';
+    for (var i = 0; i < list.length; i++) {
+      h += stepRow(list[i].item, i + 1, 'Reflect', true) + '<span class="keep-row"><button type="button" data-unkeep="' + esc(list[i].item.link) + '">Remove</button></span>';
+      LEARN_STEPS.push({ s: list[i].item, n: i + 1, box: '⭐ Your picks', track: TRACK || 'learn', label: 'Reflect', ask: true });
+    }
+    return h + '<p class="done-line">✓ All ' + list.length + ' done · <button type="button" class="unfold-btn" data-unfold="1">Show</button></p></div>';
+  }
   function areaOf(sec, j) {  // boxes that share a "tab" (e.g. podcast picks and new episodes) share one sub-tab
     var t = sec.blocks[j].tab;
     for (var a = 0; t && a < j; a++) { if (sec.blocks[a].tab === t) { return String(a); } }
     return String(j);
   }
-  function subBtn(area, label) { return '<button type="button" data-sub="' + area + '" aria-pressed="false">' + esc(label) + '</button>'; }
+  function subBtn(area, label) { return '<button type="button" data-sub="' + area + '" data-label="' + esc(label) + '" aria-pressed="false">' + esc(label) + '</button>'; }
   function childWith(el, cls) {  // el's first child with this class
     var re = new RegExp('(^|\\s)' + cls + '(\\s|$)'), k = el ? el.childNodes : [];
     for (var i = 0; i < k.length; i++) { if (re.test(k[i].className || '')) { return k[i]; } }
@@ -705,13 +763,40 @@
     var kids = blocks.childNodes;
     for (i = 0; i < kids.length; i++) {
       if (kids[i].nodeType !== 1) { continue; }
-      var off = area !== 'all' && kids[i].getAttribute('data-area') !== area;
+      var off = area === 'all' ? /\btab-only\b/.test(kids[i].className) : kids[i].getAttribute('data-area') !== area;
       kids[i].className = kids[i].className.replace(/\s*\barea-off\b/g, '') + (off ? ' area-off' : '');
     }
     sec.className = sec.className.replace(/\s*\barea-one\b/g, '') + (area !== 'all' ? ' area-one' : '');
     AREA[sec.getAttribute('data-track')] = area;
     try { sessionStorage.setItem('mynews.area', JSON.stringify(AREA)); } catch (e) {}
     if (jump && APP && (window.pageYOffset || 0) > 0) { window.scrollTo(0, 0); }  // in the app: the start of the area, under the screen title
+  }
+  var TIME = {};  // the "I have N min" choice on each screen, kept until the app is closed
+  try { TIME = JSON.parse(sessionStorage.getItem('mynews.time') || '{}') || {}; } catch (e) { TIME = {}; }
+  function setTime(sec, mins) {
+    var nav = childWith(sec, 'time-nav'), blocks = childWith(sec, 'blocks'), i;
+    if (!nav || !blocks) { return; }
+    var bs = nav.getElementsByTagName('button');
+    for (i = 0; i < bs.length; i++) {
+      var on = +bs[i].getAttribute('data-time') === mins;
+      bs[i].className = on ? 'on' : ''; bs[i].setAttribute('aria-pressed', on ? 'true' : 'false');
+    }
+    var rows = blocks.getElementsByTagName('div');
+    for (i = 0; i < rows.length; i++) {
+      var c = rows[i].className || '';
+      if (!/\b(step|item|sugg)\b/.test(c) || (/\bstep\b/.test(c) && /\bsugg\b/.test(rows[i].parentNode.className || ''))) { continue; }
+      var m = +rows[i].getAttribute('data-min') || 0, off = mins && !(m && m <= mins);
+      rows[i].className = c.replace(/\s*\btime-off\b/g, '') + (off ? ' time-off' : '');
+    }
+    var kids = blocks.childNodes;
+    for (i = 0; i < kids.length; i++) {
+      if (kids[i].nodeType !== 1) { continue; }
+      var left = 0, inner = kids[i].getElementsByTagName('div');
+      for (var r = 0; r < inner.length; r++) { if (/\b(step|item|sugg)\b/.test(inner[r].className) && !/\btime-off\b/.test(inner[r].className)) { left++; } }
+      kids[i].className = kids[i].className.replace(/\s*\btime-empty\b/g, '') + (mins && !left ? ' time-empty' : '');
+    }
+    TIME[sec.getAttribute('data-track')] = mins;
+    try { sessionStorage.setItem('mynews.time', JSON.stringify(TIME)); } catch (e) {}
   }
   function trackId(base, t) { return t === 'learn' ? base : base + '-' + t; }  // Learn Claude keeps its old ids (learnProgress, upNext)
   // For each set of lessons (Learn Claude, Career): the done count and the Up next card. Then folding finished boxes and refilling "New to try"
@@ -740,11 +825,22 @@
     for (var b = 0; b < boxes.length; b++) {
       var bs = boxes[b].getElementsByTagName('button'), n = 0, d = 0;
       for (var j = 0; j < bs.length; j++) { if (bs[j].getAttribute('data-step')) { n++; if (LEARNED[bs[j].getAttribute('data-learn')]) { d++; } } }
-      var fin = n && d === n, snav = childWith(boxes[b].parentNode && boxes[b].parentNode.parentNode, 'sub-nav'), sa = boxes[b].getAttribute('data-area');
+      var fin = n && d === n;
       boxes[b].className = boxes[b].className.replace(/\s*\ball-done\b/g, '') + (fin ? ' all-done' : '');
-      if (snav) {  // ✓ on the sub-tab of a finished area
-        var sbs = snav.getElementsByTagName('button');
-        for (var sq = 0; sq < sbs.length; sq++) { if (sbs[sq].getAttribute('data-sub') === sa) { sbs[sq].className = sbs[sq].className.replace(/\s*\bdone\b/g, '') + (fin ? ' done' : ''); } }
+    }
+    var navs = byClass('sub-nav');
+    for (var nv = 0; nv < navs.length; nv++) {  // each sub-tab: "done of total" (e.g. Boardroom 2/12), and ✓ when all done
+      var sbl = childWith(navs[nv].parentNode, 'blocks'), sbs = navs[nv].getElementsByTagName('button');
+      for (var sq = 0; sq < sbs.length; sq++) {
+        var sa = sbs[sq].getAttribute('data-sub'), tn = 0, td = 0, lab = sbs[sq].getAttribute('data-label');
+        if (!sbl || sa === 'all' || !lab) { continue; }
+        for (var bx = sbl.firstChild; bx; bx = bx.nextSibling) {
+          if (bx.nodeType !== 1 || bx.getAttribute('data-area') !== sa) { continue; }
+          var tb = bx.getElementsByTagName('button');
+          for (var tq = 0; tq < tb.length; tq++) { if (tb[tq].getAttribute('data-step')) { tn++; if (LEARNED[tb[tq].getAttribute('data-learn')]) { td++; } } }
+        }
+        sbs[sq].innerHTML = esc(lab) + (tn && TRACK_COUNTS[navs[nv].parentNode.getAttribute('data-track')] ? ' <span class="sub-count">' + td + '/' + tn + '</span>' : '');
+        sbs[sq].className = sbs[sq].className.replace(/\s*\bdone\b/g, '') + (tn && td === tn ? ' done' : '');
       }
     }
     var lists = byClass('nt-list');
@@ -802,11 +898,11 @@
       var extra = i >= 2 && !it['new'];  // on phones only the top 2 (and any NEW) show until "+ more" is tapped
       if (extra) { hidden++; }
       if (!it.link) { ctl = ''; }  // headline only (e.g. Companies House director changes): no link, AI or Share
-      h += '<div class="item' + (extra ? ' extra' : '') + (it.link && READ[it.link] ? ' read' : '') + '" data-gone="' + esc(goneKeys(it).join('\n')) + '"' + (it.link ? ' data-link="' + esc(it.link) + '"' : '') + '>' + (it.link ? '<a class="item-link" href="' + esc(it.link) + '" target="_blank" rel="noopener">' : '<span class="item-link">') +
+      h += '<div class="item' + (extra ? ' extra' : '') + (it.link && READ[it.link] ? ' read' : '') + '"' + (it.mins ? ' data-min="' + it.mins + '"' : '') + ' data-gone="' + esc(goneKeys(it).join('\n')) + '"' + (it.link ? ' data-link="' + esc(it.link) + '"' : '') + '>' + (it.link ? '<a class="item-link" href="' + esc(it.link) + '" target="_blank" rel="noopener">' : '<span class="item-link">') +
         (it['new'] ? '<span class="new">NEW</span>' : '') +
         (it.tag ? '<span class="tag">' + esc(it.tag) + '</span>' : '') +
         '<span class="title">' + esc(it.title) + '</span>' + (it.source === 'Claude release notes' && it.summary ? '<span class="meta">' + esc(it.summary) + '</span>' : '') + (it.link ? '</a>' : '</span>') +
-        '<span class="meta">' + (PAYWALL.test(it.source || '') ? '🔒 ' : '') + esc(it.source) + (it.time ? ' · ' + ago(it.time) : '') +
+        '<span class="meta">' + (PAYWALL.test(it.source || '') ? '🔒 ' : '') + esc(it.source) + (it.time ? ' · ' + ago(it.time) : '') + (it.mins ? ' · ' + it.mins + ' min' : '') +
         (it.older ? ' · <span class="older">older</span>' : '') +
         (it.earlier && VIEW_DATE ? ' · <span class="older">earlier that day</span>' : '') +
         (it.outlets >= 3 ? ' · <span class="trend" title="Covered by ' + it.outlets + ' outlets">' + (it.outlets >= 5 ? '🔥 ' : '') + it.outlets + ' outlets</span>' : '') +
@@ -819,7 +915,7 @@
 
   function block(b, area) {  // area: the box's place in its section (used by the Learn and Career sub-tabs)
     var secBox = '';
-    var h = '<div class="block' + (b.type === 'learn' ? ' learn-box' : '') + '"' + (area !== undefined ? ' data-area="' + area + '"' : '') + '><h3>' + esc(b.name);
+    var h = '<div class="block' + (b.type === 'learn' ? ' learn-box' : '') + (b.tab_only ? ' tab-only' : '') + '"' + (area !== undefined ? ' data-area="' + area + '"' : '') + '><h3>' + esc(b.name);
     if (b.ai_summary && b.ai_summary.length && !b.error) {
       var bid = 'ai' + (aiCount++);
       h += ' ' + aiToggle(bid).replace('class="ai-link"', 'class="ai-link h3-link"');
@@ -934,6 +1030,18 @@
       if (/^0\./.test(b.name) && !b.check_label) {  // Learn Claude's first box
         h += '<p class="note">✦ Try it opens a new Claude chat with a practice prompt. The "Now question it" checks come from <a href="https://academy.claude.com/tutorials/getting-good-at-claude-a-research-backed-curriculum" target="_blank" rel="noopener">Anthropic\'s research</a> on how people get good at Claude.</p>';
       }
+    } else if (b.type === 'suggestions') {  // Career: this week's picks; Keep adds one to your lessons in its tab
+      var sg = b.items || [], nShown = 0;
+      SUGG = sg;
+      for (var sgi = 0; sgi < sg.length; sgi++) {
+        var g = sg[sgi];
+        if (DISMISSED[g.link] || KEPT[g.link]) { continue; }
+        nShown++;
+        h += '<div class="sugg"' + (minsOf(g.length) ? ' data-min="' + minsOf(g.length) + '"' : '') + '>' + stepRow(g, 0, 'Reflect', true) +
+          '<span class="keep-row"><button type="button" data-keep="' + sgi + '">⭐ Keep in ' + esc(g.area) + '</button><button type="button" data-dismiss="' + esc(g.link) + '">Dismiss</button></span></div>';
+      }
+      if (!nShown) { h += '<p class="empty">' + (sg.length ? 'You\'ve kept or dismissed this week\'s picks. New ones come next week.' : 'New picks arrive each week.') + '</p>'; }
+      if (sg.length) { h += '<p class="note">Picked by AI (' + who(b.by) + ') from the Career feeds; the line under each title may contain errors.</p>'; }
     } else if (b.type === 'learn_new') {
       var nl = b.lessons || [];
       if (!nl.length) { h += '<p class="empty">Nothing new in the last month.</p>'; }
@@ -1167,6 +1275,11 @@
         h += '<div class="sub-nav" role="group" aria-label="Areas">' + subBtn('all', 'All');
         for (var sj = 0; sj < s.blocks.length; sj++) { if (areaOf(s, sj) === String(sj)) { h += subBtn(String(sj), s.blocks[sj].tab || s.blocks[sj].name.replace(/^\d+\.\s*/, '')); } }
         h += (hasTips && i === learnSec ? subBtn('tips', 'Tips') : '') + '</div>';
+        if (s.time_filter && s.time_filter.length) {  // "I have 5 / 15 / 30 min": only what fits
+          h += '<div class="time-nav" role="group" aria-label="Time you have">⏱ I have <button type="button" data-time="0" aria-pressed="true" class="on">any time</button>';
+          for (var tf = 0; tf < s.time_filter.length; tf++) { h += '<button type="button" data-time="' + s.time_filter[tf] + '" aria-pressed="false">' + s.time_filter[tf] + ' min</button>'; }
+          h += '</div>';
+        }
       }
       h += '<div class="blocks">';
       if (TRACK) { h += '<div class="block wide upnext" data-area="next" id="' + trackId('upNext', TRACK) + '"></div>'; }  // filled by learnProgress()
@@ -1175,6 +1288,7 @@
       for (var j = 0; j < s.blocks.length; j++) {
         var bl = s.blocks[j];
         h += block(bl, TRACK ? areaOf(s, j) : j);
+        if (TRACK && bl.tab && (j === s.blocks.length - 1 || s.blocks[j + 1].tab !== bl.tab)) { h += keptBox(bl.tab, areaOf(s, j)); }
         if (bl.type === 'swap' && !bl.error) { swap = bl; swapSec = '#sec' + i; }
         if (bl.type === 'watchlist' && !bl.error) { watch = bl; watchSec = '#sec' + i; }
         if (bl.type === 'prices') { moneySec = '#sec' + i; }
@@ -1207,6 +1321,7 @@
         }
       }
       setArea(rkids[rk], pick, false);
+      setTime(rkids[rk], TIME[rtr] || 0);
     }
     eventBanner(data);
     $('secNav').innerHTML = nav;
@@ -1729,6 +1844,19 @@
       setLearned(lrn, on);
       markRows(lrn, on);
       learnProgress();
+      return;
+    }
+    if (el && el.getAttribute && (el.getAttribute('data-keep') || el.getAttribute('data-dismiss') || el.getAttribute('data-unkeep'))) {  // Career suggestions
+      var know = new Date().getTime(), kg = SUGG[+el.getAttribute('data-keep')];
+      if (el.getAttribute('data-keep') && kg) { KEPT[kg.link] = { t: know, item: kg }; delete UNKEPT[kg.link]; }
+      if (el.getAttribute('data-dismiss')) { DISMISSED[el.getAttribute('data-dismiss')] = know; }
+      if (el.getAttribute('data-unkeep')) { delete KEPT[el.getAttribute('data-unkeep')]; UNKEPT[el.getAttribute('data-unkeep')] = know; }
+      saveKept(); syncSoon();
+      if (SHOWN) { show(SHOWN); }
+      return;
+    }
+    if (el && el.getAttribute && el.getAttribute('data-time') !== null && el.getAttribute('data-time') !== undefined && /\btime-nav\b/.test(el.parentNode.className || '')) {
+      setTime(el.parentNode.parentNode, +el.getAttribute('data-time'));  // "I have N min"
       return;
     }
     if (el && el.getAttribute && el.getAttribute('data-sync')) {  // sync ticks across devices: on or off

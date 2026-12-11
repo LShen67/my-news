@@ -30,6 +30,12 @@ jobs:
           python scripts/run_state.py done watch
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Career suggestions (does its work once a week; picks 1-2 new pieces to keep or dismiss in the app)
+        run: python scripts/career_suggest.py || true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
       - run: python scripts/build_report.py
         env:
           COMPANIES_HOUSE_API_KEY: ${{ secrets.COMPANIES_HOUSE_API_KEY }}
@@ -55,7 +61,7 @@ jobs:
         run: |
           git config user.name "my-news-bot"
           git config user.email "my-news-bot@users.noreply.github.com"
-          git add report.json home_values.json listings.json learn_new.json summaries_cache.json seen_history.json price_watch.json archive run_state_morning.json run_state_briefing.json run_state_watch.json briefing.json google_cache.json
+          git add report.json suggestions.json home_values.json listings.json learn_new.json summaries_cache.json seen_history.json price_watch.json archive run_state_morning.json run_state_briefing.json run_state_watch.json briefing.json google_cache.json
           git diff --cached --quiet && exit 0
           git commit -m "Daily report"
           git pull --rebase origin main
