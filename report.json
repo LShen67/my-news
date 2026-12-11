@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-11T02:39+00:00",
+ "updated": "2026-12-11T03:05+00:00",
  "sections": [
   {
    "name": "1. AI and credit news",
@@ -664,7 +664,7 @@
    "name": "4. Short-term interests",
    "blocks": [
     {
-     "updated": "2026-12-11T02:39+00:00",
+     "updated": "2026-12-11T03:05+00:00",
      "items": [
       {
        "id": "smeg-klf03",
@@ -685,7 +685,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-11T02:39+00:00",
+       "checked": "2026-12-11T03:05+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 109.48,
@@ -724,7 +724,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-11T02:39+00:00",
+       "checked": "2026-12-11T03:05+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 2399.0,
@@ -758,7 +758,7 @@
         "Reiss"
        ],
        "errors": [],
-       "checked": "2026-12-11T02:39+00:00",
+       "checked": "2026-12-11T03:05+00:00",
        "alerted_price": null,
        "history": {}
       },
@@ -781,7 +781,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-11T02:39+00:00",
+       "checked": "2026-12-11T03:05+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 60.0,
@@ -1317,6 +1317,7 @@
        "source": "HBR IdeaCast",
        "summary": "In this special bonus episode, recorded live at HBR’s Innovation Summit, Mike Peng, CEO of IDEO, talks with Adi Ignatius about how leaders anticipate change, how they empower…",
        "time": "2026-12-10T11:03:51+00:00",
+       "mins": 25,
        "outlets": 1,
        "pocketcasts": "https://pca.st/episode/9f02be01-cbbd-440d-b7e9-c132d1b56f19",
        "new": false
@@ -1327,6 +1328,7 @@
        "source": "Inside the Strategy Room",
        "summary": "In an increasingly dynamic environment, winning strategists are moving from periodic strategy reviews to continuous, value-focused decision-making. Matt Banholzer , Sebastien…",
        "time": "2026-12-10T03:09:36+00:00",
+       "mins": 47,
        "outlets": 1,
        "pocketcasts": "https://pca.st/episode/a533b9da-3d05-4f3c-9bc3-17732575c129",
        "new": false
@@ -1337,6 +1339,7 @@
        "source": "Coaching for Leaders",
        "summary": "Jonathan Raymond: Ren Jonathan Raymond is the founder and CEO of Ren , a coach for the conversations that people dread. Jonathan is the author of Good Authority and the creator of…",
        "time": "2026-12-07T04:00:57+00:00",
+       "mins": 39,
        "outlets": 1,
        "pocketcasts": "https://pca.st/episode/3846e63b-7546-481e-bd8e-476fcfcef176",
        "new": false
@@ -1344,239 +1347,16 @@
      ],
      "name": "🎧 New podcast episodes",
      "type": "feed",
-     "tab": "🎧 Podcasts"
+     "tab": "🎧 Podcasts",
+     "tab_only": true
     },
     {
-     "steps": [
-      {
-       "title": "The best jobs never hit the job boards (part 1 of 2)",
-       "link": "https://eliterecruiter-newsletter.beehiiv.com/p/vol-2-week-41",
-       "source": "Deepali Vyas · The Elite Edge",
-       "kind": "Newsletter",
-       "why": "Senior roles are filled from a \"Who do we know?\" list before they're posted. How that list is made, and how to get on it.",
-       "check": "If a C-suite role opened tomorrow, whose \"Who do we know?\" list would you be on?"
-      },
-      {
-       "title": "What to say when you get there (part 2 of 2)",
-       "link": "https://eliterecruiter-newsletter.beehiiv.com/p/vol-2-week-42",
-       "source": "Deepali Vyas · The Elite Edge",
-       "kind": "Newsletter",
-       "why": "Why most outreach is ignored: it's about you, asks for a job, is too long, has no proof and gets no follow-up.",
-       "check": "Does your last outreach message include one number that proves what you do?"
-      },
-      {
-       "title": "The promotion cycle: it's decided earlier than you think",
-       "link": "https://eliterecruiter-newsletter.beehiiv.com/p/vol-2-week-37",
-       "source": "Deepali Vyas · The Elite Edge",
-       "kind": "Newsletter",
-       "why": "The room where your title changes is a confirmation room. The decision was made months earlier, in calibration.",
-       "check": "Who will argue for you in the room you're not in, and what evidence will they have?"
-      }
-     ],
-     "check_label": "Reflect",
-     "claude_summary": true,
-     "name": "0. Landing the role",
-     "type": "learn",
-     "tab": "Get the role"
-    },
-    {
-     "steps": [
-      {
-       "title": "The $200K professional vs. the $2M executive",
-       "link": "https://eliterecruiter-newsletter.beehiiv.com/p/vol-2-week-39",
-       "source": "Deepali Vyas · The Elite Edge",
-       "kind": "Newsletter",
-       "why": "Professionals are paid for output, executives for outcomes. A side-by-side table, e.g. make the call at 70% of the data and own it.",
-       "check": "Which column does your calendar say you live in?"
-      },
-      {
-       "title": "Seven transitions good leaders must make",
-       "link": "https://www.imd.org/research-knowledge/articles/seven-transitions-good-leaders-must-make/",
-       "source": "IMD",
-       "kind": "Article",
-       "why": "Michael Watkins's seven shifts, e.g. specialist to generalist, problem solver to agenda setter.",
-       "check": "Which shift will be hardest for you, and what will you stop doing to make room for it?"
-      },
-      {
-       "title": "Ascending to the C-suite",
-       "link": "https://www.mckinsey.com/featured-insights/leadership/ascending-to-the-c-suite",
-       "source": "McKinsey",
-       "kind": "Article",
-       "why": "A survey of 1,195 C-level executives: more than half say they spent too little time preparing.",
-       "check": "What will you do in the next month to prepare, before the role starts?"
-      }
-     ],
-     "check_label": "Reflect",
-     "claude_summary": true,
-     "name": "1. The shift to enterprise leader",
-     "type": "learn",
-     "tab": "Enterprise leader"
-    },
-    {
-     "steps": [
-      {
-       "title": "The seven biggest traps in the first 90 days",
-       "link": "https://www.imd.org/research-knowledge/articles/the-seven-biggest-traps-in-the-first-90-days-and-how-to-avoid-them/",
-       "source": "IMD",
-       "kind": "Article",
-       "why": "Michael Watkins's list, from not adapting to the culture and coming in with \"the answer\" to attempting too much.",
-       "check": "Which of the seven traps are you most likely to fall into?"
-      },
-      {
-       "title": "How to succeed in your first year as a C-suite executive",
-       "link": "https://www.imd.org/blog/management/first-year-c-suite-executive/",
-       "source": "IMD",
-       "kind": "Article",
-       "why": "Eight priorities for year one. First: resist the pressure to make immediate changes; listen and learn.",
-       "check": "What will you deliberately not change in your first 90 days?"
-      },
-      {
-       "title": "The first 90 hours: what new CEOs should and shouldn't do",
-       "link": "https://www.library.hbs.edu/working-knowledge/the-first-90-hours-what-new-ceos-should-and-shouldnt-do",
-       "source": "Harvard Business School",
-       "kind": "Article",
-       "why": "John Quelch: forget the 90-day listening tour. Seven steps for your first 90 hours, and three missteps to avoid.",
-       "check": "What do you want people to say about you after your first two weeks?"
-      }
-     ],
-     "check_label": "Reflect",
-     "claude_summary": true,
-     "name": "2. Your first months",
-     "type": "learn",
-     "tab": "First months"
-    },
-    {
-     "steps": [
-      {
-       "title": "Writing board papers",
-       "link": "https://www.good-governance.org.uk/publications/insights/writing-board-papers",
-       "source": "Good Governance Institute",
-       "kind": "Article",
-       "why": "Say whether a paper is for decision, discussion or assurance, and write it in plain English.",
-       "check": "Is your next paper for decision, discussion or assurance, and does its first line say so?"
-      },
-      {
-       "title": "5 costly board pack mistakes, and how to fix them",
-       "link": "https://www.boardintelligence.com/blog/5-costly-board-pack-mistakes-solutions",
-       "source": "Board Intelligence",
-       "kind": "Article",
-       "length": "5 min read",
-       "why": "Data without the insight behind it; packs nearly 300 pages long on average. Each mistake with its fix, and a checklist.",
-       "check": "Does your next paper say what the numbers mean, not just what happened?"
-      },
-      {
-       "title": "Charity board papers: nine tips and one rule",
-       "link": "https://www.icaew.com/technical/charity-community/resources/volunteering-and-governance/charity-board-papers-nine-tips-and-one-rule",
-       "source": "ICAEW",
-       "kind": "Article",
-       "why": "One NED read the pack on a 30-minute train ride; anything past that was wasted. Brevity is the key.",
-       "check": "Could your board read your whole pack in 30 minutes?"
-      }
-     ],
-     "check_label": "Reflect",
-     "claude_summary": true,
-     "name": "3. Board papers and the boardroom",
-     "type": "learn",
-     "tab": "Board papers"
-    },
-    {
-     "steps": [
-      {
-       "title": "Being a company director",
-       "link": "https://www.gov.uk/guidance/being-a-company-director",
-       "source": "GOV.UK",
-       "kind": "Guidance",
-       "why": "Your legal responsibilities as a director, including the seven general duties set out in the Companies Act 2006.",
-       "check": "Which duty would be hardest to show you met if something went wrong?"
-      },
-      {
-       "title": "Senior Managers Regime",
-       "link": "https://www.fca.org.uk/firms/senior-managers-and-certification-regime/senior-managers-regime",
-       "source": "FCA",
-       "kind": "Guidance",
-       "why": "Every Senior Manager needs a Statement of Responsibilities and has a duty of responsibility under FSMA. It applies to FCA solo-regulated firms too.",
-       "check": "If asked tomorrow, what evidence would show you took reasonable steps in your area?"
-      },
-      {
-       "title": "Consumer Duty board reports: good practice",
-       "link": "https://www.fca.org.uk/publications/good-and-poor-practice/consumer-duty-board-reports-good-practice-and-areas-improvement",
-       "source": "FCA",
-       "kind": "Review",
-       "why": "The FCA reviewed Consumer Duty board reports from 180 firms: the board shouldn't be a 'rubber stamp', and challenge wasn't always evident.",
-       "check": "Where would a sceptical director push back on your outcomes evidence?"
-      }
-     ],
-     "check_label": "Reflect",
-     "claude_summary": true,
-     "name": "4. Duties and accountability",
-     "type": "learn",
-     "tab": "Duties"
-    },
-    {
-     "steps": [
-      {
-       "title": "Confident vs. intimidating: the truth about executive presence",
-       "link": "https://eliterecruiter-newsletter.beehiiv.com/p/the-elite-edge-confident-vs-intimidating-the-truth-about-executive-presence",
-       "source": "Deepali Vyas · The Elite Edge",
-       "kind": "Newsletter",
-       "why": "Confident people leave others feeling seen; intimidating people leave them feeling small. Presence: 67% gravitas, 28% communication, 5% appearance.",
-       "check": "After your last tough meeting, did people leave feeling seen or feeling small?"
-      },
-      {
-       "title": "Improve your executive presence",
-       "link": "https://www.gsb.stanford.edu/insights/improve-your-executive-presence",
-       "source": "Stanford GSB",
-       "kind": "Article",
-       "why": "Executive presence is about how you control a room, with four tips from Allison Kluger of Stanford GSB.",
-       "check": "In your last big meeting, did you speak in headlines or in detail?"
-      },
-      {
-       "title": "Building executive presence",
-       "link": "https://executive.mit.edu/blog/building-executive-presence-in-todays-workplace.html",
-       "source": "MIT Sloan",
-       "kind": "Article",
-       "why": "What executive presence is made of, including gravitas: keeping your composure when the stakes are high.",
-       "check": "What do people say about you when you're not in the room, and what do you want them to say?"
-      }
-     ],
-     "check_label": "Reflect",
-     "claude_summary": true,
-     "name": "5. Presence and influence",
-     "type": "learn",
-     "tab": "Presence"
-    },
-    {
-     "steps": [
-      {
-       "title": "How to become a non-executive director: 10 tips",
-       "link": "https://nurole.com/news-and-guides/how-to-become-a-non-executive-director",
-       "source": "Nurole",
-       "kind": "Guide",
-       "why": "Tip 1: confront the brutal facts. Successful applicants make about three applications per role won; over 30% are first-timers.",
-       "check": "For which boards would you be an exceptional fit, not just a good one?"
-      },
-      {
-       "title": "How to secure your first non-executive director role",
-       "link": "https://www.odgers.com/insights/how-to-step-up-to-your-first-non-executive-director-role",
-       "source": "Odgers",
-       "kind": "Article",
-       "why": "Competitive, but a clear, consistent approach helps. Public sector and charity boards are useful entry points.",
-       "check": "Which charity or public board could give you board experience this year?"
-      },
-      {
-       "title": "Portfolio career isn't one thing",
-       "link": "https://eliterecruiter-newsletter.beehiiv.com/p/vol-2-week-34",
-       "source": "Deepali Vyas · The Elite Edge",
-       "kind": "Newsletter",
-       "why": "Five lanes, from consulting to advisory. Board seats run on relationships and reputation: you can't cold-pitch your way in.",
-       "check": "Who in your network could put your name forward for a board seat?"
-      }
-     ],
-     "check_label": "Reflect",
-     "claude_summary": true,
-     "name": "6. Getting a board seat",
-     "type": "learn",
-     "tab": "Board seat"
+     "items": [],
+     "week": "2026-W50",
+     "by": null,
+     "name": "⭐ Suggested this week",
+     "type": "suggestions",
+     "tab": "🆕 New"
     },
     {
      "items": [
@@ -1586,17 +1366,8 @@
        "source": "The Elite Edge",
        "summary": "Doing The Research For You.",
        "time": "2026-12-07T12:00:00+00:00",
+       "mins": 8,
        "outlets": 1,
-       "new": false
-      },
-      {
-       "title": "🎄 December Is the Best Month to Job Search (and Nobody Believes Me) 📆",
-       "link": "https://eliterecruiter-newsletter.beehiiv.com/p/the-elite-edge-december-is-the-best-month-to-job-search",
-       "source": "The Elite Edge",
-       "summary": "Doing The Research For You.",
-       "time": "2026-11-30T12:00:00+00:00",
-       "outlets": 1,
-       "older": true,
        "new": false
       },
       {
@@ -1618,12 +1389,304 @@
        "new": false
       }
      ],
-     "name": "Latest reading",
+     "name": "🆕 New this week",
      "type": "feed",
-     "tab": "Reading"
+     "tab": "🆕 New"
+    },
+    {
+     "steps": [
+      {
+       "title": "The best jobs never hit the job boards (part 1 of 2)",
+       "link": "https://eliterecruiter-newsletter.beehiiv.com/p/vol-2-week-41",
+       "source": "Deepali Vyas · The Elite Edge",
+       "kind": "Newsletter",
+       "length": "~12 min read",
+       "why": "Senior roles are filled from a \"Who do we know?\" list before they're posted. How that list is made, and how to get on it.",
+       "check": "If a C-suite role opened tomorrow, whose \"Who do we know?\" list would you be on?"
+      },
+      {
+       "title": "What to say when you get there (part 2 of 2)",
+       "link": "https://eliterecruiter-newsletter.beehiiv.com/p/vol-2-week-42",
+       "source": "Deepali Vyas · The Elite Edge",
+       "kind": "Newsletter",
+       "length": "~8 min read",
+       "why": "Why most outreach is ignored: it's about you, asks for a job, is too long, has no proof and gets no follow-up.",
+       "check": "Does your last outreach message include one number that proves what you do?"
+      },
+      {
+       "title": "The promotion cycle: it's decided earlier than you think",
+       "link": "https://eliterecruiter-newsletter.beehiiv.com/p/vol-2-week-37",
+       "source": "Deepali Vyas · The Elite Edge",
+       "kind": "Newsletter",
+       "length": "~5 min read",
+       "why": "The room where your title changes is a confirmation room. The decision was made months earlier, in calibration.",
+       "check": "Who will argue for you in the room you're not in, and what evidence will they have?"
+      }
+     ],
+     "check_label": "Reflect",
+     "claude_summary": true,
+     "name": "0. Landing the role",
+     "type": "learn",
+     "tab": "Get there"
+    },
+    {
+     "steps": [
+      {
+       "title": "The $200K professional vs. the $2M executive",
+       "link": "https://eliterecruiter-newsletter.beehiiv.com/p/vol-2-week-39",
+       "source": "Deepali Vyas · The Elite Edge",
+       "kind": "Newsletter",
+       "length": "~6 min read",
+       "why": "Professionals are paid for output, executives for outcomes. A side-by-side table, e.g. make the call at 70% of the data and own it.",
+       "check": "Which column does your calendar say you live in?"
+      },
+      {
+       "title": "Seven transitions good leaders must make",
+       "link": "https://www.imd.org/research-knowledge/articles/seven-transitions-good-leaders-must-make/",
+       "source": "IMD",
+       "kind": "Article",
+       "length": "~7 min read",
+       "why": "Michael Watkins's seven shifts, e.g. specialist to generalist, problem solver to agenda setter.",
+       "check": "Which shift will be hardest for you, and what will you stop doing to make room for it?"
+      },
+      {
+       "title": "Ascending to the C-suite",
+       "link": "https://www.mckinsey.com/featured-insights/leadership/ascending-to-the-c-suite",
+       "source": "McKinsey",
+       "kind": "Article",
+       "why": "A survey of 1,195 C-level executives: more than half say they spent too little time preparing.",
+       "check": "What will you do in the next month to prepare, before the role starts?"
+      }
+     ],
+     "check_label": "Reflect",
+     "claude_summary": true,
+     "name": "1. The shift to enterprise leader",
+     "type": "learn",
+     "tab": "Get there"
+    },
+    {
+     "steps": [
+      {
+       "title": "The seven biggest traps in the first 90 days",
+       "link": "https://www.imd.org/research-knowledge/articles/the-seven-biggest-traps-in-the-first-90-days-and-how-to-avoid-them/",
+       "source": "IMD",
+       "kind": "Article",
+       "length": "~7 min read",
+       "why": "Michael Watkins's list, from not adapting to the culture and coming in with \"the answer\" to attempting too much.",
+       "check": "Which of the seven traps are you most likely to fall into?"
+      },
+      {
+       "title": "How to succeed in your first year as a C-suite executive",
+       "link": "https://www.imd.org/blog/management/first-year-c-suite-executive/",
+       "source": "IMD",
+       "kind": "Article",
+       "length": "~7 min read",
+       "why": "Eight priorities for year one. First: resist the pressure to make immediate changes; listen and learn.",
+       "check": "What will you deliberately not change in your first 90 days?"
+      },
+      {
+       "title": "The first 90 hours: what new CEOs should and shouldn't do",
+       "link": "https://www.library.hbs.edu/working-knowledge/the-first-90-hours-what-new-ceos-should-and-shouldnt-do",
+       "source": "Harvard Business School",
+       "kind": "Article",
+       "length": "~9 min read",
+       "why": "John Quelch: forget the 90-day listening tour. Seven steps for your first 90 hours, and three missteps to avoid.",
+       "check": "What do you want people to say about you after your first two weeks?"
+      }
+     ],
+     "check_label": "Reflect",
+     "claude_summary": true,
+     "name": "2. Your first months",
+     "type": "learn",
+     "tab": "First year"
+    },
+    {
+     "steps": [
+      {
+       "title": "Confident vs. intimidating: the truth about executive presence",
+       "link": "https://eliterecruiter-newsletter.beehiiv.com/p/the-elite-edge-confident-vs-intimidating-the-truth-about-executive-presence",
+       "source": "Deepali Vyas · The Elite Edge",
+       "kind": "Newsletter",
+       "length": "~11 min read",
+       "why": "Confident people leave others feeling seen; intimidating people leave them feeling small. Presence: 67% gravitas, 28% communication, 5% appearance.",
+       "check": "After your last tough meeting, did people leave feeling seen or feeling small?"
+      },
+      {
+       "title": "Improve your executive presence",
+       "link": "https://www.gsb.stanford.edu/insights/improve-your-executive-presence",
+       "source": "Stanford GSB",
+       "kind": "Article",
+       "length": "~8 min read",
+       "why": "Executive presence is about how you control a room, with four tips from Allison Kluger of Stanford GSB.",
+       "check": "In your last big meeting, did you speak in headlines or in detail?"
+      },
+      {
+       "title": "Building executive presence",
+       "link": "https://executive.mit.edu/blog/building-executive-presence-in-todays-workplace.html",
+       "source": "MIT Sloan",
+       "kind": "Article",
+       "length": "~7 min read",
+       "why": "What executive presence is made of, including gravitas: keeping your composure when the stakes are high.",
+       "check": "What do people say about you when you're not in the room, and what do you want them to say?"
+      }
+     ],
+     "check_label": "Reflect",
+     "claude_summary": true,
+     "name": "3. Presence and influence",
+     "type": "learn",
+     "tab": "First year"
+    },
+    {
+     "steps": [
+      {
+       "title": "Writing board papers",
+       "link": "https://www.good-governance.org.uk/publications/insights/writing-board-papers",
+       "source": "Good Governance Institute",
+       "kind": "Article",
+       "length": "~8 min read",
+       "why": "Say whether a paper is for decision, discussion or assurance, and write it in plain English.",
+       "check": "Is your next paper for decision, discussion or assurance, and does its first line say so?"
+      },
+      {
+       "title": "5 costly board pack mistakes, and how to fix them",
+       "link": "https://www.boardintelligence.com/blog/5-costly-board-pack-mistakes-solutions",
+       "source": "Board Intelligence",
+       "kind": "Article",
+       "length": "5 min read",
+       "why": "Data without the insight behind it; packs nearly 300 pages long on average. Each mistake with its fix, and a checklist.",
+       "check": "Does your next paper say what the numbers mean, not just what happened?"
+      },
+      {
+       "title": "Charity board papers: nine tips and one rule",
+       "link": "https://www.icaew.com/technical/charity-community/resources/volunteering-and-governance/charity-board-papers-nine-tips-and-one-rule",
+       "source": "ICAEW",
+       "kind": "Article",
+       "length": "~11 min read",
+       "why": "One NED read the pack on a 30-minute train ride; anything past that was wasted. Brevity is the key.",
+       "check": "Could your board read your whole pack in 30 minutes?"
+      }
+     ],
+     "check_label": "Reflect",
+     "claude_summary": true,
+     "name": "4. Board papers and the boardroom",
+     "type": "learn",
+     "tab": "Boardroom"
+    },
+    {
+     "steps": [
+      {
+       "title": "Being a company director",
+       "link": "https://www.gov.uk/guidance/being-a-company-director",
+       "source": "GOV.UK",
+       "kind": "Guidance",
+       "length": "~7 min read",
+       "why": "Your legal responsibilities as a director, including the seven general duties set out in the Companies Act 2006.",
+       "check": "Which duty would be hardest to show you met if something went wrong?"
+      },
+      {
+       "title": "Senior Managers Regime",
+       "link": "https://www.fca.org.uk/firms/senior-managers-and-certification-regime/senior-managers-regime",
+       "source": "FCA",
+       "kind": "Guidance",
+       "length": "~7 min read",
+       "why": "Every Senior Manager needs a Statement of Responsibilities and has a duty of responsibility under FSMA. It applies to FCA solo-regulated firms too.",
+       "check": "If asked tomorrow, what evidence would show you took reasonable steps in your area?"
+      },
+      {
+       "title": "Consumer Duty board reports: good practice",
+       "link": "https://www.fca.org.uk/publications/good-and-poor-practice/consumer-duty-board-reports-good-practice-and-areas-improvement",
+       "source": "FCA",
+       "kind": "Review",
+       "length": "~27 min read",
+       "why": "The FCA reviewed Consumer Duty board reports from 180 firms: the board shouldn't be a 'rubber stamp', and challenge wasn't always evident.",
+       "check": "Where would a sceptical director push back on your outcomes evidence?"
+      }
+     ],
+     "check_label": "Reflect",
+     "claude_summary": true,
+     "name": "5. Duties and accountability",
+     "type": "learn",
+     "tab": "Boardroom"
+    },
+    {
+     "steps": [
+      {
+       "title": "How to become a non-executive director: 10 tips",
+       "link": "https://nurole.com/news-and-guides/how-to-become-a-non-executive-director",
+       "source": "Nurole",
+       "kind": "Guide",
+       "length": "~13 min read",
+       "why": "Tip 1: confront the brutal facts. Successful applicants make about three applications per role won; over 30% are first-timers.",
+       "check": "For which boards would you be an exceptional fit, not just a good one?"
+      },
+      {
+       "title": "How to secure your first non-executive director role",
+       "link": "https://www.odgers.com/insights/how-to-step-up-to-your-first-non-executive-director-role",
+       "source": "Odgers",
+       "kind": "Article",
+       "length": "~6 min read",
+       "why": "Competitive, but a clear, consistent approach helps. Public sector and charity boards are useful entry points.",
+       "check": "Which charity or public board could give you board experience this year?"
+      },
+      {
+       "title": "Portfolio career isn't one thing",
+       "link": "https://eliterecruiter-newsletter.beehiiv.com/p/vol-2-week-34",
+       "source": "Deepali Vyas · The Elite Edge",
+       "kind": "Newsletter",
+       "length": "~3 min read",
+       "why": "Five lanes, from consulting to advisory. Board seats run on relationships and reputation: you can't cold-pitch your way in.",
+       "check": "Who in your network could put your name forward for a board seat?"
+      }
+     ],
+     "check_label": "Reflect",
+     "claude_summary": true,
+     "name": "6. Getting a board seat",
+     "type": "learn",
+     "tab": "Boardroom"
+    },
+    {
+     "steps": [
+      {
+       "title": "Regulatory Priorities: Consumer finance",
+       "link": "https://www.fca.org.uk/publication/regulatory-priorities/consumer-finance-report.pdf",
+       "source": "FCA",
+       "kind": "Report (PDF)",
+       "length": "~15 min read",
+       "why": "The FCA's priorities for lenders this year: credit that meets needs, support for people in debt, complaints and redress. Replaces the old portfolio letters.",
+       "check": "Which of the three priorities would your board find hardest to evidence?"
+      },
+      {
+       "title": "Motor finance commission redress: action we expect firms to take now",
+       "link": "https://www.fca.org.uk/publication/dear-ceo-letters/motor-finance-action-lenders-brokers.pdf",
+       "source": "FCA · Dear CEO letter",
+       "kind": "Letter (PDF)",
+       "length": "~10 min read",
+       "why": "Prepare now for complaints and a possible redress scheme; motor finance is the UK's second-largest consumer credit market.",
+       "check": "If a redress scheme hit your market, could your firm act before the rules are final?"
+      },
+      {
+       "title": "FCA simplifies supervisory letters",
+       "link": "https://www.fca.org.uk/news/news-stories/fca-simplifies-supervisory-letters",
+       "source": "FCA",
+       "kind": "News",
+       "length": "~1 min read",
+       "why": "Portfolio letters stopped in April 2025 and market reports replace them; Dear CEO letters stay for significant issues that need action.",
+       "check": "Who in your firm reads the FCA's priorities report each year and briefs the board?"
+      }
+     ],
+     "check_label": "Reflect",
+     "claude_summary": true,
+     "name": "7. From the regulator",
+     "type": "learn",
+     "tab": "Boardroom"
     }
    ],
-   "screen": "board"
+   "screen": "board",
+   "time_filter": [
+    5,
+    15,
+    30
+   ]
   }
  ],
  "kept": [],
