@@ -5,6 +5,7 @@ Sources: publishers' RSS feeds (FCA, BBC Sport), Google News search RSS, the Ban
 England OIS spot curve (2-year rate) and the Family board's Land Registry sales file.
 """
 import base64
+import gzip
 import html
 import io
 import json
@@ -337,6 +338,26 @@ def youtube_highlight(y):
     return c[0] if c else None
 
 
+PC_EPISODES = {}
+
+
+def pocketcasts_episode(podcast_uuid, title):
+    """The pca.st link for an episode (opens it in the Pocket Casts app), found by title in Pocket Casts' episode list."""
+    norm = lambda t: re.sub(r"[^a-z0-9]+", " ", re.sub(r"^\s*\d+\s*[:.]\s*", "", (t or "").lower())).strip()  # "812: Title" = "Title"
+    if podcast_uuid not in PC_EPISODES:
+        try:
+            raw = fetch("https://podcast-api.pocketcasts.com/podcast/full/" + podcast_uuid, timeout=30)
+            if raw[:2] == b"\x1f\x8b":
+                raw = gzip.decompress(raw)
+            data = json.loads(raw)
+            PC_EPISODES[podcast_uuid] = {norm(e["title"]): e["uuid"] for e in (data.get("podcast") or data).get("episodes", [])}
+        except Exception as e:
+            print("  Pocket Casts lookup failed:", type(e).__name__)
+            PC_EPISODES[podcast_uuid] = {}
+    uuid = PC_EPISODES[podcast_uuid].get(norm(title))
+    return "https://pca.st/episode/" + uuid if uuid else None
+
+
 def block_feed(b):
     items = []
     for f in b["feeds"]:
@@ -376,10 +397,11 @@ def block_feed(b):
         pref = [x.lower() for x in b["prefer_sources"]]
         ranked.sort(key=lambda i: not any(x in (i.get("source") or "").lower() for x in pref))
     out = {"items": cap_per_source(ranked, b["limit"], b.get("max_per_source", 99))}
-    if b.get("pocketcasts"):  # podcast feeds: a link that opens the show in the Pocket Casts app (by its Apple Podcasts id)
+    if b.get("pocketcasts"):  # podcast feeds: a link that opens the episode in the Pocket Casts app
         for i in out["items"]:
-            if b["pocketcasts"].get(i.get("source")):
-                i["pocketcasts"] = b["pocketcasts"][i["source"]]
+            show = b["pocketcasts"].get(i.get("source"))
+            if show:
+                i["pocketcasts"] = pocketcasts_episode(show["uuid"], i["title"]) or show["show"]  # the show, if the episode isn't found
     if b.get("next"):
         try:
             out["next"] = next_event(b["next"])
