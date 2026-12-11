@@ -660,6 +660,7 @@
       '<span class="title">' + (n ? n + '. ' : '') + esc(s.title) + '</span></a>' + (s.why ? '<span class="meta">' + esc(s.why) + '</span>' : '') + tipList(s.tips) +
       '<span class="meta">' + meta + (ask ? askLesson(s) : '') + '</span>' +
       (s['try'] && MODERN ? '<a class="try" target="_blank" rel="noopener" href="https://claude.ai/new?q=' + encodeURIComponent(s['try']) + '">✦ Try it in Claude</a>' : '') +
+      (s.pocketcasts && MODERN ? '<a class="try" target="_blank" rel="noopener" href="' + esc(s.pocketcasts) + '" title="Opens the show in Pocket Casts; find this episode there">▶ Play in Pocket Casts</a>' : '') +
       (s.check ? '<span class="check"><b>' + esc(label || 'Now question it') + ':</b> ' + esc(s.check) + '</span>' : '') + '</span></div>';
   }
   function markRows(link, on) {  // the same lesson can be listed twice (e.g. in Up next)
@@ -804,7 +805,7 @@
         (it.older ? ' · <span class="older">older</span>' : '') +
         (it.earlier && VIEW_DATE ? ' · <span class="older">earlier that day</span>' : '') +
         (it.outlets >= 3 ? ' · <span class="trend" title="Covered by ' + it.outlets + ' outlets">' + (it.outlets >= 5 ? '🔥 ' : '') + it.outlets + ' outlets</span>' : '') +
-        (ctl ? ' · ' + ctl : '') + shareBtn(it) + '</span>' + box + '</div>';
+        (ctl ? ' · ' + ctl : '') + (it.pocketcasts && MODERN ? ' · <a class="ask" target="_blank" rel="noopener" href="' + esc(it.pocketcasts) + '" title="Opens the show in Pocket Casts">▶ Pocket Casts</a>' : '') + shareBtn(it) + '</span>' + box + '</div>';
     }
     if (hidden) { h += '<button class="more-btn" type="button" data-more="1">Show ' + hidden + ' more ▾</button>'; }
     if (list.length && !shown) { h += '<p class="empty">All read.</p>'; }

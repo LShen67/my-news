@@ -376,6 +376,10 @@ def block_feed(b):
         pref = [x.lower() for x in b["prefer_sources"]]
         ranked.sort(key=lambda i: not any(x in (i.get("source") or "").lower() for x in pref))
     out = {"items": cap_per_source(ranked, b["limit"], b.get("max_per_source", 99))}
+    if b.get("pocketcasts"):  # podcast feeds: a link that opens the show in the Pocket Casts app (by its Apple Podcasts id)
+        for i in out["items"]:
+            if b["pocketcasts"].get(i.get("source")):
+                i["pocketcasts"] = b["pocketcasts"][i["source"]]
     if b.get("next"):
         try:
             out["next"] = next_event(b["next"])
@@ -1145,7 +1149,7 @@ ACADEMY_KIND = {"tutorials": "Tutorial", "courses": "Course", "use-cases": "Use 
 
 
 def block_learn(b):
-    keys = ("title", "link", "source", "kind", "length", "video", "why", "tips", "try", "check")  # tips: 2-3 short bullets from the lesson  # try: practice prompt; check: a question to ask yourself
+    keys = ("title", "link", "source", "kind", "length", "video", "why", "tips", "try", "check", "pocketcasts")  # tips: 2-3 short bullets from the lesson  # try: practice prompt; check: a question to ask yourself
     out = {"steps": [{k: s[k] for k in keys if k in s} for s in b["steps"]]}
     if b.get("check_label"):   # label for the check line (default on the page: "Now question it")
         out["check_label"] = b["check_label"]

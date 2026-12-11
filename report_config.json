@@ -1767,6 +1767,7 @@
             {
               "title": "How people without formal power gain influence",
               "link": "https://hbr.org/podcast/2026/08/how-people-without-formal-power-gain-influence",
+              "pocketcasts": "https://pca.st/itunes/152022135",
               "source": "HBR IdeaCast",
               "kind": "Podcast",
               "length": "21 min",
@@ -1776,6 +1777,7 @@
             {
               "title": "How to cultivate your \"personal power\" as a leader",
               "link": "https://hbr.org/podcast/2026/06/how-to-cultivate-your-personal-power-as-a-leader",
+              "pocketcasts": "https://pca.st/itunes/1683948659",
               "source": "HBR On Leadership",
               "kind": "Podcast",
               "length": "26 min",
@@ -1785,6 +1787,7 @@
             {
               "title": "Finding the person to replace you",
               "link": "https://coachingforleaders.com/podcast/finding-the-person-to-replace-you-christoff-poppe/",
+              "pocketcasts": "https://pca.st/itunes/458827716",
               "source": "Coaching for Leaders",
               "kind": "Podcast",
               "length": "39 min",
@@ -1794,6 +1797,7 @@
             {
               "title": "From the C-suite to the boardroom",
               "link": "https://omny.fm/shows/inside-the-strategy-room/308-from-the-c-suite-to-the-boardroom-christiana-smith-shi-on-what-it-takes",
+              "pocketcasts": "https://pca.st/itunes/1422814215",
               "source": "McKinsey · Inside the Strategy Room",
               "kind": "Podcast",
               "length": "50 min",
@@ -1803,6 +1807,7 @@
             {
               "title": "The new CEO's guide to stakeholder impact",
               "link": "https://omny.fm/shows/inside-the-strategy-room/299-the-new-ceo-s-guide-to-stakeholder-impact",
+              "pocketcasts": "https://pca.st/itunes/1422814215",
               "source": "McKinsey · Inside the Strategy Room",
               "kind": "Podcast",
               "length": "54 min",
@@ -1835,7 +1840,13 @@
             "manag",
             "team",
             "strategy"
-          ]
+          ],
+          "pocketcasts": {
+            "HBR IdeaCast": "https://pca.st/itunes/152022135",
+            "HBR On Leadership": "https://pca.st/itunes/1683948659",
+            "Coaching for Leaders": "https://pca.st/itunes/458827716",
+            "Inside the Strategy Room": "https://pca.st/itunes/1422814215"
+          }
         },
         {
           "name": "Latest reading",
