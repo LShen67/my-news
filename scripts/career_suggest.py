@@ -73,8 +73,8 @@ def ask_model(text):
                 out = "".join(p.get("text", "") for p in data["candidates"][0]["content"].get("parts", []))
                 if out:
                     return out, m
-            except Exception as e:
-                print("  %s failed: %s" % (m, type(e).__name__))
+            except Exception as e:  # 402 = the Gemini account needs billing; 429 = quota for now
+                print("  %s failed: %s %s" % (m, type(e).__name__, getattr(e, "code", "")))
     return None, None
 
 
