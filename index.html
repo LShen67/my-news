@@ -676,6 +676,11 @@
   // Learn and Career sub-tabs (All, then one per area). The one you pick is kept until the app is closed.
   var AREA = {};
   try { AREA = JSON.parse(sessionStorage.getItem('mynews.area') || '{}') || {}; } catch (e) { AREA = {}; }
+  function areaOf(sec, j) {  // boxes that share a "tab" (e.g. podcast picks and new episodes) share one sub-tab
+    var t = sec.blocks[j].tab;
+    for (var a = 0; t && a < j; a++) { if (sec.blocks[a].tab === t) { return String(a); } }
+    return String(j);
+  }
   function subBtn(area, label) { return '<button type="button" data-sub="' + area + '" aria-pressed="false">' + esc(label) + '</button>'; }
   function childWith(el, cls) {  // el's first child with this class
     var re = new RegExp('(^|\\s)' + cls + '(\\s|$)'), k = el ? el.childNodes : [];
@@ -719,7 +724,7 @@
       for (var k = 0; k < LEARN_STEPS.length; k++) {
         if (LEARN_STEPS[k].track !== tracks[t]) { continue; }
         total++;
-        if (LEARNED[LEARN_STEPS[k].s.link]) { done++; } else if (!next) { next = LEARN_STEPS[k]; }
+        if (LEARNED[LEARN_STEPS[k].s.link]) { done++; } else if (!next && !LEARN_STEPS[k].skip) { next = LEARN_STEPS[k]; }
       }
       el.innerHTML = done + ' of ' + total + ' done · tap ✓ when you finish one · saved on this device' + (LEARN_MSG ? ' · <b>' + esc(LEARN_MSG) + '</b>' : '');
       var up = $(trackId('upNext', tracks[t]));
@@ -923,7 +928,7 @@
       var st = b.steps || [];
       for (var ls = 0; ls < st.length; ls++) {
         h += stepRow(st[ls], ls + 1, b.check_label, b.claude_summary);
-        LEARN_STEPS.push({ s: st[ls], n: ls + 1, box: b.name, track: TRACK || 'learn', label: b.check_label, ask: b.claude_summary });
+        LEARN_STEPS.push({ s: st[ls], n: ls + 1, box: b.name, track: TRACK || 'learn', label: b.check_label, ask: b.claude_summary, skip: b.up_next === false });
       }
       h += '<p class="done-line">✓ All ' + st.length + ' done · <button type="button" class="unfold-btn" data-unfold="1">Show</button></p>';
       if (/^0\./.test(b.name) && !b.check_label) {  // Learn Claude's first box
@@ -1125,7 +1130,7 @@
       learnProgress();
     });
   }
-  var SYNCED_ONCE = false;
+  var SYNCED_ONCE = false, AREA_LINKED = false;  // AREA_LINKED: the ?area= in the address was applied (only once)
   function show(data) {
     if (!SYNCED_ONCE) { SYNCED_ONCE = true; setTimeout(syncNow, 300); }
     SHOWN = data;
@@ -1160,7 +1165,7 @@
         secStamp + '</h2>';
       if (TRACK) {  // sub-tabs: All, then each area (short names from "tab" in report_config.json)
         h += '<div class="sub-nav" role="group" aria-label="Areas">' + subBtn('all', 'All');
-        for (var sj = 0; sj < s.blocks.length; sj++) { h += subBtn(String(sj), s.blocks[sj].tab || s.blocks[sj].name.replace(/^\d+\.\s*/, '')); }
+        for (var sj = 0; sj < s.blocks.length; sj++) { if (areaOf(s, sj) === String(sj)) { h += subBtn(String(sj), s.blocks[sj].tab || s.blocks[sj].name.replace(/^\d+\.\s*/, '')); } }
         h += (hasTips && i === learnSec ? subBtn('tips', 'Tips') : '') + '</div>';
       }
       h += '<div class="blocks">';
@@ -1169,7 +1174,7 @@
       nav += '<a href="#sec' + i + '" data-screen="' + scr + '">' + esc(shortName(s.name)) + '</a>';
       for (var j = 0; j < s.blocks.length; j++) {
         var bl = s.blocks[j];
-        h += block(bl, j);
+        h += block(bl, TRACK ? areaOf(s, j) : j);
         if (bl.type === 'swap' && !bl.error) { swap = bl; swapSec = '#sec' + i; }
         if (bl.type === 'watchlist' && !bl.error) { watch = bl; watchSec = '#sec' + i; }
         if (bl.type === 'prices') { moneySec = '#sec' + i; }
@@ -1190,7 +1195,19 @@
     showVideos();
     learnProgress();
     var rkids = $('report').childNodes;  // Learn and Career: back on the sub-tab you picked (e.g. after the hourly refresh)
-    for (var rk = 0; rk < rkids.length; rk++) { var rtr = rkids[rk].getAttribute && rkids[rk].getAttribute('data-track'); if (rtr) { setArea(rkids[rk], AREA[rtr] || 'all', false); } }
+    var want = (/[?&]area=([a-z-]+)/i.exec(location.search) || [])[1];  // e.g. ?screen=board&area=podcasts (the Podcasts shortcut)
+    for (var rk = 0; rk < rkids.length; rk++) {
+      var rtr = rkids[rk].getAttribute && rkids[rk].getAttribute('data-track');
+      if (!rtr) { continue; }
+      var pick = AREA[rtr] || 'all';
+      if (want && !AREA_LINKED) {
+        var wb = rkids[rk].getElementsByTagName('button');
+        for (var wi = 0; wi < wb.length; wi++) {
+          if (wb[wi].getAttribute('data-sub') && wb[wi].textContent.toLowerCase().replace(/[^a-z ]/g, '').replace(/^ +/, '').indexOf(want.toLowerCase()) === 0) { pick = wb[wi].getAttribute('data-sub'); AREA_LINKED = true; }
+        }
+      }
+      setArea(rkids[rk], pick, false);
+    }
     eventBanner(data);
     $('secNav').innerHTML = nav;
     if (!VIEW_DATE) {

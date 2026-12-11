@@ -1526,6 +1526,106 @@
       "screen": "board",
       "blocks": [
         {
+          "name": "🎧 Podcast picks",
+          "tab": "🎧 Podcasts",
+          "type": "learn",
+          "check_label": "Reflect",
+          "claude_summary": true,
+          "steps": [
+            {
+              "title": "How people without formal power gain influence",
+              "link": "https://hbr.org/podcast/2026/08/how-people-without-formal-power-gain-influence",
+              "pocketcasts": "https://pca.st/episode/acc04547-e687-4a40-84a9-2675cb4853f2",
+              "source": "HBR IdeaCast",
+              "kind": "Podcast",
+              "length": "21 min",
+              "why": "Pamela Meyer's five paths to influence without authority, from backchanneler to pulse reader.",
+              "check": "Who decides things you need without reporting to you, and how will you read that room?"
+            },
+            {
+              "title": "How to cultivate your \"personal power\" as a leader",
+              "link": "https://hbr.org/podcast/2026/06/how-to-cultivate-your-personal-power-as-a-leader",
+              "pocketcasts": "https://pca.st/episode/822a1040-5c0d-4153-a413-c06e38321cd8",
+              "source": "HBR On Leadership",
+              "kind": "Podcast",
+              "length": "26 min",
+              "why": "Chris Lipp on power rooted in your values, not your place on the org chart.",
+              "check": "Where does your power come from when the title isn't enough?"
+            },
+            {
+              "title": "Finding the person to replace you",
+              "link": "https://coachingforleaders.com/podcast/finding-the-person-to-replace-you-christoff-poppe/",
+              "pocketcasts": "https://pca.st/episode/a2004834-fead-4e3d-af0b-9a02de54bd38",
+              "source": "Coaching for Leaders",
+              "kind": "Podcast",
+              "length": "39 min",
+              "why": "Who will replace you? Three critical questions for succession planning.",
+              "check": "Who could step into your role if you moved up tomorrow?"
+            },
+            {
+              "title": "From the C-suite to the boardroom",
+              "link": "https://omny.fm/shows/inside-the-strategy-room/308-from-the-c-suite-to-the-boardroom-christiana-smith-shi-on-what-it-takes",
+              "pocketcasts": "https://pca.st/episode/49121d34-905a-4df1-9459-0ac09f40a427",
+              "source": "McKinsey · Inside the Strategy Room",
+              "kind": "Podcast",
+              "length": "50 min",
+              "why": "A board director of 14+ years on what a board role really involves, for executives considering one.",
+              "check": "Which board would you serve on, and what would you drop to make time for it?"
+            },
+            {
+              "title": "The new CEO's guide to stakeholder impact",
+              "link": "https://omny.fm/shows/inside-the-strategy-room/299-the-new-ceo-s-guide-to-stakeholder-impact",
+              "pocketcasts": "https://pca.st/episode/0e79d73d-1d88-407f-8d1f-bc862a9e0b78",
+              "source": "McKinsey · Inside the Strategy Room",
+              "kind": "Podcast",
+              "length": "54 min",
+              "why": "Build a stakeholder strategy from day one: a clear narrative, stronger communication, leverage through the top team.",
+              "check": "Which three stakeholders must hear your story first?"
+            }
+          ],
+          "up_next": false
+        },
+        {
+          "name": "🎧 New podcast episodes",
+          "tab": "🎧 Podcasts",
+          "type": "feed",
+          "max_age_days": 21,
+          "limit": 3,
+          "max_per_source": 1,
+          "feeds": [
+            "https://feeds.feedburner.com/harvardbusiness/ideacast",
+            "https://coachingforleaders.com/feed/podcast/",
+            "https://www.omnycontent.com/d/playlist/708664bd-6843-4623-8066-aede00ce0c8a/a7ee33f2-d500-4226-b99c-af04013945d6/36587f70-89f9-4631-ac19-af04013945e0/podcast.rss"
+          ],
+          "title_topic": [
+            "lead",
+            "ceo",
+            "board",
+            "career",
+            "influence",
+            "executive",
+            "promot",
+            "power",
+            "manag",
+            "team",
+            "strategy"
+          ],
+          "pocketcasts": {
+            "HBR IdeaCast": {
+              "show": "https://pca.st/itunes/152022135",
+              "uuid": "e82671e0-0423-012e-f9a0-00163e1b201c"
+            },
+            "Coaching for Leaders": {
+              "show": "https://pca.st/itunes/458827716",
+              "uuid": "ef42ce70-ad0d-012e-59ec-00163e1b201c"
+            },
+            "Inside the Strategy Room": {
+              "show": "https://pca.st/itunes/1422814215",
+              "uuid": "51310b40-8028-0136-7b90-27f978dac4db"
+            }
+          }
+        },
+        {
           "name": "0. Landing the role",
           "tab": "Get the role",
           "type": "learn",
@@ -1756,105 +1856,6 @@
               "check": "Who in your network could put your name forward for a board seat?"
             }
           ]
-        },
-        {
-          "name": "7. Podcasts",
-          "tab": "Podcasts",
-          "type": "learn",
-          "check_label": "Reflect",
-          "claude_summary": true,
-          "steps": [
-            {
-              "title": "How people without formal power gain influence",
-              "link": "https://hbr.org/podcast/2026/08/how-people-without-formal-power-gain-influence",
-              "pocketcasts": "https://pca.st/episode/acc04547-e687-4a40-84a9-2675cb4853f2",
-              "source": "HBR IdeaCast",
-              "kind": "Podcast",
-              "length": "21 min",
-              "why": "Pamela Meyer's five paths to influence without authority, from backchanneler to pulse reader.",
-              "check": "Who decides things you need without reporting to you, and how will you read that room?"
-            },
-            {
-              "title": "How to cultivate your \"personal power\" as a leader",
-              "link": "https://hbr.org/podcast/2026/06/how-to-cultivate-your-personal-power-as-a-leader",
-              "pocketcasts": "https://pca.st/episode/822a1040-5c0d-4153-a413-c06e38321cd8",
-              "source": "HBR On Leadership",
-              "kind": "Podcast",
-              "length": "26 min",
-              "why": "Chris Lipp on power rooted in your values, not your place on the org chart.",
-              "check": "Where does your power come from when the title isn't enough?"
-            },
-            {
-              "title": "Finding the person to replace you",
-              "link": "https://coachingforleaders.com/podcast/finding-the-person-to-replace-you-christoff-poppe/",
-              "pocketcasts": "https://pca.st/episode/a2004834-fead-4e3d-af0b-9a02de54bd38",
-              "source": "Coaching for Leaders",
-              "kind": "Podcast",
-              "length": "39 min",
-              "why": "Who will replace you? Three critical questions for succession planning.",
-              "check": "Who could step into your role if you moved up tomorrow?"
-            },
-            {
-              "title": "From the C-suite to the boardroom",
-              "link": "https://omny.fm/shows/inside-the-strategy-room/308-from-the-c-suite-to-the-boardroom-christiana-smith-shi-on-what-it-takes",
-              "pocketcasts": "https://pca.st/episode/49121d34-905a-4df1-9459-0ac09f40a427",
-              "source": "McKinsey · Inside the Strategy Room",
-              "kind": "Podcast",
-              "length": "50 min",
-              "why": "A board director of 14+ years on what a board role really involves, for executives considering one.",
-              "check": "Which board would you serve on, and what would you drop to make time for it?"
-            },
-            {
-              "title": "The new CEO's guide to stakeholder impact",
-              "link": "https://omny.fm/shows/inside-the-strategy-room/299-the-new-ceo-s-guide-to-stakeholder-impact",
-              "pocketcasts": "https://pca.st/episode/0e79d73d-1d88-407f-8d1f-bc862a9e0b78",
-              "source": "McKinsey · Inside the Strategy Room",
-              "kind": "Podcast",
-              "length": "54 min",
-              "why": "Build a stakeholder strategy from day one: a clear narrative, stronger communication, leverage through the top team.",
-              "check": "Which three stakeholders must hear your story first?"
-            }
-          ]
-        },
-        {
-          "name": "New podcast episodes",
-          "tab": "Episodes",
-          "type": "feed",
-          "max_age_days": 21,
-          "limit": 3,
-          "max_per_source": 1,
-          "feeds": [
-            "https://feeds.feedburner.com/harvardbusiness/ideacast",
-            "https://coachingforleaders.com/feed/podcast/",
-            "https://www.omnycontent.com/d/playlist/708664bd-6843-4623-8066-aede00ce0c8a/a7ee33f2-d500-4226-b99c-af04013945d6/36587f70-89f9-4631-ac19-af04013945e0/podcast.rss"
-          ],
-          "title_topic": [
-            "lead",
-            "ceo",
-            "board",
-            "career",
-            "influence",
-            "executive",
-            "promot",
-            "power",
-            "manag",
-            "team",
-            "strategy"
-          ],
-          "pocketcasts": {
-            "HBR IdeaCast": {
-              "show": "https://pca.st/itunes/152022135",
-              "uuid": "e82671e0-0423-012e-f9a0-00163e1b201c"
-            },
-            "Coaching for Leaders": {
-              "show": "https://pca.st/itunes/458827716",
-              "uuid": "ef42ce70-ad0d-012e-59ec-00163e1b201c"
-            },
-            "Inside the Strategy Room": {
-              "show": "https://pca.st/itunes/1422814215",
-              "uuid": "51310b40-8028-0136-7b90-27f978dac4db"
-            }
-          }
         },
         {
           "name": "Latest reading",
