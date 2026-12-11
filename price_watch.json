@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T03:08+00:00",
+ "updated": "2026-12-11T23:53+00:00",
  "items": [
   {
    "id": "smeg-klf03",
@@ -20,7 +20,7 @@
    "hits": [],
    "blocked": [],
    "errors": [],
-   "checked": "2026-12-11T03:08+00:00",
+   "checked": "2026-12-11T23:53+00:00",
    "alerted_price": null,
    "history": {
     "2026-11-30": 109.48,
@@ -50,8 +50,8 @@
    "link": "https://www.condorcycles.com/collections/brompton-p-line-bikes",
    "best": {
     "retailer": "Condor Cycles",
-    "price": 2399.0,
-    "was": null,
+    "price": 2150.0,
+    "was": 2399.0,
     "delivery": "delivery: see checkout",
     "link": "https://www.condorcycles.com/products/brompton-p-line-v2-folding-bike-4-speed",
     "detail": "Brompton P Line V2 Folding Bike - 4-Speed"
@@ -59,7 +59,7 @@
    "hits": [],
    "blocked": [],
    "errors": [],
-   "checked": "2026-12-11T03:08+00:00",
+   "checked": "2026-12-11T23:53+00:00",
    "alerted_price": null,
    "history": {
     "2026-11-30": 2399.0,
@@ -73,11 +73,11 @@
     "2026-12-08": 2399.0,
     "2026-12-09": 2399.0,
     "2026-12-10": 2399.0,
-    "2026-12-11": 2399.0
+    "2026-12-11": 2150.0
    },
-   "low": 2399.0,
-   "low_date": "2026-11-30",
-   "week_change": 0.0
+   "low": 2150.0,
+   "low_date": "2026-12-11",
+   "week_change": -249.0
   },
   {
    "id": "reiss-dayton",
@@ -93,7 +93,7 @@
     "Reiss"
    ],
    "errors": [],
-   "checked": "2026-12-11T03:08+00:00",
+   "checked": "2026-12-11T23:53+00:00",
    "alerted_price": null,
    "history": {}
   },
@@ -116,7 +116,7 @@
    "hits": [],
    "blocked": [],
    "errors": [],
-   "checked": "2026-12-11T03:08+00:00",
+   "checked": "2026-12-11T23:53+00:00",
    "alerted_price": null,
    "history": {
     "2026-11-30": 60.0,

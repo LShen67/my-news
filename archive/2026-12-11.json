@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-11T03:08+00:00",
+ "updated": "2026-12-11T23:53+00:00",
  "sections": [
   {
    "name": "1. AI and credit news",
@@ -12,8 +12,8 @@
        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd1p4MDMydFNTcGt2WEZaWFA2OW9FbklWbEVHLVhWR0RBMEdVTTNFYktqZXZfbXF2QnA5MFJidUloYi1WQnR3dXVvSkdUaXdFYlJfZVhGRzNINm1RbWR5QXQ2MWRnUjFZLWZzZHZkcHZwWm5hWV9lbEE4dDdFWS0zdlRFclRwTVo3eG85dXdsWTdUUFljdWUtT0NRUjNuMENyTFAxanNhQVM1SW8?oc=5",
        "source": "Reuters",
        "summary": "",
-       "time": "2026-12-08T18:16:00+00:00",
-       "outlets": 4,
+       "time": "2026-12-09T08:53:52+00:00",
+       "outlets": 5,
        "new": false
       }
      ],
@@ -23,13 +23,41 @@
     {
      "items": [
       {
+       "title": "TrueLayer brings Open Banking to AI agents in UK for the first time",
+       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUTg3aks0QTdkUm43YVZlVERoaUlmdnJFNThFT3hnaUl3bUtiaXBMTUQ4dHdwbFdKcF9wNTgxQ3dYa0ZNcGQ0dlBOMWc2ck1nQU9NV25UV1J1LTFnXzFkSUJib0lFYmFPWkZjV3pVcHZvcG9pQXBETDROVGhjMndqWDhLWFFvRE5JX2tHNzJ6WmpWU2hKblNub1JSTmcxNlhPWS1EcHNMcGtaYUN3RHc?oc=5",
+       "source": "Open Banking Expo",
+       "summary": "",
+       "time": "2026-12-10T10:19:34+00:00",
+       "outlets": 3,
+       "new": true
+      },
+      {
+       "title": "Healey: Carry cash in case of AI bank hacks",
+       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNazIyWk01ZE5QSXZaX2pEcVR3aTVmcHBwQVpXUXZnMkpoV2pydkxVYmIxWGNRRWpabEctTGk4WmM0MEoxNEY1eGc5eEo1cEloVzgwRTF0N2hxZWRSODFudUhIM01CWnNJTVBKV3Y1TUxoSjBzenFIa2pseXFZdzctVHhLUWF1QnAxc0I4?oc=5",
+       "source": "The Telegraph",
+       "summary": "",
+       "time": "2026-12-10T18:49:00+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
+       "title": "ECB Expands Bank AI Probe as Worry Over Unseen Risks Grows",
+       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRE1XNWg0OTFNQVYwWHdES3BaSi01RTJTcnJTUVZyeVd2SzI5UjhiV2gtUXV4OGRJNndrc09GZzVwRnVqYy02QzF0RWx0a1Itc0I5ZmxMaG5paGVTVzBLZ1pNYUt2aWhGclJEMWxxTFZibVc5YVpMY0hLZzhya1MwMHMwd28wN2lWYTQzV2lfSEhMU2pKOHJZSGx0Yk9VTVFfOHV4VFFYN1psSE9HRlE?oc=5",
+       "source": "Bloomberg.com",
+       "summary": "",
+       "time": "2026-12-10T11:38:52+00:00",
+       "outlets": 1,
+       "new": false
+      },
+      {
        "title": "GoCardless brings agentic payments to UK household bills in partnership with AI startup helloBill",
        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRVFJLVZrRXZIU1k1WWx4cWpRaEttd3prX0ZSWXRwZFRrNk1YbnZTOHFub29aQ0Iybkw5ek1Yc1ZZX3U0UENHSzVhRmFfM0JOYjBWM05aQm13OE10LVRRRUxFTG1abmRXdkpsaVM1NTJ1UmVNZm9rYk92TElYTUJLc196cnc4cDFVRlNDNlVhWDFfbE9DMEtKUnI0NEJyeF9rRlJDU3Z5ai1DZUR2bFE3RDdsUkljTHZfZEliZkk4QVVsS1B3TWgyc0o0WWxSVEtf?oc=5",
        "source": "Open Banking Expo",
        "summary": "",
        "time": "2026-12-09T11:42:46+00:00",
        "outlets": 3,
-       "new": false
+       "new": false,
+       "earlier": true
       },
       {
        "title": "AI could speed up financial exclusion, warn UK lending leaders",
@@ -38,16 +66,8 @@
        "summary": "",
        "time": "2026-12-08T18:02:02+00:00",
        "outlets": 2,
-       "new": false
-      },
-      {
-       "title": "ECB Expands Bank AI Probe as Worry Over Unseen Risks Grows",
-       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRE1XNWg0OTFNQVYwWHdES3BaSi01RTJTcnJTUVZyeVd2SzI5UjhiV2gtUXV4OGRJNndrc09GZzVwRnVqYy02QzF0RWx0a1Itc0I5ZmxMaG5paGVTVzBLZ1pNYUt2aWhGclJEMWxxTFZibVc5YVpMY0hLZzhya1MwMHMwd28wN2lWYTQzV2lfSEhMU2pKOHJZSGx0Yk9VTVFfOHV4VFFYN1psSE9HRlE?oc=5",
-       "source": "Bloomberg",
-       "summary": "",
-       "time": "2026-12-10T11:38:52+00:00",
-       "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       },
       {
        "title": "UK FCA unveils agentic AI projects that will shape the future of regulatory supervision",
@@ -66,20 +86,29 @@
     {
      "items": [
       {
-       "title": "FCA finalises new financial promotion rules for consumer credit",
-       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNU2xDM3ZydFcwS2V0UDlISlViRVVRb29sbFlLamZSdENWLUNmaWtnWDc5Z21rb3N1V1hCLUUyeVJPUktKNTQ1MVQzakNyNHowX2hnU1FITHhKRHYwbjNlcDU3RGxXYkJqUlhtWGk5UzhNZkg5SlBsYWQ2NzdOcjBSektub0pKN2JxdUdiaUdMbHlzblF2Q3hoWFNGRDJ5VlJpZXNCb2NiOTV0dkhMT3JPUg?oc=5",
-       "source": "TLT LLP",
-       "summary": "",
-       "time": "2026-12-09T10:16:03+00:00",
-       "outlets": 2,
-       "new": false
-      },
-      {
        "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
        "link": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
        "source": "BBC News",
        "summary": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
        "time": "2026-12-09T21:05:59+00:00",
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "Impaired credit lending at highest level since 2009",
+       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNkdZN1U0R0xoRFJqajhaUUstM09WMFNrY25MVENWRjl4SFhMWXdBWFE1Njh4bjRNTkV5RzBVYXJzSUludkE4SUV5ZUpNRGRYX08xZVVkUmFRbk5CWlpKMlRJQzFfelUzWHNJeGY0QnBqMmdfc1lqdk1pVmxQSjlsbGJyWmFyeWt5S0ExZC1zYUYwbEIxR05N?oc=5",
+       "source": "Mortgage Strategy",
+       "summary": "",
+       "time": "2026-12-09T12:59:49+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
+       "title": "FCA finalises new financial promotion rules for consumer credit",
+       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNU2xDM3ZydFcwS2V0UDlISlViRVVRb29sbFlLamZSdENWLUNmaWtnWDc5Z21rb3N1V1hCLUUyeVJPUktKNTQ1MVQzakNyNHowX2hnU1FITHhKRHYwbjNlcDU3RGxXYkJqUlhtWGk5UzhNZkg5SlBsYWQ2NzdOcjBSektub0pKN2JxdUdiaUdMbHlzblF2Q3hoWFNGRDJ5VlJpZXNCb2NiOTV0dkhMT3JPUg?oc=5",
+       "source": "TLT LLP",
+       "summary": "",
+       "time": "2026-12-09T10:16:03+00:00",
        "outlets": 1,
        "new": false
       },
@@ -90,7 +119,8 @@
        "summary": "",
        "time": "2026-12-07T09:00:00+00:00",
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "Regulation & consumer credit",
@@ -147,10 +177,11 @@
        "outlets": 1,
        "older": true,
        "tag": "Funding Circle",
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
-     "note": "No news in the last 14 days for: Zable (Lendable), Fluro, 118 118 Money, Capital One UK, Upcredit, Carmoola, Vanquis, NewDay, Intriva",
+     "note": "No news in the last 14 days for: Zable (Lendable), Fluro, 118 118 Money, Capital One UK, Upcredit, Carmoola, Funding Circle, Vanquis, NewDay, Intriva",
      "name": "Lenders",
      "type": "companies"
     },
@@ -218,14 +249,14 @@
        "new": false
       },
       {
-       "title": "MoneySuperMarket just raised its profit guidance. Is more good news on the way?",
-       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaEwybjQ0TTJvckJ1bjJIRkU3SmFFV1NwVV9QQ19iSzZTcDFoZDJZMHVGOVQ2bURmalJxZy1sRVVrYzhDZGFLSWNhNFJKZ0NyaUs3N3FpQjlNM3k4dHltT2h1MDdQM1NDcG0xd2lWejVpZVU3bTVDemJDUlBkd0RWZng2dUJLSlQ3Q1FuYVlETnE3NTB1SVR3Rg?oc=5",
-       "source": "Yahoo Finance UK",
+       "title": "MONY Group (LSE:MONY) Stock May Be 33% Undervalued Despite Fresh AI Partnership News",
+       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOX1oxRFdCNTUxTEg1a1d6a2RpaC1hUnl0blExdXRsNVVZcVJrN3FreXZpbHh6UnBobE5RRW1pazVMeXcybERPdVhEdGJ0RHJLaHZEQVp2RXA4M0Y4dllLQ0xWQjBoRFp5VDktOEE2UWRlcS1MaUY3OWYxYnZ6SmZIbWVmN1prY25Za3JCVjI3OU1Nb0tv?oc=5",
+       "source": "Yahoo Finance",
        "summary": "",
-       "time": "2026-12-08T07:30:00+00:00",
+       "time": "2026-12-11T21:12:01+00:00",
        "outlets": 1,
        "tag": "MONY Group",
-       "new": false
+       "new": true
       },
       {
        "title": "Experian Brings Credit Reports to Maybank’s MAE App",
@@ -238,6 +269,27 @@
        "new": false
       },
       {
+       "title": "Community Football Benefits From EFL & Compare The Market’s Goals For Goals Fund",
+       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcERjYVhTRGVtLXJ2bHo0dXJaVEtyZFBKSURnUUo1VGxORXFPYldIbGJxTnhCUS1MQ2lPdEdmQXM2Si1hanBIS3M4ckVFSmJLaGI2U2pnVEtWTmZuRngwRUFkNEM2b0lnbGtaNWIzNVIxSmpFTTlOQ0lLLVFHT0kxYjZPOFd1bzJ2c3BPVjF1WXMwZmQ1Yml5eDZGRzljSVF1NGt1NkExYW52OHFC?oc=5",
+       "source": "fcbusiness",
+       "summary": "",
+       "time": "2026-12-09T16:33:04+00:00",
+       "outlets": 4,
+       "tag": "Compare the Market",
+       "new": false
+      },
+      {
+       "title": "MoneySuperMarket just raised its profit guidance. Is more good news on the way?",
+       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaEwybjQ0TTJvckJ1bjJIRkU3SmFFV1NwVV9QQ19iSzZTcDFoZDJZMHVGOVQ2bURmalJxZy1sRVVrYzhDZGFLSWNhNFJKZ0NyaUs3N3FpQjlNM3k4dHltT2h1MDdQM1NDcG0xd2lWejVpZVU3bTVDemJDUlBkd0RWZng2dUJLSlQ3Q1FuYVlETnE3NTB1SVR3Rg?oc=5",
+       "source": "Yahoo Finance UK",
+       "summary": "",
+       "time": "2026-12-08T07:30:00+00:00",
+       "outlets": 1,
+       "tag": "MONY Group",
+       "new": false,
+       "earlier": true
+      },
+      {
        "title": "Net gains! Compare the Market's Goals For Goals fund turns every EFL goal into £100",
        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTk8tUmJmZVdteDNvV1J0M3ZORk91M01CTUpYQWo4aGdiV25lN3AyRXFuQ1BNVlZHRTZ0M3dwTDNlVUdzeDZRdXpYWXhMdnVVT3JPeHpMQ2FYY0lsOVQ1Mm5XRHROc04tWGVpTEZEZFJTaTVaeUhET3FrQWNyUC1xNVBzbURKZ3ZMOE4wZkZtbkE?oc=5",
        "source": "Ealing Times",
@@ -245,7 +297,8 @@
        "time": "2026-12-09T10:05:21+00:00",
        "outlets": 3,
        "tag": "Compare the Market",
-       "new": false
+       "new": false,
+       "earlier": true
       },
       {
        "title": "MoneySuperMarket owners’ shares lift amid strong second half of 2026",
@@ -284,13 +337,23 @@
        "new": false
       },
       {
+       "title": "Equifax at Goldman Sachs conference: mortgage pain, new growth By Investing.com",
+       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUnNfa1gyUGFjODJteHpyckVHb1k1b3l1Zmcxb0w2Z0c3TmlCSUc4Rk1MRGRmOGVDOGZfOExrTmVSOWJmMzRCTVBibjNPekd0SWlwbmVfMU93Ukw0bjZYNUdPQzVhckc2ci15bURVRjNIR3l5c2FhTGcxcDB5d1VZYk93RXVNYVhYZ2p4WTlfdmpCNlJvYkJ0Vi15Z3haeHJjcUI5M3R2U1ktenotenhrYlhDaHRwSUVJVnhSSnNR?oc=5",
+       "source": "Investing.com UK",
+       "summary": "",
+       "time": "2026-12-09T18:10:00+00:00",
+       "outlets": 1,
+       "new": false
+      },
+      {
        "title": "How to freeze your credit for free at the three US credit bureaus: Equifax, Experian and TransUnion",
        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1yN1dobVVGdXVTb3dBLTNPWkxwS3YtZ1hrbFNjek14ZkJxVEpnRThuWktHMVAwVU90SUgtdmllcXdtQ1B3Z2JmMHdoWWJxYVJzSHJPbWpnYjVNcW5TakttN2MwTFdEVkFBcE94ekRKUQ?oc=5",
        "source": "TechCity",
        "summary": "",
        "time": "2026-12-04T19:01:35+00:00",
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "Credit bureaus",
@@ -299,13 +362,13 @@
     {
      "items": [
       {
-       "title": "Qatar Central Bank rolls out open banking framework",
-       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSEtxUHFCTUlYdUI2ZFcyY3JhdDQwRXZfWkZjZUFWSGJOOXVQTWJSUkF3TmJpZkFMWFRGR05BbHZhbnhnTFJFMDRGalJQb2FtN2dHcDlmUS1UeUdhTWduTHk0c3d4N3hDeG4tM0xLalFMblUxbjN4RDgtQTgzdGItbndmc1c1S3BIc1BsaVNNNVQzdFB5cHpzSXlzaw?oc=5",
-       "source": "FinTech Futures",
+       "title": "Open banking-based A2A payments: enabling high-value billing and transactions",
+       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOXy1UTWt4NnBQRlRPbkxlX29taFVBNkFka1liMnFRV3J6RHg5UlM3MlBRWGI3dExkNTl0S3FEVjRVbW9NR2FvdUkyblJGWDVQMEN6eHVhdkEzZXhIYTc5WU8wZ0FWRUU5TFZZcjFPN2R3Zjl2cnJfZjlpQkhreDlVcFlEeF92LUpnZldldGpWenRtWkRfdllJNTJLRGhUa2VFODNVb1M1MUxxcnJ3SThSS1o3cFdOQWp1d0FrMXY4WGI4eV9mQXc?oc=5",
+       "source": "UK Finance",
        "summary": "",
-       "time": "2026-12-10T11:51:00+00:00",
-       "outlets": 2,
-       "new": false
+       "time": "2026-12-11T09:32:06+00:00",
+       "outlets": 1,
+       "new": true
       },
       {
        "title": "Pay by Bank Goes Real-Time for Walmart Shoppers via Fiserv",
@@ -324,16 +387,26 @@
        "time": "2026-12-10T13:54:25+00:00",
        "outlets": 1,
        "new": false
+      },
+      {
+       "title": "Qatar Central Bank rolls out open banking framework",
+       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSEtxUHFCTUlYdUI2ZFcyY3JhdDQwRXZfWkZjZUFWSGJOOXVQTWJSUkF3TmJpZkFMWFRGR05BbHZhbnhnTFJFMDRGalJQb2FtN2dHcDlmUS1UeUdhTWduTHk0c3d4N3hDeG4tM0xLalFMblUxbjN4RDgtQTgzdGItbndmc1c1S3BIc1BsaVNNNVQzdFB5cHpzSXlzaw?oc=5",
+       "source": "FinTech Futures",
+       "summary": "",
+       "time": "2026-12-10T11:51:00+00:00",
+       "outlets": 2,
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "Open banking",
      "type": "feed"
     },
     {
-     "rate": 4.677,
-     "date": "2026-12-09",
-     "change_day_bp": -0.9,
-     "change_month_bp": -8.7,
+     "rate": 4.662,
+     "date": "2026-12-10",
+     "change_day_bp": -1.5,
+     "change_month_bp": -10.2,
      "month_start": "2026-12-01",
      "source": "Bank of England UK OIS (SONIA) spot curve, 2-year point",
      "link": "https://www.bankofengland.co.uk/statistics/yield-curves",
@@ -408,13 +481,23 @@
        "new": false
       },
       {
+       "title": "New DNA clue could solve officer murder, Met says",
+       "link": "https://www.bbc.co.uk/news/articles/ckregl9nrzr8o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News",
+       "summary": "Young detective Jim Morrison was shot dead in Covent Garden as he tackled a bag thief in 1991.",
+       "time": "2026-12-11T06:18:39+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "New Westminster councillor advocates for open budget workshops",
        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUXdWUkdzZW5NeFh2dE5vYUxDMGtWRnpDUnV3MkhsT2tJdXVjZ3BLR0tubzRNZEM1MWU3N0JVb0dQWkhReEZNdkM1WUtYWlNEVDIyc1RpazZJeTJFV1lNYk9LQUdfWmJoNFRIS0FHMVNNbTRQVUczYVVhV1N3dzEyWGRrTXJ1WlRhSEVOYl9sVWlfUTk5?oc=5",
        "source": "Freshet News",
        "summary": "",
        "time": "2026-12-06T17:12:31+00:00",
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "Westminster",
@@ -430,7 +513,8 @@
        "time": "2026-11-11T08:00:00+00:00",
        "outlets": 1,
        "older": true,
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "Nottingham: landlord news",
@@ -630,13 +714,32 @@
     {
      "items": [
       {
+       "title": "Why did Everton fans boo Moyes after Fulham draw?",
+       "link": "https://www.skysports.com/football/news/12040/13622708/why-everton-fans-were-booing-david-moyes-after-fulham-draw-with-january-transfer-window-on-the-horizon-reporter-notebook",
+       "source": "Sky Sports",
+       "summary": "At the risk of stating the obvious, if Everton didn’t squander a lead twice against Fulham, then there would have been no adverse fan reaction.",
+       "time": "2026-12-11T15:35:00+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
+       "title": "Fulham lose King and Sessegnon for several weeks",
+       "link": "https://www.bbc.co.uk/sport/football/articles/cqvg250ejgz3o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Sport",
+       "summary": "Josh King and Ryan Sessegnon are facing extended periods on the sidelines after suffering injuries in Fulham's 2-2 draw with Everton on Sunday.",
+       "time": "2026-12-11T12:06:00+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "Premier League: 10 things to look out for this weekend",
        "link": "https://www.theguardian.com/football/2026/dec/11/premier-league-10-things-to-look-out-for-this-weekend",
        "source": "The Guardian",
        "summary": "Andoni Iraola is searching for Liverpool’s spark, Newcastle are at a crossroads and Sunderland want revenge on Forest In previous years Fulham could rely on Harry Wilson to take…",
        "time": "2026-12-11T00:01:41+00:00",
        "outlets": 1,
-       "new": true
+       "new": true,
+       "earlier": true
       },
       {
        "title": "Fulham fan 'fuming' over Mykolenko's 'disgraceful' tackle",
@@ -645,7 +748,8 @@
        "summary": "Fulham fan John Charles believes Vitaliy Mykolenko's challenge on Josh King should have been a red card.",
        "time": "2026-12-06T17:34:11+00:00",
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "next": {
@@ -668,6 +772,12 @@
        "link": "https://www.youtube.com/watch?v=7YsiJuINmYc",
        "time": "2026-12-06T22:00:14+00:00",
        "channel": "Fulham FC"
+      },
+      {
+       "title": "Local Derby, Injury Updates, Sell Out  🗣️ | Álvaro Arbeloa Press Conference | Fulham v Brentford",
+       "link": "https://www.youtube.com/watch?v=j4ghlohR4Mg",
+       "time": "2026-12-11T11:22:48+00:00",
+       "channel": "Fulham FC"
       }
      ],
      "video": {
@@ -685,7 +795,7 @@
    "name": "4. Short-term interests",
    "blocks": [
     {
-     "updated": "2026-12-11T03:08+00:00",
+     "updated": "2026-12-11T23:53+00:00",
      "items": [
       {
        "id": "smeg-klf03",
@@ -706,7 +816,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-11T03:08+00:00",
+       "checked": "2026-12-11T23:53+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 109.48,
@@ -736,8 +846,8 @@
        "link": "https://www.condorcycles.com/collections/brompton-p-line-bikes",
        "best": {
         "retailer": "Condor Cycles",
-        "price": 2399.0,
-        "was": null,
+        "price": 2150.0,
+        "was": 2399.0,
         "delivery": "delivery: see checkout",
         "link": "https://www.condorcycles.com/products/brompton-p-line-v2-folding-bike-4-speed",
         "detail": "Brompton P Line V2 Folding Bike - 4-Speed"
@@ -745,7 +855,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-11T03:08+00:00",
+       "checked": "2026-12-11T23:53+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 2399.0,
@@ -759,11 +869,11 @@
         "2026-12-08": 2399.0,
         "2026-12-09": 2399.0,
         "2026-12-10": 2399.0,
-        "2026-12-11": 2399.0
+        "2026-12-11": 2150.0
        },
-       "low": 2399.0,
-       "low_date": "2026-11-30",
-       "week_change": 0.0
+       "low": 2150.0,
+       "low_date": "2026-12-11",
+       "week_change": -249.0
       },
       {
        "id": "reiss-dayton",
@@ -779,7 +889,7 @@
         "Reiss"
        ],
        "errors": [],
-       "checked": "2026-12-11T03:08+00:00",
+       "checked": "2026-12-11T23:53+00:00",
        "alerted_price": null,
        "history": {}
       },
@@ -802,7 +912,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-11T03:08+00:00",
+       "checked": "2026-12-11T23:53+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 60.0,
@@ -838,6 +948,15 @@
     {
      "items": [
       {
+       "title": "Energy stocks suck life out of FTSE 100 as oil price plummets",
+       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZ3pFWkV5d0lOekl2MlR2WnEyVk5BWG5ycDZOUlA5TXgySTFlTGZSRGYxVHNBeHpTWW5qSzd1RWZrWFhsc0YwQUc3QWNuTDk0RFJ0ZDIybnVnQWh5NmRwNVFHcTBRb3FfeHAwVUV3M1Vad1RQV2JPeTFibzhYeXhsQjlkSG1WWUxNS1kxMzBRNDcxZEpwS3I3Qy04OTZTNll0SE9kRFNQS2g1NW02RjNyZmtlRHJGc2dvVWdhb3hLZzV3M2RRMUx4aS1YVQ?oc=5",
+       "source": "Belfast Telegraph",
+       "summary": "",
+       "time": "2026-12-11T17:33:23+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
        "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
        "source": "BBC News",
@@ -847,13 +966,23 @@
        "new": false
       },
       {
+       "title": "FTSE 100 Approaches Record High as Investors Await Federal Reserve Interest Rate Decision",
+       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWV9RYWpneTZMaUVxQXo5UTJDVm5XOUoyMjFKaDJFSm1PaDdsN3ZHd25mbnVvOG5qSlk1MUp0RjhzVHl0cmZSaFFFenFJSnV6NTBNQjF1WjlOSy1yMmlkem1qR0dVZHpCRElhVl9jN2dGeVNnMmpBNjdULWlKYm9XRnBXcFFUWWs?oc=5",
+       "source": "Yahoo Finance UK",
+       "summary": "",
+       "time": "2026-12-09T09:26:16+00:00",
+       "outlets": 2,
+       "new": true
+      },
+      {
        "title": "FTSE 100 Closes at Record High as Melrose Leads Gains",
        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWktiSlc2Rm1VcG1zb2tPenlpd3A5MFdpRDI2QklPTEZSSmpqSl9FRjMyazhEb0dWbnZWTXpqN2JremhOMlNFLXEwZGNQTUdDcUtQM3pHY1RCejNobE1wcGMzVk9tRDNCZVRVbWpTeEVCc3Bvc2t3bmxvM1o0S0FIVTRtczVqNXJGMG9pVTFBNnRoT1FYX2RELW9aRGdjTVluaTA0bmx2dVg0V1ZRMUZqRWdvZlpyUQ?oc=5",
        "source": "ad-hoc-news.de",
        "summary": "",
        "time": "2026-12-09T21:51:03+00:00",
        "outlets": 3,
-       "new": false
+       "new": false,
+       "earlier": true
       },
       {
        "title": "UK Stock Market Today: FTSE 100 Futures Nudge Higher As Traders Eye US CPI",
@@ -862,7 +991,8 @@
        "summary": "",
        "time": "2026-12-10T07:14:00+00:00",
        "outlets": 2,
-       "new": true
+       "new": true,
+       "earlier": true
       }
      ],
      "name": "Markets",
@@ -1392,13 +1522,24 @@
        "new": false
       },
       {
-       "title": "Research reveals patchy AI oversight at board level",
-       "link": "https://boardagenda.com/2026/12/10/research-reveals-patchy-ai-oversight-at-board-level/",
+       "title": "News round-up: this week in governance",
+       "link": "https://boardagenda.com/2026/12/11/news-round-up-this-week-in-governance-234/",
        "source": "Board Agenda",
-       "summary": "There remains a need for clear executive accountability and board oversight of artificial intelligence, according to the review. The post Research reveals patchy AI oversight at…",
-       "time": "2026-12-10T18:13:30+00:00",
+       "summary": "Manchester City FC ‘breached financial rules 100 times’; Glass Lewis highlights Nvidia board failures; call for cyber action on boards. The post News round-up: this week in…",
+       "time": "2026-12-11T10:02:49+00:00",
+       "mins": 3,
        "outlets": 1,
        "new": false
+      },
+      {
+       "title": "Manchester City FC: Why did no one speak up?",
+       "link": "https://boardagenda.com/2026/12/11/manchester-city-fc-why-did-no-one-speak-up/",
+       "source": "Board Agenda",
+       "summary": "The published findings raise questions about corporate governance at the football club, including ineffective board dynamics. The post Manchester City FC: Why did no one speak up?…",
+       "time": "2026-12-11T09:59:55+00:00",
+       "mins": 4,
+       "outlets": 1,
+       "new": true
       },
       {
        "title": "Innovation Summit 2026: IDEO’s Mike Peng on How to Lead Innovation",
@@ -1409,15 +1550,6 @@
        "mins": 25,
        "outlets": 1,
        "pocketcasts": "https://pca.st/episode/9f02be01-cbbd-440d-b7e9-c132d1b56f19",
-       "new": false
-      },
-      {
-       "title": "The AI boom’s next activist target",
-       "link": "https://boardagenda.com/2026/12/10/the-ai-booms-next-activist-target/",
-       "source": "Board Agenda",
-       "summary": "Activists have spent 2026 asking companies what AI will do to their business. Next, they may ask what it is doing to their balance sheets. The post The AI boom’s next activist…",
-       "time": "2026-12-10T08:33:28+00:00",
-       "outlets": 1,
        "new": false
       },
       {
@@ -1441,6 +1573,26 @@
        "outlets": 1,
        "pocketcasts": "https://pca.st/episode/3846e63b-7546-481e-bd8e-476fcfcef176",
        "new": false
+      },
+      {
+       "title": "Research reveals patchy AI oversight at board level",
+       "link": "https://boardagenda.com/2026/12/10/research-reveals-patchy-ai-oversight-at-board-level/",
+       "source": "Board Agenda",
+       "summary": "There remains a need for clear executive accountability and board oversight of artificial intelligence, according to the review. The post Research reveals patchy AI oversight at…",
+       "time": "2026-12-10T18:13:30+00:00",
+       "outlets": 1,
+       "new": false,
+       "earlier": true
+      },
+      {
+       "title": "The AI boom’s next activist target",
+       "link": "https://boardagenda.com/2026/12/10/the-ai-booms-next-activist-target/",
+       "source": "Board Agenda",
+       "summary": "Activists have spent 2026 asking companies what AI will do to their business. Next, they may ask what it is doing to their balance sheets. The post The AI boom’s next activist…",
+       "time": "2026-12-10T08:33:28+00:00",
+       "outlets": 1,
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "🆕 New this week",
@@ -1754,5 +1906,6 @@
    "source": "https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html"
   }
  },
- "recap": null
+ "recap": null,
+ "ai_model": ""
 }
