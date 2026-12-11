@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-11T02:20+00:00",
+ "updated": "2026-12-11T02:28+00:00",
  "sections": [
   {
    "name": "1. AI and credit news",
@@ -46,15 +46,6 @@
        "source": "Bloomberg",
        "summary": "",
        "time": "2026-12-10T11:38:52+00:00",
-       "outlets": 1,
-       "new": false
-      },
-      {
-       "title": "UK FCA unveils agentic AI projects that will shape the future of regulatory supervision",
-       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOFpqUkpSMHctNzVGV0lnQ0pldVk0WGRxdl9JMGFhZkFQdWl5RFd0QTN2dFlmek1POE1xWHVyMFFaSkJUdTg3dTEzSV92TkprZ2NUYTVWSzNpRVQ1U1B2cXdBb2RhNjZ0MFN2Z0kzcFRSU09KZG5HdEZ3MWdoVG91Qzg0d3RWenhnYlVVR0Y5d1J4QlBYNXNmVHdiMkJaM3NDRmJtVXpVUnNBWlJfU214YnAyVUV3cHFPUXlzOHNwbkVaeE1BRi1SNmE1ZlBIMWIxcUZMNEQ1VDZscHc?oc=5",
-       "source": "Compliance Week",
-       "summary": "",
-       "time": "2026-12-08T21:51:57+00:00",
        "outlets": 1,
        "new": false
       }
@@ -244,16 +235,6 @@
        "time": "2026-12-09T10:05:21+00:00",
        "outlets": 3,
        "tag": "Compare the Market",
-       "new": false
-      },
-      {
-       "title": "MoneySuperMarket owners’ shares lift amid strong second half of 2026",
-       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZHVFbWpzalVmcFRoQ1c4RVU0UGhldzZkbDQ5MzI4OHcwcTVDX1RpSlpmTDg2SGNjSmhtbmc3TnZxTW9oQzYzclYtSmJrR3BuVldPbkl3bGJFWXVDeHFIM3BSdlRpUDhCLTJRVzNvU0NrR240aTVKU2prODFiTDkwYWNpaGV2UkhnZURQNDdqVzdOTTAxeUFzdjRDYkF6czB5aUVONWNiQW9lVlE?oc=5",
-       "source": "The Independent",
-       "summary": "",
-       "time": "2026-12-03T08:59:00+00:00",
-       "outlets": 1,
-       "tag": "MONY Group",
        "new": false
       }
      ],
@@ -683,7 +664,7 @@
    "name": "4. Short-term interests",
    "blocks": [
     {
-     "updated": "2026-12-11T02:20+00:00",
+     "updated": "2026-12-11T02:28+00:00",
      "items": [
       {
        "id": "smeg-klf03",
@@ -704,7 +685,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-11T02:20+00:00",
+       "checked": "2026-12-11T02:28+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 109.48,
@@ -743,7 +724,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-11T02:20+00:00",
+       "checked": "2026-12-11T02:28+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 2399.0,
@@ -777,7 +758,7 @@
         "Reiss"
        ],
        "errors": [],
-       "checked": "2026-12-11T02:20+00:00",
+       "checked": "2026-12-11T02:28+00:00",
        "alerted_price": null,
        "history": {}
       },
@@ -800,7 +781,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-11T02:20+00:00",
+       "checked": "2026-12-11T02:28+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 60.0,
@@ -1185,74 +1166,74 @@
        "date": "2026-12-09"
       },
       {
-       "title": "Everything new in Claude this month",
-       "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-11-23",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
+       "source": "Claude on YouTube",
+       "title": "Everything new in Claude this month",
        "video": true,
        "views": 1355183
       },
       {
-       "title": "Fable 5.2 or Opus? When to use each model in Claude Code",
-       "link": "https://www.youtube.com/watch?v=C33hJGt-ySg",
-       "kind": "",
-       "source": "Claude on YouTube · Building with Claude",
        "date": "2026-11-11",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=C33hJGt-ySg",
+       "source": "Claude on YouTube · Building with Claude",
+       "title": "Fable 5.2 or Opus? When to use each model in Claude Code",
        "video": true,
        "views": 584674
       },
       {
-       "title": "Claude Code Review, explained",
-       "link": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
-       "kind": "",
-       "source": "Claude on YouTube · Building with Claude",
        "date": "2026-12-10",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
+       "source": "Claude on YouTube · Building with Claude",
+       "title": "Claude Code Review, explained",
        "video": true,
        "views": 220015
       },
       {
-       "title": "Claude Duet: Work has a new rhythm",
-       "link": "https://www.youtube.com/watch?v=EGV79NQS7O0",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-12-10",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=EGV79NQS7O0",
+       "source": "Claude on YouTube",
+       "title": "Claude Duet: Work has a new rhythm",
        "video": true,
        "views": 186139
       },
       {
-       "title": "Lessons from building agents on the Claude Platform",
-       "link": "https://www.youtube.com/watch?v=8Aoq6mJeAXI",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-11-24",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=8Aoq6mJeAXI",
+       "source": "Claude on YouTube",
+       "title": "Lessons from building agents on the Claude Platform",
        "video": true,
        "views": 102251
       },
       {
-       "title": "The Claude founders playbook",
-       "link": "https://www.youtube.com/watch?v=K2IxihMHFZ8",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-11-30",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=K2IxihMHFZ8",
+       "source": "Claude on YouTube",
+       "title": "The Claude founders playbook",
        "video": true,
        "views": 27292
       },
       {
-       "title": "Explaining Claude’s CRISPR-like discovery",
-       "link": "https://www.youtube.com/watch?v=ANcPabMDH14",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-11-23",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=ANcPabMDH14",
+       "source": "Claude on YouTube",
+       "title": "Explaining Claude’s CRISPR-like discovery",
        "video": true,
        "views": 18733
       },
       {
-       "title": "Dance as Waves with Claude",
-       "link": "https://www.youtube.com/watch?v=Fp1P03610wM",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-11-24",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=Fp1P03610wM",
+       "source": "Claude on YouTube",
+       "title": "Dance as Waves with Claude",
        "video": true,
        "views": 9225
       }
@@ -1510,7 +1491,7 @@
        "length": "21 min",
        "why": "Pamela Meyer's five paths to influence without authority, from backchanneler to pulse reader.",
        "check": "Who decides things you need without reporting to you, and how will you read that room?",
-       "pocketcasts": "https://pca.st/itunes/152022135"
+       "pocketcasts": "https://pca.st/episode/acc04547-e687-4a40-84a9-2675cb4853f2"
       },
       {
        "title": "How to cultivate your \"personal power\" as a leader",
@@ -1520,7 +1501,7 @@
        "length": "26 min",
        "why": "Chris Lipp on power rooted in your values, not your place on the org chart.",
        "check": "Where does your power come from when the title isn't enough?",
-       "pocketcasts": "https://pca.st/itunes/1683948659"
+       "pocketcasts": "https://pca.st/episode/822a1040-5c0d-4153-a413-c06e38321cd8"
       },
       {
        "title": "Finding the person to replace you",
@@ -1530,7 +1511,7 @@
        "length": "39 min",
        "why": "Who will replace you? Three critical questions for succession planning.",
        "check": "Who could step into your role if you moved up tomorrow?",
-       "pocketcasts": "https://pca.st/itunes/458827716"
+       "pocketcasts": "https://pca.st/episode/a2004834-fead-4e3d-af0b-9a02de54bd38"
       },
       {
        "title": "From the C-suite to the boardroom",
@@ -1540,7 +1521,7 @@
        "length": "50 min",
        "why": "A board director of 14+ years on what a board role really involves, for executives considering one.",
        "check": "Which board would you serve on, and what would you drop to make time for it?",
-       "pocketcasts": "https://pca.st/itunes/1422814215"
+       "pocketcasts": "https://pca.st/episode/49121d34-905a-4df1-9459-0ac09f40a427"
       },
       {
        "title": "The new CEO's guide to stakeholder impact",
@@ -1550,7 +1531,7 @@
        "length": "54 min",
        "why": "Build a stakeholder strategy from day one: a clear narrative, stronger communication, leverage through the top team.",
        "check": "Which three stakeholders must hear your story first?",
-       "pocketcasts": "https://pca.st/itunes/1422814215"
+       "pocketcasts": "https://pca.st/episode/0e79d73d-1d88-407f-8d1f-bc862a9e0b78"
       }
      ],
      "check_label": "Reflect",
@@ -1568,7 +1549,7 @@
        "summary": "In this special bonus episode, recorded live at HBR’s Innovation Summit, Mike Peng, CEO of IDEO, talks with Adi Ignatius about how leaders anticipate change, how they empower…",
        "time": "2026-12-10T11:03:51+00:00",
        "outlets": 1,
-       "pocketcasts": "https://pca.st/itunes/152022135",
+       "pocketcasts": "https://pca.st/episode/9f02be01-cbbd-440d-b7e9-c132d1b56f19",
        "new": false
       },
       {
@@ -1578,7 +1559,7 @@
        "summary": "In an increasingly dynamic environment, winning strategists are moving from periodic strategy reviews to continuous, value-focused decision-making. Matt Banholzer , Sebastien…",
        "time": "2026-12-10T03:09:36+00:00",
        "outlets": 1,
-       "pocketcasts": "https://pca.st/itunes/1422814215",
+       "pocketcasts": "https://pca.st/episode/a533b9da-3d05-4f3c-9bc3-17732575c129",
        "new": false
       },
       {
@@ -1588,7 +1569,7 @@
        "summary": "Jonathan Raymond: Ren Jonathan Raymond is the founder and CEO of Ren , a coach for the conversations that people dread. Jonathan is the author of Good Authority and the creator of…",
        "time": "2026-12-07T04:00:57+00:00",
        "outlets": 1,
-       "pocketcasts": "https://pca.st/itunes/458827716",
+       "pocketcasts": "https://pca.st/episode/3846e63b-7546-481e-bd8e-476fcfcef176",
        "new": false
       }
      ],
@@ -1644,11 +1625,7 @@
    "screen": "board"
   }
  ],
- "kept": [
-  "AI in lending & fintech",
-  "Lenders",
-  "Price comparison & credit marketplaces"
- ],
+ "kept": [],
  "tips": {
   "claude": {
    "tip": "Not getting a useful answer? Break the request into smaller steps and give feedback, such as clarifying what you meant or asking for a rewrite.",
