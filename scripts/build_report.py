@@ -1548,7 +1548,8 @@ def main():
                 data["tab"] = b["tab"]
             if b.get("tab_only"):  # shown only on its sub-tab, not under All (e.g. new episodes, also in New this week)
                 data["tab_only"] = True
-            SHOWN.extend(headline_words(i["title"]) for i in data.get("items") or [] if i.get("title"))
+            if not b.get("tab_only"):  # a box shown only on its own sub-tab doesn't stop later boxes repeating its stories
+                SHOWN.extend(headline_words(i["title"]) for i in data.get("items") or [] if i.get("title"))
             s["blocks"].append(data)
             print(b["name"], "->", len(data.get("items", [])) if "items" in data else
                   {k: v for k, v in data.items() if k not in ("name", "type")})
