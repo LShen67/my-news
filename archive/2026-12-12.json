@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-12T00:23+00:00",
+ "updated": "2026-12-12T22:42+00:00",
  "sections": [
   {
    "name": "1. AI and credit news",
@@ -13,7 +13,7 @@
        "source": "Reuters",
        "summary": "",
        "time": "2026-12-09T08:53:52+00:00",
-       "outlets": 5,
+       "outlets": 3,
        "new": false
       }
      ],
@@ -56,6 +56,15 @@
     {
      "items": [
       {
+       "title": "Recycling centre looking to make Christmas more affordable",
+       "link": "https://www.bbc.co.uk/news/articles/c65y1zlv5l9eo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News",
+       "summary": "Two containers have been filled with donated toys, and families can also bring their own to swap.",
+       "time": "2026-12-12T07:05:58+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
        "link": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
        "source": "BBC News",
@@ -80,7 +89,8 @@
        "summary": "",
        "time": "2026-12-09T10:16:03+00:00",
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "Regulation & consumer credit",
@@ -109,14 +119,14 @@
        "new": false
       },
       {
-       "title": "Monzo Pursues New Funding Round to Accelerate European Expansion",
-       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUS1OYWpOYVVldTJPV0xQZHFoQkEyZFhSMVhOby1aeXlxeU1YSlh1N1lQY25tOVkwRHloaEUtRnFaWHp3NEhMdW9RTS1jWDRjcXNDWXpfTG5Sdm9YWWkyZ2Z3ZGd6ejJSMEpRQkJkOFJmbzVuMWNWTFB0SHFfVjVsRS1JRk9Ma0dQd2RCVHZpNzdkbmt3?oc=5",
-       "source": "NewsAffinity",
+       "title": "Monzo axes cashback perks – where else can you earn rewards?",
+       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZTZRQ2tUeDlKRzl1NGhoLVBKVkE5bmlZVGNHSm1qV1pwM3pJNHJTZmdTTnFyY0hIOVd3c1hqRW5paVhNODJYSFhpLXdxY2RmZXRYeGxNWUc0YlJSUkQxX0czeVlzcVByWVJ3TlZTbDVWUjlXRTBDdWQ5Ung4dkhoN001SkdjNXVWWFBqME8xcXpRbkluc1ZuMzBrMnliUG5YelF0dFZCSlpUUE0?oc=5",
+       "source": "Which?",
        "summary": "",
-       "time": "2026-12-05T21:03:10+00:00",
-       "outlets": 2,
+       "time": "2026-12-10T08:34:36+00:00",
+       "outlets": 1,
        "tag": "Monzo",
-       "new": false
+       "new": true
       },
       {
        "title": "Muhammad Mokaev says Revolut sold his Bitcoin a...",
@@ -127,6 +137,17 @@
        "outlets": 4,
        "tag": "Revolut",
        "new": false
+      },
+      {
+       "title": "Monzo Pursues New Funding Round to Accelerate European Expansion",
+       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUS1OYWpOYVVldTJPV0xQZHFoQkEyZFhSMVhOby1aeXlxeU1YSlh1N1lQY25tOVkwRHloaEUtRnFaWHp3NEhMdW9RTS1jWDRjcXNDWXpfTG5Sdm9YWWkyZ2Z3ZGd6ejJSMEpRQkJkOFJmbzVuMWNWTFB0SHFfVjVsRS1JRk9Ma0dQd2RCVHZpNzdkbmt3?oc=5",
+       "source": "NewsAffinity",
+       "summary": "",
+       "time": "2026-12-05T21:03:10+00:00",
+       "outlets": 2,
+       "tag": "Monzo",
+       "new": false,
+       "earlier": true
       }
      ],
      "note": "No news in the last 14 days for: Zable (Lendable), Fluro, 118 118 Money, Capital One UK, Upcredit, Carmoola, Funding Circle, Vanquis, NewDay, Intriva",
@@ -165,14 +186,14 @@
     {
      "items": [
       {
-       "title": "ClearScore Group Launches D•One Risk Score to Expand Credit Access via Open Banking",
-       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNWpoQUNlUnVHa29GWnh3djNEd0ZhdGdyeFJOcGVjenZSLTFRS2p3MGpjeFdRZWdua3N5WllLZ0MyUE1JZW9QSl80MzdZdzhmUlJRTV9OTXBpV3FBQVRnVFlPcUVkaGlCbDFCRkd2U2NDWXZVblppY25LaVNsQTN1N3pqSEFscGRkRU1vSmtRSlBfRTJ0eWxKOXNia0dqVjhIUWJBWTluTzJJdHlxM1RBbGI1SQ?oc=5",
-       "source": "FF News",
+       "title": "ClearScore's D*One Launches Next-Generation Risk Score for UK Lenders",
+       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOTJfOFZwTEVDei1ySy1OTGJYWUkxWTZpM01Ta0Y3Y3ZJNndSQlRKYVg2Wm5qTWlKdHFzOVM1bmhvWl9DUWFuSGc4V04zYktjZDdidXpIX1JwZDFmd3daR2x1VmJ3UkN5OTVrOHZoTEJyMXVieF92T3RkY3ZtWUJEc2pFS2dyNjk1cGc?oc=5",
+       "source": "Wisevoter",
        "summary": "",
-       "time": "2026-12-09T11:41:36+00:00",
-       "outlets": 2,
+       "time": "2026-12-09T12:01:00+00:00",
+       "outlets": 1,
        "tag": "ClearScore",
-       "new": false
+       "new": true
       },
       {
        "title": "MONY Group (LSE:MONY) Stock May Be 33% Undervalued Despite Fresh AI Partnership News",
@@ -203,6 +224,17 @@
        "outlets": 4,
        "tag": "Compare the Market",
        "new": false
+      },
+      {
+       "title": "ClearScore Group Launches D•One Risk Score to Expand Credit Access via Open Banking",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNWpoQUNlUnVHa29GWnh3djNEd0ZhdGdyeFJOcGVjenZSLTFRS2p3MGpjeFdRZWdua3N5WllLZ0MyUE1JZW9QSl80MzdZdzhmUlJRTV9OTXBpV3FBQVRnVFlPcUVkaGlCbDFCRkd2U2NDWXZVblppY25LaVNsQTN1N3pqSEFscGRkRU1vSmtRSlBfRTJ0eWxKOXNia0dqVjhIUWJBWTluTzJJdHlxM1RBbGI1SQ?oc=5",
+       "source": "FF News",
+       "summary": "",
+       "time": "2026-12-09T11:41:36+00:00",
+       "outlets": 2,
+       "tag": "ClearScore",
+       "new": false,
+       "earlier": true
       }
      ],
      "note": "No news in the last 14 days for: none",
@@ -212,12 +244,30 @@
     {
      "items": [
       {
+       "title": "Equifax UK Warns of Mortgage Affordability Crisis as 40-Year Terms Surge Among Young Borrowers",
+       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSFpEaEhaWF84eTNBR1F1cFBjY05kc2U0bkl2ZkY0RFVWYXBHSEVCV3pqV3BHd2NqaVoxT1puSnpodm5NNnN1TzNseGJXUHNlS25mV0ZJbm95UEMyUFZ0UV8zdEZZaV9xTlFsdHl4VE44UzN4MXlST2VHRzdDNEFMYWMtNDJWNXBJeURJX294WW1MNmdWSHpaT1hkT3N6dDFwVXpB?oc=5",
+       "source": "FF News",
+       "summary": "",
+       "time": "2026-12-12T05:16:42+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "Experian downgraded to 'hold' by Deutsche Bank after strong share price rally",
        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZHRESFBOU2ZxV1dOSk9vQVZLWkRrS2JfY1lmdU41ZnlJVXl2b0R2QkNmbDhDNi1iV1FoZXEzTkt3WG5Dc0ROa3RWMUJoeEY0c3ZOWnZjMUR1UmI4OFF3T044dWJYdHlvWnZ6dEgzUW5ad3RDY1VPSWdQczFPYnp2NGRWbmRUa2JBaXFNSHpTRlQ?oc=5",
        "source": "Yahoo Finance UK",
        "summary": "",
        "time": "2026-12-10T11:30:00+00:00",
-       "outlets": 2,
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "Experian target raised by RBC as AI growth strengthens outlook",
+       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYkhnTmlGWHJrV3BwVUJYYjd4OTVPNkVaZDByM0xlelRwQzU5TWhtN0s3WXpvNWN4Uzl4VlQ5YS04Tnp3bU00RHpWUE94VVlfeUx4anRtUjRwTmxYNkJuNjAySXFMMmVuaTlJMTlRa1hTT01Sb2FiZWo1c3FnWFBzaUhVWWo?oc=5",
+       "source": "Yahoo Finance UK",
+       "summary": "",
+       "time": "2026-12-08T14:30:00+00:00",
+       "outlets": 1,
        "new": false
       },
       {
@@ -227,7 +277,8 @@
        "summary": "",
        "time": "2026-12-07T21:22:00+00:00",
        "outlets": 2,
-       "new": false
+       "new": false,
+       "earlier": true
       },
       {
        "title": "Equifax at Goldman Sachs conference: mortgage pain, new growth By Investing.com",
@@ -236,7 +287,8 @@
        "summary": "",
        "time": "2026-12-09T18:10:00+00:00",
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "Credit bureaus",
@@ -263,13 +315,23 @@
        "new": false
       },
       {
+       "title": "The payout race: how open banking turned casino withdrawals into a fintech battleground",
+       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYjEzakxrZmktemNUZzEtejNLc0JGcDBhbFFQTDljMm5EbE9kY2NNdEpOZnNVUVZUQ2N3M05rWk5hWUVlajZaUFp4X0NYcEt3VXJzZVA5QWxaVGFkdDFqbjVvXzhkcGk5b0pPTWdpNkh6d3dldG1JdjBrZFVidnRIYWZBa0tXV0Q5UGkxV1dJWUxQMlBZUUNtaWRQam9WV2I0NlFubHRhNVZjRmFERFZVTFBLSkdobmI4ODdueQ?oc=5",
+       "source": "BusinessCloud",
+       "summary": "",
+       "time": "2026-12-12T02:10:43+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "How Faster Payments and Open Banking Are Cutting Withdrawal Times at UK Online Casinos",
        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaWdadjdSV1JhazFhV3hoRzhNdmZjRVZaNHZVODZQSWhYbmhVYnllWjRGYW0zMl9idy1wM1JWdGVnekhKenFWSzYwTTh0c3JhR1BHbzVEbjRwVXNkYmpWUEo0Mms4UjBGd2phY3VmbU5xZ0JJU1VkTzdSZWdBZy1saThQZWQ5TGE2bVhJX0tHQk5HVkc1SkFnSF9pazRSNTBjX2NmMUxxYzR0eUthMzY0bDlxOHlMQkgyejhvNGp3?oc=5",
        "source": "UKTN",
        "summary": "",
        "time": "2026-12-10T13:54:25+00:00",
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "Open banking",
@@ -354,13 +416,23 @@
        "new": false
       },
       {
+       "title": "London protests LIVE: Tommy Robinson-organised Unite the Kingdom rally comes to a close",
+       "link": "https://www.standard.co.uk/news/london/protests-whitehall-unite-the-kingdom-stand-up-racism-gypsy-b1308761.html",
+       "source": "Evening Standard",
+       "summary": "Metropolitan Police have put in strict conditions as protesters descend on Westminster",
+       "time": "2026-12-12T19:23:50+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "New DNA clue could solve officer murder, Met says",
        "link": "https://www.bbc.co.uk/news/articles/ckregl9nrzr8o?at_medium=RSS&at_campaign=rss",
        "source": "BBC News",
        "summary": "Young detective Jim Morrison was shot dead in Covent Garden as he tackled a bag thief in 1991.",
        "time": "2026-12-11T06:18:39+00:00",
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "Westminster",
@@ -510,22 +582,13 @@
     {
      "items": [
       {
-       "title": "FIA sets date for McLaren's right of review on Norris Abu Dhabi GP penalty",
-       "link": "https://www.autosport.com/f1/news/fia-sets-date-for-mclarens-right-of-review-on-lando-norris-f1-abu-dhabi-gp-penalty/10881855/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+       "title": "Hamilton rules out following Alonso and Verstappen into non-F1 competition - for now",
+       "link": "https://www.autosport.com/f1/news/hamilton-rules-out-following-alonso-and-verstappen-into-non-f1-competition/10882449/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
        "source": "Autosport",
-       "summary": "The FIA has confirmed it has received McLaren's right of review petition regarding Lando Norris' five-second Abu Dhabi Grand Prix penalty and will hold a hearing on Friday 11…",
-       "time": "2026-12-09T17:25:41+00:00",
+       "summary": "The Formula 1 season is particularly long these days – far too long according to many drivers – but that does not stop some of them from venturing outside the pinnacle of…",
+       "time": "2026-12-12T14:00:02+00:00",
        "outlets": 2,
-       "new": false
-      },
-      {
-       "title": "Hamilton: Abu Dhabi GP showed Leclerc and I can race cleanly",
-       "link": "https://www.autosport.com/f1/news/hamilton-abu-dhabi-gp-showed-leclerc-and-i-can-race-cleanly/10881721/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-       "source": "Autosport",
-       "summary": "Lewis Hamilton reckons the Abu Dhabi Grand Prix clearly showed that he can race fairly with his Ferrari Formula 1 team-mate Charles Leclerc, following several clashes in 2026. The…",
-       "time": "2026-12-09T10:06:58+00:00",
-       "outlets": 2,
-       "new": false
+       "new": true
       },
       {
        "title": "Wheatley to become Aston Martin team principal",
@@ -535,6 +598,35 @@
        "time": "2026-12-10T17:02:49+00:00",
        "outlets": 3,
        "new": false
+      },
+      {
+       "title": "Verstappen's title? Antonelli to prove greatness? What 2026 tells us about 2027",
+       "link": "https://www.bbc.co.uk/sport/formula1/articles/cw62pd721q27o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Sport",
+       "summary": "What can we learn from how the 2026 season ended for 2027? F1 correspondent Andrew Benson analyses in detail.",
+       "time": "2026-12-10T06:56:12+00:00",
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "FIA sets date for McLaren's right of review on Norris Abu Dhabi GP penalty",
+       "link": "https://www.autosport.com/f1/news/fia-sets-date-for-mclarens-right-of-review-on-lando-norris-f1-abu-dhabi-gp-penalty/10881855/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+       "source": "Autosport",
+       "summary": "The FIA has confirmed it has received McLaren's right of review petition regarding Lando Norris' five-second Abu Dhabi Grand Prix penalty and will hold a hearing on Friday 11…",
+       "time": "2026-12-09T17:25:41+00:00",
+       "outlets": 2,
+       "new": false,
+       "earlier": true
+      },
+      {
+       "title": "Hamilton: Abu Dhabi GP showed Leclerc and I can race cleanly",
+       "link": "https://www.autosport.com/f1/news/hamilton-abu-dhabi-gp-showed-leclerc-and-i-can-race-cleanly/10881721/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+       "source": "Autosport",
+       "summary": "Lewis Hamilton reckons the Abu Dhabi Grand Prix clearly showed that he can race fairly with his Ferrari Formula 1 team-mate Charles Leclerc, following several clashes in 2026. The…",
+       "time": "2026-12-09T10:06:58+00:00",
+       "outlets": 2,
+       "new": false,
+       "earlier": true
       }
      ],
      "next": null,
@@ -565,13 +657,32 @@
     {
      "items": [
       {
+       "title": "Anthony and Lewis-Potter catch Fulham cold to fire Brentford dreams",
+       "link": "https://www.theguardian.com/football/2026/dec/12/fulham-brentford-premier-league-match-report",
+       "source": "The Guardian",
+       "summary": "Brentford’s climb continues. Exponential growth via practical problem solving is proving highly effective while soap operas and dysfunction are played out elsewhere. Keith…",
+       "time": "2026-12-12T17:10:08+00:00",
+       "outlets": 2,
+       "new": true
+      },
+      {
+       "title": "Early goals see Brentford beat persistent Fulham",
+       "link": "https://www.skysports.com/watch/video/13623090/fulham-0-2-brentford-premier-league-highlights",
+       "source": "Sky Sports",
+       "summary": "Highlights from the Premier League match between Fulham and Brentford.",
+       "time": "2026-12-12T17:15:00+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "Why did Everton fans boo Moyes after Fulham draw?",
        "link": "https://www.skysports.com/football/news/12040/13622708/why-everton-fans-were-booing-david-moyes-after-fulham-draw-with-january-transfer-window-on-the-horizon-reporter-notebook",
        "source": "Sky Sports",
        "summary": "At the risk of stating the obvious, if Everton didn’t squander a lead twice against Fulham, then there would have been no adverse fan reaction.",
        "time": "2026-12-11T15:35:00+00:00",
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       },
       {
        "title": "Fulham lose King and Sessegnon for several weeks",
@@ -580,15 +691,16 @@
        "summary": "Josh King and Ryan Sessegnon are facing extended periods on the sidelines after suffering injuries in Fulham's 2-2 draw with Everton on Sunday.",
        "time": "2026-12-11T12:06:00+00:00",
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "next": {
-      "what": "Brentford (H)",
-      "home": "Fulham",
-      "away": "Brentford",
-      "where": "Craven Cottage",
-      "time": "2026-12-12T15:00:00Z"
+      "what": "Leeds (A)",
+      "home": "Leeds",
+      "away": "Fulham",
+      "where": "Elland Road",
+      "time": "2026-12-19T15:00:00Z"
      },
      "standing": {
       "text": "Premier League: 16th of 20 · 13 pts from 14 games (goal difference -3)"
@@ -599,9 +711,15 @@
      },
      "videos": [
       {
-       "title": "King Kenny Levels Late 👑 | Everton 2-2 Fulham | Premier League Highlights",
-       "link": "https://www.youtube.com/watch?v=7YsiJuINmYc",
-       "time": "2026-12-06T22:00:14+00:00",
+       "title": "Bees cruise to victory in west London derby! 💪| Fulham 0-2 Brentford | Premier League Highlights",
+       "link": "https://www.youtube.com/watch?v=VHh5iRImTiw",
+       "time": "2026-12-12T17:24:03+00:00",
+       "channel": "Sky Sports Premier League"
+      },
+      {
+       "title": "Derby Day Defeat | Fulham 0-2 Brentford | Premier League Highlights",
+       "link": "https://www.youtube.com/watch?v=BA1TEAcJRaE",
+       "time": "2026-12-12T22:00:06+00:00",
        "channel": "Fulham FC"
       },
       {
@@ -612,10 +730,10 @@
       }
      ],
      "video": {
-      "title": "King Kenny Levels Late 👑 | Everton 2-2 Fulham | Premier League Highlights",
-      "link": "https://www.youtube.com/watch?v=7YsiJuINmYc",
-      "time": "2026-12-06T22:00:14+00:00",
-      "channel": "Fulham FC"
+      "title": "Bees cruise to victory in west London derby! 💪| Fulham 0-2 Brentford | Premier League Highlights",
+      "link": "https://www.youtube.com/watch?v=VHh5iRImTiw",
+      "time": "2026-12-12T17:24:03+00:00",
+      "channel": "Sky Sports Premier League"
      },
      "name": "Fulham (men's team)",
      "type": "feed"
@@ -626,7 +744,7 @@
    "name": "4. Short-term interests",
    "blocks": [
     {
-     "updated": "2026-12-11T23:53+00:00",
+     "updated": "2026-12-12T22:42+00:00",
      "items": [
       {
        "id": "smeg-klf03",
@@ -647,7 +765,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-11T23:53+00:00",
+       "checked": "2026-12-12T22:42+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 109.48,
@@ -661,11 +779,12 @@
         "2026-12-08": 119.95,
         "2026-12-09": 119.95,
         "2026-12-10": 119.95,
-        "2026-12-11": 119.95
+        "2026-12-11": 119.95,
+        "2026-12-12": 119.95
        },
        "low": 109.48,
        "low_date": "2026-11-30",
-       "week_change": 0.95
+       "week_change": 0.0
       },
       {
        "id": "brompton-p-line",
@@ -686,7 +805,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-11T23:53+00:00",
+       "checked": "2026-12-12T22:42+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 2399.0,
@@ -700,7 +819,8 @@
         "2026-12-08": 2399.0,
         "2026-12-09": 2399.0,
         "2026-12-10": 2399.0,
-        "2026-12-11": 2150.0
+        "2026-12-11": 2150.0,
+        "2026-12-12": 2150.0
        },
        "low": 2150.0,
        "low_date": "2026-12-11",
@@ -720,7 +840,7 @@
         "Reiss"
        ],
        "errors": [],
-       "checked": "2026-12-11T23:53+00:00",
+       "checked": "2026-12-12T22:42+00:00",
        "alerted_price": null,
        "history": {}
       },
@@ -743,7 +863,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-11T23:53+00:00",
+       "checked": "2026-12-12T22:42+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 60.0,
@@ -757,7 +877,8 @@
         "2026-12-08": 60.0,
         "2026-12-09": 60.0,
         "2026-12-10": 60.0,
-        "2026-12-11": 60.0
+        "2026-12-11": 60.0,
+        "2026-12-12": 60.0
        },
        "low": 60.0,
        "low_date": "2026-11-30",
@@ -779,6 +900,15 @@
     {
      "items": [
       {
+       "title": "FTSE 100 ends lower as financial, commodity-linked stocks drag By Reuters",
+       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTkpiZ3oxVHl6ZWNsaHB4UldPVHI5N2dvSnVLZ0VKRGhKT0UyZGpQZWtPbHhvbDBMdXBGbmVFM0NhRUd4UkhrWGhkS0hvNktUMkhQaDRnNkhEbjhPdEdKbE5Jb0J0MzJneWtPaTA4dDJXRUtTeWdBMWphTHpobzR6OHpHVUJoaFY0MzBYX3lxeFpfSmxmT09oQTJWS2pBNThycU1uSW5CSQ?oc=5",
+       "source": "Investing.com",
+       "summary": "",
+       "time": "2026-12-10T23:23:18+00:00",
+       "outlets": 2,
+       "new": false
+      },
+      {
        "title": "Energy stocks suck life out of FTSE 100 as oil price plummets",
        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZ3pFWkV5d0lOekl2MlR2WnEyVk5BWG5ycDZOUlA5TXgySTFlTGZSRGYxVHNBeHpTWW5qSzd1RWZrWFhsc0YwQUc3QWNuTDk0RFJ0ZDIybnVnQWh5NmRwNVFHcTBRb3FfeHAwVUV3M1Vad1RQV2JPeTFibzhYeXhsQjlkSG1WWUxNS1kxMzBRNDcxZEpwS3I3Qy04OTZTNll0SE9kRFNQS2g1NW02RjNyZmtlRHJGc2dvVWdhb3hLZzV3M2RRMUx4aS1YVQ?oc=5",
        "source": "Belfast Telegraph",
@@ -788,13 +918,23 @@
        "new": false
       },
       {
+       "title": "MARKETS LIVE: FTSE 100 pares losses as European chip stocks slide",
+       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVTZXSEQycXhTa0RsRmxwUzRlZ1FaNG5Hbkg3cXFKaFZTNklYM0N5Y1o0Y3A0MXFZQnZyMS1QZUkweWlGeHV2ZmlfS0pKemt4aVFneDVKc0F6WFBxTjVYcGZtdG5nS0xXX2ZVaGlXY01oUGR4bGJwVHRPR1lJZkNKaWRDd1ZlbHVKdGRHWA?oc=5",
+       "source": "Yahoo Finance UK",
+       "summary": "",
+       "time": "2026-12-11T06:40:00+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
        "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
        "source": "BBC News",
        "summary": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
        "time": "2026-12-09T21:02:37+00:00",
        "outlets": 2,
-       "new": false
+       "new": false,
+       "earlier": true
       },
       {
        "title": "FTSE 100 Approaches Record High as Investors Await Federal Reserve Interest Rate Decision",
@@ -803,7 +943,8 @@
        "summary": "",
        "time": "2026-12-09T09:26:16+00:00",
        "outlets": 2,
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "Markets",
@@ -1128,65 +1269,65 @@
        "date": "2026-12-09"
       },
       {
-       "title": "Everything new in Claude this month",
-       "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-11-23",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
+       "source": "Claude on YouTube",
+       "title": "Everything new in Claude this month",
        "video": true,
        "views": 1386589
       },
       {
-       "title": "Claude Duet: Work has a new rhythm",
-       "link": "https://www.youtube.com/watch?v=EGV79NQS7O0",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-12-10",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=EGV79NQS7O0",
+       "source": "Claude on YouTube",
+       "title": "Claude Duet: Work has a new rhythm",
        "video": true,
        "views": 991678
       },
       {
-       "title": "Claude Code Review, explained",
-       "link": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
-       "kind": "",
-       "source": "Claude on YouTube · Building with Claude",
        "date": "2026-12-10",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
+       "source": "Claude on YouTube · Building with Claude",
+       "title": "Claude Code Review, explained",
        "video": true,
        "views": 474277
       },
       {
-       "title": "Lessons from building agents on the Claude Platform",
-       "link": "https://www.youtube.com/watch?v=8Aoq6mJeAXI",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-11-24",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=8Aoq6mJeAXI",
+       "source": "Claude on YouTube",
+       "title": "Lessons from building agents on the Claude Platform",
        "video": true,
        "views": 102845
       },
       {
-       "title": "The Claude founders playbook",
-       "link": "https://www.youtube.com/watch?v=K2IxihMHFZ8",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-11-30",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=K2IxihMHFZ8",
+       "source": "Claude on YouTube",
+       "title": "The Claude founders playbook",
        "video": true,
        "views": 27583
       },
       {
-       "title": "Explaining Claude’s CRISPR-like discovery",
-       "link": "https://www.youtube.com/watch?v=ANcPabMDH14",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-11-23",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=ANcPabMDH14",
+       "source": "Claude on YouTube",
+       "title": "Explaining Claude’s CRISPR-like discovery",
        "video": true,
        "views": 18840
       },
       {
-       "title": "Dance as Waves with Claude",
-       "link": "https://www.youtube.com/watch?v=Fp1P03610wM",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-11-24",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=Fp1P03610wM",
+       "source": "Claude on YouTube",
+       "title": "Dance as Waves with Claude",
        "video": true,
        "views": 9335
       }
@@ -1688,5 +1829,6 @@
    "source": "https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html"
   }
  },
- "recap": null
+ "recap": null,
+ "ai_model": ""
 }
