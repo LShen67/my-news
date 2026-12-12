@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-11",
+ "checked": "2026-12-12",
  "seen": {
   "https://academy.claude.com/courses/ai-capabilities-and-limitations": {
    "found": "",
@@ -551,16 +551,16 @@
    "source": "Claude on YouTube · Building with Claude",
    "title": "Claude Code Review, explained",
    "video": true,
-   "views": 220015
+   "views": 474277
   },
   {
-   "date": "2026-11-11",
+   "date": "2026-12-11",
    "kind": "",
-   "link": "https://www.youtube.com/watch?v=C33hJGt-ySg",
-   "source": "Claude on YouTube · Building with Claude",
-   "title": "Fable 5.2 or Opus? When to use each model in Claude Code",
+   "link": "https://www.youtube.com/watch?v=FGnR--LaNJM",
+   "source": "Claude on YouTube",
+   "title": "Claude Code Review, explained",
    "video": true,
-   "views": 584674
+   "views": 4518
   },
   {
    "date": "2026-12-10",
@@ -569,7 +569,7 @@
    "source": "Claude on YouTube",
    "title": "Claude Duet: Work has a new rhythm",
    "video": true,
-   "views": 10668
+   "views": 39556
   },
   {
    "date": "2026-12-10",
@@ -578,7 +578,7 @@
    "source": "Claude on YouTube",
    "title": "Claude Duet: Work has a new rhythm",
    "video": true,
-   "views": 186139
+   "views": 991678
   },
   {
    "date": "2026-12-10",
@@ -587,7 +587,7 @@
    "source": "Claude on YouTube",
    "title": "Claude Code Review, explained",
    "video": true,
-   "views": 218320
+   "views": 474277
   },
   {
    "date": "2026-11-30",
@@ -596,7 +596,7 @@
    "source": "Claude on YouTube",
    "title": "The Claude founders playbook",
    "video": true,
-   "views": 27292
+   "views": 27583
   },
   {
    "date": "2026-11-24",
@@ -605,7 +605,7 @@
    "source": "Claude on YouTube",
    "title": "Lessons from building agents on the Claude Platform",
    "video": true,
-   "views": 102251
+   "views": 102845
   },
   {
    "date": "2026-11-24",
@@ -614,7 +614,7 @@
    "source": "Claude on YouTube",
    "title": "Dance as Waves with Claude",
    "video": true,
-   "views": 9225
+   "views": 9335
   },
   {
    "date": "2026-11-23",
@@ -623,7 +623,7 @@
    "source": "Claude on YouTube",
    "title": "Explaining Claude’s CRISPR-like discovery",
    "video": true,
-   "views": 18733
+   "views": 18840
   },
   {
    "date": "2026-11-23",
@@ -632,25 +632,7 @@
    "source": "Claude on YouTube",
    "title": "Everything new in Claude this month",
    "video": true,
-   "views": 1355183
-  },
-  {
-   "date": "2026-11-23",
-   "kind": "",
-   "link": "https://www.youtube.com/watch?v=qQ6M5neU2ew",
-   "source": "Claude on YouTube",
-   "title": "Everything new in Claude this month",
-   "video": true,
-   "views": 242914
-  },
-  {
-   "date": "2026-11-18",
-   "kind": "",
-   "link": "https://www.youtube.com/watch?v=t2Zo3YAJdj4",
-   "source": "Claude on YouTube",
-   "title": "Five brand new ways to use Claude at work",
-   "video": true,
-   "views": 860824
+   "views": 1386589
   }
  ]
 }

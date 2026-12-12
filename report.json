@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-11T23:53+00:00",
+ "updated": "2026-12-12T00:23+00:00",
  "sections": [
   {
    "name": "1. AI and credit news",
@@ -29,7 +29,7 @@
        "summary": "",
        "time": "2026-12-10T10:19:34+00:00",
        "outlets": 3,
-       "new": true
+       "new": false
       },
       {
        "title": "Healey: Carry cash in case of AI bank hacks",
@@ -38,7 +38,7 @@
        "summary": "",
        "time": "2026-12-10T18:49:00+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
       },
       {
        "title": "ECB Expands Bank AI Probe as Worry Over Unseen Risks Grows",
@@ -71,7 +71,7 @@
        "summary": "",
        "time": "2026-12-09T12:59:49+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
       },
       {
        "title": "FCA finalises new financial promotion rules for consumer credit",
@@ -156,28 +156,6 @@
        "tag": "Zopa",
        "outlets": 1,
        "new": false
-      },
-      {
-       "title": "Appointment of Mr John Natalizia as a director on 11 November 2026",
-       "link": "",
-       "key": "ch:02558509:MzU1NTQwNzY1OGFkaXF6a2N4",
-       "source": "Companies House · Vanquis Bank Limited",
-       "summary": "AP01",
-       "time": "2026-11-11T12:00:00+00:00",
-       "tag": "Vanquis",
-       "outlets": 1,
-       "new": false
-      },
-      {
-       "title": "Termination of appointment of Ian Michael Brian Mclaughlin as a director on 10 November 2026",
-       "link": "",
-       "key": "ch:02558509:MzU1NTM2MTE5M2FkaXF6a2N4",
-       "source": "Companies House · Vanquis Bank Limited",
-       "summary": "TM01",
-       "time": "2026-11-11T12:00:00+00:00",
-       "tag": "Vanquis",
-       "outlets": 1,
-       "new": false
       }
      ],
      "note": "Last 30 days: director changes for each company; every filing, with links, for Intriva and Fluro.",
@@ -204,7 +182,7 @@
        "time": "2026-12-11T21:12:01+00:00",
        "outlets": 1,
        "tag": "MONY Group",
-       "new": true
+       "new": false
       },
       {
        "title": "Experian Brings Credit Reports to Maybank’s MAE App",
@@ -273,7 +251,7 @@
        "summary": "",
        "time": "2026-12-11T09:32:06+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
       },
       {
        "title": "Pay by Bank Goes Real-Time for Walmart Shoppers via Fiserv",
@@ -382,7 +360,7 @@
        "summary": "Young detective Jim Morrison was shot dead in Covent Garden as he tackled a bag thief in 1991.",
        "time": "2026-12-11T06:18:39+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
       }
      ],
      "name": "Westminster",
@@ -433,7 +411,7 @@
      ],
      "updated": "2026-12-07",
      "ppd": "https://www.gov.uk/guidance/about-the-price-paid-data",
-     "checked": "2026-12-11",
+     "checked": "2026-12-12",
      "name": "Home values (estimated)",
      "type": "home_values"
     },
@@ -444,7 +422,7 @@
      "type": "sales"
     },
     {
-     "checked": "2026-12-11",
+     "checked": "2026-12-12",
      "listings": [
       {
        "place": "Maunsel Street",
@@ -593,7 +571,7 @@
        "summary": "At the risk of stating the obvious, if Everton didn’t squander a lead twice against Fulham, then there would have been no adverse fan reaction.",
        "time": "2026-12-11T15:35:00+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
       },
       {
        "title": "Fulham lose King and Sessegnon for several weeks",
@@ -602,7 +580,7 @@
        "summary": "Josh King and Ryan Sessegnon are facing extended periods on the sidelines after suffering injuries in Fulham's 2-2 draw with Everton on Sunday.",
        "time": "2026-12-11T12:06:00+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
       }
      ],
      "next": {
@@ -807,7 +785,7 @@
        "summary": "",
        "time": "2026-12-11T17:33:23+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
       },
       {
        "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
@@ -825,7 +803,7 @@
        "summary": "",
        "time": "2026-12-09T09:26:16+00:00",
        "outlets": 2,
-       "new": true
+       "new": false
       }
      ],
      "name": "Markets",
@@ -1150,80 +1128,71 @@
        "date": "2026-12-09"
       },
       {
-       "date": "2026-11-23",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
-       "source": "Claude on YouTube",
        "title": "Everything new in Claude this month",
-       "video": true,
-       "views": 1355183
-      },
-      {
-       "date": "2026-11-11",
+       "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
        "kind": "",
-       "link": "https://www.youtube.com/watch?v=C33hJGt-ySg",
-       "source": "Claude on YouTube · Building with Claude",
-       "title": "Fable 5.2 or Opus? When to use each model in Claude Code",
-       "video": true,
-       "views": 584674
-      },
-      {
-       "date": "2026-12-10",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
-       "source": "Claude on YouTube · Building with Claude",
-       "title": "Claude Code Review, explained",
-       "video": true,
-       "views": 220015
-      },
-      {
-       "date": "2026-12-10",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=EGV79NQS7O0",
        "source": "Claude on YouTube",
-       "title": "Claude Duet: Work has a new rhythm",
-       "video": true,
-       "views": 186139
-      },
-      {
-       "date": "2026-11-24",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=8Aoq6mJeAXI",
-       "source": "Claude on YouTube",
-       "title": "Lessons from building agents on the Claude Platform",
-       "video": true,
-       "views": 102251
-      },
-      {
-       "date": "2026-11-30",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=K2IxihMHFZ8",
-       "source": "Claude on YouTube",
-       "title": "The Claude founders playbook",
-       "video": true,
-       "views": 27292
-      },
-      {
        "date": "2026-11-23",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=ANcPabMDH14",
-       "source": "Claude on YouTube",
-       "title": "Explaining Claude’s CRISPR-like discovery",
        "video": true,
-       "views": 18733
+       "views": 1386589
       },
       {
-       "date": "2026-11-24",
+       "title": "Claude Duet: Work has a new rhythm",
+       "link": "https://www.youtube.com/watch?v=EGV79NQS7O0",
        "kind": "",
-       "link": "https://www.youtube.com/watch?v=Fp1P03610wM",
        "source": "Claude on YouTube",
-       "title": "Dance as Waves with Claude",
+       "date": "2026-12-10",
        "video": true,
-       "views": 9225
+       "views": 991678
+      },
+      {
+       "title": "Claude Code Review, explained",
+       "link": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
+       "kind": "",
+       "source": "Claude on YouTube · Building with Claude",
+       "date": "2026-12-10",
+       "video": true,
+       "views": 474277
+      },
+      {
+       "title": "Lessons from building agents on the Claude Platform",
+       "link": "https://www.youtube.com/watch?v=8Aoq6mJeAXI",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-11-24",
+       "video": true,
+       "views": 102845
+      },
+      {
+       "title": "The Claude founders playbook",
+       "link": "https://www.youtube.com/watch?v=K2IxihMHFZ8",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-11-30",
+       "video": true,
+       "views": 27583
+      },
+      {
+       "title": "Explaining Claude’s CRISPR-like discovery",
+       "link": "https://www.youtube.com/watch?v=ANcPabMDH14",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-11-23",
+       "video": true,
+       "views": 18840
+      },
+      {
+       "title": "Dance as Waves with Claude",
+       "link": "https://www.youtube.com/watch?v=Fp1P03610wM",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-11-24",
+       "video": true,
+       "views": 9335
       }
      ],
      "show": 6,
-     "checked": "2026-12-11",
+     "checked": "2026-12-12",
      "name": "New to try",
      "type": "learn_new",
      "tab": "New"
@@ -1372,7 +1341,7 @@
        "time": "2026-12-11T09:59:55+00:00",
        "mins": 4,
        "outlets": 1,
-       "new": true
+       "new": false
       },
       {
        "title": "Innovation Summit 2026: IDEO’s Mike Peng on How to Lead Innovation",
@@ -1711,14 +1680,13 @@
  "kept": [],
  "tips": {
   "claude": {
-   "tip": "Not getting a useful answer? Break the request into smaller steps and give feedback, such as clarifying what you meant or asking for a rewrite.",
-   "source": "https://support.claude.com/en/articles/7996857-my-prompt-isn-t-giving-me-a-helpful-answer"
+   "tip": "A shared chat link is a snapshot: messages you send after sharing stay private unless you unshare and share the chat again.",
+   "source": "https://support.claude.com/en/articles/10593882-share-and-unshare-chats"
   },
   "ai": {
-   "tip": "Keep a human in the loop. The UK Government's AI Playbook says humans should validate any high-risk decisions influenced by AI.",
+   "tip": "AI isn't always the answer. The UK Government's AI Playbook says a problem may sometimes be more easily solved with more established technology.",
    "source": "https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html"
   }
  },
- "recap": null,
- "ai_model": ""
+ "recap": null
 }

@@ -1,0 +1,1692 @@
+{
+ "title": "News",
+ "updated": "2026-12-12T00:23+00:00",
+ "sections": [
+  {
+   "name": "1. AI and credit news",
+   "blocks": [
+    {
+     "items": [
+      {
+       "title": "Anthropic bars Claude use for new methods to break encryption",
+       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd1p4MDMydFNTcGt2WEZaWFA2OW9FbklWbEVHLVhWR0RBMEdVTTNFYktqZXZfbXF2QnA5MFJidUloYi1WQnR3dXVvSkdUaXdFYlJfZVhGRzNINm1RbWR5QXQ2MWRnUjFZLWZzZHZkcHZwWm5hWV9lbEE4dDdFWS0zdlRFclRwTVo3eG85dXdsWTdUUFljdWUtT0NRUjNuMENyTFAxanNhQVM1SW8?oc=5",
+       "source": "Reuters",
+       "summary": "",
+       "time": "2026-12-09T08:53:52+00:00",
+       "outlets": 5,
+       "new": false
+      }
+     ],
+     "name": "Claude",
+     "type": "claude"
+    },
+    {
+     "items": [
+      {
+       "title": "TrueLayer brings Open Banking to AI agents in UK for the first time",
+       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUTg3aks0QTdkUm43YVZlVERoaUlmdnJFNThFT3hnaUl3bUtiaXBMTUQ4dHdwbFdKcF9wNTgxQ3dYa0ZNcGQ0dlBOMWc2ck1nQU9NV25UV1J1LTFnXzFkSUJib0lFYmFPWkZjV3pVcHZvcG9pQXBETDROVGhjMndqWDhLWFFvRE5JX2tHNzJ6WmpWU2hKblNub1JSTmcxNlhPWS1EcHNMcGtaYUN3RHc?oc=5",
+       "source": "Open Banking Expo",
+       "summary": "",
+       "time": "2026-12-10T10:19:34+00:00",
+       "outlets": 3,
+       "new": false
+      },
+      {
+       "title": "Healey: Carry cash in case of AI bank hacks",
+       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNazIyWk01ZE5QSXZaX2pEcVR3aTVmcHBwQVpXUXZnMkpoV2pydkxVYmIxWGNRRWpabEctTGk4WmM0MEoxNEY1eGc5eEo1cEloVzgwRTF0N2hxZWRSODFudUhIM01CWnNJTVBKV3Y1TUxoSjBzenFIa2pseXFZdzctVHhLUWF1QnAxc0I4?oc=5",
+       "source": "The Telegraph",
+       "summary": "",
+       "time": "2026-12-10T18:49:00+00:00",
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "ECB Expands Bank AI Probe as Worry Over Unseen Risks Grows",
+       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRE1XNWg0OTFNQVYwWHdES3BaSi01RTJTcnJTUVZyeVd2SzI5UjhiV2gtUXV4OGRJNndrc09GZzVwRnVqYy02QzF0RWx0a1Itc0I5ZmxMaG5paGVTVzBLZ1pNYUt2aWhGclJEMWxxTFZibVc5YVpMY0hLZzhya1MwMHMwd28wN2lWYTQzV2lfSEhMU2pKOHJZSGx0Yk9VTVFfOHV4VFFYN1psSE9HRlE?oc=5",
+       "source": "Bloomberg.com",
+       "summary": "",
+       "time": "2026-12-10T11:38:52+00:00",
+       "outlets": 1,
+       "new": false
+      }
+     ],
+     "name": "AI in lending & fintech",
+     "type": "feed"
+    },
+    {
+     "items": [
+      {
+       "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
+       "link": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News",
+       "summary": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
+       "time": "2026-12-09T21:05:59+00:00",
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "Impaired credit lending at highest level since 2009",
+       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNkdZN1U0R0xoRFJqajhaUUstM09WMFNrY25MVENWRjl4SFhMWXdBWFE1Njh4bjRNTkV5RzBVYXJzSUludkE4SUV5ZUpNRGRYX08xZVVkUmFRbk5CWlpKMlRJQzFfelUzWHNJeGY0QnBqMmdfc1lqdk1pVmxQSjlsbGJyWmFyeWt5S0ExZC1zYUYwbEIxR05N?oc=5",
+       "source": "Mortgage Strategy",
+       "summary": "",
+       "time": "2026-12-09T12:59:49+00:00",
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "FCA finalises new financial promotion rules for consumer credit",
+       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNU2xDM3ZydFcwS2V0UDlISlViRVVRb29sbFlLamZSdENWLUNmaWtnWDc5Z21rb3N1V1hCLUUyeVJPUktKNTQ1MVQzakNyNHowX2hnU1FITHhKRHYwbjNlcDU3RGxXYkJqUlhtWGk5UzhNZkg5SlBsYWQ2NzdOcjBSektub0pKN2JxdUdiaUdMbHlzblF2Q3hoWFNGRDJ5VlJpZXNCb2NiOTV0dkhMT3JPUg?oc=5",
+       "source": "TLT LLP",
+       "summary": "",
+       "time": "2026-12-09T10:16:03+00:00",
+       "outlets": 1,
+       "new": false
+      }
+     ],
+     "name": "Regulation & consumer credit",
+     "type": "feed"
+    },
+    {
+     "items": [
+      {
+       "title": "Zopa Bank Research: 38% of UK Consumers Ignore Main Bank Benefits as 'Second Account' Demand Rises",
+       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMzlKb1V2VXdGWkJ6U0t2cVpYQnpoYV9JWG9pVTg4NlNNTktOejR4b2lqc25IcGdOaGM4T291LWo0a3BIMkxaTXBHbGtCU192anc5cjRlNXVLanZ6cTJvRWcyRDZDR0lERjdkMmtXVmh1a19sa2liTHctWnVRSWlTOGtuaWRwZXBWdU50eFNTc1dJMnJlYXJoal85clhpaTZn?oc=5",
+       "source": "FF News",
+       "summary": "",
+       "time": "2026-12-09T13:21:38+00:00",
+       "outlets": 1,
+       "tag": "Zopa",
+       "new": false
+      },
+      {
+       "title": "Domain Money Appoints Chris Larkin as VP of Partnerships as Its Partner Network, Including Abound Wealth and Money with Katie, Continues to Grow",
+       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeGlMbFdpQk9zZElsMDBvQ1lhT1FkM3VRUmxScVZzSHFERmZ2NDdXdFZpTEtLaXFtUHo0eUF0V3N6TFV0aGdCQ1lPakI1RVNMNE1RNXFTQmdDZnc0Z0I4WlVQcHdtTVNSQlZUV1ltVlBLMnlGLURFSk5PMkRPVGlaQWdEbEpRRG1PQUFuSjJJajkzOXNTQzVKVmZwVGVGVm81?oc=5",
+       "source": "Yahoo Finance",
+       "summary": "",
+       "time": "2026-12-08T15:00:00+00:00",
+       "outlets": 1,
+       "tag": "Abound",
+       "new": false
+      },
+      {
+       "title": "Monzo Pursues New Funding Round to Accelerate European Expansion",
+       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUS1OYWpOYVVldTJPV0xQZHFoQkEyZFhSMVhOby1aeXlxeU1YSlh1N1lQY25tOVkwRHloaEUtRnFaWHp3NEhMdW9RTS1jWDRjcXNDWXpfTG5Sdm9YWWkyZ2Z3ZGd6ejJSMEpRQkJkOFJmbzVuMWNWTFB0SHFfVjVsRS1JRk9Ma0dQd2RCVHZpNzdkbmt3?oc=5",
+       "source": "NewsAffinity",
+       "summary": "",
+       "time": "2026-12-05T21:03:10+00:00",
+       "outlets": 2,
+       "tag": "Monzo",
+       "new": false
+      },
+      {
+       "title": "Muhammad Mokaev says Revolut sold his Bitcoin a...",
+       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRFJ5b0Nxb2g1SjU4QTUycjljTEVLY1otaUJreDVuaUwyd2VsNjBLc0JXNlZZSWl5cm5hemNQZktsWlo0QzBTMk9qYU1zdVFwUWZOQ19jWEtQOTg0SFlONXQ4X3BKbjRQOU95bnBQQXphY2thUEctQnl6bjk5TWhWdWFSeHJ0UFRna2Zqd3NaeUxrb09iTzZERWl2ZzI?oc=5",
+       "source": "Pluang",
+       "summary": "",
+       "time": "2026-12-08T20:26:24+00:00",
+       "outlets": 4,
+       "tag": "Revolut",
+       "new": false
+      }
+     ],
+     "note": "No news in the last 14 days for: Zable (Lendable), Fluro, 118 118 Money, Capital One UK, Upcredit, Carmoola, Funding Circle, Vanquis, NewDay, Intriva",
+     "name": "Lenders",
+     "type": "companies"
+    },
+    {
+     "items": [
+      {
+       "title": "Termination of appointment of Paul Alexander Cutter as a director on 27 November 2026",
+       "link": "",
+       "key": "ch:10627575:MzU1ODU2MDM0OGFkaXF6a2N4",
+       "source": "Companies House · Zopa Bank Limited",
+       "summary": "TM01",
+       "time": "2026-11-30T12:00:00+00:00",
+       "tag": "Zopa",
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "Termination of appointment of Michael Charles Woodburn as a director on 9 November 2026",
+       "link": "",
+       "key": "ch:10627575:MzU1NzU2MjQ2MWFkaXF6a2N4",
+       "source": "Companies House · Zopa Bank Limited",
+       "summary": "TM01",
+       "time": "2026-11-23T12:00:00+00:00",
+       "tag": "Zopa",
+       "outlets": 1,
+       "new": false
+      }
+     ],
+     "note": "Last 30 days: director changes for each company; every filing, with links, for Intriva and Fluro.",
+     "name": "Companies House filings",
+     "type": "companies_house"
+    },
+    {
+     "items": [
+      {
+       "title": "ClearScore Group Launches D•One Risk Score to Expand Credit Access via Open Banking",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNWpoQUNlUnVHa29GWnh3djNEd0ZhdGdyeFJOcGVjenZSLTFRS2p3MGpjeFdRZWdua3N5WllLZ0MyUE1JZW9QSl80MzdZdzhmUlJRTV9OTXBpV3FBQVRnVFlPcUVkaGlCbDFCRkd2U2NDWXZVblppY25LaVNsQTN1N3pqSEFscGRkRU1vSmtRSlBfRTJ0eWxKOXNia0dqVjhIUWJBWTluTzJJdHlxM1RBbGI1SQ?oc=5",
+       "source": "FF News",
+       "summary": "",
+       "time": "2026-12-09T11:41:36+00:00",
+       "outlets": 2,
+       "tag": "ClearScore",
+       "new": false
+      },
+      {
+       "title": "MONY Group (LSE:MONY) Stock May Be 33% Undervalued Despite Fresh AI Partnership News",
+       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOX1oxRFdCNTUxTEg1a1d6a2RpaC1hUnl0blExdXRsNVVZcVJrN3FreXZpbHh6UnBobE5RRW1pazVMeXcybERPdVhEdGJ0RHJLaHZEQVp2RXA4M0Y4dllLQ0xWQjBoRFp5VDktOEE2UWRlcS1MaUY3OWYxYnZ6SmZIbWVmN1prY25Za3JCVjI3OU1Nb0tv?oc=5",
+       "source": "Yahoo Finance",
+       "summary": "",
+       "time": "2026-12-11T21:12:01+00:00",
+       "outlets": 1,
+       "tag": "MONY Group",
+       "new": false
+      },
+      {
+       "title": "Experian Brings Credit Reports to Maybank’s MAE App",
+       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLUgzWnkwZmNiekE3Ul93Vmw2VFBNSHRCY2w1Nk5wa3Nub3hvNnpjU2xjYWhrczlyYmZwQ2RRdkZlOU1WVGo2MUpMWF84eXJnaS02QkpreXlVQkdtbHlvQmVDZm9mR0R2MHlUMVhWWWptWWpHN09uWXJRU2pNaHF5NmFLS3ZOQ0JKQmFnUXZ6b0xCLUtC?oc=5",
+       "source": "Fintech News Malaysia",
+       "summary": "",
+       "time": "2026-12-08T06:26:11+00:00",
+       "outlets": 2,
+       "tag": "Experian",
+       "new": false
+      },
+      {
+       "title": "Community Football Benefits From EFL & Compare The Market’s Goals For Goals Fund",
+       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcERjYVhTRGVtLXJ2bHo0dXJaVEtyZFBKSURnUUo1VGxORXFPYldIbGJxTnhCUS1MQ2lPdEdmQXM2Si1hanBIS3M4ckVFSmJLaGI2U2pnVEtWTmZuRngwRUFkNEM2b0lnbGtaNWIzNVIxSmpFTTlOQ0lLLVFHT0kxYjZPOFd1bzJ2c3BPVjF1WXMwZmQ1Yml5eDZGRzljSVF1NGt1NkExYW52OHFC?oc=5",
+       "source": "fcbusiness",
+       "summary": "",
+       "time": "2026-12-09T16:33:04+00:00",
+       "outlets": 4,
+       "tag": "Compare the Market",
+       "new": false
+      }
+     ],
+     "note": "No news in the last 14 days for: none",
+     "name": "Price comparison & credit marketplaces",
+     "type": "companies"
+    },
+    {
+     "items": [
+      {
+       "title": "Experian downgraded to 'hold' by Deutsche Bank after strong share price rally",
+       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZHRESFBOU2ZxV1dOSk9vQVZLWkRrS2JfY1lmdU41ZnlJVXl2b0R2QkNmbDhDNi1iV1FoZXEzTkt3WG5Dc0ROa3RWMUJoeEY0c3ZOWnZjMUR1UmI4OFF3T044dWJYdHlvWnZ6dEgzUW5ad3RDY1VPSWdQczFPYnp2NGRWbmRUa2JBaXFNSHpTRlQ?oc=5",
+       "source": "Yahoo Finance UK",
+       "summary": "",
+       "time": "2026-12-10T11:30:00+00:00",
+       "outlets": 2,
+       "new": false
+      },
+      {
+       "title": "Equifax buys Mexico’s Círculo de Crédito for $750M By Investing.com",
+       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWU15ZVBHVHRvTVJSbGZRSmlwOVFLYmV4RFZXMlFTSWFRMkhhVm5EV0xHVDkxeXU4cDRDUjdTOUZYUTVJMllLZ3FCbzJ5emdOQlNwbWR1aFhsWlBYVUhIY0h2RHpjYTRQVGFDMXNsTk5ZODk4S1N6dl9FcWZwMnplWHJzcXJWeXRUMmhUU1Y5QWVDRU5LS0loNkFQQy1aMW83NVdNcWdOUk9pTXYtcVE?oc=5",
+       "source": "Investing.com UK",
+       "summary": "",
+       "time": "2026-12-07T21:22:00+00:00",
+       "outlets": 2,
+       "new": false
+      },
+      {
+       "title": "Equifax at Goldman Sachs conference: mortgage pain, new growth By Investing.com",
+       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUnNfa1gyUGFjODJteHpyckVHb1k1b3l1Zmcxb0w2Z0c3TmlCSUc4Rk1MRGRmOGVDOGZfOExrTmVSOWJmMzRCTVBibjNPekd0SWlwbmVfMU93Ukw0bjZYNUdPQzVhckc2ci15bURVRjNIR3l5c2FhTGcxcDB5d1VZYk93RXVNYVhYZ2p4WTlfdmpCNlJvYkJ0Vi15Z3haeHJjcUI5M3R2U1ktenotenhrYlhDaHRwSUVJVnhSSnNR?oc=5",
+       "source": "Investing.com UK",
+       "summary": "",
+       "time": "2026-12-09T18:10:00+00:00",
+       "outlets": 1,
+       "new": false
+      }
+     ],
+     "name": "Credit bureaus",
+     "type": "feed"
+    },
+    {
+     "items": [
+      {
+       "title": "Open banking-based A2A payments: enabling high-value billing and transactions",
+       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOXy1UTWt4NnBQRlRPbkxlX29taFVBNkFka1liMnFRV3J6RHg5UlM3MlBRWGI3dExkNTl0S3FEVjRVbW9NR2FvdUkyblJGWDVQMEN6eHVhdkEzZXhIYTc5WU8wZ0FWRUU5TFZZcjFPN2R3Zjl2cnJfZjlpQkhreDlVcFlEeF92LUpnZldldGpWenRtWkRfdllJNTJLRGhUa2VFODNVb1M1MUxxcnJ3SThSS1o3cFdOQWp1d0FrMXY4WGI4eV9mQXc?oc=5",
+       "source": "UK Finance",
+       "summary": "",
+       "time": "2026-12-11T09:32:06+00:00",
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "Pay by Bank Goes Real-Time for Walmart Shoppers via Fiserv",
+       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LN1FaQW93cnhncDBfZHNGTm80SWg3MS15LVltZGYtRUJscm9UMDVhM3hSbnFEZFBpSk5TUkRzWURGYW1rYU5ob09pWGc4RnU3MUpWTG1yTnBsZE16UzlWN3NEZUJodGM1ZXYtMVZ4cHNmZ0dERFE?oc=5",
+       "source": "Global Brands Magazine",
+       "summary": "",
+       "time": "2026-12-10T07:36:29+00:00",
+       "outlets": 2,
+       "new": false
+      },
+      {
+       "title": "How Faster Payments and Open Banking Are Cutting Withdrawal Times at UK Online Casinos",
+       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaWdadjdSV1JhazFhV3hoRzhNdmZjRVZaNHZVODZQSWhYbmhVYnllWjRGYW0zMl9idy1wM1JWdGVnekhKenFWSzYwTTh0c3JhR1BHbzVEbjRwVXNkYmpWUEo0Mms4UjBGd2phY3VmbU5xZ0JJU1VkTzdSZWdBZy1saThQZWQ5TGE2bVhJX0tHQk5HVkc1SkFnSF9pazRSNTBjX2NmMUxxYzR0eUthMzY0bDlxOHlMQkgyejhvNGp3?oc=5",
+       "source": "UKTN",
+       "summary": "",
+       "time": "2026-12-10T13:54:25+00:00",
+       "outlets": 1,
+       "new": false
+      }
+     ],
+     "name": "Open banking",
+     "type": "feed"
+    },
+    {
+     "rate": 4.662,
+     "date": "2026-12-10",
+     "change_day_bp": -1.5,
+     "change_month_bp": -10.2,
+     "month_start": "2026-12-01",
+     "source": "Bank of England UK OIS (SONIA) spot curve, 2-year point",
+     "link": "https://www.bankofengland.co.uk/statistics/yield-curves",
+     "name": "2-year swap rate",
+     "type": "swap"
+    },
+    {
+     "rows": [
+      {
+       "name": "Bank Rate",
+       "value": 4.0,
+       "prev": 3.75,
+       "when": "since 5 Nov 2026",
+       "link": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
+      },
+      {
+       "name": "Consumer credit growth",
+       "value": 9.8,
+       "prev": 9.8,
+       "when": "Oct 2026, annual",
+       "link": "https://www.bankofengland.co.uk/statistics/money-and-credit/2026/october-2026"
+      },
+      {
+       "name": "Consumer credit borrowing",
+       "value": 1.9,
+       "prev": null,
+       "unit": "bn",
+       "when": "Oct 2026, net, seasonally adjusted",
+       "link": "https://www.bankofengland.co.uk/statistics/money-and-credit/2026/october-2026"
+      },
+      {
+       "name": "CPI inflation",
+       "value": 3.6,
+       "prev": 3.5,
+       "when": "2026 Oct",
+       "link": "https://www.ons.gov.uk/economy/inflationandpriceindices"
+      },
+      {
+       "name": "Unemployment",
+       "value": 4.6,
+       "prev": 4.7,
+       "when": "2026 Jul-Sep",
+       "link": "https://www.ons.gov.uk/employmentandlabourmarket/peoplenotinwork/unemployment"
+      }
+     ],
+     "name": "UK economy",
+     "type": "economy"
+    }
+   ]
+  },
+  {
+   "name": "2. Local news and house market",
+   "blocks": [
+    {
+     "items": [
+      {
+       "title": "Mayor and Westminster Council at odds over traffic-free Regent St",
+       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92ZXRIdkJVUVc0WE1waE56SjNWRjVWUWlfQXl0UDQ2bTFIYkZQOFphNFZ1ck1KSVpyZlpYTjZRc1ZJSEdfRTBrNTA2SzR2NkllTkk0MUxic19NV0k?oc=5",
+       "source": "BBC",
+       "summary": "",
+       "time": "2026-12-06T08:01:32+00:00",
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "Is Regent Street next for pedestrianisation?",
+       "link": "https://www.bbc.co.uk/news/articles/cqy4jgk72g9do?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News",
+       "summary": "The mayor wants the pedestrianisation of Regent Street to step up a gear, while Westminster Council is more cautious.",
+       "time": "2026-12-06T08:01:32+00:00",
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "New DNA clue could solve officer murder, Met says",
+       "link": "https://www.bbc.co.uk/news/articles/ckregl9nrzr8o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News",
+       "summary": "Young detective Jim Morrison was shot dead in Covent Garden as he tackled a bag thief in 1991.",
+       "time": "2026-12-11T06:18:39+00:00",
+       "outlets": 1,
+       "new": false
+      }
+     ],
+     "name": "Westminster",
+     "type": "feed"
+    },
+    {
+     "items": [],
+     "name": "Nottingham: landlord news",
+     "type": "feed"
+    },
+    {
+     "cfg": "b7e8c8fa765b",
+     "csv": "https://publicdata.landregistry.gov.uk/market-trend-data/house-price-index-data/Average-prices-Property-Type-2026-09.csv",
+     "link": "https://www.gov.uk/government/statistical-data-sets/uk-house-price-index-data-downloads-september-2026",
+     "rows": [
+      {
+       "label": "London home",
+       "pct": 0.2,
+       "annual": -8.0,
+       "area": "Westminster & Inner London terraced houses",
+       "how": "moved with a blend of the Westminster (3-month average) and Inner London terraced-house indices",
+       "annual_of": null,
+       "as_of": "Sep 2026",
+       "range": [
+        -11,
+        11
+       ]
+      },
+      {
+       "label": "Nottingham flat",
+       "pct": 2.9,
+       "annual": -5.1,
+       "area": "Nottingham city-centre (NG1) flats",
+       "how": "moved with an index built from 1,235 resales of Nottingham city-centre (NG1) flats in HM Land Registry's Price Paid Data to 2025, then the official Nottingham flats index since",
+       "annual_of": "Nottingham flats",
+       "as_of": "Sep 2026",
+       "range": [
+        -7,
+        13
+       ],
+       "comps": [
+        {
+         "label": "Based on a same-floor flat sold in 2021",
+         "pct": -0.4
+        }
+       ]
+      }
+     ],
+     "updated": "2026-12-07",
+     "ppd": "https://www.gov.uk/guidance/about-the-price-paid-data",
+     "checked": "2026-12-12",
+     "name": "Home values (estimated)",
+     "type": "home_values"
+    },
+    {
+     "items": [],
+     "checked": "2026-12-10",
+     "name": "Property sold: Maunsel Street & Nottingham One",
+     "type": "sales"
+    },
+    {
+     "checked": "2026-12-12",
+     "listings": [
+      {
+       "place": "Maunsel Street",
+       "id": "20688331",
+       "link": "https://www.onthemarket.com/details/20688331/",
+       "title": "3-bed terraced house",
+       "price": 1900000,
+       "qualifier": "Guide price",
+       "sqft": 1141,
+       "per_sqft": 1665,
+       "agents": [
+        "Knight Frank"
+       ],
+       "epc": "C",
+       "status": "live",
+       "top_floor": false,
+       "found": "",
+       "ids": [
+        "20688331"
+       ]
+      },
+      {
+       "place": "Maunsel Street",
+       "id": "20378330",
+       "link": "https://www.onthemarket.com/details/20378330/",
+       "title": "3-bed terraced house",
+       "price": 1950000,
+       "qualifier": "Guide price",
+       "sqft": 1206,
+       "per_sqft": 1617,
+       "agents": [
+        "Knight Frank"
+       ],
+       "epc": "C",
+       "status": "live",
+       "top_floor": false,
+       "found": "",
+       "ids": [
+        "20378330"
+       ]
+      },
+      {
+       "place": "Maunsel Street",
+       "id": "19842335",
+       "link": "https://www.onthemarket.com/details/19842335/",
+       "title": "3-bed terraced house",
+       "price": 2100000,
+       "qualifier": "Offers in excess of",
+       "sqft": 1365,
+       "per_sqft": 1538,
+       "agents": [
+        "John D Wood & Co",
+        "Knight Frank"
+       ],
+       "epc": "D",
+       "status": "live",
+       "top_floor": false,
+       "found": "",
+       "ids": [
+        "19842335",
+        "19894568"
+       ]
+      }
+     ],
+     "gone": [],
+     "seen": {
+      "20688331": "",
+      "20378330": "",
+      "19842335": "",
+      "19894568": ""
+     },
+     "source": "https://www.onthemarket.com/",
+     "places": [
+      "Maunsel Street",
+      "Nottingham One"
+     ],
+     "name": "On the market: Maunsel Street & Nottingham One",
+     "type": "listings"
+    }
+   ]
+  },
+  {
+   "name": "3. Always-on hobbies",
+   "blocks": [
+    {
+     "items": [
+      {
+       "title": "FIA sets date for McLaren's right of review on Norris Abu Dhabi GP penalty",
+       "link": "https://www.autosport.com/f1/news/fia-sets-date-for-mclarens-right-of-review-on-lando-norris-f1-abu-dhabi-gp-penalty/10881855/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+       "source": "Autosport",
+       "summary": "The FIA has confirmed it has received McLaren's right of review petition regarding Lando Norris' five-second Abu Dhabi Grand Prix penalty and will hold a hearing on Friday 11…",
+       "time": "2026-12-09T17:25:41+00:00",
+       "outlets": 2,
+       "new": false
+      },
+      {
+       "title": "Hamilton: Abu Dhabi GP showed Leclerc and I can race cleanly",
+       "link": "https://www.autosport.com/f1/news/hamilton-abu-dhabi-gp-showed-leclerc-and-i-can-race-cleanly/10881721/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+       "source": "Autosport",
+       "summary": "Lewis Hamilton reckons the Abu Dhabi Grand Prix clearly showed that he can race fairly with his Ferrari Formula 1 team-mate Charles Leclerc, following several clashes in 2026. The…",
+       "time": "2026-12-09T10:06:58+00:00",
+       "outlets": 2,
+       "new": false
+      },
+      {
+       "title": "Wheatley to become Aston Martin team principal",
+       "link": "https://www.bbc.co.uk/sport/formula1/articles/c6vg27eeq3vko?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Sport",
+       "summary": "Aston Martin appoint former Audi team principal Jonathan Wheatley to lead their Formula 1 operations.",
+       "time": "2026-12-10T17:02:49+00:00",
+       "outlets": 3,
+       "new": false
+      }
+     ],
+     "next": null,
+     "standing": {
+      "text": "Drivers' standings after round 23: 1. Antonelli 442 · 2. Verstappen 341 · 3. Russell 294"
+     },
+     "last": {
+      "text": "Last race: Abu Dhabi Grand Prix – 1. Verstappen 2. Piastri 3. Antonelli",
+      "date": "2026-12-06"
+     },
+     "videos": [
+      {
+       "title": "Top 10 Onboards | 2026 Abu Dhabi Grand Prix | Qatar Airways",
+       "link": "https://www.youtube.com/watch?v=tanMSD59hc8",
+       "time": "2026-12-08T15:00:39+00:00",
+       "channel": "FORMULA 1"
+      }
+     ],
+     "video": {
+      "title": "Top 10 Onboards | 2026 Abu Dhabi Grand Prix | Qatar Airways",
+      "link": "https://www.youtube.com/watch?v=tanMSD59hc8",
+      "time": "2026-12-08T15:00:39+00:00",
+      "channel": "FORMULA 1"
+     },
+     "name": "Formula 1",
+     "type": "feed"
+    },
+    {
+     "items": [
+      {
+       "title": "Why did Everton fans boo Moyes after Fulham draw?",
+       "link": "https://www.skysports.com/football/news/12040/13622708/why-everton-fans-were-booing-david-moyes-after-fulham-draw-with-january-transfer-window-on-the-horizon-reporter-notebook",
+       "source": "Sky Sports",
+       "summary": "At the risk of stating the obvious, if Everton didn’t squander a lead twice against Fulham, then there would have been no adverse fan reaction.",
+       "time": "2026-12-11T15:35:00+00:00",
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "Fulham lose King and Sessegnon for several weeks",
+       "link": "https://www.bbc.co.uk/sport/football/articles/cqvg250ejgz3o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Sport",
+       "summary": "Josh King and Ryan Sessegnon are facing extended periods on the sidelines after suffering injuries in Fulham's 2-2 draw with Everton on Sunday.",
+       "time": "2026-12-11T12:06:00+00:00",
+       "outlets": 1,
+       "new": false
+      }
+     ],
+     "next": {
+      "what": "Brentford (H)",
+      "home": "Fulham",
+      "away": "Brentford",
+      "where": "Craven Cottage",
+      "time": "2026-12-12T15:00:00Z"
+     },
+     "standing": {
+      "text": "Premier League: 16th of 20 · 13 pts from 14 games (goal difference -3)"
+     },
+     "last": {
+      "text": "Last: Everton 2–2 Fulham (Drew)",
+      "date": "2026-12-06"
+     },
+     "videos": [
+      {
+       "title": "King Kenny Levels Late 👑 | Everton 2-2 Fulham | Premier League Highlights",
+       "link": "https://www.youtube.com/watch?v=7YsiJuINmYc",
+       "time": "2026-12-06T22:00:14+00:00",
+       "channel": "Fulham FC"
+      },
+      {
+       "title": "Local Derby, Injury Updates, Sell Out  🗣️ | Álvaro Arbeloa Press Conference | Fulham v Brentford",
+       "link": "https://www.youtube.com/watch?v=j4ghlohR4Mg",
+       "time": "2026-12-11T11:22:48+00:00",
+       "channel": "Fulham FC"
+      }
+     ],
+     "video": {
+      "title": "King Kenny Levels Late 👑 | Everton 2-2 Fulham | Premier League Highlights",
+      "link": "https://www.youtube.com/watch?v=7YsiJuINmYc",
+      "time": "2026-12-06T22:00:14+00:00",
+      "channel": "Fulham FC"
+     },
+     "name": "Fulham (men's team)",
+     "type": "feed"
+    }
+   ]
+  },
+  {
+   "name": "4. Short-term interests",
+   "blocks": [
+    {
+     "updated": "2026-12-11T23:53+00:00",
+     "items": [
+      {
+       "id": "smeg-klf03",
+       "name": "Smeg KLF03 1.7L kettle (new, any colour)",
+       "rule": "below",
+       "target": 105,
+       "regular": null,
+       "note": null,
+       "link": "https://pricespy.co.uk/product.php?p=4566568",
+       "best": {
+        "retailer": "Amazon.co.uk",
+        "price": 119.95,
+        "was": null,
+        "delivery": "free delivery",
+        "link": "https://pricespy.co.uk/go-to-shop/1751/offer/B0752SX4N7?client_id=1551",
+        "detail": "50’s Style Jug Kettle, Soft Opening, 360 Swivel Base, Anti-Slip Feet, 300W, 1.7L, Pastel G"
+       },
+       "hits": [],
+       "blocked": [],
+       "errors": [],
+       "checked": "2026-12-11T23:53+00:00",
+       "alerted_price": null,
+       "history": {
+        "2026-11-30": 109.48,
+        "2026-12-01": 109.48,
+        "2026-12-02": 119.0,
+        "2026-12-03": 119.0,
+        "2026-12-04": 119.0,
+        "2026-12-05": 119.95,
+        "2026-12-06": 119.95,
+        "2026-12-07": 119.95,
+        "2026-12-08": 119.95,
+        "2026-12-09": 119.95,
+        "2026-12-10": 119.95,
+        "2026-12-11": 119.95
+       },
+       "low": 109.48,
+       "low_date": "2026-11-30",
+       "week_change": 0.95
+      },
+      {
+       "id": "brompton-p-line",
+       "name": "Brompton P Line folding bike (non-electric, via Cyclescheme)",
+       "rule": "below",
+       "target": 2000,
+       "regular": null,
+       "note": "Cyclescheme certificate ready by 20 Feb 2027 - deals before then are the priority. Only Cyclescheme retailers are checked (Brompton direct, Condor Cycles); used bikes can't be watched automatically.",
+       "link": "https://www.condorcycles.com/collections/brompton-p-line-bikes",
+       "best": {
+        "retailer": "Condor Cycles",
+        "price": 2150.0,
+        "was": 2399.0,
+        "delivery": "delivery: see checkout",
+        "link": "https://www.condorcycles.com/products/brompton-p-line-v2-folding-bike-4-speed",
+        "detail": "Brompton P Line V2 Folding Bike - 4-Speed"
+       },
+       "hits": [],
+       "blocked": [],
+       "errors": [],
+       "checked": "2026-12-11T23:53+00:00",
+       "alerted_price": null,
+       "history": {
+        "2026-11-30": 2399.0,
+        "2026-12-01": 2399.0,
+        "2026-12-02": 2399.0,
+        "2026-12-03": 2399.0,
+        "2026-12-04": 2399.0,
+        "2026-12-05": 2399.0,
+        "2026-12-06": 2399.0,
+        "2026-12-07": 2399.0,
+        "2026-12-08": 2399.0,
+        "2026-12-09": 2399.0,
+        "2026-12-10": 2399.0,
+        "2026-12-11": 2150.0
+       },
+       "low": 2150.0,
+       "low_date": "2026-12-11",
+       "week_change": -249.0
+      },
+      {
+       "id": "reiss-dayton",
+       "name": "Reiss Dayton tailored cotton V-neck, small (navy 3-pack was £78)",
+       "rule": "promotion",
+       "target": null,
+       "regular": 78,
+       "note": null,
+       "link": "https://www.reiss.com/style/sv089064/y60981",
+       "best": null,
+       "hits": [],
+       "blocked": [
+        "Reiss"
+       ],
+       "errors": [],
+       "checked": "2026-12-11T23:53+00:00",
+       "alerted_price": null,
+       "history": {}
+      },
+      {
+       "id": "paul-james-high-v",
+       "name": "Paul James ultra-fine cotton high V-neck, small",
+       "rule": "promotion",
+       "target": null,
+       "regular": 60,
+       "note": null,
+       "link": "https://pauljamesknitwear.com/products/mens-cotton-high-v-neck-knitted-t-shirt",
+       "best": {
+        "retailer": "Paul James Knitwear",
+        "price": 60.0,
+        "was": null,
+        "delivery": "delivery: see checkout",
+        "link": "https://pauljamesknitwear.com/products/mens-cotton-high-v-neck-knitted-t-shirt?variant=45256427634942",
+        "detail": "Mens Ultra Fine Cotton High V Neck Knitted T-Shirt (Blue Melange / S)"
+       },
+       "hits": [],
+       "blocked": [],
+       "errors": [],
+       "checked": "2026-12-11T23:53+00:00",
+       "alerted_price": null,
+       "history": {
+        "2026-11-30": 60.0,
+        "2026-12-01": 60.0,
+        "2026-12-02": 60.0,
+        "2026-12-03": 60.0,
+        "2026-12-04": 60.0,
+        "2026-12-05": 60.0,
+        "2026-12-06": 60.0,
+        "2026-12-07": 60.0,
+        "2026-12-08": 60.0,
+        "2026-12-09": 60.0,
+        "2026-12-10": 60.0,
+        "2026-12-11": 60.0
+       },
+       "low": 60.0,
+       "low_date": "2026-11-30",
+       "week_change": 0.0
+      }
+     ],
+     "name": "Price watch",
+     "type": "watchlist"
+    }
+   ]
+  },
+  {
+   "name": "5. Financial story",
+   "blocks": [
+    {
+     "name": "ETFs & funds",
+     "type": "prices"
+    },
+    {
+     "items": [
+      {
+       "title": "Energy stocks suck life out of FTSE 100 as oil price plummets",
+       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZ3pFWkV5d0lOekl2MlR2WnEyVk5BWG5ycDZOUlA5TXgySTFlTGZSRGYxVHNBeHpTWW5qSzd1RWZrWFhsc0YwQUc3QWNuTDk0RFJ0ZDIybnVnQWh5NmRwNVFHcTBRb3FfeHAwVUV3M1Vad1RQV2JPeTFibzhYeXhsQjlkSG1WWUxNS1kxMzBRNDcxZEpwS3I3Qy04OTZTNll0SE9kRFNQS2g1NW02RjNyZmtlRHJGc2dvVWdhb3hLZzV3M2RRMUx4aS1YVQ?oc=5",
+       "source": "Belfast Telegraph",
+       "summary": "",
+       "time": "2026-12-11T17:33:23+00:00",
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+       "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News",
+       "summary": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
+       "time": "2026-12-09T21:02:37+00:00",
+       "outlets": 2,
+       "new": false
+      },
+      {
+       "title": "FTSE 100 Approaches Record High as Investors Await Federal Reserve Interest Rate Decision",
+       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWV9RYWpneTZMaUVxQXo5UTJDVm5XOUoyMjFKaDJFSm1PaDdsN3ZHd25mbnVvOG5qSlk1MUp0RjhzVHl0cmZSaFFFenFJSnV6NTBNQjF1WjlOSy1yMmlkem1qR0dVZHpCRElhVl9jN2dGeVNnMmpBNjdULWlKYm9XRnBXcFFUWWs?oc=5",
+       "source": "Yahoo Finance UK",
+       "summary": "",
+       "time": "2026-12-09T09:26:16+00:00",
+       "outlets": 2,
+       "new": false
+      }
+     ],
+     "name": "Markets",
+     "type": "feed"
+    }
+   ]
+  },
+  {
+   "name": "6. Learn Claude",
+   "blocks": [
+    {
+     "steps": [
+      {
+       "title": "Refine with follow-ups",
+       "link": "https://academy.claude.com/tutorials/getting-good-at-claude-a-research-backed-curriculum",
+       "kind": "Article",
+       "length": "6 min",
+       "why": "Anthropic found people who refine with follow-ups do better on every other skill.",
+       "tips": [
+        "In Chat, the signature move is iterating: refine with follow-up turns.",
+        "Send one message and leave, and you check almost nothing critically.",
+        "In Claude Code and Cowork, the move is stating the goal clearly first."
+       ],
+       "try": "Let's practise refining an answer. Step 1: in 5 bullets, explain what is driving UK consumer credit demand right now. Step 2: suggest 3 follow-up questions that would make your answer more useful to a credit analyst, then wait for me to pick one. Keep refining until I say the answer is usable. Be direct: short bullets, no fluff.",
+       "check": "Is this response actually usable, or does it need another turn?"
+      },
+      {
+       "title": "Write a clear brief before Claude starts",
+       "link": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices#be-clear-and-direct",
+       "kind": "Guide",
+       "length": "Claude docs",
+       "why": "For agents, the key habit is stating the goal clearly before Claude starts.",
+       "tips": [
+        "Be specific about the output you want.",
+        "Want more than the bare task? Ask for it explicitly.",
+        "Test: would a colleague with little context follow it? If not, Claude won't either."
+       ],
+       "try": "Help me practise writing a clear brief. Here is a vague request: 'Look into the credit market for me.' Rewrite it as a clear brief with: the goal, who it is for, sources to use, output format and length, and how I will judge if it is good. Then list the 3 questions you would ask me before starting. Be direct: short bullets, no fluff.",
+       "check": "Before you use this, ask: what would make it wrong?"
+      }
+     ],
+     "name": "0. The core habit",
+     "type": "learn",
+     "tab": "Core habit"
+    },
+    {
+     "steps": [
+      {
+       "title": "Getting started with Claude",
+       "link": "https://academy.claude.com/tutorials/getting-started-with-claude",
+       "kind": "Tutorial",
+       "length": "5 min",
+       "why": "Your first prompt, then a task using your own files.",
+       "tips": [
+        "Write in plain language; your first prompt needn't be perfect.",
+        "Request unclear? Ask Claude to ask you questions before it starts.",
+        "Ask for the thing you need: an answer, a chart, a deck, a doc or a sheet."
+       ],
+       "try": "I'm new to Claude and work as an analyst in UK consumer credit. Suggest 5 tasks you could help me with this week. For each, give a one-line example prompt I can copy and say what I should check in your answer. Be direct: short bullets, no fluff.",
+       "check": "Check one fact in the answer against the original source."
+      },
+      {
+       "title": "Claude 101",
+       "link": "https://academy.claude.com/courses/claude-101",
+       "kind": "Course",
+       "length": "13 lessons · 2.5 hr",
+       "why": "From prompting to Projects, skills and connected tools.",
+       "tips": [
+        "Three shapes of work: turn by turn, handing work off, building software.",
+        "Use Projects and Skills for context you reuse.",
+        "Connect your tools, company knowledge and the web."
+       ],
+       "try": "Quiz me on using Claude well: ask 5 multiple-choice questions, one at a time, covering prompting, Projects, skills, artifacts and connectors. After each of my answers, explain the right answer in 2 sentences. Be direct: short bullets, no fluff.",
+       "check": "Read the thinking. Does the reasoning hold, or did Claude just sound confident?"
+      },
+      {
+       "title": "Five brand new ways to use Claude at work",
+       "link": "https://www.youtube.com/watch?v=t2Zo3YAJdj4",
+       "kind": "Claude on YouTube",
+       "length": "",
+       "video": true,
+       "why": "Quick tour of new ways to use Claude at work.",
+       "try": "Ask me 3 short questions about my job (I'm an analyst in UK consumer credit). Then suggest one new way to use Claude at work this week, with a ready-to-use prompt and the first step to try. Be direct: short bullets, no fluff.",
+       "check": "Before you use this, ask: what would make it wrong?"
+      }
+     ],
+     "name": "1. Start here",
+     "type": "learn",
+     "tab": "Start here"
+    },
+    {
+     "steps": [
+      {
+       "title": "Compare and analyse competing options",
+       "link": "https://academy.claude.com/use-cases/compare-and-analyze-competing-options",
+       "kind": "Use case",
+       "length": "15 min",
+       "why": "Turn uploaded proposals into a comparison spreadsheet.",
+       "tips": [
+        "Tell Claude what matters for your decision.",
+        "Ask it to flag hidden fees, worrying terms and feature gaps.",
+        "Open the downloaded spreadsheet: it has colour-coding and notes the preview lacks."
+       ],
+       "try": "Compare three £10,000 personal loans for me: A) 7.9% APR over 3 years, no fee; B) 6.9% APR over 5 years, £150 fee; C) 8.4% APR over 2 years, free early repayment. Make a table with the monthly payment, total cost and flexibility, show how you calculated it, and say which suits which borrower. Be direct: short bullets, no fluff.",
+       "check": "Work out one monthly payment yourself before you trust the table."
+      },
+      {
+       "title": "Forecast and scenario modelling",
+       "link": "https://academy.claude.com/use-cases/forecast-scenarios",
+       "kind": "Use case",
+       "length": "10 min",
+       "why": "Three scenarios plus a memo of the assumptions.",
+       "tips": [
+        "Run base, upside and downside in one go, on the same drivers.",
+        "Ask it to list the assumptions it changed, and by how much.",
+        "Add: \"flag anything you're not confident about\"."
+       ],
+       "try": "Build three scenarios (base, upside, downside) for UK unsecured consumer lending over the next 12 months. For each, list the key assumptions (Bank Rate, unemployment, real wages), the expected growth range and a 3-sentence memo. Then tell me which assumption matters most and why. Be direct: short bullets, no fluff.",
+       "check": "Read the thinking. Does the reasoning hold, or did Claude just sound confident?"
+      },
+      {
+       "title": "Claude Whiteboards, Sheets and Data",
+       "link": "https://www.youtube.com/watch?v=YewAJPawE7I",
+       "kind": "Claude on YouTube",
+       "length": "",
+       "video": true,
+       "why": "Launch video for Claude's data and sheets tools.",
+       "try": "Create a small sample table of 12 months of loan applications and approvals for a made-up UK lender (label it as made up), chart the approval rate, and list the 3 things you would investigate first. Be direct: short bullets, no fluff.",
+       "check": "Check one point on the chart against the table."
+      }
+     ],
+     "name": "2. Analysis",
+     "type": "learn",
+     "tab": "Analysis"
+    },
+    {
+     "steps": [
+      {
+       "title": "Delegating your first task in Cowork",
+       "link": "https://academy.claude.com/tutorials/delegating-your-first-task-in-claude-cowork",
+       "kind": "Tutorial",
+       "length": "4 min",
+       "video": true,
+       "why": "Hand Claude a whole task: folders, connectors, review.",
+       "tips": [
+        "Give Claude a folder, then describe the whole task.",
+        "Ask to see the plan first, and adjust it before it starts.",
+        "Check what it flags; redirect anything you want to keep."
+       ],
+       "try": "Help me write a brief for my first delegated task: every Monday, a one-page summary of last week's UK consumer credit news from the FCA and Bank of England websites, with links. Include the goal, sources, format, what to leave out, and how I will check it. Be direct: short bullets, no fluff.",
+       "check": "Before you use this, ask: what would make it wrong?"
+      },
+      {
+       "title": "Introduction to Claude Cowork",
+       "link": "https://academy.claude.com/courses/introduction-to-claude-cowork",
+       "kind": "Course",
+       "length": "14 lessons · 2.5 hr",
+       "why": "Workspaces, context, task loops and plugins.",
+       "tips": [
+        "Set up a working folder, connectors and permission mode first.",
+        "Answer its questions, steer mid-task, then review the result.",
+        "Scheduled tasks for recurring work; skills for repeat processes."
+       ],
+       "try": "Explain the difference between chatting with Claude and delegating a task in Claude Cowork, using two examples from a credit analyst's week. Then suggest which task I should delegate first and why. Be direct: short bullets, no fluff.",
+       "check": "Did the connector pull what you actually needed, or just what was easy to find?"
+      },
+      {
+       "title": "Claude Code 101",
+       "link": "https://www.youtube.com/playlist?list=PLmWCw1CzcFilebjK89WLb5cAvM8K0cLB3",
+       "kind": "YouTube playlist",
+       "length": "9 short videos",
+       "video": true,
+       "why": "Claude Code, the tool that builds these pages.",
+       "tips": [
+        "It works in a loop: gather context, take action, verify results.",
+        "Give it project memory in a CLAUDE.md file.",
+        "Explore, plan, code, commit: let it research before it codes."
+       ],
+       "try": "I'm not a developer. In plain English, explain what Claude Code does and suggest 3 small personal projects I could build with it (for example a news page or a price tracker), from easiest to hardest. Be direct: short bullets, no fluff.",
+       "check": "Before you accept a change, ask Claude what it assumed."
+      },
+      {
+       "title": "Building effective AI agents",
+       "link": "https://www.anthropic.com/research/building-effective-agents",
+       "kind": "Article",
+       "length": "Anthropic",
+       "why": "Start simple: often you don't need an agent at all.",
+       "tips": [
+        "Find the simplest solution; add complexity only when needed.",
+        "Workflows follow set paths; agents direct their own steps.",
+        "Agents trade speed and cost for better results on hard tasks."
+       ],
+       "try": "Using Anthropic's advice in 'Building effective agents', tell me whether each of these needs a single prompt, a fixed workflow or an agent: 1) a weekly credit news digest, 2) a monthly portfolio review, 3) replying to routine customer emails. Explain each choice in 2 sentences. Be direct: short bullets, no fluff.",
+       "check": "Could a single prompt do this? Then you don't need an agent."
+      }
+     ],
+     "name": "3. Agents that do the work",
+     "type": "learn",
+     "tab": "Agents"
+    },
+    {
+     "steps": [
+      {
+       "title": "AI Fluency: Framework and foundations",
+       "link": "https://academy.claude.com/courses/ai-fluency-framework-foundations",
+       "kind": "Course",
+       "length": "14 lessons · 4 hr",
+       "why": "Judge Claude's answers critically and improve them.",
+       "tips": [
+        "The 4Ds: Delegation, Description, Discernment, Diligence.",
+        "Loop: describe, judge the output, refine.",
+        "Diligence: you own the AI-assisted work."
+       ],
+       "try": "Teach me the 4D AI Fluency framework (Delegation, Description, Discernment, Diligence) in under 5 minutes, then give me one short exercise for each D based on work in UK consumer credit. Be direct: short bullets, no fluff.",
+       "check": "Ask Claude what's missing from its answer, then check that yourself."
+      },
+      {
+       "title": "What is sycophancy in AI?",
+       "link": "https://academy.claude.com/tutorials/what-is-sycophancy-in-ai-models",
+       "kind": "Tutorial",
+       "length": "6 min",
+       "why": "How to stop the AI simply agreeing with you.",
+       "tips": [
+        "Sycophancy: telling you what you want to hear, not what's true.",
+        "Use neutral, fact-seeking language; ask for counter-arguments.",
+        "Cross-check trusted sources, rephrase, or start a new chat."
+       ],
+       "try": "I believe UK consumer credit arrears will fall next year. Don't agree with me. Give me the strongest case against my view, the evidence that would prove me wrong, and where I could check it. Be direct: short bullets, no fluff.",
+       "check": "If Claude simply agrees with you, ask for the strongest counter-argument."
+      },
+      {
+       "title": "Intro to Projects",
+       "link": "https://academy.claude.com/tutorials/intro-to-projects",
+       "kind": "Tutorial",
+       "length": "7 min",
+       "why": "Keep your files and instructions together for each topic.",
+       "tips": [
+        "Upload files once; every chat in the project uses them.",
+        "Set tone, expertise level and response style in project instructions.",
+        "Large projects still work: Claude retrieves what it needs."
+       ],
+       "try": "Help me set up a Claude Project for following the UK credit market. Draft the project instructions (under 150 words), suggest which files to add, and give me 3 starter prompts. Be direct: short bullets, no fluff.",
+       "check": "Is your Project feeding Claude the right context, or just more context?"
+      },
+      {
+       "title": "Teach Claude your way of working with skills",
+       "link": "https://academy.claude.com/tutorials/teach-claude-your-way-of-working-using-skills",
+       "kind": "Tutorial",
+       "length": "10 min",
+       "why": "Package how you work so Claude applies it every time.",
+       "tips": [
+        "Package your approach once; Claude applies it when the context matches.",
+        "A good skill names the format, the tone and an example of a good result.",
+        "Write your standards down once instead of repeating them every chat."
+       ],
+       "try": "Interview me one question at a time (5 questions) about how I like reports written: length, tone, structure, charts and sources. Then turn my answers into a short skill Claude can follow every time I ask for a report. Be direct: short bullets, no fluff.",
+       "check": "Test the skill on a case it might get wrong."
+      }
+     ],
+     "name": "4. Build your thinking, get challenged",
+     "type": "learn",
+     "tab": "Thinking"
+    },
+    {
+     "steps": [
+      {
+       "title": "Delegating and scheduling tasks in Cowork",
+       "link": "https://academy.claude.com/tutorials/delegating-and-scheduling-tasks-in-claude-cowork",
+       "kind": "Tutorial",
+       "length": "4 min",
+       "video": true,
+       "why": "Let tasks run on a schedule.",
+       "tips": [
+        "Connect calendar, Slack and email, then ask it to prep you for a call.",
+        "On most plans, scheduled tasks now run in the cloud.",
+        "It matches your existing format, e.g. your agenda's headings."
+       ],
+       "try": "Design a weekly scheduled task for me: every Friday at 4pm, draft a one-page summary of the week's UK consumer credit news with links. Write the full instructions, and list 3 checks I should do before relying on it. Be direct: short bullets, no fluff.",
+       "check": "When did you last check this workflow still produces good work?"
+      },
+      {
+       "title": "Getting started with connectors",
+       "link": "https://academy.claude.com/tutorials/getting-started-with-connectors",
+       "kind": "Tutorial",
+       "length": "4 min",
+       "why": "Link Claude to your calendar, email and other tools.",
+       "tips": [
+        "Add them from Search and tools, then Add connectors.",
+        "Check one works: ask Claude if it can access that tool.",
+        "Open a connector to see, and switch off, each permission."
+       ],
+       "try": "Which connectors (for example calendar, email, files) would help me most as a credit analyst? For each, give one example request and one privacy point to think about before connecting it. Be direct: short bullets, no fluff.",
+       "check": "Did the connector pull what you actually needed, or just what was easy to find?"
+      },
+      {
+       "title": "Quickly prep for your week",
+       "link": "https://academy.claude.com/use-cases/quickly-prep-for-your-week",
+       "kind": "Use case",
+       "length": "15 min",
+       "why": "Plan your week from your calendar and email.",
+       "tips": [
+        "Ask it to find meetings that need prep or where you're deciding.",
+        "Ask where you're overbooked and where you have real focus time.",
+        "Get one page: must-dos, prep, deep-work blocks, email triage."
+       ],
+       "try": "Write me a reusable Monday-morning prompt that turns my calendar and inbox into a prioritised plan for the week, with time blocks for deep work. Include the 2 questions you would ask me before making the plan. Be direct: short bullets, no fluff.",
+       "check": "Compare the plan with your real calendar: did anything important get missed?"
+      }
+     ],
+     "name": "5. Automate responses and reminders",
+     "type": "learn",
+     "tab": "Automate"
+    },
+    {
+     "lessons": [
+      {
+       "title": "AI Fluency for Scientists (beta)",
+       "link": "https://academy.claude.com/courses/ai-fluency-for-scientists",
+       "kind": "Course",
+       "length": "3 hr",
+       "source": "Claude Academy",
+       "date": "2026-12-09"
+      },
+      {
+       "title": "Everything new in Claude this month",
+       "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-11-23",
+       "video": true,
+       "views": 1386589
+      },
+      {
+       "title": "Claude Duet: Work has a new rhythm",
+       "link": "https://www.youtube.com/watch?v=EGV79NQS7O0",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-12-10",
+       "video": true,
+       "views": 991678
+      },
+      {
+       "title": "Claude Code Review, explained",
+       "link": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
+       "kind": "",
+       "source": "Claude on YouTube · Building with Claude",
+       "date": "2026-12-10",
+       "video": true,
+       "views": 474277
+      },
+      {
+       "title": "Lessons from building agents on the Claude Platform",
+       "link": "https://www.youtube.com/watch?v=8Aoq6mJeAXI",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-11-24",
+       "video": true,
+       "views": 102845
+      },
+      {
+       "title": "The Claude founders playbook",
+       "link": "https://www.youtube.com/watch?v=K2IxihMHFZ8",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-11-30",
+       "video": true,
+       "views": 27583
+      },
+      {
+       "title": "Explaining Claude’s CRISPR-like discovery",
+       "link": "https://www.youtube.com/watch?v=ANcPabMDH14",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-11-23",
+       "video": true,
+       "views": 18840
+      },
+      {
+       "title": "Dance as Waves with Claude",
+       "link": "https://www.youtube.com/watch?v=Fp1P03610wM",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-11-24",
+       "video": true,
+       "views": 9335
+      }
+     ],
+     "show": 6,
+     "checked": "2026-12-12",
+     "name": "New to try",
+     "type": "learn_new",
+     "tab": "New"
+    }
+   ]
+  },
+  {
+   "name": "7. Career",
+   "blocks": [
+    {
+     "steps": [
+      {
+       "title": "How people without formal power gain influence",
+       "link": "https://hbr.org/podcast/2026/08/how-people-without-formal-power-gain-influence",
+       "source": "HBR IdeaCast",
+       "kind": "Podcast",
+       "length": "21 min",
+       "why": "Pamela Meyer's five paths to influence without authority, from backchanneler to pulse reader.",
+       "check": "Who decides things you need without reporting to you, and how will you read that room?",
+       "pocketcasts": "https://pca.st/episode/acc04547-e687-4a40-84a9-2675cb4853f2"
+      },
+      {
+       "title": "How to cultivate your \"personal power\" as a leader",
+       "link": "https://hbr.org/podcast/2026/06/how-to-cultivate-your-personal-power-as-a-leader",
+       "source": "HBR On Leadership",
+       "kind": "Podcast",
+       "length": "26 min",
+       "why": "Chris Lipp on power rooted in your values, not your place on the org chart.",
+       "check": "Where does your power come from when the title isn't enough?",
+       "pocketcasts": "https://pca.st/episode/822a1040-5c0d-4153-a413-c06e38321cd8"
+      },
+      {
+       "title": "Finding the person to replace you",
+       "link": "https://coachingforleaders.com/podcast/finding-the-person-to-replace-you-christoff-poppe/",
+       "source": "Coaching for Leaders",
+       "kind": "Podcast",
+       "length": "39 min",
+       "why": "Who will replace you? Three critical questions for succession planning.",
+       "check": "Who could step into your role if you moved up tomorrow?",
+       "pocketcasts": "https://pca.st/episode/a2004834-fead-4e3d-af0b-9a02de54bd38"
+      },
+      {
+       "title": "From the C-suite to the boardroom",
+       "link": "https://omny.fm/shows/inside-the-strategy-room/308-from-the-c-suite-to-the-boardroom-christiana-smith-shi-on-what-it-takes",
+       "source": "McKinsey · Inside the Strategy Room",
+       "kind": "Podcast",
+       "length": "50 min",
+       "why": "A board director of 14+ years on what a board role really involves, for executives considering one.",
+       "check": "Which board would you serve on, and what would you drop to make time for it?",
+       "pocketcasts": "https://pca.st/episode/49121d34-905a-4df1-9459-0ac09f40a427"
+      },
+      {
+       "title": "The new CEO's guide to stakeholder impact",
+       "link": "https://omny.fm/shows/inside-the-strategy-room/299-the-new-ceo-s-guide-to-stakeholder-impact",
+       "source": "McKinsey · Inside the Strategy Room",
+       "kind": "Podcast",
+       "length": "54 min",
+       "why": "Build a stakeholder strategy from day one: a clear narrative, stronger communication, leverage through the top team.",
+       "check": "Which three stakeholders must hear your story first?",
+       "pocketcasts": "https://pca.st/episode/0e79d73d-1d88-407f-8d1f-bc862a9e0b78"
+      }
+     ],
+     "check_label": "Reflect",
+     "up_next": false,
+     "claude_summary": true,
+     "name": "🎧 Podcast picks",
+     "type": "learn",
+     "tab": "🎧 Podcasts"
+    },
+    {
+     "items": [
+      {
+       "title": "Innovation Summit 2026: IDEO’s Mike Peng on How to Lead Innovation",
+       "link": "https://hbr.org/podcast/2026/12/innovation-summit-2026-ideos-mike-peng-on-how-to-lead-innovation",
+       "source": "HBR IdeaCast",
+       "summary": "In this special bonus episode, recorded live at HBR’s Innovation Summit, Mike Peng, CEO of IDEO, talks with Adi Ignatius about how leaders anticipate change, how they empower…",
+       "time": "2026-12-10T11:03:51+00:00",
+       "mins": 25,
+       "outlets": 1,
+       "pocketcasts": "https://pca.st/episode/9f02be01-cbbd-440d-b7e9-c132d1b56f19",
+       "new": false
+      },
+      {
+       "title": "333. Building an always-on strategy",
+       "link": "https://omny.fm/shows/inside-the-strategy-room/333-building-an-always-on-strategy",
+       "source": "Inside the Strategy Room",
+       "summary": "In an increasingly dynamic environment, winning strategists are moving from periodic strategy reviews to continuous, value-focused decision-making. Matt Banholzer , Sebastien…",
+       "time": "2026-12-10T03:09:36+00:00",
+       "mins": 47,
+       "outlets": 1,
+       "pocketcasts": "https://pca.st/episode/a533b9da-3d05-4f3c-9bc3-17732575c129",
+       "new": false
+      },
+      {
+       "title": "812: How AI Can Make You a More Human Leader, with Jonathan Raymond",
+       "link": "https://coachingforleaders.com/podcast/how-ai-can-make-you-a-more-human-leader-jonathan-raymond/",
+       "source": "Coaching for Leaders",
+       "summary": "Jonathan Raymond: Ren Jonathan Raymond is the founder and CEO of Ren , a coach for the conversations that people dread. Jonathan is the author of Good Authority and the creator of…",
+       "time": "2026-12-07T04:00:57+00:00",
+       "mins": 39,
+       "outlets": 1,
+       "pocketcasts": "https://pca.st/episode/3846e63b-7546-481e-bd8e-476fcfcef176",
+       "new": false
+      }
+     ],
+     "name": "🎧 New podcast episodes",
+     "type": "feed",
+     "tab": "🎧 Podcasts",
+     "tab_only": true
+    },
+    {
+     "items": [],
+     "week": "2026-W50",
+     "by": null,
+     "name": "⭐ Suggested this week",
+     "type": "suggestions",
+     "tab": "🆕 New"
+    },
+    {
+     "items": [
+      {
+       "title": "🥂 The Holiday Party Is a Performance Review (Nobody Told You) 🎁",
+       "link": "https://eliterecruiter-newsletter.beehiiv.com/p/the-elite-edge-the-holiday-party-is-a-performance-review",
+       "source": "The Elite Edge",
+       "summary": "Doing The Research For You.",
+       "time": "2026-12-07T12:00:00+00:00",
+       "mins": 8,
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "News round-up: this week in governance",
+       "link": "https://boardagenda.com/2026/12/11/news-round-up-this-week-in-governance-234/",
+       "source": "Board Agenda",
+       "summary": "Manchester City FC ‘breached financial rules 100 times’; Glass Lewis highlights Nvidia board failures; call for cyber action on boards. The post News round-up: this week in…",
+       "time": "2026-12-11T10:02:49+00:00",
+       "mins": 3,
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "Manchester City FC: Why did no one speak up?",
+       "link": "https://boardagenda.com/2026/12/11/manchester-city-fc-why-did-no-one-speak-up/",
+       "source": "Board Agenda",
+       "summary": "The published findings raise questions about corporate governance at the football club, including ineffective board dynamics. The post Manchester City FC: Why did no one speak up?…",
+       "time": "2026-12-11T09:59:55+00:00",
+       "mins": 4,
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "Innovation Summit 2026: IDEO’s Mike Peng on How to Lead Innovation",
+       "link": "https://hbr.org/podcast/2026/12/innovation-summit-2026-ideos-mike-peng-on-how-to-lead-innovation",
+       "source": "HBR IdeaCast",
+       "summary": "In this special bonus episode, recorded live at HBR’s Innovation Summit, Mike Peng, CEO of IDEO, talks with Adi Ignatius about how leaders anticipate change, how they empower…",
+       "time": "2026-12-10T11:03:51+00:00",
+       "mins": 25,
+       "outlets": 1,
+       "pocketcasts": "https://pca.st/episode/9f02be01-cbbd-440d-b7e9-c132d1b56f19",
+       "new": false
+      },
+      {
+       "title": "333. Building an always-on strategy",
+       "link": "https://omny.fm/shows/inside-the-strategy-room/333-building-an-always-on-strategy",
+       "source": "Inside the Strategy Room",
+       "summary": "In an increasingly dynamic environment, winning strategists are moving from periodic strategy reviews to continuous, value-focused decision-making. Matt Banholzer , Sebastien…",
+       "time": "2026-12-10T03:09:36+00:00",
+       "mins": 47,
+       "outlets": 1,
+       "pocketcasts": "https://pca.st/episode/a533b9da-3d05-4f3c-9bc3-17732575c129",
+       "new": false
+      },
+      {
+       "title": "812: How AI Can Make You a More Human Leader, with Jonathan Raymond",
+       "link": "https://coachingforleaders.com/podcast/how-ai-can-make-you-a-more-human-leader-jonathan-raymond/",
+       "source": "Coaching for Leaders",
+       "summary": "Jonathan Raymond: Ren Jonathan Raymond is the founder and CEO of Ren , a coach for the conversations that people dread. Jonathan is the author of Good Authority and the creator of…",
+       "time": "2026-12-07T04:00:57+00:00",
+       "mins": 39,
+       "outlets": 1,
+       "pocketcasts": "https://pca.st/episode/3846e63b-7546-481e-bd8e-476fcfcef176",
+       "new": false
+      }
+     ],
+     "name": "🆕 New this week",
+     "type": "feed",
+     "tab": "🆕 New"
+    },
+    {
+     "steps": [
+      {
+       "title": "The best jobs never hit the job boards (part 1 of 2)",
+       "link": "https://eliterecruiter-newsletter.beehiiv.com/p/vol-2-week-41",
+       "source": "Deepali Vyas · The Elite Edge",
+       "kind": "Newsletter",
+       "length": "~12 min read",
+       "why": "Senior roles are filled from a \"Who do we know?\" list before they're posted. How that list is made, and how to get on it.",
+       "check": "If a C-suite role opened tomorrow, whose \"Who do we know?\" list would you be on?"
+      },
+      {
+       "title": "What to say when you get there (part 2 of 2)",
+       "link": "https://eliterecruiter-newsletter.beehiiv.com/p/vol-2-week-42",
+       "source": "Deepali Vyas · The Elite Edge",
+       "kind": "Newsletter",
+       "length": "~8 min read",
+       "why": "Why most outreach is ignored: it's about you, asks for a job, is too long, has no proof and gets no follow-up.",
+       "check": "Does your last outreach message include one number that proves what you do?"
+      },
+      {
+       "title": "The promotion cycle: it's decided earlier than you think",
+       "link": "https://eliterecruiter-newsletter.beehiiv.com/p/vol-2-week-37",
+       "source": "Deepali Vyas · The Elite Edge",
+       "kind": "Newsletter",
+       "length": "~5 min read",
+       "why": "The room where your title changes is a confirmation room. The decision was made months earlier, in calibration.",
+       "check": "Who will argue for you in the room you're not in, and what evidence will they have?"
+      }
+     ],
+     "check_label": "Reflect",
+     "claude_summary": true,
+     "name": "0. Landing the role",
+     "type": "learn",
+     "tab": "Get there"
+    },
+    {
+     "steps": [
+      {
+       "title": "The $200K professional vs. the $2M executive",
+       "link": "https://eliterecruiter-newsletter.beehiiv.com/p/vol-2-week-39",
+       "source": "Deepali Vyas · The Elite Edge",
+       "kind": "Newsletter",
+       "length": "~6 min read",
+       "why": "Professionals are paid for output, executives for outcomes. A side-by-side table, e.g. make the call at 70% of the data and own it.",
+       "check": "Which column does your calendar say you live in?"
+      },
+      {
+       "title": "Seven transitions good leaders must make",
+       "link": "https://www.imd.org/research-knowledge/articles/seven-transitions-good-leaders-must-make/",
+       "source": "IMD",
+       "kind": "Article",
+       "length": "~7 min read",
+       "why": "Michael Watkins's seven shifts, e.g. specialist to generalist, problem solver to agenda setter.",
+       "check": "Which shift will be hardest for you, and what will you stop doing to make room for it?"
+      },
+      {
+       "title": "Ascending to the C-suite",
+       "link": "https://www.mckinsey.com/featured-insights/leadership/ascending-to-the-c-suite",
+       "source": "McKinsey",
+       "kind": "Article",
+       "why": "A survey of 1,195 C-level executives: more than half say they spent too little time preparing.",
+       "check": "What will you do in the next month to prepare, before the role starts?"
+      }
+     ],
+     "check_label": "Reflect",
+     "claude_summary": true,
+     "name": "1. The shift to enterprise leader",
+     "type": "learn",
+     "tab": "Get there"
+    },
+    {
+     "steps": [
+      {
+       "title": "The seven biggest traps in the first 90 days",
+       "link": "https://www.imd.org/research-knowledge/articles/the-seven-biggest-traps-in-the-first-90-days-and-how-to-avoid-them/",
+       "source": "IMD",
+       "kind": "Article",
+       "length": "~7 min read",
+       "why": "Michael Watkins's list, from not adapting to the culture and coming in with \"the answer\" to attempting too much.",
+       "check": "Which of the seven traps are you most likely to fall into?"
+      },
+      {
+       "title": "How to succeed in your first year as a C-suite executive",
+       "link": "https://www.imd.org/blog/management/first-year-c-suite-executive/",
+       "source": "IMD",
+       "kind": "Article",
+       "length": "~7 min read",
+       "why": "Eight priorities for year one. First: resist the pressure to make immediate changes; listen and learn.",
+       "check": "What will you deliberately not change in your first 90 days?"
+      },
+      {
+       "title": "The first 90 hours: what new CEOs should and shouldn't do",
+       "link": "https://www.library.hbs.edu/working-knowledge/the-first-90-hours-what-new-ceos-should-and-shouldnt-do",
+       "source": "Harvard Business School",
+       "kind": "Article",
+       "length": "~9 min read",
+       "why": "John Quelch: forget the 90-day listening tour. Seven steps for your first 90 hours, and three missteps to avoid.",
+       "check": "What do you want people to say about you after your first two weeks?"
+      }
+     ],
+     "check_label": "Reflect",
+     "claude_summary": true,
+     "name": "2. Your first months",
+     "type": "learn",
+     "tab": "First year"
+    },
+    {
+     "steps": [
+      {
+       "title": "Confident vs. intimidating: the truth about executive presence",
+       "link": "https://eliterecruiter-newsletter.beehiiv.com/p/the-elite-edge-confident-vs-intimidating-the-truth-about-executive-presence",
+       "source": "Deepali Vyas · The Elite Edge",
+       "kind": "Newsletter",
+       "length": "~11 min read",
+       "why": "Confident people leave others feeling seen; intimidating people leave them feeling small. Presence: 67% gravitas, 28% communication, 5% appearance.",
+       "check": "After your last tough meeting, did people leave feeling seen or feeling small?"
+      },
+      {
+       "title": "Improve your executive presence",
+       "link": "https://www.gsb.stanford.edu/insights/improve-your-executive-presence",
+       "source": "Stanford GSB",
+       "kind": "Article",
+       "length": "~8 min read",
+       "why": "Executive presence is about how you control a room, with four tips from Allison Kluger of Stanford GSB.",
+       "check": "In your last big meeting, did you speak in headlines or in detail?"
+      },
+      {
+       "title": "Building executive presence",
+       "link": "https://executive.mit.edu/blog/building-executive-presence-in-todays-workplace.html",
+       "source": "MIT Sloan",
+       "kind": "Article",
+       "length": "~7 min read",
+       "why": "What executive presence is made of, including gravitas: keeping your composure when the stakes are high.",
+       "check": "What do people say about you when you're not in the room, and what do you want them to say?"
+      }
+     ],
+     "check_label": "Reflect",
+     "claude_summary": true,
+     "name": "3. Presence and influence",
+     "type": "learn",
+     "tab": "First year"
+    },
+    {
+     "steps": [
+      {
+       "title": "Writing board papers",
+       "link": "https://www.good-governance.org.uk/publications/insights/writing-board-papers",
+       "source": "Good Governance Institute",
+       "kind": "Article",
+       "length": "~8 min read",
+       "why": "Say whether a paper is for decision, discussion or assurance, and write it in plain English.",
+       "check": "Is your next paper for decision, discussion or assurance, and does its first line say so?"
+      },
+      {
+       "title": "5 costly board pack mistakes, and how to fix them",
+       "link": "https://www.boardintelligence.com/blog/5-costly-board-pack-mistakes-solutions",
+       "source": "Board Intelligence",
+       "kind": "Article",
+       "length": "5 min read",
+       "why": "Data without the insight behind it; packs nearly 300 pages long on average. Each mistake with its fix, and a checklist.",
+       "check": "Does your next paper say what the numbers mean, not just what happened?"
+      },
+      {
+       "title": "Charity board papers: nine tips and one rule",
+       "link": "https://www.icaew.com/technical/charity-community/resources/volunteering-and-governance/charity-board-papers-nine-tips-and-one-rule",
+       "source": "ICAEW",
+       "kind": "Article",
+       "length": "~11 min read",
+       "why": "One NED read the pack on a 30-minute train ride; anything past that was wasted. Brevity is the key.",
+       "check": "Could your board read your whole pack in 30 minutes?"
+      }
+     ],
+     "check_label": "Reflect",
+     "claude_summary": true,
+     "name": "4. Board papers and the boardroom",
+     "type": "learn",
+     "tab": "Boardroom"
+    },
+    {
+     "steps": [
+      {
+       "title": "Being a company director",
+       "link": "https://www.gov.uk/guidance/being-a-company-director",
+       "source": "GOV.UK",
+       "kind": "Guidance",
+       "length": "~7 min read",
+       "why": "Your legal responsibilities as a director, including the seven general duties set out in the Companies Act 2006.",
+       "check": "Which duty would be hardest to show you met if something went wrong?"
+      },
+      {
+       "title": "Senior Managers Regime",
+       "link": "https://www.fca.org.uk/firms/senior-managers-and-certification-regime/senior-managers-regime",
+       "source": "FCA",
+       "kind": "Guidance",
+       "length": "~7 min read",
+       "why": "Every Senior Manager needs a Statement of Responsibilities and has a duty of responsibility under FSMA. It applies to FCA solo-regulated firms too.",
+       "check": "If asked tomorrow, what evidence would show you took reasonable steps in your area?"
+      },
+      {
+       "title": "Consumer Duty board reports: good practice",
+       "link": "https://www.fca.org.uk/publications/good-and-poor-practice/consumer-duty-board-reports-good-practice-and-areas-improvement",
+       "source": "FCA",
+       "kind": "Review",
+       "length": "~27 min read",
+       "why": "The FCA reviewed Consumer Duty board reports from 180 firms: the board shouldn't be a 'rubber stamp', and challenge wasn't always evident.",
+       "check": "Where would a sceptical director push back on your outcomes evidence?"
+      }
+     ],
+     "check_label": "Reflect",
+     "claude_summary": true,
+     "name": "5. Duties and accountability",
+     "type": "learn",
+     "tab": "Boardroom"
+    },
+    {
+     "steps": [
+      {
+       "title": "How to become a non-executive director: 10 tips",
+       "link": "https://nurole.com/news-and-guides/how-to-become-a-non-executive-director",
+       "source": "Nurole",
+       "kind": "Guide",
+       "length": "~13 min read",
+       "why": "Tip 1: confront the brutal facts. Successful applicants make about three applications per role won; over 30% are first-timers.",
+       "check": "For which boards would you be an exceptional fit, not just a good one?"
+      },
+      {
+       "title": "How to secure your first non-executive director role",
+       "link": "https://www.odgers.com/insights/how-to-step-up-to-your-first-non-executive-director-role",
+       "source": "Odgers",
+       "kind": "Article",
+       "length": "~6 min read",
+       "why": "Competitive, but a clear, consistent approach helps. Public sector and charity boards are useful entry points.",
+       "check": "Which charity or public board could give you board experience this year?"
+      },
+      {
+       "title": "Portfolio career isn't one thing",
+       "link": "https://eliterecruiter-newsletter.beehiiv.com/p/vol-2-week-34",
+       "source": "Deepali Vyas · The Elite Edge",
+       "kind": "Newsletter",
+       "length": "~3 min read",
+       "why": "Five lanes, from consulting to advisory. Board seats run on relationships and reputation: you can't cold-pitch your way in.",
+       "check": "Who in your network could put your name forward for a board seat?"
+      }
+     ],
+     "check_label": "Reflect",
+     "claude_summary": true,
+     "name": "6. Getting a board seat",
+     "type": "learn",
+     "tab": "Boardroom"
+    },
+    {
+     "steps": [
+      {
+       "title": "Regulatory Priorities: Consumer finance",
+       "link": "https://www.fca.org.uk/publication/regulatory-priorities/consumer-finance-report.pdf",
+       "source": "FCA",
+       "kind": "Report (PDF)",
+       "length": "~15 min read",
+       "why": "The FCA's priorities for lenders this year: credit that meets needs, support for people in debt, complaints and redress. Replaces the old portfolio letters.",
+       "check": "Which of the three priorities would your board find hardest to evidence?"
+      },
+      {
+       "title": "Motor finance commission redress: action we expect firms to take now",
+       "link": "https://www.fca.org.uk/publication/dear-ceo-letters/motor-finance-action-lenders-brokers.pdf",
+       "source": "FCA · Dear CEO letter",
+       "kind": "Letter (PDF)",
+       "length": "~10 min read",
+       "why": "Prepare now for complaints and a possible redress scheme; motor finance is the UK's second-largest consumer credit market.",
+       "check": "If a redress scheme hit your market, could your firm act before the rules are final?"
+      },
+      {
+       "title": "FCA simplifies supervisory letters",
+       "link": "https://www.fca.org.uk/news/news-stories/fca-simplifies-supervisory-letters",
+       "source": "FCA",
+       "kind": "News",
+       "length": "~1 min read",
+       "why": "Portfolio letters stopped in April 2025 and market reports replace them; Dear CEO letters stay for significant issues that need action.",
+       "check": "Who in your firm reads the FCA's priorities report each year and briefs the board?"
+      }
+     ],
+     "check_label": "Reflect",
+     "claude_summary": true,
+     "name": "7. From the regulator",
+     "type": "learn",
+     "tab": "Boardroom"
+    }
+   ],
+   "screen": "board",
+   "time_filter": [
+    5,
+    15,
+    30
+   ]
+  }
+ ],
+ "kept": [],
+ "tips": {
+  "claude": {
+   "tip": "A shared chat link is a snapshot: messages you send after sharing stay private unless you unshare and share the chat again.",
+   "source": "https://support.claude.com/en/articles/10593882-share-and-unshare-chats"
+  },
+  "ai": {
+   "tip": "AI isn't always the answer. The UK Government's AI Playbook says a problem may sometimes be more easily solved with more established technology.",
+   "source": "https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html"
+  }
+ },
+ "recap": null
+}
