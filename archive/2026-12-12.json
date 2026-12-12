@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-12T22:42+00:00",
+ "updated": "2026-12-12T23:00+00:00",
  "sections": [
   {
    "name": "1. AI and credit news",
@@ -489,7 +489,7 @@
     },
     {
      "items": [],
-     "checked": "2026-12-10",
+     "checked": "2026-12-12",
      "name": "Property sold: Maunsel Street & Nottingham One",
      "type": "sales"
     },
