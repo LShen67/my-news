@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-12T23:00+00:00",
+ "updated": "2026-12-13T22:12+00:00",
  "sections": [
   {
    "name": "1. AI and credit news",
@@ -13,7 +13,7 @@
        "source": "Reuters",
        "summary": "",
        "time": "2026-12-09T08:53:52+00:00",
-       "outlets": 3,
+       "outlets": 5,
        "new": false
       }
      ],
@@ -23,12 +23,12 @@
     {
      "items": [
       {
-       "title": "TrueLayer brings Open Banking to AI agents in UK for the first time",
-       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUTg3aks0QTdkUm43YVZlVERoaUlmdnJFNThFT3hnaUl3bUtiaXBMTUQ4dHdwbFdKcF9wNTgxQ3dYa0ZNcGQ0dlBOMWc2ck1nQU9NV25UV1J1LTFnXzFkSUJib0lFYmFPWkZjV3pVcHZvcG9pQXBETDROVGhjMndqWDhLWFFvRE5JX2tHNzJ6WmpWU2hKblNub1JSTmcxNlhPWS1EcHNMcGtaYUN3RHc?oc=5",
+       "title": "GoCardless brings agentic payments to UK household bills in partnership with AI startup helloBill",
+       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRVFJLVZrRXZIU1k1WWx4cWpRaEttd3prX0ZSWXRwZFRrNk1YbnZTOHFub29aQ0Iybkw5ek1Yc1ZZX3U0UENHSzVhRmFfM0JOYjBWM05aQm13OE10LVRRRUxFTG1abmRXdkpsaVM1NTJ1UmVNZm9rYk92TElYTUJLc196cnc4cDFVRlNDNlVhWDFfbE9DMEtKUnI0NEJyeF9rRlJDU3Z5ai1DZUR2bFE3RDdsUkljTHZfZEliZkk4QVVsS1B3TWgyc0o0WWxSVEtf?oc=5",
        "source": "Open Banking Expo",
        "summary": "",
-       "time": "2026-12-10T10:19:34+00:00",
-       "outlets": 3,
+       "time": "2026-12-09T11:42:46+00:00",
+       "outlets": 2,
        "new": false
       },
       {
@@ -43,7 +43,7 @@
       {
        "title": "ECB Expands Bank AI Probe as Worry Over Unseen Risks Grows",
        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRE1XNWg0OTFNQVYwWHdES3BaSi01RTJTcnJTUVZyeVd2SzI5UjhiV2gtUXV4OGRJNndrc09GZzVwRnVqYy02QzF0RWx0a1Itc0I5ZmxMaG5paGVTVzBLZ1pNYUt2aWhGclJEMWxxTFZibVc5YVpMY0hLZzhya1MwMHMwd28wN2lWYTQzV2lfSEhMU2pKOHJZSGx0Yk9VTVFfOHV4VFFYN1psSE9HRlE?oc=5",
-       "source": "Bloomberg.com",
+       "source": "Bloomberg",
        "summary": "",
        "time": "2026-12-10T11:38:52+00:00",
        "outlets": 1,
@@ -56,22 +56,13 @@
     {
      "items": [
       {
-       "title": "Recycling centre looking to make Christmas more affordable",
-       "link": "https://www.bbc.co.uk/news/articles/c65y1zlv5l9eo?at_medium=RSS&at_campaign=rss",
+       "title": "'Everything seems to be three times dearer' - how to keep Christmas affordable",
+       "link": "https://www.bbc.co.uk/news/articles/ckjwj413jdv5o?at_medium=RSS&at_campaign=rss",
        "source": "BBC News",
-       "summary": "Two containers have been filled with donated toys, and families can also bring their own to swap.",
-       "time": "2026-12-12T07:05:58+00:00",
+       "summary": "Charities say families with limited budgets are being creative and finding cheaper alternatives.",
+       "time": "2026-12-13T07:12:23+00:00",
        "outlets": 1,
        "new": true
-      },
-      {
-       "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
-       "link": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
-       "source": "BBC News",
-       "summary": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
-       "time": "2026-12-09T21:05:59+00:00",
-       "outlets": 1,
-       "new": false
       },
       {
        "title": "Impaired credit lending at highest level since 2009",
@@ -81,6 +72,15 @@
        "time": "2026-12-09T12:59:49+00:00",
        "outlets": 1,
        "new": false
+      },
+      {
+       "title": "FCA finalises new financial promotion rules for consumer credit",
+       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNU2xDM3ZydFcwS2V0UDlISlViRVVRb29sbFlLamZSdENWLUNmaWtnWDc5Z21rb3N1V1hCLUUyeVJPUktKNTQ1MVQzakNyNHowX2hnU1FITHhKRHYwbjNlcDU3RGxXYkJqUlhtWGk5UzhNZkg5SlBsYWQ2NzdOcjBSektub0pKN2JxdUdiaUdMbHlzblF2Q3hoWFNGRDJ5VlJpZXNCb2NiOTV0dkhMT3JPUg?oc=5",
+       "source": "TLT LLP",
+       "summary": "",
+       "time": "2026-12-09T10:16:03+00:00",
+       "outlets": 1,
+       "new": false
       }
      ],
      "name": "Regulation & consumer credit",
@@ -88,16 +88,6 @@
     },
     {
      "items": [
-      {
-       "title": "Zopa Bank Research: 38% of UK Consumers Ignore Main Bank Benefits as 'Second Account' Demand Rises",
-       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMzlKb1V2VXdGWkJ6U0t2cVpYQnpoYV9JWG9pVTg4NlNNTktOejR4b2lqc25IcGdOaGM4T291LWo0a3BIMkxaTXBHbGtCU192anc5cjRlNXVLanZ6cTJvRWcyRDZDR0lERjdkMmtXVmh1a19sa2liTHctWnVRSWlTOGtuaWRwZXBWdU50eFNTc1dJMnJlYXJoal85clhpaTZn?oc=5",
-       "source": "FF News",
-       "summary": "",
-       "time": "2026-12-09T13:21:38+00:00",
-       "outlets": 1,
-       "tag": "Zopa",
-       "new": false
-      },
       {
        "title": "Domain Money Appoints Chris Larkin as VP of Partnerships as Its Partner Network, Including Abound Wealth and Money with Katie, Continues to Grow",
        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeGlMbFdpQk9zZElsMDBvQ1lhT1FkM3VRUmxScVZzSHFERmZ2NDdXdFZpTEtLaXFtUHo0eUF0V3N6TFV0aGdCQ1lPakI1RVNMNE1RNXFTQmdDZnc0Z0I4WlVQcHdtTVNSQlZUV1ltVlBLMnlGLURFSk5PMkRPVGlaQWdEbEpRRG1PQUFuSjJJajkzOXNTQzVKVmZwVGVGVm81?oc=5",
@@ -116,7 +106,7 @@
        "time": "2026-12-10T08:34:36+00:00",
        "outlets": 1,
        "tag": "Monzo",
-       "new": true
+       "new": false
       },
       {
        "title": "Muhammad Mokaev says Revolut sold his Bitcoin a...",
@@ -129,7 +119,7 @@
        "new": false
       }
      ],
-     "note": "No news in the last 14 days for: Zable (Lendable), Fluro, 118 118 Money, Capital One UK, Upcredit, Carmoola, Funding Circle, Vanquis, NewDay, Intriva",
+     "note": "No news in the last 14 days for: Zopa, Zable (Lendable), Fluro, 118 118 Money, Capital One UK, Upcredit, Carmoola, Funding Circle, Vanquis, NewDay, Intriva",
      "name": "Lenders",
      "type": "companies"
     },
@@ -172,17 +162,17 @@
        "time": "2026-12-09T12:01:00+00:00",
        "outlets": 1,
        "tag": "ClearScore",
-       "new": true
+       "new": false
       },
       {
-       "title": "MONY Group (LSE:MONY) Stock May Be 33% Undervalued Despite Fresh AI Partnership News",
-       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOX1oxRFdCNTUxTEg1a1d6a2RpaC1hUnl0blExdXRsNVVZcVJrN3FreXZpbHh6UnBobE5RRW1pazVMeXcybERPdVhEdGJ0RHJLaHZEQVp2RXA4M0Y4dllLQ0xWQjBoRFp5VDktOEE2UWRlcS1MaUY3OWYxYnZ6SmZIbWVmN1prY25Za3JCVjI3OU1Nb0tv?oc=5",
-       "source": "Yahoo Finance",
+       "title": "MONY Group: a 5.4% dividend yield could boost your income portfolio",
+       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4xUXFMekE1NHJMZDFvSTIwNlhSRFFhejBVcmZEZ2x6blVUWVlCVnRmUERyenZMYkJKNmtOZkU0ajRKdjYyZ01vT3dEb2lFWGdKVVhycVRQS1NPaEJKUl85MEtHMUV4M1dLZWtReWVyRWowYXREdXYzMFBlZGw?oc=5",
+       "source": "Yahoo Finance UK",
        "summary": "",
-       "time": "2026-12-11T21:12:01+00:00",
+       "time": "2026-12-13T10:30:00+00:00",
        "outlets": 1,
        "tag": "MONY Group",
-       "new": false
+       "new": true
       },
       {
        "title": "Experian Brings Credit Reports to Maybank’s MAE App",
@@ -218,7 +208,7 @@
        "summary": "",
        "time": "2026-12-12T05:16:42+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
       },
       {
        "title": "Experian downgraded to 'hold' by Deutsche Bank after strong share price rally",
@@ -230,13 +220,13 @@
        "new": false
       },
       {
-       "title": "Experian target raised by RBC as AI growth strengthens outlook",
-       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYkhnTmlGWHJrV3BwVUJYYjd4OTVPNkVaZDByM0xlelRwQzU5TWhtN0s3WXpvNWN4Uzl4VlQ5YS04Tnp3bU00RHpWUE94VVlfeUx4anRtUjRwTmxYNkJuNjAySXFMMmVuaTlJMTlRa1hTT01Sb2FiZWo1c3FnWFBzaUhVWWo?oc=5",
-       "source": "Yahoo Finance UK",
+       "title": "Hargreaves Lansdown TrueIdentity not working? TransUnion's site buckled under demand, and what to do now",
+       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTG53UjlJR1h0cUhYUHhEQ3lxQ1JzV3lkNk5CSmtRNk9aYTR6V0d3VXctMzMyeU14OG1iZGgxZzVhMzF6VFB1dEQzLW9FaEQ5YXpfNGZIUkYtTElZcjZwWTlmTzVRNl9uLUE4Ry1fUmtzWVRVWGVfV045WmlRZ2RmUnI2QnlYYllsYXoxTVVsalZBWm9EMklXSlg1SVBDeUZUWTdnYWZBTQ?oc=5",
+       "source": "Nacionale",
        "summary": "",
-       "time": "2026-12-08T14:30:00+00:00",
+       "time": "2026-12-10T12:58:47+00:00",
        "outlets": 1,
-       "new": false
+       "new": true
       }
      ],
      "name": "Credit bureaus",
@@ -263,11 +253,11 @@
        "new": false
       },
       {
-       "title": "The payout race: how open banking turned casino withdrawals into a fintech battleground",
-       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYjEzakxrZmktemNUZzEtejNLc0JGcDBhbFFQTDljMm5EbE9kY2NNdEpOZnNVUVZUQ2N3M05rWk5hWUVlajZaUFp4X0NYcEt3VXJzZVA5QWxaVGFkdDFqbjVvXzhkcGk5b0pPTWdpNkh6d3dldG1JdjBrZFVidnRIYWZBa0tXV0Q5UGkxV1dJWUxQMlBZUUNtaWRQam9WV2I0NlFubHRhNVZjRmFERFZVTFBLSkdobmI4ODdueQ?oc=5",
-       "source": "BusinessCloud",
+       "title": "Temu integrates TrueLayer Pay by Bank across Europe",
+       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQ1ROYS1UOHdKNEhBSE82VmhMTFY4ZkR5T1d1NnZCekRta2RyaWhxNTBDaW83LU4xeHlPNlFmcTB6SFZvOEJwSUJ4bzQ1SWpfV2hob1V0dmhucGRSVlBWX1U4QXMzMk1peFN0R2EyVU5OS1FQcDk2bGZBeGtRaXBtX29sU1B5SjBtOEoyeFVR?oc=5",
+       "source": "The Fintech Times",
        "summary": "",
-       "time": "2026-12-12T02:10:43+00:00",
+       "time": "2026-12-13T08:02:10+00:00",
        "outlets": 1,
        "new": true
       }
@@ -336,29 +326,29 @@
     {
      "items": [
       {
-       "title": "Mayor and Westminster Council at odds over traffic-free Regent St",
-       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92ZXRIdkJVUVc0WE1waE56SjNWRjVWUWlfQXl0UDQ2bTFIYkZQOFphNFZ1ck1KSVpyZlpYTjZRc1ZJSEdfRTBrNTA2SzR2NkllTkk0MUxic19NV0k?oc=5",
-       "source": "BBC",
-       "summary": "",
-       "time": "2026-12-06T08:01:32+00:00",
-       "outlets": 1,
-       "new": false
-      },
-      {
-       "title": "Is Regent Street next for pedestrianisation?",
-       "link": "https://www.bbc.co.uk/news/articles/cqy4jgk72g9do?at_medium=RSS&at_campaign=rss",
+       "title": "Archbishop of Westminster Richard Moth to become Cardinal",
+       "link": "https://www.bbc.co.uk/news/articles/cmx20zd9qxzlo?at_medium=RSS&at_campaign=rss",
        "source": "BBC News",
-       "summary": "The mayor wants the pedestrianisation of Regent Street to step up a gear, while Westminster Council is more cautious.",
-       "time": "2026-12-06T08:01:32+00:00",
+       "summary": "Richard Moth will be one of seven new cardinals spanning Europe, Africa and the US appointed by Pope Leo.",
+       "time": "2026-12-13T16:14:56+00:00",
        "outlets": 1,
-       "new": false
+       "new": true
       },
       {
-       "title": "London protests LIVE: Tommy Robinson-organised Unite the Kingdom rally comes to a close",
-       "link": "https://www.standard.co.uk/news/london/protests-whitehall-unite-the-kingdom-stand-up-racism-gypsy-b1308761.html",
-       "source": "Evening Standard",
-       "summary": "Metropolitan Police have put in strict conditions as protesters descend on Westminster",
-       "time": "2026-12-12T19:23:50+00:00",
+       "title": "'Severe disruption' warning to all London visitors this weekend as 3 major protests coincide",
+       "link": "https://www.mylondon.news/news/zone-1-news/severe-disruption-warning-london-visitors-35046913",
+       "source": "MyLondon",
+       "summary": "Events organised by Unite the Kingdom, Stand Up To Racism and the Gypsy Traveller League will take place in Westminster on Saturday",
+       "time": "2026-12-12T10:33:45+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
+       "title": "Westminster Council Approves Lawn Watering Limit of Three Days a Week",
+       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeHhRNFVkMFRhR2huMEdHMVNPWEs3eDQtNGQwSUI4MExKRlJUWkhPNXVOOUd5YllfNlU3MW1jNEIyQzhoWGxhSHFHQ0FvUDVJTnowcklWb2dJaS0zMkUtLWFMZmhYVG9Jem43S19lLWl5SktsUTgyd1RyS215aEZnRmJCN0pjTmZrcGNKNzhLRjd1cFFlTC1NTTlLa2kxeGYzUFhvODRn?oc=5",
+       "source": "Wisevoter",
+       "summary": "",
+       "time": "2026-12-08T21:24:00+00:00",
        "outlets": 1,
        "new": true
       }
@@ -411,7 +401,7 @@
      ],
      "updated": "2026-12-07",
      "ppd": "https://www.gov.uk/guidance/about-the-price-paid-data",
-     "checked": "2026-12-12",
+     "checked": "2026-12-13",
      "name": "Home values (estimated)",
      "type": "home_values"
     },
@@ -422,7 +412,7 @@
      "type": "sales"
     },
     {
-     "checked": "2026-12-12",
+     "checked": "2026-12-13",
      "listings": [
       {
        "place": "Maunsel Street",
@@ -516,7 +506,7 @@
        "summary": "The Formula 1 season is particularly long these days – far too long according to many drivers – but that does not stop some of them from venturing outside the pinnacle of…",
        "time": "2026-12-12T14:00:02+00:00",
        "outlets": 2,
-       "new": true
+       "new": false
       },
       {
        "title": "Wheatley to become Aston Martin team principal",
@@ -545,20 +535,6 @@
       "text": "Last race: Abu Dhabi Grand Prix – 1. Verstappen 2. Piastri 3. Antonelli",
       "date": "2026-12-06"
      },
-     "videos": [
-      {
-       "title": "Top 10 Onboards | 2026 Abu Dhabi Grand Prix | Qatar Airways",
-       "link": "https://www.youtube.com/watch?v=tanMSD59hc8",
-       "time": "2026-12-08T15:00:39+00:00",
-       "channel": "FORMULA 1"
-      }
-     ],
-     "video": {
-      "title": "Top 10 Onboards | 2026 Abu Dhabi Grand Prix | Qatar Airways",
-      "link": "https://www.youtube.com/watch?v=tanMSD59hc8",
-      "time": "2026-12-08T15:00:39+00:00",
-      "channel": "FORMULA 1"
-     },
      "name": "Formula 1",
      "type": "feed"
     },
@@ -570,17 +546,17 @@
        "source": "The Guardian",
        "summary": "Brentford’s climb continues. Exponential growth via practical problem solving is proving highly effective while soap operas and dysfunction are played out elsewhere. Keith…",
        "time": "2026-12-12T17:10:08+00:00",
-       "outlets": 2,
-       "new": true
+       "outlets": 1,
+       "new": false
       },
       {
-       "title": "Early goals see Brentford beat persistent Fulham",
-       "link": "https://www.skysports.com/watch/video/13623090/fulham-0-2-brentford-premier-league-highlights",
-       "source": "Sky Sports",
-       "summary": "Highlights from the Premier League match between Fulham and Brentford.",
-       "time": "2026-12-12T17:15:00+00:00",
+       "title": "Fulham lose King and Sessegnon for several weeks",
+       "link": "https://www.bbc.co.uk/sport/football/articles/cqvg250ejgz3o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Sport",
+       "summary": "Josh King and Ryan Sessegnon are facing extended periods on the sidelines after suffering injuries in Fulham's 2-2 draw with Everton on Sunday.",
+       "time": "2026-12-11T12:06:00+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
       }
      ],
      "next": {
@@ -591,11 +567,11 @@
       "time": "2026-12-19T15:00:00Z"
      },
      "standing": {
-      "text": "Premier League: 16th of 20 · 13 pts from 14 games (goal difference -3)"
+      "text": "Premier League: 16th of 20 · 13 pts from 15 games (goal difference -5)"
      },
      "last": {
-      "text": "Last: Everton 2–2 Fulham (Drew)",
-      "date": "2026-12-06"
+      "text": "Last: Fulham 0–2 Brentford (Lost)",
+      "date": "2026-12-12"
      },
      "videos": [
       {
@@ -632,7 +608,7 @@
    "name": "4. Short-term interests",
    "blocks": [
     {
-     "updated": "2026-12-12T22:42+00:00",
+     "updated": "2026-12-13T22:11+00:00",
      "items": [
       {
        "id": "smeg-klf03",
@@ -653,7 +629,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-12T22:42+00:00",
+       "checked": "2026-12-13T22:11+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 109.48,
@@ -668,7 +644,8 @@
         "2026-12-09": 119.95,
         "2026-12-10": 119.95,
         "2026-12-11": 119.95,
-        "2026-12-12": 119.95
+        "2026-12-12": 119.95,
+        "2026-12-13": 119.95
        },
        "low": 109.48,
        "low_date": "2026-11-30",
@@ -693,7 +670,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-12T22:42+00:00",
+       "checked": "2026-12-13T22:11+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 2399.0,
@@ -708,7 +685,8 @@
         "2026-12-09": 2399.0,
         "2026-12-10": 2399.0,
         "2026-12-11": 2150.0,
-        "2026-12-12": 2150.0
+        "2026-12-12": 2150.0,
+        "2026-12-13": 2150.0
        },
        "low": 2150.0,
        "low_date": "2026-12-11",
@@ -728,7 +706,7 @@
         "Reiss"
        ],
        "errors": [],
-       "checked": "2026-12-12T22:42+00:00",
+       "checked": "2026-12-13T22:11+00:00",
        "alerted_price": null,
        "history": {}
       },
@@ -751,7 +729,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-12T22:42+00:00",
+       "checked": "2026-12-13T22:11+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 60.0,
@@ -766,7 +744,8 @@
         "2026-12-09": 60.0,
         "2026-12-10": 60.0,
         "2026-12-11": 60.0,
-        "2026-12-12": 60.0
+        "2026-12-12": 60.0,
+        "2026-12-13": 60.0
        },
        "low": 60.0,
        "low_date": "2026-11-30",
@@ -788,21 +767,12 @@
     {
      "items": [
       {
-       "title": "FTSE 100 ends lower as financial, commodity-linked stocks drag By Reuters",
-       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTkpiZ3oxVHl6ZWNsaHB4UldPVHI5N2dvSnVLZ0VKRGhKT0UyZGpQZWtPbHhvbDBMdXBGbmVFM0NhRUd4UkhrWGhkS0hvNktUMkhQaDRnNkhEbjhPdEdKbE5Jb0J0MzJneWtPaTA4dDJXRUtTeWdBMWphTHpobzR6OHpHVUJoaFY0MzBYX3lxeFpfSmxmT09oQTJWS2pBNThycU1uSW5CSQ?oc=5",
-       "source": "Investing.com",
-       "summary": "",
-       "time": "2026-12-10T23:23:18+00:00",
-       "outlets": 2,
-       "new": false
-      },
-      {
        "title": "Energy stocks suck life out of FTSE 100 as oil price plummets",
        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZ3pFWkV5d0lOekl2MlR2WnEyVk5BWG5ycDZOUlA5TXgySTFlTGZSRGYxVHNBeHpTWW5qSzd1RWZrWFhsc0YwQUc3QWNuTDk0RFJ0ZDIybnVnQWh5NmRwNVFHcTBRb3FfeHAwVUV3M1Vad1RQV2JPeTFibzhYeXhsQjlkSG1WWUxNS1kxMzBRNDcxZEpwS3I3Qy04OTZTNll0SE9kRFNQS2g1NW02RjNyZmtlRHJGc2dvVWdhb3hLZzV3M2RRMUx4aS1YVQ?oc=5",
        "source": "Belfast Telegraph",
        "summary": "",
        "time": "2026-12-11T17:33:23+00:00",
-       "outlets": 1,
+       "outlets": 2,
        "new": false
       },
       {
@@ -811,6 +781,15 @@
        "source": "Yahoo Finance UK",
        "summary": "",
        "time": "2026-12-11T06:40:00+00:00",
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "Should FTSE 100 directors be paid in shares to boost performance?",
+       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUk5PU0ZqWTd5aWxZZGVNVmNIbTN4RGtyME5ISUc0V1ZuODM2eldJVjQtUnVqeEdUeTRSNGVJTndXOUFVSlVUTmN3aURRS0RqVXI5emtVWUFLTXk1cGtvMENxRkhFQW1TU19xY2NwLVZ2Ni1ycnB2MVR0RkNlZWZHNzBlYmNmenlvR2hhd0lzdjFXYzNMUUx3WkNYc1p3M2pOQzFEOVhTWnhQbVdaM054dXIzMWtxSHBUaktmZVh2VDAyRFVDY0gxTEZHY3dERjQ?oc=5",
+       "source": "The Times",
+       "summary": "",
+       "time": "2026-12-13T16:00:00+00:00",
        "outlets": 1,
        "new": true
       }
@@ -1137,71 +1116,71 @@
        "date": "2026-12-09"
       },
       {
-       "date": "2026-11-23",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
-       "source": "Claude on YouTube",
-       "title": "Everything new in Claude this month",
-       "video": true,
-       "views": 1386589
-      },
-      {
-       "date": "2026-12-10",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=EGV79NQS7O0",
-       "source": "Claude on YouTube",
        "title": "Claude Duet: Work has a new rhythm",
-       "video": true,
-       "views": 991678
-      },
-      {
+       "link": "https://www.youtube.com/watch?v=EGV79NQS7O0",
+       "kind": "",
+       "source": "Claude on YouTube",
        "date": "2026-12-10",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
-       "source": "Claude on YouTube · Building with Claude",
-       "title": "Claude Code Review, explained",
        "video": true,
-       "views": 474277
+       "views": 1945974
       },
       {
-       "date": "2026-11-24",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=8Aoq6mJeAXI",
-       "source": "Claude on YouTube",
-       "title": "Lessons from building agents on the Claude Platform",
-       "video": true,
-       "views": 102845
-      },
-      {
-       "date": "2026-11-30",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=K2IxihMHFZ8",
-       "source": "Claude on YouTube",
-       "title": "The Claude founders playbook",
-       "video": true,
-       "views": 27583
-      },
-      {
-       "date": "2026-11-23",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=ANcPabMDH14",
-       "source": "Claude on YouTube",
        "title": "Explaining Claude’s CRISPR-like discovery",
+       "link": "https://www.youtube.com/watch?v=ANcPabMDH14",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-11-23",
        "video": true,
-       "views": 18840
+       "views": 1865910
       },
       {
-       "date": "2026-11-24",
+       "title": "Claude Code Review, explained",
+       "link": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
        "kind": "",
-       "link": "https://www.youtube.com/watch?v=Fp1P03610wM",
-       "source": "Claude on YouTube",
-       "title": "Dance as Waves with Claude",
+       "source": "Claude on YouTube · Building with Claude",
+       "date": "2026-12-10",
        "video": true,
-       "views": 9335
+       "views": 586387
+      },
+      {
+       "title": "How to get the most out of Claude Duet",
+       "link": "https://www.youtube.com/watch?v=GdhaI9s6Unc",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-12-12",
+       "video": true,
+       "views": 194502
+      },
+      {
+       "title": "Lessons from building agents on the Claude Platform",
+       "link": "https://www.youtube.com/watch?v=8Aoq6mJeAXI",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-11-24",
+       "video": true,
+       "views": 103855
+      },
+      {
+       "title": "The Claude founders playbook",
+       "link": "https://www.youtube.com/watch?v=K2IxihMHFZ8",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-11-30",
+       "video": true,
+       "views": 27924
+      },
+      {
+       "title": "Dance as Waves with Claude",
+       "link": "https://www.youtube.com/watch?v=Fp1P03610wM",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-11-24",
+       "video": true,
+       "views": 9468
       }
      ],
      "show": 6,
-     "checked": "2026-12-12",
+     "checked": "2026-12-13",
      "name": "New to try",
      "type": "learn_new",
      "tab": "New"
@@ -1689,14 +1668,74 @@
  "kept": [],
  "tips": {
   "claude": {
-   "tip": "A shared chat link is a snapshot: messages you send after sharing stay private unless you unshare and share the chat again.",
-   "source": "https://support.claude.com/en/articles/10593882-share-and-unshare-chats"
+   "tip": "You can export your conversation history from Settings, then Privacy, on the web or desktop app. A download link arrives by email and expires after 24 hours.",
+   "source": "https://support.claude.com/en/articles/9450526-export-your-claude-data"
   },
   "ai": {
-   "tip": "AI isn't always the answer. The UK Government's AI Playbook says a problem may sometimes be more easily solved with more established technology.",
+   "tip": "Involve legal, compliance and data protection colleagues early when adopting an AI tool at work, as the UK Government's AI Playbook recommends.",
    "source": "https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html"
   }
  },
- "recap": null,
+ "recap": {
+  "items": [
+   {
+    "title": "Monzo Pursues New Funding Round to Accelerate European Expansion",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUS1OYWpOYVVldTJPV0xQZHFoQkEyZFhSMVhOby1aeXlxeU1YSlh1N1lQY25tOVkwRHloaEUtRnFaWHp3NEhMdW9RTS1jWDRjcXNDWXpfTG5Sdm9YWWkyZ2Z3ZGd6ejJSMEpRQkJkOFJmbzVuMWNWTFB0SHFfVjVsRS1JRk9Ma0dQd2RCVHZpNzdkbmt3?oc=5",
+    "source": "NewsAffinity",
+    "summary": "",
+    "time": "2026-12-05T21:03:10+00:00",
+    "outlets": 2,
+    "tag": "Monzo",
+    "new": false,
+    "earlier": true,
+    "box": "Lenders"
+   },
+   {
+    "title": "FIA sets date for McLaren's right of review on Norris Abu Dhabi GP penalty",
+    "link": "https://www.autosport.com/f1/news/fia-sets-date-for-mclarens-right-of-review-on-lando-norris-f1-abu-dhabi-gp-penalty/10881855/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+    "source": "Autosport",
+    "summary": "The FIA has confirmed it has received McLaren's right of review petition regarding Lando Norris' five-second Abu Dhabi Grand Prix penalty and will hold a hearing on Friday 11…",
+    "time": "2026-12-09T17:25:41+00:00",
+    "outlets": 2,
+    "new": false,
+    "earlier": true,
+    "box": "Formula 1"
+   },
+   {
+    "title": "Anthropic bars Claude use for new methods to break encryption",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd1p4MDMydFNTcGt2WEZaWFA2OW9FbklWbEVHLVhWR0RBMEdVTTNFYktqZXZfbXF2QnA5MFJidUloYi1WQnR3dXVvSkdUaXdFYlJfZVhGRzNINm1RbWR5QXQ2MWRnUjFZLWZzZHZkcHZwWm5hWV9lbEE4dDdFWS0zdlRFclRwTVo3eG85dXdsWTdUUFljdWUtT0NRUjNuMENyTFAxanNhQVM1SW8?oc=5",
+    "source": "Reuters",
+    "summary": "",
+    "time": "2026-12-09T08:53:52+00:00",
+    "outlets": 3,
+    "new": false,
+    "box": "Claude"
+   },
+   {
+    "title": "Muhammad Mokaev says Revolut sold his Bitcoin a...",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRFJ5b0Nxb2g1SjU4QTUycjljTEVLY1otaUJreDVuaUwyd2VsNjBLc0JXNlZZSWl5cm5hemNQZktsWlo0QzBTMk9qYU1zdVFwUWZOQ19jWEtQOTg0SFlONXQ4X3BKbjRQOU95bnBQQXphY2thUEctQnl6bjk5TWhWdWFSeHJ0UFRna2Zqd3NaeUxrb09iTzZERWl2ZzI?oc=5",
+    "source": "Pluang",
+    "summary": "",
+    "time": "2026-12-08T20:26:24+00:00",
+    "outlets": 4,
+    "tag": "Revolut",
+    "new": false,
+    "box": "Lenders"
+   },
+   {
+    "title": "Experian Brings Credit Reports to Maybank’s MAE App",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLUgzWnkwZmNiekE3Ul93Vmw2VFBNSHRCY2w1Nk5wa3Nub3hvNnpjU2xjYWhrczlyYmZwQ2RRdkZlOU1WVGo2MUpMWF84eXJnaS02QkpreXlVQkdtbHlvQmVDZm9mR0R2MHlUMVhWWWptWWpHN09uWXJRU2pNaHF5NmFLS3ZOQ0JKQmFnUXZ6b0xCLUtC?oc=5",
+    "source": "Fintech News Malaysia",
+    "summary": "",
+    "time": "2026-12-08T06:26:11+00:00",
+    "outlets": 2,
+    "tag": "Experian",
+    "new": false,
+    "box": "Price comparison & credit marketplaces"
+   }
+  ],
+  "portfolio_week": -2.44,
+  "portfolio_days": 4
+ },
  "ai_model": ""
 }
