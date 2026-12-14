@@ -1581,6 +1581,56 @@
               "length": "54 min",
               "why": "Build a stakeholder strategy from day one: a clear narrative, stronger communication, leverage through the top team.",
               "check": "Which three stakeholders must hear your story first?"
+            },
+            {
+              "title": "What it's really like to start a fintech in 2026",
+              "link": "https://pca.st/episode/a507c2c5-19d7-4be0-a800-41552dd3c854",
+              "source": "11:FS · Fintech Insider",
+              "kind": "Podcast",
+              "length": "42 min",
+              "why": "Two fintech founders on building one now: funding, standing out, AI, infrastructure, and the problems founders don't see coming.",
+              "check": "Which problem at your firm did nobody see coming, and who should have?",
+              "pocketcasts": "https://pca.st/episode/a507c2c5-19d7-4be0-a800-41552dd3c854"
+            },
+            {
+              "title": "Why founders should bet on first-time executives",
+              "link": "https://pca.st/episode/7123ccd0-53fe-44bf-bb80-38057f2f940c",
+              "source": "First Round · In Depth",
+              "kind": "Podcast",
+              "length": "44 min",
+              "why": "Figma's CFO joined as its first finance hire, when the team was about 30 people, and grew into the C-suite: the step changes from IC to CFO.",
+              "check": "As a first-time executive, what would you have to prove in year one?",
+              "pocketcasts": "https://pca.st/episode/7123ccd0-53fe-44bf-bb80-38057f2f940c"
+            },
+            {
+              "title": "How to make or break a COO in the first 90 days",
+              "link": "https://pca.st/episode/cea130dd-fecb-48c8-b403-9c85a045e7bc",
+              "source": "Second in Command",
+              "kind": "Podcast",
+              "length": "47 min",
+              "why": "You.com's COO on why he took the number-two seat at a fast-moving startup, his first 90 days, and the operator work most leaders avoid.",
+              "check": "Which piece of unglamorous operator work are you avoiding right now?",
+              "pocketcasts": "https://pca.st/episode/cea130dd-fecb-48c8-b403-9c85a045e7bc"
+            },
+            {
+              "title": "What makes (or breaks) executive hires",
+              "link": "https://pca.st/episode/aca8c0c0-d1e7-47c1-85f6-102601eca00b",
+              "source": "First Round · In Depth",
+              "kind": "Podcast",
+              "length": "60 min",
+              "why": "A Stripe and Retool product executive on the challenges when companies hire new executives, and the common red flags.",
+              "check": "Which common way executive hires fail is most likely to catch you?",
+              "pocketcasts": "https://pca.st/episode/aca8c0c0-d1e7-47c1-85f6-102601eca00b"
+            },
+            {
+              "title": "Ignoring Silicon Valley advice to build a $3B fintech unicorn",
+              "link": "https://pca.st/episode/e666383c-292e-4197-a5fe-523f8a1089fc",
+              "source": "First Round · In Depth",
+              "kind": "Podcast",
+              "length": "62 min",
+              "why": "Mercury's co-founder and CEO on building a banking platform for startups, and what strong product-market fit feels like.",
+              "check": "What standard advice should your firm ignore, and what's your evidence?",
+              "pocketcasts": "https://pca.st/episode/e666383c-292e-4197-a5fe-523f8a1089fc"
             }
           ],
           "up_next": false
@@ -1590,12 +1640,50 @@
           "tab": "🎧 Podcasts",
           "type": "feed",
           "max_age_days": 21,
-          "limit": 3,
+          "limit": 4,
           "max_per_source": 1,
           "feeds": [
             "https://feeds.feedburner.com/harvardbusiness/ideacast",
             "https://coachingforleaders.com/feed/podcast/",
-            "https://www.omnycontent.com/d/playlist/708664bd-6843-4623-8066-aede00ce0c8a/a7ee33f2-d500-4226-b99c-af04013945d6/36587f70-89f9-4631-ac19-af04013945e0/podcast.rss"
+            "https://www.omnycontent.com/d/playlist/708664bd-6843-4623-8066-aede00ce0c8a/a7ee33f2-d500-4226-b99c-af04013945d6/36587f70-89f9-4631-ac19-af04013945e0/podcast.rss",
+            {
+              "url": "https://feeds.megaphone.fm/FRCH6787238462",
+              "title_topic": [
+                "coo",
+                "cfo",
+                "cmo",
+                "cto",
+                "cpo",
+                "cro",
+                "chief",
+                "founder",
+                "president",
+                "ceo",
+                "exec"
+              ]
+            },
+            {
+              "url": "https://feeds.captivate.fm/secondincommand/",
+              "title_topic": [
+                "coo",
+                "cfo",
+                "cmo",
+                "cto",
+                "cpo",
+                "cro",
+                "chief",
+                "founder",
+                "president",
+                "ceo",
+                "exec"
+              ]
+            },
+            {
+              "url": "https://feeds.megaphone.fm/FS9665566819",
+              "title_topic": [
+                "insights:"
+              ]
+            }
           ],
           "title_topic": [
             "lead",
@@ -1622,6 +1710,18 @@
             "Inside the Strategy Room": {
               "show": "https://pca.st/itunes/1422814215",
               "uuid": "51310b40-8028-0136-7b90-27f978dac4db"
+            },
+            "In Depth": {
+              "show": "https://pca.st/itunes/1535886300",
+              "uuid": "49abd9b0-f1a9-0138-e819-0acc26574db2"
+            },
+            "Second in Command": {
+              "show": "https://pca.st/itunes/1368800817",
+              "uuid": "ee893990-1c2c-0136-c266-7d73a919276a"
+            },
+            "Fintech Insider": {
+              "show": "https://pca.st/itunes/1134439359",
+              "uuid": "90918d60-2cf0-0134-eba6-0d50f522381b"
             }
           },
           "tab_only": true

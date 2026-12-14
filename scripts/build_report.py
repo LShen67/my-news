@@ -101,7 +101,8 @@ NAMES = {"bbc.co.uk/sport": "BBC Sport", "bbci.co.uk/sport": "BBC Sport", "bbci.
          "fca.org.uk": "FCA", "bankofengland": "Bank of England", "moneysavingexpert": "MoneySavingExpert",
          "autosport": "Autosport", "motorsport.com": "Motorsport.com", "theguardian": "The Guardian",
          "skysports": "Sky Sports", "mylondon": "MyLondon", "standard.co.uk": "Evening Standard",
-         "nottinghampost": "Nottingham Post", "landlordtoday": "Landlord Today", "propertyindustryeye": "Property Industry Eye", "football.london": "football.london"}
+         "nottinghampost": "Nottingham Post", "landlordtoday": "Landlord Today", "propertyindustryeye": "Property Industry Eye", "football.london": "football.london",
+         "FRCH6787238462": "In Depth", "captivate.fm/secondincommand": "Second in Command", "FS9665566819": "Fintech Insider"}
 
 
 def source_name(url, channel=""):
