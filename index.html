@@ -1340,7 +1340,7 @@
       var bl2 = '', bfToday = bf.date === new Date().toISOString().slice(0, 10);
       for (var bi = 0; bi < bf.bullets.length; bi++) { bl2 += '<li>' + esc(bf.bullets[bi]) + '</li>'; }
       bb.innerHTML = '<h3>' + (bfToday ? 'Today' : esc(day(bf.date))) + ' in 60 seconds</h3><ul>' + bl2 + '</ul><p class="ai-note">' +
-        (bf.by === 'headlines' ? 'the day\'s top headlines (most-covered first) · the AI briefing couldn\'t run' :
+        (bf.by === 'headlines' ? 'the day\'s most-covered headlines, no AI involved' :
           'AI · ' + esc(who(bf.by)) + ' · from today\'s headlines · may contain errors') + '</p>';
       bb.style.display = 'block';
     } else { bb.style.display = 'none'; }
