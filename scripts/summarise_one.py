@@ -68,7 +68,7 @@ def main():
     with open("report.json", "w", encoding="utf-8") as f:
         json.dump(report, f, indent=1, ensure_ascii=False)
     by = result.get("by", "")
-    who = "Claude" if "claude" in by else "Gemini" if "gemini" in by else ("%s (GitHub Models)" % by.split("/")[-1]) if by else "AI"
+    who = "Claude" if "claude" in by else "Gemini" if "gemini" in by else (by or "AI")
     reply("**%s**\n\n%s\n\n_AI summary by %s, %s. Check the article before relying on it._\n\n%s\n\nIt will also show on the report in a minute or two."
           % (item["title"], "\n".join("- " + b for b in result["bullets"]), who,
              "from the article" if result["via"] == "article" else "from a web search for this story", link))

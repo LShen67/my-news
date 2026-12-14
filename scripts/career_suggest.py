@@ -75,11 +75,6 @@ def ask_model(text):
                     return out, m
             except Exception as e:  # 402 = the Gemini account needs billing; 429 = quota for now
                 print("  %s failed: %s %s" % (m, type(e).__name__, getattr(e, "code", "")))
-    import github_models
-    if github_models.available():
-        out, m = github_models.ask(INSTRUCTIONS, text)
-        if out:
-            return out, m
     return None, None
 
 

@@ -16,7 +16,6 @@ import urllib.error
 import urllib.request
 
 import claude_backup
-import github_models
 
 API = "https://generativelanguage.googleapis.com/v1beta"
 KEY = os.environ.get("GEMINI_API_KEY", "")
@@ -264,13 +263,10 @@ def setup():
             except Exception as e:
                 print("  %s not available now (%s)" % (m, getattr(e, "code", type(e).__name__)))
     if state["gemini_dead"]:
-        if claude_backup.available():
-            print("Gemini unavailable; using Claude (%s)" % claude_backup.MODEL)
-        elif github_models.available():
-            print("Gemini and Claude unavailable; using GitHub Models")
-        else:
-            print("No Gemini model is answering, no Claude key and no GitHub token.")
+        if not claude_backup.available():
+            print("No Gemini model is answering and no Claude key.")
             return None
+        print("Gemini unavailable; using Claude (%s)" % claude_backup.MODEL)
     return state, models
 
 
@@ -280,14 +276,6 @@ def story_summary(state, models, item):
         state,
         lambda: summarise(models, item["title"], item, fn=article_summary),
         lambda: claude_backup.article(ARTICLE_INSTRUCTIONS, item, article_text(item["link"])))
-    if not result and github_models.available():
-        text = article_text(item["link"])
-        if text:
-            out, gh_model = github_models.ask(ARTICLE_INSTRUCTIONS, "Headline: %s\nSource: %s\n\nArticle text:\n%s"
-                                              % (item["title"], item.get("source", ""), text))
-            bl = claude_backup.bullets_from(out)
-            if bl:
-                model, result = gh_model, {"bullets": bl, "via": "article"}
     if result:
         result["by"] = model
     return model, result
@@ -327,10 +315,6 @@ def main():
             model = claude_backup.MODEL if bullets else None
         except Exception as e:
             print("Claude briefing failed:", type(e).__name__, str(e)[:200])
-    if not bullets and github_models.available():
-        out, gh_model = github_models.ask(DAILY_INSTRUCTIONS, "Today's headlines:\n" + text)
-        bullets = claude_backup.bullets_from(out)
-        model = gh_model if bullets else None
     if not bullets:  # no AI service worked: the day's top headlines instead, and a later run retries the AI
         bullets = top_headlines(report)
         model = "headlines"
