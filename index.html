@@ -1218,6 +1218,49 @@
     if (gl) { gl.getElementsByTagName('b')[0].innerHTML = String(n); gl.getElementsByTagName('span')[0].innerHTML = n === 1 ? 'new story' : 'new stories'; }
   }
   var NET = 'ok';  // 'wait' while today's report loads over the network, 'fail' if it couldn't
+  // Fresh news on open: GitHub sometimes delays or drops the hourly build, so when the report is over an hour old
+  // the app asks GitHub to rebuild it now. Needs a token that can run this repository's Actions; it stays in this browser.
+  // 'sync' = use the sync token (add "Actions: Read and write" for my-news to it on GitHub).
+  var BUILD_TOKEN = '', BUILD_ASKED = 0, BUILD_MSG = '', BUILD_POLLS = 0, BUILD_REPO = 'LShen67/my-news';
+  try { BUILD_TOKEN = localStorage.getItem('mynews.buildtoken') || ''; BUILD_ASKED = +localStorage.getItem('mynews.buildasked') || 0; } catch (e) {}
+  function staleNews() { var t = SHOWN && parseIso(SHOWN.updated); return !!t && new Date().getTime() - t > 60 * 60 * 1000; }
+  function buildToken() { return BUILD_TOKEN === 'sync' ? (SYNC && SYNC.token) || '' : BUILD_TOKEN; }
+  function pollFresh() {  // the build takes a few minutes: look for the new report every minute (up to 12 times)
+    if (!staleNews()) { BUILD_MSG = ''; statusLine(); return; }
+    if (BUILD_POLLS++ >= 12) { BUILD_MSG = ''; statusLine(); return; }
+    refresh(0);
+    setTimeout(pollFresh, 60 * 1000);
+  }
+  function maybeRebuild(force) {
+    var now = new Date().getTime(), tok = buildToken();
+    if (!MODERN || VIEW_DATE || !tok || !staleNews() || (!force && now - BUILD_ASKED < 20 * 60 * 1000)) { return; }
+    BUILD_ASKED = now;
+    try { localStorage.setItem('mynews.buildasked', String(now)); } catch (e) {}
+    var x = new XMLHttpRequest();
+    x.open('POST', 'https://api.github.com/repos/' + BUILD_REPO + '/actions/workflows/news.yml/dispatches', true);
+    x.setRequestHeader('Accept', 'application/vnd.github+json');
+    x.setRequestHeader('Authorization', 'Bearer ' + tok);
+    x.setRequestHeader('Content-Type', 'application/json');
+    x.onreadystatechange = function () {
+      if (x.readyState !== 4) { return; }
+      if (x.status === 204) { BUILD_MSG = 'fresh news on its way (a few minutes)'; BUILD_POLLS = 0; setTimeout(pollFresh, 90 * 1000); }
+      else if (x.status === 401 || x.status === 403 || x.status === 404) { BUILD_MSG = 'auto-update: the token can\'t start builds'; BUILD_ASKED = 0; }
+      else { BUILD_MSG = ''; }
+      statusLine();
+    };
+    x.send(JSON.stringify({ ref: 'main' }));
+  }
+  function autoBuildOn() {
+    var t = window.prompt('Auto-update: paste a GitHub token that can run the my-news Actions (fine-grained token, repository my-news, permission "Actions: Read and write"; see the README). ' +
+      (SYNC ? 'Or leave it empty to use your sync token after adding that permission to it. ' : '') + 'It stays in this browser.', '');
+    if (t === null) { return; }
+    t = t.replace(/\s/g, '');
+    if (!t && !SYNC) { return; }
+    BUILD_TOKEN = t || 'sync';
+    try { localStorage.setItem('mynews.buildtoken', BUILD_TOKEN); } catch (e) {}
+    BUILD_MSG = '';
+    maybeRebuild(true);
+  }
   function statusLine() {
     var rt = document.documentElement;
     rt.className = rt.className.replace(/\s*\bloading\b/g, '') + (NET === 'wait' ? ' loading' : '');
@@ -1226,7 +1269,9 @@
     var now = new Date();
     $('updated').innerHTML = DAYS[now.getDay()] + ' ' + now.getDate() + ' ' + MON[now.getMonth()] + ' · report built ' + ago(SHOWN.updated) +
       (NET === 'wait' ? ' · updating…' : NET === 'fail' ? ' · saved copy, no connection' : navigator.onLine === false ? ' · offline copy' : '') +
-      (MODERN && NET !== 'wait' ? ' · ↻' : '');
+      (MODERN && NET !== 'wait' ? ' · ↻' : '') +
+      (BUILD_MSG ? ' · <b>' + esc(BUILD_MSG) + '</b>' + (/can't/.test(BUILD_MSG) ? ' · <a href="#" data-autobuild="1">fix</a>' : '') :
+        MODERN && !buildToken() && staleNews() ? ' · <a href="#" data-autobuild="1">turn on auto-update</a>' : '');
   }
   if (window.addEventListener) {
     window.addEventListener('hashchange', function () {
@@ -1241,6 +1286,7 @@
   var SYNCED_ONCE = false, AREA_LINKED = false;  // AREA_LINKED: the ?area= in the address was applied (only once)
   function show(data) {
     if (!SYNCED_ONCE) { SYNCED_ONCE = true; setTimeout(syncNow, 300); }
+    setTimeout(function () { maybeRebuild(); }, 800);  // news over an hour old: ask GitHub for a fresh build (at most every 20 min)
     SHOWN = data;
     SEC_SCREEN = [];
     aiCount = 0;
@@ -1713,7 +1759,7 @@
     load();
   }
   if (document.addEventListener) {
-    document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') { refresh(10 * 60 * 1000); syncNow(); } });
+    document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') { refresh(10 * 60 * 1000); syncNow(); maybeRebuild(); } });
     window.addEventListener('pageshow', function (e) { if (e.persisted) { refresh(10 * 60 * 1000); } });
     window.addEventListener('online', function () { if (NET === 'fail') { refresh(0); } });
   }
@@ -1986,7 +2032,12 @@
     $('q').oninput = function () { var v = this.value; clearTimeout(searchTimer); searchTimer = setTimeout(function () { runSearch(v); }, 250); };
   }
   // Refresh by hand: tap the "report built … ago" line, or the ↻ button in the app
-  $('updated').onclick = $('refreshBtn').onclick = function () { refresh(0); };
+  $('updated').onclick = function (e) {
+    var t = (e || window.event).target || (e || window.event).srcElement;
+    if (t && t.getAttribute && t.getAttribute('data-autobuild')) { if (e && e.preventDefault) { e.preventDefault(); } autoBuildOn(); return; }
+    refresh(0); maybeRebuild(true);
+  };
+  $('refreshBtn').onclick = function () { refresh(0); maybeRebuild(true); };
   // Search from any screen in the app: the search box opens as a panel over the current screen
   function closeSearch() { var r = document.documentElement; r.className = r.className.replace(/\s*\bsearching\b/g, ''); }
   $('searchBtn').onclick = function () {

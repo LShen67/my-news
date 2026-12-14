@@ -39,6 +39,14 @@ A personal daily report: <https://lshen67.github.io/my-news/>
 - `scripts/summarise.py`: adds a short AI summary to each news box using Google Gemini (needs the `GEMINI_API_KEY` repository secret from Google AI Studio; skipped without it; optional `GEMINI_MODEL` variable pins a model). If Gemini is unavailable or out of quota, `scripts/claude_backup.py` takes over using the Claude API (needs the `ANTHROPIC_API_KEY` secret). The page shows a "Section summary" button per box (made each morning). Each story has a "✦ Claude" link (iPad/modern browsers only) that opens Claude with a ready-made prompt for a 3-bullet summary with source links; it runs on your own free account there, so no API key or quota is used. The older GitHub-issue route (`summary-request.yml`, `scripts/summarise_one.py`, `summaries_cache.json`) is still in the repo; cached summaries still show as "Summary".
 - `index.html`: the page (works on modern browsers and the Kindle browser).
 
+## Fresh news on open (auto-update)
+
+GitHub sometimes delays or drops the hourly build (scheduled runs can be late or skipped when GitHub is busy), so the app can ask for a build itself: when you open it, come back to it, tap ↻ or tap the status line and the news is **over an hour old**, it starts the build on GitHub and picks up the fresh news a few minutes later ("fresh news on its way"). It asks at most once every 20 minutes per device.
+
+- **Turn it on** on each device: when the news is over an hour old, the status line shows **turn on auto-update**. Tap it and paste a GitHub token that can run this repository's Actions: a fine-grained token with access to **my-news only** and the permission **Actions: Read and write** (that's what starting a workflow needs). If you already use sync, you can add that permission and repository to your sync token on GitHub instead and leave the box empty.
+- The token stays in that browser (`localStorage`), never in the repository or the website. If it stops working, the status line says so with a **fix** link.
+- The hourly GitHub schedule still runs as before; this only fills the gaps.
+
 ## Sync across devices
 
 What you do in the app is saved in each device's browser: Learn and Career ticks, stories you've opened (greyed out, and no longer counted as NEW), stories you swiped away (and Undo), and videos you've watched. To keep all of it in step on your phone, iPad and Chromebook, tap **Turn on sync** in an Up next card (Learn or Career) on each device and paste a GitHub token. Everything then syncs on its own: when you tick, when you open the app, and when you come back to it (the latest change wins).
