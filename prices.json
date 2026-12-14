@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T08:31+00:00",
+ "updated": "2026-12-14T20:38+00:00",
  "rows": [
   {
    "code": "VUSA",
@@ -29,7 +29,7 @@
     "1y": 6.36
    },
    "liquidity": "Liquid",
-   "weight": 6.47
+   "weight": 6.45
   },
   {
    "code": "VERG",
@@ -59,7 +59,7 @@
     "1y": 8.1
    },
    "liquidity": "Liquid",
-   "weight": 5.29
+   "weight": 5.28
   },
   {
    "code": "VJPN",
@@ -89,7 +89,7 @@
     "1y": 15.11
    },
    "liquidity": "Liquid",
-   "weight": 5.08
+   "weight": 5.07
   },
   {
    "code": "VFEM",
@@ -119,7 +119,7 @@
     "1y": 4.24
    },
    "liquidity": "Liquid",
-   "weight": 4.79
+   "weight": 4.77
   },
   {
    "code": "VAPX",
@@ -149,7 +149,7 @@
     "1y": 31.86
    },
    "liquidity": "Liquid",
-   "weight": 4.2
+   "weight": 4.19
   },
   {
    "code": "VUKE",
@@ -179,7 +179,7 @@
     "1y": 16.11
    },
    "liquidity": "Liquid",
-   "weight": 2.32
+   "weight": 2.31
   },
   {
    "code": "VAGS",
@@ -199,18 +199,18 @@
     "1y": 0.86
    },
    "liquidity": "Liquid",
-   "weight": 1.14
+   "weight": 1.13
   },
   {
    "code": "SGLP",
    "name": "Invesco Physical Gold ETC",
    "source": "alphavantage",
    "account": "Pension",
-   "price_p": 27634.0,
-   "change_pct": -0.48,
-   "date": "2026-12-11",
+   "price_p": 27408.0,
+   "change_pct": -0.82,
+   "date": "2026-12-14",
    "fresh": true,
-   "since": 3.81,
+   "since": 2.96,
    "region": "Gold",
    "sectors": null,
    "asset": "Gold",
@@ -219,18 +219,18 @@
     "1y": -8.33
    },
    "liquidity": "Long-term",
-   "weight": 1.95
+   "weight": 1.93
   },
   {
    "code": "BHZK8B0",
    "name": "Fidelity Index Europe ex UK P Acc",
    "source": "ft_fund",
    "account": "Pension",
-   "price_p": 287.08,
-   "change_pct": -1.56,
-   "date": "2026-12-11",
+   "price_p": 288.81,
+   "change_pct": 0.6,
+   "date": "2026-12-14",
    "fresh": true,
-   "since": -0.37,
+   "since": 0.23,
    "region": "Europe ex UK",
    "sectors": {
     "Financial Services": 24.25,
@@ -249,18 +249,18 @@
     "1y": 6.8
    },
    "liquidity": "Long-term",
-   "weight": 6.71
+   "weight": 6.73
   },
   {
    "code": "BHZK8D2",
    "name": "Fidelity Index Emerging Markets P Acc",
    "source": "ft_fund",
    "account": "Pension",
-   "price_p": 253.22,
-   "change_pct": -1.78,
-   "date": "2026-12-11",
+   "price_p": 254.53,
+   "change_pct": 0.52,
+   "date": "2026-12-14",
    "fresh": true,
-   "since": 0.53,
+   "since": 1.05,
    "region": "Emerging markets",
    "sectors": {
     "Technology": 42.59,
@@ -279,18 +279,18 @@
     "1y": 11.49
    },
    "liquidity": "Long-term",
-   "weight": 6.62
+   "weight": 6.63
   },
   {
    "code": "BJS8SH1",
    "name": "Fidelity Index US P Acc",
    "source": "ft_fund",
    "account": "Pension",
-   "price_p": 590.47,
-   "change_pct": -1.92,
-   "date": "2026-12-11",
+   "price_p": 596.04,
+   "change_pct": 0.94,
+   "date": "2026-12-14",
    "fresh": true,
-   "since": -2.04,
+   "since": -1.12,
    "region": "United States",
    "sectors": {
     "Technology": 40.22,
@@ -309,18 +309,18 @@
     "1y": 6.65
    },
    "liquidity": "Long-term",
-   "weight": 27.86
+   "weight": 28.03
   },
   {
    "code": "B0CNGN1",
    "name": "L&G UK Index Trust I Acc",
    "source": "ft_fund",
    "account": "Pension",
-   "price_p": 584.0,
-   "change_pct": -1.48,
-   "date": "2026-12-11",
+   "price_p": 585.0,
+   "change_pct": 0.17,
+   "date": "2026-12-14",
    "fresh": true,
-   "since": 0.92,
+   "since": 1.09,
    "region": "United Kingdom",
    "sectors": {
     "Financial Services": 23.69,
@@ -381,7 +381,7 @@
     "1y": 8.79
    },
    "liquidity": "Long-term",
-   "weight": 17.49
+   "weight": 17.44
   },
   {
    "code": "J-BRCE",
@@ -391,7 +391,7 @@
    "price_p": 4513.39,
    "change_pct": -1.55,
    "date": "2026-12-11",
-   "fresh": true,
+   "fresh": false,
    "since": 0.56,
    "region": "Europe ex UK",
    "sectors": {
@@ -418,11 +418,11 @@
    "name": "Fidelity Index Emerging Markets P Acc",
    "source": "ft_fund",
    "account": "Junior ISA",
-   "price_p": 253.22,
-   "change_pct": -1.78,
-   "date": "2026-12-11",
+   "price_p": 254.53,
+   "change_pct": 0.52,
+   "date": "2026-12-14",
    "fresh": true,
-   "since": 0.53,
+   "since": 1.05,
    "region": "Emerging markets",
    "sectors": {
     "Technology": 42.59,
@@ -448,11 +448,11 @@
    "name": "Fidelity US Quality Income ETF (FUQA)",
    "source": "ft_etf",
    "account": "Junior ISA",
-   "price_p": 1218.25,
-   "change_pct": -0.02,
-   "date": "2026-12-11",
+   "price_p": 1212.0,
+   "change_pct": -0.51,
+   "date": "2026-12-14",
    "fresh": true,
-   "since": -1.79,
+   "since": -2.3,
    "region": "United States",
    "sectors": {
     "Technology": 34.46,
@@ -478,11 +478,11 @@
    "name": "First State Asia Pacific Leaders B Acc",
    "source": "ft_fund",
    "account": "Junior ISA",
-   "price_p": 1232.4,
-   "change_pct": -2.07,
-   "date": "2026-12-11",
+   "price_p": 1251.1,
+   "change_pct": 1.52,
+   "date": "2026-12-14",
    "fresh": true,
-   "since": -0.17,
+   "since": 1.34,
    "region": "Asia Pacific ex Japan",
    "sectors": {
     "Technology": 40.71,
@@ -507,11 +507,11 @@
    "name": "Invesco High Yield (UK) Z Acc",
    "source": "ft_fund",
    "account": "Junior ISA",
-   "price_p": 405.21,
-   "change_pct": -0.14,
-   "date": "2026-12-11",
+   "price_p": 405.14,
+   "change_pct": -0.02,
+   "date": "2026-12-14",
    "fresh": true,
-   "since": 0.2,
+   "since": 0.18,
    "region": "Bonds",
    "sectors": null,
    "asset": "Bonds",
@@ -520,18 +520,18 @@
     "1y": 0.72
    },
    "liquidity": "Long-term",
-   "weight": 0.26
+   "weight": 0.25
   },
   {
    "code": "J-ISF",
    "name": "iShares Core FTSE 100 Dist (ISF)",
    "source": "ft_etf",
    "account": "Junior ISA",
-   "price_p": 1054.4,
-   "change_pct": -0.77,
-   "date": "2026-12-11",
+   "price_p": 1051.4,
+   "change_pct": -0.28,
+   "date": "2026-12-14",
    "fresh": true,
-   "since": 0.9,
+   "since": 0.61,
    "region": "United Kingdom",
    "sectors": {
     "Financial Services": 22.07,
@@ -550,18 +550,18 @@
     "1y": 16.1
    },
    "liquidity": "Long-term",
-   "weight": 3.61
+   "weight": 3.59
   },
   {
    "code": "J-IUSA",
    "name": "iShares Core S&P 500 Dist (IUSA)",
    "source": "alphavantage",
    "account": "Junior ISA",
-   "price_p": 5497.5,
-   "change_pct": 0.04,
-   "date": "2026-12-11",
+   "price_p": 5484.0,
+   "change_pct": -0.25,
+   "date": "2026-12-14",
    "fresh": true,
-   "since": -0.81,
+   "since": -1.05,
    "region": "United States",
    "sectors": {
     "Technology": 38.25,
@@ -580,18 +580,18 @@
     "1y": 6.36
    },
    "liquidity": "Long-term",
-   "weight": 1.02
+   "weight": 1.01
   },
   {
    "code": "J-CUKX",
    "name": "iShares Core FTSE 100 Acc (CUKX)",
    "source": "ft_etf",
    "account": "Junior ISA",
-   "price_p": 22375.0,
-   "change_pct": -0.73,
-   "date": "2026-12-11",
+   "price_p": 22300.0,
+   "change_pct": -0.34,
+   "date": "2026-12-14",
    "fresh": true,
-   "since": 0.99,
+   "since": 0.65,
    "region": "United Kingdom",
    "sectors": {
     "Financial Services": 22.09,
@@ -610,7 +610,7 @@
     "1y": 16.07
    },
    "liquidity": "Long-term",
-   "weight": 0.32
+   "weight": 0.31
   },
   {
    "code": "J-JPHY",
@@ -618,8 +618,8 @@
    "source": "ft_fund",
    "account": "Junior ISA",
    "price_p": 174.0,
-   "change_pct": 0.0,
-   "date": "2026-12-10",
+   "change_pct": -0.11,
+   "date": "2026-12-11",
    "fresh": true,
    "since": 0.0,
    "region": "Bonds",
@@ -677,19 +677,19 @@
   {
    "code": "QFIN",
    "name": "Qfin Holdings (Qifu Technology)",
-   "price": 6.04,
+   "price": 6.44,
    "currency": "USD",
-   "change_pct": 10.42,
-   "date": "2026-12-11",
+   "change_pct": 6.54,
+   "date": "2026-12-14",
    "fresh": true
   },
   {
    "code": "COF",
    "name": "Capital One Financial",
-   "price": 169.67,
+   "price": 169.11,
    "currency": "USD",
-   "change_pct": -0.19,
-   "date": "2026-12-11",
+   "change_pct": -0.33,
+   "date": "2026-12-14",
    "fresh": true
   }
  ],
@@ -698,18 +698,18 @@
    "code": "USD",
    "label": "US dollar (ECB rate)",
    "symbol": "$",
-   "rate": 1.2957,
-   "change_pct": -0.43,
-   "date": "2026-12-11",
+   "rate": 1.2873,
+   "change_pct": -0.65,
+   "date": "2026-12-14",
    "fresh": true
   },
   {
    "code": "CNY",
    "label": "Chinese yuan (ECB rate)",
    "symbol": "\u00a5",
-   "rate": 8.6562,
-   "change_pct": -0.3,
-   "date": "2026-12-11",
+   "rate": 8.6148,
+   "change_pct": -0.48,
+   "date": "2026-12-14",
    "fresh": true
   }
  ],
@@ -717,41 +717,41 @@
   {
    "code": "FTSE 100",
    "name": "FTSE 100 index",
-   "level": 10790.92,
-   "change_pct": -0.79,
-   "date": "2026-12-11",
+   "level": 10757.71,
+   "change_pct": -0.31,
+   "date": "2026-12-14",
    "fresh": true
   },
   {
    "code": "S&P 500",
    "name": "S&P 500 index",
-   "level": 7066.17,
-   "change_pct": 0.28,
-   "date": "2026-12-11",
+   "level": 7012.23,
+   "change_pct": -0.76,
+   "date": "2026-12-14",
    "fresh": true
   }
  ],
  "benchmark": {
   "name": "FTSE All-World (VWRL)",
-  "day": -0.08,
+  "day": -0.32,
   "3m": -3.5,
   "1y": 8.11,
-  "date": "2026-12-11"
+  "date": "2026-12-14"
  },
  "groups": [
   {
    "name": "Whole portfolio",
    "holdings": 24,
    "weight": 100.0,
-   "day": -1.27,
+   "day": -0.1,
    "3m": -3.95,
    "1y": 8.75,
-   "since": -0.63
+   "since": -0.31
   },
   {
    "name": "Liquid",
    "holdings": 7,
-   "weight": 29.29,
+   "weight": 29.2,
    "day": -0.32,
    "3m": -4.52,
    "1y": 11.38,
@@ -760,16 +760,16 @@
   {
    "name": "Long-term",
    "holdings": 17,
-   "weight": 70.71,
-   "day": -1.66,
+   "weight": 70.8,
+   "day": -0.01,
    "3m": -3.71,
-   "1y": 7.7,
-   "since": -0.99
+   "1y": 7.71,
+   "since": -0.54
   },
   {
    "name": "Investment ISA",
    "holdings": 7,
-   "weight": 29.29,
+   "weight": 29.2,
    "day": -0.32,
    "3m": -4.52,
    "1y": 11.38,
@@ -778,59 +778,59 @@
   {
    "name": "Pension",
    "holdings": 6,
-   "weight": 62.95,
-   "day": -1.76,
+   "weight": 63.08,
+   "day": 0.02,
    "3m": -4.05,
-   "1y": 7.48,
-   "since": -1.16
+   "1y": 7.49,
+   "since": -0.65
   },
   {
    "name": "Junior ISA",
    "holdings": 11,
-   "weight": 7.76,
-   "day": -0.81,
-   "3m": -0.85,
-   "1y": 9.54,
-   "since": 0.37
+   "weight": 7.73,
+   "day": -0.29,
+   "3m": -0.86,
+   "1y": 9.53,
+   "since": 0.3
   }
  ],
  "since_date": "2026-11-29",
  "regions": [
   {
    "name": "United States",
-   "weight": 47.19,
-   "day": -1.57,
+   "weight": 47.3,
+   "day": 0.11,
    "3m": -2.95,
    "1y": 7.13,
-   "since": -1.67
+   "since": -1.13
   },
   {
    "name": "Europe ex UK",
-   "weight": 14.99,
-   "day": -1.16,
-   "3m": -2.72,
+   "weight": 14.98,
+   "day": -0.2,
+   "3m": -2.73,
    "1y": 6.71,
-   "since": -0.41
+   "since": -0.14
   },
   {
    "name": "Emerging markets",
-   "weight": 13.76,
-   "day": -0.85,
-   "3m": -8.93,
+   "weight": 13.75,
+   "day": 0.31,
+   "3m": -8.94,
    "1y": 8.46,
-   "since": -0.07
+   "since": 0.19
   },
   {
    "name": "United Kingdom",
-   "weight": 9.1,
-   "day": -0.99,
+   "weight": 9.07,
+   "day": -0.36,
    "3m": 2.26,
-   "1y": 15.32,
-   "since": 0.76
+   "1y": 15.31,
+   "since": 0.68
   },
   {
    "name": "Japan",
-   "weight": 5.96,
+   "weight": 5.94,
    "day": -0.83,
    "3m": -4.17,
    "1y": 14.14,
@@ -838,27 +838,27 @@
   },
   {
    "name": "Asia Pacific ex Japan",
-   "weight": 5.1,
-   "day": -1.74,
-   "3m": -10.95,
-   "1y": 27.7,
-   "since": 2.4
+   "weight": 5.09,
+   "day": -1.38,
+   "3m": -10.94,
+   "1y": 27.67,
+   "since": 2.55
   },
   {
    "name": "Gold",
-   "weight": 1.95,
-   "day": -0.48,
+   "weight": 1.93,
+   "day": -0.82,
    "3m": -10.35,
    "1y": -8.33,
-   "since": 3.81
+   "since": 2.96
   },
   {
    "name": "Bonds",
    "weight": 1.83,
-   "day": 0.09,
+   "day": 0.1,
    "3m": 0.24,
    "1y": 0.82,
-   "since": 0.25
+   "since": 0.24
   },
   {
    "name": "Europe incl. UK (property)",
@@ -880,59 +880,59 @@
  "sectors": [
   {
    "name": "Technology & communications",
-   "weight": 35.69,
-   "day": -1.43,
+   "weight": 35.74,
+   "day": -0.0,
    "3m": -4.56,
-   "1y": 8.64,
-   "since": -1.03
+   "1y": 8.63,
+   "since": -0.6
   },
   {
    "name": "Financials",
    "weight": 16.26,
-   "day": -1.23,
+   "day": -0.16,
    "3m": -4.11,
    "1y": 10.26,
-   "since": -0.39
+   "since": -0.11
   },
   {
    "name": "Industrials & materials",
-   "weight": 13.87,
-   "day": -1.21,
+   "weight": 13.86,
+   "day": -0.27,
    "3m": -3.73,
    "1y": 9.98,
-   "since": -0.32
+   "since": -0.08
   },
   {
    "name": "Consumer",
    "weight": 12.78,
-   "day": -1.26,
-   "3m": -3.28,
-   "1y": 9.35,
-   "since": -0.76
+   "day": -0.07,
+   "3m": -3.29,
+   "1y": 9.34,
+   "since": -0.43
   },
   {
    "name": "Healthcare",
    "weight": 8.56,
-   "day": -1.3,
+   "day": -0.07,
    "3m": -2.76,
-   "1y": 8.91,
-   "since": -0.84
+   "1y": 8.9,
+   "since": -0.49
   },
   {
    "name": "Other (gold, bonds, property, cash)",
-   "weight": 7.34,
-   "day": -0.71,
-   "3m": -4.96,
-   "1y": 2.34,
-   "since": 0.79
+   "weight": 7.31,
+   "day": -0.29,
+   "3m": -4.95,
+   "1y": 2.38,
+   "since": 0.72
   },
   {
    "name": "Energy & utilities",
    "weight": 5.5,
-   "day": -1.2,
+   "day": -0.05,
    "3m": -2.04,
-   "1y": 9.53,
-   "since": -0.63
+   "1y": 9.52,
+   "since": -0.35
   }
  ]
 }
