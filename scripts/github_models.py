@@ -26,6 +26,15 @@ def _headers():
             "Accept": "application/vnd.github+json", "Content-Type": "application/json"}
 
 
+def _read_json(r, what):
+    raw = r.read()
+    try:
+        return json.loads(raw)
+    except ValueError:
+        print("  GitHub Models %s: HTTP %s %s, body %r" % (what, getattr(r, "status", "?"), r.headers.get("Content-Type"), raw[:300]))
+        return None
+
+
 def pick_models():
     """Model ids to try, best-known small models first (from the live catalog, so renames don't break us)."""
     global _models
@@ -35,7 +44,7 @@ def pick_models():
     try:
         req = urllib.request.Request(CATALOG, headers=_headers())
         with urllib.request.urlopen(req, timeout=30) as r:
-            ids = [m.get("id", "") for m in json.load(r)]
+            ids = [m.get("id", "") for m in _read_json(r, "catalog") or []]
     except Exception as e:
         print("  GitHub Models catalog failed: %s %s" % (type(e).__name__, getattr(e, "code", "")))
     out = [p for p in PREFER if not p.endswith("/") and (not ids or p in ids)]
@@ -57,7 +66,7 @@ def ask(system, user_text, max_tokens=2048):
             req = urllib.request.Request(ENDPOINT, data=json.dumps(body).encode(), method="POST", headers=_headers())
             try:
                 with urllib.request.urlopen(req, timeout=90) as r:
-                    data = json.load(r)
+                    data = _read_json(r, model) or {}
                 out = (data.get("choices") or [{}])[0].get("message", {}).get("content")
                 if out:
                     return out, model
