@@ -76,6 +76,10 @@ Recent filings from the Companies House API: for most companies only director ap
 
 Setup (free): sign in at developer.company-information.service.gov.uk, "Your applications", create a **Live** application, then "Create new key" of type **REST** (leave the restricted IPs and JavaScript domains empty, as GitHub's servers change IP). Add the key as the `COMPANIES_HOUSE_API_KEY` repository secret. Without it the box says it is waiting for the key.
 
+## AI without paying
+
+Summaries and the briefing try Google Gemini, then Claude, then **GitHub Models** (GitHub's free, rate-limited inference tier; the build's own token with `models: read` permission - nothing to pay, no key stored: `scripts/github_models.py`, [docs](https://docs.github.com/en/github-models/use-github-models/prototyping-with-ai-models)). If none answers, the daily briefing becomes the day's **top headlines** (most-covered first), clearly labelled, and a later run retries the AI (exit code 3). The weekly Career picks use the same chain.
+
 ## When a news source is busy
 Google News searches are cached for 3 hours (`google_cache.json`), so the hourly refresh asks Google about a third as often. If Google refuses, the last saved results (up to 2 days old) are used, and after 3 refusals in a run it stops asking until the next run. If a box still comes out thinner than earlier in the day, it keeps today's earlier stories (from `archive/`) and the page notes "Some stories are from an earlier update".
 

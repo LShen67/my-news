@@ -16,6 +16,7 @@ import urllib.error
 import urllib.request
 
 import claude_backup
+import github_models
 
 API = "https://generativelanguage.googleapis.com/v1beta"
 KEY = os.environ.get("GEMINI_API_KEY", "")
@@ -86,6 +87,27 @@ def briefing(model, topic, items):
     text = "".join(p.get("text", "") for p in cands[0].get("content", {}).get("parts", []))
     bullets = [l.strip()[2:].strip() for l in text.splitlines() if l.strip()[:2] in ("- ", "* ")]
     return bullets or None
+
+
+def top_headlines(report, n=5):
+    """No AI available: the day's top headlines, ranked by how many outlets carried each story (report order breaks ties)."""
+    items = []
+    for sec in report["sections"]:
+        if sec.get("screen"):
+            continue
+        for b in sec["blocks"]:
+            if b.get("type") in ("feed", "search", "companies"):
+                items += [i for i in b.get("items") or [] if i.get("title")]
+    items.sort(key=lambda i: (-(i.get("outlets") or 1), 0 if i.get("new") else 1))
+    out, seen = [], set()
+    for i in items:
+        if i["title"] in seen:
+            continue
+        seen.add(i["title"])
+        out.append("%s (%s)" % (i["title"], i["source"]) if i.get("source") else i["title"])
+        if len(out) >= n:
+            break
+    return out
 
 
 def summarise(models, topic, items, fn=None):
@@ -242,10 +264,13 @@ def setup():
             except Exception as e:
                 print("  %s not available now (%s)" % (m, getattr(e, "code", type(e).__name__)))
     if state["gemini_dead"]:
-        if not claude_backup.available():
-            print("No Gemini model is answering and no Claude key.")
+        if claude_backup.available():
+            print("Gemini unavailable; using Claude (%s)" % claude_backup.MODEL)
+        elif github_models.available():
+            print("Gemini and Claude unavailable; using GitHub Models")
+        else:
+            print("No Gemini model is answering, no Claude key and no GitHub token.")
             return None
-        print("Gemini unavailable; using Claude (%s)" % claude_backup.MODEL)
     return state, models
 
 
@@ -255,6 +280,14 @@ def story_summary(state, models, item):
         state,
         lambda: summarise(models, item["title"], item, fn=article_summary),
         lambda: claude_backup.article(ARTICLE_INSTRUCTIONS, item, article_text(item["link"])))
+    if not result and github_models.available():
+        text = article_text(item["link"])
+        if text:
+            out, gh_model = github_models.ask(ARTICLE_INSTRUCTIONS, "Headline: %s\nSource: %s\n\nArticle text:\n%s"
+                                              % (item["title"], item.get("source", ""), text))
+            bl = claude_backup.bullets_from(out)
+            if bl:
+                model, result = gh_model, {"bullets": bl, "via": "article"}
     if result:
         result["by"] = model
     return model, result
@@ -294,14 +327,25 @@ def main():
             model = claude_backup.MODEL if bullets else None
         except Exception as e:
             print("Claude briefing failed:", type(e).__name__, str(e)[:200])
+    if not bullets and github_models.available():
+        out, gh_model = github_models.ask(DAILY_INSTRUCTIONS, "Today's headlines:\n" + text)
+        bullets = claude_backup.bullets_from(out)
+        model = gh_model if bullets else None
+    if not bullets:  # no AI service worked: the day's top headlines instead, and a later run retries the AI
+        bullets = top_headlines(report)
+        model = "headlines"
+        failed = bool(bullets)
+        if bullets:
+            print("AI unavailable: top-headlines briefing (a later run will try the AI again)")
     if bullets:
         today = datetime.now(timezone.utc).astimezone(ZoneInfo("Europe/London")).date().isoformat()
         bf = {"date": today, "bullets": bullets[:5], "by": model, "made": report["updated"]}
         with open("briefing.json", "w", encoding="utf-8") as f:
             json.dump(bf, f, indent=1, ensure_ascii=False)
         report["briefing"] = bf
-        used.add(model)
-        print("Daily briefing:", len(bullets), "bullets (%s)" % model)
+        if model != "headlines":
+            used.add(model)
+            print("Daily briefing:", len(bullets), "bullets (%s)" % model)
     else:
         print("No daily briefing this run (AI services unavailable); a later run will try again")
         failed = True

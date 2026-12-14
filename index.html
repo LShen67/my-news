@@ -409,7 +409,14 @@
   function money2(n) { return '£' + n.toFixed(2).replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
   function bp(v) { return v === null || v === undefined ? '' : (v > 0 ? '▲ +' : v < 0 ? '▼ ' : '') + v + ' bp'; }
 
-  function who(m) { return /claude/i.test(m || '') ? 'Claude' : 'Gemini'; }
+  function who(m) {
+    m = m || '';
+    if (/claude/i.test(m)) { return 'Claude'; }
+    if (/gpt|openai/i.test(m)) { return 'GPT (GitHub Models)'; }
+    if (/llama|meta\//i.test(m)) { return 'Llama (GitHub Models)'; }
+    if (/gemini/i.test(m) || !m) { return 'Gemini'; }
+    return m.indexOf('/') > 0 ? m.split('/').pop() + ' (GitHub Models)' : m;
+  }
 
   function aiBox(id, bullets, note) {
     var h = '<div class="ai" id="' + id + '" style="display:none"><ul>';
@@ -1387,7 +1394,9 @@
     if (bf && bf.bullets && bf.bullets.length && bfAge && new Date().getTime() - bfAge < 2.5 * 86400000) {
       var bl2 = '', bfToday = bf.date === new Date().toISOString().slice(0, 10);
       for (var bi = 0; bi < bf.bullets.length; bi++) { bl2 += '<li>' + esc(bf.bullets[bi]) + '</li>'; }
-      bb.innerHTML = '<h3>' + (bfToday ? 'Today' : esc(day(bf.date))) + ' in 60 seconds</h3><ul>' + bl2 + '</ul><p class="ai-note">AI · ' + esc(who(bf.by)) + ' · from today\'s headlines · may contain errors</p>';
+      bb.innerHTML = '<h3>' + (bfToday ? 'Today' : esc(day(bf.date))) + ' in 60 seconds</h3><ul>' + bl2 + '</ul><p class="ai-note">' +
+        (bf.by === 'headlines' ? 'the day\'s top headlines (most-covered first) · the AI briefing couldn\'t run' :
+          'AI · ' + esc(who(bf.by)) + ' · from today\'s headlines · may contain errors') + '</p>';
       bb.style.display = 'block';
     } else { bb.style.display = 'none'; }
     var tp = data.tips, tb = $('tips');

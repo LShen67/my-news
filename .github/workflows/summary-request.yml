@@ -5,6 +5,7 @@ on:
 permissions:
   contents: write
   issues: write
+  models: read
 concurrency: report-json
 jobs:
   summarise:
