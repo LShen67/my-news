@@ -1627,11 +1627,6 @@
           "tab_only": true
         },
         {
-          "name": "⭐ Suggested this week",
-          "tab": "🆕 New",
-          "type": "suggestions"
-        },
-        {
           "name": "🆕 New this week",
           "tab": "🆕 New",
           "type": "feed",
@@ -1753,8 +1748,7 @@
               "show": "https://pca.st/itunes/1422814215",
               "uuid": "51310b40-8028-0136-7b90-27f978dac4db"
             }
-          },
-          "not_suggested": true
+          }
         },
         {
           "name": "0. Landing the role",

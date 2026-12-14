@@ -421,12 +421,6 @@ def block_feed(b):
     if b.get("prefer_sources"):  # favourite outlets first, in the order listed (e.g. The Elite Edge, then Level Up)
         pref = [x.lower() for x in b["prefer_sources"]]
         ranked.sort(key=lambda i: next((k for k, x in enumerate(pref) if x in (i.get("source") or "").lower()), len(pref)))
-    if b.get("not_suggested"):  # not the pieces already in this week's "⭐ Suggested" box
-        try:
-            picked = {x["link"] for x in json.load(open("suggestions.json", encoding="utf-8")).get("items", [])}
-        except Exception:
-            picked = set()
-        ranked = [i for i in ranked if i["link"] not in picked]
     out = {"items": cap_per_source(ranked, b["limit"], b.get("max_per_source", 99))}
     if b.get("pocketcasts"):  # podcast feeds: a link that opens the episode in the Pocket Casts app
         for i in out["items"]:
@@ -1222,13 +1216,25 @@ LEARN_FILE = "learn_new.json"  # Academy lessons seen so far (with the day first
 ACADEMY_KIND = {"tutorials": "Tutorial", "courses": "Course", "use-cases": "Use case"}
 
 
-def block_suggestions(b):
-    """This week's suggested Career pieces, made once a week by scripts/career_suggest.py (you keep or dismiss them in the app)."""
-    try:
-        data = json.load(open("suggestions.json", encoding="utf-8"))
-    except Exception:
-        return {"items": []}
-    return {"items": data.get("items", []), "week": data.get("week"), "by": data.get("by")}
+def top_headlines(report, n=5):
+    """The day's top headlines, ranked by how many outlets carried each story (report order breaks ties)."""
+    items = []
+    for sec in report["sections"]:
+        if sec.get("screen"):
+            continue
+        for b in sec["blocks"]:
+            if b.get("type") in ("feed", "search", "companies"):
+                items += [i for i in b.get("items") or [] if i.get("title")]
+    items.sort(key=lambda i: (-(i.get("outlets") or 1), 0 if i.get("new") else 1))
+    out, seen = [], set()
+    for i in items:
+        if i["title"] in seen:
+            continue
+        seen.add(i["title"])
+        out.append("%s (%s)" % (i["title"], i["source"]) if i.get("source") else i["title"])
+        if len(out) >= n:
+            break
+    return out
 
 
 def block_learn(b):
@@ -1339,7 +1345,7 @@ def block_learn_new(b):
 
 HANDLERS = {"feed": block_feed, "search": block_search, "companies": block_companies,
             "swap": block_swap, "prices": block_prices, "etfs": block_etfs, "manual_prices": block_manual_prices, "sales": block_sales, "home_values": block_home_values, "listings": block_listings, "price": block_price, "watchlist": block_watchlist, "economy": block_economy, "claude": block_claude, "companies_house": block_companies_house,
-            "learn": block_learn, "learn_new": block_learn_new, "suggestions": block_suggestions}
+            "learn": block_learn, "learn_new": block_learn_new}
 
 
 def next_event(n):
@@ -1578,13 +1584,14 @@ def main():
     save_google_cache()
     mark_new(out)
     out["tips"] = todays_tips()
-    try:  # today's AI briefing (made once a day by summarise.py; kept across the hourly rebuilds)
+    try:  # "Today in 60 seconds": the day's most-covered headlines (no AI)
         from zoneinfo import ZoneInfo
-        bf = json.load(open("briefing.json", encoding="utf-8"))
-        if bf.get("date") == NOW.astimezone(ZoneInfo("Europe/London")).date().isoformat() and bf.get("bullets"):
-            out["briefing"] = bf
-    except Exception:
-        pass
+        bullets = top_headlines(out)
+        if bullets:
+            out["briefing"] = {"date": NOW.astimezone(ZoneInfo("Europe/London")).date().isoformat(),
+                               "bullets": bullets, "by": "headlines", "made": out["updated"]}
+    except Exception as e:
+        print("Briefing failed:", type(e).__name__, e)
     try:
         out["recap"] = weekly_recap()
     except Exception as e:
