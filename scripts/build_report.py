@@ -807,6 +807,27 @@ def otm_state(url):
     return json.loads(m.group(1))["props"]["pageProps"]["initialReduxState"]
 
 
+def carry_price_history(listings, old_listings, today):
+    """Remember a tracked listing's earlier price: "was" (the price when we first saw it) and "price_changed" (date)."""
+    prev = {}
+    for old in old_listings:
+        for i in old.get("ids", []):
+            prev[i] = old
+    for x in listings:
+        old = next((prev[i] for i in x["ids"] if i in prev), None)
+        if not old or not x.get("price") or not old.get("price"):
+            continue
+        if x["price"] != old["price"]:
+            was = old.get("was") or old["price"]
+            if was != x["price"]:   # back to the original price: drop the note
+                x["was"] = was
+                x["price_changed"] = today
+        elif old.get("was") and old["was"] != x["price"]:
+            x["was"] = old["was"]
+            x["price_changed"] = old.get("price_changed")
+    return listings
+
+
 def block_listings(b):
     """Homes for sale in chosen places, from OnTheMarket, checked once a day.
 
@@ -887,7 +908,7 @@ def block_listings(b):
             m["top_floor"] = m["top_floor"] or it["top_floor"]
         else:
             merged.append(it)
-    listings = sorted(merged, key=lambda x: (x["place"], x["price"]))
+    listings = carry_price_history(sorted(merged, key=lambda x: (x["place"], x["price"])), cache.get("listings", []), today)
     now_ids = {i for x in listings for i in x["ids"]}
     cut = (NOW - timedelta(days=30)).date().isoformat()
     gone = [g for g in cache.get("gone", []) if g["gone"] >= cut and not set(g["ids"]) & now_ids]

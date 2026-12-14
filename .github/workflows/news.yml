@@ -1,8 +1,10 @@
 name: Build daily report
 on:
   schedule:
-    - cron: "37 6 * * *"    # morning build at 06:37 UTC
-    - cron: "7 7-22 * * *"  # then a fresh news check every hour, 07:07-22:07 UTC
+    - cron: "37 6 * * *"     # morning build at 06:37 UTC
+    - cron: "52 6 * * *"     # backup: GitHub drops some scheduled runs under load, so every slot gets a second chance
+    - cron: "7 7-22 * * *"   # then a fresh news check every hour, 07:07-22:07 UTC
+    - cron: "37 7-22 * * *"  # backup for the hourly check (the once-a-day jobs don't repeat: run_state.py)
   workflow_dispatch:
 concurrency: report-json
 permissions:

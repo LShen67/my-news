@@ -47,6 +47,8 @@ for sec in r["sections"]:
             for x in b.get("listings", []):
                 if x.get("found") == date.today().isoformat():
                     lines.append("🏡 For sale, %s: %s, %s £%s" % (x["place"], x["title"], (x.get("qualifier") or "asking").lower(), "{:,}".format(x["price"])))
+                elif x.get("price_changed") == date.today().isoformat() and x.get("was"):
+                    lines.append("💷 Price %s, %s: %s, was £%s now £%s" % ("cut" if x["was"] > x["price"] else "rise", x["place"], x["title"], "{:,}".format(x["was"]), "{:,}".format(x["price"])))
         if b.get("type") == "home_values" and b.get("updated") == date.today().isoformat():  # new monthly index
             vals = ["%s %+.1f%%" % (h["label"], h["pct"]) for h in b.get("rows", []) if "pct" in h]
             if vals:

@@ -4,6 +4,7 @@ on:
     # Checked every hour; the "check" job lets a run go ahead only for the 5am and 5pm UK updates
     # (the first run in each UK time window), so it follows the clocks and survives skipped runs.
     - cron: "5 4-23 * * *"
+    - cron: "35 4-23 * * *"   # backup: GitHub drops some scheduled runs; the check job still allows only the due updates
   workflow_dispatch:
 permissions:
   contents: write

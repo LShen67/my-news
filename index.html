@@ -1002,7 +1002,7 @@
         if (L.found) { lm.push('first seen ' + day(L.found)); }
         h += '<div class="item"><a class="item-link" href="' + esc(L.link) + '" target="_blank" rel="noopener"><span class="tag">' + esc(L.place) + '</span>' +
           '<span class="title">' + (isNew ? '<span class="new">NEW</span>' : '') + esc(L.title) + (L.top_floor ? ' (top floor)' : '') + ' · ' +
-          (L.qualifier ? esc(L.qualifier) + ' ' : '') + money(L.price) + (L.status && L.status !== 'live' ? ' · ' + esc(L.status.replace(/-/g, ' ')) : '') + '</span>' +
+          (L.qualifier ? esc(L.qualifier) + ' ' : '') + money(L.price) + (L.was ? ' · <span class="' + (L.was > L.price ? 'down' : 'up') + '">' + (L.was > L.price ? 'cut' : 'up') + ' from ' + money(L.was) + '</span>' : '') + (L.status && L.status !== 'live' ? ' · ' + esc(L.status.replace(/-/g, ' ')) : '') + '</span>' +
           '<span class="meta">' + lm.join(' · ') + '</span></a></div>';
       }
       if (gn.length) {
@@ -1383,10 +1383,11 @@
       if (watch && hoursOld(watch.updated) > 30) { health('watch', 'Price watch last ran ' + day(watch.updated)); } else { health('watch', ''); }
     }
     var bf = data.briefing, bb = $('briefing');
-    if (bf && bf.bullets && bf.bullets.length) {
-      var bl2 = '';
+    var bfAge = bf && parseIso(bf.date);  // an old briefing (the AI has been unavailable for days) is hidden, not shown as today's
+    if (bf && bf.bullets && bf.bullets.length && bfAge && new Date().getTime() - bfAge < 2.5 * 86400000) {
+      var bl2 = '', bfToday = bf.date === new Date().toISOString().slice(0, 10);
       for (var bi = 0; bi < bf.bullets.length; bi++) { bl2 += '<li>' + esc(bf.bullets[bi]) + '</li>'; }
-      bb.innerHTML = '<h3>Today in 60 seconds</h3><ul>' + bl2 + '</ul><p class="ai-note">AI · ' + esc(who(bf.by)) + ' · from today\'s headlines · may contain errors</p>';
+      bb.innerHTML = '<h3>' + (bfToday ? 'Today' : esc(day(bf.date))) + ' in 60 seconds</h3><ul>' + bl2 + '</ul><p class="ai-note">AI · ' + esc(who(bf.by)) + ' · from today\'s headlines · may contain errors</p>';
       bb.style.display = 'block';
     } else { bb.style.display = 'none'; }
     var tp = data.tips, tb = $('tips');
