@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-14T21:07+00:00",
+ "updated": "2026-12-14T21:53+00:00",
  "sections": [
   {
    "name": "1. AI and credit news",
@@ -634,7 +634,7 @@
    "name": "4. Short-term interests",
    "blocks": [
     {
-     "updated": "2026-12-14T21:07+00:00",
+     "updated": "2026-12-14T21:53+00:00",
      "items": [
       {
        "id": "smeg-klf03",
@@ -655,7 +655,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-14T21:07+00:00",
+       "checked": "2026-12-14T21:53+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 109.48,
@@ -697,7 +697,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-14T21:07+00:00",
+       "checked": "2026-12-14T21:53+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 2399.0,
@@ -734,7 +734,7 @@
         "Reiss"
        ],
        "errors": [],
-       "checked": "2026-12-14T21:07+00:00",
+       "checked": "2026-12-14T21:53+00:00",
        "alerted_price": null,
        "history": {}
       },
@@ -757,7 +757,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-14T21:07+00:00",
+       "checked": "2026-12-14T21:53+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 60.0,
@@ -1243,6 +1243,56 @@
        "why": "Build a stakeholder strategy from day one: a clear narrative, stronger communication, leverage through the top team.",
        "check": "Which three stakeholders must hear your story first?",
        "pocketcasts": "https://pca.st/episode/0e79d73d-1d88-407f-8d1f-bc862a9e0b78"
+      },
+      {
+       "title": "What it's really like to start a fintech in 2026",
+       "link": "https://pca.st/episode/a507c2c5-19d7-4be0-a800-41552dd3c854",
+       "source": "11:FS · Fintech Insider",
+       "kind": "Podcast",
+       "length": "42 min",
+       "why": "Two fintech founders on building one now: funding, standing out, AI, infrastructure, and the problems founders don't see coming.",
+       "check": "Which problem at your firm did nobody see coming, and who should have?",
+       "pocketcasts": "https://pca.st/episode/a507c2c5-19d7-4be0-a800-41552dd3c854"
+      },
+      {
+       "title": "Why founders should bet on first-time executives",
+       "link": "https://pca.st/episode/7123ccd0-53fe-44bf-bb80-38057f2f940c",
+       "source": "First Round · In Depth",
+       "kind": "Podcast",
+       "length": "44 min",
+       "why": "Figma's CFO joined as its first finance hire, when the team was about 30 people, and grew into the C-suite: the step changes from IC to CFO.",
+       "check": "As a first-time executive, what would you have to prove in year one?",
+       "pocketcasts": "https://pca.st/episode/7123ccd0-53fe-44bf-bb80-38057f2f940c"
+      },
+      {
+       "title": "How to make or break a COO in the first 90 days",
+       "link": "https://pca.st/episode/cea130dd-fecb-48c8-b403-9c85a045e7bc",
+       "source": "Second in Command",
+       "kind": "Podcast",
+       "length": "47 min",
+       "why": "You.com's COO on why he took the number-two seat at a fast-moving startup, his first 90 days, and the operator work most leaders avoid.",
+       "check": "Which piece of unglamorous operator work are you avoiding right now?",
+       "pocketcasts": "https://pca.st/episode/cea130dd-fecb-48c8-b403-9c85a045e7bc"
+      },
+      {
+       "title": "What makes (or breaks) executive hires",
+       "link": "https://pca.st/episode/aca8c0c0-d1e7-47c1-85f6-102601eca00b",
+       "source": "First Round · In Depth",
+       "kind": "Podcast",
+       "length": "60 min",
+       "why": "A Stripe and Retool product executive on the challenges when companies hire new executives, and the common red flags.",
+       "check": "Which common way executive hires fail is most likely to catch you?",
+       "pocketcasts": "https://pca.st/episode/aca8c0c0-d1e7-47c1-85f6-102601eca00b"
+      },
+      {
+       "title": "Ignoring Silicon Valley advice to build a $3B fintech unicorn",
+       "link": "https://pca.st/episode/e666383c-292e-4197-a5fe-523f8a1089fc",
+       "source": "First Round · In Depth",
+       "kind": "Podcast",
+       "length": "62 min",
+       "why": "Mercury's co-founder and CEO on building a banking platform for startups, and what strong product-market fit feels like.",
+       "check": "What standard advice should your firm ignore, and what's your evidence?",
+       "pocketcasts": "https://pca.st/episode/e666383c-292e-4197-a5fe-523f8a1089fc"
       }
      ],
      "check_label": "Reflect",
@@ -1286,6 +1336,17 @@
        "outlets": 1,
        "pocketcasts": "https://pca.st/episode/a533b9da-3d05-4f3c-9bc3-17732575c129",
        "new": false
+      },
+      {
+       "title": "Ep. 619 - Cobone CEO James Drury - Make Everyone Else the Hero of the Story",
+       "link": "https://cooalliance.com/podcasts/",
+       "source": "Second in Command",
+       "summary": "What if AI adoption at your company has nothing to do with technology? In this episode, our co-host, Lindsay Smith, sits down with James Drury, CEO of Cobone and founder of…",
+       "time": "2026-12-08T08:00:00+00:00",
+       "mins": 60,
+       "outlets": 1,
+       "pocketcasts": "https://pca.st/episode/cd27807a-fd6f-486d-8dbd-bfb55fa4275c",
+       "new": true
       }
      ],
      "name": "🎧 New podcast episodes",
@@ -1302,16 +1363,6 @@
        "summary": "Doing The Research For You.",
        "time": "2026-12-14T12:00:00+00:00",
        "mins": 8,
-       "outlets": 1,
-       "new": true
-      },
-      {
-       "title": "The Dark Side of Corporate Politics (And How to Navigate It)",
-       "link": "https://levelupwithethanevans.substack.com/p/the-dark-side-of-corporate-politics",
-       "source": "Level Up Newsletter",
-       "summary": "Corporate politics can be uncomfortable, unfair, and downright ugly — here’s how you can navigate it with integrity",
-       "time": "2026-12-10T13:31:07+00:00",
-       "mins": 3,
        "outlets": 1,
        "new": true
       },
@@ -1366,6 +1417,17 @@
        "outlets": 1,
        "pocketcasts": "https://pca.st/episode/a533b9da-3d05-4f3c-9bc3-17732575c129",
        "new": false
+      },
+      {
+       "title": "The Dark Side of Corporate Politics (And How to Navigate It)",
+       "link": "https://levelupwithethanevans.substack.com/p/the-dark-side-of-corporate-politics",
+       "source": "Level Up Newsletter",
+       "summary": "Corporate politics can be uncomfortable, unfair, and downright ugly — here’s how you can navigate it with integrity",
+       "time": "2026-12-10T13:31:07+00:00",
+       "mins": 3,
+       "outlets": 1,
+       "new": true,
+       "earlier": true
       }
      ],
      "name": "🆕 New this week",
@@ -1689,7 +1751,7 @@
    "AI needs public trust to make a profit, Bank of England's Bailey says (Reuters)"
   ],
   "by": "headlines",
-  "made": "2026-12-14T21:07+00:00"
+  "made": "2026-12-14T21:53+00:00"
  },
  "recap": null
 }
