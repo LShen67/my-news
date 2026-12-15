@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-14T21:53+00:00",
+ "updated": "2026-12-15T02:36+00:00",
  "sections": [
   {
    "name": "1. AI and credit news",
@@ -13,7 +13,7 @@
        "source": "Reuters",
        "summary": "",
        "time": "2026-12-09T08:53:52+00:00",
-       "outlets": 7,
+       "outlets": 3,
        "new": false
       }
      ],
@@ -23,13 +23,22 @@
     {
      "items": [
       {
+       "title": "TrueLayer brings Open Banking to AI agents in UK for the first time",
+       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUTg3aks0QTdkUm43YVZlVERoaUlmdnJFNThFT3hnaUl3bUtiaXBMTUQ4dHdwbFdKcF9wNTgxQ3dYa0ZNcGQ0dlBOMWc2ck1nQU9NV25UV1J1LTFnXzFkSUJib0lFYmFPWkZjV3pVcHZvcG9pQXBETDROVGhjMndqWDhLWFFvRE5JX2tHNzJ6WmpWU2hKblNub1JSTmcxNlhPWS1EcHNMcGtaYUN3RHc?oc=5",
+       "source": "Open Banking Expo",
+       "summary": "",
+       "time": "2026-12-10T10:19:34+00:00",
+       "outlets": 3,
+       "new": false
+      },
+      {
        "title": "AI needs public trust to make a profit, Bank of England's Bailey says",
        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUllRZ0hSUHl1dlB1UHo0N0l6VzNROEk0SE9ybWRsTXNqaVJMT0VYbV81U1hwQ3o0TVVYM2Nzb0JKT0pxT1RfOVQzZUVFNlUySnpmdF9oMkJDeldOYldyYmJzZHZaMXBCaTJlTVpXb2d0U2lTMXBVTW1kdHpnekRNVmdHcXNTeDA2aTBiRDZsdXZtSGVpQzA3REJHd2VsWVZ1ZnhMQkZzcw?oc=5",
        "source": "Reuters",
        "summary": "",
        "time": "2026-12-14T13:37:01+00:00",
        "outlets": 2,
-       "new": true
+       "new": false
       },
       {
        "title": "Bank governor: AI must earn trust to be a game-changer for growth",
@@ -38,16 +47,7 @@
        "summary": "",
        "time": "2026-12-14T18:00:00+00:00",
        "outlets": 1,
-       "new": true
-      },
-      {
-       "title": "TrueLayer and Papa John's demo UK's first agentic Pay by Bank",
-       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYmlpTjZxaVo2elhjUnRPWXZxSFV2RmNTbFNPWEdDaTdtTzdRWVhpVzM4VkhaTUpEV1VjZmRRd0tpYktRTU5SVjNoemN2QWZLUjhaOTlDSTRLZENjLW1sRFBrQnF4cHV3MWJKMzVmSGhEUm5GRG1jZ0JzRTJyWmttekowNmhPSkJiTXdJVkMtM0N4SGVuak1UOTRTY2o5QQ?oc=5",
-       "source": "The Fintech Times",
-       "summary": "",
-       "time": "2026-12-14T14:47:07+00:00",
-       "outlets": 1,
-       "new": true
+       "new": false
       }
      ],
      "name": "AI in lending & fintech",
@@ -56,22 +56,13 @@
     {
      "items": [
       {
-       "title": "'Everything seems to be three times dearer' - how to keep Christmas affordable",
-       "link": "https://www.bbc.co.uk/news/articles/ckjwj413jdv5o?at_medium=RSS&at_campaign=rss",
-       "source": "BBC News",
-       "summary": "Charities say families with limited budgets are being creative and finding cheaper alternatives.",
-       "time": "2026-12-13T07:12:23+00:00",
-       "outlets": 1,
-       "new": false
-      },
-      {
        "title": "UK SME Lending Surges 22% as Businesses Prioritize Cashflow Management",
        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQ2VGN3lST0ZLQ0xHS0tMZS1QMHhBMWNTRmc0UHMtUEhpVlgyb0xURDF6Z3lHaUNlM19ob2hhYy1XNkp1VmFPeU90bXUxczlmaUY2YWhOY01iT1F4R1V0eU96X2liZGZPRHBjVFVBd3JESVAzQ0REVE1XZk5fMUVRUGlqbTF4YmNLMnpF?oc=5",
        "source": "FF News",
        "summary": "",
        "time": "2026-12-14T09:30:28+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
       },
       {
        "title": "Impaired credit lending at highest level since 2009",
@@ -79,6 +70,15 @@
        "source": "Mortgage Strategy",
        "summary": "",
        "time": "2026-12-09T12:59:49+00:00",
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "FCA finalises new financial promotion rules for consumer credit",
+       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNU2xDM3ZydFcwS2V0UDlISlViRVVRb29sbFlLamZSdENWLUNmaWtnWDc5Z21rb3N1V1hCLUUyeVJPUktKNTQ1MVQzakNyNHowX2hnU1FITHhKRHYwbjNlcDU3RGxXYkJqUlhtWGk5UzhNZkg5SlBsYWQ2NzdOcjBSektub0pKN2JxdUdiaUdMbHlzblF2Q3hoWFNGRDJ5VlJpZXNCb2NiOTV0dkhMT3JPUg?oc=5",
+       "source": "TLT LLP",
+       "summary": "",
+       "time": "2026-12-09T10:16:03+00:00",
        "outlets": 1,
        "new": false
       }
@@ -104,9 +104,9 @@
        "source": "The Independent",
        "summary": "",
        "time": "2026-12-14T13:15:00+00:00",
-       "outlets": 23,
+       "outlets": 15,
        "tag": "Monzo",
-       "new": true
+       "new": false
       },
       {
        "title": "Muhammad Mokaev says Revolut sold his Bitcoin a...",
@@ -134,7 +134,7 @@
        "time": "2026-12-14T12:00:00+00:00",
        "tag": "Fluro",
        "outlets": 1,
-       "new": true
+       "new": false
       },
       {
        "title": "Statement of capital following an allotment of shares on 28 October 2026",
@@ -145,7 +145,7 @@
        "time": "2026-12-14T12:00:00+00:00",
        "tag": "Fluro",
        "outlets": 1,
-       "new": true
+       "new": false
       },
       {
        "title": "Termination of appointment of Paul Alexander Cutter as a director on 27 November 2026",
@@ -184,7 +184,7 @@
        "time": "2026-12-09T11:55:08+00:00",
        "outlets": 1,
        "tag": "ClearScore",
-       "new": true
+       "new": false
       },
       {
        "title": "MONY Group: a 5.4% dividend yield could boost your income portfolio",
@@ -248,7 +248,7 @@
        "summary": "",
        "time": "2026-12-14T10:57:21+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
       }
      ],
      "name": "Credit bureaus",
@@ -266,12 +266,12 @@
        "new": false
       },
       {
-       "title": "Pay by Bank Goes Real-Time for Walmart Shoppers via Fiserv",
-       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LN1FaQW93cnhncDBfZHNGTm80SWg3MS15LVltZGYtRUJscm9UMDVhM3hSbnFEZFBpSk5TUkRzWURGYW1rYU5ob09pWGc4RnU3MUpWTG1yTnBsZE16UzlWN3NEZUJodGM1ZXYtMVZ4cHNmZ0dERFE?oc=5",
-       "source": "Global Brands Magazine",
+       "title": "TrueLayer and Papa John's demo UK's first agentic Pay by Bank",
+       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYmlpTjZxaVo2elhjUnRPWXZxSFV2RmNTbFNPWEdDaTdtTzdRWVhpVzM4VkhaTUpEV1VjZmRRd0tpYktRTU5SVjNoemN2QWZLUjhaOTlDSTRLZENjLW1sRFBrQnF4cHV3MWJKMzVmSGhEUm5GRG1jZ0JzRTJyWmttekowNmhPSkJiTXdJVkMtM0N4SGVuak1UOTRTY2o5QQ?oc=5",
+       "source": "The Fintech Times",
        "summary": "",
-       "time": "2026-12-10T07:36:29+00:00",
-       "outlets": 2,
+       "time": "2026-12-14T14:47:07+00:00",
+       "outlets": 1,
        "new": false
       },
       {
@@ -354,7 +354,7 @@
        "summary": "",
        "time": "2026-12-14T12:11:21+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
       },
       {
        "title": "Westminster Weighs Data Center Water Ban - Colorado",
@@ -363,7 +363,7 @@
        "summary": "",
        "time": "2026-12-14T18:10:32+00:00",
        "outlets": 2,
-       "new": true
+       "new": false
       },
       {
        "title": "Mitie and Westminster City Council among Inclusive Top 50 UK Employers for 2026/27",
@@ -372,7 +372,7 @@
        "summary": "",
        "time": "2026-12-14T11:57:26+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
       }
      ],
      "name": "Westminster",
@@ -387,7 +387,7 @@
        "summary": "Tesco has rolled out new accessibility features to its self-service checkouts, letting Clubcard members save personalised settings including larger text and colour display options",
        "time": "2026-12-14T07:21:20+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
       }
      ],
      "name": "Nottingham: landlord news",
@@ -433,7 +433,7 @@
      ],
      "updated": "2026-12-07",
      "ppd": "https://www.gov.uk/guidance/about-the-price-paid-data",
-     "checked": "2026-12-14",
+     "checked": "2026-12-15",
      "name": "Home values (estimated)",
      "type": "home_values"
     },
@@ -444,7 +444,7 @@
      "type": "sales"
     },
     {
-     "checked": "2026-12-14",
+     "checked": "2026-12-15",
      "listings": [
       {
        "place": "Maunsel Street",
@@ -547,7 +547,7 @@
        "summary": "The repeated clashes between seven-time Formula 1 champion Lewis Hamilton and his team-mate Charles Leclerc played a part in Fred Vasseur's decision to quit as Ferrari team…",
        "time": "2026-12-14T16:22:29+00:00",
        "outlets": 2,
-       "new": true
+       "new": false
       },
       {
        "title": "Who could be the candidates to replace Fred Vasseur as Ferrari F1 team principal?",
@@ -556,7 +556,7 @@
        "summary": "Ferrari has begun its search for a new Formula 1 team principal following Fred Vasseur’s resignation from the role with immediate effect. As per the statement announcing Vasseur’s…",
        "time": "2026-12-14T13:44:47+00:00",
        "outlets": 3,
-       "new": true
+       "new": false
       }
      ],
      "next": null,
@@ -802,7 +802,7 @@
        "summary": "",
        "time": "2026-12-14T09:52:38+00:00",
        "outlets": 2,
-       "new": true
+       "new": false
       },
       {
        "title": "2 former superstar FTSE 100 stocks near 52-week lows to consider buying for 2027",
@@ -811,7 +811,7 @@
        "summary": "",
        "time": "2026-12-14T07:15:00+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
       },
       {
        "title": "Should FTSE 100 directors be paid in shares to boost performance?",
@@ -1145,44 +1145,44 @@
        "date": "2026-12-09"
       },
       {
-       "date": "2026-12-10",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=EGV79NQS7O0",
-       "source": "Claude on YouTube",
        "title": "Claude Duet: Work has a new rhythm",
-       "video": true,
-       "views": 2305198
-      },
-      {
+       "link": "https://www.youtube.com/watch?v=EGV79NQS7O0",
+       "kind": "",
+       "source": "Claude on YouTube",
        "date": "2026-12-10",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
-       "source": "Claude on YouTube · Building with Claude",
+       "video": true,
+       "views": 2382108
+      },
+      {
        "title": "Claude Code Review, explained",
+       "link": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
+       "kind": "",
+       "source": "Claude on YouTube · Building with Claude",
+       "date": "2026-12-10",
        "video": true,
-       "views": 626241
+       "views": 637040
       },
       {
-       "date": "2026-12-12",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=GdhaI9s6Unc",
-       "source": "Claude on YouTube",
        "title": "How to get the most out of Claude Duet",
+       "link": "https://www.youtube.com/watch?v=GdhaI9s6Unc",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-12-12",
        "video": true,
-       "views": 254213
+       "views": 266341
       },
       {
-       "date": "2026-11-30",
+       "title": "How Harvey counts on Claude to reason like a lawyer",
+       "link": "https://www.youtube.com/watch?v=AODgOqW4DGw",
        "kind": "",
-       "link": "https://www.youtube.com/watch?v=K2IxihMHFZ8",
        "source": "Claude on YouTube",
-       "title": "The Claude founders playbook",
+       "date": "2026-12-14",
        "video": true,
-       "views": 28048
+       "views": 7407
       }
      ],
      "show": 6,
-     "checked": "2026-12-14",
+     "checked": "2026-12-15",
      "name": "New to try",
      "type": "learn_new",
      "tab": "New"
@@ -1313,7 +1313,7 @@
        "mins": 38,
        "outlets": 1,
        "pocketcasts": "https://pca.st/episode/366c76ae-d25e-48af-a7c1-d0263f40fc15",
-       "new": true
+       "new": false
       },
       {
        "title": "Innovation Summit 2026: IDEO’s Mike Peng on How to Lead Innovation",
@@ -1346,7 +1346,7 @@
        "mins": 60,
        "outlets": 1,
        "pocketcasts": "https://pca.st/episode/cd27807a-fd6f-486d-8dbd-bfb55fa4275c",
-       "new": true
+       "new": false
       }
      ],
      "name": "🎧 New podcast episodes",
@@ -1364,7 +1364,7 @@
        "time": "2026-12-14T12:00:00+00:00",
        "mins": 8,
        "outlets": 1,
-       "new": true
+       "new": false
       },
       {
        "title": "How to get the board thinking independently",
@@ -1373,7 +1373,7 @@
        "summary": "Boards are great at governing independence of position. It is time to make progress at governing independence of thought. The post How to get the board thinking independently…",
        "time": "2026-12-14T08:39:44+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
       },
       {
        "title": "813: How to Lead a Team to Better Results, with Ron Friedman",
@@ -1384,7 +1384,7 @@
        "mins": 38,
        "outlets": 1,
        "pocketcasts": "https://pca.st/episode/366c76ae-d25e-48af-a7c1-d0263f40fc15",
-       "new": true
+       "new": false
       },
       {
        "title": "News round-up: this week in governance",
@@ -1722,25 +1722,25 @@
  "kept": [],
  "tips": {
   "claude": {
-   "tip": "You can write to Claude in any language, whatever your interface language is set to, and it will reply in the language you use.",
-   "source": "https://support.claude.com/en/articles/10769299-how-to-use-claude-in-your-preferred-language"
+   "tip": "Verify important calculations. Claude can do maths, but Anthropic advises checking complex or mission-critical figures with specialist software or by hand.",
+   "source": "https://support.claude.com/en/articles/10366421-how-does-claude-handle-mathematical-equations-and-calculations"
   },
   "ai": {
-   "tip": "UK GDPR adds safeguards for solely automated decisions with significant effects. The ICO gives automatic refusal of an online credit application as an example.",
-   "source": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/individual-rights/rights-related-to-automated-decision-making-including-profiling/"
+   "tip": "The ICO says that in the vast majority of cases, using AI with personal data is likely to be high risk and so will legally require a data protection impact assessment.",
+   "source": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/what-are-the-accountability-and-governance-implications-of-ai/"
   }
  },
  "briefing": {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "bullets": [
    "Monzo valuation jumps to £7.2bn with fresh funding round (The Independent)",
-   "Who could be the candidates to replace Fred Vasseur as Ferrari F1 team principal? (Motorsport.com)",
+   "TrueLayer brings Open Banking to AI agents in UK for the first time (Open Banking Expo)",
    "Muhammad Mokaev says Revolut sold his Bitcoin a... (Pluang)",
    "Community Football Benefits From EFL & Compare The Market’s Goals For Goals Fund (fcbusiness)",
-   "AI needs public trust to make a profit, Bank of England's Bailey says (Reuters)"
+   "Who could be the candidates to replace Fred Vasseur as Ferrari F1 team principal? (Motorsport.com)"
   ],
   "by": "headlines",
-  "made": "2026-12-14T21:53+00:00"
+  "made": "2026-12-15T02:36+00:00"
  },
  "recap": null
 }

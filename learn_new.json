@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-14",
+ "checked": "2026-12-15",
  "seen": {
   "https://academy.claude.com/courses/ai-capabilities-and-limitations": {
    "found": "",
@@ -551,7 +551,16 @@
    "source": "Claude on YouTube · Building with Claude",
    "title": "Claude Code Review, explained",
    "video": true,
-   "views": 626241
+   "views": 637040
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "",
+   "link": "https://www.youtube.com/watch?v=AODgOqW4DGw",
+   "source": "Claude on YouTube",
+   "title": "How Harvey counts on Claude to reason like a lawyer",
+   "video": true,
+   "views": 7407
   },
   {
    "date": "2026-12-12",
@@ -560,7 +569,7 @@
    "source": "Claude on YouTube",
    "title": "How to get the most out of Claude Duet",
    "video": true,
-   "views": 254213
+   "views": 266341
   },
   {
    "date": "2026-12-11",
@@ -569,7 +578,7 @@
    "source": "Claude on YouTube",
    "title": "Claude Code Review, explained",
    "video": true,
-   "views": 9427
+   "views": 9614
   },
   {
    "date": "2026-12-10",
@@ -578,7 +587,7 @@
    "source": "Claude on YouTube",
    "title": "Claude Duet: Work has a new rhythm",
    "video": true,
-   "views": 82804
+   "views": 86519
   },
   {
    "date": "2026-12-10",
@@ -587,7 +596,7 @@
    "source": "Claude on YouTube",
    "title": "Claude Duet: Work has a new rhythm",
    "video": true,
-   "views": 2305198
+   "views": 2382108
   },
   {
    "date": "2026-12-10",
@@ -596,16 +605,7 @@
    "source": "Claude on YouTube",
    "title": "Claude Code Review, explained",
    "video": true,
-   "views": 626241
-  },
-  {
-   "date": "2026-11-30",
-   "kind": "",
-   "link": "https://www.youtube.com/watch?v=K2IxihMHFZ8",
-   "source": "Claude on YouTube",
-   "title": "The Claude founders playbook",
-   "video": true,
-   "views": 28048
+   "views": 637040
   }
  ]
 }
