@@ -266,7 +266,10 @@
       .try { padding: 8px 14px; }
       /* Installed app: bottom tabs (News, Money, Price watch, Learn, Career), each its own screen */
       .app .app-nav { display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 10; background: var(--card); border-top: 1px solid var(--line);
-                      padding: 8px 4px calc(10px + env(safe-area-inset-bottom)); }
+                      padding: 8px 4px calc(10px + env(safe-area-inset-bottom)); transition: transform 0.22s ease; }
+      .app.nav-hidden .app-nav { transform: translateY(120%); }   /* more reading space: the bar hides scrolling down, returns scrolling up */
+      .app.nav-hidden #undoBar, .app.nav-hidden #updateBar { bottom: max(16px, env(safe-area-inset-bottom)); }
+      .sec-nav a.on { background: var(--accent); color: var(--card); }   /* the section you're reading */
       .app-nav a { flex: 1 1 0; display: flex; flex-direction: column; align-items: center; gap: 4px; position: relative; font-size: 12px; font-weight: 600;
                    color: var(--soft); text-decoration: none; -webkit-tap-highlight-color: transparent; }
       .app-nav svg { width: 24px; height: 24px; padding: 4px 18px; border-radius: 999px; fill: none; stroke: currentColor; stroke-width: 1.8;
@@ -295,6 +298,15 @@
       .app.scr-sub .sec-app { display: inline; }
       .app .sub-nav { position: sticky; top: 0; z-index: 5; background: var(--bg); margin: 0 -16px 6px; padding: 10px 16px; }  /* stays at the top as you scroll */
       .app-badge.info { background: var(--accent); color: var(--card); }   /* NEW stories, new lessons (price hits stay red) */
+      /* Pull down from the top of any screen to fetch the latest news */
+      #ptr { position: fixed; top: -56px; left: 50%; margin-left: -23px; z-index: 40; width: 46px; height: 46px; border-radius: 50%;
+             background: var(--card); box-shadow: 0 3px 12px rgba(0,0,0,0.3); display: flex; align-items: center; justify-content: center; }
+      #ptr svg { width: 24px; height: 24px; fill: none; stroke: var(--accent); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+      #ptr.go svg { animation: spin 0.9s linear infinite; }
+      @media (prefers-reduced-motion: no-preference) {
+        .app .wrap.screen-fade { animation: scr-in 0.18s ease; }   /* a light slide when you switch screens */
+        @keyframes scr-in { from { opacity: 0.3; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+      }
       /* Search and refresh buttons at the top right of every screen */
       .app .wrap { position: relative; }
       .app .app-actions { display: flex; gap: 8px; position: absolute; top: 10px; right: max(16px, env(safe-area-inset-right)); z-index: 6; }
@@ -346,6 +358,31 @@
       .app .app-actions { top: 22px; }
       .app.scr-sub h2 { font-size: 34px; margin-top: 0; }
       .app.scr-watch .blocks { grid-template-columns: minmax(0, 860px); }
+      .app .sec-nav a.on { background: var(--accent); color: var(--card); }
+    }
+    /* Wide screens (iPad landscape, Chromebook): the five tabs sit in a left rail, freeing the bottom edge */
+    @media (min-width: 1100px) {
+      .app body { padding-left: calc(88px + env(safe-area-inset-left)); }
+      .app .app-nav { left: 0; right: auto; top: 0; bottom: 0; width: calc(88px + env(safe-area-inset-left)); border-top: 0; border-right: 1px solid var(--line);
+                      flex-direction: column; justify-content: flex-start; gap: 10px; padding: 18px 0 calc(14px + env(safe-area-inset-bottom)) env(safe-area-inset-left); }
+      .app-nav a { flex: 0 0 auto; position: relative; width: 70px; margin: 0 auto; flex-direction: column; gap: 5px; padding: 10px 0; font-size: 11px; border-radius: 16px; }
+      .app-nav svg { width: 26px; height: 26px; }
+      .app-badge { position: absolute; top: 2px; left: 50%; margin-left: 10px; }
+      .app .wrap { padding-bottom: 32px; }
+      .app #undoBar, .app #updateBar { bottom: 24px; margin-left: 44px; }
+      .app.searching .search, .app.searching .search-res { left: calc(88px + env(safe-area-inset-left)); }
+    }
+    /* Fingers, not mouse pointers: bigger tap targets (Material 48dp / Apple 44pt) */
+    @media (pointer: coarse) {
+      .tick { width: 52px; }
+      .tick button { width: 44px; height: 44px; font-size: 18px; }
+      .try { padding: 9px 16px; }
+      .ask, .unfold-btn, .ai-link { padding: 8px 6px; margin: -8px -6px; }
+      .more-btn { padding: 12px 6px; margin: -8px -4px -4px auto; }
+      .sub-nav button, .time-nav button { padding: 10px 14px; }
+      .sec-nav a { padding: 14px 6px; }
+      .app .sec-nav a { padding: 13px 18px; }
+      .app h2 { scroll-margin-top: 80px; }
     }
   }
 </style>
@@ -1123,7 +1160,19 @@
     }
     if (push) { try { history.pushState({ screen: s }, '', screenUrl(s)); } catch (e) {} }
     document.title = TITLES[s];
-    if (changed) { window.scrollTo(0, SCROLL[s] || 0); }  // each screen keeps its own scroll position
+    if (changed) {
+      window.scrollTo(0, SCROLL[s] || 0);  // each screen keeps its own scroll position
+      r.className = r.className.replace(/\s*\bnav-hidden\b/g, '');
+      screenFade();
+    }
+  }
+  function screenFade() {  // a light slide-in when the screen changes
+    if (!MODERN || !document.querySelector) { return; }
+    var w = document.querySelector('.wrap');
+    if (!w) { return; }
+    w.className = w.className.replace(/\s*\bscreen-fade\b/g, '');
+    void w.offsetWidth;
+    w.className += ' screen-fade';
   }
   if (APP) {
     document.documentElement.className += ' app';
@@ -1147,6 +1196,44 @@
         setScreen(to, true);
         if (to === 'news') { t.scrollIntoView(); } else { window.scrollTo(0, 0); }
       }
+    }, false);
+  }
+  // Highlight the section you're reading in the chip row, and hide the phone tab bar while scrolling down
+  function spy() {
+    var nav = $('secNav');
+    if (!nav || !nav.offsetHeight || (APP && SCREEN !== 'news')) { return; }
+    var kids = $('report').childNodes, id = '', top = nav.getBoundingClientRect().bottom + 30;
+    for (var i = 0; i < kids.length; i++) {
+      var el = kids[i];
+      if (el.nodeType !== 1 || el.getAttribute('data-screen') !== 'news') { continue; }
+      var h2 = el.getElementsByTagName('h2')[0];
+      if (h2 && el.getBoundingClientRect().top <= top) { id = h2.id; }
+    }
+    var as = nav.getElementsByTagName('a');
+    for (var j = 0; j < as.length; j++) {
+      var on = !!id && as[j].getAttribute('href') === '#' + id;
+      if (on === /\bon\b/.test(as[j].className)) { continue; }
+      as[j].className = on ? 'on' : '';
+      if (on) {  // keep the lit chip in view when the row scrolls sideways
+        var nr = nav.getBoundingClientRect(), br = as[j].getBoundingClientRect();
+        if (br.left < nr.left || br.right > nr.right) { nav.scrollLeft += br.left - nr.left - 16; }
+      }
+    }
+  }
+  if (MODERN && window.addEventListener) {
+    var lastScrollY = 0, scrollQueued = false;
+    var onScrollTick = function () {
+      scrollQueued = false;
+      var y = window.pageYOffset || 0, rt = document.documentElement;
+      if (APP) {
+        if (y > lastScrollY + 6 && y > 180 && !/\bnav-hidden\b/.test(rt.className)) { rt.className += ' nav-hidden'; }
+        else if (y < lastScrollY - 6 || y < 80) { rt.className = rt.className.replace(/\s*\bnav-hidden\b/g, ''); }
+      }
+      lastScrollY = y;
+      spy();
+    };
+    window.addEventListener('scroll', function () {
+      if (!scrollQueued) { scrollQueued = true; (window.requestAnimationFrame || window.setTimeout)(onScrollTick); }
     }, false);
   }
   var SHOWN = null;  // today's report, so a progress link pasted into an open tab still works
@@ -1306,6 +1393,7 @@
     $('report').innerHTML = h;
     showVideos();
     learnProgress();
+    if (MODERN && window.addEventListener) { spy(); }
     var rkids = $('report').childNodes;  // Learn and Career: back on the sub-tab you picked (e.g. after the hourly refresh)
     var want = (/[?&]area=([a-z-]+)/i.exec(location.search) || [])[1];  // e.g. ?screen=board&area=podcasts (the Podcasts shortcut)
     for (var rk = 0; rk < rkids.length; rk++) {
@@ -1712,6 +1800,52 @@
   function refresh(maxAge) {
     if (LOADING || (maxAge && (VIEW_DATE || !SHOWN || new Date().getTime() - LAST_TRY < maxAge))) { return; }
     load();
+  }
+  // Pull down from the top of a screen to fetch the latest news (the installed app has no browser refresh)
+  if (APP && MODERN && document.addEventListener) {
+    var ptrEl = document.createElement('div');
+    ptrEl.id = 'ptr';
+    ptrEl.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v13M6 12l6 6 6-6"/></svg>';
+    document.body.appendChild(ptrEl);
+    var pull = null;
+    function ptrReset(now) {
+      ptrEl.className = '';
+      ptrEl.style.transition = now ? '' : 'transform 0.2s ease';
+      ptrEl.style.transform = '';
+      if (!now) { setTimeout(function () { ptrEl.style.transition = ''; }, 250); }
+    }
+    document.addEventListener('touchstart', function (e) {
+      pull = (window.pageYOffset || 0) <= 0 && e.touches.length === 1 && !LOADING && !ptrEl.className ?
+        { x: e.touches[0].clientX, y: e.touches[0].clientY, d: 0 } : null;
+    }, { passive: true });
+    document.addEventListener('touchmove', function (e) {
+      if (!pull) { return; }
+      var dy = e.touches[0].clientY - pull.y, dx = e.touches[0].clientX - pull.x;
+      if (dy < 0 || Math.abs(dx) > Math.abs(dy) + 12 || (window.pageYOffset || 0) > 0) {
+        if (pull.d > 0) { ptrReset(false); }
+        pull = null;
+        return;
+      }
+      pull.d = dy;
+      if (dy > 12 && e.cancelable) { e.preventDefault(); }  // this gesture is ours now, not a scroll
+      ptrEl.style.transform = 'translateY(' + Math.min(dy * 0.45, 112) + 'px)';
+      ptrEl.firstChild.style.transform = 'rotate(' + Math.min(dy, 180) + 'deg)';
+    }, { passive: false });
+    document.addEventListener('touchend', function () {
+      if (!pull) { return; }
+      var d = pull.d;
+      pull = null;
+      if (d < 130) { if (d > 0) { ptrReset(false); } return; }
+      ptrEl.className = 'go';
+      ptrEl.style.transform = 'translateY(64px)';
+      ptrEl.firstChild.style.transform = '';
+      refresh(0);
+      maybeRebuild(true);
+      var waited = 0, t = setInterval(function () {
+        waited += 250;
+        if (!LOADING || waited > 12000) { clearInterval(t); ptrReset(false); }
+      }, 250);
+    }, false);
   }
   if (document.addEventListener) {
     document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') { refresh(10 * 60 * 1000); syncNow(); maybeRebuild(); } });
