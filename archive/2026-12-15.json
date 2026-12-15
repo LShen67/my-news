@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-15T03:28+00:00",
+ "updated": "2026-12-15T15:07+00:00",
  "sections": [
   {
    "name": "1. AI and credit news",
@@ -23,20 +23,20 @@
     {
      "items": [
       {
-       "title": "TrueLayer brings Open Banking to AI agents in UK for the first time",
-       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUTg3aks0QTdkUm43YVZlVERoaUlmdnJFNThFT3hnaUl3bUtiaXBMTUQ4dHdwbFdKcF9wNTgxQ3dYa0ZNcGQ0dlBOMWc2ck1nQU9NV25UV1J1LTFnXzFkSUJib0lFYmFPWkZjV3pVcHZvcG9pQXBETDROVGhjMndqWDhLWFFvRE5JX2tHNzJ6WmpWU2hKblNub1JSTmcxNlhPWS1EcHNMcGtaYUN3RHc?oc=5",
-       "source": "Open Banking Expo",
-       "summary": "",
-       "time": "2026-12-10T10:19:34+00:00",
-       "outlets": 3,
-       "new": false
-      },
-      {
        "title": "AI needs public trust to make a profit, Bank of England's Bailey says",
        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUllRZ0hSUHl1dlB1UHo0N0l6VzNROEk0SE9ybWRsTXNqaVJMT0VYbV81U1hwQ3o0TVVYM2Nzb0JKT0pxT1RfOVQzZUVFNlUySnpmdF9oMkJDeldOYldyYmJzZHZaMXBCaTJlTVpXb2d0U2lTMXBVTW1kdHpnekRNVmdHcXNTeDA2aTBiRDZsdXZtSGVpQzA3REJHd2VsWVZ1ZnhMQkZzcw?oc=5",
        "source": "Reuters",
        "summary": "",
        "time": "2026-12-14T13:37:01+00:00",
+       "outlets": 4,
+       "new": false
+      },
+      {
+       "title": "TrueLayer Launches Europe's First Open Banking Connection for AI Agents to Revolutionize Financial Planning",
+       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQXNXOGl0ZFJqU29oQUxHOFZFb0dUWGhoTkhka2NPbEo2VmQ3U1NqUDlOUmpOSHRkMTkwZExxU2hPRnFxbWpBcV96SFc4a2ZhMG1lVUg0bHJXMHprNGRYeVZlUmFBYnRjYTJmek13bE9NZTNZT2s1c050R3FndV9GcTZQZmpEaTZYR1NoRUFUdVZQM25XZE5UenhxTEtzZVNNcFZzOW01cw?oc=5",
+       "source": "FF News",
+       "summary": "",
+       "time": "2026-12-15T13:19:54+00:00",
        "outlets": 2,
        "new": false
       },
@@ -48,6 +48,16 @@
        "time": "2026-12-14T18:00:00+00:00",
        "outlets": 1,
        "new": false
+      },
+      {
+       "title": "TrueLayer brings Open Banking to AI agents in UK for the first time",
+       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUTg3aks0QTdkUm43YVZlVERoaUlmdnJFNThFT3hnaUl3bUtiaXBMTUQ4dHdwbFdKcF9wNTgxQ3dYa0ZNcGQ0dlBOMWc2ck1nQU9NV25UV1J1LTFnXzFkSUJib0lFYmFPWkZjV3pVcHZvcG9pQXBETDROVGhjMndqWDhLWFFvRE5JX2tHNzJ6WmpWU2hKblNub1JSTmcxNlhPWS1EcHNMcGtaYUN3RHc?oc=5",
+       "source": "Open Banking Expo",
+       "summary": "",
+       "time": "2026-12-10T10:19:34+00:00",
+       "outlets": 3,
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "AI in lending & fintech",
@@ -56,13 +66,41 @@
     {
      "items": [
       {
+       "title": "FCA will not defend motor finance scheme legal challenges and sets out no scheme plans",
+       "link": "https://www.fca.org.uk/news/statements/fca-not-defend-motor-finance-scheme-legal-challenges-sets-out-no-scheme-plans",
+       "source": "FCA",
+       "summary": "We have decided it is no longer in the public interest to continue to defend the legal challenges to the motor finance compensation scheme. We previously disclosed errors in how…",
+       "time": "2026-12-15T07:01:00+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
+       "title": "Car finance compensation scheme axed - how does it affect you?",
+       "link": "https://www.bbc.co.uk/news/articles/c2l9vvj097lo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News",
+       "summary": "Millions could be entitled to compensation as a result of commission arrangements between lenders and dealers.",
+       "time": "2026-12-15T14:30:22+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
+       "title": "motor finance scheme",
+       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0Rno4eVJQUlB0aHBRVHlPQnRobjlIOFhjZDQwWTRPdzJ3VnIyU0lrQkFPUWFFVElFYWdaVDJFdFRrQmF6ckVXYUdpNkRfWUM1MW5lU1JvRG5udENfUU5hZk16YnpvdUVhU1E?oc=5",
+       "source": "Credit Connect",
+       "summary": "",
+       "time": "2026-12-15T08:48:35+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "UK SME Lending Surges 22% as Businesses Prioritize Cashflow Management",
        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQ2VGN3lST0ZLQ0xHS0tMZS1QMHhBMWNTRmc0UHMtUEhpVlgyb0xURDF6Z3lHaUNlM19ob2hhYy1XNkp1VmFPeU90bXUxczlmaUY2YWhOY01iT1F4R1V0eU96X2liZGZPRHBjVFVBd3JESVAzQ0REVE1XZk5fMUVRUGlqbTF4YmNLMnpF?oc=5",
        "source": "FF News",
        "summary": "",
        "time": "2026-12-14T09:30:28+00:00",
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       },
       {
        "title": "Impaired credit lending at highest level since 2009",
@@ -71,7 +109,8 @@
        "summary": "",
        "time": "2026-12-09T12:59:49+00:00",
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       },
       {
        "title": "FCA finalises new financial promotion rules for consumer credit",
@@ -80,7 +119,8 @@
        "summary": "",
        "time": "2026-12-09T10:16:03+00:00",
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "Regulation & consumer credit",
@@ -89,22 +129,33 @@
     {
      "items": [
       {
+       "title": "Zable launches UK’s first car insurance based on spending habits, to lower premiums for responsible drivers",
+       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNd3l0c3ZlTkFhVDlQLXlPbzVZR1JHei14clppZWJKRGVmaGVnTTJDck9IZ0pfYnR5S1VJMnZSTy05OGkzdk9VWVhnczRpNnJTQUJfQjZGWnFKbnVPeExWX05neE05czhUM3FsSjVxYXQxYlFnZk5yZlczNG14QnMzd3pEWlhXbzRQTUV1S3hYV1FpNGsyVmhMSUpfSVlHeEpwZWR1Mk40eF9ESjRxbkhYY1hrTnIydUpuc2NYUnE2WWoxTFJyVWtNRndB?oc=5",
+       "source": "TechBullion",
+       "summary": "",
+       "time": "2026-12-15T07:00:56+00:00",
+       "outlets": 1,
+       "tag": "Zable (Lendable)",
+       "new": true
+      },
+      {
        "title": "Domain Money Appoints Chris Larkin as VP of Partnerships as Its Partner Network, Including Abound Wealth and Money with Katie, Continues to Grow",
        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeGlMbFdpQk9zZElsMDBvQ1lhT1FkM3VRUmxScVZzSHFERmZ2NDdXdFZpTEtLaXFtUHo0eUF0V3N6TFV0aGdCQ1lPakI1RVNMNE1RNXFTQmdDZnc0Z0I4WlVQcHdtTVNSQlZUV1ltVlBLMnlGLURFSk5PMkRPVGlaQWdEbEpRRG1PQUFuSjJJajkzOXNTQzVKVmZwVGVGVm81?oc=5",
        "source": "Yahoo Finance",
        "summary": "",
        "time": "2026-12-08T15:00:00+00:00",
        "outlets": 1,
+       "older": true,
        "tag": "Abound",
        "new": false
       },
       {
-       "title": "Monzo valuation jumps to £7.2bn with fresh funding round",
-       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcWRDOGVMVEV6ZV9LcVJpVkFpdUJwU1A4Rjc1akRaRzR5QUw0SllabFdYRnFfU2JEQm9Gc0VPYkpzNXptTncxeUxVR09YTjlPUkpScFpvem9qUGNxcUVwMFN4cUViZW50WmdCMmNycE9KVWZHaVRaMjUtZWNmYVMwcExPeW5qaWswWHNNTWFjdWhQeDdqUjZSYy1B?oc=5",
-       "source": "The Independent",
+       "title": "Monzo valuation jumps to €8.65bn after fresh funding round",
+       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRHhzZEQxaExvN3J3X3dGSXZHSXBNdjdacEd0UHljSlBXN2trc1NZYVZSS2gwdU91OFBMWFZNbGt1cnJLZ0FwclFUdDZ3MW5GQVl3MXJCbWkxcUFnQnRGRWk3clRUX3B0Z2k3aGVJaVpCekpyc21GSzNNUndHbnhZcE9JTW1fN0xJUklZSjUzbTVQcmFXTExtZnFyYThfNENSbDgtUVZsNFlmWWttX0phSTVveGdNaEU?oc=5",
+       "source": "Irish Independent",
        "summary": "",
-       "time": "2026-12-14T13:15:00+00:00",
-       "outlets": 15,
+       "time": "2026-12-15T05:30:00+00:00",
+       "outlets": 18,
        "tag": "Monzo",
        "new": false
       },
@@ -117,9 +168,30 @@
        "outlets": 3,
        "tag": "Revolut",
        "new": false
+      },
+      {
+       "title": "FUNDING CIRCLE EXTENDS TNT SPORTS PARTNERSHIP TO BACK THE EMIRATES FA CUP AND WOMEN’S FA CUP",
+       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcXprZ2hfQ0JZNzRpb09kbW5NdjJwS0tpTlFxdkJudFRpVVBYaEVPUTVxc1B3eUtTOTdFdERNb2FOaDZKajRvQUxNbTc2UDlkRUc3M2ZXa2dkdGhUd1p6WldJT2JmZnpOYUhCVzgzcWFWdFhwV3ZjVUN1cGY4RF9VYWlSTHFfdXNBZl9fZmpoZk4ycTNOc293Y2NYT0k0UQ?oc=5",
+       "source": "WBD Sports",
+       "summary": "",
+       "time": "2026-12-15T14:49:54+00:00",
+       "outlets": 1,
+       "tag": "Funding Circle",
+       "new": true
+      },
+      {
+       "title": "Monzo valuation jumps to £7.2bn with fresh funding round",
+       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcWRDOGVMVEV6ZV9LcVJpVkFpdUJwU1A4Rjc1akRaRzR5QUw0SllabFdYRnFfU2JEQm9Gc0VPYkpzNXptTncxeUxVR09YTjlPUkpScFpvem9qUGNxcUVwMFN4cUViZW50WmdCMmNycE9KVWZHaVRaMjUtZWNmYVMwcExPeW5qaWswWHNNTWFjdWhQeDdqUjZSYy1B?oc=5",
+       "source": "The Independent",
+       "summary": "",
+       "time": "2026-12-14T13:15:00+00:00",
+       "outlets": 15,
+       "tag": "Monzo",
+       "new": false,
+       "earlier": true
       }
      ],
-     "note": "No news in the last 14 days for: Zopa, Zable (Lendable), Fluro, 118 118 Money, Capital One UK, Upcredit, Carmoola, Funding Circle, Vanquis, NewDay, Intriva",
+     "note": "No news in the last 14 days for: Zopa, Fluro, 118 118 Money, Capital One UK, Upcredit, Carmoola, Vanquis, NewDay, Intriva",
      "name": "Lenders",
      "type": "companies"
     },
@@ -197,14 +269,14 @@
        "new": false
       },
       {
-       "title": "Experian Brings Credit Reports to Maybank’s MAE App",
-       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLUgzWnkwZmNiekE3Ul93Vmw2VFBNSHRCY2w1Nk5wa3Nub3hvNnpjU2xjYWhrczlyYmZwQ2RRdkZlOU1WVGo2MUpMWF84eXJnaS02QkpreXlVQkdtbHlvQmVDZm9mR0R2MHlUMVhWWWptWWpHN09uWXJRU2pNaHF5NmFLS3ZOQ0JKQmFnUXZ6b0xCLUtC?oc=5",
-       "source": "Fintech News Malaysia",
+       "title": "Experian stock rating cut to Hold by Deutsche Bank on growth concerns",
+       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQamdGVmQyOGVtWGpsRnNsSUl5dURSRldiMXVkMEtyeDBzcmNtYmZCM0lZLXJ1NjVqbWxrZkYtUmQ5Y0ItRWxtclpNNEdRN3dhMVMtV0trUkJORVRRWk5PM1dBU3hjTUcwdjZrUHZyRkhXN2ZvVmNIWHRWLVdjSmNsenZtR1puZzJEcjctNV9LLVlKYzNHOHRGWjBJUUVqTDJRQjlvQ3dOazc3Rkc2N3BkRHBBWU1zclZJZkNRaFRzRXp5ZUxmZGZwdA?oc=5",
+       "source": "Investing.com",
        "summary": "",
-       "time": "2026-12-08T06:26:11+00:00",
-       "outlets": 2,
+       "time": "2026-12-10T12:16:40+00:00",
+       "outlets": 1,
        "tag": "Experian",
-       "new": false
+       "new": true
       },
       {
        "title": "Community Football Benefits From EFL & Compare The Market’s Goals For Goals Fund",
@@ -215,6 +287,17 @@
        "outlets": 3,
        "tag": "Compare the Market",
        "new": false
+      },
+      {
+       "title": "Experian Brings Credit Reports to Maybank’s MAE App",
+       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLUgzWnkwZmNiekE3Ul93Vmw2VFBNSHRCY2w1Nk5wa3Nub3hvNnpjU2xjYWhrczlyYmZwQ2RRdkZlOU1WVGo2MUpMWF84eXJnaS02QkpreXlVQkdtbHlvQmVDZm9mR0R2MHlUMVhWWWptWWpHN09uWXJRU2pNaHF5NmFLS3ZOQ0JKQmFnUXZ6b0xCLUtC?oc=5",
+       "source": "Fintech News Malaysia",
+       "summary": "",
+       "time": "2026-12-08T06:26:11+00:00",
+       "outlets": 2,
+       "tag": "Experian",
+       "new": false,
+       "earlier": true
       }
      ],
      "note": "No news in the last 14 days for: none",
@@ -233,15 +316,6 @@
        "new": false
       },
       {
-       "title": "Experian downgraded to 'hold' by Deutsche Bank after strong share price rally",
-       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZHRESFBOU2ZxV1dOSk9vQVZLWkRrS2JfY1lmdU41ZnlJVXl2b0R2QkNmbDhDNi1iV1FoZXEzTkt3WG5Dc0ROa3RWMUJoeEY0c3ZOWnZjMUR1UmI4OFF3T044dWJYdHlvWnZ6dEgzUW5ad3RDY1VPSWdQczFPYnp2NGRWbmRUa2JBaXFNSHpTRlQ?oc=5",
-       "source": "Yahoo Finance UK",
-       "summary": "",
-       "time": "2026-12-10T11:30:00+00:00",
-       "outlets": 1,
-       "new": false
-      },
-      {
        "title": "Credit freezes jump 120-fold in HK as data breach fears lift monitoring demand: TransUnion",
        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSFlISWlNWWUyUVJfM09ra1NMQTZJaEcteVNJcGowdzZ3WjdPWUhHZXEtVEtMZmEwbEVrZUF1c1ZtZnZjeFREc1BPNlU2dklzZlBpdm1mRHdhWWM2VmRfZFRMYnVod1NQR2lkbno4MzE3ekdCemRTa01McDFFQzhDMFI2ajFfSTdGV1ZoWkpfSTBEVDZCclpKUXFHckxjdVpJeGhIT1NlWUk3RGk5ell1X1ZkTHJMMjRXdFhfTUFmSmp6a1VmN1VudFByVERyaVRnRUNXWkQ3UE1iS00?oc=5",
        "source": "The Standard (HK)",
@@ -249,6 +323,25 @@
        "time": "2026-12-14T10:57:21+00:00",
        "outlets": 1,
        "new": false
+      },
+      {
+       "title": "Longer-term mortgages have pitfalls for younger buyers: Equifax",
+       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSXFxOEFEY0MzVGRkTUhLQzBET3hVR1dZWXZPcnhhd05SNU9iUmxlY0dSU3NlMkU0c3RDZkdnYzA3UWY0eTU1XzFfalZPdmY1MS01ZEQwRzFVSjhvYUNqRWF6dEh5ZmduM0RVM2xlTkUwV3llazU5VWVBdzdIT2d1NG9MSWhNQ0dBaW93SlBCc0dzN1pMV2J1eWt6SUROeVNrbmQxanlBdzJXd3BvV2ZxTTZtVUdaOUN4TXRNdGNWamM4TGstUlE?oc=5",
+       "source": "mpamag.com",
+       "summary": "",
+       "time": "2026-12-14T08:00:00+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
+       "title": "Experian downgraded to 'hold' by Deutsche Bank after strong share price rally",
+       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZHRESFBOU2ZxV1dOSk9vQVZLWkRrS2JfY1lmdU41ZnlJVXl2b0R2QkNmbDhDNi1iV1FoZXEzTkt3WG5Dc0ROa3RWMUJoeEY0c3ZOWnZjMUR1UmI4OFF3T044dWJYdHlvWnZ6dEgzUW5ad3RDY1VPSWdQczFPYnp2NGRWbmRUa2JBaXFNSHpTRlQ?oc=5",
+       "source": "Yahoo Finance UK",
+       "summary": "",
+       "time": "2026-12-10T11:30:00+00:00",
+       "outlets": 1,
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "Credit bureaus",
@@ -263,6 +356,15 @@
        "summary": "",
        "time": "2026-12-11T09:32:06+00:00",
        "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "TrueLayer Brings Open Banking to Claude",
+       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4UWdjRnBVNENLQ3NoVkFvOVE5R0xNZWNRdnhNR0VFWTRaOW1FaGNCX3BhWVlHTzk3aEFfYVBSOF81MkY5alo5cXhmRjRqX1ZLVmhQQXowM1pjTUJGZjFFZHJ5STIzdDBacnM5a1JB?oc=5",
+       "source": "Finovate",
+       "summary": "",
+       "time": "2026-12-11T22:00:58+00:00",
+       "outlets": 2,
        "new": false
       },
       {
@@ -281,17 +383,18 @@
        "summary": "",
        "time": "2026-12-13T08:02:10+00:00",
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "Open banking",
      "type": "feed"
     },
     {
-     "rate": 4.552,
-     "date": "2026-12-11",
-     "change_day_bp": -11.0,
-     "change_month_bp": -21.2,
+     "rate": 4.538,
+     "date": "2026-12-14",
+     "change_day_bp": -1.5,
+     "change_month_bp": -22.6,
      "month_start": "2026-12-01",
      "source": "Bank of England UK OIS (SONIA) spot curve, 2-year point",
      "link": "https://www.bankofengland.co.uk/statistics/yield-curves",
@@ -331,9 +434,9 @@
       },
       {
        "name": "Unemployment",
-       "value": 4.6,
-       "prev": 4.7,
-       "when": "2026 Jul-Sep",
+       "value": 4.7,
+       "prev": 4.6,
+       "when": "2026 Aug-Oct",
        "link": "https://www.ons.gov.uk/employmentandlabourmarket/peoplenotinwork/unemployment"
       }
      ],
@@ -348,21 +451,21 @@
     {
      "items": [
       {
+       "title": "Westminster bans data centers from using city’s water supply",
+       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZm1JSmhqQTA1YTBmVnlTY3dSUmsyMWlHQTljX3NVMmlxejBUaFNnU0V5eGFvaC12MmpIREpteFFtVHFHcC1wOFJsMHRBUERXYnZCV2FzU2xPd1BoeTQzaXdPUE9LSEJuWFhyRWs5X2NuWk5lM3YxZ3VSYXRPUzEtN0t2cTBYSkkxUEVqQkRwdHg3QdIBlwFBVV95cUxPU0lsdmE1anU2QXA1TW9Nejg5SWNkU1pOZlJsV2FlajBXbjNXU2xFVHZmcFk1SHJJQ0l3ZURJakFjU1Y5M0daeG5lTmo0d0I4ZG0zQjhmTUltbmo4VFJLYjBqbHhUVi1EMkhiRDJYbGFMSXVlUW1ubnNRampKWTNLeF9iRTJGVzNWTE56V05zd2dvYzFRUi1r?oc=5",
+       "source": "KDVR",
+       "summary": "",
+       "time": "2026-12-15T04:12:33+00:00",
+       "outlets": 3,
+       "new": false
+      },
+      {
        "title": "Westminster Council grants £288k for playground improvements at All Souls Primary School",
        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQThQdmJVTnItbjVFblM4Y2NGVTFKWVd0QmlfVEhrTFlXS0EyUnNlZUR2M2tDUDBKZzlacmc4ekxrVVMtNHBhUGdyWk9MSTQwdHk2aDVoZ0VmWWhIeXVFUFJrZGozOVltZk1Kbkw1ZU1tWTdrVGp5UEZyNnJrMy1GSW8zM2tWSTk2WXdtanFfUFZVRW1hVUVpN3p6Sk9qOF9LNk5haVpmMm94dEN0RjBDRWJjUlBacXlpUzV3RFBqYzI4UU0?oc=5",
        "source": "The Fitzrovia News",
        "summary": "",
        "time": "2026-12-14T12:11:21+00:00",
        "outlets": 1,
-       "new": false
-      },
-      {
-       "title": "Westminster Weighs Data Center Water Ban - Colorado",
-       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQejktN1drdkgxX2VYYlBxbHo5MzlUYWQ5QkJNS041MDdEVjZfcEx0V241b3E2ZVB4SFZWb05pa0VEYlZhOTlIRFg5b0duS3phQXFyMU1LNnBuMWR1R0VmU1FSVzEyRmNLS0dSSnA0ZWR2Zy1wLXBvaDZDQS1heVpwZG9Mdm5HUmlVek1tbm5abU9hQXh4d0dXc0FIVFJoUQ?oc=5",
-       "source": "Hoodline",
-       "summary": "",
-       "time": "2026-12-14T18:10:32+00:00",
-       "outlets": 2,
        "new": false
       },
       {
@@ -373,6 +476,16 @@
        "time": "2026-12-14T11:57:26+00:00",
        "outlets": 1,
        "new": false
+      },
+      {
+       "title": "Westminster Weighs Data Center Water Ban - Colorado",
+       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQejktN1drdkgxX2VYYlBxbHo5MzlUYWQ5QkJNS041MDdEVjZfcEx0V241b3E2ZVB4SFZWb05pa0VEYlZhOTlIRFg5b0duS3phQXFyMU1LNnBuMWR1R0VmU1FSVzEyRmNLS0dSSnA0ZWR2Zy1wLXBvaDZDQS1heVpwZG9Mdm5HUmlVek1tbm5abU9hQXh4d0dXc0FIVFJoUQ?oc=5",
+       "source": "Hoodline",
+       "summary": "",
+       "time": "2026-12-14T18:10:32+00:00",
+       "outlets": 2,
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "Westminster",
@@ -381,13 +494,23 @@
     {
      "items": [
       {
+       "title": "Andy Burnham government introduces important new rule for renters",
+       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZVl1Tkd4VmFtSkl2MjhHbXZWY0RGTm16YVFXNzBaVEkyU1NSMjNpRzVuQVg2WEx4c2lKdDkwQnl6WWtVTk40ZzhsTTJlSVhvY3FpS1dRZzBmTmZkdnNXS2Q5SkxyQnN4UTY5WW0xZTBTMTViUVB4d2dJTmFmMkxQbmV2ZlFRNHh5QWM1eWVuRjUxdW02UG40akd6TzlaMUpVQU5XRS1n0gGrAUFVX3lxTE5FakdvMVUzQ3ozT2pwQ1F6Y2xWQjh0U2c2dzdBYUxZQ05YNHNLb0pMc29UQUlKZ1VpdDh6THlsS0lGa3lfWXhBSE9Ec09HVHliUWFzZ3FTVnZUZjg4Xzd1N1ZHekVmUU42RzZTdnd2Vjg3NHVVTmRqME9HbHNTajEtVXFBeVVVRmczbERlNzhtUkJ6SnFuT2thejZnb0N6ZFc0cG5ob3hpbGRTZw?oc=5",
+       "source": "Nottingham Post",
+       "summary": "",
+       "time": "2026-12-15T06:57:56+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "Tesco introduces self-service checkout changes at all UK stores",
        "link": "https://www.nottinghampost.com/news/uk-world-news/tesco-introduces-self-service-checkout-11278773",
        "source": "Nottingham Post",
        "summary": "Tesco has rolled out new accessibility features to its self-service checkouts, letting Clubcard members save personalised settings including larger text and colour display options",
        "time": "2026-12-14T07:21:20+00:00",
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "Nottingham: landlord news",
@@ -532,6 +655,15 @@
     {
      "items": [
       {
+       "title": "Toto Wolff: 2018 is when I first believed Kimi Antonelli could win an F1 world title",
+       "link": "https://www.motorsport.com/f1/news/toto-wolff-2018-is-when-i-first-believed-kimi-antonelli-could-win-an-f1-world-title/10882818/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+       "source": "Motorsport.com",
+       "summary": "Back in 2018, Kimi Antonelli was an 11-year-old karting driver, but Mercedes team principal Toto Wolff says he already believed the Italian youngster could become a Formula 1…",
+       "time": "2026-12-15T12:01:41+00:00",
+       "outlets": 2,
+       "new": true
+      },
+      {
        "title": "Hamilton rules out following Alonso and Verstappen into non-F1 competition - for now",
        "link": "https://www.autosport.com/f1/news/hamilton-rules-out-following-alonso-and-verstappen-into-non-f1-competition/10882449/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
        "source": "Autosport",
@@ -541,13 +673,23 @@
        "new": false
       },
       {
+       "title": "Wolff: Antonelli being F1 champion should aid Russell's \"mindset\" in 2027",
+       "link": "https://www.autosport.com/f1/news/wolff-antonelli-being-f1-champion-should-help-russell-in-f1-2027/10882951/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+       "source": "Autosport",
+       "summary": "Mercedes boss Toto Wolff has fully backed George Russell to overcome a bruising 2026 Formula 1 campaign - claiming it’ll be “much easier” now Kimi Antonelli is champion. The…",
+       "time": "2026-12-15T14:13:12+00:00",
+       "outlets": 2,
+       "new": true
+      },
+      {
        "title": "Lewis Hamilton and Charles Leclerc clashes a factor in Fred Vasseur's Ferrari exit, says F1 pundit",
        "link": "https://www.motorsport.com/f1/news/lewis-hamilton-and-charles-leclerc-clashes-a-factor-in-fred-vasseurs-ferrari-exit-says-f1-pundit/10882808/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
        "source": "Motorsport.com",
        "summary": "The repeated clashes between seven-time Formula 1 champion Lewis Hamilton and his team-mate Charles Leclerc played a part in Fred Vasseur's decision to quit as Ferrari team…",
        "time": "2026-12-14T16:22:29+00:00",
        "outlets": 2,
-       "new": false
+       "new": false,
+       "earlier": true
       },
       {
        "title": "Who could be the candidates to replace Fred Vasseur as Ferrari F1 team principal?",
@@ -556,7 +698,8 @@
        "summary": "Ferrari has begun its search for a new Formula 1 team principal following Fred Vasseur’s resignation from the role with immediate effect. As per the statement announcing Vasseur’s…",
        "time": "2026-12-14T13:44:47+00:00",
        "outlets": 3,
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "next": null,
@@ -566,6 +709,20 @@
      "last": {
       "text": "Last race: Abu Dhabi Grand Prix – 1. Verstappen 2. Piastri 3. Antonelli",
       "date": "2026-12-06"
+     },
+     "videos": [
+      {
+       "title": "Alex Dunne's Best Moments | 2026 FIA Formula 2 Championship",
+       "link": "https://www.youtube.com/watch?v=R4rFolPz_sc",
+       "time": "2026-12-15T15:00:18+00:00",
+       "channel": "FORMULA 1"
+      }
+     ],
+     "video": {
+      "title": "Alex Dunne's Best Moments | 2026 FIA Formula 2 Championship",
+      "link": "https://www.youtube.com/watch?v=R4rFolPz_sc",
+      "time": "2026-12-15T15:00:18+00:00",
+      "channel": "FORMULA 1"
      },
      "name": "Formula 1",
      "type": "feed"
@@ -634,7 +791,7 @@
    "name": "4. Short-term interests",
    "blocks": [
     {
-     "updated": "2026-12-14T21:53+00:00",
+     "updated": "2026-12-15T15:07+00:00",
      "items": [
       {
        "id": "smeg-klf03",
@@ -655,7 +812,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-14T21:53+00:00",
+       "checked": "2026-12-15T15:07+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 109.48,
@@ -672,7 +829,8 @@
         "2026-12-11": 119.95,
         "2026-12-12": 119.95,
         "2026-12-13": 119.95,
-        "2026-12-14": 119.95
+        "2026-12-14": 119.95,
+        "2026-12-15": 119.95
        },
        "low": 109.48,
        "low_date": "2026-11-30",
@@ -697,7 +855,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-14T21:53+00:00",
+       "checked": "2026-12-15T15:07+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 2399.0,
@@ -714,7 +872,8 @@
         "2026-12-11": 2150.0,
         "2026-12-12": 2150.0,
         "2026-12-13": 2150.0,
-        "2026-12-14": 2150.0
+        "2026-12-14": 2150.0,
+        "2026-12-15": 2150.0
        },
        "low": 2150.0,
        "low_date": "2026-12-11",
@@ -734,7 +893,7 @@
         "Reiss"
        ],
        "errors": [],
-       "checked": "2026-12-14T21:53+00:00",
+       "checked": "2026-12-15T15:07+00:00",
        "alerted_price": null,
        "history": {}
       },
@@ -757,7 +916,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-14T21:53+00:00",
+       "checked": "2026-12-15T15:07+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 60.0,
@@ -774,7 +933,8 @@
         "2026-12-11": 60.0,
         "2026-12-12": 60.0,
         "2026-12-13": 60.0,
-        "2026-12-14": 60.0
+        "2026-12-14": 60.0,
+        "2026-12-15": 60.0
        },
        "low": 60.0,
        "low_date": "2026-11-30",
@@ -1305,6 +1465,17 @@
     {
      "items": [
       {
+       "title": "Ep. 620 - Redirect Health Founder and CEO Dave Berg - The Cost of Healthcare Is Logistics",
+       "link": "https://cooalliance.com/podcasts/",
+       "source": "Second in Command",
+       "summary": "Health plan costs keep jumping 10% to 20% a year. What if yours rose only 4.5% for twelve years straight? In this episode, Cameron Herold sits down with Dave Berg, founder and CEO…",
+       "time": "2026-12-15T08:00:00+00:00",
+       "mins": 28,
+       "outlets": 1,
+       "pocketcasts": "https://pca.st/episode/9c7fbca3-b8c4-453c-8fb0-9d47c3481c6f",
+       "new": false
+      },
+      {
        "title": "813: How to Lead a Team to Better Results, with Ron Friedman",
        "link": "https://coachingforleaders.com/podcast/lead-a-team-to-better-results-ron-friedman/",
        "source": "Coaching for Leaders",
@@ -1336,17 +1507,6 @@
        "outlets": 1,
        "pocketcasts": "https://pca.st/episode/a533b9da-3d05-4f3c-9bc3-17732575c129",
        "new": false
-      },
-      {
-       "title": "Ep. 619 - Cobone CEO James Drury - Make Everyone Else the Hero of the Story",
-       "link": "https://cooalliance.com/podcasts/",
-       "source": "Second in Command",
-       "summary": "What if AI adoption at your company has nothing to do with technology? In this episode, our co-host, Lindsay Smith, sits down with James Drury, CEO of Cobone and founder of…",
-       "time": "2026-12-08T08:00:00+00:00",
-       "mins": 60,
-       "outlets": 1,
-       "pocketcasts": "https://pca.st/episode/cd27807a-fd6f-486d-8dbd-bfb55fa4275c",
-       "new": false
       }
      ],
      "name": "🎧 New podcast episodes",
@@ -1365,6 +1525,15 @@
        "mins": 8,
        "outlets": 1,
        "new": false
+      },
+      {
+       "title": "Senior City figures make a stand for equality",
+       "link": "https://boardagenda.com/2026/12/15/senior-city-figures-make-a-stand-for-equality/",
+       "source": "Board Agenda",
+       "summary": "Equality Act Taskforce is created after influencer sues UK internship scheme aimed at helping under-represented groups. The post Senior City figures make a stand for equality…",
+       "time": "2026-12-15T14:44:31+00:00",
+       "outlets": 1,
+       "new": true
       },
       {
        "title": "How to get the board thinking independently",
@@ -1387,16 +1556,6 @@
        "new": false
       },
       {
-       "title": "News round-up: this week in governance",
-       "link": "https://boardagenda.com/2026/12/11/news-round-up-this-week-in-governance-234/",
-       "source": "Board Agenda",
-       "summary": "Manchester City FC ‘breached financial rules 100 times’; Glass Lewis highlights Nvidia board failures; call for cyber action on boards. The post News round-up: this week in…",
-       "time": "2026-12-11T10:02:49+00:00",
-       "mins": 3,
-       "outlets": 1,
-       "new": false
-      },
-      {
        "title": "Innovation Summit 2026: IDEO’s Mike Peng on How to Lead Innovation",
        "link": "https://hbr.org/podcast/2026/12/innovation-summit-2026-ideos-mike-peng-on-how-to-lead-innovation",
        "source": "HBR IdeaCast",
@@ -1417,6 +1576,17 @@
        "outlets": 1,
        "pocketcasts": "https://pca.st/episode/a533b9da-3d05-4f3c-9bc3-17732575c129",
        "new": false
+      },
+      {
+       "title": "News round-up: this week in governance",
+       "link": "https://boardagenda.com/2026/12/11/news-round-up-this-week-in-governance-234/",
+       "source": "Board Agenda",
+       "summary": "Manchester City FC ‘breached financial rules 100 times’; Glass Lewis highlights Nvidia board failures; call for cyber action on boards. The post News round-up: this week in…",
+       "time": "2026-12-11T10:02:49+00:00",
+       "mins": 3,
+       "outlets": 1,
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "🆕 New this week",
@@ -1733,14 +1903,14 @@
  "briefing": {
   "date": "2026-12-15",
   "bullets": [
-   "Monzo valuation jumps to £7.2bn with fresh funding round (The Independent)",
-   "TrueLayer brings Open Banking to AI agents in UK for the first time (Open Banking Expo)",
+   "Monzo valuation jumps to €8.65bn after fresh funding round (Irish Independent)",
+   "AI needs public trust to make a profit, Bank of England's Bailey says (Reuters)",
    "Muhammad Mokaev says Revolut sold his Bitcoin a... (Pluang)",
    "Community Football Benefits From EFL & Compare The Market’s Goals For Goals Fund (fcbusiness)",
-   "Who could be the candidates to replace Fred Vasseur as Ferrari F1 team principal? (Motorsport.com)"
+   "Westminster bans data centers from using city’s water supply (KDVR)"
   ],
   "by": "headlines",
-  "made": "2026-12-15T03:28+00:00"
+  "made": "2026-12-15T15:07+00:00"
  },
  "recap": null
 }
