@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-15",
+ "checked": "2026-12-16",
  "seen": {
   "https://academy.claude.com/courses/ai-capabilities-and-limitations": {
    "found": "",
@@ -545,13 +545,31 @@
  "sig": "aab1088940e1",
  "videos": [
   {
+   "date": "2026-12-15",
+   "kind": "",
+   "link": "https://www.youtube.com/watch?v=rjI-Xieb9v8",
+   "source": "Claude on YouTube · Building with Claude",
+   "title": "Hill climbing with Claude Code",
+   "video": true,
+   "views": 143397
+  },
+  {
    "date": "2026-12-10",
    "kind": "",
    "link": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
    "source": "Claude on YouTube · Building with Claude",
    "title": "Claude Code Review, explained",
    "video": true,
-   "views": 637040
+   "views": 669011
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "",
+   "link": "https://www.youtube.com/watch?v=rjI-Xieb9v8",
+   "source": "Claude on YouTube",
+   "title": "Hill climbing with Claude Code",
+   "video": true,
+   "views": 143397
   },
   {
    "date": "2026-12-14",
@@ -560,7 +578,7 @@
    "source": "Claude on YouTube",
    "title": "How Harvey counts on Claude to reason like a lawyer",
    "video": true,
-   "views": 7407
+   "views": 115624
   },
   {
    "date": "2026-12-12",
@@ -569,7 +587,7 @@
    "source": "Claude on YouTube",
    "title": "How to get the most out of Claude Duet",
    "video": true,
-   "views": 266341
+   "views": 302064
   },
   {
    "date": "2026-12-11",
@@ -578,7 +596,7 @@
    "source": "Claude on YouTube",
    "title": "Claude Code Review, explained",
    "video": true,
-   "views": 9614
+   "views": 10069
   },
   {
    "date": "2026-12-10",
@@ -587,7 +605,7 @@
    "source": "Claude on YouTube",
    "title": "Claude Duet: Work has a new rhythm",
    "video": true,
-   "views": 86519
+   "views": 99785
   },
   {
    "date": "2026-12-10",
@@ -596,7 +614,7 @@
    "source": "Claude on YouTube",
    "title": "Claude Duet: Work has a new rhythm",
    "video": true,
-   "views": 2382108
+   "views": 2753622
   },
   {
    "date": "2026-12-10",
@@ -605,7 +623,7 @@
    "source": "Claude on YouTube",
    "title": "Claude Code Review, explained",
    "video": true,
-   "views": 637040
+   "views": 669011
   }
  ]
 }

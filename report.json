@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-15T15:07+00:00",
+ "updated": "2026-12-16T02:37+00:00",
  "sections": [
   {
    "name": "1. AI and credit news",
@@ -8,13 +8,13 @@
     {
      "items": [
       {
-       "title": "Anthropic bars Claude use for new methods to break encryption",
-       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd1p4MDMydFNTcGt2WEZaWFA2OW9FbklWbEVHLVhWR0RBMEdVTTNFYktqZXZfbXF2QnA5MFJidUloYi1WQnR3dXVvSkdUaXdFYlJfZVhGRzNINm1RbWR5QXQ2MWRnUjFZLWZzZHZkcHZwWm5hWV9lbEE4dDdFWS0zdlRFclRwTVo3eG85dXdsWTdUUFljdWUtT0NRUjNuMENyTFAxanNhQVM1SW8?oc=5",
-       "source": "Reuters",
+       "title": "Anthropic Launches Claude Reseller Program, Starting in Asia",
+       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTUFNLTZwbXB6b0JuUHBfNjZSdHo1V0wxb2NwWF9kUDNVRWxIMXJNN2dPRFlYRVpoUFFZSTFPT21XMXM2SGozWVdBMHd5N2d0R011eXA1bWFWWWtuQVVqQld3SDBvdE1TMmFTMTlUM1hPQTF6X2I0QjIwdkh6UXZDUnhGVmMzYV9Pby13dmhycHFxREFs?oc=5",
+       "source": "CRN",
        "summary": "",
-       "time": "2026-12-09T08:53:52+00:00",
-       "outlets": 3,
-       "new": false
+       "time": "2026-12-15T15:25:00+00:00",
+       "outlets": 5,
+       "new": true
       }
      ],
      "name": "Claude",
@@ -56,31 +56,31 @@
     {
      "items": [
       {
-       "title": "FCA will not defend motor finance scheme legal challenges and sets out no scheme plans",
-       "link": "https://www.fca.org.uk/news/statements/fca-not-defend-motor-finance-scheme-legal-challenges-sets-out-no-scheme-plans",
-       "source": "FCA",
-       "summary": "We have decided it is no longer in the public interest to continue to defend the legal challenges to the motor finance compensation scheme. We previously disclosed errors in how…",
-       "time": "2026-12-15T07:01:00+00:00",
-       "outlets": 1,
-       "new": true
-      },
-      {
-       "title": "Car finance compensation scheme axed - how does it affect you?",
-       "link": "https://www.bbc.co.uk/news/articles/c2l9vvj097lo?at_medium=RSS&at_campaign=rss",
-       "source": "BBC News",
-       "summary": "Millions could be entitled to compensation as a result of commission arrangements between lenders and dealers.",
-       "time": "2026-12-15T14:30:22+00:00",
-       "outlets": 1,
-       "new": true
-      },
-      {
        "title": "motor finance scheme",
        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0Rno4eVJQUlB0aHBRVHlPQnRobjlIOFhjZDQwWTRPdzJ3VnIyU0lrQkFPUWFFVElFYWdaVDJFdFRrQmF6ckVXYUdpNkRfWUM1MW5lU1JvRG5udENfUU5hZk16YnpvdUVhU1E?oc=5",
        "source": "Credit Connect",
        "summary": "",
        "time": "2026-12-15T08:48:35+00:00",
-       "outlets": 1,
-       "new": true
+       "outlets": 3,
+       "new": false
+      },
+      {
+       "title": "FCA will not defend motor finance scheme legal challenges and sets out no scheme plans",
+       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMzhlZHZ6clFrbmp1NW15WXlYOUlnTmtYZ1pFX2tGZ3hlUnRHSkF2X0dDaDZBWi1FMU1LLXFvMVEwQjdNVVpxQUhocHNWV0ZhOFFlbFk3R2lxbTJiY2V5a0c5MWVXNGstR29ERXZQbEpudjBDSEh2enQtdzEtUC1xcm03U2swWWU4ckJobGFySWJZSU92bEJKczlmYmVEZERVekVmWXZZLWtxcEdwb1RqNFRFaE4tM0E?oc=5",
+       "source": "Financial Conduct Authority | FCA",
+       "summary": "",
+       "time": "2026-12-15T07:01:32+00:00",
+       "outlets": 2,
+       "new": false
+      },
+      {
+       "title": "FCA drops legal defence of motor finance compensation scheme",
+       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVE5VN2FNcHZDcGdwX2pUOWN3SjdxWjFhVVFIeVNHRk9qYkFlcHAzbmVfcmZqdzJfLTVaMXV2SXlrN1FteXdNWEM5UmVfOENqRjdNLTdGYXlVRExZWGRJOEpMQzdUZjV6S24tTVZfN2IzLWJzbnpxeFBkSWVodXBrRlFiRVRWWFZlZ2lpWFVLMEU2MXhieXdOd25oR1JaOExJ?oc=5",
+       "source": "Credit Connect",
+       "summary": "",
+       "time": "2026-12-15T10:17:04+00:00",
+       "outlets": 2,
+       "new": false
       }
      ],
      "name": "Regulation & consumer credit",
@@ -89,6 +89,16 @@
     {
      "items": [
       {
+       "title": "Zable launches car insurance offering",
+       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tVG5MOXpTd2VMUlVaeUdVaXpfeFNJVndpSVB2ZFU0X3U3bTVTZTUza0pZcFpPSk5vd3ZDQnlmMEJXSTc1OWE5Y0ZPNnhXY2pnMFBBVU94ZUU2eVRPdmZZTGZEWDdvb2RYcVVzUQ?oc=5",
+       "source": "Coverager",
+       "summary": "",
+       "time": "2026-12-15T19:00:18+00:00",
+       "outlets": 1,
+       "tag": "Zable (Lendable)",
+       "new": true
+      },
+      {
        "title": "Zable launches UK’s first car insurance based on spending habits, to lower premiums for responsible drivers",
        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNd3l0c3ZlTkFhVDlQLXlPbzVZR1JHei14clppZWJKRGVmaGVnTTJDck9IZ0pfYnR5S1VJMnZSTy05OGkzdk9VWVhnczRpNnJTQUJfQjZGWnFKbnVPeExWX05neE05czhUM3FsSjVxYXQxYlFnZk5yZlczNG14QnMzd3pEWlhXbzRQTUV1S3hYV1FpNGsyVmhMSUpfSVlHeEpwZWR1Mk40eF9ESjRxbkhYY1hrTnIydUpuc2NYUnE2WWoxTFJyVWtNRndB?oc=5",
        "source": "TechBullion",
@@ -96,7 +106,7 @@
        "time": "2026-12-15T07:00:56+00:00",
        "outlets": 1,
        "tag": "Zable (Lendable)",
-       "new": true
+       "new": false
       },
       {
        "title": "Domain Money Appoints Chris Larkin as VP of Partnerships as Its Partner Network, Including Abound Wealth and Money with Katie, Continues to Grow",
@@ -115,26 +125,26 @@
        "source": "Irish Independent",
        "summary": "",
        "time": "2026-12-15T05:30:00+00:00",
-       "outlets": 18,
+       "outlets": 30,
        "tag": "Monzo",
        "new": false
       },
       {
-       "title": "Muhammad Mokaev says Revolut sold his Bitcoin a...",
-       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRFJ5b0Nxb2g1SjU4QTUycjljTEVLY1otaUJreDVuaUwyd2VsNjBLc0JXNlZZSWl5cm5hemNQZktsWlo0QzBTMk9qYU1zdVFwUWZOQ19jWEtQOTg0SFlONXQ4X3BKbjRQOU95bnBQQXphY2thUEctQnl6bjk5TWhWdWFSeHJ0UFRna2Zqd3NaeUxrb09iTzZERWl2ZzI?oc=5",
-       "source": "Pluang",
+       "title": "Revolut to install first UK ATMs at London City Airport",
+       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYXhKb0VCSktEVjdBb3RPNURzYXJXaG54cVI2LWZDNGhHTkx2RW1iR2V5VnhENTBrNWFxempBMTY2X0lOQ3ZmX3VLTVF2UTFYUVFLWlBaTVBxRXhKVVM4WmZEaHNtbnYtOUJMWXdjOFNmNG5XZk1iYzA4dUt4VC1weEd2M3czcVVlVExNbHN3?oc=5",
+       "source": "The Fintech Times",
        "summary": "",
-       "time": "2026-12-08T20:26:24+00:00",
-       "outlets": 3,
+       "time": "2026-12-15T10:17:02+00:00",
+       "outlets": 2,
        "tag": "Revolut",
-       "new": false
+       "new": true
       },
       {
-       "title": "FUNDING CIRCLE EXTENDS TNT SPORTS PARTNERSHIP TO BACK THE EMIRATES FA CUP AND WOMEN’S FA CUP",
-       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcXprZ2hfQ0JZNzRpb09kbW5NdjJwS0tpTlFxdkJudFRpVVBYaEVPUTVxc1B3eUtTOTdFdERNb2FOaDZKajRvQUxNbTc2UDlkRUc3M2ZXa2dkdGhUd1p6WldJT2JmZnpOYUhCVzgzcWFWdFhwV3ZjVUN1cGY4RF9VYWlSTHFfdXNBZl9fZmpoZk4ycTNOc293Y2NYT0k0UQ?oc=5",
-       "source": "WBD Sports",
+       "title": "Funding Circle launches mobile app for SME finance management",
+       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZ2FKSk1SaVpLV2hJYlFLUEU4a1pvWW9OVTFBZko1TXphZmttd2tUVThWdUJrSGZPcEQ5TnA2M2hHV1hRUFF2NFdJWk5CS0t4MFk5SHloaDYwZU5sUUxMTm5FbTdxVm1mcUsyN2o4bUFzRWZEQUVjcWVDMFFZTmdqaldpTk53MjRLZU1iSHROLW1IbW0wRmtENGxYQ2M2YjVjTjhzalZEZlNBLVRTQUVSSkxtdGYtT2dQQnNr?oc=5",
+       "source": "scanx.trade",
        "summary": "",
-       "time": "2026-12-15T14:49:54+00:00",
+       "time": "2026-12-14T15:38:47+00:00",
        "outlets": 1,
        "tag": "Funding Circle",
        "new": true
@@ -225,7 +235,7 @@
        "time": "2026-12-10T12:16:40+00:00",
        "outlets": 1,
        "tag": "Experian",
-       "new": true
+       "new": false
       },
       {
        "title": "Community Football Benefits From EFL & Compare The Market’s Goals For Goals Fund",
@@ -254,6 +264,15 @@
        "new": false
       },
       {
+       "title": "Borrower sues Equifax, Experian, Trans Union over alleged false bankruptcy marks",
+       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQejdiV1NXQk11dkJfU2hUTk94Qzl2aDdocUxrRDJ6dTk4Y3Z2dklubmh4cWhURWR6UEdJeS1MaXlBazlUdkc5Y29STGVOUFVUZ0NzNU9BbWVFX0lJRXR2d3VUSG8zcDg2bFFjT2tBLWhBM1YxSjBpdmVtQUVjQ0VodWg5N2xJcHU0b09KUzVRQ0lKY0Vlc29palBXSXVBNEI3NThoenpkRVFaaERlSWhVWENXUjZzQ2FPSEhlN1BGNkVuQQ?oc=5",
+       "source": "mpamag.com",
+       "summary": "",
+       "time": "2026-12-15T14:29:22+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "Credit freezes jump 120-fold in HK as data breach fears lift monitoring demand: TransUnion",
        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSFlISWlNWWUyUVJfM09ra1NMQTZJaEcteVNJcGowdzZ3WjdPWUhHZXEtVEtMZmEwbEVrZUF1c1ZtZnZjeFREc1BPNlU2dklzZlBpdm1mRHdhWWM2VmRfZFRMYnVod1NQR2lkbno4MzE3ekdCemRTa01McDFFQzhDMFI2ajFfSTdGV1ZoWkpfSTBEVDZCclpKUXFHckxjdVpJeGhIT1NlWUk3RGk5ell1X1ZkTHJMMjRXdFhfTUFmSmp6a1VmN1VudFByVERyaVRnRUNXWkQ3UE1iS00?oc=5",
        "source": "The Standard (HK)",
@@ -261,15 +280,6 @@
        "time": "2026-12-14T10:57:21+00:00",
        "outlets": 1,
        "new": false
-      },
-      {
-       "title": "Longer-term mortgages have pitfalls for younger buyers: Equifax",
-       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSXFxOEFEY0MzVGRkTUhLQzBET3hVR1dZWXZPcnhhd05SNU9iUmxlY0dSU3NlMkU0c3RDZkdnYzA3UWY0eTU1XzFfalZPdmY1MS01ZEQwRzFVSjhvYUNqRWF6dEh5ZmduM0RVM2xlTkUwV3llazU5VWVBdzdIT2d1NG9MSWhNQ0dBaW93SlBCc0dzN1pMV2J1eWt6SUROeVNrbmQxanlBdzJXd3BvV2ZxTTZtVUdaOUN4TXRNdGNWamM4TGstUlE?oc=5",
-       "source": "mpamag.com",
-       "summary": "",
-       "time": "2026-12-14T08:00:00+00:00",
-       "outlets": 1,
-       "new": true
       }
      ],
      "name": "Credit bureaus",
@@ -277,15 +287,6 @@
     },
     {
      "items": [
-      {
-       "title": "Open banking-based A2A payments: enabling high-value billing and transactions",
-       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOXy1UTWt4NnBQRlRPbkxlX29taFVBNkFka1liMnFRV3J6RHg5UlM3MlBRWGI3dExkNTl0S3FEVjRVbW9NR2FvdUkyblJGWDVQMEN6eHVhdkEzZXhIYTc5WU8wZ0FWRUU5TFZZcjFPN2R3Zjl2cnJfZjlpQkhreDlVcFlEeF92LUpnZldldGpWenRtWkRfdllJNTJLRGhUa2VFODNVb1M1MUxxcnJ3SThSS1o3cFdOQWp1d0FrMXY4WGI4eV9mQXc?oc=5",
-       "source": "UK Finance",
-       "summary": "",
-       "time": "2026-12-11T09:32:06+00:00",
-       "outlets": 1,
-       "new": false
-      },
       {
        "title": "TrueLayer Brings Open Banking to Claude",
        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4UWdjRnBVNENLQ3NoVkFvOVE5R0xNZWNRdnhNR0VFWTRaOW1FaGNCX3BhWVlHTzk3aEFfYVBSOF81MkY5alo5cXhmRjRqX1ZLVmhQQXowM1pjTUJGZjFFZHJ5STIzdDBacnM5a1JB?oc=5",
@@ -301,6 +302,15 @@
        "source": "The Fintech Times",
        "summary": "",
        "time": "2026-12-14T14:47:07+00:00",
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "Temu integrates TrueLayer Pay by Bank across Europe",
+       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQ1ROYS1UOHdKNEhBSE82VmhMTFY4ZkR5T1d1NnZCekRta2RyaWhxNTBDaW83LU4xeHlPNlFmcTB6SFZvOEJwSUJ4bzQ1SWpfV2hob1V0dmhucGRSVlBWX1U4QXMzMk1peFN0R2EyVU5OS1FQcDk2bGZBeGtRaXBtX29sU1B5SjBtOEoyeFVR?oc=5",
+       "source": "The Fintech Times",
+       "summary": "",
+       "time": "2026-12-13T08:02:10+00:00",
        "outlets": 1,
        "new": false
       }
@@ -378,20 +388,20 @@
        "new": false
       },
       {
+       "title": "Westminster Council says it will miss major climate pledge",
+       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPa1VmNEIwdkNZT0NNcUJaY2pMazVyX1VXcUNpSXBVUTd6TkpwOC1DTUZ5Z1NUTU1zY09VWmpKRUljaTgydVVpNVJzZEttTVFwNy1TS1FNVzZVQ3FoVU96S3hpNm9ESVhkRVpQdl9peWVjNkRRR0tET1FsbnBqUkVDOF9RV0Q5ZURhcjFzalBCdWpRTDlvRXRDVWRtOW4?oc=5",
+       "source": "The Fitzrovia News",
+       "summary": "",
+       "time": "2026-12-15T17:35:41+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "Westminster Council grants £288k for playground improvements at All Souls Primary School",
        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQThQdmJVTnItbjVFblM4Y2NGVTFKWVd0QmlfVEhrTFlXS0EyUnNlZUR2M2tDUDBKZzlacmc4ekxrVVMtNHBhUGdyWk9MSTQwdHk2aDVoZ0VmWWhIeXVFUFJrZGozOVltZk1Kbkw1ZU1tWTdrVGp5UEZyNnJrMy1GSW8zM2tWSTk2WXdtanFfUFZVRW1hVUVpN3p6Sk9qOF9LNk5haVpmMm94dEN0RjBDRWJjUlBacXlpUzV3RFBqYzI4UU0?oc=5",
        "source": "The Fitzrovia News",
        "summary": "",
        "time": "2026-12-14T12:11:21+00:00",
-       "outlets": 1,
-       "new": false
-      },
-      {
-       "title": "Mitie and Westminster City Council among Inclusive Top 50 UK Employers for 2026/27",
-       "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOV0xVc1Y2Tm5HR2MyaFRXU0txRGd2UVkyZnBDNlNuN2poLVFjdzhaOS1ua01Hc0QtSlJoQ2VkQ3hhT2ZHSm93Z04xeHpYcWJTempTVUEyUmpFNzB2S2lROVAyZk5XXzdsRmU0dXk1dTFDWUtBNHRVcVNNSkVQRC1qeHpUOV9HZ2t1eThtX0tHRnVBRGxveUpCbi1SbjZoZ0FCOW1iaUo5TDVnTkpENmt5RV9GTXVSLUtOYzI3NmVkVHM3M09kTXFHb1ItenZWdU9oMjFzUjFWamF3YlptZk9YX05sMElpVENsel9SaEVyTk9Gdw?oc=5",
-       "source": "Employee Benefits",
-       "summary": "",
-       "time": "2026-12-14T11:57:26+00:00",
        "outlets": 1,
        "new": false
       }
@@ -408,7 +418,7 @@
        "summary": "",
        "time": "2026-12-15T06:57:56+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
       }
      ],
      "name": "Nottingham: landlord news",
@@ -454,7 +464,7 @@
      ],
      "updated": "2026-12-07",
      "ppd": "https://www.gov.uk/guidance/about-the-price-paid-data",
-     "checked": "2026-12-15",
+     "checked": "2026-12-16",
      "name": "Home values (estimated)",
      "type": "home_values"
     },
@@ -465,7 +475,7 @@
      "type": "sales"
     },
     {
-     "checked": "2026-12-15",
+     "checked": "2026-12-16",
      "listings": [
       {
        "place": "Maunsel Street",
@@ -559,7 +569,7 @@
        "summary": "Back in 2018, Kimi Antonelli was an 11-year-old karting driver, but Mercedes team principal Toto Wolff says he already believed the Italian youngster could become a Formula 1…",
        "time": "2026-12-15T12:01:41+00:00",
        "outlets": 2,
-       "new": true
+       "new": false
       },
       {
        "title": "Hamilton rules out following Alonso and Verstappen into non-F1 competition - for now",
@@ -571,13 +581,13 @@
        "new": false
       },
       {
-       "title": "Wolff: Antonelli being F1 champion should aid Russell's \"mindset\" in 2027",
-       "link": "https://www.autosport.com/f1/news/wolff-antonelli-being-f1-champion-should-help-russell-in-f1-2027/10882951/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-       "source": "Autosport",
-       "summary": "Mercedes boss Toto Wolff has fully backed George Russell to overcome a bruising 2026 Formula 1 campaign - claiming it’ll be “much easier” now Kimi Antonelli is champion. The…",
-       "time": "2026-12-15T14:13:12+00:00",
+       "title": "Jacques Villeneuve: Fred Vasseur was powerless in Lewis Hamilton and Charles Leclerc clashes",
+       "link": "https://www.motorsport.com/f1/news/jacques-villeneuve-blasts-hamilton-and-leclerc-as-children-throwing-their-toys-out-of-the-pram/10882942/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+       "source": "Motorsport.com",
+       "summary": "Jacques Villeneuve is not pinning Ferrari’s leadership collapse solely on Fred Vasseur. Speaking on Sky Sports News after Vasseur resigned from his role as team principal with…",
+       "time": "2026-12-16T00:40:18+00:00",
        "outlets": 2,
-       "new": true
+       "new": false
       }
      ],
      "next": null,
@@ -834,13 +844,13 @@
     {
      "items": [
       {
-       "title": "Monday Morning Markets: FTSE Climbs; BP Agrees North Sea Sale as Investors Eye Central Bank Week",
-       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNE9iOEJNZmpqSkIza2tLMGhRRkVyTmctNURPT2N2M2FpRXBQUjRoNFF3VVl0bi1mYy1IQzJWZDRwcGRNczUtZUVJZEhZTHNtN3lXSkxvSTU0Zkxmd3pLaGUyLUY4RWF4dXZRTHZqdUU0akxnVV90RlVwWGpMYThGaXRYdy03NllUMGxObGFtOUtDWTFaY3Iwby00a21vcGJhaXZmLWVPWGlMSkd0OFkwVWJRUnVxbGRpV2R3WHVQRkhnSG9lTU9LWElqNA?oc=5",
-       "source": "AskTraders.com",
+       "title": "London’s FTSE 100 holds near 2-week lows ahead of BoE rate decision",
+       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQLUt3UVBJRUlxck5ZNDlzN2Q3eS1yaER6QU9NdGRRSHB6SzNReFFkU0hHMFlSNnJWM1J5SmM0cnZLcm8tTkFUeHgxZV9kcWhXc2I3WTVOY3phNXVrYlBQREFpYmpfeU1DS3l3S3NFWVR4Y3R2aDV6REY1TDMyeEhnX2pmVDBOOW5fWkdRUW1WM2Fvb2FGdVBVYVh3aXZaY1FaaTgwZkJCRG5uazhiYWdpbUMyMklxM1AzTnRvMTFB?oc=5",
+       "source": "Investing.com UK",
        "summary": "",
-       "time": "2026-12-14T09:52:38+00:00",
+       "time": "2026-12-14T08:24:00+00:00",
        "outlets": 2,
-       "new": false
+       "new": true
       },
       {
        "title": "2 former superstar FTSE 100 stocks near 52-week lows to consider buying for 2027",
@@ -1183,44 +1193,53 @@
        "date": "2026-12-09"
       },
       {
-       "date": "2026-12-10",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=EGV79NQS7O0",
-       "source": "Claude on YouTube",
        "title": "Claude Duet: Work has a new rhythm",
-       "video": true,
-       "views": 2382108
-      },
-      {
+       "link": "https://www.youtube.com/watch?v=EGV79NQS7O0",
+       "kind": "",
+       "source": "Claude on YouTube",
        "date": "2026-12-10",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
-       "source": "Claude on YouTube · Building with Claude",
+       "video": true,
+       "views": 2753622
+      },
+      {
        "title": "Claude Code Review, explained",
+       "link": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
+       "kind": "",
+       "source": "Claude on YouTube · Building with Claude",
+       "date": "2026-12-10",
        "video": true,
-       "views": 637040
+       "views": 669011
       },
       {
-       "date": "2026-12-12",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=GdhaI9s6Unc",
-       "source": "Claude on YouTube",
        "title": "How to get the most out of Claude Duet",
+       "link": "https://www.youtube.com/watch?v=GdhaI9s6Unc",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-12-12",
        "video": true,
-       "views": 266341
+       "views": 302064
       },
       {
-       "date": "2026-12-14",
+       "title": "Hill climbing with Claude Code",
+       "link": "https://www.youtube.com/watch?v=rjI-Xieb9v8",
        "kind": "",
-       "link": "https://www.youtube.com/watch?v=AODgOqW4DGw",
-       "source": "Claude on YouTube",
-       "title": "How Harvey counts on Claude to reason like a lawyer",
+       "source": "Claude on YouTube · Building with Claude",
+       "date": "2026-12-15",
        "video": true,
-       "views": 7407
+       "views": 143397
+      },
+      {
+       "title": "How Harvey counts on Claude to reason like a lawyer",
+       "link": "https://www.youtube.com/watch?v=AODgOqW4DGw",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-12-14",
+       "video": true,
+       "views": 115624
       }
      ],
      "show": 6,
-     "checked": "2026-12-15",
+     "checked": "2026-12-16",
      "name": "New to try",
      "type": "learn_new",
      "tab": "New"
@@ -1405,13 +1424,23 @@
        "new": false
       },
       {
+       "title": "The Dark Side of Corporate Politics (And How to Navigate It)",
+       "link": "https://levelupwithethanevans.substack.com/p/the-dark-side-of-corporate-politics",
+       "source": "Level Up Newsletter",
+       "summary": "Corporate politics can be uncomfortable, unfair, and downright ugly — here’s how you can navigate it with integrity",
+       "time": "2026-12-10T13:31:07+00:00",
+       "mins": 3,
+       "outlets": 1,
+       "new": false
+      },
+      {
        "title": "Senior City figures make a stand for equality",
        "link": "https://boardagenda.com/2026/12/15/senior-city-figures-make-a-stand-for-equality/",
        "source": "Board Agenda",
        "summary": "Equality Act Taskforce is created after influencer sues UK internship scheme aimed at helping under-represented groups. The post Senior City figures make a stand for equality…",
        "time": "2026-12-15T14:44:31+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
       },
       {
        "title": "How to get the board thinking independently",
@@ -1759,25 +1788,25 @@
  "kept": [],
  "tips": {
   "claude": {
-   "tip": "Verify important calculations. Claude can do maths, but Anthropic advises checking complex or mission-critical figures with specialist software or by hand.",
-   "source": "https://support.claude.com/en/articles/10366421-how-does-claude-handle-mathematical-equations-and-calculations"
+   "tip": "Claude doesn't generate photos, but it can draw diagrams and charts in the conversation. Try \"draw this as a diagram\" or \"chart this data\".",
+   "source": "https://support.claude.com/en/articles/13979539-custom-visuals-in-chat-and-cowork"
   },
   "ai": {
-   "tip": "The ICO says that in the vast majority of cases, using AI with personal data is likely to be high risk and so will legally require a data protection impact assessment.",
-   "source": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/what-are-the-accountability-and-governance-implications-of-ai/"
+   "tip": "Bias can come from history. The ICO describes a credit model scoring women lower because past lending data contained fewer female borrowers.",
+   "source": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/how-do-we-ensure-fairness-in-ai/what-about-fairness-bias-and-discrimination/"
   }
  },
  "briefing": {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "bullets": [
    "Monzo valuation jumps to €8.65bn after fresh funding round (Irish Independent)",
    "AI needs public trust to make a profit, Bank of England's Bailey says (Reuters)",
-   "Muhammad Mokaev says Revolut sold his Bitcoin a... (Pluang)",
+   "motor finance scheme (Credit Connect)",
    "Community Football Benefits From EFL & Compare The Market’s Goals For Goals Fund (fcbusiness)",
    "Westminster bans data centers from using city’s water supply (KDVR)"
   ],
   "by": "headlines",
-  "made": "2026-12-15T15:07+00:00"
+  "made": "2026-12-16T02:37+00:00"
  },
  "recap": null
 }
