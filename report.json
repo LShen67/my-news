@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-16T17:53+00:00",
+ "updated": "2026-12-16T18:19+00:00",
  "sections": [
   {
    "name": "1. AI and credit news",
@@ -701,7 +701,7 @@
    "name": "4. Short-term interests",
    "blocks": [
     {
-     "updated": "2026-12-16T17:32+00:00",
+     "updated": "2026-12-16T18:19+00:00",
      "items": [
       {
        "id": "smeg-klf03",
@@ -722,7 +722,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-16T17:32+00:00",
+       "checked": "2026-12-16T18:19+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 109.48,
@@ -766,7 +766,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-16T17:32+00:00",
+       "checked": "2026-12-16T18:19+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 2399.0,
@@ -805,7 +805,7 @@
         "Reiss"
        ],
        "errors": [],
-       "checked": "2026-12-16T17:32+00:00",
+       "checked": "2026-12-16T18:19+00:00",
        "alerted_price": null,
        "history": {}
       },
@@ -828,7 +828,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-16T17:32+00:00",
+       "checked": "2026-12-16T18:19+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 60.0,
@@ -1821,7 +1821,7 @@
    "Zable Launches New AI Driven Car Insurance Product - (Insurance Edge)"
   ],
   "by": "headlines",
-  "made": "2026-12-16T17:53+00:00"
+  "made": "2026-12-16T18:19+00:00"
  },
  "recap": null
 }
