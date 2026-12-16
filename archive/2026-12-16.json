@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-16T07:27+00:00",
+ "updated": "2026-12-16T17:32+00:00",
  "sections": [
   {
    "name": "1. AI and credit news",
@@ -8,22 +8,22 @@
     {
      "items": [
       {
-       "title": "Anthropic bars Claude use for new methods to break encryption",
-       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd1p4MDMydFNTcGt2WEZaWFA2OW9FbklWbEVHLVhWR0RBMEdVTTNFYktqZXZfbXF2QnA5MFJidUloYi1WQnR3dXVvSkdUaXdFYlJfZVhGRzNINm1RbWR5QXQ2MWRnUjFZLWZzZHZkcHZwWm5hWV9lbEE4dDdFWS0zdlRFclRwTVo3eG85dXdsWTdUUFljdWUtT0NRUjNuMENyTFAxanNhQVM1SW8?oc=5",
-       "source": "Reuters",
-       "summary": "",
-       "time": "2026-12-09T08:53:52+00:00",
-       "outlets": 2,
-       "new": false
-      },
-      {
        "title": "Anthropic Launches Claude Reseller Program, Starting in Asia",
        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTUFNLTZwbXB6b0JuUHBfNjZSdHo1V0wxb2NwWF9kUDNVRWxIMXJNN2dPRFlYRVpoUFFZSTFPT21XMXM2SGozWVdBMHd5N2d0R011eXA1bWFWWWtuQVVqQld3SDBvdE1TMmFTMTlUM1hPQTF6X2I0QjIwdkh6UXZDUnhGVmMzYV9Pby13dmhycHFxREFs?oc=5",
        "source": "CRN",
        "summary": "",
        "time": "2026-12-15T15:25:00+00:00",
        "outlets": 5,
-       "new": true,
+       "new": true
+      },
+      {
+       "title": "Anthropic bars Claude use for new methods to break encryption",
+       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd1p4MDMydFNTcGt2WEZaWFA2OW9FbklWbEVHLVhWR0RBMEdVTTNFYktqZXZfbXF2QnA5MFJidUloYi1WQnR3dXVvSkdUaXdFYlJfZVhGRzNINm1RbWR5QXQ2MWRnUjFZLWZzZHZkcHZwWm5hWV9lbEE4dDdFWS0zdlRFclRwTVo3eG85dXdsWTdUUFljdWUtT0NRUjNuMENyTFAxanNhQVM1SW8?oc=5",
+       "source": "Reuters",
+       "summary": "",
+       "time": "2026-12-09T08:53:52+00:00",
+       "outlets": 2,
+       "new": false,
        "earlier": true
       }
      ],
@@ -51,13 +51,23 @@
        "new": false
       },
       {
+       "title": "Burnham warns AI-led cyber attacks could target bank accounts",
+       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3WE9WaFpRMjIxbjNseDlxNndTaDdZWVRnYVJCd0k1Rkg4M1Z3X3lXX2E1TFFNMktmTGcxNG9SRWRBLS0yVEJ2dWtQbUQtdnY0R0tFbF9sYmFISFU?oc=5",
+       "source": "BBC",
+       "summary": "",
+       "time": "2026-12-16T10:58:13+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "Burnham: AI bank attack could cut off access to savings",
        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMDB4Xzd4bHhhVDNiQ2t5TndOYTMwQmx4U25tb0N0ZDE0RzdnbDMxcUdyeFhCNDduVGUwcC1vdFdBaTN0Y2V6dUlPU0ptUzJlTVUtN0VXcGNSRzZBRUxOQ25GUkRHUHBxX2pneG5iZ2VtLUF3TzRNRjBxUWZkaE4zTE9HVlY1eWVOS2xRZERoZGVDd3JXejNnam5OcUpjZEFYQThR?oc=5",
        "source": "The Telegraph",
        "summary": "",
        "time": "2026-12-16T06:00:00+00:00",
        "outlets": 1,
-       "new": true
+       "new": true,
+       "earlier": true
       },
       {
        "title": "Bank governor: AI must earn trust to be a game-changer for growth",
@@ -76,6 +86,15 @@
     {
      "items": [
       {
+       "title": "FCA drops legal defence of motor finance compensation scheme",
+       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVE5VN2FNcHZDcGdwX2pUOWN3SjdxWjFhVVFIeVNHRk9qYkFlcHAzbmVfcmZqdzJfLTVaMXV2SXlrN1FteXdNWEM5UmVfOENqRjdNLTdGYXlVRExZWGRJOEpMQzdUZjV6S24tTVZfN2IzLWJzbnpxeFBkSWVodXBrRlFiRVRWWFZlZ2lpWFVLMEU2MXhieXdOd25oR1JaOExJ?oc=5",
+       "source": "Credit Connect",
+       "summary": "",
+       "time": "2026-12-15T10:17:04+00:00",
+       "outlets": 3,
+       "new": false
+      },
+      {
        "title": "FCA will not defend motor finance scheme legal challenges and sets out no scheme plans",
        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMzhlZHZ6clFrbmp1NW15WXlYOUlnTmtYZ1pFX2tGZ3hlUnRHSkF2X0dDaDZBWi1FMU1LLXFvMVEwQjdNVVpxQUhocHNWV0ZhOFFlbFk3R2lxbTJiY2V5a0c5MWVXNGstR29ERXZQbEpudjBDSEh2enQtdzEtUC1xcm03U2swWWU4ckJobGFySWJZSU92bEJKczlmYmVEZERVekVmWXZZLWtxcEdwb1RqNFRFaE4tM0E?oc=5",
        "source": "Financial Conduct Authority | FCA",
@@ -85,11 +104,11 @@
        "new": false
       },
       {
-       "title": "FCA drops legal defence of motor finance compensation scheme",
-       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVE5VN2FNcHZDcGdwX2pUOWN3SjdxWjFhVVFIeVNHRk9qYkFlcHAzbmVfcmZqdzJfLTVaMXV2SXlrN1FteXdNWEM5UmVfOENqRjdNLTdGYXlVRExZWGRJOEpMQzdUZjV6S24tTVZfN2IzLWJzbnpxeFBkSWVodXBrRlFiRVRWWFZlZ2lpWFVLMEU2MXhieXdOd25oR1JaOExJ?oc=5",
+       "title": "motor finance scheme",
+       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0Rno4eVJQUlB0aHBRVHlPQnRobjlIOFhjZDQwWTRPdzJ3VnIyU0lrQkFPUWFFVElFYWdaVDJFdFRrQmF6ckVXYUdpNkRfWUM1MW5lU1JvRG5udENfUU5hZk16YnpvdUVhU1E?oc=5",
        "source": "Credit Connect",
        "summary": "",
-       "time": "2026-12-15T10:17:04+00:00",
+       "time": "2026-12-15T08:48:35+00:00",
        "outlets": 2,
        "new": false
       },
@@ -100,15 +119,6 @@
        "summary": "Millions could be entitled to compensation as a result of commission arrangements between lenders and dealers.",
        "time": "2026-12-15T14:30:22+00:00",
        "outlets": 1,
-       "new": false
-      },
-      {
-       "title": "motor finance scheme",
-       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0Rno4eVJQUlB0aHBRVHlPQnRobjlIOFhjZDQwWTRPdzJ3VnIyU0lrQkFPUWFFVElFYWdaVDJFdFRrQmF6ckVXYUdpNkRfWUM1MW5lU1JvRG5udENfUU5hZk16YnpvdUVhU1E?oc=5",
-       "source": "Credit Connect",
-       "summary": "",
-       "time": "2026-12-15T08:48:35+00:00",
-       "outlets": 3,
        "new": false,
        "earlier": true
       }
@@ -119,12 +129,12 @@
     {
      "items": [
       {
-       "title": "Zable launches car insurance offering",
-       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tVG5MOXpTd2VMUlVaeUdVaXpfeFNJVndpSVB2ZFU0X3U3bTVTZTUza0pZcFpPSk5vd3ZDQnlmMEJXSTc1OWE5Y0ZPNnhXY2pnMFBBVU94ZUU2eVRPdmZZTGZEWDdvb2RYcVVzUQ?oc=5",
-       "source": "Coverager",
+       "title": "Zable Launches New AI Driven Car Insurance Product -",
+       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPay1pYjZPUVlhcDVQVU40SmtWRUhoWEdRUjdSaUczaTg0ckthTlR5LUhhd0p6WjU5X2V2R2p5UkdUeTFsbXpjX1htMk1XMTJPVVlDaU5jcDZvVWotZ0NWb1VweXV4RTYxMnVuZnhPdXhoaUcxV2dxOUVDTTBhMHlKdjM0TjVRWHNxaFFqTTNyaVFscG8?oc=5",
+       "source": "Insurance Edge",
        "summary": "",
-       "time": "2026-12-15T19:00:18+00:00",
-       "outlets": 1,
+       "time": "2026-12-16T11:17:40+00:00",
+       "outlets": 2,
        "tag": "Zable (Lendable)",
        "new": true
       },
@@ -150,12 +160,23 @@
        "new": false
       },
       {
+       "title": "Gujarat Fluro zooms 81% since April, hits new high; what's driving stock?",
+       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNXZRc3RXUWpTam5tV19qT3ZTS1dWSnY4YjVveURkV1FzQjA0U2g2d1Z2Ui1ib3ZNTFlxRnpWMWRPUVJBbER0YktNVi1JTjc1cmI5RVEtaTVPeVdQZFkzTDZDUEU2N0UwbDNPN0o5bkl1WUJqZHJ5MXM5N2hQX05tbGpsZ2pXMy13NjFpNG44NW4xdzNKRmV6SU45c2M3dldxSVk3VHc3dF9oUkh2NFVGSE43M3R1X3lUNy1HRHFWSXB1aG1vSVYyaUN4YzFpZnRMelHSAdcBQVVfeXFMUFZoNEdXamtSZ2xDaG9OUElONGlSYUJfVzdIOHUxQ3dqd3lVMWU3U0V1NTJlaWZoTzFKbmlDN0FsZFZjVEtlODF6ckZKOG1WZ0pVRHJBX19lOWRlSVJfc19NNmRDaEhWZ0pnQWkwcUpWMDlUbThucjFLZ3JiQTdjbkxyQ1JVUHZmckIyU2lFUlNZeVlqcVNoYkY4MGxVMXZJc2o1VnRTVTdvWmg3S1p5ZVhCMks2TG9vaTdBUjZkNFBRVDMzYWRUbzVtWmdoSHR3NjVWYU1obUk?oc=5",
+       "source": "Business Standard",
+       "summary": "",
+       "time": "2026-12-07T08:00:00+00:00",
+       "outlets": 1,
+       "older": true,
+       "tag": "Fluro",
+       "new": true
+      },
+      {
        "title": "Monzo valuation jumps to €8.65bn after fresh funding round",
        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRHhzZEQxaExvN3J3X3dGSXZHSXBNdjdacEd0UHljSlBXN2trc1NZYVZSS2gwdU91OFBMWFZNbGt1cnJLZ0FwclFUdDZ3MW5GQVl3MXJCbWkxcUFnQnRGRWk3clRUX3B0Z2k3aGVJaVpCekpyc21GSzNNUndHbnhZcE9JTW1fN0xJUklZSjUzbTVQcmFXTExtZnFyYThfNENSbDgtUVZsNFlmWWttX0phSTVveGdNaEU?oc=5",
        "source": "Irish Independent",
        "summary": "",
        "time": "2026-12-15T05:30:00+00:00",
-       "outlets": 21,
+       "outlets": 14,
        "tag": "Monzo",
        "new": false
       },
@@ -178,9 +199,30 @@
        "outlets": 1,
        "tag": "Funding Circle",
        "new": true
+      },
+      {
+       "title": "Consumer finance platform Zilch picks banks to lead £2bn London float",
+       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdm1HSXFKbjhvbGcwNWdqVHk0akpaQjk2T0VvMFozbXB0YlJmM1pKcG1zNTZQaU03eTN6UUwtSDYzRjZVRENYQkVxbnJwQUlOX1ZiR2J3dWV1QkpGOWs2U0pYSTN1UDMyRXdnWDlaanpIcXpBXzNDYXV5aURVOVZIUXlfV0JTVjQwVHd2WjQzLUJieUdOVHhyRlNwV29RRHhCN0NiWFVFTQ?oc=5",
+       "source": "Sky News",
+       "summary": "",
+       "time": "2026-12-16T10:22:55+00:00",
+       "outlets": 1,
+       "tag": "Zilch",
+       "new": true
+      },
+      {
+       "title": "Zable launches car insurance offering",
+       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tVG5MOXpTd2VMUlVaeUdVaXpfeFNJVndpSVB2ZFU0X3U3bTVTZTUza0pZcFpPSk5vd3ZDQnlmMEJXSTc1OWE5Y0ZPNnhXY2pnMFBBVU94ZUU2eVRPdmZZTGZEWDdvb2RYcVVzUQ?oc=5",
+       "source": "Coverager",
+       "summary": "",
+       "time": "2026-12-15T19:00:18+00:00",
+       "outlets": 1,
+       "tag": "Zable (Lendable)",
+       "new": true,
+       "earlier": true
       }
      ],
-     "note": "No news in the last 14 days for: Zopa, Fluro, 118 118 Money, Capital One UK, Upcredit, Carmoola, Vanquis, NewDay, Intriva",
+     "note": "No news in the last 14 days for: Zopa, 118 118 Money, Capital One UK, Upcredit, Carmoola, Vanquis, NewDay, Intriva",
      "name": "Lenders",
      "type": "companies"
     },
@@ -244,6 +286,7 @@
        "summary": "",
        "time": "2026-12-09T11:55:08+00:00",
        "outlets": 1,
+       "older": true,
        "tag": "ClearScore",
        "new": false
       },
@@ -258,6 +301,26 @@
        "new": false
       },
       {
+       "title": "Man refused credit card for $108 post-bankruptcy debt; Experian not liable",
+       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZ1JTMGI1eUp5OTBMWGRWNU01ZThSQ1FUbmQwTV85bHVHVURQM0xad2NpV09NYkpram4xY0JJd09SblltTTBkMHRiSm5FUmRWQ1hjX2oyRGNjWDduclJHYVlmVl94Q0I2cHN2S09XREdiVlV0b2M2cUFpVG5ZTm5WcVJuR0loZ2lTazhLdFRxbE9Jdi1QUy1zYjFnR01ZdldB?oc=5",
+       "source": "FlipItMoney",
+       "summary": "",
+       "time": "2026-12-16T15:53:05+00:00",
+       "outlets": 1,
+       "tag": "Experian",
+       "new": true
+      },
+      {
+       "title": "Cardiff City's Alex Robertson crowned Compare the Market's Goal Hero of the Month",
+       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYzI5VGgtZVowUmx2ZXpQNkZGVW4zTTBXWXJoNno4WEJiQkVhekJYYVBDaERpR2Y4cGhYZmhsNExoZXllYWt2cDFOTm9rb3EtNV9tVkp0Q0M2LVNvVVUwUkVGeE1fSTAya2pScUJNczVVV1YxbzlNLTg5S3loMXJ3ZXZ0ZnVEamN5Q3AtZEdCT3RMbC1nVDlNYzYtOGJCenkxU19EMmNubTJKdHhNRDN6MEd1Qmg3S1RWTUpweEg0elJ3QQ?oc=5",
+       "source": "EFL",
+       "summary": "",
+       "time": "2026-12-10T16:40:44+00:00",
+       "outlets": 1,
+       "tag": "Compare the Market",
+       "new": true
+      },
+      {
        "title": "Experian stock rating cut to Hold by Deutsche Bank on growth concerns",
        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPLVF4NjNpTHB2R25rZ0VjM0tpcWlERUhfLU1qR0k4UFA1eHBteGdhWmFUUzB1Y2d2M3g0aTR3STlPYlRnbzNWSHBEbFNIWWpjMUJJc2N5SFB3OVBLdVl3cExBUDliRExOcTNzRnV1S0xtZlMwQ2I5RWhya1A1SjA1WnVBUzBueGQ0cnVycFVCdEdxTURtcUdjVmFoTXZXNjJuMXhfd0NEVTVlUlVMeHVHclNud1RabXhBQjVYZmNIc0tIcTlQMnNUM3Nn?oc=5",
        "source": "Investing.com Canada",
@@ -265,7 +328,8 @@
        "time": "2026-12-10T12:07:12+00:00",
        "outlets": 1,
        "tag": "Experian",
-       "new": false
+       "new": false,
+       "earlier": true
       },
       {
        "title": "Community Football Benefits From EFL & Compare The Market’s Goals For Goals Fund",
@@ -275,7 +339,8 @@
        "time": "2026-12-09T16:33:04+00:00",
        "outlets": 3,
        "tag": "Compare the Market",
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "note": "No news in the last 14 days for: none",
@@ -318,15 +383,6 @@
     {
      "items": [
       {
-       "title": "Open banking-based A2A payments: enabling high-value billing and transactions",
-       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOXy1UTWt4NnBQRlRPbkxlX29taFVBNkFka1liMnFRV3J6RHg5UlM3MlBRWGI3dExkNTl0S3FEVjRVbW9NR2FvdUkyblJGWDVQMEN6eHVhdkEzZXhIYTc5WU8wZ0FWRUU5TFZZcjFPN2R3Zjl2cnJfZjlpQkhreDlVcFlEeF92LUpnZldldGpWenRtWkRfdllJNTJLRGhUa2VFODNVb1M1MUxxcnJ3SThSS1o3cFdOQWp1d0FrMXY4WGI4eV9mQXc?oc=5",
-       "source": "UK Finance",
-       "summary": "",
-       "time": "2026-12-11T09:32:06+00:00",
-       "outlets": 1,
-       "new": false
-      },
-      {
        "title": "TrueLayer Brings Open Banking to Claude",
        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4UWdjRnBVNENLQ3NoVkFvOVE5R0xNZWNRdnhNR0VFWTRaOW1FaGNCX3BhWVlHTzk3aEFfYVBSOF81MkY5alo5cXhmRjRqX1ZLVmhQQXowM1pjTUJGZjFFZHJ5STIzdDBacnM5a1JB?oc=5",
        "source": "Finovate",
@@ -336,13 +392,42 @@
        "new": false
       },
       {
+       "title": "Average Open Banking fraud value falls by 23%",
+       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcG5COU1QWlBQdmhtdnpVclc5LXdnRzhFUzBJUWk1cHBZSGlTUE1OblQ4YXp3M2trY1JBb2tjUXRLQ0dEMFZxRzAtVHpOd1lZWDNNYXBwUzA0UlhnUFZ6LXRvNGNESXpFZmdaNGpYQVFDZDcyTXRPUFBRTmltSDZwZ0Q5ak43elByZnc?oc=5",
+       "source": "Open Banking Expo",
+       "summary": "",
+       "time": "2026-12-16T13:12:36+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
+       "title": "Mastercard and PaidBy set sights on mass adoption of cross-border Pay by Bank",
+       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQX1cycEgyVGpPYktmUlRpN2hXVWFUWm9hTHZGM2wwRFF5aWNTSDBjeUZjTGZFSGN6NmgyY3l2a2hrSzZIZWhqYVlVTXhlR2lqazJzbGVtMUR6M2RYMDRVNnd1ekltUzdVTlVJYVloQnpqejR3T0JKRTRjNHgxSjhsakM4MWowdGpPdEJONElpNGVQOEtaZVZGOXNnRWJEdjJnMExfdkF5QXRKcUNqRFluS3RxY0lTQQ?oc=5",
+       "source": "Open Banking Expo",
+       "summary": "",
+       "time": "2026-12-16T13:12:25+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
+       "title": "Open banking-based A2A payments: enabling high-value billing and transactions",
+       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOXy1UTWt4NnBQRlRPbkxlX29taFVBNkFka1liMnFRV3J6RHg5UlM3MlBRWGI3dExkNTl0S3FEVjRVbW9NR2FvdUkyblJGWDVQMEN6eHVhdkEzZXhIYTc5WU8wZ0FWRUU5TFZZcjFPN2R3Zjl2cnJfZjlpQkhreDlVcFlEeF92LUpnZldldGpWenRtWkRfdllJNTJLRGhUa2VFODNVb1M1MUxxcnJ3SThSS1o3cFdOQWp1d0FrMXY4WGI4eV9mQXc?oc=5",
+       "source": "UK Finance",
+       "summary": "",
+       "time": "2026-12-11T09:32:06+00:00",
+       "outlets": 1,
+       "new": false,
+       "earlier": true
+      },
+      {
        "title": "TrueLayer and Papa John's demo UK's first agentic Pay by Bank",
        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYmlpTjZxaVo2elhjUnRPWXZxSFV2RmNTbFNPWEdDaTdtTzdRWVhpVzM4VkhaTUpEV1VjZmRRd0tpYktRTU5SVjNoemN2QWZLUjhaOTlDSTRLZENjLW1sRFBrQnF4cHV3MWJKMzVmSGhEUm5GRG1jZ0JzRTJyWmttekowNmhPSkJiTXdJVkMtM0N4SGVuak1UOTRTY2o5QQ?oc=5",
        "source": "The Fintech Times",
        "summary": "",
        "time": "2026-12-14T14:47:07+00:00",
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       },
       {
        "title": "Temu integrates TrueLayer Pay by Bank across Europe",
@@ -359,10 +444,10 @@
      "type": "feed"
     },
     {
-     "rate": 4.538,
-     "date": "2026-12-14",
-     "change_day_bp": -1.5,
-     "change_month_bp": -22.6,
+     "rate": 4.499,
+     "date": "2026-12-15",
+     "change_day_bp": -3.9,
+     "change_month_bp": -26.5,
      "month_start": "2026-12-01",
      "source": "Bank of England UK OIS (SONIA) spot curve, 2-year point",
      "link": "https://www.bankofengland.co.uk/statistics/yield-curves",
@@ -419,21 +504,21 @@
     {
      "items": [
       {
-       "title": "Westminster bans data centers from using city’s water supply",
-       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZm1JSmhqQTA1YTBmVnlTY3dSUmsyMWlHQTljX3NVMmlxejBUaFNnU0V5eGFvaC12MmpIREpteFFtVHFHcC1wOFJsMHRBUERXYnZCV2FzU2xPd1BoeTQzaXdPUE9LSEJuWFhyRWs5X2NuWk5lM3YxZ3VSYXRPUzEtN0t2cTBYSkkxUEVqQkRwdHg3QdIBlwFBVV95cUxPU0lsdmE1anU2QXA1TW9Nejg5SWNkU1pOZlJsV2FlajBXbjNXU2xFVHZmcFk1SHJJQ0l3ZURJakFjU1Y5M0daeG5lTmo0d0I4ZG0zQjhmTUltbmo4VFJLYjBqbHhUVi1EMkhiRDJYbGFMSXVlUW1ubnNRampKWTNLeF9iRTJGVzNWTE56V05zd2dvYzFRUi1r?oc=5",
-       "source": "KDVR",
-       "summary": "",
-       "time": "2026-12-15T04:12:33+00:00",
-       "outlets": 3,
-       "new": false
-      },
-      {
        "title": "Westminster Council grants £288k for playground improvements at All Souls Primary School",
        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQThQdmJVTnItbjVFblM4Y2NGVTFKWVd0QmlfVEhrTFlXS0EyUnNlZUR2M2tDUDBKZzlacmc4ekxrVVMtNHBhUGdyWk9MSTQwdHk2aDVoZ0VmWWhIeXVFUFJrZGozOVltZk1Kbkw1ZU1tWTdrVGp5UEZyNnJrMy1GSW8zM2tWSTk2WXdtanFfUFZVRW1hVUVpN3p6Sk9qOF9LNk5haVpmMm94dEN0RjBDRWJjUlBacXlpUzV3RFBqYzI4UU0?oc=5",
        "source": "The Fitzrovia News",
        "summary": "",
        "time": "2026-12-14T12:11:21+00:00",
        "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "Westminster Weighs Data Center Water Ban - Colorado",
+       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQejktN1drdkgxX2VYYlBxbHo5MzlUYWQ5QkJNS041MDdEVjZfcEx0V241b3E2ZVB4SFZWb05pa0VEYlZhOTlIRFg5b0duS3phQXFyMU1LNnBuMWR1R0VmU1FSVzEyRmNLS0dSSnA0ZWR2Zy1wLXBvaDZDQS1heVpwZG9Mdm5HUmlVek1tbm5abU9hQXh4d0dXc0FIVFJoUQ?oc=5",
+       "source": "Hoodline",
+       "summary": "",
+       "time": "2026-12-14T18:10:32+00:00",
+       "outlets": 2,
        "new": false
       },
       {
@@ -444,6 +529,16 @@
        "time": "2026-12-15T22:44:19+00:00",
        "outlets": 1,
        "new": true
+      },
+      {
+       "title": "Westminster bans data centers from using city’s water supply",
+       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZm1JSmhqQTA1YTBmVnlTY3dSUmsyMWlHQTljX3NVMmlxejBUaFNnU0V5eGFvaC12MmpIREpteFFtVHFHcC1wOFJsMHRBUERXYnZCV2FzU2xPd1BoeTQzaXdPUE9LSEJuWFhyRWs5X2NuWk5lM3YxZ3VSYXRPUzEtN0t2cTBYSkkxUEVqQkRwdHg3QdIBlwFBVV95cUxPU0lsdmE1anU2QXA1TW9Nejg5SWNkU1pOZlJsV2FlajBXbjNXU2xFVHZmcFk1SHJJQ0l3ZURJakFjU1Y5M0daeG5lTmo0d0I4ZG0zQjhmTUltbmo4VFJLYjBqbHhUVi1EMkhiRDJYbGFMSXVlUW1ubnNRampKWTNLeF9iRTJGVzNWTE56V05zd2dvYzFRUi1r?oc=5",
+       "source": "KDVR",
+       "summary": "",
+       "time": "2026-12-15T04:12:33+00:00",
+       "outlets": 3,
+       "new": false,
+       "earlier": true
       },
       {
        "title": "Westminster Council says it will miss major climate pledge",
@@ -613,6 +708,15 @@
     {
      "items": [
       {
+       "title": "Ferrari CEO explains Fred Vasseur's exit as F1 team boss",
+       "link": "https://www.motorsport.com/f1/news/ferrari-ceo-explains-fred-vasseurs-exit-as-f1-team-boss/10883328/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+       "source": "Motorsport.com",
+       "summary": "Until two days ago, Fred Vasseur was due to be at Ferrari's annual Christmas lunch with the media on Wednesday in his usual role as team principal of the Formula 1 team. His…",
+       "time": "2026-12-16T17:24:23+00:00",
+       "outlets": 4,
+       "new": false
+      },
+      {
        "title": "Toto Wolff: 2018 is when I first believed Kimi Antonelli could win an F1 world title",
        "link": "https://www.motorsport.com/f1/news/toto-wolff-2018-is-when-i-first-believed-kimi-antonelli-could-win-an-f1-world-title/10882818/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
        "source": "Motorsport.com",
@@ -637,7 +741,8 @@
        "summary": "Jacques Villeneuve is not pinning Ferrari’s leadership collapse solely on Fred Vasseur. Speaking on Sky Sports News after Vasseur resigned from his role as team principal with…",
        "time": "2026-12-16T00:40:18+00:00",
        "outlets": 2,
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "next": null,
@@ -647,6 +752,20 @@
      "last": {
       "text": "Last race: Abu Dhabi Grand Prix – 1. Verstappen 2. Piastri 3. Antonelli",
       "date": "2026-12-06"
+     },
+     "videos": [
+      {
+       "title": "Alex Dunne's Best Moments | 2026 FIA Formula 2 Championship",
+       "link": "https://www.youtube.com/watch?v=R4rFolPz_sc",
+       "time": "2026-12-15T15:00:18+00:00",
+       "channel": "FORMULA 1"
+      }
+     ],
+     "video": {
+      "title": "Alex Dunne's Best Moments | 2026 FIA Formula 2 Championship",
+      "link": "https://www.youtube.com/watch?v=R4rFolPz_sc",
+      "time": "2026-12-15T15:00:18+00:00",
+      "channel": "FORMULA 1"
      },
      "name": "Formula 1",
      "type": "feed"
@@ -686,6 +805,26 @@
       "text": "Last: Fulham 0–2 Brentford (Lost)",
       "date": "2026-12-12"
      },
+     "videos": [
+      {
+       "title": "Derby Day Defeat | Fulham 0-2 Brentford | Premier League Highlights",
+       "link": "https://www.youtube.com/watch?v=BA1TEAcJRaE",
+       "time": "2026-12-12T22:00:06+00:00",
+       "channel": "Fulham FC"
+      },
+      {
+       "title": "Local Derby, Injury Updates, Sell Out  🗣️ | Álvaro Arbeloa Press Conference | Fulham v Brentford",
+       "link": "https://www.youtube.com/watch?v=j4ghlohR4Mg",
+       "time": "2026-12-11T11:22:48+00:00",
+       "channel": "Fulham FC"
+      }
+     ],
+     "video": {
+      "title": "Derby Day Defeat | Fulham 0-2 Brentford | Premier League Highlights",
+      "link": "https://www.youtube.com/watch?v=BA1TEAcJRaE",
+      "time": "2026-12-12T22:00:06+00:00",
+      "channel": "Fulham FC"
+     },
      "name": "Fulham (men's team)",
      "type": "feed"
     }
@@ -695,7 +834,7 @@
    "name": "4. Short-term interests",
    "blocks": [
     {
-     "updated": "2026-12-16T07:27+00:00",
+     "updated": "2026-12-16T17:32+00:00",
      "items": [
       {
        "id": "smeg-klf03",
@@ -716,7 +855,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-16T07:27+00:00",
+       "checked": "2026-12-16T17:32+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 109.48,
@@ -750,19 +889,17 @@
        "note": "Cyclescheme certificate ready by 20 Feb 2027 - deals before then are the priority. Only Cyclescheme retailers are checked (Brompton direct, Condor Cycles); used bikes can't be watched automatically.",
        "link": "https://www.condorcycles.com/collections/brompton-p-line-bikes",
        "best": {
-        "retailer": "Brompton",
-        "price": 2399.0,
-        "was": null,
+        "retailer": "Condor Cycles",
+        "price": 2150.0,
+        "was": 2399.0,
         "delivery": "delivery: see checkout",
-        "link": "https://www.brompton.com/p/1845/p-line-4-speed-v2-uk",
-        "detail": "P Line - 4-speed | Brompton UK"
+        "link": "https://www.condorcycles.com/products/brompton-p-line-v2-folding-bike-4-speed",
+        "detail": "Brompton P Line V2 Folding Bike - 4-Speed"
        },
        "hits": [],
-       "blocked": [
-        "Condor Cycles"
-       ],
+       "blocked": [],
        "errors": [],
-       "checked": "2026-12-16T07:27+00:00",
+       "checked": "2026-12-16T17:32+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 2399.0,
@@ -781,11 +918,11 @@
         "2026-12-13": 2150.0,
         "2026-12-14": 2150.0,
         "2026-12-15": 2150.0,
-        "2026-12-16": 2399.0
+        "2026-12-16": 2150.0
        },
        "low": 2150.0,
        "low_date": "2026-12-11",
-       "week_change": 0.0
+       "week_change": -249.0
       },
       {
        "id": "reiss-dayton",
@@ -801,7 +938,7 @@
         "Reiss"
        ],
        "errors": [],
-       "checked": "2026-12-16T07:27+00:00",
+       "checked": "2026-12-16T17:32+00:00",
        "alerted_price": null,
        "history": {}
       },
@@ -824,7 +961,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-16T07:27+00:00",
+       "checked": "2026-12-16T17:32+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 60.0,
@@ -865,11 +1002,29 @@
     {
      "items": [
       {
-       "title": "UK inflation rate remains at 3.6%",
+       "title": "FTSE 100 Falls as HSBC Shares Slide and Inflation Eases",
+       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9qMTFkcDFOSnlXVTI4MWNCaEcwOENDVkNYNjh1azVLM3A0MlVRWjRvNEgxTDJvXzNYQzhnczlidjhaTVZlejk2M2hzdnJFS014cXg4WDFaa1JVM3A1M3RMckFUeVg0UEdiRXhnNHp1ckNxQUFf?oc=5",
+       "source": "BeritaJejaring.co.id",
+       "summary": "",
+       "time": "2026-12-16T13:54:08+00:00",
+       "outlets": 2,
+       "new": true
+      },
+      {
+       "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
        "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
        "source": "BBC News",
-       "summary": "The conflict in the Middle East has pushed up oil prices this year, contributing to higher prices.",
-       "time": "2026-12-16T07:11:53+00:00",
+       "summary": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
+       "time": "2026-12-16T09:11:30+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
+       "title": "MARKETS LIVE: London set for subdued start ahead of UK inflation figures",
+       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTHZlemNTWldwZG4zV1VaVV9HNlJiellUdHFOOE9MbWs3T1d6VTN0cF92cmFPWi1PbU52SDZxamJhVGE5U0tWc1ZUdUxjRFZpS2RWblUwWVhPU1NOUk45N05jZFctelcwZXFvd2l5cDZoVUxDdmc4V3F6d0lMcURQbjBrU1VBclU?oc=5",
+       "source": "Yahoo Finance UK",
+       "summary": "",
+       "time": "2026-12-16T07:21:00+00:00",
        "outlets": 1,
        "new": true
       },
@@ -880,7 +1035,8 @@
        "summary": "",
        "time": "2026-12-16T06:27:46+00:00",
        "outlets": 1,
-       "new": true
+       "new": true,
+       "earlier": true
       },
       {
        "title": "FTSE 100 Set to Fall as Wall Street Slides",
@@ -889,7 +1045,8 @@
        "summary": "",
        "time": "2026-12-16T07:12:26+00:00",
        "outlets": 2,
-       "new": true
+       "new": true,
+       "earlier": true
       },
       {
        "title": "London’s FTSE 100 holds near 2-week lows ahead of BoE rate decision",
@@ -1475,14 +1632,22 @@
        "new": false
       },
       {
-       "title": "The Dark Side of Corporate Politics (And How to Navigate It)",
-       "link": "https://levelupwithethanevans.substack.com/p/the-dark-side-of-corporate-politics",
-       "source": "Level Up Newsletter",
-       "summary": "Corporate politics can be uncomfortable, unfair, and downright ugly — here’s how you can navigate it with integrity",
-       "time": "2026-12-10T13:31:07+00:00",
-       "mins": 3,
+       "title": "FRC report highlights audit market issues",
+       "link": "https://boardagenda.com/2026/12/16/frc-report-highlights-audit-market-issues/",
+       "source": "Board Agenda",
+       "summary": "Audit quality is ‘not yet consistently high’ and the Big Four still dominate the market, according to the Financial Reporting Council. The post FRC report highlights audit market…",
+       "time": "2026-12-16T15:24:55+00:00",
        "outlets": 1,
-       "new": false
+       "new": true
+      },
+      {
+       "title": "Courage is the key to effective AI challenge",
+       "link": "https://boardagenda.com/2026/12/16/courage-is-the-key-to-effective-ai-challenge/",
+       "source": "Board Agenda",
+       "summary": "Boards must overcome the human tendency to accept a polished answer as the correct one—particularly one written by AI. The post Courage is the key to effective AI challenge…",
+       "time": "2026-12-16T06:40:37+00:00",
+       "outlets": 1,
+       "new": true
       },
       {
        "title": "813: How to Lead a Team to Better Results, with Ron Friedman",
@@ -1516,6 +1681,17 @@
        "outlets": 1,
        "pocketcasts": "https://pca.st/episode/a533b9da-3d05-4f3c-9bc3-17732575c129",
        "new": false
+      },
+      {
+       "title": "The Dark Side of Corporate Politics (And How to Navigate It)",
+       "link": "https://levelupwithethanevans.substack.com/p/the-dark-side-of-corporate-politics",
+       "source": "Level Up Newsletter",
+       "summary": "Corporate politics can be uncomfortable, unfair, and downright ugly — here’s how you can navigate it with integrity",
+       "time": "2026-12-10T13:31:07+00:00",
+       "mins": 3,
+       "outlets": 1,
+       "new": false,
+       "earlier": true
       },
       {
        "title": "Senior City figures make a stand for equality",
@@ -1854,12 +2030,12 @@
   "bullets": [
    "Monzo valuation jumps to €8.65bn after fresh funding round (Irish Independent)",
    "AI needs public trust to make a profit, Bank of England's Bailey says (Reuters)",
-   "Community Football Benefits From EFL & Compare The Market’s Goals For Goals Fund (fcbusiness)",
-   "Westminster bans data centers from using city’s water supply (KDVR)",
-   "Revolut to install first UK ATMs at London City Airport (The Fintech Times)"
+   "Ferrari CEO explains Fred Vasseur's exit as F1 team boss (Motorsport.com)",
+   "FCA drops legal defence of motor finance compensation scheme (Credit Connect)",
+   "Zable Launches New AI Driven Car Insurance Product - (Insurance Edge)"
   ],
   "by": "headlines",
-  "made": "2026-12-16T07:27+00:00"
+  "made": "2026-12-16T17:32+00:00"
  },
  "recap": null
 }
