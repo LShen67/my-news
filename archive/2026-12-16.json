@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-16T18:19+00:00",
+ "updated": "2026-12-16T23:56+00:00",
  "sections": [
   {
    "name": "1. AI and credit news",
@@ -13,7 +13,7 @@
        "source": "CRN",
        "summary": "",
        "time": "2026-12-15T15:25:00+00:00",
-       "outlets": 5,
+       "outlets": 3,
        "new": true
       },
       {
@@ -38,7 +38,7 @@
        "source": "Reuters",
        "summary": "",
        "time": "2026-12-14T13:37:01+00:00",
-       "outlets": 4,
+       "outlets": 3,
        "new": false
       },
       {
@@ -86,20 +86,20 @@
     {
      "items": [
       {
-       "title": "FCA drops legal defence of motor finance compensation scheme",
-       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVE5VN2FNcHZDcGdwX2pUOWN3SjdxWjFhVVFIeVNHRk9qYkFlcHAzbmVfcmZqdzJfLTVaMXV2SXlrN1FteXdNWEM5UmVfOENqRjdNLTdGYXlVRExZWGRJOEpMQzdUZjV6S24tTVZfN2IzLWJzbnpxeFBkSWVodXBrRlFiRVRWWFZlZ2lpWFVLMEU2MXhieXdOd25oR1JaOExJ?oc=5",
-       "source": "Credit Connect",
-       "summary": "",
-       "time": "2026-12-15T10:17:04+00:00",
-       "outlets": 3,
-       "new": false
-      },
-      {
        "title": "FCA will not defend motor finance scheme legal challenges and sets out no scheme plans",
        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMzhlZHZ6clFrbmp1NW15WXlYOUlnTmtYZ1pFX2tGZ3hlUnRHSkF2X0dDaDZBWi1FMU1LLXFvMVEwQjdNVVpxQUhocHNWV0ZhOFFlbFk3R2lxbTJiY2V5a0c5MWVXNGstR29ERXZQbEpudjBDSEh2enQtdzEtUC1xcm03U2swWWU4ckJobGFySWJZSU92bEJKczlmYmVEZERVekVmWXZZLWtxcEdwb1RqNFRFaE4tM0E?oc=5",
        "source": "Financial Conduct Authority | FCA",
        "summary": "",
        "time": "2026-12-15T07:01:32+00:00",
+       "outlets": 2,
+       "new": false
+      },
+      {
+       "title": "FCA drops legal defence of motor finance compensation scheme",
+       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVE5VN2FNcHZDcGdwX2pUOWN3SjdxWjFhVVFIeVNHRk9qYkFlcHAzbmVfcmZqdzJfLTVaMXV2SXlrN1FteXdNWEM5UmVfOENqRjdNLTdGYXlVRExZWGRJOEpMQzdUZjV6S24tTVZfN2IzLWJzbnpxeFBkSWVodXBrRlFiRVRWWFZlZ2lpWFVLMEU2MXhieXdOd25oR1JaOExJ?oc=5",
+       "source": "Credit Connect",
+       "summary": "",
+       "time": "2026-12-15T10:17:04+00:00",
        "outlets": 2,
        "new": false
       },
@@ -160,17 +160,6 @@
        "new": false
       },
       {
-       "title": "Gujarat Fluro zooms 81% since April, hits new high; what's driving stock?",
-       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNXZRc3RXUWpTam5tV19qT3ZTS1dWSnY4YjVveURkV1FzQjA0U2g2d1Z2Ui1ib3ZNTFlxRnpWMWRPUVJBbER0YktNVi1JTjc1cmI5RVEtaTVPeVdQZFkzTDZDUEU2N0UwbDNPN0o5bkl1WUJqZHJ5MXM5N2hQX05tbGpsZ2pXMy13NjFpNG44NW4xdzNKRmV6SU45c2M3dldxSVk3VHc3dF9oUkh2NFVGSE43M3R1X3lUNy1HRHFWSXB1aG1vSVYyaUN4YzFpZnRMelHSAdcBQVVfeXFMUFZoNEdXamtSZ2xDaG9OUElONGlSYUJfVzdIOHUxQ3dqd3lVMWU3U0V1NTJlaWZoTzFKbmlDN0FsZFZjVEtlODF6ckZKOG1WZ0pVRHJBX19lOWRlSVJfc19NNmRDaEhWZ0pnQWkwcUpWMDlUbThucjFLZ3JiQTdjbkxyQ1JVUHZmckIyU2lFUlNZeVlqcVNoYkY4MGxVMXZJc2o1VnRTVTdvWmg3S1p5ZVhCMks2TG9vaTdBUjZkNFBRVDMzYWRUbzVtWmdoSHR3NjVWYU1obUk?oc=5",
-       "source": "Business Standard",
-       "summary": "",
-       "time": "2026-12-07T08:00:00+00:00",
-       "outlets": 1,
-       "older": true,
-       "tag": "Fluro",
-       "new": true
-      },
-      {
        "title": "Monzo valuation jumps to €8.65bn after fresh funding round",
        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRHhzZEQxaExvN3J3X3dGSXZHSXBNdjdacEd0UHljSlBXN2trc1NZYVZSS2gwdU91OFBMWFZNbGt1cnJLZ0FwclFUdDZ3MW5GQVl3MXJCbWkxcUFnQnRGRWk3clRUX3B0Z2k3aGVJaVpCekpyc21GSzNNUndHbnhZcE9JTW1fN0xJUklZSjUzbTVQcmFXTExtZnFyYThfNENSbDgtUVZsNFlmWWttX0phSTVveGdNaEU?oc=5",
        "source": "Irish Independent",
@@ -206,9 +195,21 @@
        "source": "Sky News",
        "summary": "",
        "time": "2026-12-16T10:22:55+00:00",
-       "outlets": 1,
+       "outlets": 2,
        "tag": "Zilch",
        "new": true
+      },
+      {
+       "title": "Gujarat Fluro zooms 81% since April, hits new high; what's driving stock?",
+       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNXZRc3RXUWpTam5tV19qT3ZTS1dWSnY4YjVveURkV1FzQjA0U2g2d1Z2Ui1ib3ZNTFlxRnpWMWRPUVJBbER0YktNVi1JTjc1cmI5RVEtaTVPeVdQZFkzTDZDUEU2N0UwbDNPN0o5bkl1WUJqZHJ5MXM5N2hQX05tbGpsZ2pXMy13NjFpNG44NW4xdzNKRmV6SU45c2M3dldxSVk3VHc3dF9oUkh2NFVGSE43M3R1X3lUNy1HRHFWSXB1aG1vSVYyaUN4YzFpZnRMelHSAdcBQVVfeXFMUFZoNEdXamtSZ2xDaG9OUElONGlSYUJfVzdIOHUxQ3dqd3lVMWU3U0V1NTJlaWZoTzFKbmlDN0FsZFZjVEtlODF6ckZKOG1WZ0pVRHJBX19lOWRlSVJfc19NNmRDaEhWZ0pnQWkwcUpWMDlUbThucjFLZ3JiQTdjbkxyQ1JVUHZmckIyU2lFUlNZeVlqcVNoYkY4MGxVMXZJc2o1VnRTVTdvWmg3S1p5ZVhCMks2TG9vaTdBUjZkNFBRVDMzYWRUbzVtWmdoSHR3NjVWYU1obUk?oc=5",
+       "source": "Business Standard",
+       "summary": "",
+       "time": "2026-12-07T08:00:00+00:00",
+       "outlets": 1,
+       "older": true,
+       "tag": "Fluro",
+       "new": true,
+       "earlier": true
       },
       {
        "title": "Zable launches car insurance offering",
@@ -222,7 +223,7 @@
        "earlier": true
       }
      ],
-     "note": "No news in the last 14 days for: Zopa, 118 118 Money, Capital One UK, Upcredit, Carmoola, Vanquis, NewDay, Intriva",
+     "note": "No news in the last 14 days for: Zopa, Fluro, 118 118 Money, Capital One UK, Upcredit, Carmoola, Vanquis, NewDay, Intriva",
      "name": "Lenders",
      "type": "companies"
     },
@@ -396,7 +397,7 @@
        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcG5COU1QWlBQdmhtdnpVclc5LXdnRzhFUzBJUWk1cHBZSGlTUE1OblQ4YXp3M2trY1JBb2tjUXRLQ0dEMFZxRzAtVHpOd1lZWDNNYXBwUzA0UlhnUFZ6LXRvNGNESXpFZmdaNGpYQVFDZDcyTXRPUFBRTmltSDZwZ0Q5ak43elByZnc?oc=5",
        "source": "Open Banking Expo",
        "summary": "",
-       "time": "2026-12-16T13:12:36+00:00",
+       "time": "2026-12-16T13:12:25+00:00",
        "outlets": 1,
        "new": true
       },
@@ -1002,12 +1003,12 @@
     {
      "items": [
       {
-       "title": "FTSE 100 Falls as HSBC Shares Slide and Inflation Eases",
-       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9qMTFkcDFOSnlXVTI4MWNCaEcwOENDVkNYNjh1azVLM3A0MlVRWjRvNEgxTDJvXzNYQzhnczlidjhaTVZlejk2M2hzdnJFS014cXg4WDFaa1JVM3A1M3RMckFUeVg0UEdiRXhnNHp1ckNxQUFf?oc=5",
-       "source": "BeritaJejaring.co.id",
+       "title": "FTSE 100 falls 1% ahead of BoE rate decision",
+       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVFFRMmJrLU9zVHNvUHZaaG5yZndBR1hvaXBEYk1KODRDc3pKQWpRX2taU0s5TERKc0ZqTGlTd01Ea1BUU3pKRENBN2pabGF6OUhkWVMxNl9vT2VzWWItTmZTMHNhQXN3Z1VhU1hHejJtekFGTHNvSjg1SDhjSXNRMlZFQVk0TFc1Z0k4U1k5T25uWXhUYmM4elpRWVlRaFoxWXZCeHNkWmtLUDJBaVE?oc=5",
+       "source": "Reuters",
        "summary": "",
-       "time": "2026-12-16T13:54:08+00:00",
-       "outlets": 2,
+       "time": "2026-12-16T17:26:09+00:00",
+       "outlets": 4,
        "new": true
       },
       {
@@ -1027,6 +1028,16 @@
        "time": "2026-12-16T07:21:00+00:00",
        "outlets": 1,
        "new": true
+      },
+      {
+       "title": "FTSE 100 Falls as HSBC Shares Slide and Inflation Eases",
+       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9qMTFkcDFOSnlXVTI4MWNCaEcwOENDVkNYNjh1azVLM3A0MlVRWjRvNEgxTDJvXzNYQzhnczlidjhaTVZlejk2M2hzdnJFS014cXg4WDFaa1JVM3A1M3RMckFUeVg0UEdiRXhnNHp1ckNxQUFf?oc=5",
+       "source": "BeritaJejaring.co.id",
+       "summary": "",
+       "time": "2026-12-16T13:54:08+00:00",
+       "outlets": 2,
+       "new": true,
+       "earlier": true
       },
       {
        "title": "FTSE 100 Live: Stocks set to drop as AI-sell off reignites",
@@ -2029,13 +2040,13 @@
   "date": "2026-12-16",
   "bullets": [
    "Monzo valuation jumps to €8.65bn after fresh funding round (Irish Independent)",
-   "AI needs public trust to make a profit, Bank of England's Bailey says (Reuters)",
+   "FTSE 100 falls 1% ahead of BoE rate decision (Reuters)",
    "Ferrari CEO explains Fred Vasseur's exit as F1 team boss (Motorsport.com)",
-   "FCA drops legal defence of motor finance compensation scheme (Credit Connect)",
+   "AI needs public trust to make a profit, Bank of England's Bailey says (Reuters)",
    "Zable Launches New AI Driven Car Insurance Product - (Insurance Edge)"
   ],
   "by": "headlines",
-  "made": "2026-12-16T18:19+00:00"
+  "made": "2026-12-16T23:56+00:00"
  },
  "recap": null
 }
