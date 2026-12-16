@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-16T02:37+00:00",
+ "updated": "2026-12-16T02:41+00:00",
  "sections": [
   {
    "name": "1. AI and credit news",
@@ -470,7 +470,7 @@
     },
     {
      "items": [],
-     "checked": "2026-12-15",
+     "checked": "2026-12-16",
      "name": "Property sold: Maunsel Street & Nottingham One",
      "type": "sales"
     },
@@ -1193,47 +1193,47 @@
        "date": "2026-12-09"
       },
       {
-       "title": "Claude Duet: Work has a new rhythm",
-       "link": "https://www.youtube.com/watch?v=EGV79NQS7O0",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-12-10",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=EGV79NQS7O0",
+       "source": "Claude on YouTube",
+       "title": "Claude Duet: Work has a new rhythm",
        "video": true,
        "views": 2753622
       },
       {
-       "title": "Claude Code Review, explained",
-       "link": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
-       "kind": "",
-       "source": "Claude on YouTube · Building with Claude",
        "date": "2026-12-10",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
+       "source": "Claude on YouTube · Building with Claude",
+       "title": "Claude Code Review, explained",
        "video": true,
        "views": 669011
       },
       {
-       "title": "How to get the most out of Claude Duet",
-       "link": "https://www.youtube.com/watch?v=GdhaI9s6Unc",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-12-12",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=GdhaI9s6Unc",
+       "source": "Claude on YouTube",
+       "title": "How to get the most out of Claude Duet",
        "video": true,
        "views": 302064
       },
       {
-       "title": "Hill climbing with Claude Code",
-       "link": "https://www.youtube.com/watch?v=rjI-Xieb9v8",
-       "kind": "",
-       "source": "Claude on YouTube · Building with Claude",
        "date": "2026-12-15",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=rjI-Xieb9v8",
+       "source": "Claude on YouTube · Building with Claude",
+       "title": "Hill climbing with Claude Code",
        "video": true,
        "views": 143397
       },
       {
-       "title": "How Harvey counts on Claude to reason like a lawyer",
-       "link": "https://www.youtube.com/watch?v=AODgOqW4DGw",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-12-14",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=AODgOqW4DGw",
+       "source": "Claude on YouTube",
+       "title": "How Harvey counts on Claude to reason like a lawyer",
        "video": true,
        "views": 115624
       }
@@ -1424,16 +1424,6 @@
        "new": false
       },
       {
-       "title": "The Dark Side of Corporate Politics (And How to Navigate It)",
-       "link": "https://levelupwithethanevans.substack.com/p/the-dark-side-of-corporate-politics",
-       "source": "Level Up Newsletter",
-       "summary": "Corporate politics can be uncomfortable, unfair, and downright ugly — here’s how you can navigate it with integrity",
-       "time": "2026-12-10T13:31:07+00:00",
-       "mins": 3,
-       "outlets": 1,
-       "new": false
-      },
-      {
        "title": "Senior City figures make a stand for equality",
        "link": "https://boardagenda.com/2026/12/15/senior-city-figures-make-a-stand-for-equality/",
        "source": "Board Agenda",
@@ -1483,6 +1473,17 @@
        "outlets": 1,
        "pocketcasts": "https://pca.st/episode/a533b9da-3d05-4f3c-9bc3-17732575c129",
        "new": false
+      },
+      {
+       "title": "The Dark Side of Corporate Politics (And How to Navigate It)",
+       "link": "https://levelupwithethanevans.substack.com/p/the-dark-side-of-corporate-politics",
+       "source": "Level Up Newsletter",
+       "summary": "Corporate politics can be uncomfortable, unfair, and downright ugly — here’s how you can navigate it with integrity",
+       "time": "2026-12-10T13:31:07+00:00",
+       "mins": 3,
+       "outlets": 1,
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "🆕 New this week",
@@ -1806,7 +1807,7 @@
    "Westminster bans data centers from using city’s water supply (KDVR)"
   ],
   "by": "headlines",
-  "made": "2026-12-16T02:37+00:00"
+  "made": "2026-12-16T02:41+00:00"
  },
  "recap": null
 }
