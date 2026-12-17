@@ -1,19 +1,19 @@
 {
  "cfg": "b7e8c8fa765b",
- "csv": "https://publicdata.landregistry.gov.uk/market-trend-data/house-price-index-data/Average-prices-Property-Type-2026-09.csv",
- "link": "https://www.gov.uk/government/statistical-data-sets/uk-house-price-index-data-downloads-september-2026",
+ "csv": "",
+ "link": "https://www.gov.uk/government/statistical-data-sets/uk-house-price-index-data-downloads-october-2026",
  "rows": [
   {
    "label": "London home",
-   "pct": 0.2,
-   "annual": -8.0,
+   "pct": -2.4,
+   "annual": -8.5,
    "area": "Westminster & Inner London terraced houses",
    "how": "moved with a blend of the Westminster (3-month average) and Inner London terraced-house indices",
    "annual_of": null,
-   "as_of": "Sep 2026",
+   "as_of": "Oct 2026",
    "range": [
-    -11,
-    11
+    -13,
+    8
    ]
   },
   {
@@ -36,7 +36,7 @@
    ]
   }
  ],
- "updated": "2026-12-07",
+ "updated": "2026-12-17",
  "ppd": "https://www.gov.uk/guidance/about-the-price-paid-data",
- "checked": "2026-12-16"
+ "checked": "2026-12-17"
 }

@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-16T23:56+00:00",
+ "updated": "2026-12-17T00:35+00:00",
  "sections": [
   {
    "name": "1. AI and credit news",
@@ -14,7 +14,7 @@
        "summary": "",
        "time": "2026-12-15T15:25:00+00:00",
        "outlets": 3,
-       "new": true
+       "new": false
       }
      ],
      "name": "Claude",
@@ -47,7 +47,7 @@
        "summary": "",
        "time": "2026-12-16T10:58:13+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
       }
      ],
      "name": "AI in lending & fintech",
@@ -96,7 +96,7 @@
        "time": "2026-12-16T11:17:40+00:00",
        "outlets": 2,
        "tag": "Zable (Lendable)",
-       "new": true
+       "new": false
       },
       {
        "title": "Zable launches UK’s first car insurance based on spending habits, to lower premiums for responsible drivers",
@@ -137,7 +137,7 @@
        "time": "2026-12-15T10:17:02+00:00",
        "outlets": 2,
        "tag": "Revolut",
-       "new": true
+       "new": false
       },
       {
        "title": "Funding Circle launches mobile app for SME finance management",
@@ -147,7 +147,7 @@
        "time": "2026-12-14T15:38:47+00:00",
        "outlets": 1,
        "tag": "Funding Circle",
-       "new": true
+       "new": false
       },
       {
        "title": "Consumer finance platform Zilch picks banks to lead £2bn London float",
@@ -157,7 +157,7 @@
        "time": "2026-12-16T10:22:55+00:00",
        "outlets": 2,
        "tag": "Zilch",
-       "new": true
+       "new": false
       }
      ],
      "note": "No news in the last 14 days for: Zopa, Fluro, 118 118 Money, Capital One UK, Upcredit, Carmoola, Vanquis, NewDay, Intriva",
@@ -246,7 +246,7 @@
        "time": "2026-12-16T15:53:05+00:00",
        "outlets": 1,
        "tag": "Experian",
-       "new": true
+       "new": false
       },
       {
        "title": "Cardiff City's Alex Robertson crowned Compare the Market's Goal Hero of the Month",
@@ -256,7 +256,7 @@
        "time": "2026-12-10T16:40:44+00:00",
        "outlets": 1,
        "tag": "Compare the Market",
-       "new": true
+       "new": false
       }
      ],
      "note": "No news in the last 14 days for: none",
@@ -281,7 +281,7 @@
        "summary": "",
        "time": "2026-12-15T14:29:22+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
       },
       {
        "title": "Credit freezes jump 120-fold in HK as data breach fears lift monitoring demand: TransUnion",
@@ -314,7 +314,7 @@
        "summary": "",
        "time": "2026-12-16T13:12:25+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
       },
       {
        "title": "Mastercard and PaidBy set sights on mass adoption of cross-border Pay by Bank",
@@ -323,7 +323,7 @@
        "summary": "",
        "time": "2026-12-16T13:12:25+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
       }
      ],
      "name": "Open banking",
@@ -414,7 +414,7 @@
        "summary": "",
        "time": "2026-12-15T22:44:19+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
       }
      ],
      "name": "Westminster",
@@ -437,20 +437,20 @@
     },
     {
      "cfg": "b7e8c8fa765b",
-     "csv": "https://publicdata.landregistry.gov.uk/market-trend-data/house-price-index-data/Average-prices-Property-Type-2026-09.csv",
-     "link": "https://www.gov.uk/government/statistical-data-sets/uk-house-price-index-data-downloads-september-2026",
+     "csv": "",
+     "link": "https://www.gov.uk/government/statistical-data-sets/uk-house-price-index-data-downloads-october-2026",
      "rows": [
       {
        "label": "London home",
-       "pct": 0.2,
-       "annual": -8.0,
+       "pct": -2.4,
+       "annual": -8.5,
        "area": "Westminster & Inner London terraced houses",
        "how": "moved with a blend of the Westminster (3-month average) and Inner London terraced-house indices",
        "annual_of": null,
-       "as_of": "Sep 2026",
+       "as_of": "Oct 2026",
        "range": [
-        -11,
-        11
+        -13,
+        8
        ]
       },
       {
@@ -473,9 +473,9 @@
        ]
       }
      ],
-     "updated": "2026-12-07",
+     "updated": "2026-12-17",
      "ppd": "https://www.gov.uk/guidance/about-the-price-paid-data",
-     "checked": "2026-12-16",
+     "checked": "2026-12-17",
      "name": "Home values (estimated)",
      "type": "home_values"
     },
@@ -486,7 +486,7 @@
      "type": "sales"
     },
     {
-     "checked": "2026-12-16",
+     "checked": "2026-12-17",
      "listings": [
       {
        "place": "Maunsel Street",
@@ -858,12 +858,12 @@
     {
      "items": [
       {
-       "title": "FTSE 100 falls 1% ahead of BoE rate decision",
-       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVFFRMmJrLU9zVHNvUHZaaG5yZndBR1hvaXBEYk1KODRDc3pKQWpRX2taU0s5TERKc0ZqTGlTd01Ea1BUU3pKRENBN2pabGF6OUhkWVMxNl9vT2VzWWItTmZTMHNhQXN3Z1VhU1hHejJtekFGTHNvSjg1SDhjSXNRMlZFQVk0TFc1Z0k4U1k5T25uWXhUYmM4elpRWVlRaFoxWXZCeHNkWmtLUDJBaVE?oc=5",
-       "source": "Reuters",
-       "summary": "",
-       "time": "2026-12-16T17:26:09+00:00",
-       "outlets": 4,
+       "title": "Interest rate vote on knife-edge ahead of decision",
+       "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News",
+       "summary": "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on.",
+       "time": "2026-12-17T00:07:29+00:00",
+       "outlets": 5,
        "new": true
       },
       {
@@ -873,7 +873,7 @@
        "summary": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
        "time": "2026-12-16T09:11:30+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
       },
       {
        "title": "MARKETS LIVE: London set for subdued start ahead of UK inflation figures",
@@ -882,7 +882,7 @@
        "summary": "",
        "time": "2026-12-16T07:21:00+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
       }
      ],
      "name": "Markets",
@@ -1207,53 +1207,62 @@
        "date": "2026-12-09"
       },
       {
-       "date": "2026-12-10",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=EGV79NQS7O0",
-       "source": "Claude on YouTube",
        "title": "Claude Duet: Work has a new rhythm",
-       "video": true,
-       "views": 2753622
-      },
-      {
+       "link": "https://www.youtube.com/watch?v=EGV79NQS7O0",
+       "kind": "",
+       "source": "Claude on YouTube",
        "date": "2026-12-10",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
-       "source": "Claude on YouTube · Building with Claude",
+       "video": true,
+       "views": 3062982
+      },
+      {
        "title": "Claude Code Review, explained",
-       "video": true,
-       "views": 669011
-      },
-      {
-       "date": "2026-12-12",
+       "link": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
        "kind": "",
-       "link": "https://www.youtube.com/watch?v=GdhaI9s6Unc",
-       "source": "Claude on YouTube",
-       "title": "How to get the most out of Claude Duet",
-       "video": true,
-       "views": 302064
-      },
-      {
-       "date": "2026-12-15",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=rjI-Xieb9v8",
        "source": "Claude on YouTube · Building with Claude",
-       "title": "Hill climbing with Claude Code",
+       "date": "2026-12-10",
        "video": true,
-       "views": 143397
+       "views": 685310
       },
       {
-       "date": "2026-12-14",
+       "title": "Hill climbing with Claude Code",
+       "link": "https://www.youtube.com/watch?v=rjI-Xieb9v8",
        "kind": "",
-       "link": "https://www.youtube.com/watch?v=AODgOqW4DGw",
-       "source": "Claude on YouTube",
-       "title": "How Harvey counts on Claude to reason like a lawyer",
+       "source": "Claude on YouTube · Building with Claude",
+       "date": "2026-12-15",
        "video": true,
-       "views": 115624
+       "views": 377702
+      },
+      {
+       "title": "How to get the most out of Claude Duet",
+       "link": "https://www.youtube.com/watch?v=GdhaI9s6Unc",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-12-12",
+       "video": true,
+       "views": 322696
+      },
+      {
+       "title": "How Harvey counts on Claude to reason like a lawyer",
+       "link": "https://www.youtube.com/watch?v=AODgOqW4DGw",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-12-14",
+       "video": true,
+       "views": 137347
+      },
+      {
+       "title": "A day with Claude Duet",
+       "link": "https://www.youtube.com/watch?v=0vH2F5fSEbI",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-12-16",
+       "video": true,
+       "views": 6333
       }
      ],
      "show": 6,
-     "checked": "2026-12-16",
+     "checked": "2026-12-17",
      "name": "New to try",
      "type": "learn_new",
      "tab": "New"
@@ -1444,7 +1453,7 @@
        "summary": "Audit quality is ‘not yet consistently high’ and the Big Four still dominate the market, according to the Financial Reporting Council. The post FRC report highlights audit market…",
        "time": "2026-12-16T15:24:55+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
       },
       {
        "title": "Courage is the key to effective AI challenge",
@@ -1453,7 +1462,7 @@
        "summary": "Boards must overcome the human tendency to accept a polished answer as the correct one—particularly one written by AI. The post Courage is the key to effective AI challenge…",
        "time": "2026-12-16T06:40:37+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
       },
       {
        "title": "813: How to Lead a Team to Better Results, with Ron Friedman",
@@ -1792,25 +1801,25 @@
  "kept": [],
  "tips": {
   "claude": {
-   "tip": "Claude doesn't generate photos, but it can draw diagrams and charts in the conversation. Try \"draw this as a diagram\" or \"chart this data\".",
-   "source": "https://support.claude.com/en/articles/13979539-custom-visuals-in-chat-and-cowork"
+   "tip": "Skills are folders of instructions Claude loads when relevant, such as your organisation's brand guidelines. You can create custom skills for tasks you repeat.",
+   "source": "https://support.claude.com/en/articles/12512176-what-are-skills"
   },
   "ai": {
-   "tip": "Bias can come from history. The ICO describes a credit model scoring women lower because past lending data contained fewer female borrowers.",
-   "source": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/how-do-we-ensure-fairness-in-ai/what-about-fairness-bias-and-discrimination/"
+   "tip": "Data minimisation still applies to AI: UK GDPR requires personal data to be adequate, relevant and limited to what is necessary for the purpose.",
+   "source": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/how-should-we-assess-security-and-data-minimisation-in-ai/"
   }
  },
  "briefing": {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "bullets": [
    "Monzo valuation jumps to €8.65bn after fresh funding round (Irish Independent)",
-   "FTSE 100 falls 1% ahead of BoE rate decision (Reuters)",
+   "Interest rate vote on knife-edge ahead of decision (BBC News)",
    "Ferrari CEO explains Fred Vasseur's exit as F1 team boss (Motorsport.com)",
    "AI needs public trust to make a profit, Bank of England's Bailey says (Reuters)",
-   "Zable Launches New AI Driven Car Insurance Product - (Insurance Edge)"
+   "TrueLayer Launches Europe's First Open Banking Connection for AI Agents to Revolutionize Financial Planning (FF News)"
   ],
   "by": "headlines",
-  "made": "2026-12-16T23:56+00:00"
+  "made": "2026-12-17T00:35+00:00"
  },
  "recap": null
 }
