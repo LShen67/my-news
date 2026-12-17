@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-17T19:39+00:00",
+ "updated": "2026-12-17T23:01+00:00",
  "sections": [
   {
    "name": "1. AI and credit news",
@@ -41,13 +41,13 @@
        "new": false
       },
       {
-       "title": "Nasdaq AxiomSL adds agentic AI to regulatory reporting platform",
-       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMm52R2hCRVFkUHBKVHhva05CbF9QTHFuSGpaanFwRW9mejdFWTBhRnFvcmFVTE5DZTlNVjhUX3c3NVFOZEl4X1NSQ2YySW9EczRQR3lFcEJCSTNvTUE3cld0LTc0ZnQtY3VseDBwYlJiWUpkRzlqWEpoWHFCRnBSWTdya3MxWS15VG13eUpRbGdaVXhzcUM5b185dndsbTNz?oc=5",
-       "source": "The Fintech Times",
+       "title": "Burnham: AI bank attack could cut off access to savings",
+       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMDB4Xzd4bHhhVDNiQ2t5TndOYTMwQmx4U25tb0N0ZDE0RzdnbDMxcUdyeFhCNDduVGUwcC1vdFdBaTN0Y2V6dUlPU0ptUzJlTVUtN0VXcGNSRzZBRUxOQ25GUkRHUHBxX2pneG5iZ2VtLUF3TzRNRjBxUWZkaE4zTE9HVlY1eWVOS2xRZERoZGVDd3JXejNnam5OcUpjZEFYQThR?oc=5",
+       "source": "The Telegraph",
        "summary": "",
-       "time": "2026-12-17T14:02:02+00:00",
-       "outlets": 2,
-       "new": true
+       "time": "2026-12-16T06:00:00+00:00",
+       "outlets": 1,
+       "new": false
       }
      ],
      "name": "AI in lending & fintech",
@@ -103,21 +103,10 @@
        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcjM1LXZYY2RhLV9GRnBzWC1ZX3NkYnoxSDU0VjFLaFVyb2VfczZfYVhuWlRfbF9jYXF6RUxhdGVHdXFnUDNvWUhDcy0zMm9OYmVjcmRtd05OT0pBRFV1cktUVzhpYkpSUzh3Z2gzeTN5VWE1NUxKa3c5NW9wMkJTbGd3YWJFbnZTeWctRGM4LW0yZkFJYVRMY210cnVWSWFhNXViSXlUQQ?oc=5",
        "source": "Energetica India Magazine",
        "summary": "",
-       "time": "2026-12-17T16:44:22+00:00",
+       "time": "2026-12-17T16:47:37+00:00",
        "outlets": 1,
        "tag": "Zable (Lendable)",
        "new": true
-      },
-      {
-       "title": "Domain Money Appoints Chris Larkin as VP of Partnerships as Its Partner Network, Including Abound Wealth and Money with Katie, Continues to Grow",
-       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeGlMbFdpQk9zZElsMDBvQ1lhT1FkM3VRUmxScVZzSHFERmZ2NDdXdFZpTEtLaXFtUHo0eUF0V3N6TFV0aGdCQ1lPakI1RVNMNE1RNXFTQmdDZnc0Z0I4WlVQcHdtTVNSQlZUV1ltVlBLMnlGLURFSk5PMkRPVGlaQWdEbEpRRG1PQUFuSjJJajkzOXNTQzVKVmZwVGVGVm81?oc=5",
-       "source": "Yahoo Finance",
-       "summary": "",
-       "time": "2026-12-08T15:00:00+00:00",
-       "outlets": 1,
-       "older": true,
-       "tag": "Abound",
-       "new": false
       },
       {
        "title": "Monzo valuation jumps to €8.65bn after fresh funding round",
@@ -125,17 +114,17 @@
        "source": "Irish Independent",
        "summary": "",
        "time": "2026-12-15T05:30:00+00:00",
-       "outlets": 8,
+       "outlets": 15,
        "tag": "Monzo",
        "new": false
       },
       {
        "title": "Revolut Rolls Out UK Credit Cards in Bid to Broaden Offering",
        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVTVhTXBKenRjUU9naXBHcURTdGhJa3hKejNtSElfa3VJRDA0enViUkdtLVhxRUsycUpfdFg4UllaMDlEeGdGWTYwQU9faDVieXhrQV9WUDU3OENsbW9zaVR4YXhFRVRJSldJRWV3eWRXd3hnRVRRZjBCRXNMeHh3WnJRQ0otS2ZrM0ExazN2TkZIYTFjR2ljSl9pX1hFZmdSTjdLcnd0ZUgyZXpFSGZxRA?oc=5",
-       "source": "Bloomberg",
+       "source": "Bloomberg.com",
        "summary": "",
        "time": "2026-12-17T00:01:00+00:00",
-       "outlets": 10,
+       "outlets": 12,
        "tag": "Revolut",
        "new": true
       },
@@ -150,17 +139,38 @@
        "new": false
       },
       {
-       "title": "Consumer finance platform Zilch picks banks to lead £2bn London float",
-       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdm1HSXFKbjhvbGcwNWdqVHk0akpaQjk2T0VvMFozbXB0YlJmM1pKcG1zNTZQaU03eTN6UUwtSDYzRjZVRENYQkVxbnJwQUlOX1ZiR2J3dWV1QkpGOWs2U0pYSTN1UDMyRXdnWDlaanpIcXpBXzNDYXV5aURVOVZIUXlfV0JTVjQwVHd2WjQzLUJieUdOVHhyRlNwV29RRHhCN0NiWFVFTQ?oc=5",
-       "source": "Sky News",
+       "title": "Domain Money Appoints Chris Larkin as VP of Partnerships as Its Partner Network, Including Abound Wealth and Money with Katie, Continues to Grow",
+       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeGlMbFdpQk9zZElsMDBvQ1lhT1FkM3VRUmxScVZzSHFERmZ2NDdXdFZpTEtLaXFtUHo0eUF0V3N6TFV0aGdCQ1lPakI1RVNMNE1RNXFTQmdDZnc0Z0I4WlVQcHdtTVNSQlZUV1ltVlBLMnlGLURFSk5PMkRPVGlaQWdEbEpRRG1PQUFuSjJJajkzOXNTQzVKVmZwVGVGVm81?oc=5",
+       "source": "Yahoo Finance",
        "summary": "",
-       "time": "2026-12-16T10:22:55+00:00",
-       "outlets": 2,
-       "tag": "Zilch",
+       "time": "2026-12-08T15:00:00+00:00",
+       "outlets": 1,
+       "older": true,
+       "tag": "Abound",
+       "new": false
+      },
+      {
+       "title": "Lendable backs Vietnam solar with $8.5 million",
+       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLXBlRmIzMldzNDhVMGVCZWtQWndjNkdvRkliS3dwd2JTWDlWVkRCYm1LdHZ1S1FzWW41d3BiMmcyRUNRSHNpd3JFQ2ZaaXBUWW9iQWFmRHpXdTBIenA3b0hCR1FiaUh0TGhCNWh1Njd6c2dzNVhrSW9tbFBROXZvVw?oc=5",
+       "source": "Vietnam Investment Review - VIR",
+       "summary": "",
+       "time": "2026-12-17T02:18:41+00:00",
+       "outlets": 1,
+       "tag": "Zable (Lendable)",
+       "new": true
+      },
+      {
+       "title": "Zable launches UK’s first car insurance based on spending habits, to lower premiums for responsible drivers",
+       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNd3l0c3ZlTkFhVDlQLXlPbzVZR1JHei14clppZWJKRGVmaGVnTTJDck9IZ0pfYnR5S1VJMnZSTy05OGkzdk9VWVhnczRpNnJTQUJfQjZGWnFKbnVPeExWX05neE05czhUM3FsSjVxYXQxYlFnZk5yZlczNG14QnMzd3pEWlhXbzRQTUV1S3hYV1FpNGsyVmhMSUpfSVlHeEpwZWR1Mk40eF9ESjRxbkhYY1hrTnIydUpuc2NYUnE2WWoxTFJyVWtNRndB?oc=5",
+       "source": "TechBullion",
+       "summary": "",
+       "time": "2026-12-15T07:00:56+00:00",
+       "outlets": 1,
+       "tag": "Zable (Lendable)",
        "new": false
       }
      ],
-     "note": "No news in the last 14 days for: Zopa, Fluro, 118 118 Money, Capital One UK, Upcredit, Carmoola, Vanquis, NewDay, Intriva",
+     "note": "No news in the last 14 days for: Zopa, Abound, Fluro, 118 118 Money, Capital One UK, Upcredit, Carmoola, Vanquis, NewDay, Intriva",
      "name": "Lenders",
      "type": "companies"
     },
@@ -860,26 +870,26 @@
        "source": "Reuters",
        "summary": "",
        "time": "2026-12-16T17:26:09+00:00",
-       "outlets": 3,
+       "outlets": 6,
        "new": false
-      },
-      {
-       "title": "FTSE 100 Rises 100 Points as Bank of England Holds Rates at 4%",
-       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPT1FPZGZlbVpKMFoxVXY2bWp5ekoyOHV0bm1rdkNpRlgyZU9kMEQ4clFfSDJLQjNhZDNwVmwybU9NdnE1QjgyU0s0VXBBUnhHdktucnYtdVloWnNuWDRNOHgwTVUxckNfcmlMdjhtTlJHazZYd2xKWHdxYlZoLWZhTVNPMlJhWkNZR1pLaVB3U19sVFE?oc=5",
-       "source": "Share Talk",
-       "summary": "",
-       "time": "2026-12-17T17:51:50+00:00",
-       "outlets": 3,
-       "new": true
       },
       {
        "title": "UK Gilts in Focus Ahead of Bank of England Rate Decision",
        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVWtKS0xDcEtaVmtmOFhwTGNXNTRYV1ViSm13cGNYYXI2Qmtsank3dU5lY25rc1NOdEFVWVZYSEJNR2VTSnFMNXpoZXBwUURHa2FoRy0tUHgyRFNzVUdfQVlJWXJUOHRxSXY3cnQ5WEJyelp1NlJxVzkwckNpb0UyQVUxbC1UYVpRRTRBcElrTVFmM2R2ck1idHk1UEVkNUZQaFJVZHp6bWpqeFJuUk44?oc=5",
-       "source": "Bloomberg",
+       "source": "Bloomberg.com",
        "summary": "",
        "time": "2026-12-17T07:33:05+00:00",
        "outlets": 1,
        "new": true
+      },
+      {
+       "title": "MARKETS LIVE: FTSE 100 extends losses as retailers and defence stocks come under pressure",
+       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTHZlemNTWldwZG4zV1VaVV9HNlJiellUdHFOOE9MbWs3T1d6VTN0cF92cmFPWi1PbU52SDZxamJhVGE5U0tWc1ZUdUxjRFZpS2RWblUwWVhPU1NOUk45N05jZFctelcwZXFvd2l5cDZoVUxDdmc4V3F6d0lMcURQbjBrU1VBclU?oc=5",
+       "source": "Yahoo Finance UK",
+       "summary": "",
+       "time": "2026-12-16T07:21:00+00:00",
+       "outlets": 1,
+       "new": false
       }
      ],
      "name": "Markets",
@@ -1784,7 +1794,9 @@
    ]
   }
  ],
- "kept": [],
+ "kept": [
+  "Lenders"
+ ],
  "tips": {
   "claude": {
    "tip": "Skills are folders of instructions Claude loads when relevant, such as your organisation's brand guidelines. You can create custom skills for tasks you repeat.",
@@ -1798,14 +1810,14 @@
  "briefing": {
   "date": "2026-12-17",
   "bullets": [
-   "Revolut Rolls Out UK Credit Cards in Bid to Broaden Offering (Bloomberg)",
    "Monzo valuation jumps to €8.65bn after fresh funding round (Irish Independent)",
+   "Revolut Rolls Out UK Credit Cards in Bid to Broaden Offering (Bloomberg.com)",
+   "FTSE 100 falls 1% ahead of BoE rate decision (Reuters)",
    "AI needs public trust to make a profit, Bank of England's Bailey says (Reuters)",
-   "Ferrari want 'confident humility' from new team boss (BBC Sport)",
-   "FTSE 100 Rises 100 Points as Bank of England Holds Rates at 4% (Share Talk)"
+   "Ferrari want 'confident humility' from new team boss (BBC Sport)"
   ],
   "by": "headlines",
-  "made": "2026-12-17T19:39+00:00"
+  "made": "2026-12-17T23:01+00:00"
  },
  "recap": null
 }
