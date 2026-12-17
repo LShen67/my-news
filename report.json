@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-17T14:34+00:00",
+ "updated": "2026-12-17T19:16+00:00",
  "sections": [
   {
    "name": "1. AI and credit news",
@@ -28,7 +28,7 @@
        "source": "Reuters",
        "summary": "",
        "time": "2026-12-14T13:37:01+00:00",
-       "outlets": 3,
+       "outlets": 4,
        "new": false
       },
       {
@@ -41,13 +41,13 @@
        "new": false
       },
       {
-       "title": "Burnham: AI bank attack could cut off access to savings",
-       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMDB4Xzd4bHhhVDNiQ2t5TndOYTMwQmx4U25tb0N0ZDE0RzdnbDMxcUdyeFhCNDduVGUwcC1vdFdBaTN0Y2V6dUlPU0ptUzJlTVUtN0VXcGNSRzZBRUxOQ25GUkRHUHBxX2pneG5iZ2VtLUF3TzRNRjBxUWZkaE4zTE9HVlY1eWVOS2xRZERoZGVDd3JXejNnam5OcUpjZEFYQThR?oc=5",
-       "source": "The Telegraph",
+       "title": "Nasdaq AxiomSL adds agentic AI to regulatory reporting platform",
+       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMm52R2hCRVFkUHBKVHhva05CbF9QTHFuSGpaanFwRW9mejdFWTBhRnFvcmFVTE5DZTlNVjhUX3c3NVFOZEl4X1NSQ2YySW9EczRQR3lFcEJCSTNvTUE3cld0LTc0ZnQtY3VseDBwYlJiWUpkRzlqWEpoWHFCRnBSWTdya3MxWS15VG13eUpRbGdaVXhzcUM5b185dndsbTNz?oc=5",
+       "source": "The Fintech Times",
        "summary": "",
-       "time": "2026-12-16T06:00:00+00:00",
-       "outlets": 1,
-       "new": false
+       "time": "2026-12-17T14:02:02+00:00",
+       "outlets": 2,
+       "new": true
       }
      ],
      "name": "AI in lending & fintech",
@@ -56,15 +56,6 @@
     {
      "items": [
       {
-       "title": "FCA confirms changes to help widen access to home ownership",
-       "link": "https://www.fca.org.uk/news/press-releases/fca-confirms-changes-help-widen-access-home-ownership",
-       "source": "FCA",
-       "summary": "Lenders will have more flexibility to help first time buyers, older borrowers and the self-employed get on the housing ladder, as part of a raft of changes confirmed by the FCA.…",
-       "time": "2026-12-17T09:06:00+00:00",
-       "outlets": 3,
-       "new": true
-      },
-      {
        "title": "FCA will not defend motor finance scheme legal challenges and sets out no scheme plans",
        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMzhlZHZ6clFrbmp1NW15WXlYOUlnTmtYZ1pFX2tGZ3hlUnRHSkF2X0dDaDZBWi1FMU1LLXFvMVEwQjdNVVpxQUhocHNWV0ZhOFFlbFk3R2lxbTJiY2V5a0c5MWVXNGstR29ERXZQbEpudjBDSEh2enQtdzEtUC1xcm03U2swWWU4ckJobGFySWJZSU92bEJKczlmYmVEZERVekVmWXZZLWtxcEdwb1RqNFRFaE4tM0E?oc=5",
        "source": "Financial Conduct Authority | FCA",
@@ -72,6 +63,15 @@
        "time": "2026-12-15T07:01:32+00:00",
        "outlets": 2,
        "new": false
+      },
+      {
+       "title": "FCA confirms changes to help widen access to home ownership",
+       "link": "https://www.fca.org.uk/news/press-releases/fca-confirms-changes-help-widen-access-home-ownership",
+       "source": "FCA",
+       "summary": "Lenders will have more flexibility to help first time buyers, older borrowers and the self-employed get on the housing ladder, as part of a raft of changes confirmed by the FCA.…",
+       "time": "2026-12-17T09:06:00+00:00",
+       "outlets": 2,
+       "new": true
       },
       {
        "title": "FCA drops legal defence of motor finance compensation scheme",
@@ -99,11 +99,11 @@
        "new": false
       },
       {
-       "title": "Lendable backs Vietnam solar with $8.5 million",
-       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLXBlRmIzMldzNDhVMGVCZWtQWndjNkdvRkliS3dwd2JTWDlWVkRCYm1LdHZ1S1FzWW41d3BiMmcyRUNRSHNpd3JFQ2ZaaXBUWW9iQWFmRHpXdTBIenA3b0hCR1FiaUh0TGhCNWh1Njd6c2dzNVhrSW9tbFBROXZvVw?oc=5",
-       "source": "Vietnam Investment Review - VIR",
+       "title": "Lendable Commits USD 13.5 Million to Clean Energy Financing in Asia",
+       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcjM1LXZYY2RhLV9GRnBzWC1ZX3NkYnoxSDU0VjFLaFVyb2VfczZfYVhuWlRfbF9jYXF6RUxhdGVHdXFnUDNvWUhDcy0zMm9OYmVjcmRtd05OT0pBRFV1cktUVzhpYkpSUzh3Z2gzeTN5VWE1NUxKa3c5NW9wMkJTbGd3YWJFbnZTeWctRGM4LW0yZkFJYVRMY210cnVWSWFhNXViSXlUQQ?oc=5",
+       "source": "Energetica India Magazine",
        "summary": "",
-       "time": "2026-12-17T02:18:41+00:00",
+       "time": "2026-12-17T16:44:22+00:00",
        "outlets": 1,
        "tag": "Zable (Lendable)",
        "new": true
@@ -132,10 +132,10 @@
       {
        "title": "Revolut Rolls Out UK Credit Cards in Bid to Broaden Offering",
        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVTVhTXBKenRjUU9naXBHcURTdGhJa3hKejNtSElfa3VJRDA0enViUkdtLVhxRUsycUpfdFg4UllaMDlEeGdGWTYwQU9faDVieXhrQV9WUDU3OENsbW9zaVR4YXhFRVRJSldJRWV3eWRXd3hnRVRRZjBCRXNMeHh3WnJRQ0otS2ZrM0ExazN2TkZIYTFjR2ljSl9pX1hFZmdSTjdLcnd0ZUgyZXpFSGZxRA?oc=5",
-       "source": "Bloomberg.com",
+       "source": "Bloomberg",
        "summary": "",
        "time": "2026-12-17T00:01:00+00:00",
-       "outlets": 5,
+       "outlets": 10,
        "tag": "Revolut",
        "new": true
       },
@@ -218,25 +218,25 @@
     {
      "items": [
       {
-       "title": "ClearScore Home Lending switches to Score as second charge sourcing goes live",
-       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMGZKQ01aaEVVOXVJVFVla3pKZDJVdGZnQVViVGh3MFB2OGxpV1FBQk5PVWRMQlZaOXlPOW4zelBQTW1qOTNnTHpwcTJlVDBHZDBFdk9KNEFBVzlSb2NaTmt4MWRwNHJnWmxRM0VhSnQyQjVyRmJPYkFwZnpJYlVkNmhxb1hvUDVONlI5VTJta3lQSkU5VTM0RktCMlFRbzZHZXRvUFl3SVM?oc=5",
-       "source": "Mortgage Soup",
+       "title": "Equifax UK and ClearScore add rental data to credit files",
+       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQlhvSGJ0ZkJGZDF1dlhWVjY3emZldVJrd0hsRlBHRC1yRUk2dFFyVXhZMEctOUloYm5LUDE5bUFZXzJqUnIxTWVMRjNydVkyT0FzSmE3dlEwYmxwNkwzdVRUM2N2eTZ2VE1lMS1zeWFrTV9Nc0RlZDZBeXloSFZFM1U2aXo3aEFhSUFKb2c0b0RSTHA3?oc=5",
+       "source": "The Fintech Times",
        "summary": "",
-       "time": "2026-12-09T11:55:08+00:00",
+       "time": "2026-12-05T08:02:02+00:00",
        "outlets": 1,
        "older": true,
        "tag": "ClearScore",
-       "new": false
+       "new": true
       },
       {
-       "title": "MONY Group: a 5.4% dividend yield could boost your income portfolio",
-       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4xUXFMekE1NHJMZDFvSTIwNlhSRFFhejBVcmZEZ2x6blVUWVlCVnRmUERyenZMYkJKNmtOZkU0ajRKdjYyZ01vT3dEb2lFWGdKVVhycVRQS1NPaEJKUl85MEtHMUV4M1dLZWtReWVyRWowYXREdXYzMFBlZGw?oc=5",
-       "source": "Yahoo Finance UK",
+       "title": "Homeowners coming off fixes in Jan could be £308 a month worse off: MoneySuperMarket",
+       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPa2pCcGlBZ0E1Sml1TngyRjhLOXRiQWdvbEFGMEtXRTMzdEdmVEtHRjJlbXhqaGNZeFFNTlAyMEpOaWRYT1NXbzE5M2l5S0QyR21RVXU5UzZIZENtZl9GdWpoaWowNVBrUXBscExLTnZxOWVBQnZNdmNFMHZuSng3MEU0VFZReUpYRXVJREU3ekpJSGVkVFdudUlQOW9sZ1V6NmJ5UVJ0YXBrRkwya0hERzBqZDJjMF9zQ0NVek1zdW8?oc=5",
+       "source": "Mortgage Strategy",
        "summary": "",
-       "time": "2026-12-13T10:30:00+00:00",
+       "time": "2026-12-17T14:57:29+00:00",
        "outlets": 1,
        "tag": "MONY Group",
-       "new": false
+       "new": true
       },
       {
        "title": "Man refused credit card for $108 post-bankruptcy debt; Experian not liable",
@@ -249,14 +249,14 @@
        "new": false
       },
       {
-       "title": "Cardiff City's Alex Robertson crowned Compare the Market's Goal Hero of the Month",
-       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYzI5VGgtZVowUmx2ZXpQNkZGVW4zTTBXWXJoNno4WEJiQkVhekJYYVBDaERpR2Y4cGhYZmhsNExoZXllYWt2cDFOTm9rb3EtNV9tVkp0Q0M2LVNvVVUwUkVGeE1fSTAya2pScUJNczVVV1YxbzlNLTg5S3loMXJ3ZXZ0ZnVEamN5Q3AtZEdCT3RMbC1nVDlNYzYtOGJCenkxU19EMmNubTJKdHhNRDN6MEd1Qmg3S1RWTUpweEg0elJ3QQ?oc=5",
-       "source": "EFL",
+       "title": "Tom Wallis exits Comparethemarket",
+       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYWNJaW9tZHAzb2pFazJvTV9kbll1QnJodkJLT2R3cVZuNjcyWndCcDBIWjdKMV9vbmlsdG9DWnlFYkw5cWhCWVdJZE95Q3pBbTZEb1BYWHNVQ3V0OXpYMEI1YWJfZkhzWlJvTExvQTlYWlVoUkFsRk9NX0FRWm1ITTBMaVdpNEF1cktUSUZmVkE2OU5SX1dYUVpCaDU0S2ot?oc=5",
+       "source": "Campaign UK",
        "summary": "",
-       "time": "2026-12-10T16:40:44+00:00",
+       "time": "2026-12-16T15:26:49+00:00",
        "outlets": 1,
        "tag": "Compare the Market",
-       "new": false
+       "new": true
       }
      ],
      "note": "No news in the last 14 days for: none",
@@ -265,15 +265,6 @@
     },
     {
      "items": [
-      {
-       "title": "Equifax UK Warns of Mortgage Affordability Crisis as 40-Year Terms Surge Among Young Borrowers",
-       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSFpEaEhaWF84eTNBR1F1cFBjY05kc2U0bkl2ZkY0RFVWYXBHSEVCV3pqV3BHd2NqaVoxT1puSnpodm5NNnN1TzNseGJXUHNlS25mV0ZJbm95UEMyUFZ0UV8zdEZZaV9xTlFsdHl4VE44UzN4MXlST2VHRzdDNEFMYWMtNDJWNXBJeURJX294WW1MNmdWSHpaT1hkT3N6dDFwVXpB?oc=5",
-       "source": "FF News",
-       "summary": "",
-       "time": "2026-12-12T05:16:42+00:00",
-       "outlets": 1,
-       "new": false
-      },
       {
        "title": "Borrower sues Equifax, Experian, Trans Union over alleged false bankruptcy marks",
        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQejdiV1NXQk11dkJfU2hUTk94Qzl2aDdocUxrRDJ6dTk4Y3Z2dklubmh4cWhURWR6UEdJeS1MaXlBazlUdkc5Y29STGVOUFVUZ0NzNU9BbWVFX0lJRXR2d3VUSG8zcDg2bFFjT2tBLWhBM1YxSjBpdmVtQUVjQ0VodWg5N2xJcHU0b09KUzVRQ0lKY0Vlc29palBXSXVBNEI3NThoenpkRVFaaERlSWhVWENXUjZzQ2FPSEhlN1BGNkVuQQ?oc=5",
@@ -291,6 +282,15 @@
        "time": "2026-12-17T06:47:44+00:00",
        "outlets": 1,
        "new": true
+      },
+      {
+       "title": "Credit freezes jump 120-fold in HK as data breach fears lift monitoring demand: TransUnion",
+       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSFlISWlNWWUyUVJfM09ra1NMQTZJaEcteVNJcGowdzZ3WjdPWUhHZXEtVEtMZmEwbEVrZUF1c1ZtZnZjeFREc1BPNlU2dklzZlBpdm1mRHdhWWM2VmRfZFRMYnVod1NQR2lkbno4MzE3ekdCemRTa01McDFFQzhDMFI2ajFfSTdGV1ZoWkpfSTBEVDZCclpKUXFHckxjdVpJeGhIT1NlWUk3RGk5ell1X1ZkTHJMMjRXdFhfTUFmSmp6a1VmN1VudFByVERyaVRnRUNXWkQ3UE1iS00?oc=5",
+       "source": "The Standard (HK)",
+       "summary": "",
+       "time": "2026-12-14T10:57:21+00:00",
+       "outlets": 1,
+       "new": false
       }
      ],
      "name": "Credit bureaus",
@@ -574,15 +574,6 @@
     {
      "items": [
       {
-       "title": "Ferrari CEO explains Fred Vasseur's exit as F1 team boss",
-       "link": "https://www.motorsport.com/f1/news/ferrari-ceo-explains-fred-vasseurs-exit-as-f1-team-boss/10883328/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-       "source": "Motorsport.com",
-       "summary": "Until two days ago, Fred Vasseur was due to be at Ferrari's annual Christmas lunch with the media on Wednesday in his usual role as team principal of the Formula 1 team. His…",
-       "time": "2026-12-16T17:24:23+00:00",
-       "outlets": 4,
-       "new": false
-      },
-      {
        "title": "Toto Wolff: 2018 is when I first believed Kimi Antonelli could win an F1 world title",
        "link": "https://www.motorsport.com/f1/news/toto-wolff-2018-is-when-i-first-believed-kimi-antonelli-could-win-an-f1-world-title/10882818/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
        "source": "Motorsport.com",
@@ -599,6 +590,15 @@
        "time": "2026-12-15T14:13:12+00:00",
        "outlets": 2,
        "new": false
+      },
+      {
+       "title": "Ferrari want 'confident humility' from new team boss",
+       "link": "https://www.bbc.co.uk/sport/formula1/articles/cq1433epmm2zo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Sport",
+       "summary": "Ferrari chief executive officer Benedetto Vigna outlines the qualities he would want the next team principal to have.",
+       "time": "2026-12-17T11:55:07+00:00",
+       "outlets": 3,
+       "new": true
       }
      ],
      "next": null,
@@ -684,7 +684,7 @@
    "name": "4. Short-term interests",
    "blocks": [
     {
-     "updated": "2026-12-17T13:43+00:00",
+     "updated": "2026-12-17T19:16+00:00",
      "items": [
       {
        "id": "smeg-klf03",
@@ -705,7 +705,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-17T13:43+00:00",
+       "checked": "2026-12-17T19:16+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 109.48,
@@ -740,19 +740,17 @@
        "note": "Cyclescheme certificate ready by 20 Feb 2027 - deals before then are the priority. Only Cyclescheme retailers are checked (Brompton direct, Condor Cycles); used bikes can't be watched automatically.",
        "link": "https://www.condorcycles.com/collections/brompton-p-line-bikes",
        "best": {
-        "retailer": "Brompton",
+        "retailer": "Condor Cycles",
         "price": 2399.0,
         "was": null,
         "delivery": "delivery: see checkout",
-        "link": "https://www.brompton.com/p/1845/p-line-4-speed-v2-uk",
-        "detail": "P Line - 4-speed | Brompton UK"
+        "link": "https://www.condorcycles.com/products/brompton-p-line-v2-folding-bike-4-speed",
+        "detail": "Brompton P Line V2 Folding Bike - 4-Speed"
        },
        "hits": [],
-       "blocked": [
-        "Condor Cycles"
-       ],
+       "blocked": [],
        "errors": [],
-       "checked": "2026-12-17T13:43+00:00",
+       "checked": "2026-12-17T19:16+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 2399.0,
@@ -792,7 +790,7 @@
         "Reiss"
        ],
        "errors": [],
-       "checked": "2026-12-17T13:43+00:00",
+       "checked": "2026-12-17T19:16+00:00",
        "alerted_price": null,
        "history": {}
       },
@@ -815,7 +813,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-17T13:43+00:00",
+       "checked": "2026-12-17T19:16+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 60.0,
@@ -866,22 +864,22 @@
        "new": false
       },
       {
-       "title": "UK Gilts in Focus Ahead of Bank of England Rate Decision",
-       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVWtKS0xDcEtaVmtmOFhwTGNXNTRYV1ViSm13cGNYYXI2Qmtsank3dU5lY25rc1NOdEFVWVZYSEJNR2VTSnFMNXpoZXBwUURHa2FoRy0tUHgyRFNzVUdfQVlJWXJUOHRxSXY3cnQ5WEJyelp1NlJxVzkwckNpb0UyQVUxbC1UYVpRRTRBcElrTVFmM2R2ck1idHk1UEVkNUZQaFJVZHp6bWpqeFJuUk44?oc=5",
-       "source": "Bloomberg.com",
+       "title": "FTSE 100 Rises 100 Points as Bank of England Holds Rates at 4%",
+       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPT1FPZGZlbVpKMFoxVXY2bWp5ekoyOHV0bm1rdkNpRlgyZU9kMEQ4clFfSDJLQjNhZDNwVmwybU9NdnE1QjgyU0s0VXBBUnhHdktucnYtdVloWnNuWDRNOHgwTVUxckNfcmlMdjhtTlJHazZYd2xKWHdxYlZoLWZhTVNPMlJhWkNZR1pLaVB3U19sVFE?oc=5",
+       "source": "Share Talk",
        "summary": "",
-       "time": "2026-12-17T07:33:05+00:00",
-       "outlets": 2,
+       "time": "2026-12-17T17:51:50+00:00",
+       "outlets": 3,
        "new": true
       },
       {
-       "title": "MARKETS LIVE: FTSE 100 extends losses as retailers and defence stocks come under pressure",
-       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTHZlemNTWldwZG4zV1VaVV9HNlJiellUdHFOOE9MbWs3T1d6VTN0cF92cmFPWi1PbU52SDZxamJhVGE5U0tWc1ZUdUxjRFZpS2RWblUwWVhPU1NOUk45N05jZFctelcwZXFvd2l5cDZoVUxDdmc4V3F6d0lMcURQbjBrU1VBclU?oc=5",
-       "source": "Yahoo Finance UK",
+       "title": "UK Gilts in Focus Ahead of Bank of England Rate Decision",
+       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVWtKS0xDcEtaVmtmOFhwTGNXNTRYV1ViSm13cGNYYXI2Qmtsank3dU5lY25rc1NOdEFVWVZYSEJNR2VTSnFMNXpoZXBwUURHa2FoRy0tUHgyRFNzVUdfQVlJWXJUOHRxSXY3cnQ5WEJyelp1NlJxVzkwckNpb0UyQVUxbC1UYVpRRTRBcElrTVFmM2R2ck1idHk1UEVkNUZQaFJVZHp6bWpqeFJuUk44?oc=5",
+       "source": "Bloomberg",
        "summary": "",
-       "time": "2026-12-16T07:21:00+00:00",
+       "time": "2026-12-17T07:33:05+00:00",
        "outlets": 1,
-       "new": false
+       "new": true
       }
      ],
      "name": "Markets",
@@ -1800,14 +1798,14 @@
  "briefing": {
   "date": "2026-12-17",
   "bullets": [
+   "Revolut Rolls Out UK Credit Cards in Bid to Broaden Offering (Bloomberg)",
    "Monzo valuation jumps to €8.65bn after fresh funding round (Irish Independent)",
-   "Revolut Rolls Out UK Credit Cards in Bid to Broaden Offering (Bloomberg.com)",
-   "Ferrari CEO explains Fred Vasseur's exit as F1 team boss (Motorsport.com)",
-   "FCA confirms changes to help widen access to home ownership (FCA)",
-   "AI needs public trust to make a profit, Bank of England's Bailey says (Reuters)"
+   "AI needs public trust to make a profit, Bank of England's Bailey says (Reuters)",
+   "Ferrari want 'confident humility' from new team boss (BBC Sport)",
+   "FTSE 100 Rises 100 Points as Bank of England Holds Rates at 4% (Share Talk)"
   ],
   "by": "headlines",
-  "made": "2026-12-17T14:34+00:00"
+  "made": "2026-12-17T19:16+00:00"
  },
  "recap": null
 }
