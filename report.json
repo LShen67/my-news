@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-17T13:43+00:00",
+ "updated": "2026-12-17T13:51+00:00",
  "sections": [
   {
    "name": "1. AI and credit news",
@@ -481,7 +481,7 @@
     },
     {
      "items": [],
-     "checked": "2026-12-16",
+     "checked": "2026-12-17",
      "name": "Property sold: Maunsel Street & Nottingham One",
      "type": "sales"
     },
@@ -1448,26 +1448,6 @@
        "new": false
       },
       {
-       "title": "Why Strong Candidates Fail Behavioral Interviews",
-       "link": "https://levelupwithethanevans.substack.com/p/why-strong-candidates-fail-behavioral",
-       "source": "Level Up Newsletter",
-       "summary": "And How to Fix It as a Hiring Manager and as a Candidate",
-       "time": "2026-12-17T13:31:45+00:00",
-       "mins": 12,
-       "outlets": 1,
-       "new": true
-      },
-      {
-       "title": "Community Resources",
-       "link": "https://levelupwithethanevans.substack.com/p/community-resources",
-       "source": "Level Up Newsletter",
-       "summary": "Level Up Members exclusive events, news, and resources.",
-       "time": "2026-12-16T23:39:18+00:00",
-       "mins": 1,
-       "outlets": 1,
-       "new": true
-      },
-      {
        "title": "PS26/30: Mortgage rule review – supporting first-time buyers and underserved consumers",
        "link": "https://www.fca.org.uk/publications/policy-statements/ps26-30-mortgage-rule-review-supporting-first-time-buyers-underserved-consumers",
        "source": "FCA",
@@ -1827,7 +1807,7 @@
    "AI needs public trust to make a profit, Bank of England's Bailey says (Reuters)"
   ],
   "by": "headlines",
-  "made": "2026-12-17T13:43+00:00"
+  "made": "2026-12-17T13:51+00:00"
  },
  "recap": null
 }
