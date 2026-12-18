@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-18T22:41+00:00",
+ "updated": "2026-12-18T23:01+00:00",
  "sections": [
   {
    "name": "1. AI and credit news",
@@ -591,13 +591,8 @@
        "new": false
       }
      ],
-     "next": null,
      "standing": {
       "text": "Drivers' standings after round 23: 1. Antonelli 442 · 2. Verstappen 341 · 3. Russell 294"
-     },
-     "last": {
-      "text": "Last race: Abu Dhabi Grand Prix – 1. Verstappen 2. Piastri 3. Antonelli",
-      "date": "2026-12-06"
      },
      "videos": [
       {
@@ -1794,7 +1789,7 @@
    "AI needs public trust to make a profit, Bank of England's Bailey says (Reuters)"
   ],
   "by": "headlines",
-  "made": "2026-12-18T22:41+00:00"
+  "made": "2026-12-18T23:01+00:00"
  },
  "recap": null
 }
