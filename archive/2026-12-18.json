@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-18T19:13+00:00",
+ "updated": "2026-12-18T21:25+00:00",
  "sections": [
   {
    "name": "1. AI and credit news",
@@ -339,14 +339,15 @@
      "type": "feed"
     },
     {
-     "rate": 4.496,
+     "rate": 4.473,
      "date": "2026-12-17",
-     "change_day_bp": 3.1,
-     "change_month_bp": -26.8,
+     "change_day_bp": 0.5,
+     "change_month_bp": -25.0,
      "month_start": "2026-12-01",
-     "source": "Bank of England UK OIS (SONIA) spot curve, 2-year point",
+     "years": 1.5,
+     "source": "Bank of England UK OIS (SONIA) spot curve, 1.5-year point",
      "link": "https://www.bankofengland.co.uk/statistics/yield-curves",
-     "name": "2-year swap rate",
+     "name": "1.5-year swap rate",
      "type": "swap"
     },
     {
@@ -399,6 +400,15 @@
     {
      "items": [
       {
+       "title": "Oxford Street expects pedestrianisation boost to ‘Super Saturday’ Christmas shopping",
+       "link": "https://www.standard.co.uk/news/london/super-saturday-oxford-street-christmas-shopping-b1309592.html",
+       "source": "Evening Standard",
+       "summary": "The newly pedestrianised street will face its biggest test as thousands descend on the West End to snap up last-minute gifts",
+       "time": "2026-12-18T20:00:22+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "Westminster Council blocked from raising council tax above five per cent",
        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVnBONU5jNG8yak5uQktkeFlUTWtwUndUMVhXLUZuaWJyNDlWRTU0c2kyZW9DVXlWQ1poRF9vc25CenVhWTVleTQxZG5Yb1N5SFQwcDBVeDNpanJoVXptM0duU2VWZlBEeXRNblpsb2tCY2Q1dDJMdXlpWXA4RHpHTnVFUFI3M0hZZWNsUjhkaWUyTzBlT0ZJX0NxQXByQXVVMHQwYXhhUEhPTVQwVjkw?oc=5",
        "source": "The Fitzrovia News",
@@ -423,7 +433,8 @@
        "summary": "Veeraswamy has lost its legal bid to renew its lease and must now leave its Regent Street home.",
        "time": "2026-12-18T19:12:35+00:00",
        "outlets": 1,
-       "new": true
+       "new": true,
+       "earlier": true
       }
      ],
      "name": "Westminster",
@@ -703,7 +714,7 @@
    "name": "4. Short-term interests",
    "blocks": [
     {
-     "updated": "2026-12-18T18:44+00:00",
+     "updated": "2026-12-18T21:25+00:00",
      "items": [
       {
        "id": "smeg-klf03",
@@ -724,7 +735,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-18T18:44+00:00",
+       "checked": "2026-12-18T21:25+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 109.48,
@@ -770,7 +781,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-18T18:44+00:00",
+       "checked": "2026-12-18T21:25+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 2399.0,
@@ -811,7 +822,7 @@
         "Reiss"
        ],
        "errors": [],
-       "checked": "2026-12-18T18:44+00:00",
+       "checked": "2026-12-18T21:25+00:00",
        "alerted_price": null,
        "history": {}
       },
@@ -834,7 +845,7 @@
        "hits": [],
        "blocked": [],
        "errors": [],
-       "checked": "2026-12-18T18:44+00:00",
+       "checked": "2026-12-18T21:25+00:00",
        "alerted_price": null,
        "history": {
         "2026-11-30": 60.0,
@@ -1857,7 +1868,7 @@
    "Equifax fined £781,000 for giving unregulated overseas firm access to UK consumer data (Mortgage Solutions)"
   ],
   "by": "headlines",
-  "made": "2026-12-18T19:13+00:00"
+  "made": "2026-12-18T21:25+00:00"
  },
  "recap": null
 }
