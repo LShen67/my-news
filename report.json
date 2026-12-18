@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-18T13:17+00:00",
+ "updated": "2026-12-18T13:27+00:00",
  "sections": [
   {
    "name": "1. AI and credit news",
@@ -1196,65 +1196,65 @@
        "date": "2026-12-09"
       },
       {
-       "title": "Claude Duet: Work has a new rhythm",
-       "link": "https://www.youtube.com/watch?v=EGV79NQS7O0",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-12-10",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=EGV79NQS7O0",
+       "source": "Claude on YouTube",
+       "title": "Claude Duet: Work has a new rhythm",
        "video": true,
        "views": 3484269
       },
       {
-       "title": "Claude Code Review, explained",
-       "link": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
-       "kind": "",
-       "source": "Claude on YouTube · Building with Claude",
        "date": "2026-12-10",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
+       "source": "Claude on YouTube · Building with Claude",
+       "title": "Claude Code Review, explained",
        "video": true,
        "views": 696064
       },
       {
-       "title": "Hill climbing with Claude Code",
-       "link": "https://www.youtube.com/watch?v=rjI-Xieb9v8",
-       "kind": "",
-       "source": "Claude on YouTube · Building with Claude",
        "date": "2026-12-15",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=rjI-Xieb9v8",
+       "source": "Claude on YouTube · Building with Claude",
+       "title": "Hill climbing with Claude Code",
        "video": true,
        "views": 445232
       },
       {
-       "title": "How to get the most out of Claude Duet",
-       "link": "https://www.youtube.com/watch?v=GdhaI9s6Unc",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-12-12",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=GdhaI9s6Unc",
+       "source": "Claude on YouTube",
+       "title": "How to get the most out of Claude Duet",
        "video": true,
        "views": 346229
       },
       {
-       "title": "Introducing Claude Conjectures",
-       "link": "https://www.youtube.com/watch?v=1tyywaRhWck",
-       "kind": "",
-       "source": "Anthropic on YouTube",
        "date": "2026-12-17",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=1tyywaRhWck",
+       "source": "Anthropic on YouTube",
+       "title": "Introducing Claude Conjectures",
        "video": true,
        "views": 185281
       },
       {
-       "title": "How Harvey counts on Claude to reason like a lawyer",
-       "link": "https://www.youtube.com/watch?v=AODgOqW4DGw",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-12-14",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=AODgOqW4DGw",
+       "source": "Claude on YouTube",
+       "title": "How Harvey counts on Claude to reason like a lawyer",
        "video": true,
        "views": 149554
       },
       {
-       "title": "A day with Claude Duet",
-       "link": "https://www.youtube.com/watch?v=0vH2F5fSEbI",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-12-16",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=0vH2F5fSEbI",
+       "source": "Claude on YouTube",
+       "title": "A day with Claude Duet",
        "video": true,
        "views": 14021
       }
@@ -1807,7 +1807,7 @@
    "UK Stock Market Today: London Stock Trading Higher with FTSE 100 Rises 0.23% & FTSE 250 Up 0.21% as Investors Assess UK Inflation & BoE Interest Rate – Check Top Gainers, Losers and Market Trends (The Sunday Guardian)"
   ],
   "by": "headlines",
-  "made": "2026-12-18T13:17+00:00"
+  "made": "2026-12-18T13:27+00:00"
  },
  "recap": null
 }
