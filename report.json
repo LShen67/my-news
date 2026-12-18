@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-18T21:25+00:00",
+ "updated": "2026-12-18T22:41+00:00",
  "sections": [
   {
    "name": "1. AI and credit news",
@@ -56,12 +56,21 @@
     {
      "items": [
       {
+       "title": "FCA Fines Equifax £781,000 Over Unauthorized Overseas Access to UK Consumer Credit Data",
+       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONDhZSXdTSk5PM1hYdWxPRzVFNUNrRzlyMUJJN2dXTndsVmRRREdVbmlLUXM5VDViOWpZUk4yQldrTk1SMlVqWm52LW43LXNSQWJzU1NBbmhCaEI1Sjlyd2VIWXZhZzZqQXE0OXc2a0dCZHhsbS1yZTEzN1JObFFwa1h2LTVrYS04dVZmRzZtaG1hTlBYcWpDZ0tpREpMd2paZmxpck0wVQ?oc=5",
+       "source": "FF News",
+       "summary": "",
+       "time": "2026-12-18T14:06:45+00:00",
+       "outlets": 4,
+       "new": true
+      },
+      {
        "title": "FCA fines Equifax £781,000 over failures to protect consumer credit data",
        "link": "https://www.fca.org.uk/news/press-releases/fca-fines-equifax-failures-protect-consumer-credit-data",
        "source": "FCA",
        "summary": "The FCA has fined Equifax Limited (Equifax) £781,000 after it gave an unregulated overseas firm access to UK consumers’ data when it should not have had access. Equifax is a…",
        "time": "2026-12-18T11:27:00+00:00",
-       "outlets": 6,
+       "outlets": 3,
        "new": true
       },
       {
@@ -70,15 +79,6 @@
        "source": "Financial Conduct Authority | FCA",
        "summary": "",
        "time": "2026-12-15T07:01:32+00:00",
-       "outlets": 2,
-       "new": false
-      },
-      {
-       "title": "FCA confirms changes to help widen access to home ownership",
-       "link": "https://www.fca.org.uk/news/press-releases/fca-confirms-changes-help-widen-access-home-ownership",
-       "source": "FCA",
-       "summary": "Lenders will have more flexibility to help first time buyers, older borrowers and the self-employed get on the housing ladder, as part of a raft of changes confirmed by the FCA.…",
-       "time": "2026-12-17T09:06:00+00:00",
        "outlets": 2,
        "new": false
       }
@@ -124,7 +124,7 @@
        "source": "Bloomberg.com",
        "summary": "",
        "time": "2026-12-17T09:28:54+00:00",
-       "outlets": 16,
+       "outlets": 12,
        "tag": "Revolut",
        "new": false
       },
@@ -255,31 +255,31 @@
     {
      "items": [
       {
-       "title": "Equifax fined £781,000 for giving unregulated overseas firm access to UK consumer data",
-       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNXc4cHVsV0RJNjd1Q2pENkdvdEV0SGpOaEg1cldBUDFZVEpaVjJVVldpaXhPTEZPWlA2c2Y1U3I1VERDYjVGRV9lSGczM1JxMTBCTzNuaGtwT1FvNGU0NjMzZzVZYUdOYm9ZTlhiNnltOXdqZUNWekhjZjQyb3lCdXRHZ2I2RkVxRXhTZHF2YVplYl9vVnBHbkdmN1R1X3ZnMGZZWFdydjYzYlR2M0V6SWx2Wk1yQ3FlR2o1eWw1LWkzVkcxTlE4LU5SZVlOT1VZaDN2Y2Vna3ZZRV96TV9V?oc=5",
-       "source": "Mortgage Solutions",
-       "summary": "",
-       "time": "2026-12-18T17:41:04+00:00",
-       "outlets": 4,
-       "new": true
-      },
-      {
        "title": "Equifax fined £781,000 after being tricked into sharing UK data",
        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQM0dlYnJVQV92NG1lMUdyV3A4WG9UYzlSWkk5czF1clo4UTU2SVJmb2h5SnJfdHRlMG1kdG9uYzNrUkh0am5wMFh6eGgyT01OTmFFMHBlNzhWZE9WY3JHVktrZC1HNmQ1LWtiY3BEbDFUQTBCNjZUM0RfWnZhbnlVaXJUOHNRM3hGUER0dEZOSE41T0JiemE3eVVBXzQ4cVNWbXJhQ1NEQUZGMC1QLUMtRlNhaUItTkdTMWNNMW13RVNmZDEwdGlyXzBSOA?oc=5",
        "source": "The Times",
        "summary": "",
        "time": "2026-12-18T16:32:57+00:00",
-       "outlets": 1,
+       "outlets": 2,
        "new": true
       },
       {
-       "title": "Phone financing becomes Gen Z’s first credit step, says TransUnion CIBIL CEO Bhavesh Jain",
-       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbFFBWGxtb1ZkU0EtSU1HcEszZ3haVXkxck9hV2JqMlFGN1VEWnBlQzZ0UXFZd0k4WHRTYnhvWFpiMXNoSGpNS3ROdmdiYkJrTzc2OVpTNVdMeUs4eHhoY2U3WWt2em1LZ2M3YXd3a0czZWkxRU1LUVA3TG1nZnVwY21mUWpfYWtaU2lXbmpESTJkcjYxbDdSSlg4UkVRaEt0MXFNcmQyQ2pvWmh6dTRUdjczQTdxS18zdkszM082RFF5ZlZmZUJv0gHMAUFVX3lxTE5GY3NHMkRURGoyN3JrLXFIR1Jqa3p3eFJKOWNNalREYm1EbkdmTVJ2V0xfRzUzeW1xam40LUxOSDRVaWRGSTctREFOSEtRQ19jNC1NOE1XekxKRjlDbjlJLVBfYjVtNjNjSHF2UWRadGtMdVMwZGtlMW4xRWFERHA2dm1IanBMdVpsN050UnNyTl9EZk0tV0w4S1EyTFJ4eUpZd0taQVdDLXdhQ1VHbGJQdTd2Nl9HcUs1QVhzR1dHMTNMMlUzWHE4aFFwYw?oc=5",
-       "source": "CNBC TV18",
+       "title": "Equifax fined for giving unregulated overseas firm access to consumer records",
+       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdl8tQjI3ZEk1Z3dQTUlHZ3BXd2YyVkRaR0lLNGF6ZmRZdEQyZjZYZFZ2S04tWkJ0OTdCMUJDeWZLbTdldDM5ZFlYWmJJdHhQOVkyQU5DY3dUSmJubzU4MUhmN25KUlRyT3Z3YkFCdGxpaFNtUndFS19LUjBzZEgxdG81emFicWVNbnJ3?oc=5",
+       "source": "London Evening Standard",
        "summary": "",
-       "time": "2026-12-17T06:47:44+00:00",
+       "time": "2026-12-18T14:18:22+00:00",
+       "outlets": 2,
+       "new": true
+      },
+      {
+       "title": "Experian and Mitek Systems Join Forces to Advance Age Assurance for Digital Compliance",
+       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNEczWDdpczNQRDhYWE1vRnRTQkxWUG02RTVvVlJEZ1g0eDdVSzJrTVpYWDN1bmpfcTEyWnhKemVmeHJIREF6THlqdWxiRGNHMzJxNm9kZXhzcjc5ZzUtend0cXV5TVJ4a0hBbVQyOWQ1RWF3R1IwNGNUbk82MV9KS0RwenVsWDRwVlNGa0YxNTg0M3RUSEM1c2VIQUN3U1FXcXlJbnJYN083SUdNOWFxeTcycHE?oc=5",
+       "source": "Financial IT",
+       "summary": "",
+       "time": "2026-12-18T16:31:27+00:00",
        "outlets": 1,
-       "new": false
+       "new": true
       }
      ],
      "name": "Credit bureaus",
@@ -306,12 +306,12 @@
        "new": false
       },
       {
-       "title": "TrueLayer Brings Open Banking to Claude",
-       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4UWdjRnBVNENLQ3NoVkFvOVE5R0xNZWNRdnhNR0VFWTRaOW1FaGNCX3BhWVlHTzk3aEFfYVBSOF81MkY5alo5cXhmRjRqX1ZLVmhQQXowM1pjTUJGZjFFZHJ5STIzdDBacnM5a1JB?oc=5",
-       "source": "Finovate",
+       "title": "Mastercard and PaidBy set sights on mass adoption of cross-border Pay by Bank",
+       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQX1cycEgyVGpPYktmUlRpN2hXVWFUWm9hTHZGM2wwRFF5aWNTSDBjeUZjTGZFSGN6NmgyY3l2a2hrSzZIZWhqYVlVTXhlR2lqazJzbGVtMUR6M2RYMDRVNnd1ekltUzdVTlVJYVloQnpqejR3T0JKRTRjNHgxSjhsakM4MWowdGpPdEJONElpNGVQOEtaZVZGOXNnRWJEdjJnMExfdkF5QXRKcUNqRFluS3RxY0lTQQ?oc=5",
+       "source": "Open Banking Expo",
        "summary": "",
-       "time": "2026-12-11T22:00:58+00:00",
-       "outlets": 2,
+       "time": "2026-12-16T13:12:25+00:00",
+       "outlets": 1,
        "new": false
       }
      ],
@@ -380,6 +380,15 @@
     {
      "items": [
       {
+       "title": "Net Zero: Westminster council SCRAPS climate agenda and refuses to set new targets | GB News coverage analysed",
+       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5IazdfNm9FcUYyWXhVRTRRY3h3a2NzZmExa2VLTW1TcHpDeWt3RFhCOGNhM0lmdFBrWklnT3VFRmo3dWl6S1lEbHZJem03NzZYWEF0QjZ1YmN2TU4yNkJ2NE1wSjlBSmR6VER4YkxzYVpuTHVjQ1hnSE8zRHJGVlE?oc=5",
+       "source": "NewsCord",
+       "summary": "",
+       "time": "2026-12-18T19:38:54+00:00",
+       "outlets": 2,
+       "new": true
+      },
+      {
        "title": "Oxford Street expects pedestrianisation boost to ‘Super Saturday’ Christmas shopping",
        "link": "https://www.standard.co.uk/news/london/super-saturday-oxford-street-christmas-shopping-b1309592.html",
        "source": "Evening Standard",
@@ -396,15 +405,6 @@
        "time": "2026-12-18T11:48:55+00:00",
        "outlets": 1,
        "new": true
-      },
-      {
-       "title": "Westminster Council backs new community energy co-operative to launch in 2027",
-       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdTJRVUdaWktUbXAwLWlSYVNFeGVPVldtN2ZSQ2FOVUxvcHo1bXhaQ2hONkRLaDZYMDQ3TGdWdDc3MFhycEhSampESmttMDE4Mlc0aDlJNlp2RVlMbXotSHozeWxLd1JjSkxYWnFzZkc4QUkxdEJuNF9aWDMwVWpYTDgxTGxqc2Q2ZFJ2WFllSjVuXzBKZDJTQmZLd2hsTXVtcHlwNG5ZVmk1bGJpT2FnSWRXYWo1Zw?oc=5",
-       "source": "The Fitzrovia News",
-       "summary": "",
-       "time": "2026-12-17T09:17:15+00:00",
-       "outlets": 1,
-       "new": false
       }
      ],
      "name": "Westminster",
@@ -651,20 +651,6 @@
       "text": "Last: Fulham 0–2 Brentford (Lost)",
       "date": "2026-12-12"
      },
-     "videos": [
-      {
-       "title": "Derby Day Defeat | Fulham 0-2 Brentford | Premier League Highlights",
-       "link": "https://www.youtube.com/watch?v=BA1TEAcJRaE",
-       "time": "2026-12-12T22:00:06+00:00",
-       "channel": "Fulham FC"
-      }
-     ],
-     "video": {
-      "title": "Derby Day Defeat | Fulham 0-2 Brentford | Premier League Highlights",
-      "link": "https://www.youtube.com/watch?v=BA1TEAcJRaE",
-      "time": "2026-12-12T22:00:06+00:00",
-      "channel": "Fulham FC"
-     },
      "name": "Fulham (men's team)",
      "type": "feed"
     }
@@ -848,21 +834,21 @@
     {
      "items": [
       {
-       "title": "FTSE 100 falls 1% ahead of BoE rate decision",
-       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVFFRMmJrLU9zVHNvUHZaaG5yZndBR1hvaXBEYk1KODRDc3pKQWpRX2taU0s5TERKc0ZqTGlTd01Ea1BUU3pKRENBN2pabGF6OUhkWVMxNl9vT2VzWWItTmZTMHNhQXN3Z1VhU1hHejJtekFGTHNvSjg1SDhjSXNRMlZFQVk0TFc1Z0k4U1k5T25uWXhUYmM4elpRWVlRaFoxWXZCeHNkWmtLUDJBaVE?oc=5",
-       "source": "Reuters",
+       "title": "London’s FTSE 100 climbs Thursday after Bank of England hold rates steady",
+       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQT1V1TkdjWXluWGR3ZTQzX1dhMlR1TUxrOFdOY21sOXlRSlh5NGZPdHdMQkxLOWpEeEo0QXhLOEV3N3J5MmkwT1JWZG0ySTJvT1FOcnVQR2NYdWNuZ1pPWDI3U1E3c0h6SFZibEM2RGx2c3N1NkNOQ0R1V3pVUGdOSVlBQWhkMnVRb1VYaWhOR05OdV9XR2U2QWpHRmFyalllMi1pLU9Sdw?oc=5",
+       "source": "Yahoo Finance",
        "summary": "",
-       "time": "2026-12-16T17:26:09+00:00",
-       "outlets": 7,
+       "time": "2026-12-17T08:56:26+00:00",
+       "outlets": 5,
        "new": false
       },
       {
-       "title": "UK Stock Market Today: FTSE 100 Futures Rise On Global Tech And Growth Rebound",
-       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOT2p0dkpTbHZRWDlmT3RzQTY3VEJUbDE1NHBJSEswTnozTkFmUWxMMG1lSW9FZmVhRzVIcHRUMEcwS0FnbHZIamRYUmM2TjhXQndMWm01dEFSdm93a3Z6M1N1aTVUcFRrS3ExeVMwOE1KcFVOUFFhaDZaZTVPZEgxMW1iV09GenBFRmhDZUp5c01Dem5TLWc?oc=5",
-       "source": "Yahoo Finance",
+       "title": "FTSE 100 Rises 89 Points as Oil Stocks Lift London Market",
+       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRzUzSnhoRDFjemMxcy14dEhwMUVWVlhoSmU2U2FIamxlQktxd3JQUFlIYmo4aXdUUm52RWdoRm11eFF1WG9xcmdOSUw4Z1djVVRHRWpSYXVXQlBucE9JOEg2X0VRU1JSVW9DcVoxN0FMbGRvZFJGaTNRU1RBTnotUU11Q193T2NMTDdzelp3?oc=5",
+       "source": "Share Talk",
        "summary": "",
-       "time": "2026-12-18T07:14:00+00:00",
-       "outlets": 4,
+       "time": "2026-12-18T18:19:13+00:00",
+       "outlets": 3,
        "new": true
       },
       {
@@ -1801,14 +1787,14 @@
  "briefing": {
   "date": "2026-12-18",
   "bullets": [
-   "Revolut Rolls Out UK Credit Cards in Bid to Broaden Offering (Bloomberg.com)",
    "Monzo valuation jumps to €8.65bn after fresh funding round (Irish Independent)",
-   "FTSE 100 falls 1% ahead of BoE rate decision (Reuters)",
-   "FCA fines Equifax £781,000 over failures to protect consumer credit data (FCA)",
-   "Equifax fined £781,000 for giving unregulated overseas firm access to UK consumer data (Mortgage Solutions)"
+   "Revolut Rolls Out UK Credit Cards in Bid to Broaden Offering (Bloomberg.com)",
+   "London’s FTSE 100 climbs Thursday after Bank of England hold rates steady (Yahoo Finance)",
+   "FCA Fines Equifax £781,000 Over Unauthorized Overseas Access to UK Consumer Credit Data (FF News)",
+   "AI needs public trust to make a profit, Bank of England's Bailey says (Reuters)"
   ],
   "by": "headlines",
-  "made": "2026-12-18T21:25+00:00"
+  "made": "2026-12-18T22:41+00:00"
  },
  "recap": null
 }
