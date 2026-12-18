@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-18T18:45+00:00",
+ "updated": "2026-12-18T19:13+00:00",
  "sections": [
   {
    "name": "1. AI and credit news",
@@ -401,7 +401,7 @@
        "link": "https://www.bbc.co.uk/news/articles/c6j4rrrjq4p4o?at_medium=RSS&at_campaign=rss",
        "source": "BBC News",
        "summary": "Veeraswamy has lost its legal bid to renew its lease and must now leave its Regent Street home.",
-       "time": "2026-12-18T12:26:30+00:00",
+       "time": "2026-12-18T19:12:35+00:00",
        "outlets": 1,
        "new": true
       }
@@ -1807,7 +1807,7 @@
    "Equifax fined £781,000 for giving unregulated overseas firm access to UK consumer data (Mortgage Solutions)"
   ],
   "by": "headlines",
-  "made": "2026-12-18T18:45+00:00"
+  "made": "2026-12-18T19:13+00:00"
  },
  "recap": null
 }
