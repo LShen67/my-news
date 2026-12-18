@@ -2,7 +2,7 @@
 """Build report.json for the consumer credit market report from report_config.json.
 
 Sources: publishers' RSS feeds (FCA, BBC Sport), Google News search RSS, the Bank of
-England OIS spot curve (2-year rate) and the Family board's Land Registry sales file.
+England OIS spot curve (1.5-year rate) and the Family board's Land Registry sales file.
 """
 import base64
 import gzip
@@ -509,7 +509,8 @@ def block_companies(b):
 
 
 def block_swap(b):
-    """2-year rate from the Bank of England's UK OIS (SONIA) spot curve."""
+    """The swap rate at "years" (default 2; 1.5 now) from the Bank of England's UK OIS (SONIA) spot curve (0.5-year steps)."""
+    term = float(b.get("years", 2))
     import openpyxl
     z = zipfile.ZipFile(io.BytesIO(fetch(
         "https://www.bankofengland.co.uk/-/media/boe/files/statistics/yield-curves/latest-yield-curve-data.zip", 90)))
@@ -517,7 +518,7 @@ def block_swap(b):
     ws = openpyxl.load_workbook(io.BytesIO(z.read(name)), read_only=True, data_only=True)["4. spot curve"]
     rows = list(ws.iter_rows(values_only=True))
     years = next(r for r in rows if r and r[0] == "years:")
-    col = [i for i, v in enumerate(years) if isinstance(v, (int, float)) and abs(v - 2) < 1e-6][0]
+    col = [i for i, v in enumerate(years) if isinstance(v, (int, float)) and abs(v - term) < 1e-6][0]
     pts = [(r[0].date().isoformat(), float(r[col])) for r in rows
            if r and isinstance(r[0], datetime) and isinstance(r[col], (int, float))]
     pts.sort()
@@ -527,7 +528,7 @@ def block_swap(b):
     return {"rate": round(last[1], 3), "date": last[0],
             "change_day_bp": round((last[1] - prev[1]) * 100, 1) if prev else None,
             "change_month_bp": round((last[1] - first[1]) * 100, 1), "month_start": first[0],
-            "source": "Bank of England UK OIS (SONIA) spot curve, 2-year point",
+            "years": term, "source": "Bank of England UK OIS (SONIA) spot curve, %g-year point" % term,
             "link": "https://www.bankofengland.co.uk/statistics/yield-curves"}
 
 

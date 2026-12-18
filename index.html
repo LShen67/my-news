@@ -928,7 +928,7 @@
     if (b.type === 'swap') {
       h += '<p><span class="figure">' + b.rate.toFixed(2) + '%</span>' +
         '<span class="chg ' + (b.change_day_bp > 0 ? 'up' : b.change_day_bp < 0 ? 'down' : '') + '">' + bp(b.change_day_bp) + ' on the day</span></p>' +
-        '<p class="note">' + day(b.date) + ' close · ' + bp(b.change_month_bp) + ' since ' + day(b.month_start) + '<br>2-year point of the <a href="' + esc(b.link) + '" target="_blank" rel="noopener">Bank of England SONIA (OIS) curve</a>, published a day or two after the close.</p>';
+        '<p class="note">' + day(b.date) + ' close · ' + bp(b.change_month_bp) + ' since ' + day(b.month_start) + '<br>' + (b.years || 2) + '-year point of the <a href="' + esc(b.link) + '" target="_blank" rel="noopener">Bank of England SONIA (OIS) curve</a>, published a day or two after the close.</p>';
     } else if (b.type === 'economy') {
       h += '<table class="etf">';
       for (var ec = 0; ec < b.rows.length; ec++) {
@@ -1442,7 +1442,7 @@
     var hits = 0;
     if (watch) { for (var w = 0; w < (watch.items || []).length; w++) { if (watch.items[w].hits && watch.items[w].hits.length) { hits++; } } }
     $('glance').innerHTML =
-      (swap ? glanceCard('glSwap', swapSec, swap.rate.toFixed(2) + '%', '2-yr swap · ' + bp(swap.change_day_bp)) : '') +
+      (swap ? glanceCard('glSwap', swapSec, swap.rate.toFixed(2) + '%', (swap.years || 2) + '-yr swap · ' + bp(swap.change_day_bp)) : '') +
       glanceCard('glPf', moneySec || '#', '…', 'Portfolio today') +
       glanceCard('glNew', newSec || '#sec0', String(newCount), newCount === 1 ? 'new story' : 'new stories') +
       (watch ? glanceCard('glWatch', watchSec, hits ? hits + ' hit' : 'None', 'Price alerts') : '');

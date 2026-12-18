@@ -787,8 +787,9 @@
           "uk_only": true
         },
         {
-          "name": "2-year swap rate",
-          "type": "swap"
+          "name": "1.5-year swap rate",
+          "type": "swap",
+          "years": 1.5
         },
         {
           "name": "UK economy",
