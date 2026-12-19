@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-19T12:43+00:00",
+ "updated": "2026-12-19T12:50+00:00",
  "sections": [
   {
    "name": "1. AI and credit news",
@@ -480,7 +480,7 @@
     },
     {
      "items": [],
-     "checked": "2026-12-17",
+     "checked": "2026-12-19",
      "name": "Property sold: Maunsel Street & Nottingham One",
      "type": "sales"
     },
@@ -1195,65 +1195,65 @@
        "date": "2026-12-09"
       },
       {
-       "title": "Claude Duet: Work has a new rhythm",
-       "link": "https://www.youtube.com/watch?v=EGV79NQS7O0",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-12-10",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=EGV79NQS7O0",
+       "source": "Claude on YouTube",
+       "title": "Claude Duet: Work has a new rhythm",
        "video": true,
        "views": 3810547
       },
       {
-       "title": "Claude Code Review, explained",
-       "link": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
-       "kind": "",
-       "source": "Claude on YouTube · Building with Claude",
        "date": "2026-12-10",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
+       "source": "Claude on YouTube · Building with Claude",
+       "title": "Claude Code Review, explained",
        "video": true,
        "views": 700313
       },
       {
-       "title": "Hill climbing with Claude Code",
-       "link": "https://www.youtube.com/watch?v=rjI-Xieb9v8",
-       "kind": "",
-       "source": "Claude on YouTube · Building with Claude",
        "date": "2026-12-15",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=rjI-Xieb9v8",
+       "source": "Claude on YouTube · Building with Claude",
+       "title": "Hill climbing with Claude Code",
        "video": true,
        "views": 460579
       },
       {
-       "title": "How to get the most out of Claude Duet",
-       "link": "https://www.youtube.com/watch?v=GdhaI9s6Unc",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-12-12",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=GdhaI9s6Unc",
+       "source": "Claude on YouTube",
+       "title": "How to get the most out of Claude Duet",
        "video": true,
        "views": 358276
       },
       {
-       "title": "Introducing Claude Conjectures",
-       "link": "https://www.youtube.com/watch?v=1tyywaRhWck",
-       "kind": "",
-       "source": "Anthropic on YouTube",
        "date": "2026-12-17",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=1tyywaRhWck",
+       "source": "Anthropic on YouTube",
+       "title": "Introducing Claude Conjectures",
        "video": true,
        "views": 233454
       },
       {
-       "title": "How Harvey counts on Claude to reason like a lawyer",
-       "link": "https://www.youtube.com/watch?v=AODgOqW4DGw",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-12-14",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=AODgOqW4DGw",
+       "source": "Claude on YouTube",
+       "title": "How Harvey counts on Claude to reason like a lawyer",
        "video": true,
        "views": 152969
       },
       {
-       "title": "A day with Claude Duet",
-       "link": "https://www.youtube.com/watch?v=0vH2F5fSEbI",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-12-16",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=0vH2F5fSEbI",
+       "source": "Claude on YouTube",
+       "title": "A day with Claude Duet",
        "video": true,
        "views": 15500
       }
@@ -1446,30 +1446,31 @@
        "new": false
       },
       {
+       "title": "Why Strong Candidates Fail Behavioral Interviews",
+       "link": "https://levelupwithethanevans.substack.com/p/why-strong-candidates-fail-behavioral",
+       "source": "Level Up Newsletter",
+       "summary": "And How to Fix It as a Hiring Manager and as a Candidate",
+       "time": "2026-12-17T13:31:45+00:00",
+       "mins": 12,
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "Community Resources",
+       "link": "https://levelupwithethanevans.substack.com/p/community-resources",
+       "source": "Level Up Newsletter",
+       "summary": "Level Up Members exclusive events, news, and resources.",
+       "time": "2026-12-16T23:39:18+00:00",
+       "mins": 1,
+       "outlets": 1,
+       "new": false
+      },
+      {
        "title": "PS26/30: Mortgage rule review – supporting first-time buyers and underserved consumers",
        "link": "https://www.fca.org.uk/publications/policy-statements/ps26-30-mortgage-rule-review-supporting-first-time-buyers-underserved-consumers",
        "source": "FCA",
        "summary": "We've changed our mortgage lending rules to help creditworthy consumers access suitable mortgages. ... Read PS26/30 (PDF)Why we are changingWe want to help credit-worthy…",
        "time": "2026-12-17T00:09:00+00:00",
-       "outlets": 1,
-       "new": false
-      },
-      {
-       "title": "News round-up: this week in governance",
-       "link": "https://boardagenda.com/2026/12/18/news-round-up-this-week-in-governance-235/",
-       "source": "Board Agenda",
-       "summary": "Only a fifth of new NEDs are first-timers; boards urged to protect defenders of human rights; FRC audit probe on Man City; CEO tenures grow. The post News round-up: this week in…",
-       "time": "2026-12-18T09:02:05+00:00",
-       "mins": 3,
-       "outlets": 1,
-       "new": false
-      },
-      {
-       "title": "AI liability and the board",
-       "link": "https://boardagenda.com/2026/12/18/ai-liability-and-the-board/",
-       "source": "Board Agenda",
-       "summary": "Legally, the liability question is settled. Boards must now look to confidentiality, privilege and their own use of AI. The post AI liability and the board appeared first on Board…",
-       "time": "2026-12-18T08:59:09+00:00",
        "outlets": 1,
        "new": false
       },
@@ -1483,6 +1484,27 @@
        "outlets": 1,
        "pocketcasts": "https://pca.st/episode/366c76ae-d25e-48af-a7c1-d0263f40fc15",
        "new": false
+      },
+      {
+       "title": "News round-up: this week in governance",
+       "link": "https://boardagenda.com/2026/12/18/news-round-up-this-week-in-governance-235/",
+       "source": "Board Agenda",
+       "summary": "Only a fifth of new NEDs are first-timers; boards urged to protect defenders of human rights; FRC audit probe on Man City; CEO tenures grow. The post News round-up: this week in…",
+       "time": "2026-12-18T09:02:05+00:00",
+       "mins": 3,
+       "outlets": 1,
+       "new": false,
+       "earlier": true
+      },
+      {
+       "title": "AI liability and the board",
+       "link": "https://boardagenda.com/2026/12/18/ai-liability-and-the-board/",
+       "source": "Board Agenda",
+       "summary": "Legally, the liability question is settled. Boards must now look to confidentiality, privilege and their own use of AI. The post AI liability and the board appeared first on Board…",
+       "time": "2026-12-18T08:59:09+00:00",
+       "outlets": 1,
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "🆕 New this week",
@@ -1806,7 +1828,7 @@
    "FTSE 100 Rises to 10,596.25, Snapping a Five-Day Losing Streak After the Bank of England's Surprise Rate Hold (BBN Times)"
   ],
   "by": "headlines",
-  "made": "2026-12-19T12:43+00:00"
+  "made": "2026-12-19T12:50+00:00"
  },
  "recap": null
 }
