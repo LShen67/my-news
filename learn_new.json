@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-18",
+ "checked": "2026-12-19",
  "seen": {
   "https://academy.claude.com/courses/ai-capabilities-and-limitations": {
    "found": "",
@@ -551,7 +551,7 @@
    "source": "Claude on YouTube · Building with Claude",
    "title": "Hill climbing with Claude Code",
    "video": true,
-   "views": 445232
+   "views": 460579
   },
   {
    "date": "2026-12-10",
@@ -560,7 +560,7 @@
    "source": "Claude on YouTube · Building with Claude",
    "title": "Claude Code Review, explained",
    "video": true,
-   "views": 696064
+   "views": 700313
   },
   {
    "date": "2026-12-16",
@@ -569,7 +569,7 @@
    "source": "Claude on YouTube",
    "title": "A day with Claude Duet",
    "video": true,
-   "views": 14021
+   "views": 15500
   },
   {
    "date": "2026-12-15",
@@ -578,7 +578,7 @@
    "source": "Claude on YouTube",
    "title": "Hill climbing with Claude Code",
    "video": true,
-   "views": 445070
+   "views": 460548
   },
   {
    "date": "2026-12-14",
@@ -587,7 +587,7 @@
    "source": "Claude on YouTube",
    "title": "How Harvey counts on Claude to reason like a lawyer",
    "video": true,
-   "views": 149554
+   "views": 152969
   },
   {
    "date": "2026-12-12",
@@ -596,7 +596,7 @@
    "source": "Claude on YouTube",
    "title": "How to get the most out of Claude Duet",
    "video": true,
-   "views": 346229
+   "views": 358276
   },
   {
    "date": "2026-12-11",
@@ -605,7 +605,7 @@
    "source": "Claude on YouTube",
    "title": "Claude Code Review, explained",
    "video": true,
-   "views": 11022
+   "views": 11226
   },
   {
    "date": "2026-12-10",
@@ -614,7 +614,7 @@
    "source": "Claude on YouTube",
    "title": "Claude Duet: Work has a new rhythm",
    "video": true,
-   "views": 116917
+   "views": 120146
   },
   {
    "date": "2026-12-10",
@@ -623,16 +623,7 @@
    "source": "Claude on YouTube",
    "title": "Claude Duet: Work has a new rhythm",
    "video": true,
-   "views": 3484269
-  },
-  {
-   "date": "2026-12-10",
-   "kind": "",
-   "link": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
-   "source": "Claude on YouTube",
-   "title": "Claude Code Review, explained",
-   "video": true,
-   "views": 696028
+   "views": 3810547
   },
   {
    "date": "2026-12-17",
@@ -641,7 +632,7 @@
    "source": "Anthropic on YouTube",
    "title": "Introducing Claude Conjectures",
    "video": true,
-   "views": 185281
+   "views": 233454
   }
  ]
 }
