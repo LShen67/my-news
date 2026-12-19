@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-19T12:50+00:00",
+ "updated": "2026-12-19T13:05+00:00",
  "sections": [
   {
    "name": "1. AI and credit news",
@@ -628,20 +628,20 @@
     {
      "items": [
       {
+       "title": "Leeds vs Fulham LIVE!",
+       "link": "https://www.skysports.com/football/leeds-united-vs-fulham/live/559599",
+       "source": "Sky Sports",
+       "summary": "",
+       "time": "2026-12-19T13:00:00+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "Anthony and Lewis-Potter catch Fulham cold to fire Brentford dreams",
        "link": "https://www.theguardian.com/football/2026/dec/12/fulham-brentford-premier-league-match-report",
        "source": "The Guardian",
        "summary": "Brentford’s climb continues. Exponential growth via practical problem solving is proving highly effective while soap operas and dysfunction are played out elsewhere. Keith…",
        "time": "2026-12-12T17:10:08+00:00",
-       "outlets": 1,
-       "new": false
-      },
-      {
-       "title": "'Arbeloa's next two games are going to define him'",
-       "link": "https://www.bbc.co.uk/sport/football/videos/cwzr5dx02j6ko?at_medium=RSS&at_campaign=rss",
-       "source": "BBC Sport",
-       "summary": "Fulham fan John Charles believes facing Leeds away and Brighton at home could prove 'make or break' for manager Alvaro Arbeloa.",
-       "time": "2026-12-16T10:40:01+00:00",
        "outlets": 1,
        "new": false
       }
@@ -1446,31 +1446,30 @@
        "new": false
       },
       {
-       "title": "Why Strong Candidates Fail Behavioral Interviews",
-       "link": "https://levelupwithethanevans.substack.com/p/why-strong-candidates-fail-behavioral",
-       "source": "Level Up Newsletter",
-       "summary": "And How to Fix It as a Hiring Manager and as a Candidate",
-       "time": "2026-12-17T13:31:45+00:00",
-       "mins": 12,
-       "outlets": 1,
-       "new": false
-      },
-      {
-       "title": "Community Resources",
-       "link": "https://levelupwithethanevans.substack.com/p/community-resources",
-       "source": "Level Up Newsletter",
-       "summary": "Level Up Members exclusive events, news, and resources.",
-       "time": "2026-12-16T23:39:18+00:00",
-       "mins": 1,
-       "outlets": 1,
-       "new": false
-      },
-      {
        "title": "PS26/30: Mortgage rule review – supporting first-time buyers and underserved consumers",
        "link": "https://www.fca.org.uk/publications/policy-statements/ps26-30-mortgage-rule-review-supporting-first-time-buyers-underserved-consumers",
        "source": "FCA",
        "summary": "We've changed our mortgage lending rules to help creditworthy consumers access suitable mortgages. ... Read PS26/30 (PDF)Why we are changingWe want to help credit-worthy…",
        "time": "2026-12-17T00:09:00+00:00",
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "News round-up: this week in governance",
+       "link": "https://boardagenda.com/2026/12/18/news-round-up-this-week-in-governance-235/",
+       "source": "Board Agenda",
+       "summary": "Only a fifth of new NEDs are first-timers; boards urged to protect defenders of human rights; FRC audit probe on Man City; CEO tenures grow. The post News round-up: this week in…",
+       "time": "2026-12-18T09:02:05+00:00",
+       "mins": 3,
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "AI liability and the board",
+       "link": "https://boardagenda.com/2026/12/18/ai-liability-and-the-board/",
+       "source": "Board Agenda",
+       "summary": "Legally, the liability question is settled. Boards must now look to confidentiality, privilege and their own use of AI. The post AI liability and the board appeared first on Board…",
+       "time": "2026-12-18T08:59:09+00:00",
        "outlets": 1,
        "new": false
       },
@@ -1807,7 +1806,7 @@
    "FTSE 100 Rises to 10,596.25, Snapping a Five-Day Losing Streak After the Bank of England's Surprise Rate Hold (BBN Times)"
   ],
   "by": "headlines",
-  "made": "2026-12-19T12:50+00:00"
+  "made": "2026-12-19T13:05+00:00"
  },
  "recap": null
 }
