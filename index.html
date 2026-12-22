@@ -2569,7 +2569,7 @@
     };
     x.send();
   }
-  setInterval(function () { if (!document.hidden) { loadWarn(); drawWarn(); } }, 60000);
+  setInterval(function () { if (!document.hidden) { loadWarn(); drawWarn(); if (new Date().getTime() - WX_AT > 30 * 60000) { weather(); } } }, 60000);
   document.addEventListener('visibilitychange', function () { if (!document.hidden) { loadWarn(); drawWarn(); } });
   function weather() {
     if (WX_CARD) { putWxCard(); }
@@ -2585,6 +2585,15 @@
       '&timezone=Europe%2FLondon&forecast_days=2', true);
     xhr.onreadystatechange = function () {
       if (xhr.readyState === 4) { WX_BUSY = false; }
+      if (xhr.readyState === 4 && xhr.status !== 200) {   // no forecast: the warnings still show, and it tries again in 5 minutes
+        WX_AT = new Date().getTime() - 25 * 60000;
+        if (!WX_CARD) {
+          WX_CARD = '<div class="wx" id="glWx"><b>' + esc(at.place) + '</b><span>Forecast not available just now</span><span class="wx-warn" id="wxWarn"></span></div>';
+          $('wxLine').innerHTML = esc(at.place) + ': forecast not available just now<span id="wxLineW"></span>';
+          $('wxLine').style.display = 'block';
+          putWxCard();
+        }
+      }
       if (xhr.readyState !== 4 || xhr.status !== 200) { return; }
       try {
         var w = JSON.parse(xhr.responseText), c = w.current, d = w.daily;
