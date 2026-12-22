@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-22T16:05+00:00",
+ "updated": "2026-12-22T18:00+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -31,7 +31,7 @@
        "source": "Reuters",
        "summary": "",
        "time": "2026-12-21T19:39:43+00:00",
-       "outlets": 14,
+       "outlets": 13,
        "new": true
       }
      ],
@@ -66,6 +66,24 @@
        "time": "2026-12-19T08:54:05+00:00",
        "outlets": 2,
        "new": false
+      },
+      {
+       "title": "Banks should refuse to pay when your AI falls for a scam",
+       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORF9qdEVjQUkyN3oxOXptOFJnQ2pnamhTc09nWWdjMGk5azREZGZXQUQ3NnlYNUJYRGJ6Vl9vRnhha2xRcUFBT1FtZm8xWGJ4dEsyNEJ2RWFHTjljaDhRTjBYaGp4UnZNMEgyVktrWU1XSS1ZRzdFZU9PUVk2VnBqc2NmTzNWVTZ5d3JvM3kwMEJ0ZU5VZHZDYkw1bEhmMk5oR19VNUFxeDM5QWVLZWJOUw?oc=5",
+       "source": "The Telegraph",
+       "summary": "",
+       "time": "2026-12-22T08:00:00+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
+       "title": "91% of Finance Chiefs Expect AI Agents to Boost Profits, but Trust Remains a Barrier",
+       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNjR1Q2tacGR6TWdreFVFVVFfZktJRFBsQ2UxbnplUUxRTngtMm9vd0l4TU4tRnpCREEzY3kwSllkV0hFeGlzM1JxR3E2MHFaYThobG10a09RdjRxSTNmQUhpQ04xSDZQVE1DbkNLN0d1N2lNaWMwOEN5S3NWMGNGLWJqazQ4Mk1ZdzFITkNrZXVmcjlZNE5BMmpTMmpNTm9zamhSckFsTzFDb1FhR1dBbEo0ZzRwMEM0YWVBUmM4NG4?oc=5",
+       "source": "Financial IT",
+       "summary": "",
+       "time": "2026-12-21T15:51:32+00:00",
+       "outlets": 2,
+       "new": false
       }
      ],
      "name": "AI in lending & fintech",
@@ -97,6 +115,24 @@
        "source": "Addleshaw Goddard",
        "summary": "",
        "time": "2026-12-21T15:36:23+00:00",
+       "outlets": 2,
+       "new": false
+      },
+      {
+       "title": "FCA confirms changes to help widen access to home ownership",
+       "link": "https://www.fca.org.uk/news/press-releases/fca-confirms-changes-help-widen-access-home-ownership",
+       "source": "FCA",
+       "summary": "Lenders will have more flexibility to help first time buyers, older borrowers and the self-employed get on the housing ladder, as part of a raft of changes confirmed by the FCA.…",
+       "time": "2026-12-17T09:06:00+00:00",
+       "outlets": 2,
+       "new": false
+      },
+      {
+       "title": "FCA will not defend motor finance scheme legal challenges and sets out no scheme plans",
+       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMzhlZHZ6clFrbmp1NW15WXlYOUlnTmtYZ1pFX2tGZ3hlUnRHSkF2X0dDaDZBWi1FMU1LLXFvMVEwQjdNVVpxQUhocHNWV0ZhOFFlbFk3R2lxbTJiY2V5a0c5MWVXNGstR29ERXZQbEpudjBDSEh2enQtdzEtUC1xcm03U2swWWU4ckJobGFySWJZSU92bEJKczlmYmVEZERVekVmWXZZLWtxcEdwb1RqNFRFaE4tM0E?oc=5",
+       "source": "Financial Conduct Authority | FCA",
+       "summary": "",
+       "time": "2026-12-15T07:01:32+00:00",
        "outlets": 2,
        "new": false
       }
@@ -165,6 +201,16 @@
        "time": "2026-12-14T15:38:47+00:00",
        "outlets": 1,
        "older": true,
+       "tag": "Funding Circle",
+       "new": false
+      },
+      {
+       "title": "FUNDING CIRCLE EXTENDS TNT SPORTS PARTNERSHIP TO BACK THE EMIRATES FA CUP AND WOMEN’S FA CUP",
+       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcXprZ2hfQ0JZNzRpb09kbW5NdjJwS0tpTlFxdkJudFRpVVBYaEVPUTVxc1B3eUtTOTdFdERNb2FOaDZKajRvQUxNbTc2UDlkRUc3M2ZXa2dkdGhUd1p6WldJT2JmZnpOYUhCVzgzcWFWdFhwV3ZjVUN1cGY4RF9VYWlSTHFfdXNBZl9fZmpoZk4ycTNOc293Y2NYT0k0UQ?oc=5",
+       "source": "WBD Sports",
+       "summary": "",
+       "time": "2026-12-15T14:49:38+00:00",
+       "outlets": 1,
        "tag": "Funding Circle",
        "new": false
       },
@@ -276,6 +322,16 @@
        "outlets": 2,
        "tag": "Compare the Market",
        "new": false
+      },
+      {
+       "title": "EXPERIAN PLC S/ADR (EXPGY) Stock Price and Data",
+       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9QQ1ROczRTS2xlM1pva2h4WkFtV2FvTEcySTNGWWlzb0FkaTlENnJvV25INElrUFBfUTZSMUwzRDdtT21nSlVtcnhGVkVHdE1kbkM4UlR2azNZTzBKd29WM1dheGZwLTdmNTlxTW9qRm1uWV9hbEJEY3ZpdWE?oc=5",
+       "source": "Business Insider",
+       "summary": "",
+       "time": "2026-12-17T03:25:09+00:00",
+       "outlets": 1,
+       "tag": "Experian",
+       "new": true
       }
      ],
      "note": "No news in the last 14 days for: none",
@@ -310,6 +366,15 @@
        "time": "2026-12-18T16:32:57+00:00",
        "outlets": 2,
        "new": false
+      },
+      {
+       "title": "Credit Agency Equifax Fined £781,000 by FCA",
+       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVmw3Snoyand0WEVaNmtlTTJGeXRnYzNuSVhQNEpPdHN4U2xQWnpHbVRSb09JZkE5cDdlNHNoTW8xNzdHLUJtcDlGYmRrT3VNZEczVWh2Z1NlcHRiVzRTX2F5b1lrQzYxdWljU1hndC1YNzZlRTFKWTZ1ZTZxYmVnWUVUWTQ?oc=5",
+       "source": "LeapRate",
+       "summary": "",
+       "time": "2026-12-21T17:00:09+00:00",
+       "outlets": 3,
+       "new": true
       }
      ],
      "name": "Credit bureaus",
@@ -1130,6 +1195,25 @@
        "new": false
       },
       {
+       "title": "Mani Sharma to join Costain board",
+       "link": "https://boardagenda.com/2026/12/22/mani-sharma-to-join-costain-board/",
+       "source": "Board Agenda",
+       "summary": "AstraZeneca’s global head of finance will become a non-executive director of the construction engineering group from 1 February 2027. The post Mani Sharma to join Costain board…",
+       "time": "2026-12-22T11:08:13+00:00",
+       "mins": 1,
+       "outlets": 1,
+       "new": true
+      },
+      {
+       "title": "Investor expectations: raising questions about AI",
+       "link": "https://boardagenda.com/2026/12/22/investor-expectations-raising-questions-about-ai/",
+       "source": "Board Agenda",
+       "summary": "Companies are being asked by stakeholders about AI governance, but there is no shared view of what that should look like. The post Investor expectations: raising questions about…",
+       "time": "2026-12-22T09:00:09+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "617R: How to Start a Big Leadership Role, with Carol Kauffman",
        "link": "https://coachingforleaders.com/podcast/rebroadcast-617/",
        "source": "Coaching for Leaders",
@@ -1441,7 +1525,13 @@
    ]
   }
  ],
- "kept": [],
+ "kept": [
+  "AI in lending & fintech",
+  "Regulation & consumer credit",
+  "Lenders",
+  "Price comparison & credit marketplaces",
+  "Credit bureaus"
+ ],
  "tips": {
   "claude": {
    "tip": "In Claude Code, press Shift+Tab to switch to plan mode, where Claude explores and proposes an approach without editing files or running commands.",
@@ -1462,7 +1552,7 @@
    "Latham Advises Monzo on US$500 Million Series J Funding Round (Legal Desire)"
   ],
   "by": "headlines",
-  "made": "2026-12-22T16:05+00:00"
+  "made": "2026-12-22T18:00+00:00"
  },
  "jokes": {
   "date": "2026-12-22",

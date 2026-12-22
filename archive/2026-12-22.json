@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-22T16:05+00:00",
+ "updated": "2026-12-22T18:00+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -31,7 +31,7 @@
        "source": "Reuters",
        "summary": "",
        "time": "2026-12-21T19:39:43+00:00",
-       "outlets": 14,
+       "outlets": 13,
        "new": true
       }
      ],
@@ -74,8 +74,7 @@
        "summary": "",
        "time": "2026-12-22T08:00:00+00:00",
        "outlets": 1,
-       "new": true,
-       "earlier": true
+       "new": true
       },
       {
        "title": "91% of Finance Chiefs Expect AI Agents to Boost Profits, but Trust Remains a Barrier",
@@ -84,8 +83,7 @@
        "summary": "",
        "time": "2026-12-21T15:51:32+00:00",
        "outlets": 2,
-       "new": false,
-       "earlier": true
+       "new": false
       }
      ],
      "name": "AI in lending & fintech",
@@ -127,8 +125,7 @@
        "summary": "Lenders will have more flexibility to help first time buyers, older borrowers and the self-employed get on the housing ladder, as part of a raft of changes confirmed by the FCA.…",
        "time": "2026-12-17T09:06:00+00:00",
        "outlets": 2,
-       "new": false,
-       "earlier": true
+       "new": false
       },
       {
        "title": "FCA will not defend motor finance scheme legal challenges and sets out no scheme plans",
@@ -137,8 +134,7 @@
        "summary": "",
        "time": "2026-12-15T07:01:32+00:00",
        "outlets": 2,
-       "new": false,
-       "earlier": true
+       "new": false
       }
      ],
      "name": "Regulation & consumer credit",
@@ -209,6 +205,16 @@
        "new": false
       },
       {
+       "title": "FUNDING CIRCLE EXTENDS TNT SPORTS PARTNERSHIP TO BACK THE EMIRATES FA CUP AND WOMEN’S FA CUP",
+       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcXprZ2hfQ0JZNzRpb09kbW5NdjJwS0tpTlFxdkJudFRpVVBYaEVPUTVxc1B3eUtTOTdFdERNb2FOaDZKajRvQUxNbTc2UDlkRUc3M2ZXa2dkdGhUd1p6WldJT2JmZnpOYUhCVzgzcWFWdFhwV3ZjVUN1cGY4RF9VYWlSTHFfdXNBZl9fZmpoZk4ycTNOc293Y2NYT0k0UQ?oc=5",
+       "source": "WBD Sports",
+       "summary": "",
+       "time": "2026-12-15T14:49:38+00:00",
+       "outlets": 1,
+       "tag": "Funding Circle",
+       "new": false
+      },
+      {
        "title": "Consumer finance platform Zilch picks banks to lead £2bn London float",
        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdm1HSXFKbjhvbGcwNWdqVHk0akpaQjk2T0VvMFozbXB0YlJmM1pKcG1zNTZQaU03eTN6UUwtSDYzRjZVRENYQkVxbnJwQUlOX1ZiR2J3dWV1QkpGOWs2U0pYSTN1UDMyRXdnWDlaanpIcXpBXzNDYXV5aURVOVZIUXlfV0JTVjQwVHd2WjQzLUJieUdOVHhyRlNwV29RRHhCN0NiWFVFTQ?oc=5",
        "source": "Sky News",
@@ -217,17 +223,6 @@
        "outlets": 2,
        "tag": "Zilch",
        "new": false
-      },
-      {
-       "title": "FUNDING CIRCLE EXTENDS TNT SPORTS PARTNERSHIP TO BACK THE EMIRATES FA CUP AND WOMEN’S FA CUP",
-       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcXprZ2hfQ0JZNzRpb09kbW5NdjJwS0tpTlFxdkJudFRpVVBYaEVPUTVxc1B3eUtTOTdFdERNb2FOaDZKajRvQUxNbTc2UDlkRUc3M2ZXa2dkdGhUd1p6WldJT2JmZnpOYUhCVzgzcWFWdFhwV3ZjVUN1cGY4RF9VYWlSTHFfdXNBZl9fZmpoZk4ycTNOc293Y2NYT0k0UQ?oc=5",
-       "source": "WBD Sports",
-       "summary": "",
-       "time": "2026-12-15T14:49:38+00:00",
-       "outlets": 1,
-       "tag": "Funding Circle",
-       "new": false,
-       "earlier": true
       },
       {
        "title": "Domain Money Appoints Chris Larkin as VP of Partnerships as Its Partner Network, Including Abound Wealth and Money with Katie, Continues to Grow",
@@ -348,8 +343,7 @@
        "time": "2026-12-17T03:25:09+00:00",
        "outlets": 1,
        "tag": "Experian",
-       "new": true,
-       "earlier": true
+       "new": true
       }
      ],
      "note": "No news in the last 14 days for: none",
@@ -392,8 +386,7 @@
        "summary": "",
        "time": "2026-12-21T17:00:09+00:00",
        "outlets": 3,
-       "new": true,
-       "earlier": true
+       "new": true
       }
      ],
      "name": "Credit bureaus",
@@ -1224,6 +1217,25 @@
        "new": false
       },
       {
+       "title": "Mani Sharma to join Costain board",
+       "link": "https://boardagenda.com/2026/12/22/mani-sharma-to-join-costain-board/",
+       "source": "Board Agenda",
+       "summary": "AstraZeneca’s global head of finance will become a non-executive director of the construction engineering group from 1 February 2027. The post Mani Sharma to join Costain board…",
+       "time": "2026-12-22T11:08:13+00:00",
+       "mins": 1,
+       "outlets": 1,
+       "new": true
+      },
+      {
+       "title": "Investor expectations: raising questions about AI",
+       "link": "https://boardagenda.com/2026/12/22/investor-expectations-raising-questions-about-ai/",
+       "source": "Board Agenda",
+       "summary": "Companies are being asked by stakeholders about AI governance, but there is no shared view of what that should look like. The post Investor expectations: raising questions about…",
+       "time": "2026-12-22T09:00:09+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "617R: How to Start a Big Leadership Role, with Carol Kauffman",
        "link": "https://coachingforleaders.com/podcast/rebroadcast-617/",
        "source": "Coaching for Leaders",
@@ -1233,17 +1245,6 @@
        "outlets": 1,
        "pocketcasts": "https://pca.st/itunes/458827716",
        "new": false
-      },
-      {
-       "title": "Mani Sharma to join Costain board",
-       "link": "https://boardagenda.com/2026/12/22/mani-sharma-to-join-costain-board/",
-       "source": "Board Agenda",
-       "summary": "AstraZeneca’s global head of finance will become a non-executive director of the construction engineering group from 1 February 2027. The post Mani Sharma to join Costain board…",
-       "time": "2026-12-22T11:08:13+00:00",
-       "mins": 1,
-       "outlets": 1,
-       "new": true,
-       "earlier": true
       },
       {
        "title": "How to support the CEO-chair partnership",
@@ -1601,7 +1602,13 @@
    ]
   }
  ],
- "kept": [],
+ "kept": [
+  "AI in lending & fintech",
+  "Regulation & consumer credit",
+  "Lenders",
+  "Price comparison & credit marketplaces",
+  "Credit bureaus"
+ ],
  "tips": {
   "claude": {
    "tip": "In Claude Code, press Shift+Tab to switch to plan mode, where Claude explores and proposes an approach without editing files or running commands.",
@@ -1622,7 +1629,7 @@
    "Latham Advises Monzo on US$500 Million Series J Funding Round (Legal Desire)"
   ],
   "by": "headlines",
-  "made": "2026-12-22T16:05+00:00"
+  "made": "2026-12-22T18:00+00:00"
  },
  "jokes": {
   "date": "2026-12-22",
