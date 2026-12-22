@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-22T20:55+00:00",
+ "updated": "2026-12-22T21:12+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -31,7 +31,7 @@
        "source": "Reuters",
        "summary": "",
        "time": "2026-12-21T19:39:43+00:00",
-       "outlets": 13,
+       "outlets": 12,
        "new": true
       }
      ],
@@ -59,11 +59,11 @@
        "new": false
       },
       {
-       "title": "Banks should refuse to pay when your AI falls for a scam",
-       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORF9qdEVjQUkyN3oxOXptOFJnQ2pnamhTc09nWWdjMGk5azREZGZXQUQ3NnlYNUJYRGJ6Vl9vRnhha2xRcUFBT1FtZm8xWGJ4dEsyNEJ2RWFHTjljaDhRTjBYaGp4UnZNMEgyVktrWU1XSS1ZRzdFZU9PUVk2VnBqc2NmTzNWVTZ5d3JvM3kwMEJ0ZU5VZHZDYkw1bEhmMk5oR19VNUFxeDM5QWVLZWJOUw?oc=5",
-       "source": "The Telegraph",
+       "title": "Cyber attacks in UK finance hit record as AI fuels ‘relentless’ hacks",
+       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPY2VmUlNxUFRZaWpneGwzb3lnU3lCNFhIakFOdDVuczNzWi1ZcktCaWp2Y3NaaUtEdzF3b08xVnVpYUFwYmdNOFItT291WkRtb2hzY29abERKVU4tQ08weWZ5NFB4cUtlRExoalNBakhWekJrM0IzT2RwUGVxYW9OSEY3T18?oc=5",
+       "source": "Financial Times",
        "summary": "",
-       "time": "2026-12-22T08:00:00+00:00",
+       "time": "2026-12-22T05:00:14+00:00",
        "outlets": 1,
        "new": true
       }
@@ -138,6 +138,16 @@
        "new": false
       },
       {
+       "title": "A&O Shearman advises Morgan Stanley on Abound’s first public securitisation",
+       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbkZlQWhULV9ETGw1UndWZHhqRnQyQUFzVWVtckVuQjhkRUk5OVpTWF9sa3NhYWZyNl9ZUmxmRkhWTElqQ1FHNlJOWHlXX3V6azNxYTNkazczSGFlZUhBNDJtbWtTb0NTdGM4OUU0WEVhc09qLTZHYVNhczJZTm9fYkk2UWlGZWI4WEc4djhTTjY5RDV5eHFtYkp0eS1yV0E3dk9scWhkeHV1OW1u?oc=5",
+       "source": "A&O Shearman",
+       "summary": "",
+       "time": "2026-12-22T11:33:13+00:00",
+       "outlets": 1,
+       "tag": "Abound",
+       "new": true
+      },
+      {
        "title": "Latham Advises Monzo on US$500 Million Series J Funding Round",
        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTE91RmpRcDR5blRaOVBiQ2FLeGo4RF9GWHZSdm42YnFmUF9DY2RYS3Q2ZUlwMmZ4ak5oV01NRnRFVVZZem4yR0JJV3pZOTJBOHgtMkRJN3VjdVdHODVfeDdzMW1kNTdleEtsTnoyUHRidnctYzlTaTBxejJVMnFBSXBVamJyNnlaOEphd0hn?oc=5",
        "source": "Legal Desire",
@@ -179,7 +189,7 @@
        "new": false
       }
      ],
-     "note": "No news in the last 14 days for: Abound, Fluro, 118 118 Money, Capital One UK, Upcredit, Carmoola, Vanquis, NewDay, Intriva",
+     "note": "No news in the last 14 days for: Fluro, 118 118 Money, Capital One UK, Upcredit, Carmoola, Vanquis, NewDay, Intriva",
      "name": "Lenders",
      "type": "companies"
     },
@@ -1491,7 +1501,7 @@
    "Latham Advises Monzo on US$500 Million Series J Funding Round (Legal Desire)"
   ],
   "by": "headlines",
-  "made": "2026-12-22T20:55+00:00"
+  "made": "2026-12-22T21:12+00:00"
  },
  "jokes": {
   "date": "2026-12-22",
