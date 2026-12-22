@@ -7,6 +7,7 @@
 If a source fails, the last good price is kept and marked as not refreshed.
 """
 import html
+import io
 import json
 import os
 import re
@@ -17,6 +18,20 @@ from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
 UA = "my-news/1.0 (personal report, twice daily)"
+
+# The FTSE All-World's own monthly factsheet, which lists every country's weight
+INDEX_FACTSHEET = "https://research.ftserussell.com/Analytics/FactSheets/Home/DownloadSingleIssue?issueName=AWORLDS&isManual=False"
+# Each market the index is made of, with an ETF that follows that part of it (dividends reinvested)
+INDEX_MARKETS = {"US & Canada": "etfs/VNRG:LSE:GBP", "Europe ex UK": "etfs/VERG:LSE:GBP", "United Kingdom": "etfs/VUKG:LSE:GBP",
+                 "Japan": "etfs/VJPB:LSE:GBP", "Asia Pacific ex Japan": "etfs/VDPG:LSE:GBP", "Emerging markets": "etfs/VFEG:LSE:GBP"}
+MARKET_COUNTRIES = {  # names as in the factsheet, without spaces; Israel is in none of the ETFs (about 0.3%)
+    "US & Canada": "USA Canada", "United Kingdom": "UK", "Japan": "Japan",
+    "Asia Pacific ex Japan": "Australia HongKong Korea NewZealand Singapore",
+    "Europe ex UK": "Austria Belgium Belgium/Luxembourg Denmark Finland France Germany Greece Iceland Ireland Italy Luxembourg Netherlands "
+                    "Norway Poland Portugal Spain Sweden Switzerland",
+    "Emerging markets": "Brazil Chile China Colombia CzechRep. Egypt Hungary India Indonesia Kuwait Malaysia Mexico Pakistan Philippines Qatar "
+                        "Romania SaudiArabia SouthAfrica Taiwan Thailand Turkiye UAE Vietnam",
+    "Israel": "Israel"}
 
 
 def fetch(url):
@@ -66,7 +81,97 @@ def ft_performance(path):
                 out[key] = float(v)
             except ValueError:
                 pass
+    d = re.search(r"As of ([A-Z][a-z]{2} \d{1,2} \d{4})", re.sub("<[^>]+>", "", page[page.find("Trailing total returns"):]))
+    if d:   # the day these returns run to
+        out["asof"] = datetime.strptime(d.group(1), "%b %d %Y").date().isoformat()
     return out
+
+
+def performance(path, prev):
+    """ft_performance, fetched in the morning or when the figures held are over 4 days old; else, or if FT fails, prev."""
+    now = datetime.now(timezone.utc)
+    old = not prev or (prev.get("asof") or "") < (now.date() - timedelta(days=4)).isoformat()
+    if now.hour >= 12 and not old and not os.environ.get("FORCE_PERF"):
+        return prev
+    for attempt in range(2):
+        try:
+            got = ft_performance(path)
+            time.sleep(3)
+            return got
+        except Exception as e:
+            print("Couldn't get performance for", path, "-", type(e).__name__)
+            time.sleep(5)
+    return prev
+
+
+def index_weights(prev):
+    """What share of the All-World each market is, from the index factsheet: {"date": ..., "weights": {market: %}}."""
+    month_end = (datetime.now(timezone.utc).date().replace(day=1) - timedelta(days=1)).isoformat()
+    if prev and prev["date"] >= month_end:
+        return prev
+    try:
+        from pypdf import PdfReader
+        with urllib.request.urlopen(urllib.request.Request(INDEX_FACTSHEET, headers={"User-Agent": UA}), timeout=60) as r:
+            text = "\n".join(p.extract_text() or "" for p in PdfReader(io.BytesIO(r.read())).pages)
+        return read_index_weights(text)
+    except Exception as e:
+        print("Couldn't get the index's country weights -", type(e).__name__, e)
+        return prev
+
+
+def read_index_weights(text):
+    date = re.search(r"[Dd]ata as at: ?(\d{1,2} [A-Z][a-z]+ \d{4})", text)
+    market = {c: m for m, names in MARKET_COUNTRIES.items() for c in names.split()}
+    weights, total = {}, 0.0
+    for line in text[text.index("Country/Market Breakdown"):].split("\n"):
+        cells = [c.replace(" ", "") for c in re.split(r"\s{2,}", line.strip())]   # the PDF puts stray spaces inside words and numbers
+        if cells[0] == "Totals":   # the end of the countries; other tables follow
+            break
+        if len(cells) != 4 or not re.match(r"^\d+\.\d\d$", cells[3]):
+            continue
+        w = float(cells[3])
+        total += w
+        if cells[0] not in market and w >= 0.1:
+            raise RuntimeError("unknown country " + cells[0])
+        m = market.get(cells[0], "Emerging markets")
+        weights[m] = weights.get(m, 0) + w
+    if not date or abs(total - 100) > 0.5:
+        raise RuntimeError("the countries add up to %.1f%%" % total)
+    return {"date": datetime.strptime(date.group(1), "%d %B %Y").date().isoformat(), "weights": {m: round(w, 2) for m, w in weights.items()}}
+
+
+def why_gap(regions, whole, bench, index, market_perf):
+    """Why the portfolio's 3M and 1Y returns differ from the All-World's, in percentage points.
+
+    For each market: (your weight - the index's weight) x (that market's return - the index's return), with weights as
+    they were at the start of the period. What is left is "funds": your funds doing better or worse than their market.
+    """
+    names = {"United States": "US & Canada", "Gold": "Gold"}
+    names.update({m: m for m in INDEX_MARKETS})
+    mine = {}
+    for r in regions:
+        mine.setdefault(names.get(r["name"], "Bonds, property & cash"), []).append(r)
+    order = sorted(index["weights"], key=lambda m: -index["weights"][m])
+    rows = {m: {"name": m, "you": round(sum(r["weight"] for r in mine.get(m, [])), 2), "index": index["weights"].get(m, 0)}
+            for m in [m for m in order if m in INDEX_MARKETS] + [m for m in ("Gold", "Bonds, property & cash") if m in mine]}
+    total, funds = {}, {}
+    for key in ("3m", "1y"):
+        b, p = bench.get(key), whole.get(key)
+        ret = {m: (market_perf.get(m) or {}).get(key) for m in INDEX_MARKETS}
+        if b is None or p is None or None in ret.values():
+            continue   # shown blank
+        start_i = {m: index["weights"].get(m, 0) / (1 + ret[m] / 100) for m in INDEX_MARKETS}
+        start_p, own = {}, {}
+        for m, rs in mine.items():
+            have = [r for r in rs if r.get(key) is not None]
+            start_p[m] = sum(r["weight"] / (1 + r[key] / 100) for r in have)
+            own[m] = (sum(r["weight"] for r in have) / start_p[m] - 1) * 100 if have else b
+        ti, tp = sum(start_i.values()), sum(start_p.values())
+        for m, row in rows.items():
+            row[key] = round((start_p.get(m, 0) / tp - start_i.get(m, 0) / ti) * (ret.get(m, own.get(m, b)) - b), 2)
+        total[key] = round(p - b, 2)
+        funds[key] = round(total[key] - sum(row[key] for row in rows.values()), 2)
+    return {"index_date": index["date"], "rows": list(rows.values()), "funds": funds, "total": total} if total else None
 
 
 def ft_sectors(path):
@@ -238,15 +343,7 @@ def main():
         if h.get("asset"):
             row["asset"] = h["asset"]
         prev_perf = old.get(h["code"], {}).get("perf")
-        if h.get("ft") and (datetime.now(timezone.utc).hour < 12 or not prev_perf or os.environ.get("FORCE_PERF")):
-            try:
-                row["perf"] = ft_performance(h["ft"])
-                time.sleep(3)
-            except Exception as e:
-                print("Couldn't get performance for", h["code"], "-", type(e).__name__)
-                row["perf"] = prev_perf
-        else:
-            row["perf"] = prev_perf
+        row["perf"] = performance(h["ft"], prev_perf) if h.get("ft") else prev_perf
         rows.append(row)
         print(row)
     out = {"updated": datetime.now(timezone.utc).isoformat(timespec="minutes"), "rows": rows}
@@ -269,9 +366,7 @@ def main():
             kind, sym = bm["ft"].split("/", 1)
             price, cur, pct, date = ft_fund(sym, kind)
             perf = ft_performance(bm["ft"])
-            out["benchmark"] = {"name": bm["name"], "day": None, "3m": perf.get("3m"), "1y": perf.get("1y"), "date": date}
-            if bm.get("base_p"):   # the same stretch as the portfolio's "since" column
-                out["benchmark"]["since"] = round((price * (1 if cur == "GBX" else 100) / bm["base_p"] - 1) * 100, 2)
+            out["benchmark"] = {"name": bm["name"], "day": None, "3m": perf.get("3m"), "1y": perf.get("1y"), "date": date, "asof": perf.get("asof")}
         except Exception as e:
             print("Couldn't get benchmark -", type(e).__name__)
             if old_out.get("benchmark"):
@@ -323,8 +418,18 @@ def main():
         day_date = max(moves) if moves else None
         if moves:
             out["day_date"] = day_date
+        bm_moves = same_day_moves([(1, bm["ft"])], series, bm["ft"]) if moves else {}
         if out.get("benchmark"):
-            out["benchmark"]["day"] = same_day_moves([(1, bm["ft"])], series, bm["ft"]).get(day_date) if moves else None
+            out["benchmark"]["day"] = bm_moves.get(day_date)
+            if moves and bm.get("base_p"):   # to the same close as the portfolio's "since" column
+                close = series[bm["ft"]][day_date] * (1 if bm["ft"].endswith("GBX") else 100)
+                out["benchmark"]["since"] = round((close / bm["base_p"] - 1) * 100, 2)
+        # Both day by day, for the chart. Days already kept stay as they were, so buying or selling doesn't rewrite them.
+        track = dict(old_out.get("track") or {})
+        for d in moves:
+            if d in bm_moves and (d not in track or d == day_date):
+                track[d] = [moves[d], bm_moves[d]]
+        out["track"] = dict(sorted(track.items()))
 
         def day_of(parts):
             """The change on day_date of [(value, holding)]; None (shown blank) rather than a mix of different days."""
@@ -360,7 +465,7 @@ def main():
         # Daily whole-portfolio change by market date, for the Sunday "week in review" (no £ values)
         try:
             hist = json.load(open("pf_history.json", encoding="utf-8")) if os.path.exists("pf_history.json") else {}
-            hist.update(moves)   # every day FT still lists, so a missed run leaves no gap
+            hist.update({d: v for d, v in moves.items() if d not in hist or d == day_date})   # a missed run leaves no gap
             hist = dict(sorted(hist.items())[-60:])
             with open("pf_history.json", "w", encoding="utf-8") as f:
                 json.dump(hist, f, indent=1)
@@ -420,6 +525,12 @@ def main():
             return sorted(out_rows, key=lambda x: -x["weight"])
 
         out["regions"] = table(reg)
+        if out.get("benchmark"):   # why the portfolio and the All-World differ, market by market
+            out["index_weights"] = index_weights(old_out.get("index_weights"))
+            kept = old_out.get("market_perf") or {}
+            out["market_perf"] = {m: performance(path, kept.get(m)) for m, path in INDEX_MARKETS.items()}
+            if out["index_weights"]:
+                out["gap"] = why_gap(out["regions"], out["groups"][0], out["benchmark"], out["index_weights"], out["market_perf"])
         groups_cfg = cfg.get("sector_groups")
         if groups_cfg:  # condense the fund sectors into a few broad groups
             lookup = {n: g for g, names in groups_cfg.items() for n in names}
