@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-22T15:46+00:00",
+ "updated": "2026-12-22T16:05+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -1224,26 +1224,6 @@
        "new": false
       },
       {
-       "title": "Mani Sharma to join Costain board",
-       "link": "https://boardagenda.com/2026/12/22/mani-sharma-to-join-costain-board/",
-       "source": "Board Agenda",
-       "summary": "AstraZeneca’s global head of finance will become a non-executive director of the construction engineering group from 1 February 2027. The post Mani Sharma to join Costain board…",
-       "time": "2026-12-22T11:08:13+00:00",
-       "mins": 1,
-       "outlets": 1,
-       "new": true
-      },
-      {
-       "title": "How to support the CEO-chair partnership",
-       "link": "https://boardagenda.com/2026/12/21/how-to-support-the-ceo-chair-partnership/",
-       "source": "Board Agenda",
-       "summary": "Boards have spent decades refining effective governance—yet the relationship between chair and CEO is often left to chemistry and chance. The post How to support the CEO-chair…",
-       "time": "2026-12-21T10:20:12+00:00",
-       "mins": 6,
-       "outlets": 1,
-       "new": false
-      },
-      {
        "title": "617R: How to Start a Big Leadership Role, with Carol Kauffman",
        "link": "https://coachingforleaders.com/podcast/rebroadcast-617/",
        "source": "Coaching for Leaders",
@@ -1253,6 +1233,28 @@
        "outlets": 1,
        "pocketcasts": "https://pca.st/itunes/458827716",
        "new": false
+      },
+      {
+       "title": "Mani Sharma to join Costain board",
+       "link": "https://boardagenda.com/2026/12/22/mani-sharma-to-join-costain-board/",
+       "source": "Board Agenda",
+       "summary": "AstraZeneca’s global head of finance will become a non-executive director of the construction engineering group from 1 February 2027. The post Mani Sharma to join Costain board…",
+       "time": "2026-12-22T11:08:13+00:00",
+       "mins": 1,
+       "outlets": 1,
+       "new": true,
+       "earlier": true
+      },
+      {
+       "title": "How to support the CEO-chair partnership",
+       "link": "https://boardagenda.com/2026/12/21/how-to-support-the-ceo-chair-partnership/",
+       "source": "Board Agenda",
+       "summary": "Boards have spent decades refining effective governance—yet the relationship between chair and CEO is often left to chemistry and chance. The post How to support the CEO-chair…",
+       "time": "2026-12-21T10:20:12+00:00",
+       "mins": 6,
+       "outlets": 1,
+       "new": false,
+       "earlier": true
       },
       {
        "title": "How to Communicate with Confidence in Executive Meetings",
@@ -1620,7 +1622,7 @@
    "Latham Advises Monzo on US$500 Million Series J Funding Round (Legal Desire)"
   ],
   "by": "headlines",
-  "made": "2026-12-22T15:46+00:00"
+  "made": "2026-12-22T16:05+00:00"
  },
  "jokes": {
   "date": "2026-12-22",
