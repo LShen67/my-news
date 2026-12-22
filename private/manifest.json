@@ -29,7 +29,8 @@
   ],
   "private/prices.enc": [
    "prices.json",
-   "pf_history.json"
+   "pf_history.json",
+   "private_log_prices.txt"
   ],
   "private/report.enc": [
    "report.private.json"

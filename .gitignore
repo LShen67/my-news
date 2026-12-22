@@ -6,4 +6,5 @@ __pycache__/
 /google_cache.private.json
 /seen_history.private.json
 /private_log.txt
+/private_log_prices.txt
 /days/

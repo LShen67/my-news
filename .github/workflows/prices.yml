@@ -25,6 +25,7 @@ jobs:
     timeout-minutes: 20
     env:
       PRIVATE_PASSPHRASE: ${{ secrets.PRIVATE_PASSPHRASE }}   # private mode is on when this is set (scripts/vault.py)
+      PRIVATE_LOG: private_log_prices.txt   # sealed with the prices, so this job never touches a file the news build saves
     steps:
       - uses: actions/checkout@v4
       - run: pip install cryptography

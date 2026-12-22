@@ -4,7 +4,7 @@
   python scripts/quiet.py scripts/price_watch.py [arguments]
 
 Without the PRIVATE_PASSPHRASE secret it simply runs the script. With it, the output is held back: lines about
-problems go to private_log.txt (a private file, see vault.py) and the job log only says whether the script worked.
+problems go to private_log.txt, or the file named in PRIVATE_LOG (private files, see vault.py), and the job log only says whether the script worked.
 """
 import datetime
 import os
@@ -12,7 +12,7 @@ import re
 import subprocess
 import sys
 
-LOG = "private_log.txt"
+LOG = os.environ.get("PRIVATE_LOG", "private_log.txt")   # jobs that can run at the same time each need their own
 PROBLEM = re.compile(r"fail|couldn't|could not|error|refused|denied|traceback|exception|skipping", re.I)
 
 
