@@ -80,8 +80,58 @@ def rss(url):
             mins = item_minutes(it)
             if mins:
                 item["mins"] = mins
+            pic = feed_picture(it)
+            if pic:
+                item["pic"] = pic   # taken out again by gather_pictures()
             out.append(item)
     return out
+
+
+def feed_picture(it):
+    """The picture a feed gives with a story: {"url", "by"}. The smallest one at least 200 pixels wide, or the only one."""
+    found = []
+    for el in it.iter():
+        tag, url = el.tag.split("}")[-1], el.get("url") or ""
+        image = tag == "thumbnail" or (el.get("type") or "").startswith("image") or el.get("medium") == "image" or \
+            (tag == "content" and re.search(r"\.(jpe?g|png|webp)(\?|$)", url))
+        if tag in ("thumbnail", "content", "enclosure") and image and url.startswith("https://"):
+            by = next((c.text for c in el if c.tag.endswith("}credit") and c.text), None)
+            found.append((int(el.get("width") or 0) if (el.get("width") or "0").isdigit() else 0, url, by))
+    if not found:
+        return None
+    wide = sorted(f for f in found if f[0] >= 200) or found
+    return dict({"url": wide[0][1]}, **({"by": clean(wide[0][2])} if wide[0][2] else {}))
+
+
+def gather_pictures(out, cfg, before):
+    """Pictures for the boxes that ask for them ("pictures": true), as {link: {"url", "by"}}, kept apart from the stories.
+
+    Publishers let their feeds be read for personal use; showing their photos to everyone would need permission. So the
+    pictures are part of the private report (scripts/split_report.py) and are left out altogether without private mode.
+    Only the address is kept: the reading device loads the photo from the publisher. before = the last report's pictures,
+    for stories carried over from an earlier build."""
+    wanted, pics = {b["name"] for s in cfg["sections"] for b in s["blocks"] if b.get("pictures")}, {}
+    for sec in out["sections"]:
+        for b in sec["blocks"]:
+            for i in (b.get("items") or []) + (b.get("videos") or []):
+                link, pic = i.get("link") or "", i.get("pic")
+                video = re.match(r"https://www\.youtube\.com/watch\?v=([\w-]{11})$", link)
+                if video:
+                    pic = {"url": "https://i.ytimg.com/vi/%s/mqdefault.jpg" % video.group(1)}
+                if b.get("name") in wanted and (pic or before.get(link)):
+                    pics[link] = pic or before[link]
+
+    def strip(o):   # every copy of a story, wherever it went
+        if isinstance(o, dict):
+            if "link" in o and "title" in o:
+                o.pop("pic", None)
+            for v in o.values():
+                strip(v)
+        elif isinstance(o, list):
+            for v in o:
+                strip(v)
+    strip(out)
+    return pics if PRIVATE_MODE else {}
 
 
 def item_minutes(it):
@@ -4465,6 +4515,13 @@ def main():
         out["recap"] = weekly_recap()
     except Exception as e:
         print("Recap failed:", type(e).__name__, e)
+    try:
+        before = json.load(open("report.json", encoding="utf-8")).get("pictures") or {}
+    except Exception:
+        before = {}
+    pics = gather_pictures(out, cfg, before)
+    if pics:
+        out["pictures"] = pics
     with open("report.json", "w", encoding="utf-8") as f:
         json.dump(out, f, indent=1, ensure_ascii=False)
     if PRIVATE_MODE:

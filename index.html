@@ -29,6 +29,8 @@
   .item { display: block; padding: 6px 0; }
   .item-link { display: block; }
   .item + .item { border-top: 1px dotted #CCCCCC; }
+  .pic { float: right; width: 104px; height: 70px; margin: 2px 0 6px 12px; border-radius: 8px; object-fit: cover; background: #EEEEEE; background: var(--tagbg, #EEEEEE); }
+  .item:after { content: ''; display: block; clear: both; }
   .item { touch-action: pan-y; }  /* let a sideways swipe reach the page (swipe left = read and hide) */
   .item.swiping { transition: none; }
   .item.gone { transform: translateX(-110%); opacity: 0; transition: transform 0.2s ease, opacity 0.2s ease; }
@@ -965,6 +967,14 @@
     return CAN_SHARE && it.link ? ' · <button class="share" type="button" data-share="' + esc(it.link) + '" data-title="' + esc(it.title) + '">Share</button>' : '';
   }
 
+  // A story's picture, on unlocked devices only: gather_pictures() in scripts/build_report.py. It loads from the publisher when
+  // it is about to be seen, and leaves no gap if it can't.
+  var PICS = {};
+  function picture(link) {
+    var p = link && Object.prototype.hasOwnProperty.call(PICS, link) ? PICS[link] : null;
+    return p && /^https:/.test(p.url) ? '<img class="pic" src="' + esc(p.url) + '" alt=""' + (p.by ? ' title="' + esc(p.by) + '"' : '') +
+      ' width="104" height="70" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.style.display=\'none\'">' : '';
+  }
   function items(list) {
     var h = '', hidden = 0, shown = 0;
     for (var i0 = 0; i0 < list.length; i0++) {
@@ -981,7 +991,7 @@
       var extra = i >= 2 && !it['new'];  // on phones only the top 2 (and any NEW) show until "+ more" is tapped
       if (extra) { hidden++; }
       if (!it.link) { ctl = ''; }  // headline only (e.g. Companies House director changes): no link, AI or Share
-      h += '<div class="item' + (extra ? ' extra' : '') + (it.link && READ[it.link] ? ' read' : '') + '"' + (it.mins ? ' data-min="' + it.mins + '"' : '') + ' data-gone="' + esc(goneKeys(it).join('\n')) + '"' + (it.link ? ' data-link="' + esc(it.link) + '"' : '') + '>' + (it.link ? '<a class="item-link" href="' + esc(it.link) + '" target="_blank" rel="noopener">' : '<span class="item-link">') +
+      h += '<div class="item' + (extra ? ' extra' : '') + (it.link && READ[it.link] ? ' read' : '') + '"' + (it.mins ? ' data-min="' + it.mins + '"' : '') + ' data-gone="' + esc(goneKeys(it).join('\n')) + '"' + (it.link ? ' data-link="' + esc(it.link) + '"' : '') + '>' + (it.link ? '<a class="item-link" href="' + esc(it.link) + '" target="_blank" rel="noopener">' : '<span class="item-link">') + picture(it.link) +
         (it['new'] ? '<span class="new">NEW</span>' : '') +
         (it.tag ? '<span class="tag">' + esc(it.tag) + '</span>' : '') +
         '<span class="title">' + esc(it.title) + '</span>' + (it.source === 'Claude release notes' && it.summary ? '<span class="meta">' + esc(it.summary) + '</span>' : '') + (it.link ? '</a>' : '</span>') +
@@ -1963,7 +1973,7 @@
         for (var vi = 0; vi < vlist.length; vi++) {
           var vd = vlist[vi];
           h += '<a class="video" data-vlink="' + esc(vd.link) + '" href="' + esc(vd.link) + '" target="_blank" rel="noopener"' + (vi ? ' style="display:none"' : '') +
-            '><span class="video-play">▶</span><span class="video-text"><span class="title">' + esc(vd.title) + '</span><span class="meta">' + esc(vd.channel) + ' on YouTube' +
+            '><span class="video-play">▶</span><span class="video-text">' + picture(vd.link) + '<span class="title">' + esc(vd.title) + '</span><span class="meta">' + esc(vd.channel) + ' on YouTube' +
             (vd.views ? ' · ' + (vd.views >= 1e6 ? (vd.views / 1e6).toFixed(1) + 'M' : Math.round(vd.views / 1000) + 'k') + ' views' : '') + ' · ' + ago(vd.time) + '</span></span></a>';
         }
         h += '</div>';
@@ -2241,6 +2251,7 @@
     if (!SYNCED_ONCE) { SYNCED_ONCE = true; setTimeout(syncNow, 300); }
     setTimeout(function () { maybeRebuild(); }, 800);  // news over an hour old: ask GitHub for a fresh build (at most every 20 min)
     SHOWN = data;
+    PICS = data.pictures || {};
     SEC_SCREEN = [];
     aiCount = 0;
     LEARN_STEPS = [];

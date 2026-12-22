@@ -20,7 +20,7 @@ from zoneinfo import ZoneInfo
 PUBLIC, PRIVATE = "report.json", "report.private.json"
 DAYS, DAY_FILES = "days/", "private/days/"    # past days' private part: one encrypted file a day, for "Yesterday's news"
 KEEP_DAYS = 14                               # as archive_report.py
-TOP = ("coming_up", "weather")               # top-level parts that are private
+TOP = ("coming_up", "weather", "pictures")   # top-level parts that are private
 STUB = ("name", "screen", "subtabs", "time_filter", "private")   # what a private section keeps in the public report
 
 

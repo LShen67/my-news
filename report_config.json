@@ -815,6 +815,7 @@
       "blocks": [
         {
           "name": "Formula 1",
+          "pictures": true,
           "type": "feed",
           "max_age_days": 7,
           "limit": 3,
@@ -866,6 +867,7 @@
         },
         {
           "name": "Fulham (men's team)",
+          "pictures": true,
           "type": "feed",
           "max_age_days": 10,
           "limit": 2,
