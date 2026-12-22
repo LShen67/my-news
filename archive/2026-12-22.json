@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-22T14:39+00:00",
+ "updated": "2026-12-22T14:51+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -198,12 +198,13 @@
        "new": false
       },
       {
-       "title": "FUNDING CIRCLE EXTENDS TNT SPORTS PARTNERSHIP TO BACK THE EMIRATES FA CUP AND WOMEN’S FA CUP",
-       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcXprZ2hfQ0JZNzRpb09kbW5NdjJwS0tpTlFxdkJudFRpVVBYaEVPUTVxc1B3eUtTOTdFdERNb2FOaDZKajRvQUxNbTc2UDlkRUc3M2ZXa2dkdGhUd1p6WldJT2JmZnpOYUhCVzgzcWFWdFhwV3ZjVUN1cGY4RF9VYWlSTHFfdXNBZl9fZmpoZk4ycTNOc293Y2NYT0k0UQ?oc=5",
-       "source": "WBD Sports",
+       "title": "Funding Circle launches mobile app for SME finance management",
+       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZ2FKSk1SaVpLV2hJYlFLUEU4a1pvWW9OVTFBZko1TXphZmttd2tUVThWdUJrSGZPcEQ5TnA2M2hHV1hRUFF2NFdJWk5CS0t4MFk5SHloaDYwZU5sUUxMTm5FbTdxVm1mcUsyN2o4bUFzRWZEQUVjcWVDMFFZTmdqaldpTk53MjRLZU1iSHROLW1IbW0wRmtENGxYQ2M2YjVjTjhzalZEZlNBLVRTQUVSSkxtdGYtT2dQQnNr?oc=5",
+       "source": "scanx.trade",
        "summary": "",
-       "time": "2026-12-15T14:49:38+00:00",
+       "time": "2026-12-14T15:38:47+00:00",
        "outlets": 1,
+       "older": true,
        "tag": "Funding Circle",
        "new": false
       },
@@ -216,6 +217,17 @@
        "outlets": 2,
        "tag": "Zilch",
        "new": false
+      },
+      {
+       "title": "FUNDING CIRCLE EXTENDS TNT SPORTS PARTNERSHIP TO BACK THE EMIRATES FA CUP AND WOMEN’S FA CUP",
+       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcXprZ2hfQ0JZNzRpb09kbW5NdjJwS0tpTlFxdkJudFRpVVBYaEVPUTVxc1B3eUtTOTdFdERNb2FOaDZKajRvQUxNbTc2UDlkRUc3M2ZXa2dkdGhUd1p6WldJT2JmZnpOYUhCVzgzcWFWdFhwV3ZjVUN1cGY4RF9VYWlSTHFfdXNBZl9fZmpoZk4ycTNOc293Y2NYT0k0UQ?oc=5",
+       "source": "WBD Sports",
+       "summary": "",
+       "time": "2026-12-15T14:49:38+00:00",
+       "outlets": 1,
+       "tag": "Funding Circle",
+       "new": false,
+       "earlier": true
       },
       {
        "title": "Domain Money Appoints Chris Larkin as VP of Partnerships as Its Partner Network, Including Abound Wealth and Money with Katie, Continues to Grow",
@@ -1597,7 +1609,7 @@
    "Latham Advises Monzo on US$500 Million Series J Funding Round (Legal Desire)"
   ],
   "by": "headlines",
-  "made": "2026-12-22T14:39+00:00"
+  "made": "2026-12-22T14:51+00:00"
  },
  "jokes": {
   "date": "2026-12-22",
