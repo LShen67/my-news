@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-22T14:59+00:00",
+ "updated": "2026-12-22T15:17+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -1215,31 +1215,31 @@
        "new": false
       },
       {
+       "title": "How to Communicate with Confidence in Executive Meetings",
+       "link": "https://levelupwithethanevans.substack.com/p/how-to-communicate-with-confidence",
+       "source": "Level Up Newsletter",
+       "summary": "Stop undermining your authority, command greater respect, and remain open to feedback without sacrificing conviction and gravitas",
+       "time": "2026-12-22T13:31:38+00:00",
+       "mins": 3,
+       "outlets": 1,
+       "new": true
+      },
+      {
+       "title": "Why Strong Candidates Fail Behavioral Interviews",
+       "link": "https://levelupwithethanevans.substack.com/p/why-strong-candidates-fail-behavioral",
+       "source": "Level Up Newsletter",
+       "summary": "And How to Fix It as a Hiring Manager and as a Candidate",
+       "time": "2026-12-17T13:31:45+00:00",
+       "mins": 12,
+       "outlets": 1,
+       "new": false
+      },
+      {
        "title": "PS26/30: Mortgage rule review – supporting first-time buyers and underserved consumers",
        "link": "https://www.fca.org.uk/publications/policy-statements/ps26-30-mortgage-rule-review-supporting-first-time-buyers-underserved-consumers",
        "source": "FCA",
        "summary": "We've changed our mortgage lending rules to help creditworthy consumers access suitable mortgages. ... Read PS26/30 (PDF)Why we are changingWe want to help credit-worthy…",
        "time": "2026-12-17T00:09:00+00:00",
-       "outlets": 1,
-       "new": false
-      },
-      {
-       "title": "Mani Sharma to join Costain board",
-       "link": "https://boardagenda.com/2026/12/22/mani-sharma-to-join-costain-board/",
-       "source": "Board Agenda",
-       "summary": "AstraZeneca’s global head of finance will become a non-executive director of the construction engineering group from 1 February 2027. The post Mani Sharma to join Costain board…",
-       "time": "2026-12-22T11:08:13+00:00",
-       "mins": 1,
-       "outlets": 1,
-       "new": true
-      },
-      {
-       "title": "How to support the CEO-chair partnership",
-       "link": "https://boardagenda.com/2026/12/21/how-to-support-the-ceo-chair-partnership/",
-       "source": "Board Agenda",
-       "summary": "Boards have spent decades refining effective governance—yet the relationship between chair and CEO is often left to chemistry and chance. The post How to support the CEO-chair…",
-       "time": "2026-12-21T10:20:12+00:00",
-       "mins": 6,
        "outlets": 1,
        "new": false
       },
@@ -1255,23 +1255,34 @@
        "new": false
       },
       {
+       "title": "Mani Sharma to join Costain board",
+       "link": "https://boardagenda.com/2026/12/22/mani-sharma-to-join-costain-board/",
+       "source": "Board Agenda",
+       "summary": "AstraZeneca’s global head of finance will become a non-executive director of the construction engineering group from 1 February 2027. The post Mani Sharma to join Costain board…",
+       "time": "2026-12-22T11:08:13+00:00",
+       "mins": 1,
+       "outlets": 1,
+       "new": true,
+       "earlier": true
+      },
+      {
+       "title": "How to support the CEO-chair partnership",
+       "link": "https://boardagenda.com/2026/12/21/how-to-support-the-ceo-chair-partnership/",
+       "source": "Board Agenda",
+       "summary": "Boards have spent decades refining effective governance—yet the relationship between chair and CEO is often left to chemistry and chance. The post How to support the CEO-chair…",
+       "time": "2026-12-21T10:20:12+00:00",
+       "mins": 6,
+       "outlets": 1,
+       "new": false,
+       "earlier": true
+      },
+      {
        "title": "News round-up: this week in governance",
        "link": "https://boardagenda.com/2026/12/18/news-round-up-this-week-in-governance-235/",
        "source": "Board Agenda",
        "summary": "Only a fifth of new NEDs are first-timers; boards urged to protect defenders of human rights; FRC audit probe on Man City; CEO tenures grow. The post News round-up: this week in…",
        "time": "2026-12-18T09:02:05+00:00",
        "mins": 3,
-       "outlets": 1,
-       "new": false,
-       "earlier": true
-      },
-      {
-       "title": "Why Strong Candidates Fail Behavioral Interviews",
-       "link": "https://levelupwithethanevans.substack.com/p/why-strong-candidates-fail-behavioral",
-       "source": "Level Up Newsletter",
-       "summary": "And How to Fix It as a Hiring Manager and as a Candidate",
-       "time": "2026-12-17T13:31:45+00:00",
-       "mins": 12,
        "outlets": 1,
        "new": false,
        "earlier": true
@@ -1609,7 +1620,7 @@
    "Latham Advises Monzo on US$500 Million Series J Funding Round (Legal Desire)"
   ],
   "by": "headlines",
-  "made": "2026-12-22T14:59+00:00"
+  "made": "2026-12-22T15:17+00:00"
  },
  "jokes": {
   "date": "2026-12-22",
