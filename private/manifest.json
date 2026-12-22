@@ -6,6 +6,7 @@
    "watchlist.json",
    "prices_config.json",
    "home_values.json",
+   "private_watch.json", "scripts/private_blocks.py",
    "listings.json",
    "sales_history.json",
    "crime.json",

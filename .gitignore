@@ -7,4 +7,6 @@ __pycache__/
 /seen_history.private.json
 /private_log.txt
 /private_log_prices.txt
+/private_watch.json
+/scripts/private_blocks.py
 /days/

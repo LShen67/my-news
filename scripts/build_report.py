@@ -3446,7 +3446,14 @@ def block_bestbuys(b):
     except Exception as e:
         print("  CPIH failed:", type(e).__name__, e, file=sys.stderr)
         inflation = None
-    block = {"source": "Moneyfacts", "savings": savings, "cards": cards, "mortgage": mortgage, "inflation": inflation, "savings_updated": s_upd,
+    # When the best easy-access rate last went up, for the "needs attention" line at the top of Money
+    top, before = next((x for x in savings if x["group"] == "easy"), None), next((x for x in prev.get("savings", []) if x.get("group") == "easy"), None)
+    rise = prev.get("top_rise")
+    if top and before and top["rate"] > before["rate"]:
+        rise = {"rate": top["rate"], "bank": top["bank"], "was": before["rate"], "since": today}
+    elif not top or not rise or top["rate"] != rise["rate"]:
+        rise = None
+    block = {"source": "Moneyfacts", "top_rise": rise, "savings": savings, "cards": cards, "mortgage": mortgage, "inflation": inflation, "savings_updated": s_upd,
              "cards_updated": c_upd, "savings_link": MF_SAVINGS, "isa_link": MF_ISAS, "cards_link": MF_CARDS,
              "mortgage_link": MF_MORTGAGE5, "checked": today}
     with open(MF_FILE, "w", encoding="utf-8") as f:
@@ -4154,6 +4161,13 @@ HANDLERS = {"training_plan": block_training_plan,
             "feed": block_feed, "search": block_search, "companies": block_companies,
             "swap": block_swap, "prices": block_prices, "etfs": block_etfs, "manual_prices": block_manual_prices, "sales": block_sales, "home_values": block_home_values, "listings": block_listings, "kids": block_kids, "shows": block_shows, "ticket_deals": block_ticket_deals, "museums": block_museums, "tfl_stations": block_tfl_stations, "sleep": block_sleep, "workouts": block_workouts, "run_bests": block_run_bests, "health_status": block_health_status, "energy": block_energy, "mse": block_mse, "bestbuys": block_bestbuys, "energy_deals": block_energy_deals, "pension_deals": block_pension_deals, "housel": block_housel, "air_quality": block_air_quality, "crime": block_crime, "famly": block_famly, "price": block_price, "watchlist": block_watchlist, "economy": block_economy, "claude": block_claude, "companies_house": block_companies_house,
             "learn": block_learn, "learn_new": block_learn_new}
+try:   # boxes whose code is private too: scripts/private_blocks.py, sealed with the private files
+    import private_blocks
+    for _name in ("fetch", "NOW", "HOME_FILE", "LR_SPARQL"):
+        setattr(private_blocks, _name, globals()[_name])
+    HANDLERS.update(private_blocks.BLOCKS)
+except ImportError:
+    pass
 
 
 def next_event(n):

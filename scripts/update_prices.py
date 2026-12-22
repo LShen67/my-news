@@ -32,6 +32,13 @@ MARKET_COUNTRIES = {  # names as in the factsheet, without spaces; Israel is in 
     "Emerging markets": "Brazil Chile China Colombia CzechRep. Egypt Hungary India Indonesia Kuwait Malaysia Mexico Pakistan Philippines Qatar "
                         "Romania SaudiArabia SouthAfrica Taiwan Thailand Turkiye UAE Vietnam",
     "Israel": "Israel"}
+# The currency each country's shares move with (euro countries are the ones not listed)
+CURRENCY = dict(p.split(":") for p in (
+    "USA:USD Canada:CAD UK:GBP Japan:JPY Australia:AUD HongKong:HKD Korea:KRW NewZealand:NZD Singapore:SGD Denmark:DKK Iceland:ISK Norway:NOK "
+    "Poland:PLN Sweden:SEK Switzerland:CHF Brazil:BRL Chile:CLP China:CNY Colombia:COP CzechRep.:CZK Egypt:EGP Hungary:HUF India:INR "
+    "Indonesia:IDR Kuwait:KWD Malaysia:MYR Mexico:MXN Pakistan:PKR Philippines:PHP Qatar:QAR Romania:RON SaudiArabia:SAR SouthAfrica:ZAR "
+    "Taiwan:TWD Thailand:THB Turkiye:TRY UAE:AED Vietnam:VND Israel:ILS").split())
+FX_RATES = "https://api.frankfurter.dev/v2/rates?date=%s&base=GBP&quotes=%s"   # central banks' daily reference rates
 
 
 def fetch(url):
@@ -107,7 +114,7 @@ def performance(path, prev):
 def index_weights(prev):
     """What share of the All-World each market is, from the index factsheet: {"date": ..., "weights": {market: %}}."""
     month_end = (datetime.now(timezone.utc).date().replace(day=1) - timedelta(days=1)).isoformat()
-    if prev and prev["date"] >= month_end:
+    if prev and prev["date"] >= month_end and "countries" in prev:
         return prev
     try:
         from pypdf import PdfReader
@@ -122,7 +129,7 @@ def index_weights(prev):
 def read_index_weights(text):
     date = re.search(r"[Dd]ata as at: ?(\d{1,2} [A-Z][a-z]+ \d{4})", text)
     market = {c: m for m, names in MARKET_COUNTRIES.items() for c in names.split()}
-    weights, total = {}, 0.0
+    weights, countries, total = {}, {}, 0.0
     for line in text[text.index("Country/Market Breakdown"):].split("\n"):
         # "Country  companies  market value  weight"; the PDF can put stray spaces inside words and numbers
         row = re.match(r"^\s*([^\d]+?)\s+\d.*?\s(\d{1,2})\s?\.\s?(\d)\s?(\d)\s*$", line)
@@ -137,9 +144,12 @@ def read_index_weights(text):
             raise RuntimeError("unknown country " + country)
         m = market.get(country, "Emerging markets")
         weights[m] = weights.get(m, 0) + w
+        if country in market:
+            countries[country] = w
     if not date or abs(total - 100) > 0.5:
         raise RuntimeError("the countries add up to %.1f%%" % total)
-    return {"date": datetime.strptime(date.group(1), "%d %B %Y").date().isoformat(), "weights": {m: round(w, 2) for m, w in weights.items()}}
+    return {"date": datetime.strptime(date.group(1), "%d %B %Y").date().isoformat(), "weights": {m: round(w, 2) for m, w in weights.items()},
+            "countries": countries}
 
 
 def why_gap(regions, whole, bench, index, market_perf):
@@ -174,6 +184,74 @@ def why_gap(regions, whole, bench, index, market_perf):
         total[key] = round(p - b, 2)
         funds[key] = round(total[key] - sum(row[key] for row in rows.values()), 2)
     return {"index_date": index["date"], "rows": list(rows.values()), "funds": funds, "total": total} if total else None
+
+
+def fx_rates(date):
+    """What £1 bought in each currency on a day: {"USD": 1.28, ...}."""
+    codes = sorted(set(CURRENCY.values()) - {"GBP"} | {"EUR"})
+    got = {x["quote"]: x["rate"] for x in json.loads(fetch(FX_RATES % (date, ",".join(codes))))}
+    if not {"USD", "EUR", "JPY"} <= set(got):
+        raise RuntimeError("no rates for " + date)
+    return dict(got, GBP=1.0)
+
+
+def market_fx(before, after, countries):
+    """How much each market's currencies gained against the pound, in %, by the index's country weights."""
+    out = {"United States": (before["USD"] / after["USD"] - 1) * 100}
+    out["Gold"] = out["United States"]   # gold is priced in dollars
+    for m in INDEX_MARKETS:
+        parts = []
+        for c in MARKET_COUNTRIES[m].split():
+            cur = CURRENCY.get(c, "EUR")
+            if c in countries and cur in before and cur in after:
+                parts.append((countries[c], before[cur] / after[cur] - 1))
+        out[m] = sum(w * g for w, g in parts) / sum(w for w, _ in parts) * 100 if parts else 0.0
+    return out
+
+
+def split_pound(parts):
+    """parts: [(value now, return in pounds %, its currencies' gain against the pound %)] ->
+    (what the markets did in their own currencies, what exchange rates added), in % and percentage points."""
+    start = [(v / (1 + r / 100), r, f) for v, r, f in parts]
+    total = sum(s for s, _, _ in start)
+    whole = sum(v for v, _, _ in parts) / total - 1
+    local = sum(s * (1 + r / 100) / (1 + f / 100) for s, r, f in start) / total - 1
+    return round(local * 100, 2), round((whole - local) * 100, 2)
+
+
+def months_before(date, n):
+    y, m, d = (int(x) for x in date.split("-"))
+    y, m = (y, m - n) if m > n else (y - (n - m) // 12 - 1, (m - n - 1) % 12 + 1)
+    while True:   # 31 May less 3 months is the end of February
+        try:
+            return datetime(y, m, d).date().isoformat()
+        except ValueError:
+            d -= 1
+
+
+def pound_effect(regions, whole, bench, index, market_perf, since_from, day_date):
+    """How much of the 3M, 1Y and since-tracking returns came from markets, and how much from the pound moving.
+    Bonds, property and cash count as being in pounds (the bond funds are hedged)."""
+    asof, out = bench.get("asof"), {}
+    spans = {"3m": (months_before(asof, 3), asof), "1y": (months_before(asof, 12), asof)} if asof else {}
+    if day_date and day_date > since_from:
+        spans["since"] = (since_from, day_date)
+    seen = {}
+    for key, (a, b) in spans.items():
+        for d in (a, b):
+            if d not in seen:
+                seen[d] = fx_rates(d)
+        fx = market_fx(seen[a], seen[b], index["countries"])
+        have = [(r["weight"], r[key], fx.get(r["name"], 0.0)) for r in regions if r.get(key) is not None]
+        if whole.get(key) is None or not have:
+            continue
+        pound = split_pound(have)[1]
+        row = {"from": a, "to": b, "total": whole[key], "fx": pound, "markets": round(whole[key] - pound, 2),
+               "usd": round((seen[b]["USD"] / seen[a]["USD"] - 1) * 100, 2)}
+        if key != "since" and all((market_perf.get(m) or {}).get(key) is not None for m in INDEX_MARKETS):
+            row["index_fx"] = split_pound([(index["weights"].get(m, 0), market_perf[m][key], fx[m]) for m in INDEX_MARKETS])[1]
+        out[key] = row
+    return out or None
 
 
 def ft_sectors(path):
@@ -533,6 +611,14 @@ def main():
             out["market_perf"] = {m: performance(path, kept.get(m)) for m, path in INDEX_MARKETS.items()}
             if out["index_weights"]:
                 out["gap"] = why_gap(out["regions"], out["groups"][0], out["benchmark"], out["index_weights"], out["market_perf"])
+                try:
+                    out["pound"] = pound_effect(out["regions"], out["groups"][0], out["benchmark"], out["index_weights"],
+                                                out["market_perf"], out["since_date"], day_date)
+                    if out["pound"] and cfg.get("pound_note"):
+                        out["pound"]["note"] = cfg["pound_note"]
+                except Exception as e:
+                    print("Couldn't work out the pound's effect -", type(e).__name__, e)
+                    out["pound"] = old_out.get("pound")
         groups_cfg = cfg.get("sector_groups")
         if groups_cfg:  # condense the fund sectors into a few broad groups
             lookup = {n: g for g, names in groups_cfg.items() for n in names}

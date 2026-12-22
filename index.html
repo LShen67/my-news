@@ -115,6 +115,10 @@
   .ai li { font-size: 14px; line-height: 1.35; margin: 2px 0; }
   .ai-note { font-size: 11px; color: #666666; margin: 2px 0 0; }
   .note + .acc-title { margin-top: 20px; }
+  .facts-h { font-size: 13px; font-weight: 600; margin: 12px 0 4px; }
+  .todo ul { margin: 6px 0 0; padding-left: 20px; }
+  .todo li { margin: 4px 0; }
+  .todo p { margin: 0; }
   .pf-key { font-size: 14px; margin: 6px 0 2px; }
   .pf-key span { margin-right: 16px; white-space: nowrap; }
   .pf-key i { display: inline-block; width: 16px; height: 3px; border-radius: 2px; margin-right: 6px; vertical-align: middle; background: #1E5BC6; background: var(--pfyou, #1E5BC6); }
@@ -1750,6 +1754,25 @@
         ' kWh gas a year' + (EC.source ? ', from your ' + esc(EC.source) : '') + '), ' + esc(b.region_name || '') + ' rates, Direct Debit, VAT included. Compares ' + b.count + ' standard tariffs from ' + esc((b.suppliers || []).join(', ')) +
         ' (including Co-op and Sainsbury\'s), read daily from their public tariff APIs. Leaving before ' + dshort(b.window_from) + ' costs £50 per fuel; from then on there\'s no exit fee. ' +
         'An alert (GitHub email and morning notification) comes when a deal saves at least ' + gbp0(b.threshold) + ' a year after exit fees. Not covered: British Gas, OVO, Scottish Power and others without a public tariff feed.</p>';
+    } else if (b.show_as === 'facts') {
+      // A box described entirely by its data: a lead line, tables of label / value, and a note made of text and links
+      if (b.lead) { h += '<p class="kids-h">' + esc(b.lead) + '</p>'; }
+      for (var fg = 0; fg < (b.groups || []).length; fg++) {
+        var FG = b.groups[fg];
+        if (!FG.rows.length) { continue; }
+        h += '<p class="facts-h">' + esc(FG.title) + '</p><table class="etf">';
+        for (var fr = 0; fr < FG.rows.length; fr++) {
+          var FR = FG.rows[fr];
+          h += '<tr><td>' + (FR.link ? '<a href="' + esc(FR.link) + '" target="_blank" rel="noopener">' + esc(FR.label) + '</a>' : esc(FR.label)) + (FR.sub ? '<span class="etf-name">' + esc(FR.sub) + '</span>' : '') +
+            '</td><td class="num"><b class="' + esc(FR.cls || '') + '">' + esc(FR.value) + '</b>' + (FR.small ? '<span class="etf-name">' + esc(FR.small) + '</span>' : '') + '</td></tr>';
+        }
+        h += '</table>';
+      }
+      if (b.note) {
+        h += '<p class="note">';
+        for (var fn = 0; fn < b.note.length; fn++) { h += b.note[fn].u ? '<a href="' + esc(b.note[fn].u) + '" target="_blank" rel="noopener">' + esc(b.note[fn].t) + '</a>' : esc(b.note[fn].t); }
+        h += '</p>';
+      }
     } else if (b.type === 'pension_deals') {
       // Pension transfer deals (block_pension_deals in scripts/build_report.py); the pension's value is never shown
       var PO = b.offers || [];
@@ -2258,9 +2281,11 @@
       if (TRACK) { h += '<div class="block wide upnext" data-area="next" id="' + trackId('upNext', TRACK) + '"></div>'; }  // filled by learnProgress()
       if (hasTips && learnSec < 0 && /\bAI\b/.test(s.name)) { h += tipsBlock(data.tips); tipsPlaced = true; }
       nav += '<a href="#sec' + i + '" data-screen="' + scr + '">' + esc(shortName(s.name)) + '</a>';
+      var isMoney = !VIEW_DATE && scr === 'money' && !watchHere;
+      if (isMoney) { MONEY = s.blocks; h += '<div class="block wide todo" id="moneyTop"></div>'; }   // filled by moneyTop()
       for (var j = 0; j < s.blocks.length; j++) {
         var bl = s.blocks[j];
-        h += block(bl, SUBT ? areaOf(s, j) : j);
+        h += isMoney ? block(bl, SUBT ? areaOf(s, j) : j).replace('<div class="block', '<div id="mb' + j + '" class="block') : block(bl, SUBT ? areaOf(s, j) : j);
         if (bl.type === 'swap' && !bl.error) { swap = bl; swapSec = '#sec' + i; }
         if (bl.type === 'watchlist' && !bl.error) { watch = bl; watchSec = '#sec' + i; }
         if (bl.type === 'sleep' && !bl.error) { sleepB = bl; healthSec = '#sec' + i; }
@@ -2285,6 +2310,7 @@
       nav = '<a href="#secR">Week</a>' + nav;
     }
     $('report').innerHTML = h;
+    moneyTop();
     showVideos();
     learnProgress();
     if (MODERN && window.addEventListener) { spy(); }
@@ -2363,6 +2389,7 @@
   function pct0(w) { return Math.round(w) === 0 ? '&lt;1%' : Math.round(w) + '%'; }
   function pctCell(v) {
     if (v === null || v === undefined) { return '<td class="num"></td>'; }
+    if (Math.abs(v) < 0.05) { v = 0; }   // no "-0.0%"
     return '<td class="num ' + (v > 0 ? 'down' : v < 0 ? 'up' : '') + '">' + (v > 0 ? '+' : '') + v.toFixed(1) + '%</td>';
   }
   // cols: 'full' = Day/3M/1Y/Since, 'returns' = Day/3M/1Y, 'weight' = weight only
@@ -2583,8 +2610,68 @@
     return t + '</table></div><p class="note">In percentage points: what holding more or less of each market than the index did to your return. The funds row is how your funds did against their own markets, and takes in small date differences. ' +
       'Index weights: <a href="https://www.lseg.com/en/ftse-russell/indices/ftseall-world" target="_blank" rel="noopener">FTSE Russell</a>, ' + day(gap.index_date) + '.</p>';
   }
+  // Top of Money: only what needs doing. Each check answers for one box; most days there is nothing.
+  var MONEY = null, MONEY_PRICES = null;
+  function moneyTodo(blocks, prices, now) {
+    var out = [], k, d, best;
+    function days(iso) { return (parseIso(iso) - now) / 86400000; }
+    for (k = 0; k < blocks.length; k++) {
+      var b = blocks[k], to = '#mb' + k;
+      if (b.error) { out.push({ t: b.name + ' couldn\'t load today', to: to }); continue; }
+      for (d = 0; d < (b.attention || []).length; d++) { out.push({ t: b.attention[d], to: to }); }
+      if (b.type === 'energy_deals' && b.current) {
+        best = null;
+        for (d = 0; d < (b.deals || []).length; d++) { if (b.deals[d].net >= (b.alert_saving || 50) && (!best || b.deals[d].net > best.net)) { best = b.deals[d]; } }
+        if (best) { out.push({ t: 'Cheaper energy: ' + best.label + ' saves about £' + Math.round(best.net) + ' a year after exit fees', to: to }); }
+        else if (b.current.ends && days(b.current.ends) <= 49) { out.push({ t: 'Your energy fix ends ' + day(b.current.ends) + ': you can switch now with no exit fee', to: to }); }
+      }
+      if (b.type === 'bestbuys' && b.top_rise && days(b.top_rise.since) > -3) {
+        out.push({ t: 'New best easy-access rate: ' + b.top_rise.rate.toFixed(2) + '% (' + b.top_rise.bank + '), up from ' + b.top_rise.was.toFixed(2) + '%', to: to });
+      }
+      if (b.type === 'pension_deals' && b.remind_from && days(b.remind_from) <= 0 && (b.offers || []).length) {
+        out.push({ t: (days(b.switch_from) > 0 ? 'Your pension can move from ' + day(b.switch_from) : 'Your pension can move now') + ': ' + b.offers.length + ' transfer offer' + (b.offers.length > 1 ? 's' : ''), to: to });
+      }
+      if (b.type === 'prices' && prices) {
+        if (now - parseIso(prices.updated) > 14 * 3600000) { out.push({ t: 'Portfolio prices haven\'t updated since ' + day(prices.updated), to: to }); }
+        var w = 0;
+        for (d = 0; d < (prices.rows || []).length; d++) { if (perfOld(prices.rows[d], prices.updated)) { w += prices.rows[d].weight || 0; } }
+        if (w >= 3) { out.push({ t: '3M / 1Y returns are out of date for ' + Math.round(w) + '% of the portfolio', to: to }); }
+      }
+    }
+    return out;
+  }
+  function moneyTop(prices) {
+    var el = $('moneyTop'), h = '', k;
+    MONEY_PRICES = prices || MONEY_PRICES;
+    if (!el || !MONEY) { return; }
+    var list = moneyTodo(MONEY, MONEY_PRICES, new Date().getTime());
+    for (k = 0; k < list.length; k++) { h += '<li><a href="' + list[k].to + '">' + esc(list[k].t) + '</a></li>'; }
+    el.innerHTML = list.length ? '<p><b>⚠ Needs attention</b></p><ul>' + h + '</ul>' : '<p><b>✓ Nothing to do today</b></p>';
+  }
+  // How much of each return came from markets, and how much from the pound moving
+  function poundTable(p, from) {
+    var keys = ['3m', '1y', 'since'], t, k, y = p['1y'], any = false;
+    function row(name, get, unit, cls) {
+      var r = '<tr' + (cls ? ' class="' + cls + '"' : '') + '><td>' + name + '</td>';
+      for (k = 0; k < keys.length; k++) {
+        var v = p[keys[k]] ? get(p[keys[k]]) : null, n = v === null || v === undefined ? null : Math.round(v * 10) / 10;
+        r += '<td class="num ' + (n > 0 ? 'down' : n < 0 ? 'up' : '') + '">' + (n === null ? '' : signed(v, unit)) + '</td>';
+      }
+      return r + '</tr>';
+    }
+    t = '<h4 class="acc-title">What the pound did to your return</h4><div class="tbl-scroll"><table class="etf"><tr><th></th><th class="num">3M</th><th class="num">1Y</th><th class="num">Since<span class="long"> ' + from + '</span></th></tr>' +
+      row('Markets themselves', function (x) { return x.markets; }, '%') + row('Exchange rates', function (x) { return x.fx; }, '%') +
+      row('Your return', function (x) { return x.total; }, '%', 'pf-row') + row('All-World\'s exchange rates', function (x) { return x.index_fx; }, '%', 'bench') + '</table></div><p class="note">';
+    if (y) {
+      any = Math.abs(y.usd) >= 0.5;
+      t += 'Over the year the pound ' + (any ? (y.usd < 0 ? 'fell ' : 'rose ') + Math.abs(y.usd).toFixed(1) + '% against the dollar' : 'barely moved against the dollar') + '. ';
+    }
+    return t + 'A weaker pound makes overseas shares worth more to you, and a stronger one makes them worth less. An estimate, from the currencies of each market. ' + (p.note ? esc(p.note) + ' ' : '') +
+      'Rates: <a href="https://frankfurter.dev" target="_blank" rel="noopener">central banks, via Frankfurter</a>.</p>';
+  }
   function showPrices(data) {
     var box = $('pricesBox');
+    moneyTop(data);
     if ($('stampMoney') && data.updated) {
       $('stampMoney').innerHTML = 'Prices ' + stamp(data.updated).toLowerCase() + ' · ' + $('stampMoney').innerHTML.replace(/^Prices [^·]*· /, '').toLowerCase();
     }
@@ -2677,6 +2764,7 @@
       }
     }
     if (data.gap) { h += gapTable(data.gap); }
+    if (data.pound) { h += poundTable(data.pound, since); }
     // By sector: today's weight and how far it has moved over 1 year and since tracking began, in percentage points.
     // Weight then = today's weight ÷ (1 + that sector's change), rescaled so all sectors add up to 100%.
     function weightShiftTable(rowsIn) {
