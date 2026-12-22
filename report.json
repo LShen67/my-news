@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-22T18:00+00:00",
+ "updated": "2026-12-22T18:03+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -50,20 +50,11 @@
        "new": false
       },
       {
-       "title": "Cyber attacks in UK finance hit record as AI fuels ‘relentless’ hacks",
-       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPY2VmUlNxUFRZaWpneGwzb3lnU3lCNFhIakFOdDVuczNzWi1ZcktCaWp2Y3NaaUtEdzF3b08xVnVpYUFwYmdNOFItT291WkRtb2hzY29abERKVU4tQ08weWZ5NFB4cUtlRExoalNBakhWekJrM0IzT2RwUGVxYW9OSEY3T18?oc=5",
-       "source": "Financial Times",
+       "title": "UK War-Game of Rogue AI Shows Model Hitting Banks, Hospitals",
+       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMEpUZnVEdk1DcmxobGlkVVRSMXBCZWpvMUdaeWtRYWZrbEdZTUs4R243TE1la0RWbWxITDJTemJnYWxnZXNrQVM4RFpyTFlMRnVFOW01QmpvVVA4cXNRTUNJcG8yZDNyRFJ3MXlGY09DcVRWUllzeEFTSHJwTjFlS3FjMHpqcjJXZGtXdnVhZVhCRk1uUjJWQ0gwVWhqR29Sd0NvWTZaVHpGLWYzMVJF?oc=5",
+       "source": "Bloomberg.com",
        "summary": "",
-       "time": "2026-12-22T05:00:14+00:00",
-       "outlets": 1,
-       "new": true
-      },
-      {
-       "title": "UK Prime Minister Warns of AI Cyberattacks on Bank Accounts",
-       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wbGNKLTI1NUd1RnBweWlSdVp1cEUxazN2aWk5S0NmLUVObFlnTFRUcV9zdlZwZHpHTk1FcnphdlhHNlR3VlRkdnhfLWlDZlI2RHBxQ2FUeWdTU3p5N3hnUGMxdEg?oc=5",
-       "source": "Peradaban.id",
-       "summary": "",
-       "time": "2026-12-19T08:54:05+00:00",
+       "time": "2026-12-17T00:01:00+00:00",
        "outlets": 2,
        "new": false
       },
@@ -75,15 +66,6 @@
        "time": "2026-12-22T08:00:00+00:00",
        "outlets": 1,
        "new": true
-      },
-      {
-       "title": "91% of Finance Chiefs Expect AI Agents to Boost Profits, but Trust Remains a Barrier",
-       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNjR1Q2tacGR6TWdreFVFVVFfZktJRFBsQ2UxbnplUUxRTngtMm9vd0l4TU4tRnpCREEzY3kwSllkV0hFeGlzM1JxR3E2MHFaYThobG10a09RdjRxSTNmQUhpQ04xSDZQVE1DbkNLN0d1N2lNaWMwOEN5S3NWMGNGLWJqazQ4Mk1ZdzFITkNrZXVmcjlZNE5BMmpTMmpNTm9zamhSckFsTzFDb1FhR1dBbEo0ZzRwMEM0YWVBUmM4NG4?oc=5",
-       "source": "Financial IT",
-       "summary": "",
-       "time": "2026-12-21T15:51:32+00:00",
-       "outlets": 2,
-       "new": false
       }
      ],
      "name": "AI in lending & fintech",
@@ -115,24 +97,6 @@
        "source": "Addleshaw Goddard",
        "summary": "",
        "time": "2026-12-21T15:36:23+00:00",
-       "outlets": 2,
-       "new": false
-      },
-      {
-       "title": "FCA confirms changes to help widen access to home ownership",
-       "link": "https://www.fca.org.uk/news/press-releases/fca-confirms-changes-help-widen-access-home-ownership",
-       "source": "FCA",
-       "summary": "Lenders will have more flexibility to help first time buyers, older borrowers and the self-employed get on the housing ladder, as part of a raft of changes confirmed by the FCA.…",
-       "time": "2026-12-17T09:06:00+00:00",
-       "outlets": 2,
-       "new": false
-      },
-      {
-       "title": "FCA will not defend motor finance scheme legal challenges and sets out no scheme plans",
-       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMzhlZHZ6clFrbmp1NW15WXlYOUlnTmtYZ1pFX2tGZ3hlUnRHSkF2X0dDaDZBWi1FMU1LLXFvMVEwQjdNVVpxQUhocHNWV0ZhOFFlbFk3R2lxbTJiY2V5a0c5MWVXNGstR29ERXZQbEpudjBDSEh2enQtdzEtUC1xcm03U2swWWU4ckJobGFySWJZSU92bEJKczlmYmVEZERVekVmWXZZLWtxcEdwb1RqNFRFaE4tM0E?oc=5",
-       "source": "Financial Conduct Authority | FCA",
-       "summary": "",
-       "time": "2026-12-15T07:01:32+00:00",
        "outlets": 2,
        "new": false
       }
@@ -201,16 +165,6 @@
        "time": "2026-12-14T15:38:47+00:00",
        "outlets": 1,
        "older": true,
-       "tag": "Funding Circle",
-       "new": false
-      },
-      {
-       "title": "FUNDING CIRCLE EXTENDS TNT SPORTS PARTNERSHIP TO BACK THE EMIRATES FA CUP AND WOMEN’S FA CUP",
-       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcXprZ2hfQ0JZNzRpb09kbW5NdjJwS0tpTlFxdkJudFRpVVBYaEVPUTVxc1B3eUtTOTdFdERNb2FOaDZKajRvQUxNbTc2UDlkRUc3M2ZXa2dkdGhUd1p6WldJT2JmZnpOYUhCVzgzcWFWdFhwV3ZjVUN1cGY4RF9VYWlSTHFfdXNBZl9fZmpoZk4ycTNOc293Y2NYT0k0UQ?oc=5",
-       "source": "WBD Sports",
-       "summary": "",
-       "time": "2026-12-15T14:49:38+00:00",
-       "outlets": 1,
        "tag": "Funding Circle",
        "new": false
       },
@@ -322,16 +276,6 @@
        "outlets": 2,
        "tag": "Compare the Market",
        "new": false
-      },
-      {
-       "title": "EXPERIAN PLC S/ADR (EXPGY) Stock Price and Data",
-       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9QQ1ROczRTS2xlM1pva2h4WkFtV2FvTEcySTNGWWlzb0FkaTlENnJvV25INElrUFBfUTZSMUwzRDdtT21nSlVtcnhGVkVHdE1kbkM4UlR2azNZTzBKd29WM1dheGZwLTdmNTlxTW9qRm1uWV9hbEJEY3ZpdWE?oc=5",
-       "source": "Business Insider",
-       "summary": "",
-       "time": "2026-12-17T03:25:09+00:00",
-       "outlets": 1,
-       "tag": "Experian",
-       "new": true
       }
      ],
      "note": "No news in the last 14 days for: none",
@@ -342,11 +286,11 @@
      "items": [
       {
        "title": "Equifax fined for giving unregulated overseas firm access to consumer records",
-       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaEVlc25qX2drYTFmX3JQUHo5NnNuSEJSelpTbk5JYUJHVkJla3p6THZ5aGdtem5HZUQxMllxRzJHaG1lemVTXzhab3RNVDFVY3FvSjNXNkVkTFFNVjVGZEpxem5wOTdqZTBxWFBqTXYwTWw4VTVjX0h1cThOVmtVZEtTcHdqajhSTkFrNXNSU09YOWdzTFE?oc=5",
-       "source": "The Independent",
+       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdl8tQjI3ZEk1Z3dQTUlHZ3BXd2YyVkRaR0lLNGF6ZmRZdEQyZjZYZFZ2S04tWkJ0OTdCMUJDeWZLbTdldDM5ZFlYWmJJdHhQOVkyQU5DY3dUSmJubzU4MUhmN25KUlRyT3Z3YkFCdGxpaFNtUndFS19LUjBzZEgxdG81emFicWVNbnJ3?oc=5",
+       "source": "London Evening Standard",
        "summary": "",
-       "time": "2026-12-18T13:16:00+00:00",
-       "outlets": 4,
+       "time": "2026-12-18T13:17:30+00:00",
+       "outlets": 5,
        "new": false
       },
       {
@@ -366,15 +310,6 @@
        "time": "2026-12-18T16:32:57+00:00",
        "outlets": 2,
        "new": false
-      },
-      {
-       "title": "Credit Agency Equifax Fined £781,000 by FCA",
-       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVmw3Snoyand0WEVaNmtlTTJGeXRnYzNuSVhQNEpPdHN4U2xQWnpHbVRSb09JZkE5cDdlNHNoTW8xNzdHLUJtcDlGYmRrT3VNZEczVWh2Z1NlcHRiVzRTX2F5b1lrQzYxdWljU1hndC1YNzZlRTFKWTZ1ZTZxYmVnWUVUWTQ?oc=5",
-       "source": "LeapRate",
-       "summary": "",
-       "time": "2026-12-21T17:00:09+00:00",
-       "outlets": 3,
-       "new": true
       }
      ],
      "name": "Credit bureaus",
@@ -1525,13 +1460,7 @@
    ]
   }
  ],
- "kept": [
-  "AI in lending & fintech",
-  "Regulation & consumer credit",
-  "Lenders",
-  "Price comparison & credit marketplaces",
-  "Credit bureaus"
- ],
+ "kept": [],
  "tips": {
   "claude": {
    "tip": "In Claude Code, press Shift+Tab to switch to plan mode, where Claude explores and proposes an approach without editing files or running commands.",
@@ -1552,7 +1481,7 @@
    "Latham Advises Monzo on US$500 Million Series J Funding Round (Legal Desire)"
   ],
   "by": "headlines",
-  "made": "2026-12-22T18:00+00:00"
+  "made": "2026-12-22T18:03+00:00"
  },
  "jokes": {
   "date": "2026-12-22",
