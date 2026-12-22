@@ -8,5 +8,6 @@ __pycache__/
 /private_log.txt
 /private_log_prices.txt
 /private_watch.json
+/private_watch_2.json
 /scripts/private_blocks.py
 /days/
