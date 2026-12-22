@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-22T10:20+00:00",
+ "updated": "2026-12-22T14:39+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -31,7 +31,7 @@
        "source": "Reuters",
        "summary": "",
        "time": "2026-12-21T19:39:43+00:00",
-       "outlets": 6,
+       "outlets": 14,
        "new": true
       }
      ],
@@ -46,17 +46,8 @@
        "source": "BBC",
        "summary": "",
        "time": "2026-12-16T10:58:13+00:00",
-       "outlets": 3,
+       "outlets": 4,
        "new": false
-      },
-      {
-       "title": "Banks should refuse to pay when your AI falls for a scam",
-       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORF9qdEVjQUkyN3oxOXptOFJnQ2pnamhTc09nWWdjMGk5azREZGZXQUQ3NnlYNUJYRGJ6Vl9vRnhha2xRcUFBT1FtZm8xWGJ4dEsyNEJ2RWFHTjljaDhRTjBYaGp4UnZNMEgyVktrWU1XSS1ZRzdFZU9PUVk2VnBqc2NmTzNWVTZ5d3JvM3kwMEJ0ZU5VZHZDYkw1bEhmMk5oR19VNUFxeDM5QWVLZWJOUw?oc=5",
-       "source": "The Telegraph",
-       "summary": "",
-       "time": "2026-12-22T08:00:00+00:00",
-       "outlets": 1,
-       "new": true
       },
       {
        "title": "Cyber attacks in UK finance hit record as AI fuels ‘relentless’ hacks",
@@ -66,6 +57,15 @@
        "time": "2026-12-22T05:00:14+00:00",
        "outlets": 1,
        "new": true
+      },
+      {
+       "title": "UK Prime Minister Warns of AI Cyberattacks on Bank Accounts",
+       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wbGNKLTI1NUd1RnBweWlSdVp1cEUxazN2aWk5S0NmLUVObFlnTFRUcV9zdlZwZHpHTk1FcnphdlhHNlR3VlRkdnhfLWlDZlI2RHBxQ2FUeWdTU3p5N3hnUGMxdEg?oc=5",
+       "source": "Peradaban.id",
+       "summary": "",
+       "time": "2026-12-19T08:54:05+00:00",
+       "outlets": 2,
+       "new": false
       }
      ],
      "name": "AI in lending & fintech",
@@ -79,7 +79,16 @@
        "source": "FCA",
        "summary": "The FCA has fined Equifax Limited (Equifax) £781,000 after it gave an unregulated overseas firm access to UK consumers’ data when it should not have had access. Equifax is a…",
        "time": "2026-12-18T11:27:00+00:00",
-       "outlets": 13,
+       "outlets": 4,
+       "new": false
+      },
+      {
+       "title": "FCA fines Equifax for failing to protect consumer credit data",
+       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU1BnWVhSNmY3ckpoSTdxSlZoQ0NkNGFuYW9WMkctakpSSTVTU3Vza2FfdEtOMnRYNTVweG1jaFZFQ0ZKb0p6dDBGS0o0SHBnaWx3Zm5Obkh0dFVkRktIS1k1OGpPVHh2Mk9LdVhLY3BrQk9kNDBlY2hmTG1QYmtlaTZBZmEwTTJreVRXbkQzZ2VwcmtlUFRCaEQwZnpsNVF2Qnk0U2RBRQ?oc=5",
+       "source": "Finextra Research",
+       "summary": "",
+       "time": "2026-12-18T15:32:00+00:00",
+       "outlets": 7,
        "new": false
       },
       {
@@ -88,15 +97,6 @@
        "source": "Addleshaw Goddard",
        "summary": "",
        "time": "2026-12-21T15:36:23+00:00",
-       "outlets": 2,
-       "new": false
-      },
-      {
-       "title": "FCA confirms changes to help widen access to home ownership",
-       "link": "https://www.fca.org.uk/news/press-releases/fca-confirms-changes-help-widen-access-home-ownership",
-       "source": "FCA",
-       "summary": "Lenders will have more flexibility to help first time buyers, older borrowers and the self-employed get on the housing ladder, as part of a raft of changes confirmed by the FCA.…",
-       "time": "2026-12-17T09:06:00+00:00",
        "outlets": 2,
        "new": false
       }
@@ -153,7 +153,7 @@
        "source": "Bloomberg.com",
        "summary": "",
        "time": "2026-12-17T09:28:54+00:00",
-       "outlets": 16,
+       "outlets": 13,
        "tag": "Revolut",
        "new": false
       },
@@ -257,11 +257,11 @@
        "new": false
       },
       {
-       "title": "EXPERIAN PLC S/ADR (EXPGY) Stock Price and Data",
-       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9QQ1ROczRTS2xlM1pva2h4WkFtV2FvTEcySTNGWWlzb0FkaTlENnJvV25INElrUFBfUTZSMUwzRDdtT21nSlVtcnhGVkVHdE1kbkM4UlR2azNZTzBKd29WM1dheGZwLTdmNTlxTW9qRm1uWV9hbEJEY3ZpdWE?oc=5",
-       "source": "Business Insider",
+       "title": "Experian and Mitek Systems Join Forces to Advance Age Assurance for a New Era of Digital Compliance",
+       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNY0hCYm9wSG04MDg3enZBWVVPNWNoMFVaeldKbERtbG5fazkzWUZZUXE4OHoxZ3FRcnhpdXJrMWVrWThPYUVvdlBBMnFoUmJWQXdYTmlDSy03czctY1ZPeTUzWTVnVjlnVGpmUzlIdDZqMFFWU1ZacTh0aDE0MUkxREs2WTQ5YkNDcUE1Ty1HY1FlaFZnVDBsSWJZbw?oc=5",
+       "source": "Yahoo Finance",
        "summary": "",
-       "time": "2026-12-17T03:25:09+00:00",
+       "time": "2026-12-17T14:00:00+00:00",
        "outlets": 1,
        "tag": "Experian",
        "new": true
@@ -293,6 +293,15 @@
        "new": false
       },
       {
+       "title": "Equifax fined £781,000 by UK FCA",
+       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5tTFp2N1BfQVM4aExYYmJhaEFnbHh5TWszS1k1Z04wbEVQY2hZZ3B0YWRVeGxIQUpNNFJhMk5JN2pvakV2VUQwRV9ITVdYaGlXQTZXcVZfWm5HREZXUFlQWU5ObHk3YnpEZXQ2bmpwaURDQ3ZodmdYSGhUZ190UQ?oc=5",
+       "source": "FinTech Futures",
+       "summary": "",
+       "time": "2026-12-22T11:51:19+00:00",
+       "outlets": 5,
+       "new": true
+      },
+      {
        "title": "Equifax fined £781,000 after being tricked into sharing UK data",
        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQM0dlYnJVQV92NG1lMUdyV3A4WG9UYzlSWkk5czF1clo4UTU2SVJmb2h5SnJfdHRlMG1kdG9uYzNrUkh0am5wMFh6eGgyT01OTmFFMHBlNzhWZE9WY3JHVktrZC1HNmQ1LWtiY3BEbDFUQTBCNjZUM0RfWnZhbnlVaXJUOHNRM3hGUER0dEZOSE41T0JiemE3eVVBXzQ4cVNWbXJhQ1NEQUZGMC1QLUMtRlNhaUItTkdTMWNNMW13RVNmZDEwdGlyXzBSOA?oc=5",
        "source": "The Times",
@@ -300,15 +309,6 @@
        "time": "2026-12-18T16:32:57+00:00",
        "outlets": 2,
        "new": false
-      },
-      {
-       "title": "Credit Agency Equifax Fined £781,000 by FCA",
-       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVmw3Snoyand0WEVaNmtlTTJGeXRnYzNuSVhQNEpPdHN4U2xQWnpHbVRSb09JZkE5cDdlNHNoTW8xNzdHLUJtcDlGYmRrT3VNZEczVWh2Z1NlcHRiVzRTX2F5b1lrQzYxdWljU1hndC1YNzZlRTFKWTZ1ZTZxYmVnWUVUWTQ?oc=5",
-       "source": "LeapRate",
-       "summary": "",
-       "time": "2026-12-21T17:00:09+00:00",
-       "outlets": 3,
-       "new": true
       }
      ],
      "name": "Credit bureaus",
@@ -477,7 +477,7 @@
       "listen": "https://www.bbc.co.uk/sport/football/teams/fulham"
      },
      "standing": {
-      "text": "Premier League: 16th of 20 · 13 pts from 16 games (goal difference -8)"
+      "text": "Premier League: 17th of 20 · 13 pts from 16 games (goal difference -8)"
      },
      "last": {
       "text": "Last: Leeds 3–0 Fulham (Lost)",
@@ -1129,6 +1129,16 @@
        "new": false
       },
       {
+       "title": "Mani Sharma to join Costain board",
+       "link": "https://boardagenda.com/2026/12/22/mani-sharma-to-join-costain-board/",
+       "source": "Board Agenda",
+       "summary": "AstraZeneca’s global head of finance will become a non-executive director of the construction engineering group from 1 February 2027. The post Mani Sharma to join Costain board…",
+       "time": "2026-12-22T11:08:13+00:00",
+       "mins": 1,
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "How to support the CEO-chair partnership",
        "link": "https://boardagenda.com/2026/12/21/how-to-support-the-ceo-chair-partnership/",
        "source": "Board Agenda",
@@ -1147,16 +1157,6 @@
        "mins": 40,
        "outlets": 1,
        "pocketcasts": "https://pca.st/itunes/458827716",
-       "new": false
-      },
-      {
-       "title": "News round-up: this week in governance",
-       "link": "https://boardagenda.com/2026/12/18/news-round-up-this-week-in-governance-235/",
-       "source": "Board Agenda",
-       "summary": "Only a fifth of new NEDs are first-timers; boards urged to protect defenders of human rights; FRC audit probe on Man City; CEO tenures grow. The post News round-up: this week in…",
-       "time": "2026-12-18T09:02:05+00:00",
-       "mins": 3,
-       "outlets": 1,
        "new": false
       }
      ],
@@ -1475,13 +1475,13 @@
   "date": "2026-12-22",
   "bullets": [
    "Revolut Rolls Out UK Credit Cards in Bid to Broaden Offering (Bloomberg.com)",
-   "FCA fines Equifax £781,000 over failures to protect consumer credit data (FCA)",
-   "Latham Advises Monzo on US$500 Million Series J Funding Round (Legal Desire)",
+   "FCA fines Equifax for failing to protect consumer credit data (Finextra Research)",
+   "Equifax fined £781,000 by UK FCA (FinTech Futures)",
    "Burnham warns AI-led cyber attacks could target bank accounts (BBC)",
-   "Why Miami was the first sign Piastri needed to change his driving style for F1 2026 (Autosport)"
+   "Latham Advises Monzo on US$500 Million Series J Funding Round (Legal Desire)"
   ],
   "by": "headlines",
-  "made": "2026-12-22T10:20+00:00"
+  "made": "2026-12-22T14:39+00:00"
  },
  "jokes": {
   "date": "2026-12-22",
