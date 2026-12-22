@@ -266,7 +266,14 @@
     .lock-form { display: flex; gap: 8px; margin: 8px 0; }
     .lock-form input { flex: 1; min-width: 0; font: inherit; font-size: 16px; padding: 8px 10px; border: 1px solid #999; border-radius: 8px; background: transparent; color: inherit; }
     .lock-form button { font: inherit; padding: 8px 14px; border: 1px solid #999; border-radius: 8px; background: transparent; color: inherit; cursor: pointer; }
-    .glance .wx .wx-warn a { display: inline-block; padding: 6px 0 2px; color: var(--accent); font-weight: 600; }
+    .glance .wx .wx-warn { padding-top: 6px; }
+    .glance .wx .wx-w, .wx-line .wx-w { display: block; margin: 2px 0 8px; color: var(--ink); line-height: 1.45; }
+    .glance .wx .wx-w b, .wx-line .wx-w b { display: inline; font-size: inherit; }
+    .glance .wx .wx-w .wx-lv, .wx-line .wx-w .wx-lv { padding: 1px 8px; border-radius: 6px; background: var(--tagbg); }
+    .glance .wx .wx-w .wx-lv.yellow, .wx-line .wx-w .wx-lv.yellow { background: #FFE923; color: #000000; }   /* the Met Office's own colours */
+    .glance .wx .wx-w .wx-lv.amber, .wx-line .wx-w .wx-lv.amber { background: #FF9900; color: #000000; }
+    .glance .wx .wx-w .wx-lv.red, .wx-line .wx-w .wx-lv.red { background: #CC0033; color: #FFFFFF; }
+    .glance .wx .wx-cr, .wx-line .wx-cr { display: block; font-size: 11px; }
     .glance .wx .wx-tmrw { margin-top: 4px; padding-top: 4px; border-top: 1px solid var(--line); color: var(--ink); clear: both; }
     /* Weather card: a picture of the current weather (drawn by wxIcon) */
     .wx-ic { float: right; width: 56px; height: 56px; margin: -6px -6px 0 10px; }
@@ -2486,9 +2493,87 @@
     if (!g || !WX_CARD) { return; }
     if (old) { old.parentNode.removeChild(old); }
     g.insertAdjacentHTML('afterbegin', WX_CARD);
+    drawWarn();
   }
+  // Met Office Weather Warnings for the weather card's place, said on the card itself: "no warnings", or the warning in full.
+  // Read live from the Met Office's own public layer (National Severe Weather Warning Service, Open Licence). The licence asks for the
+  // credit line, and that new, changed and ended warnings show within 10 minutes: so it is read every 5 while the page is open, and
+  // never saved. If it can't be read the card says so, rather than let silence look like "no warnings".
+  var WARN = null, WARN_AT = 0, WARN_BUSY = false;   // WARN: null = not read yet, false = couldn't be read, else the list
+  var WARN_URL = 'https://services.arcgis.com/Lq3V5RFuTBC9I7kv/arcgis/rest/services/Met_Office_National_Severe_Weather_Warning_Service_Live/FeatureServer/0/query';
+  function warnTime(text, ms) {   // "2026-12-21T05:00:00Z" or "05:00 GMT, Mon 21 Dec 2026"; else the layer's own date (milliseconds)
+    var s = String(text || ''), m = /(\d{1,2}):(\d\d)\s*(GMT|BST)\D*?(\d{1,2})\s+([A-Z][a-z]{2})[a-z]*\s+(\d{4})/.exec(s), t;
+    if (m) {
+      for (t = 0; t < 12; t++) { if (MON[t] === m[5]) { return Date.UTC(+m[6], t, +m[4], +m[1] - (m[3] === 'BST' ? 1 : 0), +m[2]); } }
+    }
+    t = /^\d{4}-\d\d-\d\dT[\d:.]+(Z|[+-]\d\d:?\d\d)$/.test(s) ? Date.parse(s) : NaN;
+    return isNaN(t) ? +ms : t;
+  }
+  function warnWords(v, join) {   // a list, a list written as text, or lines of text -> one string
+    var s = v === null || v === undefined ? '' : v, k, out = [];
+    if (typeof s === 'string' && /^\s*\[/.test(s)) { try { s = JSON.parse(s); } catch (e) {} }
+    s = typeof s === 'string' ? s.replace(/<[^>]+>/g, '\n').split(/[\r\n•|]+/) : s;
+    for (k = 0; k < s.length; k++) { var p = String(s[k]).replace(/^[\s\-,;]+|[\s,;]+$/g, ''); if (p) { out.push(p); } }
+    return out.join(join);
+  }
+  function warnList(features) {
+    var out = [], rank = { red: 3, amber: 2, yellow: 1 }, k;
+    for (k = 0; k < features.length; k++) {
+      var a = features[k].attributes, lv = (/red|amber|yellow/i.exec(a.warninglevel || '') || [''])[0].toLowerCase();
+      out.push({ level: lv, rank: rank[lv] || 0, type: warnWords(String(a.weathertype || 'weather').replace(/_/g, ' ').replace(/\s*,\s*/g, '|'), ' and ').toLowerCase().replace(/["\[\]]/g, ''),
+        head: warnWords(a.warningheadline, ' '), expect: warnWords(a.whatToExpect, '. ').replace(/([.!?])\. /g, '$1 '), updated: parseFloat(a.warningVersion) >= 2,
+        from: warnTime(a.validFromDateString, a.validfromdate), to: warnTime(a.validToDateString, a.validtodate) });
+    }
+    out.sort(function (x, y) { return y.rank - x.rank || x.from - y.from; });   // worst first
+    return out;
+  }
+  function warnWhen(from, to, now) {   // UK time: "today 05:00 to 12:00", "tomorrow 18:00 to Thu 24 Dec 09:00"
+    function part(t, o) { o.timeZone = 'Europe/London'; return new Date(t).toLocaleString('en-GB', o); }
+    function date(t) { return part(t, { year: 'numeric', month: '2-digit', day: '2-digit' }); }
+    function name(t) { var d = date(t); return d === date(now) ? 'today' : d === date(now + 86400000) ? 'tomorrow' : part(t, { weekday: 'short', day: 'numeric', month: 'short' }).replace(',', ''); }
+    function clock(t) { return part(t, { hour: '2-digit', minute: '2-digit', hour12: false }); }
+    var same = date(from) === date(to);
+    return from <= now ? 'now, until ' + (date(to) === date(now) ? '' : name(to) + ' ') + clock(to) : name(from) + ' ' + clock(from) + ' to ' + (same ? '' : name(to) + ' ') + clock(to);
+  }
+  function drawWarn() {
+    var now = new Date().getTime(), h = '', n = 0, k;
+    function put(t) { if ($('wxWarn')) { $('wxWarn').innerHTML = t; } if ($('wxLineW')) { $('wxLineW').innerHTML = (n ? '<br>' : ' · ') + t; } }
+    if (WARN === null) { return; }
+    if (WARN === false) { put('Couldn\'t check weather warnings just now'); return; }
+    for (k = 0; k < WARN.length; k++) {
+      var w = WARN[k];
+      if (w.to <= now) { continue; }
+      n++;
+      h += '<span class="wx-w"><b class="wx-lv ' + w.level + '">' + esc((w.level ? w.level.charAt(0).toUpperCase() + w.level.slice(1) + ' ' : '') + w.type) + ' warning' + (w.updated ? ' (updated)' : '') + '</b> ' +
+        '<b>' + warnWhen(w.from, w.to, now) + '</b><br>' + esc(w.head) + (w.expect ? '<br>' + esc(w.expect) : '') + '</span>';
+    }
+    put(n ? h + '<span class="wx-cr">For your area. Met Office Weather Warning' + (n > 1 ? 's' : '') + ' © Crown Copyright ' + new Date().getFullYear() + '</span>' : '✓ No Met Office weather warnings');
+  }
+  function loadWarn() {
+    var now = new Date().getTime();
+    if (!MODERN || VIEW_DATE || WARN_BUSY || now - WARN_AT < 4.5 * 60000) { return; }
+    WARN_BUSY = true; WARN_AT = now;
+    var x = new XMLHttpRequest(), at = (SHOWN && SHOWN.weather) || { latitude: 51.5072, longitude: -0.1276 };
+    // within about 10 km of the place, which is sent rounded to 0.1 of a degree
+    x.open('GET', WARN_URL + '?where=1%3D1&geometry=' + (+at.longitude).toFixed(1) + ',' + (+at.latitude).toFixed(1) + '&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects' +
+      '&distance=10000&units=esriSRUnit_Meter&outFields=*&returnGeometry=false&f=json', true);
+    x.timeout = 20000;
+    x.onreadystatechange = function () {
+      if (x.readyState !== 4) { return; }
+      WARN_BUSY = false;
+      var got = false;
+      try { got = x.status === 200 ? warnList(JSON.parse(x.responseText).features) : false; } catch (e) {}
+      WARN = got;
+      if (got === false) { WARN_AT = new Date().getTime() - 4 * 60000; }   // try again within a minute
+      drawWarn();
+    };
+    x.send();
+  }
+  setInterval(function () { if (!document.hidden) { loadWarn(); drawWarn(); } }, 60000);
+  document.addEventListener('visibilitychange', function () { if (!document.hidden) { loadWarn(); drawWarn(); } });
   function weather() {
     if (WX_CARD) { putWxCard(); }
+    loadWarn();
     if (!WX_BUSY && new Date().getTime() - WX_AT > 30 * 60 * 1000) { loadWeather(); }
   }
   function loadWeather() {
@@ -2531,8 +2616,8 @@
         var card = '<div class="wx">' + wxIcon(c.weather_code, c.is_day !== 0) + '<b>' + Math.round(c.temperature_2m) + '° ' +
           (WX[c.weather_code] || '') + '</b><span>' + esc(at.place) + ' · high ' + Math.round(d.temperature_2m_max[0]) + '° low ' + Math.round(d.temperature_2m_min[0]) +
           '°</span><span>' + rain + '</span>' + (tip ? '<span class="wx-tmrw">' + tip + '</span>' : '') +
-          '<span class="wx-warn"><a href="https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings" target="_blank" rel="noopener">Met Office weather warnings ›</a></span></div>';
-        $('wxLine').innerHTML = esc(at.place) + ' now ' + Math.round(c.temperature_2m) + '° ' + (WX[c.weather_code] || '').toLowerCase() + (tip ? ' · ' + tip : '');
+          '<span class="wx-warn" id="wxWarn"></span></div>';
+        $('wxLine').innerHTML = esc(at.place) + ' now ' + Math.round(c.temperature_2m) + '° ' + (WX[c.weather_code] || '').toLowerCase() + (tip ? ' · ' + tip : '') + '<span id="wxLineW"></span>';
         $('wxLine').style.display = 'block';
         WX_CARD = card.replace('<div class="wx"', '<div class="wx" id="glWx"');
         putWxCard();
