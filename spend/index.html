@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Spending</title>
+<style>
+  :root { --bg: #F2F3F5; --card: #FFFFFF; --ink: #16213A; --soft: #61697A; --line: #E2E5EA; --accent: #1E5BC6; --tagbg: #E8EEFA; --up: #A3261B; --down: #1F7A45; color-scheme: light; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { --bg: #11151D; --card: #1A202B; --ink: #E6EAF2; --soft: #98A1B3; --line: #2A3140; --accent: #7EA6F5; --tagbg: #24314B; --up: #F28B82; --down: #6FCF97; color-scheme: dark; }
+  }
+  :root[data-theme="dark"] { --bg: #11151D; --card: #1A202B; --ink: #E6EAF2; --soft: #98A1B3; --line: #2A3140; --accent: #7EA6F5; --tagbg: #24314B; --up: #F28B82; --down: #6FCF97; color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif; }
+  .wrap { max-width: 1100px; margin: 0 auto; padding: max(20px, env(safe-area-inset-top)) 16px calc(32px + env(safe-area-inset-bottom)); }
+  h1 { font-size: 32px; margin: 4px 0 2px; } h2 { font-size: 14px; text-transform: uppercase; letter-spacing: 1px; color: var(--soft); margin: 0 0 10px; }
+  .sub, .note, .muted { color: var(--soft); } .note { font-size: 13px; margin: 8px 0 0; }
+  a { color: var(--accent); }
+  .card { background: var(--card); border-radius: 14px; padding: 14px 16px; margin: 0 0 14px; break-inside: avoid; }
+  .grid { column-width: 340px; column-gap: 14px; }
+  .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin: 12px 0 14px; }
+  .kpi { background: var(--card); border-radius: 12px; padding: 12px 14px; } .kpi b { display: block; font-size: 24px; font-weight: 700; } .kpi span { font-size: 13px; color: var(--soft); }
+  .up { color: var(--up); } .down { color: var(--down); }
+  .controls { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 4px; }
+  .controls button, .controls select { font: inherit; font-size: 14px; font-weight: 600; border: 0; border-radius: 999px; padding: 9px 14px; background: var(--card); color: var(--accent); min-height: 40px; }
+  .controls button.on { background: var(--accent); color: var(--card); }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; } td { padding: 7px 0; border-top: 1px dotted var(--line); vertical-align: top; } tr:first-child td { border-top: 0; }
+  td.num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; padding-left: 10px; }
+  .small { display: block; font-size: 12px; color: var(--soft); }
+  .bar { height: 10px; border-radius: 0 4px 4px 0; background: var(--accent); margin-top: 4px; }
+  .rowbtn { all: unset; cursor: pointer; display: block; width: 100%; }
+  .rowbtn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+  input[type=password], input[type=search] { font: inherit; width: 100%; padding: 11px 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--card); color: var(--ink); }
+  .btn { font: inherit; font-weight: 600; border: 0; border-radius: 10px; padding: 11px 16px; background: var(--accent); color: var(--card); cursor: pointer; min-height: 44px; }
+  .btn.ghost { background: var(--tagbg); color: var(--accent); }
+  .warn { background: #FFF4D6; color: #5C4400; border-radius: 10px; padding: 10px 12px; margin: 0 0 12px; font-size: 14px; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .warn { background: #3A3112; color: #F5DE9A; } }
+  .tag { display: inline-block; font-size: 12px; font-weight: 600; background: var(--tagbg); color: var(--accent); border-radius: 4px; padding: 0 5px; margin-right: 6px; }
+  svg text { font-size: 11px; fill: var(--soft); }
+  .hidden { display: none !important; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="sub"><a href="../">← News</a></p>
+  <h1>Spending</h1>
+  <p class="sub" id="status">Your banks' transactions, unlocked on this device only.</p>
+
+  <div id="finish" class="card hidden">
+    <h2>Finish connecting</h2>
+    <p>Your bank has approved access. One more step saves the connection (it takes about a minute).</p>
+    <button class="btn" type="button" id="finishBtn">Finish connecting</button> <span id="finishMsg" class="muted"></span>
+    <p class="note" id="finishManual"></p>
+  </div>
+
+  <div id="lock" class="card">
+    <h2>Unlock</h2>
+    <p class="muted">Your data is stored encrypted. Type the passphrase you saved as <b>SPEND_PASSPHRASE</b>; it never leaves this device.</p>
+    <form id="unlockForm" autocomplete="off">
+      <input type="password" id="pass" placeholder="Passphrase" aria-label="Passphrase" autocomplete="current-password">
+      <p><label><input type="checkbox" id="remember" checked> Remember on this device</label></p>
+      <button class="btn" type="submit">Unlock</button> <span id="lockMsg" class="muted"></span>
+    </form>
+  </div>
+
+  <div id="app" class="hidden">
+    <div id="notices"></div>
+    <div class="controls" id="periods" role="group" aria-label="Period"></div>
+    <div class="controls"><select id="acctSel" aria-label="Account"></select><button type="button" id="lockBtn">Lock</button></div>
+    <div class="kpis" id="kpis"></div>
+    <div class="grid">
+      <div class="card"><h2>By category</h2><div id="cats"></div><p class="note">Tap a category to list its transactions. Card repayments and transfers between your own accounts aren't counted as spending.</p></div>
+      <div class="card"><h2>Month by month</h2><div id="months"></div></div>
+      <div class="card"><h2>Top places</h2><div id="merchants"></div></div>
+      <div class="card"><h2>Regular payments</h2><div id="regular"></div><p class="note">Same payee in at least 3 of the last 4 months, at a similar amount.</p></div>
+      <div class="card"><h2>Unusual spends</h2><div id="unusual"></div><p class="note">Much bigger than your usual at that place or in that category.</p></div>
+      <div class="card"><h2>Accounts</h2><div id="accounts"></div></div>
+    </div>
+    <div class="card"><h2 id="txTitle">Transactions</h2><input type="search" id="q" placeholder="Search transactions" aria-label="Search transactions"><div id="tx"></div></div>
+  </div>
+
+  <div id="connect" class="card">
+    <h2>Connect a bank</h2>
+    <p class="muted">Read-only access through Enable Banking (open banking). You approve it in your bank's app; it lasts up to 90 days (some banks allow 180), then you approve again.</p>
+    <p><input type="search" id="bankName" value="Lloyds" aria-label="Bank name"></p>
+    <button class="btn" type="button" id="connectBtn">Start connecting</button> <span id="connectMsg" class="muted"></span>
+    <p class="note">This runs the "Spending data" job on GitHub with the bank's name; in about a minute an <b>Approve access</b> link appears here once you unlock. After you approve in your bank, it sends you back here to finish. Without the news app's GitHub token, run it yourself: <a href="https://github.com/LShen67/my-news/actions/workflows/spend.yml" target="_blank" rel="noopener">Actions › Spending data › Run workflow</a> and type the bank's name under "Connect a bank".</p>
+  </div>
+</div>
+<script>
+(function () {
+  'use strict';
+  var $ = function (id) { return document.getElementById(id); };
+  var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
+  var gbp = function (n, dp) { var v = Math.abs(n); return (n < 0 ? '−' : '') + '£' + v.toLocaleString('en-GB', { minimumFractionDigits: dp === 0 ? 0 : 2, maximumFractionDigits: dp === 0 ? 0 : 2 }); };
+  var MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  var day = function (iso) { var d = new Date(iso + 'T12:00:00Z'); return d.getUTCDate() + ' ' + MON[d.getUTCMonth()]; };
+  var DATA = null, PERIOD = 'month', ACCT = 'all', CAT = '';
+
+  // ---------- decrypt (matches scripts/spend.py: PBKDF2-SHA256 -> AES-256-GCM) ----------
+  function b64(s) { var b = atob(s), u = new Uint8Array(b.length); for (var i = 0; i < b.length; i++) { u[i] = b.charCodeAt(i); } return u; }
+  async function decrypt(env, pass) {
+    var base = await crypto.subtle.importKey('raw', new TextEncoder().encode(pass), 'PBKDF2', false, ['deriveKey']);
+    var key = await crypto.subtle.deriveKey({ name: 'PBKDF2', salt: b64(env.salt), iterations: env.rounds, hash: 'SHA-256' }, base, { name: 'AES-GCM', length: 256 }, false, ['decrypt']);
+    var plain = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: b64(env.iv) }, key, b64(env.data));
+    return JSON.parse(new TextDecoder().decode(plain));
+  }
+  async function load(pass) {
+    var r = await fetch('data.enc?t=' + Date.now(), { cache: 'no-store' });
+    if (!r.ok) { throw new Error(r.status === 404 ? 'nodata' : 'fetch'); }
+    return decrypt(await r.json(), pass);
+  }
+
+  // ---------- categories: the card's merchant code where the bank gives one, else the payee's name ----------
+  var RULES = [
+    ['Transfers', /credit card|payment received|thank you|transfer|to a\/c|from a\/c|faster payment.*(own|savings)|american express payment|barclaycard payment|lloyds bank credit/i],
+    ['Groceries', /tesco|sainsbury|waitrose|ocado|aldi|lidl|co-?op|morrisons|asda|m&s food|marks.*spencer.*food|simply food|iceland|whole foods|planet organic|gail'?s/i],
+    ['Eating out', /pret|starbucks|costa|caffe nero|deliveroo|uber ?eats|just ?eat|restaurant|cafe|café|pizza|mcdonald|nando|wagamama|itsu|leon|dishoom|\bpub\b|bar |kitchen|grill|burger|sushi|coffee|bakery|greggs|five guys/i],
+    ['Transport', /\btfl\b|transport for london|uber(?! ?eats)|\bbolt\b|addison lee|trainline|lner|gwr|avanti|national rail|southern|thameslink|c2c|\bshell\b|bp |esso|texaco|parking|ringgo|paybyphone|santander cycles|\blime\b|zipcar|congestion/i],
+    ['Kids', /nursery|famly|smyths|toys ?r|jojo|mothercare|hamleys|childcare|tax-?free childcare|soft play|gymboree/i],
+    ['Bills', /e\.?on|octopus|british gas|thames water|council tax|city council|bt group|\bbt\b|\bsky\b|virgin media|vodafone|\bee\b|\bo2\b|\bthree\b|giffgaff|tv licen|insurance|aviva|direct line|admiral|hsbc mortgage|mortgage|\brent\b|ground rent|service charge/i],
+    ['Subscriptions', /netflix|spotify|disney|apple\.com|itunes|google|youtube|amazon prime|prime video|audible|icloud|anthropic|claude|openai|chatgpt|microsoft|adobe|dropbox|patreon|substack|the times|ft\.com|financial times|economist|guardian/i],
+    ['Health & fitness', /gym|pure ?gym|third space|equinox|virgin active|f45|pharmacy|boots|superdrug|bupa|physio|dentist|optician|garmin|strava|nhs/i],
+    ['Travel', /airbnb|booking\.com|british airways|\bba\b|easyjet|ryanair|jet2|hotel|expedia|eurostar|lastminute|trip\.com|hostel/i],
+    ['Going out', /cinema|odeon|everyman|\bvue\b|curzon|theatre|ticketmaster|see tickets|eventbrite|museum|zoo|sea life|london eye|national trust|art fund/i],
+    ['Shopping', /amazon|amzn|john lewis|argos|ebay|asos|zara|uniqlo|h&m|cos |ikea|apple store|currys|selfridges|liberty|next |marks.*spencer|m&s|primark|jd sports|nike|adidas|etsy|vinted/i],
+    ['Cash', /\batm\b|cash withdrawal|cashpoint/i],
+    ['Fees & interest', /interest|fee|charge|late payment/i]
+  ];
+  var MCC = { '5411': 'Groceries', '5412': 'Groceries', '5499': 'Groceries', '5812': 'Eating out', '5813': 'Eating out', '5814': 'Eating out', '4111': 'Transport', '4121': 'Transport', '4131': 'Transport', '5541': 'Transport', '5542': 'Transport', '7523': 'Transport',
+    '4511': 'Travel', '7011': 'Travel', '4722': 'Travel', '4900': 'Bills', '4814': 'Bills', '6300': 'Bills', '5912': 'Health & fitness', '7997': 'Health & fitness', '8021': 'Health & fitness', '7832': 'Going out', '7922': 'Going out', '6011': 'Cash', '8351': 'Kids', '5945': 'Kids', '5641': 'Kids' };
+  function category(t) {
+    if (/transfer|repayment|payment received|direct debit payment/i.test(t.text) && t.amount > 0) { return 'Transfers'; }
+    var hay = (t.merchant + ' ' + t.text);
+    if (RULES[0][1].test(hay)) { return 'Transfers'; }
+    if (t.mcc && MCC[t.mcc]) { return MCC[t.mcc]; }
+    for (var i = 1; i < RULES.length; i++) { if (RULES[i][1].test(hay)) { return RULES[i][0]; } }
+    return t.amount > 0 ? 'Money in' : 'Other';
+  }
+  function place(t) { return (t.merchant || t.text || '').replace(/\s+(gb|london|uk)$/i, '').replace(/\*.*$/, '').replace(/\s{2,}/g, ' ').trim().slice(0, 40) || 'Unknown'; }
+
+  // ---------- periods ----------
+  function today() { var d = new Date(); return new Date(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate())); }
+  function iso(d) { return d.toISOString().slice(0, 10); }
+  function range(p) {
+    var t = today(), y = t.getUTCFullYear(), m = t.getUTCMonth();
+    if (p === 'month') { return [iso(new Date(Date.UTC(y, m, 1))), iso(t), iso(new Date(Date.UTC(y, m - 1, 1))), iso(new Date(Date.UTC(y, m - 1, Math.min(t.getUTCDate(), new Date(Date.UTC(y, m, 0)).getUTCDate()))))]; }
+    if (p === 'last') { return [iso(new Date(Date.UTC(y, m - 1, 1))), iso(new Date(Date.UTC(y, m, 0))), iso(new Date(Date.UTC(y, m - 2, 1))), iso(new Date(Date.UTC(y, m - 1, 0)))]; }
+    var n = p === '3m' ? 3 : 12;
+    return [iso(new Date(Date.UTC(y, m - n + 1, 1))), iso(t), iso(new Date(Date.UTC(y, m - 2 * n + 1, 1))), iso(new Date(Date.UTC(y, m - n + 1, 0)))];
+  }
+  var LABEL = { month: 'This month', last: 'Last month', '3m': '3 months', '12m': '12 months' };
+
+  // ---------- render ----------
+  function rows() { return (DATA.transactions || []).filter(function (t) { return ACCT === 'all' || t.acct === ACCT; }).map(function (t) { t.cat = t.cat || category(t); return t; }); }
+  function spend(list, a, b) { return list.filter(function (t) { return t.date >= a && t.date <= b && t.cat !== 'Transfers' && t.cat !== 'Money in'; }); }
+  function total(list) { var s = 0; list.forEach(function (t) { s -= t.amount; }); return s; }   // debits are negative: spend is positive
+
+  function render() {
+    var all = rows(), r = range(PERIOD), cur = spend(all, r[0], r[1]), prev = spend(all, r[2], r[3]);
+    var spent = total(cur), before = total(prev), days = Math.max(1, Math.round((Date.parse(r[1]) - Date.parse(r[0])) / 864e5) + 1);
+    var income = 0; all.forEach(function (t) { if (t.date >= r[0] && t.date <= r[1] && t.cat === 'Money in') { income += t.amount; } });
+    var ch = before ? Math.round((spent - before) * 100 / before) : null;
+    $('kpis').innerHTML =
+      '<div class="kpi"><b>' + gbp(spent, 0) + '</b><span>Spent · ' + LABEL[PERIOD].toLowerCase() + '</span></div>' +
+      '<div class="kpi"><b class="' + (ch === null ? '' : ch > 0 ? 'up' : 'down') + '">' + (ch === null ? '–' : (ch > 0 ? '+' : '') + ch + '%') + '</b><span>vs the period before (' + gbp(before, 0) + ')</span></div>' +
+      '<div class="kpi"><b>' + gbp(spent / days, 0) + '</b><span>A day on average</span></div>' +
+      '<div class="kpi"><b>' + gbp(income, 0) + '</b><span>Money in (not transfers)</span></div>';
+    // categories
+    var byCat = {}; cur.forEach(function (t) { byCat[t.cat] = (byCat[t.cat] || 0) - t.amount; });
+    var cats = Object.keys(byCat).map(function (k) { return [k, byCat[k]]; }).filter(function (x) { return x[1] > 0.5; }).sort(function (a, b) { return b[1] - a[1]; });
+    var top = cats.length ? cats[0][1] : 1;
+    $('cats').innerHTML = cats.length ? '<table>' + cats.map(function (c) {
+      return '<tr><td><button type="button" class="rowbtn" data-cat="' + esc(c[0]) + '"><b>' + esc(c[0]) + '</b><span class="small">' + Math.round(c[1] * 100 / Math.max(1, spent)) + '% of spending</span><div class="bar" style="width:' + Math.max(2, c[1] * 100 / top).toFixed(1) + '%"></div></button></td><td class="num">' + gbp(c[1], 0) + '</td></tr>';
+    }).join('') + '</table>' : '<p class="muted">No spending in this period.</p>';
+    // months: last 12 months of spend, one bar each
+    var t0 = today(), ms = [];
+    for (var k = 11; k >= 0; k--) { var d0 = new Date(Date.UTC(t0.getUTCFullYear(), t0.getUTCMonth() - k, 1)), d1 = new Date(Date.UTC(t0.getUTCFullYear(), t0.getUTCMonth() - k + 1, 0)); ms.push([MON[d0.getUTCMonth()], total(spend(all, iso(d0), iso(d1))), iso(d0)]); }
+    var mx = Math.max.apply(null, ms.map(function (x) { return x[1]; }).concat([1])), W = 320, H = 130, bw = 16, slot = W / 12;
+    var svg = '<svg viewBox="0 0 ' + W + ' ' + H + '" width="100%" height="' + H + '" role="img" aria-label="Spending by month, last 12 months">';
+    ms.forEach(function (m, i) {
+      var hgt = (H - 34) * m[1] / mx, x = slot * i + (slot - bw) / 2, y = H - 18 - hgt, rr = Math.min(4, hgt / 2), last = i === 11;
+      if (hgt > 0.5) { svg += '<path d="M' + x.toFixed(1) + ' ' + (H - 18) + 'V' + (y + rr).toFixed(1) + 'Q' + x.toFixed(1) + ' ' + y.toFixed(1) + ' ' + (x + rr).toFixed(1) + ' ' + y.toFixed(1) + 'H' + (x + bw - rr).toFixed(1) + 'Q' + (x + bw).toFixed(1) + ' ' + y.toFixed(1) + ' ' + (x + bw).toFixed(1) + ' ' + (y + rr).toFixed(1) + 'V' + (H - 18) + 'Z" style="fill:var(--accent)' + (last ? '' : ';opacity:0.55') + '"><title>' + m[0] + ': ' + gbp(m[1], 0) + '</title></path>'; }
+      svg += '<text x="' + (x + bw / 2).toFixed(1) + '" y="' + (H - 4) + '" text-anchor="middle">' + m[0].charAt(0) + '</text>';
+      if (last) { svg += '<text x="' + W + '" y="11" text-anchor="end" style="fill:var(--ink);font-weight:600;font-size:12px">' + m[0] + ' so far ' + gbp(m[1], 0) + '</text>'; }
+    });
+    $('months').innerHTML = svg + '</svg><p class="note">' + ms.map(function (m) { return m[0] + ' ' + gbp(m[1], 0); }).join(' · ') + '</p>';
+    // places
+    var byPl = {}; cur.forEach(function (t) { var p = place(t); byPl[p] = byPl[p] || [0, 0]; byPl[p][0] -= t.amount; byPl[p][1]++; });
+    var pl = Object.keys(byPl).map(function (k) { return [k, byPl[k][0], byPl[k][1]]; }).filter(function (x) { return x[1] > 0; }).sort(function (a, b) { return b[1] - a[1]; }).slice(0, 10);
+    $('merchants').innerHTML = pl.length ? '<table>' + pl.map(function (p) { return '<tr><td>' + esc(p[0]) + '<span class="small">' + p[2] + ' payment' + (p[2] > 1 ? 's' : '') + '</span></td><td class="num">' + gbp(p[1], 0) + '</td></tr>'; }).join('') + '</table>' : '<p class="muted">Nothing yet.</p>';
+    // regular payments: same place in >= 3 of the last 4 full months, amounts within 25% of their median
+    var four = [], tt = today();
+    for (var f = 1; f <= 4; f++) { four.push(iso(new Date(Date.UTC(tt.getUTCFullYear(), tt.getUTCMonth() - f, 1))).slice(0, 7)); }
+    var seen = {};
+    all.forEach(function (t) { if (t.amount < 0 && t.cat !== 'Transfers' && four.indexOf(t.date.slice(0, 7)) >= 0) { var p = place(t); seen[p] = seen[p] || { months: {}, amts: [], cat: t.cat }; seen[p].months[t.date.slice(0, 7)] = 1; seen[p].amts.push(-t.amount); } });
+    var reg = Object.keys(seen).map(function (p) {
+      var s = seen[p], a = s.amts.slice().sort(function (x, y) { return x - y; }), med = a[Math.floor(a.length / 2)];
+      var steady = a.filter(function (v) { return Math.abs(v - med) <= med * 0.25; }).length >= Math.ceil(a.length * 0.75);
+      return Object.keys(s.months).length >= 3 && steady && a.length <= 6 ? [p, med, s.cat] : null;
+    }).filter(Boolean).sort(function (a, b) { return b[1] - a[1]; });
+    var regTotal = 0; reg.forEach(function (x) { regTotal += x[1]; });
+    $('regular').innerHTML = reg.length ? '<table>' + reg.map(function (x) { return '<tr><td>' + esc(x[0]) + '<span class="small">' + esc(x[2]) + '</span></td><td class="num">' + gbp(x[1]) + ' /mo</td></tr>'; }).join('') +
+      '<tr><td><b>Total</b></td><td class="num"><b>' + gbp(regTotal, 0) + ' /mo</b></td></tr></table>' : '<p class="muted">Needs a few months of history.</p>';
+    // unusual: at least £50 and over 3x the median of that place (or category, for one-offs) over the past year
+    var yr = iso(new Date(Date.UTC(tt.getUTCFullYear() - 1, tt.getUTCMonth(), tt.getUTCDate()))), hist = {};
+    all.forEach(function (t) { if (t.amount < 0 && t.date >= yr && t.cat !== 'Transfers') { (hist[place(t)] = hist[place(t)] || []).push(-t.amount); (hist['#' + t.cat] = hist['#' + t.cat] || []).push(-t.amount); } });
+    var med = function (a) { a = a.slice().sort(function (x, y) { return x - y; }); return a[Math.floor(a.length / 2)] || 0; };
+    var odd = cur.filter(function (t) { var v = -t.amount, h = hist[place(t)] || [], base = h.length >= 3 ? med(h) : med(hist['#' + t.cat] || []); return v >= 50 && base && v > base * 3; })
+      .sort(function (a, b) { return a.amount - b.amount; }).slice(0, 8);
+    $('unusual').innerHTML = odd.length ? '<table>' + odd.map(function (t) { return '<tr><td>' + esc(place(t)) + '<span class="small">' + day(t.date) + ' · ' + esc(t.cat) + '</span></td><td class="num">' + gbp(-t.amount, 0) + '</td></tr>'; }).join('') + '</table>' : '<p class="muted">Nothing unusual in this period.</p>';
+    // accounts
+    var acs = DATA.accounts || {}, ids = Object.keys(acs);
+    $('accounts').innerHTML = ids.length ? '<table>' + ids.map(function (id) {
+      var a = acs[id], exp = a.expires ? Math.round((Date.parse(a.expires) - Date.now()) / 864e5) : null;
+      return '<tr><td><b>' + esc(a.name || 'Account') + (a.last4 ? ' ··' + esc(a.last4) : '') + '</b><span class="small">' + esc(String(a.bank || '').replace(/_/g, ' ')) +
+        (a.lapsed ? ' · access ended: reconnect' : exp !== null ? ' · access ' + (exp <= 14 ? '<b class="up">ends in ' + exp + ' days</b>' : 'until ' + day(a.expires)) : '') + '</span></td><td class="num">' + (a.balance !== undefined ? gbp(a.balance) : '–') + '</td></tr>';
+    }).join('') + '</table>' : '<p class="muted">No banks connected yet.</p>';
+    renderTx(all, r);
+  }
+  function renderTx(all, r) {
+    var q = ($('q').value || '').toLowerCase();
+    var list = all.filter(function (t) { return (!CAT || t.cat === CAT) && t.date >= r[0] && t.date <= r[1] && (!q || (t.text + ' ' + t.merchant).toLowerCase().indexOf(q) >= 0); }).slice().reverse().slice(0, 80);
+    $('txTitle').innerHTML = 'Transactions' + (CAT ? ' · ' + esc(CAT) + ' <button type="button" class="btn ghost" id="clearCat" style="padding:4px 10px;min-height:0;font-size:12px">Show all</button>' : '');
+    $('tx').innerHTML = list.length ? '<table>' + list.map(function (t) {
+      return '<tr><td>' + esc(place(t)) + '<span class="small">' + day(t.date) + ' · ' + esc(t.cat) + (t.pending ? ' · pending' : '') + '</span></td><td class="num' + (t.amount > 0 ? ' down' : '') + '">' + (t.amount > 0 ? '+' : '') + gbp(Math.abs(t.amount)) + '</td></tr>';
+    }).join('') + '</table>' : '<p class="muted">No transactions.</p>';
+    if ($('clearCat')) { $('clearCat').onclick = function () { CAT = ''; renderTx(rows(), range(PERIOD)); }; }
+  }
+  function notices() {
+    var h = '', links = DATA.pending_links || [];
+    links.forEach(function (l) { h += '<div class="warn"><b>Approve access to ' + esc(String(l.bank || 'your bank').replace(/_/g, ' ')) + '</b>: <a href="' + esc(l.link) + '" rel="noopener">open your bank to approve</a> (read-only). Your bank then sends you back here to finish.</div>'; });
+    var acs = DATA.accounts || {};
+    Object.keys(acs).forEach(function (id) { var a = acs[id]; if (a.expires && (Date.parse(a.expires) - Date.now()) / 864e5 <= 14) { h += '<div class="warn">Access to <b>' + esc(a.name || 'an account') + '</b> ends on ' + day(a.expires) + '. Connect that bank again to keep it updating.</div>'; } });
+    (DATA.errors || []).forEach(function (e) { h += '<div class="warn">' + esc(e) + '</div>'; });
+    $('notices').innerHTML = h;
+    $('status').textContent = 'Updated ' + (DATA.updated ? day(DATA.updated.slice(0, 10)) + ' ' + DATA.updated.slice(11, 16) + ' UTC' : '–') + ' · ' + (DATA.transactions || []).length + ' transactions · unlocked on this device only';
+  }
+  function setup() {
+    $('periods').innerHTML = Object.keys(LABEL).map(function (k) { return '<button type="button" data-p="' + k + '" class="' + (k === PERIOD ? 'on' : '') + '" aria-pressed="' + (k === PERIOD) + '">' + LABEL[k] + '</button>'; }).join('');
+    var acs = DATA.accounts || {};
+    $('acctSel').innerHTML = '<option value="all">All accounts</option>' + Object.keys(acs).map(function (id) { return '<option value="' + esc(id) + '">' + esc(acs[id].name || 'Account') + (acs[id].last4 ? ' ··' + esc(acs[id].last4) : '') + '</option>'; }).join('');
+    $('acctSel').value = ACCT;
+  }
+  function show(d) { DATA = d; $('lock').classList.add('hidden'); $('app').classList.remove('hidden'); notices(); setup(); render(); }
+
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('[data-p]');
+    if (b) { PERIOD = b.getAttribute('data-p'); setup(); render(); return; }
+    var c = e.target.closest && e.target.closest('[data-cat]');
+    if (c) { CAT = c.getAttribute('data-cat'); renderTx(rows(), range(PERIOD)); $('txTitle').scrollIntoView({ behavior: 'smooth' }); }
+  });
+  $('acctSel').onchange = function () { ACCT = this.value; render(); };
+  $('q').oninput = function () { renderTx(rows(), range(PERIOD)); };
+  $('lockBtn').onclick = function () { try { localStorage.removeItem('spend.pass'); } catch (e) {} location.reload(); };
+  $('unlockForm').onsubmit = function (e) {
+    e.preventDefault();
+    var pass = $('pass').value; $('lockMsg').textContent = 'Unlocking…';
+    load(pass).then(function (d) {
+      if ($('remember').checked) { try { localStorage.setItem('spend.pass', pass); } catch (x) {} }
+      $('lockMsg').textContent = ''; show(d);
+    }).catch(function (err) { $('lockMsg').textContent = err.message === 'nodata' ? 'No data yet: add the secrets and connect a bank first.' : 'That passphrase didn\'t unlock it.'; });
+  };
+  function ghToken() {   // the news app's GitHub token on this device (it can run this repo's workflows)
+    var tok = '';
+    try { tok = localStorage.getItem('mynews.buildtoken') || ''; if (tok === 'sync') { tok = (JSON.parse(localStorage.getItem('mynews.sync') || '{}') || {}).token || ''; } } catch (e) {}
+    return tok;
+  }
+  function runJob(inputs, msgEl, okText) {
+    return fetch('https://api.github.com/repos/LShen67/my-news/actions/workflows/spend.yml/dispatches', { method: 'POST', headers: { Authorization: 'Bearer ' + ghToken(), Accept: 'application/vnd.github+json' }, body: JSON.stringify({ ref: 'main', inputs: inputs }) })
+      .then(function (r) { msgEl.textContent = r.status === 204 ? okText : 'GitHub refused (' + r.status + '): run it from Actions instead.'; return r.status === 204; })
+      .catch(function () { msgEl.textContent = 'Couldn\'t reach GitHub.'; return false; });
+  }
+  // Back from the bank with a one-time code: finish the connection
+  var CODE = (/[?&]code=([^&]+)/.exec(location.search) || [])[1];
+  if (CODE) {
+    CODE = decodeURIComponent(CODE);
+    $('finish').classList.remove('hidden');
+    $('finishManual').innerHTML = ghToken() ? '' : 'This device doesn\'t have the news app\'s GitHub token, so do it on GitHub: <a href="https://github.com/LShen67/my-news/actions/workflows/spend.yml" target="_blank" rel="noopener">Actions › Spending data › Run workflow</a>, paste this under "Finish connecting": <code style="user-select:all;word-break:break-all">' + esc(CODE) + '</code> (use it within a few minutes).';
+    $('finishBtn').onclick = function () {
+      if (!ghToken()) { window.open('https://github.com/LShen67/my-news/actions/workflows/spend.yml', '_blank', 'noopener'); return; }
+      $('finishMsg').textContent = 'Saving…';
+      runJob({ finish: CODE }, $('finishMsg'), 'Done. In about a minute, reload and unlock to see your accounts.').then(function (ok) { if (ok) { history.replaceState(null, '', location.pathname); } });
+    };
+  }
+  $('connectBtn').onclick = function () {
+    var name = $('bankName').value.trim(), tok = ghToken();
+    if (!name) { return; }
+    if (!tok) { window.open('https://github.com/LShen67/my-news/actions/workflows/spend.yml', '_blank', 'noopener'); $('connectMsg').textContent = 'Opened GitHub: choose Run workflow and type ' + name + '.'; return; }
+    $('connectMsg').textContent = 'Starting…';
+    runJob({ connect: name }, $('connectMsg'), 'Started. In about a minute, reload and unlock: an Approve access link appears at the top.');
+  };
+  var saved = ''; try { saved = localStorage.getItem('spend.pass') || ''; } catch (e) {}
+  if (saved) { load(saved).then(show).catch(function () { try { localStorage.removeItem('spend.pass'); } catch (e) {} }); }
+})();
+</script>
+</body>
+</html>

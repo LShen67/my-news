@@ -1,0 +1,41 @@
+name: Spending data (encrypted)
+on:
+  schedule:
+    - cron: "23 5 * * *"     # morning refresh (some banks allow only a few calls a day per account)
+    - cron: "23 17 * * *"    # evening refresh
+  workflow_dispatch:
+    inputs:
+      connect:
+        description: "Connect a bank (name, e.g. Lloyds; several separated by commas). The approval link appears on the spending page."
+        required: false
+        default: ""
+      finish:
+        description: "Finish connecting: the code shown on the spending page after you approve in your bank"
+        required: false
+        default: ""
+concurrency: spend-data
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install cryptography
+      - name: Fetch and encrypt (nothing readable is saved or printed)
+        run: python scripts/spend.py --connect "$CONNECT" --finish "$FINISH"
+        env:
+          CONNECT: ${{ github.event.inputs.connect }}
+          FINISH: ${{ github.event.inputs.finish }}
+          EB_APP_ID: ${{ secrets.EB_APP_ID }}               # Enable Banking application id
+          EB_PRIVATE_KEY: ${{ secrets.EB_PRIVATE_KEY }}     # the app's private key (PEM), signs each request
+          SPEND_PASSPHRASE: ${{ secrets.SPEND_PASSPHRASE }}  # unlocks the data on the page; never stored readable
+      - name: Commit if changed
+        run: |
+          git config user.name "my-news-bot"
+          git config user.email "my-news-bot@users.noreply.github.com"
+          git add spend/data.enc 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -m "Update spending data (encrypted)"
+          for i in 1 2 3 4; do git pull --rebase -q && git push -q && break; sleep $((i*3)); done

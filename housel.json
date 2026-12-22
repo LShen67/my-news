@@ -1,0 +1,38 @@
+{
+ "date": "2026-12-22",
+ "conf": "{\"name\": \"\\ud83d\\udcac Morgan Housel\", \"new_days\": 7, \"type\": \"housel\"}|v2",
+ "authors": {
+  "https://collabfund.com/blog/valuable-things-compound/": "Ted Lamade",
+  "https://collabfund.com/blog/jason-spinell": "Craig Shapiro",
+  "https://collabfund.com/blog/confidence/": "Ted Lamade",
+  "https://collabfund.com/blog/join-collaborative-fund-as-an-investment-associate/": "Andrew Montgomery",
+  "https://collabfund.com/blog/collaborative-fund-conversations-matt-sonsini/": "Morgan Housel & Craig Shapiro",
+  "https://collabfund.com/blog/why-were-investing-in-dr-maxs/": "Amanda Amos & Andrew Montgomery",
+  "https://collabfund.com/blog/fries-with-dinner-but-no-dessert-counts-as-a-win-dot-collab-x-tomo-in-300-words/": "Craig Shapiro and Hamza Choudery",
+  "https://collabfund.com/blog/collaborative-fund-conversations-jacob-hodes/": "Morgan Housel & Craig Shapiro",
+  "https://collabfund.com/blog/the-best-charity-of-the-next-50-years-might-be-a-company/": "Craig Shapiro",
+  "https://collabfund.com/blog/welcoming-tristan-walker-to-collaborative-fund/": "Craig Shapiro",
+  "https://collabfund.com/blog/our-achilles-heel/": "Ted Lamade",
+  "https://collabfund.com/blog/welcoming-parker-hayden-to-collaborative-fund/": "Craig Shapiro",
+  "https://collabfund.com/blog/collab-holdings/": "Craig Shapiro",
+  "https://collabfund.com/blog/long-term-money/": "Morgan Housel",
+  "https://collabfund.com/blog/whoop/": "Craig Shapiro",
+  "https://collabfund.com/blog/significance-success/": "Ted Lamade",
+  "https://collabfund.com/blog/the-power-of-constraints/": "Ted Lamade",
+  "https://collabfund.com/blog/a-few-things-im-pretty-sure-about-2026/": "Morgan Housel"
+ },
+ "told": [],
+ "block": {
+  "quotes": [
+   {
+    "text": "Average returns sustained for an above-average period of time leads to extraordinary returns.",
+    "post": "Rules, Truths, Beliefs",
+    "link": "https://collabfund.com/blog/rules-truths-beliefs/",
+    "date": "2021-08-25",
+    "new": false
+   }
+  ],
+  "checked": "2026-12-22",
+  "total": 35
+ }
+}

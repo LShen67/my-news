@@ -1,0 +1,215 @@
+{
+ "about": "Exact lines from Morgan Housel's own posts on Collaborative Fund's blog (sole author), each checked word for word against its page on 21 Dec 2026. One is shown each day, in rotation.",
+ "quotes": [
+  {
+   "text": "The worst financial decisions happen when people risk what they need in order to gain something they merely want.",
+   "post": "A Few Beliefs",
+   "link": "https://collabfund.com/blog/a-few-beliefs/",
+   "date": "2022-05-09"
+  },
+  {
+   "text": "Spending money to show people how much money you have is the fastest way to have less money.",
+   "post": "A Few Beliefs",
+   "link": "https://collabfund.com/blog/a-few-beliefs/",
+   "date": "2022-05-09"
+  },
+  {
+   "text": "The best way to deal with uncertainty without hiding in a bunker is to save like a pessimist and invest like an optimist.",
+   "post": "A Few Beliefs",
+   "link": "https://collabfund.com/blog/a-few-beliefs/",
+   "date": "2022-05-09"
+  },
+  {
+   "text": "What you think is admiration of your success may actually be envy.",
+   "post": "A Few Laws of Getting Rich",
+   "link": "https://collabfund.com/blog/a-few-laws-of-getting-rich/",
+   "date": "2023-10-15"
+  },
+  {
+   "text": "The richer you become, the less likely people around you are to tell you when you’re wrong, crazy, mean, or oblivious.",
+   "post": "A Few Laws of Getting Rich",
+   "link": "https://collabfund.com/blog/a-few-laws-of-getting-rich/",
+   "date": "2023-10-15"
+  },
+  {
+   "text": "Optimists and pessimists don’t respond to the information they see as much as they do an interpretation of what they want to see.",
+   "post": "A Few Little Ideas And Short Stories",
+   "link": "https://collabfund.com/blog/a-few-little-ideas/",
+   "date": "2024-08-06"
+  },
+  {
+   "text": "Irrational trends rarely follow rational timelines. Unsustainable things can last longer than you think.",
+   "post": "A Few Short Stories",
+   "link": "https://collabfund.com/blog/a-few-short-stories/",
+   "date": "2025-04-24"
+  },
+  {
+   "text": "Small ideas mixing and compounding into big ones – that’s what really drives the world.",
+   "post": "Compounding Optimism",
+   "link": "https://collabfund.com/blog/compounding-optimism/",
+   "date": "2023-06-13"
+  },
+  {
+   "text": "Expectations are like a debt that must be repaid before you get any joy out of what you’re doing.",
+   "post": "Expectations Debt",
+   "link": "https://collabfund.com/blog/expectations-debt/",
+   "date": "2023-05-25"
+  },
+  {
+   "text": "Good investing is not necessarily about making good decisions. It’s about consistently not screwing up.",
+   "post": "Getting Wealthy vs. Staying Wealthy",
+   "link": "https://collabfund.com/blog/getting-wealthy-vs-staying-wealthy/",
+   "date": "2022-11-28"
+  },
+  {
+   "text": "But there’s only one way to stay wealthy: some combination of frugality and paranoia.",
+   "post": "Getting Wealthy vs. Staying Wealthy",
+   "link": "https://collabfund.com/blog/getting-wealthy-vs-staying-wealthy/",
+   "date": "2022-11-28"
+  },
+  {
+   "text": "I think this is the most practical way to think about debt: As debt increases, you narrow the range of outcomes you can endure in life.",
+   "post": "How I Think About Debt",
+   "link": "https://collabfund.com/blog/how-i-think-about-debt/",
+   "date": "2024-04-30"
+  },
+  {
+   "text": "The only way to build wealth is to have a gap between your ego and your income.",
+   "post": "Little Rules About Big Things",
+   "link": "https://collabfund.com/blog/little-rules-about-big-things/",
+   "date": "2025-08-13"
+  },
+  {
+   "text": "Having no FOMO might be the most important investing skill.",
+   "post": "Little Rules About Big Things",
+   "link": "https://collabfund.com/blog/little-rules-about-big-things/",
+   "date": "2025-08-13"
+  },
+  {
+   "text": "If your expectations grow faster than your income you’ll never be happy with your money no matter how much you accumulate.",
+   "post": "Little Rules About Big Things",
+   "link": "https://collabfund.com/blog/little-rules-about-big-things/",
+   "date": "2025-08-13"
+  },
+  {
+   "text": "The goal of some parents is to work so hard that their kids and grandkids get to live a life that appears spoiled by the standards of previous generations.",
+   "post": "Long-Term Money",
+   "link": "https://collabfund.com/blog/long-term-money/",
+   "date": "2026-04-02"
+  },
+  {
+   "text": "Like wealth, there is no objective definition of what counts as spoiled – everything is just relative to someone else.",
+   "post": "Long-Term Money",
+   "link": "https://collabfund.com/blog/long-term-money/",
+   "date": "2026-04-02"
+  },
+  {
+   "text": "A simple formula for a pretty nice life is independence plus purpose.",
+   "post": "Pure Independence",
+   "link": "https://collabfund.com/blog/pure-independence/",
+   "date": "2025-02-27"
+  },
+  {
+   "text": "When you’re independent you feel less desire to impress strangers, which can be an enormous financial and psychological cost.",
+   "post": "Pure Independence",
+   "link": "https://collabfund.com/blog/pure-independence/",
+   "date": "2025-02-27"
+  },
+  {
+   "text": "Average returns sustained for an above-average period of time leads to extraordinary returns.",
+   "post": "Rules, Truths, Beliefs",
+   "link": "https://collabfund.com/blog/rules-truths-beliefs/",
+   "date": "2021-08-25"
+  },
+  {
+   "text": "You’re not a machine, so don’t expect to always be rational. Aiming to be reasonable is the best anyone can do.",
+   "post": "Rules, Truths, Beliefs",
+   "link": "https://collabfund.com/blog/rules-truths-beliefs/",
+   "date": "2021-08-25"
+  },
+  {
+   "text": "Lots of contrarianism is actually cynicism and lots of patience is actually stubbornness.",
+   "post": "Rules, Truths, Beliefs",
+   "link": "https://collabfund.com/blog/rules-truths-beliefs/",
+   "date": "2021-08-25"
+  },
+  {
+   "text": "Rather than using money to build a life, your life is built around money.",
+   "post": "The Art and Science of Spending Money",
+   "link": "https://collabfund.com/blog/the-art-and-science-of-spending-money/",
+   "date": "2023-01-12"
+  },
+  {
+   "text": "An iron rule of math is that 50% of the population has to be below average.",
+   "post": "A Few Things I’m Pretty Sure About",
+   "link": "https://collabfund.com/blog/a-few-things-im-pretty-sure-about-2026/",
+   "date": "2026-01-06"
+  },
+  {
+   "text": "Intelligent people understand technical details, smart people understand emotional details.",
+   "post": "Intelligent vs. Smart",
+   "link": "https://collabfund.com/blog/intelligent-vs-smart/",
+   "date": "2023-08-22"
+  },
+  {
+   "text": "As the world improves, our threshold for complaining drops.",
+   "post": "Minimum Levels of Stress",
+   "link": "https://collabfund.com/blog/minimum-levels-of-stress/",
+   "date": "2025-01-13"
+  },
+  {
+   "text": "In a way, the best definition of progress is when you’ve knocked out the major issues and are left dealing with lower, less-severe ones.",
+   "post": "Minimum Levels of Stress",
+   "link": "https://collabfund.com/blog/minimum-levels-of-stress/",
+   "date": "2025-01-13"
+  },
+  {
+   "text": "A lot of financial advice is beautiful and intelligent but has no practical purpose for the person receiving it.",
+   "post": "Beautiful vs. Practical Advice",
+   "link": "https://collabfund.com/blog/beautiful-vs-practical-advice/",
+   "date": "2025-03-18"
+  },
+  {
+   "text": "The way to get luckier is to find what’s repeatable.",
+   "post": "Lucky vs. Repeatable",
+   "link": "https://collabfund.com/blog/lucky-vs-repeatable/",
+   "date": "2024-04-07"
+  },
+  {
+   "text": "Everyone’s busy. Make your point using as few words as possible and get out of their way.",
+   "post": "Useful and Overlooked Skills",
+   "link": "https://collabfund.com/blog/useful-and-overlooked-skills/",
+   "date": "2024-06-14"
+  },
+  {
+   "text": "Very smart people can fool themselves with elaborate stories about why something happened.",
+   "post": "The Dumber Side of Smart People",
+   "link": "https://collabfund.com/blog/the-dumber-side-of-smart-people/",
+   "date": "2024-03-03"
+  },
+  {
+   "text": "It’s amazing what happens when you become open to the best ideas, rather than the most credentialed voices.",
+   "post": "The Dumber Side of Smart People",
+   "link": "https://collabfund.com/blog/the-dumber-side-of-smart-people/",
+   "date": "2024-03-03"
+  },
+  {
+   "text": "In all cases I think it’s easy to underestimate your propensity to panic when you watch other people panic.",
+   "post": "All Together Now",
+   "link": "https://collabfund.com/blog/all-together-now/",
+   "date": "2023-03-22"
+  },
+  {
+   "text": "The more successful you are, the nicer you should be.",
+   "post": "The Luckier You Are The Nicer You Should Be",
+   "link": "https://collabfund.com/blog/the-luckier-you-are-the-nicer-you-should-be/",
+   "date": "2023-03-02"
+  },
+  {
+   "text": "You do your best work and have the most fun when you’re not burdened by fear that someone else thinks you’re doing it wrong.",
+   "post": "Do It Your Way",
+   "link": "https://collabfund.com/blog/your-way-is-the-only-way/",
+   "date": "2024-09-23"
+  }
+ ]
+}

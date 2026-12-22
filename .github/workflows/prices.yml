@@ -1,0 +1,47 @@
+name: Update ETF and fund prices
+on:
+  schedule:
+    # Checked every hour; the "check" job lets a run go ahead only for the 5am and 5pm UK updates
+    # (the first run in each UK time window), so it follows the clocks and survives skipped runs.
+    - cron: "5 4-23 * * *"
+    - cron: "35 4-23 * * *"   # backup: GitHub drops some scheduled runs; the check job still allows only the due updates
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      prices: ${{ steps.due.outputs.prices }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: due
+        run: python scripts/run_state.py due prices
+  prices:
+    needs: check
+    if: needs.check.outputs.prices == 'true' || github.event_name == 'workflow_dispatch'
+    concurrency: prices
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      PRIVATE_PASSPHRASE: ${{ secrets.PRIVATE_PASSPHRASE }}   # private mode is on when this is set (scripts/vault.py)
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install cryptography
+      - run: python scripts/vault.py unseal
+      - run: python scripts/quiet.py scripts/update_prices.py
+        env:
+          ALPHAVANTAGE_API_KEY: ${{ secrets.ALPHAVANTAGE_API_KEY }}
+          PORTFOLIO_UNITS: ${{ secrets.PORTFOLIO_UNITS }}
+          JISA_UNITS: ${{ secrets.JISA_UNITS }}
+      - run: python scripts/run_state.py done prices
+      - run: python scripts/vault.py seal
+      - name: Commit if changed
+        run: |
+          git config user.name "my-news-bot"
+          git config user.email "my-news-bot@users.noreply.github.com"
+          git add -- $(python scripts/vault.py addlist)
+          git diff --cached --quiet && exit 0
+          git commit -m "Update prices"
+          git pull --rebase origin main
+          git push

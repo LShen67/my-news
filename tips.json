@@ -1,0 +1,486 @@
+{
+  "claude": [
+    {
+      "tip": "Treat Claude like a brilliant new colleague who lacks context: say who the work is for, what good looks like and any constraints, rather than sending a one-line request.",
+      "source": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices#be-clear-and-direct"
+    },
+    {
+      "tip": "Before sending a complicated prompt, imagine handing it to a colleague with no background on the task. If they would be confused, Claude probably will be too.",
+      "source": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices#be-clear-and-direct"
+    },
+    {
+      "tip": "When the order of steps matters, write your instructions as a numbered list so Claude follows them in sequence and does not skip any.",
+      "source": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices#be-clear-and-direct"
+    },
+    {
+      "tip": "Explain why you want something, not just what. \"Keep it brief because it will be read on a phone\" gets better results than a bare \"keep it brief\".",
+      "source": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices#add-context-to-improve-performance"
+    },
+    {
+      "tip": "Show, don't just tell: include a few examples of the output you want and Claude will match their format, tone and structure more reliably.",
+      "source": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices#use-examples-effectively"
+    },
+    {
+      "tip": "Make your examples varied so Claude does not copy an accidental pattern, and wrap them in <example> tags so it can tell them apart from your instructions.",
+      "source": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices#use-examples-effectively"
+    },
+    {
+      "tip": "When a prompt mixes instructions, background and pasted text, wrap each part in its own tag, such as <instructions> and <document>, so nothing gets muddled.",
+      "source": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices#structure-prompts-with-xml-tags"
+    },
+    {
+      "tip": "Give Claude a role in a single sentence, such as \"You are an experienced compliance reviewer\", to focus its tone and the expertise it brings to the task.",
+      "source": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices#give-claude-a-role"
+    },
+    {
+      "tip": "With long documents, paste the material first and put your question at the end. Anthropic found this can improve answer quality by up to 30 per cent.",
+      "source": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices#long-context-prompting"
+    },
+    {
+      "tip": "Sharing several documents at once? Label each one with its title or source so Claude can tell them apart and refer to them by name.",
+      "source": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices#long-context-prompting"
+    },
+    {
+      "tip": "For a long report, ask Claude to pull out the relevant quotes word for word first, then answer using those quotes. It keeps the answer anchored to the actual text.",
+      "source": "https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations"
+    },
+    {
+      "tip": "Tell Claude what to do rather than what not to do: \"write in flowing paragraphs\" works better than \"don't use bullet points\".",
+      "source": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices#control-the-format-of-responses"
+    },
+    {
+      "tip": "Claude tends to mirror the style of your prompt. If you want plain prose back, write your request in plain prose rather than headings and bullet points.",
+      "source": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices#control-the-format-of-responses"
+    },
+    {
+      "tip": "If maths answers come back full of LaTeX symbols, ask for plain text only, using / for division and ^ for powers.",
+      "source": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices#la-te-x-output"
+    },
+    {
+      "tip": "Be explicit about whether you want ideas or action. \"Can you suggest changes?\" may get suggestions; \"Edit this paragraph to...\" gets the edit made.",
+      "source": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices#tool-usage"
+    },
+    {
+      "tip": "Try a draft, review, refine loop: get a first draft, ask Claude to review it against your criteria, then ask it to revise based on that review.",
+      "source": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices#chain-complex-prompts"
+    },
+    {
+      "tip": "For research questions, tell Claude what a successful answer looks like and ask it to verify key facts across more than one source.",
+      "source": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices#research-and-information-gathering"
+    },
+    {
+      "tip": "Give Claude explicit permission to say \"I don't know\" or \"the document doesn't say\". Anthropic says this can drastically reduce false information.",
+      "source": "https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations"
+    },
+    {
+      "tip": "Ask Claude to back each claim with a direct quote from your documents, and to withdraw any claim it cannot support with a quote.",
+      "source": "https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations"
+    },
+    {
+      "tip": "Unsure about an answer? Ask the same question again in a fresh chat and compare. Points that differ between the answers are the ones to check.",
+      "source": "https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations"
+    },
+    {
+      "tip": "When you want answers only from your own material, say so explicitly: \"Use only the attached documents, not your general knowledge.\"",
+      "source": "https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations"
+    },
+    {
+      "tip": "Ask Claude to check its own work: \"Review your answer for errors or unsupported claims and correct them.\" A second pass often catches mistakes.",
+      "source": "https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations"
+    },
+    {
+      "tip": "Use the effort level in the model menu: higher effort is more thorough for hard problems but slower and uses your limits faster, so lower it for quick questions.",
+      "source": "https://support.claude.com/en/articles/8664678-change-the-model-effort-and-thinking-settings"
+    },
+    {
+      "tip": "Use a Project for recurring work: upload reference documents once and every chat in that Project can draw on them. Even free accounts can create up to five.",
+      "source": "https://support.claude.com/en/articles/9517075-what-are-projects"
+    },
+    {
+      "tip": "Add Project instructions for context that applies to one strand of work, such as your report template, so you don't have to repeat it in every chat.",
+      "source": "https://support.claude.com/en/articles/10185728-understanding-claude-s-personalization-features"
+    },
+    {
+      "tip": "Set account-wide instructions in Settings so Claude always knows your general preferences, such as British spelling or how much detail you like.",
+      "source": "https://support.claude.com/en/articles/10185728-understanding-claude-s-personalization-features"
+    },
+    {
+      "tip": "Ask for an artifact when you want something to keep and share, such as a document, deck, dashboard or small interactive tool. It opens beside your conversation.",
+      "source": "https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them"
+    },
+    {
+      "tip": "Drag files straight into the chat or paste a screenshot from your clipboard. Claude can read PDFs, Word documents, CSV and text files, and common image formats.",
+      "source": "https://support.claude.com/en/articles/8241126-upload-files-to-claude"
+    },
+    {
+      "tip": "When Claude searches the web, its answer includes citations. Open them to check the original pages, which may hold context the summary left out.",
+      "source": "https://support.claude.com/en/articles/10684626-enable-and-use-web-search"
+    },
+    {
+      "tip": "On a paid plan, use Research for in-depth questions: Claude runs a series of searches that build on each other and explores different angles of your question.",
+      "source": "https://support.claude.com/en/articles/11088861-use-research-on-claude"
+    },
+    {
+      "tip": "Match the feature to the job: web search suits quick factual lookups, while extended thinking suits complex reasoning that doesn't need recent information.",
+      "source": "https://support.claude.com/en/articles/11095361-when-should-i-use-web-search-extended-thinking-and-research"
+    },
+    {
+      "tip": "On paid plans you can ask Claude to search your earlier chats, for example \"What did we decide about the budget last week?\"",
+      "source": "https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context"
+    },
+    {
+      "tip": "Use an incognito chat for one-off questions you don't want kept in your chat history or Claude's memory. Incognito chats are not used for training.",
+      "source": "https://support.claude.com/en/articles/12260368-use-incognito-chats"
+    },
+    {
+      "tip": "Try voice mode to talk a problem through when your hands are busy. You can switch between speaking and typing in the same conversation.",
+      "source": "https://support.claude.com/en/articles/11101966-use-voice-mode"
+    },
+    {
+      "tip": "In the Claude mobile app, tap the microphone in the chat box to dictate your prompt instead of typing it. Claude still replies in text.",
+      "source": "https://support.claude.com/en/articles/10065434-use-dictation-on-claude-mobile"
+    },
+    {
+      "tip": "On a Mac with Claude Desktop, double-tap the Option key to open Claude from any app, then share a screenshot or window for context.",
+      "source": "https://support.claude.com/en/articles/12626668-use-quick-entry-with-claude-desktop-on-mac"
+    },
+    {
+      "tip": "On iPhone, select text in any app and send it to Claude from the Share menu, or ask Siri to \"Ask Claude\".",
+      "source": "https://support.claude.com/en/articles/10263469-use-claude-app-intents-shortcuts-and-widgets-on-ios"
+    },
+    {
+      "tip": "Add the Claude widget to your Android home screen for one-tap access to a new chat, the camera or voice dictation.",
+      "source": "https://support.claude.com/en/articles/10534883-use-the-claude-widget-on-android"
+    },
+    {
+      "tip": "Group related questions into one message rather than sending them one at a time. It cuts back-and-forth and makes your usage limits go further.",
+      "source": "https://support.claude.com/en/articles/9797557-usage-limit-best-practices"
+    },
+    {
+      "tip": "Ask Claude to create real files: Excel spreadsheets with working formulas, Word documents, PowerPoint decks or PDFs you can download straight away.",
+      "source": "https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude"
+    },
+    {
+      "tip": "Don't treat Claude as a single source of truth. Scrutinise high-stakes answers and check them against the original sources before relying on them.",
+      "source": "https://support.claude.com/en/articles/8525154-claude-is-providing-incorrect-or-misleading-responses-what-s-going-on"
+    },
+    {
+      "tip": "If Claude says it has emailed someone or sent a file, be sceptical: it cannot use tools that have not been connected, and it may be mistaken about what it can do.",
+      "source": "https://support.claude.com/en/articles/8241188-claude-is-producing-links-that-don-t-work-and-falsely-claiming-that-it-has-sent-emails-or-produced-external-documents-what-s-going-on"
+    },
+    {
+      "tip": "Every Claude model has a training cut-off date. For anything more recent, use web search or paste in the up-to-date information yourself.",
+      "source": "https://support.claude.com/en/articles/8114494-how-up-to-date-is-claude-s-training-data"
+    },
+    {
+      "tip": "If a long answer stops short, include the previous prompt and the end of Claude's response in your next message and ask it to pick up where it left off.",
+      "source": "https://support.claude.com/en/articles/8114518-claude-s-response-to-my-prompt-is-too-brief"
+    },
+    {
+      "tip": "Not getting a useful answer? Break the request into smaller steps and give feedback, such as clarifying what you meant or asking for a rewrite.",
+      "source": "https://support.claude.com/en/articles/7996857-my-prompt-isn-t-giving-me-a-helpful-answer"
+    },
+    {
+      "tip": "A shared chat link is a snapshot: messages you send after sharing stay private unless you unshare and share the chat again.",
+      "source": "https://support.claude.com/en/articles/10593882-share-and-unshare-chats"
+    },
+    {
+      "tip": "You can export your conversation history from Settings, then Privacy, on the web or desktop app. A download link arrives by email and expires after 24 hours.",
+      "source": "https://support.claude.com/en/articles/9450526-export-your-claude-data"
+    },
+    {
+      "tip": "You can write to Claude in any language, whatever your interface language is set to, and it will reply in the language you use.",
+      "source": "https://support.claude.com/en/articles/10769299-how-to-use-claude-in-your-preferred-language"
+    },
+    {
+      "tip": "Verify important calculations. Claude can do maths, but Anthropic advises checking complex or mission-critical figures with specialist software or by hand.",
+      "source": "https://support.claude.com/en/articles/10366421-how-does-claude-handle-mathematical-equations-and-calculations"
+    },
+    {
+      "tip": "Claude doesn't generate photos, but it can draw diagrams and charts in the conversation. Try \"draw this as a diagram\" or \"chart this data\".",
+      "source": "https://support.claude.com/en/articles/13979539-custom-visuals-in-chat-and-cowork"
+    },
+    {
+      "tip": "Skills are folders of instructions Claude loads when relevant, such as your organisation's brand guidelines. You can create custom skills for tasks you repeat.",
+      "source": "https://support.claude.com/en/articles/12512176-what-are-skills"
+    },
+    {
+      "tip": "Connect Gmail, Google Calendar and Google Drive so Claude can search your emails and documents directly, instead of you copying and pasting.",
+      "source": "https://support.claude.com/en/articles/10166901-use-google-workspace-connectors"
+    },
+    {
+      "tip": "Using Claude in Chrome? Beware instructions hidden in web pages, and use a separate browser profile without access to banking or other sensitive accounts.",
+      "source": "https://support.claude.com/en/articles/12902428-use-claude-in-chrome-safely"
+    },
+    {
+      "tip": "If you want help pacing yourself, set a break reminder or quiet hours in Claude's settings. Neither is a hard lock, so you can always carry on.",
+      "source": "https://support.claude.com/en/articles/15672868-set-break-reminders-and-quiet-hours"
+    },
+    {
+      "tip": "In Claude Code, run /init to generate a starter CLAUDE.md describing your project. Claude reads it automatically at the start of every session.",
+      "source": "https://support.claude.com/en/articles/14553413-claude-code-cheatsheet"
+    },
+    {
+      "tip": "In Claude Code, press Shift+Tab to switch to plan mode, where Claude explores and proposes an approach without editing files or running commands.",
+      "source": "https://support.claude.com/en/articles/14553413-claude-code-cheatsheet"
+    },
+    {
+      "tip": "In Claude Code, use /clear between unrelated tasks so the next task doesn't keep paying for the previous one's conversation history.",
+      "source": "https://code.claude.com/docs/en/best-practices"
+    },
+    {
+      "tip": "In Claude Code, give Claude a way to check its own work, such as tests it can run. Anthropic's Claude Code team calls verification the single most impactful habit.",
+      "source": "https://support.claude.com/en/articles/14554000-claude-code-power-user-tips"
+    },
+    {
+      "tip": "In Claude Code, not sure exactly what you want yet? Ask Claude to interview you with questions until it could write the spec for you.",
+      "source": "https://code.claude.com/docs/en/best-practices"
+    },
+    {
+      "tip": "On the Claude API, send large non-urgent jobs through the Message Batches API: it cuts costs by 50 per cent, and most batches finish within an hour.",
+      "source": "https://platform.claude.com/docs/en/build-with-claude/batch-processing"
+    }
+  ],
+  "ai": [
+    {
+      "tip": "Don't paste sensitive information into public AI chatbots. The NCSC advises against asking anything that would cause problems if it were made public.",
+      "source": "https://www.ncsc.gov.uk/blog-post/chatgpt-and-large-language-models-whats-the-risk"
+    },
+    {
+      "tip": "Read an AI tool's terms of use and privacy policy before asking it anything sensitive. The provider, and possibly its partners, may be able to read your queries.",
+      "source": "https://www.ncsc.gov.uk/blog-post/chatgpt-and-large-language-models-whats-the-risk"
+    },
+    {
+      "tip": "Ask questions neutrally. The NCSC notes chatbots are often gullible with leading questions, so \"What are the pros and cons?\" beats \"Isn't this a great idea?\"",
+      "source": "https://www.ncsc.gov.uk/blog-post/chatgpt-and-large-language-models-whats-the-risk"
+    },
+    {
+      "tip": "AI assistants tend to tell you what you want to hear. Anthropic research found leading assistants consistently showed this sycophancy, so ask for counter-arguments.",
+      "source": "https://www.anthropic.com/research/towards-understanding-sycophancy-in-language-models"
+    },
+    {
+      "tip": "Don't mistake confidence for accuracy. OpenAI notes its models may express high confidence even when an answer is wrong.",
+      "source": "https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth"
+    },
+    {
+      "tip": "Check every reference an AI gives you. Chatbots can fabricate quotes, studies and citations to sources that do not exist.",
+      "source": "https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth"
+    },
+    {
+      "tip": "Models hallucinate partly because training rewards guessing over admitting uncertainty, so explicitly invite the AI to say when it isn't sure.",
+      "source": "https://openai.com/index/why-language-models-hallucinate/"
+    },
+    {
+      "tip": "Be wary when asking about recent events: models only know what was in their training data up to a cut-off date, unless they can search the web.",
+      "source": "https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth"
+    },
+    {
+      "tip": "Don't rely on AI to tell you whether text was AI-written. OpenAI says ChatGPT cannot reliably make that judgement.",
+      "source": "https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth"
+    },
+    {
+      "tip": "For sums and data work, ask the AI to use its code or data analysis tool rather than working figures out in prose. OpenAI says this enables accurate calculations.",
+      "source": "https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth"
+    },
+    {
+      "tip": "Use a temporary chat for one-off questions. In ChatGPT these stay out of your history, though OpenAI may keep a copy for up to 30 days for safety.",
+      "source": "https://help.openai.com/en/articles/8914046-temporary-chat-in-chatgpt"
+    },
+    {
+      "tip": "Check your AI tool's data settings. On ChatGPT Free, Plus and Pro, sharing chats to improve models is on by default, but you can switch it off.",
+      "source": "https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt"
+    },
+    {
+      "tip": "Google says human reviewers read some Gemini conversations, so don't enter anything confidential you wouldn't want a reviewer to see.",
+      "source": "https://support.google.com/gemini/answer/13594961"
+    },
+    {
+      "tip": "Where an AI tool shows its sources, open them. Gemini, for example, offers a Sources button linking to the pages behind parts of its answer.",
+      "source": "https://support.google.com/gemini/answer/14143489"
+    },
+    {
+      "tip": "Microsoft suggests a prompt can have four parts: the goal, the context (why and who), the sources to use, and your expectations for the response.",
+      "source": "https://support.microsoft.com/en-us/microsoft-365-copilot/get-started-writing-prompts-in-microsoft-365-copilot"
+    },
+    {
+      "tip": "Separate your instructions from the text you want processed, for example by putting the text between triple quotes, so the model doesn't confuse the two.",
+      "source": "https://help.openai.com/en/articles/6654000-best-practices-for-prompt-engineering-with-the-openai-api"
+    },
+    {
+      "tip": "Replace vague wording with specifics: \"use a 3 to 5 sentence paragraph\" works better than \"fairly short, a few sentences\".",
+      "source": "https://help.openai.com/en/articles/6654000-best-practices-for-prompt-engineering-with-the-openai-api"
+    },
+    {
+      "tip": "Tell an AI what to do instead of only listing what not to do. Positive instructions give it a clear target to aim at.",
+      "source": "https://help.openai.com/en/articles/6654000-best-practices-for-prompt-engineering-with-the-openai-api"
+    },
+    {
+      "tip": "Show the format you want with an example. Models respond better when shown specific format requirements, and the output is easier to reuse.",
+      "source": "https://help.openai.com/en/articles/6654000-best-practices-for-prompt-engineering-with-the-openai-api"
+    },
+    {
+      "tip": "Refine with follow-ups such as \"make it shorter\" or \"explain it for a non-specialist\". There is no need to repeat all the context each time.",
+      "source": "https://mitsloanedtech.mit.edu/ai/basics/effective-prompts/"
+    },
+    {
+      "tip": "Cross-check important AI output against authoritative sources or a human expert before you rely on it or pass it on.",
+      "source": "https://mitsloanedtech.mit.edu/ai/basics/addressing-ai-hallucinations-and-bias/"
+    },
+    {
+      "tip": "Review AI output for bias before sharing it. A UNESCO analysis found major language models described women in domestic roles four times more often than men.",
+      "source": "https://mitsloanedtech.mit.edu/ai/basics/addressing-ai-hallucinations-and-bias/"
+    },
+    {
+      "tip": "Legal questions are a hallucination hotspot: a Stanford study found general chatbots hallucinated on 58 to 82 per cent of legal research queries on 2023-era models.",
+      "source": "https://mitsloanedtech.mit.edu/ai/basics/addressing-ai-hallucinations-and-bias/"
+    },
+    {
+      "tip": "An AI's explanation of its reasoning may not be how it really got there. Anthropic found a model sometimes built plausible-sounding reasoning to agree with a user's hint.",
+      "source": "https://www.anthropic.com/research/tracing-thoughts-language-model"
+    },
+    {
+      "tip": "Polished language is no longer proof a message is genuine. The NCSC warns AI can help criminals write convincing phishing emails in their targets' own language.",
+      "source": "https://www.ncsc.gov.uk/blog-post/chatgpt-and-large-language-models-whats-the-risk"
+    },
+    {
+      "tip": "The NCSC judges AI will almost certainly increase the volume and impact of cyber attacks, partly by making social engineering more effective and harder to detect.",
+      "source": "https://www.ncsc.gov.uk/report/impact-of-ai-on-cyber-threat"
+    },
+    {
+      "tip": "However slick a message looks, check it for the NCSC's tell-tale scam signs: authority, urgency, emotion, scarcity and links to current events.",
+      "source": "https://www.ncsc.gov.uk/collection/phishing-scams/spot-scams"
+    },
+    {
+      "tip": "Forward suspicious emails to report@phishing.gov.uk, the NCSC's reporting service. Send ones you're unsure about too, as they can check.",
+      "source": "https://www.ncsc.gov.uk/collection/phishing-scams/report-scam-email"
+    },
+    {
+      "tip": "Forward scam texts to 7726. Most UK phone providers support it free of charge, and it lets them investigate and block the sender.",
+      "source": "https://www.ncsc.gov.uk/collection/phishing-scams/report-scam-text-message"
+    },
+    {
+      "tip": "If a caller asks for money or personal details and you suspect a scam, hang up and call 159, a secure service that connects you directly with your bank.",
+      "source": "https://www.citizensadvice.org.uk/consumer/scams/check-if-something-might-be-a-scam/"
+    },
+    {
+      "tip": "Voice cloning is real. Agree a code word with loved ones for genuine emergencies, and call the person back on their usual number before acting on a request.",
+      "source": "https://www.scotland.police.uk/advice/scams-and-frauds/voice-cloning-scams/"
+    },
+    {
+      "tip": "Limit how much of your voice is online. Police Scotland advises keeping social media private and being wary of sharing video or audio clips of yourself.",
+      "source": "https://www.scotland.police.uk/advice/scams-and-frauds/voice-cloning-scams/"
+    },
+    {
+      "tip": "Deepfake videos can show tell-tale signs such as slightly off lip-sync, odd lighting or skin tone, and blurring. Still, judge the request, not just the face.",
+      "source": "https://www.which.co.uk/consumer-rights/advice/how-to-spot-and-avoid-ai-scams-aaDn52A8nDhR"
+    },
+    {
+      "tip": "Never share your screen or give remote access to someone who contacts you out of the blue. The FCA treats such a request as a warning sign of a scam.",
+      "source": "https://www.fca.org.uk/consumers/screen-sharing-scams"
+    },
+    {
+      "tip": "Loan fee fraud is common: if a firm wants an upfront fee before lending, check it on the FCA Firm Checker and use the contact details listed there, not ones you were given.",
+      "source": "https://www.fca.org.uk/consumers/loan-fee-fraud"
+    },
+    {
+      "tip": "Scammers impersonate the regulator too. The FCA says it will never ask you to transfer money to it or ask for your bank PINs or passwords.",
+      "source": "https://www.fca.org.uk/consumers/protect-yourself-scams"
+    },
+    {
+      "tip": "Report fraud and cyber crime to Report Fraud, the national reporting centre, online or on 0300 123 2040. In Scotland, call Police Scotland on 101.",
+      "source": "https://stopthinkfraud.campaign.gov.uk/reporting-fraud/"
+    },
+    {
+      "tip": "If you've shared bank details with a scammer, contact your bank straight away. The NCSC has a checklist of what to do for each situation.",
+      "source": "https://www.ncsc.gov.uk/collection/phishing-scams/what-to-do"
+    },
+    {
+      "tip": "Protect your AI accounts as you would your email. The NCSC calls turning on 2-step verification one of the most effective ways to secure online accounts.",
+      "source": "https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online/activate-2-step-verification-on-your-email"
+    },
+    {
+      "tip": "Beware indirect prompt injection: instructions hidden in a web page, email or file can change how an AI tool behaves when it reads that content.",
+      "source": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/"
+    },
+    {
+      "tip": "The NCSC warns prompt injection may never be fully mitigated, because language models make no inherent distinction between instructions and data.",
+      "source": "https://www.ncsc.gov.uk/blog-post/prompt-injection-is-not-sql-injection"
+    },
+    {
+      "tip": "Give AI agents the least access they need. OWASP recommends limiting their permissions and requiring human approval before high-impact actions.",
+      "source": "https://genai.owasp.org/llmrisk/llm062025-excessive-agency/"
+    },
+    {
+      "tip": "An AI tool is only as good as its data. The NCSC notes models can even be deliberately corrupted by tampering with training data, known as data poisoning.",
+      "source": "https://www.ncsc.gov.uk/guidance/ai-and-cyber-security-what-you-need-to-know"
+    },
+    {
+      "tip": "Know AI's limits: the UK Government's AI Playbook notes AI systems lack reasoning and contextual awareness and are not guaranteed to be accurate.",
+      "source": "https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html"
+    },
+    {
+      "tip": "Keep a human in the loop. The UK Government's AI Playbook says humans should validate any high-risk decisions influenced by AI.",
+      "source": "https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html"
+    },
+    {
+      "tip": "AI isn't always the answer. The UK Government's AI Playbook says a problem may sometimes be more easily solved with more established technology.",
+      "source": "https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html"
+    },
+    {
+      "tip": "Involve legal, compliance and data protection colleagues early when adopting an AI tool at work, as the UK Government's AI Playbook recommends.",
+      "source": "https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html"
+    },
+    {
+      "tip": "UK GDPR adds safeguards for solely automated decisions with significant effects. The ICO gives automatic refusal of an online credit application as an example.",
+      "source": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/individual-rights/rights-related-to-automated-decision-making-including-profiling/"
+    },
+    {
+      "tip": "The ICO says that in the vast majority of cases, using AI with personal data is likely to be high risk and so will legally require a data protection impact assessment.",
+      "source": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/what-are-the-accountability-and-governance-implications-of-ai/"
+    },
+    {
+      "tip": "Bias can come from history. The ICO describes a credit model scoring women lower because past lending data contained fewer female borrowers.",
+      "source": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/how-do-we-ensure-fairness-in-ai/what-about-fairness-bias-and-discrimination/"
+    },
+    {
+      "tip": "Data minimisation still applies to AI: UK GDPR requires personal data to be adequate, relevant and limited to what is necessary for the purpose.",
+      "source": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/how-should-we-assess-security-and-data-minimisation-in-ai/"
+    },
+    {
+      "tip": "The FCA does not plan extra AI-specific rules. It relies on existing frameworks such as the Consumer Duty and SM&CR, so AI-assisted work must still meet them.",
+      "source": "https://www.fca.org.uk/firms/innovation/ai-approach"
+    },
+    {
+      "tip": "If you buy in AI tools, manage the supplier risk: a Bank of England and FCA survey found a third of AI use cases in UK financial services are third-party implementations.",
+      "source": "https://www.bankofengland.co.uk/report/2024/artificial-intelligence-in-uk-financial-services-2024"
+    },
+    {
+      "tip": "Under the EU AI Act, AI used for credit scoring is classed as high-risk, with strict obligations such as human oversight applying from 2 December 2027.",
+      "source": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "tip": "The EU AI Act requires providers and deployers of AI to support AI literacy among their staff. No certificate is needed, but keeping a record of training helps.",
+      "source": "https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers"
+    },
+    {
+      "tip": "Under the EU AI Act, people must be told when they are interacting with an AI system, and deepfakes must be disclosed as artificially generated.",
+      "source": "https://artificialintelligenceact.eu/article/50/"
+    },
+    {
+      "tip": "The UK's 2023 AI white paper set five principles: safety, transparency, fairness, accountability and contestability. They make a handy checklist for any AI use.",
+      "source": "https://www.gov.uk/government/publications/ai-regulation-a-pro-innovation-approach/white-paper"
+    },
+    {
+      "tip": "Some AI content carries invisible watermarks. Google's SynthID embeds marks in AI-generated images, audio, text and video that people can't see but its tools can detect.",
+      "source": "https://deepmind.google/models/synthid/"
+    },
+    {
+      "tip": "To learn rather than just get answers, ask the AI to quiz you, give hints and ask guiding questions, the approach behind learning modes such as ChatGPT's study mode.",
+      "source": "https://openai.com/index/chatgpt-study-mode/"
+    },
+    {
+      "tip": "Even your questions can reveal secrets. The NCSC notes that who is asking, and when, can make a query sensitive, such as a chief executive asking about lay-offs.",
+      "source": "https://www.ncsc.gov.uk/blog-post/chatgpt-and-large-language-models-whats-the-risk"
+    }
+  ]
+}

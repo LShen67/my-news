@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+
+# private mode working files: only ever committed encrypted (private/*.enc)
+/report.private.json
+/google_cache.private.json
+/seen_history.private.json
+/private_log.txt
+/days/

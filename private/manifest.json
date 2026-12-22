@@ -1,0 +1,53 @@
+{
+ "zip": true,
+ "files": {
+  "private/vault.enc": [
+   "private_config.json", "private_notes.md",
+   "watchlist.json",
+   "prices_config.json",
+   "home_values.json",
+   "listings.json",
+   "sales_history.json",
+   "crime.json",
+   "mse.json",
+   "bestbuys.json",
+   "energy_deals.json",
+   "pension_deals.json"
+  ],
+  "private/cache.enc": [
+   "google_cache.private.json",
+   "seen_history.private.json",
+   "shows.json",
+   "museums.json"
+  ],
+  "private/live.enc": [
+   "price_watch.json",
+   "sleep.json",
+   "workouts.json",
+   "health.json",
+   "private_log.txt"
+  ],
+  "private/prices.enc": [
+   "prices.json",
+   "pf_history.json"
+  ],
+  "private/report.enc": [
+   "report.private.json"
+  ]
+ },
+ "each": {
+  "private/days/": "days/"
+ },
+ "public": [
+  "report.json",
+  "archive/",
+  "google_cache.json",
+  "seen_history.json",
+  "learn_new.json",
+  "housel.json",
+  "jokes.json",
+  "run_state_morning.json",
+  "run_state_watch.json",
+  "run_state_prices.json"
+ ]
+}

@@ -1,0 +1,92 @@
+name: Build daily report
+on:
+  schedule:
+    - cron: "37 6 * * *"     # morning build at 06:37 UTC
+    - cron: "52 6 * * *"     # backup: GitHub drops some scheduled runs under load, so every slot gets a second chance
+    - cron: "7 7-22 * * *"   # then a fresh news check every hour, 07:07-22:07 UTC
+    - cron: "37 7-22 * * *"  # backup for the hourly check (the once-a-day jobs don't repeat: run_state.py)
+  workflow_dispatch:
+concurrency: report-json
+permissions:
+  contents: write
+  issues: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      PRIVATE_PASSPHRASE: ${{ secrets.PRIVATE_PASSPHRASE }}   # private mode is on when this is set (scripts/vault.py)
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install openpyxl cryptography
+      - name: Open the private files (private mode)
+        run: |
+          python scripts/vault.py unseal
+          python scripts/split_report.py join
+      # GitHub sometimes delays or drops scheduled runs, so jobs that should happen once a day (or three times a day)
+      # are not tied to one exact run: the first run in each UK time window does them (scripts/run_state.py).
+      - name: Which daily jobs are due
+        id: due
+        run: |
+          python scripts/run_state.py due morning
+          python scripts/run_state.py due watch
+      - name: Price watch (3 times a day; opens a 'Price alert' issue when a target is hit)
+        if: steps.due.outputs.watch == 'true' || github.event_name == 'workflow_dispatch'
+        run: |
+          python scripts/quiet.py scripts/price_watch.py || true
+          python scripts/run_state.py done watch
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - run: python scripts/build_report.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}   # opens an 'Energy alert' issue when a cheaper energy deal appears
+          COMPANIES_HOUSE_API_KEY: ${{ secrets.COMPANIES_HOUSE_API_KEY }}
+          HOME_VALUES: ${{ secrets.HOME_VALUES }}   # the homes (purchase month, area, type); kept out of the public repo
+          GARMIN_PERSONAL_API_KEY: ${{ secrets.GARMIN_PERSONAL_API_KEY || secrets.GARMIN_API_KEY }}   # Garmin Connect Personal API key (last night's sleep)
+          BRIGHT_USERNAME: ${{ secrets.BRIGHT_USERNAME }}   # Bright app login (smart meter use and cost)
+          BRIGHT_PASSWORD: ${{ secrets.BRIGHT_PASSWORD }}
+          EON_API_KEY: ${{ secrets.EON_API_KEY }}   # E.ON Next account API key (home energy use)
+          FAMLY_IMAP_HOST: ${{ secrets.FAMLY_IMAP_HOST }}   # mailbox that receives Famly's update emails (default imap.gmail.com)
+          FAMLY_IMAP_USER: ${{ secrets.FAMLY_IMAP_USER }}
+          FAMLY_IMAP_PASSWORD: ${{ secrets.FAMLY_IMAP_PASSWORD }}   # an app password, read-only use
+      - run: python scripts/archive_report.py
+      # If sending fails, the step shows as failed but the build carries on, and the next build tries again (up to 4 tries)
+      - name: Morning phone notification (once a day)
+        id: notify
+        if: steps.due.outputs.morning == 'true'
+        continue-on-error: true
+        run: python scripts/quiet.py scripts/notify.py
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+      - name: Record the morning jobs as done
+        if: steps.due.outputs.morning == 'true'
+        run: python scripts/run_state.py ${{ steps.notify.outcome == 'success' && 'done' || 'fail' }} morning
+      - name: Seal the private files (private mode)
+        run: |
+          python scripts/split_report.py split
+          python scripts/vault.py seal
+      - name: Commit if changed
+        run: |
+          git config user.name "my-news-bot"
+          git config user.email "my-news-bot@users.noreply.github.com"
+          git add -- $(python scripts/vault.py addlist)
+          git diff --cached --quiet && exit 0
+          git commit -m "Daily report"
+          git pull --rebase origin main
+          git push
+      # When any step above fails, the page keeps its last good copy; this tells your phone, at most once a day
+      - name: Tell the phone when an update fails
+        if: failure()
+        run: |
+          python scripts/run_state.py due failnote | grep -qx true || exit 0
+          python scripts/notify.py --failed "$RUN_URL"
+          python scripts/run_state.py done failnote
+          git config user.name "my-news-bot"
+          git config user.email "my-news-bot@users.noreply.github.com"
+          git add run_state_failnote.json
+          git commit -m "Note a failed update" -- run_state_failnote.json
+          git pull --rebase --autostash origin main
+          git push
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
