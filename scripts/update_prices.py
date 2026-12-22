@@ -124,16 +124,18 @@ def read_index_weights(text):
     market = {c: m for m, names in MARKET_COUNTRIES.items() for c in names.split()}
     weights, total = {}, 0.0
     for line in text[text.index("Country/Market Breakdown"):].split("\n"):
-        cells = [c.replace(" ", "") for c in re.split(r"\s{2,}", line.strip())]   # the PDF puts stray spaces inside words and numbers
-        if cells[0] == "Totals":   # the end of the countries; other tables follow
+        # "Country  companies  market value  weight"; the PDF can put stray spaces inside words and numbers
+        row = re.match(r"^\s*([^\d]+?)\s+\d.*?\s(\d{1,2})\s?\.\s?(\d)\s?(\d)\s*$", line)
+        country = re.sub(r"\s", "", row.group(1) if row else line)
+        if country.startswith("Totals"):   # the end of the countries; other tables follow
             break
-        if len(cells) != 4 or not re.match(r"^\d+\.\d\d$", cells[3]):
+        if not row:
             continue
-        w = float(cells[3])
+        w = float("%s.%s%s" % row.groups()[1:])
         total += w
-        if cells[0] not in market and w >= 0.1:
-            raise RuntimeError("unknown country " + cells[0])
-        m = market.get(cells[0], "Emerging markets")
+        if country not in market and w >= 0.1:
+            raise RuntimeError("unknown country " + country)
+        m = market.get(country, "Emerging markets")
         weights[m] = weights.get(m, 0) + w
     if not date or abs(total - 100) > 0.5:
         raise RuntimeError("the countries add up to %.1f%%" % total)

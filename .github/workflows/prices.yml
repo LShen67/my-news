@@ -28,7 +28,7 @@ jobs:
       PRIVATE_LOG: private_log_prices.txt   # sealed with the prices, so this job never touches a file the news build saves
     steps:
       - uses: actions/checkout@v4
-      - run: pip install cryptography pypdf
+      - run: pip install cryptography pypdf==7.4.2
       - run: python scripts/vault.py unseal
       - run: python scripts/quiet.py scripts/update_prices.py
         env:
