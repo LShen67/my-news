@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-22T09:14+00:00",
+ "updated": "2026-12-22T09:33+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -31,7 +31,7 @@
        "source": "Reuters",
        "summary": "",
        "time": "2026-12-21T19:39:43+00:00",
-       "outlets": 4,
+       "outlets": 6,
        "new": true
       }
      ],
@@ -50,22 +50,22 @@
        "new": false
       },
       {
-       "title": "UK Prime Minister Warns of AI Cyberattacks on Bank Accounts",
-       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wbGNKLTI1NUd1RnBweWlSdVp1cEUxazN2aWk5S0NmLUVObFlnTFRUcV9zdlZwZHpHTk1FcnphdlhHNlR3VlRkdnhfLWlDZlI2RHBxQ2FUeWdTU3p5N3hnUGMxdEg?oc=5",
-       "source": "Peradaban.id",
+       "title": "Banks should refuse to pay when your AI falls for a scam",
+       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORF9qdEVjQUkyN3oxOXptOFJnQ2pnamhTc09nWWdjMGk5azREZGZXQUQ3NnlYNUJYRGJ6Vl9vRnhha2xRcUFBT1FtZm8xWGJ4dEsyNEJ2RWFHTjljaDhRTjBYaGp4UnZNMEgyVktrWU1XSS1ZRzdFZU9PUVk2VnBqc2NmTzNWVTZ5d3JvM3kwMEJ0ZU5VZHZDYkw1bEhmMk5oR19VNUFxeDM5QWVLZWJOUw?oc=5",
+       "source": "The Telegraph",
        "summary": "",
-       "time": "2026-12-19T08:54:05+00:00",
-       "outlets": 2,
-       "new": false
+       "time": "2026-12-22T08:00:00+00:00",
+       "outlets": 1,
+       "new": true
       },
       {
-       "title": "91% of Finance Chiefs Expect AI Agents to Boost Profits, but Trust Remains a Barrier",
-       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNjR1Q2tacGR6TWdreFVFVVFfZktJRFBsQ2UxbnplUUxRTngtMm9vd0l4TU4tRnpCREEzY3kwSllkV0hFeGlzM1JxR3E2MHFaYThobG10a09RdjRxSTNmQUhpQ04xSDZQVE1DbkNLN0d1N2lNaWMwOEN5S3NWMGNGLWJqazQ4Mk1ZdzFITkNrZXVmcjlZNE5BMmpTMmpNTm9zamhSckFsTzFDb1FhR1dBbEo0ZzRwMEM0YWVBUmM4NG4?oc=5",
-       "source": "Financial IT",
+       "title": "Cyber attacks in UK finance hit record as AI fuels ‘relentless’ hacks",
+       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPY2VmUlNxUFRZaWpneGwzb3lnU3lCNFhIakFOdDVuczNzWi1ZcktCaWp2Y3NaaUtEdzF3b08xVnVpYUFwYmdNOFItT291WkRtb2hzY29abERKVU4tQ08weWZ5NFB4cUtlRExoalNBakhWekJrM0IzT2RwUGVxYW9OSEY3T18?oc=5",
+       "source": "Financial Times",
        "summary": "",
-       "time": "2026-12-21T15:51:32+00:00",
-       "outlets": 2,
-       "new": false
+       "time": "2026-12-22T05:00:14+00:00",
+       "outlets": 1,
+       "new": true
       }
      ],
      "name": "AI in lending & fintech",
@@ -418,21 +418,21 @@
        "new": false
       },
       {
+       "title": "Why Miami was the first sign Piastri needed to change his driving style for F1 2026",
+       "link": "https://www.autosport.com/f1/news/why-miami-was-the-first-sign-piastri-needed-to-change-his-driving-style-for-f1-2026/10884348/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+       "source": "Autosport",
+       "summary": "From fighting for the Formula 1 world championship a year prior, Oscar Piastri suffered his first real setback in 2026 as the Australian found it hard to cope with the McLaren…",
+       "time": "2026-12-22T09:25:53+00:00",
+       "outlets": 2,
+       "new": true
+      },
+      {
        "title": "Ferrari cannot justify favouring Lewis Hamilton or Charles Leclerc, according to Eddie Irvine",
        "link": "https://www.motorsport.com/f1/news/ferrari-cannot-justify-favouring-lewis-hamilton-or-charles-leclerc-according-to-eddie-irvine/10884111/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
        "source": "Motorsport.com",
        "summary": "Former Formula 1 driver Eddie Irvine has argued that Ferrari would struggle to justify making either Lewis Hamilton or Charles Leclerc its lead driver. Hamilton and Leclerc were…",
        "time": "2026-12-20T23:55:12+00:00",
        "outlets": 1,
-       "new": false
-      },
-      {
-       "title": "Cowell leaves Aston Martin as former Honda engineer joins",
-       "link": "https://www.autosport.com/f1/news/cowell-leaves-aston-martin-as-former-honda-engineer-joins/10884219/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-       "source": "Autosport",
-       "summary": "Aston Martin has brought on board former Honda Formula 1 engineer David George to shore up its power unit integration, with former team principal Andy Cowell leaving the…",
-       "time": "2026-12-21T13:38:29+00:00",
-       "outlets": 2,
        "new": false
       }
      ],
@@ -1120,31 +1120,21 @@
        "new": false
       },
       {
-       "title": "Why Strong Candidates Fail Behavioral Interviews",
-       "link": "https://levelupwithethanevans.substack.com/p/why-strong-candidates-fail-behavioral",
-       "source": "Level Up Newsletter",
-       "summary": "And How to Fix It as a Hiring Manager and as a Candidate",
-       "time": "2026-12-17T13:31:45+00:00",
-       "mins": 12,
-       "outlets": 1,
-       "new": false
-      },
-      {
-       "title": "Community Resources",
-       "link": "https://levelupwithethanevans.substack.com/p/community-resources",
-       "source": "Level Up Newsletter",
-       "summary": "Level Up Members exclusive events, news, and resources.",
-       "time": "2026-12-16T23:39:18+00:00",
-       "mins": 1,
-       "outlets": 1,
-       "new": false
-      },
-      {
        "title": "PS26/30: Mortgage rule review – supporting first-time buyers and underserved consumers",
        "link": "https://www.fca.org.uk/publications/policy-statements/ps26-30-mortgage-rule-review-supporting-first-time-buyers-underserved-consumers",
        "source": "FCA",
        "summary": "We've changed our mortgage lending rules to help creditworthy consumers access suitable mortgages. ... Read PS26/30 (PDF)Why we are changingWe want to help credit-worthy…",
        "time": "2026-12-17T00:09:00+00:00",
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "How to support the CEO-chair partnership",
+       "link": "https://boardagenda.com/2026/12/21/how-to-support-the-ceo-chair-partnership/",
+       "source": "Board Agenda",
+       "summary": "Boards have spent decades refining effective governance—yet the relationship between chair and CEO is often left to chemistry and chance. The post How to support the CEO-chair…",
+       "time": "2026-12-21T10:20:12+00:00",
+       "mins": 6,
        "outlets": 1,
        "new": false
       },
@@ -1157,6 +1147,16 @@
        "mins": 40,
        "outlets": 1,
        "pocketcasts": "https://pca.st/itunes/458827716",
+       "new": false
+      },
+      {
+       "title": "News round-up: this week in governance",
+       "link": "https://boardagenda.com/2026/12/18/news-round-up-this-week-in-governance-235/",
+       "source": "Board Agenda",
+       "summary": "Only a fifth of new NEDs are first-timers; boards urged to protect defenders of human rights; FRC audit probe on Man City; CEO tenures grow. The post News round-up: this week in…",
+       "time": "2026-12-18T09:02:05+00:00",
+       "mins": 3,
+       "outlets": 1,
        "new": false
       }
      ],
@@ -1478,10 +1478,10 @@
    "FCA fines Equifax £781,000 over failures to protect consumer credit data (FCA)",
    "Latham Advises Monzo on US$500 Million Series J Funding Round (Legal Desire)",
    "Burnham warns AI-led cyber attacks could target bank accounts (BBC)",
-   "UK Prime Minister Warns of AI Cyberattacks on Bank Accounts (Peradaban.id)"
+   "Why Miami was the first sign Piastri needed to change his driving style for F1 2026 (Autosport)"
   ],
   "by": "headlines",
-  "made": "2026-12-22T09:14+00:00"
+  "made": "2026-12-22T09:33+00:00"
  },
  "jokes": {
   "date": "2026-12-22",
