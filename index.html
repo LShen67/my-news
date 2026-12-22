@@ -2376,7 +2376,7 @@
   var SHORT = { 'United States': 'US', 'United Kingdom': 'UK', 'Europe ex UK': 'Europe ex UK', 'Emerging markets': 'Emerging',
     'Asia Pacific ex Japan': 'Asia Pac ex JP', 'Europe incl. UK (property)': 'Eur. property', 'Technology & communications': 'Tech & comms',
     'Industrials & materials': 'Industrials', 'Other (gold, bonds, property, cash)': 'Other', 'Energy & utilities': 'Energy & utils',
-    'FTSE All-World (VWRL)': 'All-World', 'Investment ISA (liquid)': 'Investment ISA', 'Long-term (Pension + Junior ISA)': 'Long-term', 'Whole portfolio': 'Whole portfolio' };
+    'FTSE All-World (VWRP)': 'All-World', 'Investment ISA (liquid)': 'Investment ISA', 'Long-term (Pension + Junior ISA)': 'Long-term', 'Whole portfolio': 'Whole portfolio' };
   function lbl(t) {
     var sh = SHORT[t];
     return sh && sh !== t ? '<span class="long">' + esc(t) + '</span><span class="short">' + esc(sh) + '</span>' : esc(t);
@@ -2500,8 +2500,9 @@
     }
     if (!VIEW_DATE) { health('prices', hoursOld(data.updated) > 14 ? 'Prices not refreshed since ' + day(data.updated) : ''); }
     if (data.groups && data.groups.length && $('glPf')) {
-      var d0 = data.groups[0].day;
-      $('glPf').innerHTML = '<b class="' + (d0 > 0 ? 'down' : d0 < 0 ? 'up' : '') + '">' + (d0 > 0 ? '+' : '') + d0.toFixed(1) + '%</b><span>Portfolio today</span>';
+      var d0 = data.groups[0].day, dd = data.day_date, known = d0 !== null && d0 !== undefined;
+      $('glPf').innerHTML = '<b class="' + (d0 > 0 ? 'down' : d0 < 0 ? 'up' : '') + '">' + (known ? (d0 > 0 ? '+' : '') + d0.toFixed(1) + '%' : '–') + '</b><span>Portfolio' +
+        (!dd || dd === new Date().toISOString().slice(0, 10) ? ' today' : ', ' + day(dd)) + '</span>';
     }
     if (!box) { return; }
     var since = data.since_date ? day(data.since_date) : 'start';
@@ -2561,7 +2562,7 @@
       }
       if (data.benchmark) {
         var bmk = data.benchmark;
-        h += '<tr class="bench"><td>vs ' + lbl(bmk.name) + '</td><td class="num"></td>' + cells(bmk.day, bmk, null, 'full') + '</tr>';
+        h += '<tr class="bench"><td>vs ' + lbl(bmk.name) + '</td><td class="num"></td>' + cells(bmk.day, bmk, bmk.since, 'full') + '</tr>';
       }
       h += '</table></div>';
     }
@@ -2615,7 +2616,7 @@
       h += i >= 6 ? row.replace('<tr>', '<tr class="extra">') : row;  // phones: top 6 holdings until "Show more"
     }
     h += '</table></div>' + (list.length > 6 ? '<button class="more-btn" type="button" data-more="1">Show ' + (list.length - 6) + ' more holdings ▾</button>' : '');
-    box.innerHTML = h + '<p class="note">Weights are shares of the whole portfolio; no £ amounts are shown. 3M / 1Y are total returns (FT Markets). Shares: FT Markets, delayed. Exchange rates: European Central Bank reference rates (once a day). Updated ' + ago(data.updated) + '.</p>';
+    box.innerHTML = h + '<p class="note">Weights are shares of the whole portfolio; no £ amounts are shown. ' + (data.day_date ? 'Day in the summary and by region is ' + day(data.day_date) + ', London close to close: funds are priced at midday, so they are timed with a matching ETF. Holdings in detail show each one\'s latest published change. ' : '') + '3M / 1Y are total returns (FT Markets). Shares: FT Markets, delayed. Exchange rates: European Central Bank reference rates (once a day). Updated ' + ago(data.updated) + '.</p>';
   }
   var LAST_PRICES = null, PRICES_NET = false;
   function sealedPrices(files) { try { return JSON.parse(files['prices.json']); } catch (e) { return null; } }

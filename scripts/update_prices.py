@@ -14,6 +14,7 @@ import time
 import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
 
 UA = "my-news/1.0 (personal report, twice daily)"
 
@@ -85,6 +86,60 @@ def ft_sectors(path):
             except ValueError:
                 pass
     return out if sum(out.values()) > 50 else {}  # empty/placeholder tables mean "not published"
+
+
+def ft_history(path):
+    """Daily closes for about the last month from FT Markets' historical prices page: {"2026-12-21": 142.16, ...}"""
+    kind, symbol = path.split("/", 1)
+    page = fetch("https://markets.ft.com/data/%s/tearsheet/historical?s=%s" % (kind, urllib.parse.quote(symbol, safe=":")))
+    out = {}
+    for r in re.findall(r"(?s)<tr[^>]*>(.*?)</tr>", page):
+        d = re.search(r"([A-Z][a-z]+day, [A-Z][a-z]+ \d{1,2}, \d{4})", r)
+        cells = [re.sub("<[^>]+>", "", c).strip().replace(",", "") for c in re.findall(r"(?s)<td[^>]*>(.*?)</td>", r)]
+        if d and len(cells) >= 5:
+            try:
+                out[datetime.strptime(d.group(1), "%A, %B %d, %Y").date().isoformat()] = float(cells[4])
+            except ValueError:
+                pass
+    if len(out) < 2:
+        raise RuntimeError("no price history")
+    return out
+
+
+def last_full_day(dates, now=None):
+    """The latest day in dates whose London close is in (FT is about 20 minutes behind the 16:35 closing auction)."""
+    now = now or datetime.now(ZoneInfo("Europe/London"))
+    today = now.date().isoformat()
+    done = [d for d in dates if d < today or (d == today and (now.hour, now.minute) >= (16, 55))]
+    return max(done) if done else None
+
+
+def same_day_moves(parts, series, bench):
+    """The portfolio's change on each day, with everything measured from one London close to the next.
+
+    Funds are priced at midday, before New York opens, so their own daily change belongs partly to the day before and
+    can't be set against a tracker's close-to-close change. Each holding's day is therefore read from its "timing"
+    ETF (the same market, dividends reinvested); bond funds, which hardly move, use their own prices.
+    parts: [(value now, timing path or None)]; a small holding without one counts as unchanged.
+    Returns {date: % change}; empty if over 3% of the value has no usable history.
+    """
+    last = last_full_day(series.get(bench) or {})
+    if not last:
+        return {}
+    days = [d for d in sorted(series[bench]) if d <= last]
+    total = sum(v for v, _ in parts)
+
+    def at(path, d):   # the close on d, or the one before it if that market was shut
+        s = series[path]
+        past = [x for x in s if x <= d]
+        return s[max(past)] if past else None
+
+    ok = [(v, p) for v, p in parts if p and series.get(p) and at(p, days[0]) and (last in series[p] or p.startswith("funds/"))]
+    flat = total - sum(v for v, _ in ok)
+    if not total or flat > 0.03 * total:
+        return {}
+    level = [flat + sum(v * at(p, d) / at(p, last) for v, p in ok) for d in days]
+    return {d: round((b / a - 1) * 100, 2) for d, a, b in zip(days[1:], level, level[1:])}
 
 
 def watchlist(cfg, old_out):
@@ -214,11 +269,36 @@ def main():
             kind, sym = bm["ft"].split("/", 1)
             price, cur, pct, date = ft_fund(sym, kind)
             perf = ft_performance(bm["ft"])
-            out["benchmark"] = {"name": bm["name"], "day": pct, "3m": perf.get("3m"), "1y": perf.get("1y"), "date": date}
+            out["benchmark"] = {"name": bm["name"], "day": None, "3m": perf.get("3m"), "1y": perf.get("1y"), "date": date}
+            if bm.get("base_p"):   # the same stretch as the portfolio's "since" column
+                out["benchmark"]["since"] = round((price * (1 if cur == "GBX" else 100) / bm["base_p"] - 1) * 100, 2)
         except Exception as e:
             print("Couldn't get benchmark -", type(e).__name__)
             if old_out.get("benchmark"):
                 out["benchmark"] = old_out["benchmark"]
+
+    # Daily closes for the "Day" column: the tracker, and the ETF that times each holding
+    series = {}
+    for path in sorted({h["timing"] for h in cfg["holdings"] if h.get("timing")} | ({bm["ft"]} if bm else set())):
+        for attempt in range(2):
+            try:
+                series[path] = ft_history(path)
+                break
+            except Exception as e:
+                print("Couldn't get price history", path, "-", type(e).__name__)
+                time.sleep(3)
+        time.sleep(1)
+    timing = {h["code"]: h.get("timing") for h in cfg["holdings"]}
+    for h, r in zip(cfg["holdings"], rows):
+        # An ETF that pays its dividends out: count them in "since" (as 3M and 1Y do) by using the version of the
+        # same ETF that reinvests them, from its close on the day tracking began
+        if h.get("timing_base"):
+            closes = series.get(h["timing"]) or {}
+            last = last_full_day(closes)
+            if last:
+                r["since"] = round((closes[last] / h["timing_base"] - 1) * 100, 2)
+            elif old.get(h["code"], {}).get("since") is not None:
+                r["since"] = old[h["code"]]["since"]
 
     # Unit counts come from secrets and are never written to the repository; only % figures are published.
     units = {}
@@ -239,6 +319,17 @@ def main():
         for r in mine:
             r["weight"] = round(vals[r["code"]] / total * 100, 2)  # share of the whole portfolio
 
+        moves = same_day_moves([(vals[r["code"]], timing.get(r["code"])) for r in mine], series, bm["ft"]) if bm else {}
+        day_date = max(moves) if moves else None
+        if moves:
+            out["day_date"] = day_date
+        if out.get("benchmark"):
+            out["benchmark"]["day"] = same_day_moves([(1, bm["ft"])], series, bm["ft"]).get(day_date) if moves else None
+
+        def day_of(parts):
+            """The change on day_date of [(value, holding)]; None (shown blank) rather than a mix of different days."""
+            return same_day_moves([(v, timing.get(r["code"])) for v, r in parts], series, bm["ft"]).get(day_date) if moves else None
+
         def summarise(name, group):
             v = sum(vals[r["code"]] for r in group)
             if not v:
@@ -253,12 +344,11 @@ def main():
                 hv = sum(x for x, _ in have)
                 return round((hv / sum(x / (1 + p / 100) for x, p in have) - 1) * 100, 2)
 
-            res = {"name": name, "holdings": len(group), "weight": round(v / total * 100, 2),
-                   "day": change(lambda r: r.get("change_pct") or 0)}
+            res = {"name": name, "holdings": len(group), "weight": round(v / total * 100, 2), "day": day_of([(vals[r["code"]], r) for r in group])}
             for key in ("3m", "1y"):  # same units held throughout (ignores buys/sells)
                 res[key] = change(lambda r, k=key: (r.get("perf") or {}).get(k))
             if all(r["code"] in bases for r in group):
-                res["since"] = round((v / sum(units[r["code"]] * bases[r["code"]] / 100 for r in group) - 1) * 100, 2)
+                res["since"] = change(lambda r: r.get("since"))
             return res
 
         groups = [summarise("Whole portfolio", mine)]
@@ -269,11 +359,8 @@ def main():
         out["groups"] = [g for g in groups if g]
         # Daily whole-portfolio change by market date, for the Sunday "week in review" (no £ values)
         try:
-            dates = [r.get("date") for r in mine if r.get("date")]
-            mdate = max(set(dates), key=dates.count) if dates else None
             hist = json.load(open("pf_history.json", encoding="utf-8")) if os.path.exists("pf_history.json") else {}
-            if mdate and out["groups"] and out["groups"][0].get("day") is not None:
-                hist[mdate] = out["groups"][0]["day"]
+            hist.update(moves)   # every day FT still lists, so a missed run leaves no gap
             hist = dict(sorted(hist.items())[-60:])
             with open("pf_history.json", "w", encoding="utf-8") as f:
                 json.dump(hist, f, indent=1)
@@ -283,8 +370,7 @@ def main():
 
         # Whole portfolio by region and by sector, with each slice's Day / 3M / 1Y / since change.
         # A slice's change is the value-weighted change of the holdings (or parts of holdings) in it.
-        PERIODS = {"day": lambda r: r.get("change_pct") or 0,
-                   "3m": lambda r: (r.get("perf") or {}).get("3m"),
+        PERIODS = {"3m": lambda r: (r.get("perf") or {}).get("3m"),
                    "1y": lambda r: (r.get("perf") or {}).get("1y"),
                    "since": lambda r: r.get("since")}
         reg, sec = {}, {}
@@ -322,7 +408,7 @@ def main():
         def table(buckets):
             out_rows = []
             for name, b in buckets.items():
-                row = {"name": name, "weight": round(b["v"] / total * 100, 2)}
+                row = {"name": name, "weight": round(b["v"] / total * 100, 2), "day": day_of(b["parts"])}
                 for key, get in PERIODS.items():
                     have = [(x, get(r)) for x, r in b["parts"] if get(r) is not None]
                     hv = sum(x for x, _ in have)
@@ -344,7 +430,7 @@ def main():
                 m["parts"] += b["parts"]
             sec = merged
         out["sectors"] = table(sec)
-        print("Whole portfolio: day %s%% across %d holdings" % (out["groups"][0]["day"], len(mine)))
+        print("Whole portfolio: %s%% on %s across %d holdings" % (out["groups"][0]["day"], day_date, len(mine)))
     with open("prices.json", "w", encoding="utf-8") as f:
         json.dump(out, f, indent=1)
 
