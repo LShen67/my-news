@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-23T07:43+00:00",
+ "updated": "2026-12-23T14:15+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -31,7 +31,7 @@
        "source": "Reuters",
        "summary": "",
        "time": "2026-12-21T19:39:43+00:00",
-       "outlets": 10,
+       "outlets": 11,
        "new": false
       }
      ],
@@ -40,15 +40,6 @@
     },
     {
      "items": [
-      {
-       "title": "Burnham warns AI-led cyber attacks could target bank accounts",
-       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3WE9WaFpRMjIxbjNseDlxNndTaDdZWVRnYVJCd0k1Rkg4M1Z3X3lXX2E1TFFNMktmTGcxNG9SRWRBLS0yVEJ2dWtQbUQtdnY0R0tFbF9sYmFISFU?oc=5",
-       "source": "BBC",
-       "summary": "",
-       "time": "2026-12-16T10:58:13+00:00",
-       "outlets": 3,
-       "new": false
-      },
       {
        "title": "UK War-Game of Rogue AI Shows Model Hitting Banks, Hospitals",
        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMEpUZnVEdk1DcmxobGlkVVRSMXBCZWpvMUdaeWtRYWZrbEdZTUs4R243TE1la0RWbWxITDJTemJnYWxnZXNrQVM4RFpyTFlMRnVFOW01QmpvVVA4cXNRTUNJcG8yZDNyRFJ3MXlGY09DcVRWUllzeEFTSHJwTjFlS3FjMHpqcjJXZGtXdnVhZVhCRk1uUjJWQ0gwVWhqR29Sd0NvWTZaVHpGLWYzMVJF?oc=5",
@@ -59,20 +50,39 @@
        "new": false
       },
       {
+       "title": "Cyber attacks in UK finance hit record as AI fuels ‘relentless’ hacks",
+       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPY2VmUlNxUFRZaWpneGwzb3lnU3lCNFhIakFOdDVuczNzWi1ZcktCaWp2Y3NaaUtEdzF3b08xVnVpYUFwYmdNOFItT291WkRtb2hzY29abERKVU4tQ08weWZ5NFB4cUtlRExoalNBakhWekJrM0IzT2RwUGVxYW9OSEY3T18?oc=5",
+       "source": "Financial Times",
+       "summary": "",
+       "time": "2026-12-22T05:01:11+00:00",
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "91% of Finance Chiefs Expect AI Agents to Boost Profits, but Trust Remains a Barrier",
+       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNjR1Q2tacGR6TWdreFVFVVFfZktJRFBsQ2UxbnplUUxRTngtMm9vd0l4TU4tRnpCREEzY3kwSllkV0hFeGlzM1JxR3E2MHFaYThobG10a09RdjRxSTNmQUhpQ04xSDZQVE1DbkNLN0d1N2lNaWMwOEN5S3NWMGNGLWJqazQ4Mk1ZdzFITkNrZXVmcjlZNE5BMmpTMmpNTm9zamhSckFsTzFDb1FhR1dBbEo0ZzRwMEM0YWVBUmM4NG4?oc=5",
+       "source": "Financial IT",
+       "summary": "",
+       "time": "2026-12-21T15:51:32+00:00",
+       "outlets": 2,
+       "new": false
+      },
+      {
+       "title": "Burnham warns AI-led cyber attacks could target bank accounts",
+       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3WE9WaFpRMjIxbjNseDlxNndTaDdZWVRnYVJCd0k1Rkg4M1Z3X3lXX2E1TFFNMktmTGcxNG9SRWRBLS0yVEJ2dWtQbUQtdnY0R0tFbF9sYmFISFU?oc=5",
+       "source": "BBC",
+       "summary": "",
+       "time": "2026-12-16T10:58:13+00:00",
+       "outlets": 3,
+       "new": false,
+       "earlier": true
+      },
+      {
        "title": "Banks should refuse to pay when your AI falls for a scam",
        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORF9qdEVjQUkyN3oxOXptOFJnQ2pnamhTc09nWWdjMGk5azREZGZXQUQ3NnlYNUJYRGJ6Vl9vRnhha2xRcUFBT1FtZm8xWGJ4dEsyNEJ2RWFHTjljaDhRTjBYaGp4UnZNMEgyVktrWU1XSS1ZRzdFZU9PUVk2VnBqc2NmTzNWVTZ5d3JvM3kwMEJ0ZU5VZHZDYkw1bEhmMk5oR19VNUFxeDM5QWVLZWJOUw?oc=5",
        "source": "The Telegraph",
        "summary": "",
        "time": "2026-12-22T08:00:00+00:00",
-       "outlets": 1,
-       "new": false
-      },
-      {
-       "title": "Cyber attacks in UK finance hit record as AI fuels ‘relentless’ hacks",
-       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPY2VmUlNxUFRZaWpneGwzb3lnU3lCNFhIakFOdDVuczNzWi1ZcktCaWp2Y3NaaUtEdzF3b08xVnVpYUFwYmdNOFItT291WkRtb2hzY29abERKVU4tQ08weWZ5NFB4cUtlRExoalNBakhWekJrM0IzT2RwUGVxYW9OSEY3T18?oc=5",
-       "source": "Financial Times",
-       "summary": "",
-       "time": "2026-12-22T05:00:14+00:00",
        "outlets": 1,
        "new": false,
        "earlier": true
@@ -98,7 +108,7 @@
        "source": "Finextra Research",
        "summary": "",
        "time": "2026-12-18T15:32:00+00:00",
-       "outlets": 7,
+       "outlets": 6,
        "new": false
       },
       {
@@ -117,27 +127,6 @@
     {
      "items": [
       {
-       "title": "Zopa Bank Research: 38% of UK Consumers Ignore Main Bank Benefits as 'Second Account' Demand Rises",
-       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMzlKb1V2VXdGWkJ6U0t2cVpYQnpoYV9JWG9pVTg4NlNNTktOejR4b2lqc25IcGdOaGM4T291LWo0a3BIMkxaTXBHbGtCU192anc5cjRlNXVLanZ6cTJvRWcyRDZDR0lERjdkMmtXVmh1a19sa2liTHctWnVRSWlTOGtuaWRwZXBWdU50eFNTc1dJMnJlYXJoal85clhpaTZn?oc=5",
-       "source": "FF News",
-       "summary": "",
-       "time": "2026-12-09T08:00:00+00:00",
-       "outlets": 1,
-       "older": true,
-       "tag": "Zopa",
-       "new": false
-      },
-      {
-       "title": "Zable Launches New AI Driven Car Insurance Product -",
-       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPay1pYjZPUVlhcDVQVU40SmtWRUhoWEdRUjdSaUczaTg0ckthTlR5LUhhd0p6WjU5X2V2R2p5UkdUeTFsbXpjX1htMk1XMTJPVVlDaU5jcDZvVWotZ0NWb1VweXV4RTYxMnVuZnhPdXhoaUcxV2dxOUVDTTBhMHlKdjM0TjVRWHNxaFFqTTNyaVFscG8?oc=5",
-       "source": "Insurance Edge",
-       "summary": "",
-       "time": "2026-12-16T11:17:40+00:00",
-       "outlets": 2,
-       "tag": "Zable (Lendable)",
-       "new": false
-      },
-      {
        "title": "Lendable Arm To Invest $5M In Mufin Green Finance Advancing Electric Mobility",
        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQc1hkWW9SY3gtQkJhMlNHdDlqb3Q2eFdsUnd6QWdwTDB0OUNuOFIxTW83aEVtV2VkS1NYWDUwT1EzNjE1TXBNci1QLTl3M0pNM0dqeFR5LUNvX245M3lPekZROTZRZWFmeUozeTJCYzBGb01veFlXUUJicGNwaV9MdG9KRDRDMnJIVkhXd2lNSnI4b05BY25vZVEzQThmQ1VFa08xMVZETE5yX0YtNEx6a2Vidk1rRzRKMEVucGhmQm9rajQ?oc=5",
        "source": "Electronics For You BUSINESS",
@@ -146,6 +135,16 @@
        "outlets": 1,
        "tag": "Zable (Lendable)",
        "new": false
+      },
+      {
+       "title": "Lendable backs Vietnam solar with $8.5 million",
+       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLXBlRmIzMldzNDhVMGVCZWtQWndjNkdvRkliS3dwd2JTWDlWVkRCYm1LdHZ1S1FzWW41d3BiMmcyRUNRSHNpd3JFQ2ZaaXBUWW9iQWFmRHpXdTBIenA3b0hCR1FiaUh0TGhCNWh1Njd6c2dzNVhrSW9tbFBROXZvVw?oc=5",
+       "source": "Vietnam Investment Review - VIR",
+       "summary": "",
+       "time": "2026-12-17T02:18:41+00:00",
+       "outlets": 1,
+       "tag": "Zable (Lendable)",
+       "new": true
       },
       {
        "title": "A&O Shearman advises Morgan Stanley on Abound’s first public securitisation",
@@ -170,10 +169,10 @@
       {
        "title": "Revolut Rolls Out UK Credit Cards in Bid to Broaden Offering",
        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVTVhTXBKenRjUU9naXBHcURTdGhJa3hKejNtSElfa3VJRDA0enViUkdtLVhxRUsycUpfdFg4UllaMDlEeGdGWTYwQU9faDVieXhrQV9WUDU3OENsbW9zaVR4YXhFRVRJSldJRWV3eWRXd3hnRVRRZjBCRXNMeHh3WnJRQ0otS2ZrM0ExazN2TkZIYTFjR2ljSl9pX1hFZmdSTjdLcnd0ZUgyZXpFSGZxRA?oc=5",
-       "source": "Bloomberg.com",
+       "source": "Bloomberg",
        "summary": "",
        "time": "2026-12-17T09:28:54+00:00",
-       "outlets": 14,
+       "outlets": 13,
        "tag": "Revolut",
        "new": false
       },
@@ -189,6 +188,38 @@
        "new": false
       },
       {
+       "title": "Zable Launches New AI Driven Car Insurance Product -",
+       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPay1pYjZPUVlhcDVQVU40SmtWRUhoWEdRUjdSaUczaTg0ckthTlR5LUhhd0p6WjU5X2V2R2p5UkdUeTFsbXpjX1htMk1XMTJPVVlDaU5jcDZvVWotZ0NWb1VweXV4RTYxMnVuZnhPdXhoaUcxV2dxOUVDTTBhMHlKdjM0TjVRWHNxaFFqTTNyaVFscG8?oc=5",
+       "source": "Insurance Edge",
+       "summary": "",
+       "time": "2026-12-16T11:17:40+00:00",
+       "outlets": 2,
+       "tag": "Zable (Lendable)",
+       "new": false
+      },
+      {
+       "title": "Zilch: Philip Belamant on Family Offices, the UK & IPOs",
+       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1NnZPanhxdWZyWXRCQVRtX1FrZmdDUlRSRVZlSExTeWs0eXNacWJjQ042V2VBc215SmxlOGo4M2wtT0RyOWlSYWtPX1BMUV9Jd0NqQWhPeFQ2NmxqVHZRVGY3UHVVUThPY3dpUWFvVFQ?oc=5",
+       "source": "Business Leader",
+       "summary": "",
+       "time": "2026-12-22T16:54:37+00:00",
+       "outlets": 1,
+       "tag": "Zilch",
+       "new": true
+      },
+      {
+       "title": "Zopa Bank Research: 38% of UK Consumers Ignore Main Bank Benefits as 'Second Account' Demand Rises",
+       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMzlKb1V2VXdGWkJ6U0t2cVpYQnpoYV9JWG9pVTg4NlNNTktOejR4b2lqc25IcGdOaGM4T291LWo0a3BIMkxaTXBHbGtCU192anc5cjRlNXVLanZ6cTJvRWcyRDZDR0lERjdkMmtXVmh1a19sa2liTHctWnVRSWlTOGtuaWRwZXBWdU50eFNTc1dJMnJlYXJoal85clhpaTZn?oc=5",
+       "source": "FF News",
+       "summary": "",
+       "time": "2026-12-09T08:00:00+00:00",
+       "outlets": 1,
+       "older": true,
+       "tag": "Zopa",
+       "new": false,
+       "earlier": true
+      },
+      {
        "title": "Consumer finance platform Zilch picks banks to lead £2bn London float",
        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdm1HSXFKbjhvbGcwNWdqVHk0akpaQjk2T0VvMFozbXB0YlJmM1pKcG1zNTZQaU03eTN6UUwtSDYzRjZVRENYQkVxbnJwQUlOX1ZiR2J3dWV1QkpGOWs2U0pYSTN1UDMyRXdnWDlaanpIcXpBXzNDYXV5aURVOVZIUXlfV0JTVjQwVHd2WjQzLUJieUdOVHhyRlNwV29RRHhCN0NiWFVFTQ?oc=5",
        "source": "Sky News",
@@ -196,10 +227,11 @@
        "time": "2026-12-16T10:22:55+00:00",
        "outlets": 2,
        "tag": "Zilch",
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
-     "note": "No news in the last 14 days for: Fluro, 118 118 Money, Capital One UK, Upcredit, Carmoola, Vanquis, NewDay, Intriva",
+     "note": "No news in the last 14 days for: Zopa, Fluro, 118 118 Money, Capital One UK, Upcredit, Carmoola, Vanquis, NewDay, Intriva",
      "name": "Lenders",
      "type": "companies"
     },
@@ -257,17 +289,6 @@
     {
      "items": [
       {
-       "title": "ClearScore Group Launches D•One Risk Score to Expand Credit Access via Open Banking",
-       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNWpoQUNlUnVHa29GWnh3djNEd0ZhdGdyeFJOcGVjenZSLTFRS2p3MGpjeFdRZWdua3N5WllLZ0MyUE1JZW9QSl80MzdZdzhmUlJRTV9OTXBpV3FBQVRnVFlPcUVkaGlCbDFCRkd2U2NDWXZVblppY25LaVNsQTN1N3pqSEFscGRkRU1vSmtRSlBfRTJ0eWxKOXNia0dqVjhIUWJBWTluTzJJdHlxM1RBbGI1SQ?oc=5",
-       "source": "FF News",
-       "summary": "",
-       "time": "2026-12-09T08:00:00+00:00",
-       "outlets": 1,
-       "older": true,
-       "tag": "ClearScore",
-       "new": false
-      },
-      {
        "title": "Homeowners coming off fixes in Jan could be £308 a month worse off: MoneySuperMarket",
        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPa2pCcGlBZ0E1Sml1TngyRjhLOXRiQWdvbEFGMEtXRTMzdEdmVEtHRjJlbXhqaGNZeFFNTlAyMEpOaWRYT1NXbzE5M2l5S0QyR21RVXU5UzZIZENtZl9GdWpoaWowNVBrUXBscExLTnZxOWVBQnZNdmNFMHZuSng3MEU0VFZReUpYRXVJREU3ekpJSGVkVFdudUlQOW9sZ1V6NmJ5UVJ0YXBrRkwya0hERzBqZDJjMF9zQ0NVek1zdW8?oc=5",
        "source": "Mortgage Strategy",
@@ -298,6 +319,18 @@
        "new": false
       },
       {
+       "title": "ClearScore Group Launches D•One Risk Score to Expand Credit Access via Open Banking",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNWpoQUNlUnVHa29GWnh3djNEd0ZhdGdyeFJOcGVjenZSLTFRS2p3MGpjeFdRZWdua3N5WllLZ0MyUE1JZW9QSl80MzdZdzhmUlJRTV9OTXBpV3FBQVRnVFlPcUVkaGlCbDFCRkd2U2NDWXZVblppY25LaVNsQTN1N3pqSEFscGRkRU1vSmtRSlBfRTJ0eWxKOXNia0dqVjhIUWJBWTluTzJJdHlxM1RBbGI1SQ?oc=5",
+       "source": "FF News",
+       "summary": "",
+       "time": "2026-12-09T08:00:00+00:00",
+       "outlets": 1,
+       "older": true,
+       "tag": "ClearScore",
+       "new": false,
+       "earlier": true
+      },
+      {
        "title": "Experian and Mitek Systems Join Forces to Advance Age Assurance for a New Era of Digital Compliance",
        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNY0hCYm9wSG04MDg3enZBWVVPNWNoMFVaeldKbERtbG5fazkzWUZZUXE4OHoxZ3FRcnhpdXJrMWVrWThPYUVvdlBBMnFoUmJWQXdYTmlDSy03czctY1ZPeTUzWTVnVjlnVGpmUzlIdDZqMFFWU1ZacTh0aDE0MUkxREs2WTQ5YkNDcUE1Ty1HY1FlaFZnVDBsSWJZbw?oc=5",
        "source": "Yahoo Finance",
@@ -309,28 +342,28 @@
        "earlier": true
       }
      ],
-     "note": "No news in the last 14 days for: none",
+     "note": "No news in the last 14 days for: ClearScore",
      "name": "Price comparison & credit marketplaces",
      "type": "companies"
     },
     {
      "items": [
       {
-       "title": "Equifax fined for giving unregulated overseas firm access to consumer records",
-       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdl8tQjI3ZEk1Z3dQTUlHZ3BXd2YyVkRaR0lLNGF6ZmRZdEQyZjZYZFZ2S04tWkJ0OTdCMUJDeWZLbTdldDM5ZFlYWmJJdHhQOVkyQU5DY3dUSmJubzU4MUhmN25KUlRyT3Z3YkFCdGxpaFNtUndFS19LUjBzZEgxdG81emFicWVNbnJ3?oc=5",
-       "source": "London Evening Standard",
-       "summary": "",
-       "time": "2026-12-18T13:17:30+00:00",
-       "outlets": 5,
-       "new": false
-      },
-      {
        "title": "Equifax fined £781,000 by UK FCA",
        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5tTFp2N1BfQVM4aExYYmJhaEFnbHh5TWszS1k1Z04wbEVQY2hZZ3B0YWRVeGxIQUpNNFJhMk5JN2pvakV2VUQwRV9ITVdYaGlXQTZXcVZfWm5HREZXUFlQWU5ObHk3YnpEZXQ2bmpwaURDQ3ZodmdYSGhUZ190UQ?oc=5",
        "source": "FinTech Futures",
        "summary": "",
        "time": "2026-12-22T11:51:19+00:00",
-       "outlets": 5,
+       "outlets": 4,
+       "new": false
+      },
+      {
+       "title": "Equifax fined for giving unregulated overseas firm access to consumer records",
+       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaEVlc25qX2drYTFmX3JQUHo5NnNuSEJSelpTbk5JYUJHVkJla3p6THZ5aGdtem5HZUQxMllxRzJHaG1lemVTXzhab3RNVDFVY3FvSjNXNkVkTFFNVjVGZEpxem5wOTdqZTBxWFBqTXYwTWw4VTVjX0h1cThOVmtVZEtTcHdqajhSTkFrNXNSU09YOWdzTFE?oc=5",
+       "source": "The Independent",
+       "summary": "",
+       "time": "2026-12-18T13:16:00+00:00",
+       "outlets": 3,
        "new": false
       },
       {
@@ -339,7 +372,7 @@
        "source": "The Times",
        "summary": "",
        "time": "2026-12-18T16:32:57+00:00",
-       "outlets": 2,
+       "outlets": 1,
        "new": false
       }
      ],
@@ -349,20 +382,11 @@
     {
      "items": [
       {
-       "title": "iGaming Leaders Sceptical of Pay by Bank Adoption Compared to Other Digital Sectors",
-       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZVFwa2ZTdEppN2ZtSVBESVVRWkFxLVNia09uLTVjeUhXSHQxUldwR0NtdzBMUFlTeHpZLTlDQ0NKclBHd0haZDJLQU94ZHYybXNVcDVaQ1dpVTBNbXF3UUVKZTkxbHEzam9MZEkxNFpTTksyQy1iT0tvRXVLVlU0Ni1RLXl5TER3MzdpYk5fWnU0NUM5SWNzVVVUU3Jab1BQT01vUDBKX0NxM1Q5VTkyVE5YWQ?oc=5",
-       "source": "FF News",
+       "title": "Payment leaders in iGaming may be nearly 3x more sceptical about Pay by Bank as other sectors",
+       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5fRnkyaEdtV1NRMDVWRG1FUGJDMmN4bkdMOXg0T1VjQ3BTYTJ2cGVNUFZweEZWaTFkaUVTRWFyOTNKa0xQcDlZRXMtZHJ3Tzd0bTRRNVNNclNtZ00tWnhUZEhVcGtRcTI3VE4xb0Zvcw?oc=5",
+       "source": "JBKlutse",
        "summary": "",
-       "time": "2026-12-18T10:11:45+00:00",
-       "outlets": 3,
-       "new": false
-      },
-      {
-       "title": "Average Open Banking fraud value falls by 23%",
-       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcG5COU1QWlBQdmhtdnpVclc5LXdnRzhFUzBJUWk1cHBZSGlTUE1OblQ4YXp3M2trY1JBb2tjUXRLQ0dEMFZxRzAtVHpOd1lZWDNNYXBwUzA0UlhnUFZ6LXRvNGNESXpFZmdaNGpYQVFDZDcyTXRPUFBRTmltSDZwZ0Q5ak43elByZnc?oc=5",
-       "source": "Open Banking Expo",
-       "summary": "",
-       "time": "2026-12-16T13:12:25+00:00",
+       "time": "2026-12-18T09:37:45+00:00",
        "outlets": 2,
        "new": false
       },
@@ -374,6 +398,35 @@
        "time": "2026-12-21T16:35:51+00:00",
        "outlets": 1,
        "new": false
+      },
+      {
+       "title": "Manx Financial Group Targets Further Growth Through Open Banking Expansion, Shore Capital",
+       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPY3c3aXVXaGtOTDdfYUNGcU50MElEVkFFSks4MkltNVBzeVBNVmxRTm9LUnZ6NE5CQ0x6Q3AtOUE2VnlwUnZZMUJ6azUyTnBkRDBTd1ZVOF91R3U5clVoWURRME9HdUl0eXR1M3UtMzJ5Z1JiNlFCVHlpNFJvVU1ZMDNTSzd0WHUtOFg2THRpcndtOGt4ZVFneUtTR1c2VkdkMEJ0M1hpdTVYbGxqblg4d0xBTnhnc09UWmlfRzl5SngzNGNHcy1FMU1VZE1VNXlXZnFDaEF3?oc=5",
+       "source": "DirectorsTalk Interviews",
+       "summary": "",
+       "time": "2026-12-18T01:34:00+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
+       "title": "iGaming Leaders Sceptical of Pay by Bank Adoption Compared to Other Digital Sectors",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZVFwa2ZTdEppN2ZtSVBESVVRWkFxLVNia09uLTVjeUhXSHQxUldwR0NtdzBMUFlTeHpZLTlDQ0NKclBHd0haZDJLQU94ZHYybXNVcDVaQ1dpVTBNbXF3UUVKZTkxbHEzam9MZEkxNFpTTksyQy1iT0tvRXVLVlU0Ni1RLXl5TER3MzdpYk5fWnU0NUM5SWNzVVVUU3Jab1BQT01vUDBKX0NxM1Q5VTkyVE5YWQ?oc=5",
+       "source": "FF News",
+       "summary": "",
+       "time": "2026-12-18T10:11:45+00:00",
+       "outlets": 3,
+       "new": false,
+       "earlier": true
+      },
+      {
+       "title": "Average Open Banking fraud value falls by 23%",
+       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcG5COU1QWlBQdmhtdnpVclc5LXdnRzhFUzBJUWk1cHBZSGlTUE1OblQ4YXp3M2trY1JBb2tjUXRLQ0dEMFZxRzAtVHpOd1lZWDNNYXBwUzA0UlhnUFZ6LXRvNGNESXpFZmdaNGpYQVFDZDcyTXRPUFBRTmltSDZwZ0Q5ak43elByZnc?oc=5",
+       "source": "Open Banking Expo",
+       "summary": "",
+       "time": "2026-12-16T13:12:25+00:00",
+       "outlets": 2,
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "Open banking",
@@ -459,13 +512,23 @@
        "new": false
       },
       {
+       "title": "George Russell applauded for standing up to Max Verstappen’s “Formula 3” tactics by 1979 champion",
+       "link": "https://www.motorsport.com/f1/news/scheckter-applauds-russell-for-standing-up-to-verstappens-formula-3-tactics-i-would-have-done-the-s/10884489/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+       "source": "Motorsport.com",
+       "summary": "Jody Scheckter has zero patience for trackside intimidation. On the Road To Success podcast, the 1979 Formula 1 world champion applauded George Russell and Lewis Hamilton for…",
+       "time": "2026-12-23T13:00:02+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "Ferrari cannot justify favouring Lewis Hamilton or Charles Leclerc, according to Eddie Irvine",
        "link": "https://www.motorsport.com/f1/news/ferrari-cannot-justify-favouring-lewis-hamilton-or-charles-leclerc-according-to-eddie-irvine/10884111/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
        "source": "Motorsport.com",
        "summary": "Former Formula 1 driver Eddie Irvine has argued that Ferrari would struggle to justify making either Lewis Hamilton or Charles Leclerc its lead driver. Hamilton and Leclerc were…",
        "time": "2026-12-20T23:55:12+00:00",
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "next": null,
@@ -1191,6 +1254,25 @@
        "new": false
       },
       {
+       "title": "2026 round-up: this year in governance",
+       "link": "https://boardagenda.com/2026/12/23/2026-round-up-this-year-in-governance/",
+       "source": "Board Agenda",
+       "summary": "From AI and cyber resilience to diversity, human rights, corporate reporting and board pay, here's a look back at this year's news. The post 2026 round-up: this year in governance…",
+       "time": "2026-12-23T08:14:26+00:00",
+       "mins": 9,
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "Governance and the ‘bad apple’",
+       "link": "https://boardagenda.com/2026/12/23/governance-and-the-bad-apple/",
+       "source": "Board Agenda",
+       "summary": "Growth without oversight and accountability is as much a danger today as it was when Nick Leeson brought down Barings Bank. The post Governance and the ‘bad apple’ appeared first…",
+       "time": "2026-12-23T07:52:48+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "335. The four principles that multiply a leader's impact",
        "link": "https://omny.fm/shows/inside-the-strategy-room/335-the-four-principles-that-multiply-a-leaders-impact",
        "source": "Inside the Strategy Room",
@@ -1199,25 +1281,6 @@
        "mins": 40,
        "outlets": 1,
        "pocketcasts": "https://pca.st/episode/1e715d4a-246e-42d8-b3c2-db2959144e8e",
-       "new": false
-      },
-      {
-       "title": "Mani Sharma to join Costain board",
-       "link": "https://boardagenda.com/2026/12/22/mani-sharma-to-join-costain-board/",
-       "source": "Board Agenda",
-       "summary": "AstraZeneca’s global head of finance will become a non-executive director of the construction engineering group from 1 February 2027. The post Mani Sharma to join Costain board…",
-       "time": "2026-12-22T11:08:13+00:00",
-       "mins": 1,
-       "outlets": 1,
-       "new": false
-      },
-      {
-       "title": "Investor expectations: raising questions about AI",
-       "link": "https://boardagenda.com/2026/12/22/investor-expectations-raising-questions-about-ai/",
-       "source": "Board Agenda",
-       "summary": "Companies are being asked by stakeholders about AI governance, but there is no shared view of what that should look like. The post Investor expectations: raising questions about…",
-       "time": "2026-12-22T09:00:09+00:00",
-       "outlets": 1,
        "new": false
       },
       {
@@ -1230,6 +1293,27 @@
        "outlets": 1,
        "pocketcasts": "https://pca.st/itunes/458827716",
        "new": false
+      },
+      {
+       "title": "Mani Sharma to join Costain board",
+       "link": "https://boardagenda.com/2026/12/22/mani-sharma-to-join-costain-board/",
+       "source": "Board Agenda",
+       "summary": "AstraZeneca’s global head of finance will become a non-executive director of the construction engineering group from 1 February 2027. The post Mani Sharma to join Costain board…",
+       "time": "2026-12-22T11:08:13+00:00",
+       "mins": 1,
+       "outlets": 1,
+       "new": false,
+       "earlier": true
+      },
+      {
+       "title": "Investor expectations: raising questions about AI",
+       "link": "https://boardagenda.com/2026/12/22/investor-expectations-raising-questions-about-ai/",
+       "source": "Board Agenda",
+       "summary": "Companies are being asked by stakeholders about AI governance, but there is no shared view of what that should look like. The post Investor expectations: raising questions about…",
+       "time": "2026-12-22T09:00:09+00:00",
+       "outlets": 1,
+       "new": false,
+       "earlier": true
       },
       {
        "title": "How to Communicate with Confidence in Executive Meetings",
@@ -1554,7 +1638,9 @@
    ]
   }
  ],
- "kept": [],
+ "kept": [
+  "Lenders"
+ ],
  "tips": {
   "claude": {
    "tip": "In Claude Code, use /clear between unrelated tasks so the next task doesn't keep paying for the previous one's conversation history.",
@@ -1568,14 +1654,14 @@
  "briefing": {
   "date": "2026-12-23",
   "bullets": [
-   "Revolut Rolls Out UK Credit Cards in Bid to Broaden Offering (Bloomberg.com)",
+   "Revolut Rolls Out UK Credit Cards in Bid to Broaden Offering (Bloomberg)",
    "FCA fines Equifax for failing to protect consumer credit data (Finextra Research)",
    "Equifax fined £781,000 by UK FCA (FinTech Futures)",
-   "Burnham warns AI-led cyber attacks could target bank accounts (BBC)",
-   "iGaming Leaders Sceptical of Pay by Bank Adoption Compared to Other Digital Sectors (FF News)"
+   "UK War-Game of Rogue AI Shows Model Hitting Banks, Hospitals (Bloomberg.com)",
+   "91% of Finance Chiefs Expect AI Agents to Boost Profits, but Trust Remains a Barrier (Financial IT)"
   ],
   "by": "headlines",
-  "made": "2026-12-23T07:43+00:00"
+  "made": "2026-12-23T14:15+00:00"
  },
  "jokes": {
   "date": "2026-12-23",
