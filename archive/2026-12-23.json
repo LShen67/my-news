@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-23T07:24+00:00",
+ "updated": "2026-12-23T07:38+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -514,6 +514,20 @@
      "last": {
       "text": "Last: Leeds 3–0 Fulham (Lost)",
       "date": "2026-12-19"
+     },
+     "videos": [
+      {
+       "title": "Elland Road Defeat | Leeds United 3-0 Fulham | Premier League Highlights",
+       "link": "https://www.youtube.com/watch?v=K-weAYcH-NY",
+       "time": "2026-12-19T22:58:19+00:00",
+       "channel": "Fulham FC"
+      }
+     ],
+     "video": {
+      "title": "Elland Road Defeat | Leeds United 3-0 Fulham | Premier League Highlights",
+      "link": "https://www.youtube.com/watch?v=K-weAYcH-NY",
+      "time": "2026-12-19T22:58:19+00:00",
+      "channel": "Fulham FC"
      },
      "name": "Fulham (men's team)",
      "type": "feed"
@@ -1561,7 +1575,7 @@
    "iGaming Leaders Sceptical of Pay by Bank Adoption Compared to Other Digital Sectors (FF News)"
   ],
   "by": "headlines",
-  "made": "2026-12-23T07:24+00:00"
+  "made": "2026-12-23T07:38+00:00"
  },
  "jokes": {
   "date": "2026-12-23",
