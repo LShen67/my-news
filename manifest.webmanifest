@@ -21,6 +21,7 @@
     }
   ],
   "shortcuts": [
+    {"name": "Chess Coach", "short_name": "Chess", "description": "Review a game, your mistakes and puzzles", "url": "./chess/", "icons": [{"src": "chess/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"}]},
     {"name": "Podcasts", "short_name": "Podcasts", "description": "Career podcast picks and new episodes", "url": "./?screen=board&area=podcasts", "icons": [{"src": "shortcut-podcasts.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"}]},
     {"name": "Money", "short_name": "Money", "description": "Your ETFs and funds, and markets news", "url": "./?screen=money", "icons": [{"src": "shortcut-money.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"}]},
     {"name": "Price", "short_name": "Price", "description": "Prices of things you're watching, and any that hit your target", "url": "./?screen=watch", "icons": [{"src": "shortcut-watch.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"}]},

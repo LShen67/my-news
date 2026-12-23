@@ -337,9 +337,10 @@
       .app.nav-hidden .app-nav { transform: translateY(120%); }   /* more reading space: the bar hides scrolling down, returns scrolling up */
       .app.nav-hidden #undoBar, .app.nav-hidden #updateBar { bottom: max(16px, env(safe-area-inset-bottom)); }
       .sec-nav a.on { background: var(--accent); color: var(--card); }   /* the section you're reading */
+      .app .sec-nav a.ext { display: none; }   /* the installed app has a Chess tab instead */
       .app-nav a { flex: 1 1 0; display: flex; flex-direction: column; align-items: center; gap: 4px; position: relative; font-size: 12px; font-weight: 600;
                    color: var(--soft); text-decoration: none; -webkit-tap-highlight-color: transparent; }
-      .app-nav svg { width: 24px; height: 24px; padding: 4px 18px; border-radius: 999px; fill: none; stroke: currentColor; stroke-width: 1.8;
+      .app-nav svg { width: 24px; height: 24px; padding: 4px 11px; border-radius: 999px; fill: none; stroke: currentColor; stroke-width: 1.8;
                      stroke-linecap: round; stroke-linejoin: round; }
       .app-nav a.on { color: var(--ink); }
       .app-nav a.on svg { background: var(--tagbg); color: var(--accent); }
@@ -489,6 +490,7 @@
     <a href="./?screen=money" data-go="money"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M14.5 8.6A2.6 2.6 0 0 0 10 10.3V16M8.5 12.6h4.6M8.5 16h7"/></svg><span>Money</span><b class="app-badge" id="watchBadge" style="display:none"></b></a>
     <a href="./?screen=learn" data-go="learn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5L2 9z"/><path d="M6 11.5V16c3.5 3 8.5 3 12 0v-4.5"/><path d="M22 9v5"/></svg><span>Learn</span><b class="app-badge info" id="learnBadge" style="display:none"></b></a>
     <a href="./?screen=board" data-go="board"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8.5 7V5.5A1.5 1.5 0 0 1 10 4h4a1.5 1.5 0 0 1 1.5 1.5V7M3 12.5h18"/></svg><span>Career</span><b class="app-badge info" id="boardBadge" style="display:none"></b></a>
+    <a href="chess/" id="chessTab"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 20.5h10"/><path d="M9 20.5c.2-3.2 1.4-4.9 3-6.4-2.1.5-3.8.1-5-1.4l3-3.2.8-3.5 2.3 1.6c3 .7 4.9 3.3 4.9 6.8 0 2.4-.6 4.4-1.5 6.1"/><path d="M12.2 9.6h.01"/></svg><span>Chess</span></a>
   </nav>
   <footer>Sources: FCA, Bank of England, BBC, MoneySavingExpert, The Guardian, Sky Sports, Autosport, Motorsport.com, regional newspaper and property trade feeds, plus Google News search, Bank of England yield curves (OIS spot curve), HM Land Registry Price Paid Data (© Crown copyright, OGL v3.0) with EPC room counts. Learn Claude lessons come from Claude Academy, Anthropic and Claude's YouTube channel. Career lessons lead with short, direct pieces, starting with Deepali Vyas's The Elite Edge newsletter, then IMD, Harvard Business School, Board Intelligence, ICAEW, the Good Governance Institute, GOV.UK, the FCA, Nurole, Odgers, McKinsey, Stanford GSB and MIT Sloan; the reading comes from The Elite Edge, Board Agenda and MIT Sloan Management Review feeds. Headlines link to the original articles. The daily "Today in 60 seconds" is the day's most-covered headlines (no AI). Tap ✦ Claude under a story for a 3-bullet summary in your own Claude. Updated every morning, then hourly until late evening. Also: <a href="chess/">Chess Coach</a> (your games, mistakes and puzzles, no ads) and <a href="spend/">Spending</a> (your banks, encrypted; unlock with your passphrase).</footer>
 </div>
@@ -2408,7 +2410,7 @@
       if (wj) { setTimeout(function () { wj.scrollIntoView(); }, 60); }
     }
     eventBanner(data);
-    $('secNav').innerHTML = nav;
+    $('secNav').innerHTML = nav + '<a href="chess/" class="ext">♞ Chess</a>';   // the Chess Coach app (its own page); the installed app has a tab for it
     if (!VIEW_DATE) {
       var failed = [];
       for (var fi = 0; fi < data.sections.length; fi++) {
