@@ -3,6 +3,7 @@
 // players, the engine's better move, and a deeper look at any position. The labels are this app's own rules (they are
 // described on the page); the win-chance scale and the accuracy formula are the ones Lichess publishes.
 import { Chess } from './vendor/chess.js';
+import { haveFull, downloadFull, removeFull, startFull } from './engine-full.js';
 
 /* ---------------- Reading a PGN ---------------- */
 
@@ -152,7 +153,32 @@ export function initReview(api) {
   const root = $('tab-review');
   if (!root) return;
   let R = null;            // the game on screen
-  let engine = null, run = 0, deep = null, BOOK = null;
+  let engine = null, run = 0, deep = null, BOOK = null, awake = null;
+  const wanted = () => (store.get('engine', 'lite') === 'full' ? 'full' : 'lite');
+  // The engine this device has chosen; if the full one won't run here, say so and go back to the built-in one
+  async function getEngine() {
+    const kind = wanted();
+    if (engine && engine.kind === kind) return engine;
+    if (engine) { engine.w.terminate(); engine = null; }
+    let e = null;
+    if (kind === 'full') {
+      status('Starting the full engine…', 0);
+      try { e = await startFull(Engine); } catch (err) {
+        store.set('engine', 'lite');
+        engineBox((await haveFull()) ? 'This device couldn\'t run the full engine, so the standard one is being used.' : 'The full engine is no longer stored on this device, so the standard one is being used.');
+      }
+    }
+    if (!e) { e = new Engine(); e.kind = 'lite'; } else e.kind = 'full';
+    engine = e;
+    return e;
+  }
+  // Keep the screen on while a review runs: a phone that sleeps pauses it
+  async function stayAwake(on) {
+    try {
+      if (on && navigator.wakeLock && !awake) awake = await navigator.wakeLock.request('screen');
+      if (!on && awake) { const a = awake; awake = null; await a.release(); }
+    } catch (e) { /* not available */ }
+  }
   const fmt = (e) => (!e ? '' : Math.abs(e.cp) >= 100000 ? '#' : e.mate != null ? (e.mate > 0 ? 'M' : '−M') + Math.abs(e.mate) : (e.cp > 0 ? '+' : e.cp < 0 ? '−' : '') + (Math.abs(e.cp) / 100).toFixed(Math.abs(e.cp) >= 1000 ? 0 : 1));
   const clock = (s) => (s == null ? '' : (s >= 3600 ? Math.floor(s / 3600) + ':' + String(Math.floor(s % 3600 / 60)).padStart(2, '0') : Math.floor(s / 60)) + ':' + String(Math.floor(s % 60)).padStart(2, '0'));
   const moveNo = (i) => Math.floor(i / 2) + 1 + (i % 2 ? '…' : '.');
@@ -197,8 +223,13 @@ export function initReview(api) {
   async function analyse(depth) {
     const mine = ++run, r = R;
     stopDeep();
-    if (!engine) engine = new Engine();
     r.depth = depth; r.done = false;
+    $('rvStop').hidden = false;
+    status('Checking the first position' + (depth >= 20 ? ' (each one takes a while at this depth)' : '') + '…', 0);
+    const eng = await getEngine();
+    if (mine !== run) return;
+    r.eng = eng.kind;
+    stayAwake(true);
     const t0 = Date.now();
     let did = 0;
     for (let i = 0; i < r.fens.length; i++) {
@@ -207,7 +238,7 @@ export function initReview(api) {
       const end = endEval(r.fens[i]);
       if (end) { r.ev[i] = end; r.info[i] = { lines: [], depth }; }   // checkmate or a draw on the board: nothing to search
       else {
-        const res = await engine.analyse(r.fens[i], { depth, multipv: 2 });
+        const res = await eng.analyse(r.fens[i], { depth, multipv: 2 });
         if (mine !== run) return;
         const top = res.lines[0] || { cp: 0, pv: [] };
         r.ev[i] = top.mate != null ? { mate: top.mate } : { cp: top.cp };
@@ -221,15 +252,25 @@ export function initReview(api) {
     }
     for (let i = 0; i < r.played.length; i++) label(i);   // a miss depends on the move before, so label in order once more
     r.done = true;
-    status('Checked ' + r.played.length + ' moves at depth ' + depth + '.', 1);
+    $('rvStop').hidden = true;
+    stayAwake(false);
+    status('Checked ' + r.played.length + ' moves at depth ' + depth + (r.eng === 'full' ? ' with the full engine' : '') + '.', 1);
     save(r);
     if (r === R) draw();
+  }
+  function stopReview() {   // leave what has been checked on screen; nothing is saved
+    if (!R || R.done) return;
+    run++;
+    if (engine) engine.stop();
+    $('rvStop').hidden = true;
+    stayAwake(false);
+    status('Stopped after ' + R.cls.filter(Boolean).length + ' of ' + R.played.length + ' moves.');
   }
   function status(text, share) { $('rvStatus').textContent = text; if (share != null) $('rvBar').style.width = Math.round(share * 100) + '%'; }
 
   async function save(r) {
     const all = (await idb.get('reviews')) || { order: [], items: {} }, id = idOf(r);
-    all.items[id] = { at: Date.now(), meta: r.meta, moves: r.played.map((m) => m.san), clocks: r.clocks, depth: r.depth, ev: r.ev, info: r.info };
+    all.items[id] = { at: Date.now(), meta: r.meta, moves: r.played.map((m) => m.san), clocks: r.clocks, depth: r.depth, eng: r.eng, ev: r.ev, info: r.info };
     all.order = [id, ...all.order.filter((x) => x !== id)].slice(0, 12);
     for (const k of Object.keys(all.items)) if (!all.order.includes(k)) delete all.items[k];
     await idb.set('reviews', all);
@@ -247,15 +288,18 @@ export function initReview(api) {
     if (!it) return;
     const r = build(it.moves, it.meta, it.clocks);
     if (r.error) return;
-    r.ev = it.ev; r.info = it.info; r.depth = it.depth; r.done = true;
+    r.ev = it.ev; r.info = it.info; r.depth = it.depth; r.eng = it.eng; r.done = true;
     show(r);
     for (let i = 0; i < r.played.length; i++) label(i);
-    status('Checked ' + r.played.length + ' moves at depth ' + r.depth + ' on ' + new Date(it.at).toLocaleDateString('en-GB', { day: 'numeric', month: 'short' }) + '.', 1);
+    status('Checked ' + r.played.length + ' moves at depth ' + r.depth + (r.eng === 'full' ? ' with the full engine' : '') + ' on ' + new Date(it.at).toLocaleDateString('en-GB', { day: 'numeric', month: 'short' }) + '.', 1);
     draw();
   }
 
   function show(r) {
+    if (R && !R.done && engine) engine.stop();   // a review still running gives way to this one
     run++;
+    $('rvStop').hidden = true;
+    stayAwake(false);
     stopDeep();
     R = r;
     $('rvOut').hidden = false;
@@ -267,8 +311,10 @@ export function initReview(api) {
     const r = build(moves, meta, clocks);
     if (r.error) { status(r.error, 0); return; }
     const depth = +$('rvDepth').value;
+    if (wanted() === 'full' && !(await haveFull())) { status('Download the full engine first, or choose the standard one.', 0); return; }
     const all = (await idb.get('reviews')) || { items: {} }, it = all.items[idOf(r)];
-    if (it && it.depth >= depth) { open(idOf(r)); return; }
+    if (it && it.depth >= depth && (it.eng === 'full' || wanted() === 'lite')) {   // already done at least this well
+      open(idOf(r)); return; }
     show(r);
     analyse(depth);
   }
@@ -353,7 +399,7 @@ export function initReview(api) {
     $('rvSummary').innerHTML = '<table class="rv-sum"><tr><th></th><th class="num">' + esc(r.meta.white) + '</th><th class="num">' + esc(r.meta.black) + '</th></tr>' +
       '<tr class="acc"><td>Accuracy</td><td class="num">' + (acc && acc.w != null ? acc.w.toFixed(1) + '%' : '…') + '</td><td class="num">' + (acc && acc.b != null ? acc.b.toFixed(1) + '%' : '…') + '</td></tr>' +
       ORDER.filter((k) => counts.w[k] || counts.b[k] || !['forced', 'book', 'brilliant', 'great', 'miss'].includes(k)).map((k) => '<tr><td>' + badge(k) + ' ' + KINDS[k].label + '</td><td class="num">' + cell('w', k) + '</td><td class="num">' + cell('b', k) + '</td></tr>').join('') + '</table>' +
-      '<p class="note">Tap a number to step through those moves. ' + (r.depth ? 'Stockfish, depth ' + r.depth + '.' : '') + '</p>';
+      '<p class="note">Tap a number to step through those moves. ' + (r.depth ? 'Stockfish' + (r.eng === 'full' ? ', full engine' : '') + ', depth ' + r.depth + '.' : '') + '</p>';
   }
 
   function drawMoves() {
@@ -415,14 +461,47 @@ export function initReview(api) {
     const r = R, fen = r.fens[r.ply], mine = deep = {};
     if (endEval(fen)) { $('rvDeep').innerHTML = '<p class="note">The game is over in this position.</p>'; deep = null; return; }
     $('rvDeepGo').textContent = 'Stop';
-    if (!engine) engine = new Engine();
+    const eng = await getEngine();
+    if (deep !== mine) return;
     const showLines = (lines, d) => {
       if (deep !== mine) return;
       $('rvDeep').innerHTML = '<p class="note" style="margin:0 0 6px">Depth ' + d + ', the three best moves</p>' + lines.map((l) => '<p class="rv-line"><b class="rv-ev">' + fmt(l) + '</b> ' + esc(sanLine(fen, l.pv, 10)) + '</p>').join('');
     };
-    await engine.analyse(fen, { depth: 30, multipv: 3, onInfo: (lines, d) => { if (d >= 8) showLines(lines, d); } });
+    await eng.analyse(fen, { depth: 30, multipv: 3, onInfo: (lines, d) => { if (d >= 8) showLines(lines, d); } });
     if (deep === mine) { deep = null; $('rvDeepGo').textContent = 'Look deeper at this position'; }
   }
+
+  /* ----- which engine ----- */
+  let loading = null;
+  async function engineBox(message) {
+    const kind = wanted(), stored = await haveFull();
+    $('rvEngine').value = kind;
+    $('rvEngineBox').hidden = kind === 'lite' && !stored && !message;
+    $('rvEngineGet').hidden = kind !== 'full' || stored;
+    $('rvEngineGet').textContent = loading ? 'Cancel' : 'Download 99 MB';
+    $('rvEngineDrop').hidden = !stored || !!loading;
+    if (!loading || message) $('rvEngineText').textContent = message || (stored ? 'The full engine is stored on this device (99 MB).' : 'The full engine is a one-time 99 MB download, kept on this device. Best on Wi-Fi.');
+  }
+  $('rvEngine').onchange = () => { store.set('engine', $('rvEngine').value); engineBox(); };
+  $('rvEngineGet').onclick = async () => {
+    if (loading) { loading.abort(); return; }
+    const mine = loading = new AbortController();
+    let said = '';
+    engineBox('Downloading… 0%');
+    try {
+      await downloadFull((x) => { $('rvEngineText').textContent = x < 1 ? 'Downloading… ' + Math.floor(x * 100) + '%' : 'Checking the file…'; }, mine.signal);
+    } catch (e) { said = mine.signal.aborted ? 'Download cancelled.' : e instanceof TypeError ? 'The download was interrupted. Check the connection and try again.' : e.message; }
+    loading = null;
+    engineBox(said);
+  };
+  $('rvEngineDrop').onclick = async () => {
+    await removeFull();
+    store.set('engine', 'lite');
+    engineBox('Removed. The standard engine will be used.');
+  };
+  engineBox();
+  $('rvStop').onclick = stopReview;
+  document.addEventListener('visibilitychange', () => { if (!document.hidden && R && !R.done && !$('rvStop').hidden) { awake = null; stayAwake(true); } });
 
   /* ----- wiring ----- */
   $('rvGo').onclick = fromPgn;

@@ -140,7 +140,7 @@
 <body>
 <div class="wrap">
   <header>
-    <div class="row" style="justify-content:space-between"><a class="back" href="../">‹ News</a><button class="btn ghost" type="button" id="install" hidden>Install as its own app</button></div>
+    <div class="row" style="justify-content:space-between"><a class="back" href="../index.html">‹ News</a><button class="btn ghost" type="button" id="install" hidden>Install as its own app</button></div>
     <h1 class="brand"><img src="logo.svg" width="44" height="44" alt="">Li Chess</h1>
     <p class="sub">Patterns across all your games, puzzles made from your own mistakes, and a move-by-move review of any game. No ads and no account: your games stay on this device.</p>
   </header>
@@ -191,13 +191,16 @@
         <h3>Review a game move by move</h3>
         <label>Paste the game (PGN from Lichess or Chess.com)<textarea id="rvPgn" rows="4" spellcheck="false" autocapitalize="off" placeholder='[White "…"] [Black "…"]  1. e4 c5 2. Nf3 …'></textarea></label>
         <div class="row" style="margin-top:10px; align-items:flex-end">
-          <label style="min-width:190px">How deep<select id="rvDepth"><option value="12">Quick (depth 12)</option><option value="16" selected>Deep (depth 16)</option><option value="20">Deepest (depth 20, slow)</option></select></label>
+          <label style="min-width:190px">How deep<select id="rvDepth"><option value="12">Quick (depth 12)</option><option value="16" selected>Deep (depth 16)</option><option value="20">Deepest (depth 20, slow)</option><option value="24">Maximum (depth 24, very slow)</option></select></label>
+          <label style="min-width:230px">Engine<select id="rvEngine"><option value="lite">Standard (built in)</option><option value="full">Full strength (99 MB, once)</option></select></label>
           <button class="btn" id="rvGo" type="button">Review this game</button>
         </div>
+        <div class="row" id="rvEngineBox" style="margin-top:10px" hidden><span class="note" style="margin:0" id="rvEngineText" aria-live="polite"></span><button class="btn ghost" type="button" id="rvEngineGet">Download 99 MB</button><button class="btn ghost" type="button" id="rvEngineDrop">Remove it</button></div>
         <label id="rvPickWrap" style="margin-top:12px" hidden>Or pick one<select id="rvPick"></select></label>
         <p id="rvRecent" class="row" style="margin:10px 0 0"></p>
       </div>
       <div class="progress"><i id="rvBar"></i></div>
+      <button class="btn ghost" type="button" id="rvStop" style="float:right; margin:8px 0 0 10px" hidden>Stop</button>
       <p class="note" id="rvStatus" aria-live="polite">Stockfish checks every move on this device. A 40-move game takes a few minutes at "Deep", longer on a phone.</p>
     </div>
     <div id="rvOut" hidden>
@@ -247,7 +250,7 @@
     <a href="https://lichess.org/api" target="_blank" rel="noopener">Lichess API</a>, straight to this device. Analysis by
     <a href="https://stockfishchess.org/" target="_blank" rel="noopener">Stockfish</a> 19 lite (GPL-3, via stockfish.js), running in your browser. Move rules by chess.js (BSD-2).
     Pieces by Colin M.L. Burnett (GPLv2+). Mistake sizes use Lichess's win-percentage scale. Opening names from lichess-org/chess-openings (public domain). See <a href="LICENSES.md">licences</a>.
-    <br><a href="../">← News</a>
+    <br><a href="../index.html">← News</a>
   </footer>
 </div>
 <script type="module" src="app.js"></script>

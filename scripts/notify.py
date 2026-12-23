@@ -20,7 +20,7 @@ from zoneinfo import ZoneInfo
 import weather_warnings
 
 UK = ZoneInfo("Europe/London")
-PAGE = "https://lshen67.github.io/my-news/"
+PAGE = "https://lshen67.github.io/my-news/index.html"   # the address the installed app answers to
 
 
 def blocks(r, kind=None):

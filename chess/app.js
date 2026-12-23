@@ -253,11 +253,13 @@ function renderReport(games) {
 /* ---------------- Stockfish (WebAssembly, in a worker) ---------------- */
 
 class Engine {
-  constructor() {
-    this.w = new Worker('vendor/stockfish-19-lite-single.js');
+  constructor(url) {   // the small built-in engine, unless told otherwise (see engine-full.js)
+    this.w = new Worker(url || 'vendor/stockfish-19-lite-single.js');
     this.listeners = [];
     this.w.onmessage = (e) => { const line = String(e.data); for (const f of this.listeners.slice()) f(line); };
     this.chain = this.cmd('uci', (l) => l === 'uciok').then(() => this.cmd('isready', (l) => l === 'readyok'));
+    this.ready = Promise.race([this.chain, new Promise((_, no) => { this.w.onerror = (e) => { if (e.preventDefault) e.preventDefault(); no(new Error(e.message || 'the engine stopped')); }; })]);
+    this.ready.catch(() => {});
   }
   cmd(c, until) {
     return new Promise((res) => {

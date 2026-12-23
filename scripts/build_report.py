@@ -3619,7 +3619,7 @@ def block_energy_deals(b):
                               "against **£%s** on your current %s. That's **£%s a year less**%s.\n\n"
                               "Electricity %.2fp/kWh + %.2fp/day; gas %.2fp/kWh + %.2fp/day (VAT included).\n\n"
                               "Check eligibility and the exact quote on %s before switching. See the Money tab: "
-                              "https://lshen67.github.io/my-news/?screen=money" % (
+                              "https://lshen67.github.io/my-news/index.html?screen=money" % (
                                   "{:,}".format(ce["kwh"]), "{:,}".format(cg["kwh"]), alert["label"], alert["term"],
                                   "{:,.0f}".format(alert["total"]), "{:,.0f}".format(cur_total), energy_label(cur["supplier"], cur["tariff"]),
                                   "{:,.0f}".format(alert["net"]),
@@ -3631,7 +3631,7 @@ def block_energy_deals(b):
         open_github_issue("Energy: your fix ends %s, switch now with no exit fee" % ends.strftime("%-d %B %Y"),
                           "Your %s ends on %s. From %s you can switch with no exit fee (Ofgem's 49-day rule). "
                           "Today's cheapest deal on your usage: %s, about £%s a year (yours now: £%s). "
-                          "See https://lshen67.github.io/my-news/?screen=money" % (
+                          "See https://lshen67.github.io/my-news/index.html?screen=money" % (
                               energy_label(cur["supplier"], cur["tariff"]), ends.strftime("%-d %B %Y"), window.strftime("%-d %B %Y"),
                               best["label"], "{:,.0f}".format(best["total"]), "{:,.0f}".format(cur_total)), "energy-alert")
         alerted.append(window_key)

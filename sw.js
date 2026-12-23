@@ -7,7 +7,8 @@ var CACHE = 'my-news-v1';
 self.addEventListener('install', function (e) { self.skipWaiting(); });
 self.addEventListener('activate', function (e) { e.waitUntil(self.clients.claim()); });
 function keyOf(url) {  // ignore cache-busting ?t=… and app screens (?screen=, ?app=), but keep ?date= pages apart
-  return /[?&]date=/.test(url) ? url.replace(/[?&]t=\d+/, '') : url.split('?')[0];
+  if (/[?&]date=/.test(url)) { return url.replace(/[?&]t=\d+/, ''); }
+  return url.split('?')[0].replace(/\/index\.html$/, '/');   // the same page by either name (the installed app opens index.html)
 }
 // The page asks "is there a newer version of me?" when you come back to it and every 30 minutes (apps left open for
 // days, e.g. on a Chromebook, otherwise never see updates). Same check as on opening: fetch, save, and say if it changed.

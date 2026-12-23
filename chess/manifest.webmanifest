@@ -2,7 +2,7 @@
   "name": "Li Chess",
   "short_name": "Li Chess",
   "description": "Review a game move by move, see patterns across your Chess.com and Lichess games, and solve puzzles from your own mistakes. No ads.",
-  "id": "./",
+  "id": "/my-news/chess/",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
