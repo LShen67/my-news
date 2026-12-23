@@ -72,7 +72,7 @@
   /* puzzle board */
   .puzzle { display: grid; grid-template-columns: minmax(0, 480px) minmax(0, 1fr); gap: 18px; align-items: start; }
   @media (max-width: 760px) { .puzzle { grid-template-columns: 1fr; } }
-  .board { display: grid; grid-template-columns: repeat(8, 1fr); width: 100%; max-width: 480px; aspect-ratio: 1; border-radius: 6px; overflow: hidden; user-select: none; -webkit-user-select: none; touch-action: manipulation; }
+  .board { display: grid; grid-template-columns: repeat(8, 1fr); grid-template-rows: repeat(8, 1fr); width: 100%; max-width: 480px; aspect-ratio: 1; border-radius: 6px; overflow: hidden; user-select: none; -webkit-user-select: none; touch-action: manipulation; }
   .sq { position: relative; border: 0; padding: 0; margin: 0; background: var(--light-sq); display: flex; align-items: center; justify-content: center; }
   .sq.dk { background: var(--dark-sq); }
   .sq img { width: 92%; height: 92%; pointer-events: none; }
@@ -85,6 +85,51 @@
   .sq .co.f { right: 3px; bottom: 1px; } .sq .co.r { left: 3px; top: 1px; }
   .verdict { font-weight: 700; font-size: 18px; margin: 10px 0 4px; min-height: 26px; }
   .verdict.ok { color: var(--good); } .verdict.no { color: var(--bad); }
+  /* game review */
+  textarea { display: block; width: 100%; margin-top: 4px; font: 13px/1.4 ui-monospace, Menlo, Consolas, monospace; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); color: var(--ink); resize: vertical; }
+  #rvSetup .rv-fold { display: none; } #rvSetup.folded .rv-fold { display: flex; } #rvSetup.folded .rv-form { display: none; }
+  .rv-chip { border: 0; border-radius: 999px; padding: 6px 12px; background: var(--tagbg); color: var(--accent); font-size: 13px; font-weight: 600; }
+  .rv { display: grid; grid-template-columns: minmax(0, 520px) minmax(0, 1fr); gap: 16px; align-items: start; margin-top: 14px; }
+  @media (max-width: 860px) { .rv { grid-template-columns: minmax(0, 1fr); } }
+  .rv-left, .rv-right { min-width: 0; }
+  @media (min-width: 861px) { .rv-left { position: sticky; top: 64px; } }   /* the board stays in view beside the long column */
+  .rv-right { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .rv-row { display: flex; gap: 8px; align-items: stretch; }
+  .rv-boardwrap { position: relative; flex: 1 1 auto; min-width: 0; max-width: 480px; }
+  .rv-boardwrap .board { max-width: none; cursor: pointer; }
+  .rv-arrows { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+  .rv-arrows line { stroke: rgba(27, 138, 75, .85); stroke-width: 1.9; stroke-linecap: round; } .rv-arrows path { fill: rgba(27, 138, 75, .95); }
+  .rv-eval { position: relative; flex: 0 0 22px; border-radius: 6px; overflow: hidden; background: #3B4354; }
+  .rv-eval i { position: absolute; left: 0; right: 0; bottom: 0; height: var(--w, 50%); background: #F4F5F7; transition: height .25s; }
+  .rv-eval.flip i { bottom: auto; top: 0; }
+  .rv-eval span { position: absolute; left: 0; right: 0; text-align: center; font-size: 10px; font-weight: 700; }
+  .rv-eval span.w { bottom: 3px; color: #16213A; } .rv-eval span.b { top: 3px; color: #F4F5F7; }
+  .rv-eval.flip span.w { bottom: auto; top: 3px; } .rv-eval.flip span.b { top: auto; bottom: 3px; }
+  .rv-player { display: flex; gap: 6px; align-items: baseline; padding: 6px 2px 6px 30px; font-size: 15px; }
+  .rv-player .note { margin: 0; } .rv-clock { margin-left: auto; font-variant-numeric: tabular-nums; font-weight: 600; color: var(--soft); }
+  .rv-ctl { display: flex; flex-wrap: wrap; gap: 6px; padding-left: 30px; margin-top: 4px; }
+  .rv-ctl button { flex: 1 1 44px; min-height: 44px; border: 0; border-radius: 10px; background: var(--card); color: var(--ink); font-size: 16px; font-weight: 600; }
+  .rv-ctl button.wide { flex: 3 1 150px; font-size: 14px; color: var(--accent); } .rv-ctl button[aria-pressed=false] { color: var(--soft); text-decoration: line-through; }
+  .rv-ctl button[data-act=arrow], .rv-ctl button[data-act=flip] { font-size: 13px; }
+  /* the labels: a symbol on a colour, always with its name nearby */
+  .rv-k { display: inline-flex; align-items: center; justify-content: center; min-width: 20px; height: 20px; padding: 0 4px; border-radius: 10px; background: var(--k); color: #fff; font: 700 12px/1 "Inter", system-ui, sans-serif; margin-left: 5px; vertical-align: 1px; }
+  .rv-k.big { min-width: 34px; height: 34px; border-radius: 17px; font-size: 17px; margin: 0; flex: none; }
+  .k-brilliant { --k: #0096A6; } .k-great { --k: #4E5FD6; } .k-best { --k: #23874D; } .k-excellent { --k: #5E9C3F; } .k-good { --k: #7C8A6A; } .k-book { --k: #8F6F4E; }
+  .k-forced { --k: #6F7787; } .k-inaccuracy { --k: #C9A500; color: #16213A; } .k-mistake { --k: #E0561B; } .k-miss { --k: #8E4FC4; } .k-blunder { --k: #C0261C; }
+  .rv-badge { position: absolute; top: -2px; right: -2px; margin: 0; z-index: 2; box-shadow: 0 0 0 2px var(--card); }
+  .rv-head { display: flex; gap: 10px; align-items: center; }
+  .rv-line { margin: 6px 0 0; font-size: 14px; } .rv-ev { display: inline-block; min-width: 44px; font-variant-numeric: tabular-nums; }
+  .rv-graph { position: relative; } .rv-graph svg { display: block; cursor: pointer; }
+  .rv-graph .bk { fill: #3B4354; } .rv-graph .wh { fill: #F4F5F7; } .rv-graph .ln { fill: none; stroke: #8A93A6; stroke-width: 2; }
+  .rv-graph .mid { stroke: #8A93A6; stroke-width: 1; stroke-dasharray: 3 4; } .rv-graph .cur { stroke: var(--accent); stroke-width: 2; } .rv-graph .hov { stroke: var(--soft); stroke-width: 1; }
+  .rv-graph circle { fill: var(--k); stroke: var(--card); stroke-width: 2; }
+  .rv-tip { position: absolute; top: 4px; min-width: 120px; padding: 6px 9px; border-radius: 8px; background: var(--card); border: 1px solid var(--line); font-size: 13px; pointer-events: none; box-shadow: 0 2px 8px rgba(0,0,0,.15); }
+  .rv-sum td, .rv-sum th { padding: 5px 6px 5px 0; } .rv-sum .acc td { font-size: 20px; font-weight: 700; } .rv-sum .rv-k { margin: 0 4px 0 0; }
+  .rv-count { border: 0; background: none; color: var(--accent); font-weight: 700; font-size: 14px; padding: 4px 8px; margin: -4px -8px; text-decoration: underline; }
+  .rv-moves { max-height: 300px; overflow: auto; } .rv-moves td { padding: 2px 4px 2px 0; border: 0; }
+  .rv-mv { border: 0; background: none; color: var(--ink); font-size: 15px; font-weight: 600; padding: 6px 8px; border-radius: 8px; width: 100%; text-align: left; }
+  .rv-mv.on { background: var(--tagbg); color: var(--accent); }
+  .rv-how { margin-top: 14px; font-size: 14px; } .rv-how summary { cursor: pointer; font-weight: 600; color: var(--accent); } .rv-how ul { padding-left: 20px; } .rv-how li { margin: 4px 0; }
   footer { color: var(--soft); font-size: 13px; margin-top: 26px; }
   @media (max-width: 700px) { h1 { font-size: 28px; } .stat b { font-size: 21px; } }
 </style>
@@ -93,7 +138,7 @@
 <div class="wrap">
   <header>
     <h1>Chess Coach</h1>
-    <p class="sub">Patterns across all your games, and puzzles made from your own mistakes. No ads and no account: your games stay on this device.</p>
+    <p class="sub">Patterns across all your games, puzzles made from your own mistakes, and a move-by-move review of any game. No ads and no account: your games stay on this device.</p>
   </header>
 
   <section class="card" id="setupSummary" hidden>
@@ -113,6 +158,7 @@
     <button type="button" class="on" data-tab="report">Report</button>
     <button type="button" data-tab="mistakes">Mistakes</button>
     <button type="button" data-tab="puzzles">Puzzles</button>
+    <button type="button" data-tab="review">Review</button>
   </nav>
 
   <section class="tab on" id="tab-report"><p class="empty">Enter a Chess.com and/or Lichess username and tap <b>Load my games</b>.</p></section>
@@ -134,11 +180,69 @@
 
   <section class="tab" id="tab-puzzles"><div id="puzzleOut"><p class="empty">Puzzles appear here after <b>Check my games</b> on the Mistakes tab finds positions where a better move was there.</p></div></section>
 
+  <section class="tab" id="tab-review">
+    <div class="card" id="rvSetup">
+      <div class="rv-fold row" style="justify-content:space-between"><span class="sub">Review a game move by move.</span><button class="btn ghost" type="button" id="rvAgain">Review another game</button></div>
+      <div class="rv-form">
+        <h3>Review a game move by move</h3>
+        <label>Paste the game (PGN from Lichess or Chess.com)<textarea id="rvPgn" rows="4" spellcheck="false" autocapitalize="off" placeholder='[White "…"] [Black "…"]  1. e4 c5 2. Nf3 …'></textarea></label>
+        <div class="row" style="margin-top:10px; align-items:flex-end">
+          <label style="min-width:190px">How deep<select id="rvDepth"><option value="12">Quick (depth 12)</option><option value="16" selected>Deep (depth 16)</option><option value="20">Deepest (depth 20, slow)</option></select></label>
+          <button class="btn" id="rvGo" type="button">Review this game</button>
+        </div>
+        <label id="rvPickWrap" style="margin-top:12px" hidden>Or pick one<select id="rvPick"></select></label>
+        <p id="rvRecent" class="row" style="margin:10px 0 0"></p>
+      </div>
+      <div class="progress"><i id="rvBar"></i></div>
+      <p class="note" id="rvStatus" aria-live="polite">Stockfish checks every move on this device. A 40-move game takes a few minutes at "Deep", longer on a phone.</p>
+    </div>
+    <div id="rvOut" hidden>
+      <div class="rv">
+        <div class="rv-left">
+          <div class="rv-player" id="rvTop"></div>
+          <div class="rv-row">
+            <div class="rv-eval" id="rvEval" aria-hidden="true"><i></i><span id="rvEvalText"></span></div>
+            <div class="rv-boardwrap"><div class="board" id="rvBoard"></div><svg class="rv-arrows" id="rvArrows" viewBox="0 0 80 80" aria-hidden="true"></svg></div>
+          </div>
+          <div class="rv-player" id="rvBottom"></div>
+          <div class="rv-ctl" id="rvCtl">
+            <button type="button" data-act="first" aria-label="First move">⏮</button>
+            <button type="button" data-act="prev" aria-label="Previous move">◀</button>
+            <button type="button" data-act="next" aria-label="Next move">▶</button>
+            <button type="button" data-act="last" aria-label="Last move">⏭</button>
+            <button type="button" data-act="key" class="wide">Next key moment</button>
+            <button type="button" data-act="arrow" aria-pressed="true" title="Show the better move as an arrow">Arrow</button>
+            <button type="button" data-act="flip" title="Turn the board">Turn</button>
+          </div>
+        </div>
+        <div class="rv-right">
+          <div class="card" id="rvCoach"></div>
+          <div class="card" id="rvDeepBox" hidden><div class="row" style="justify-content:space-between"><h3 style="margin:0">Deeper look</h3><button class="btn ghost" type="button" id="rvDeepGo">Look deeper at this position</button></div><div id="rvDeep"></div></div>
+          <div class="card"><h3>White's winning chances</h3><div class="rv-graph" id="rvGraph"></div></div>
+          <div class="card" id="rvSummary"></div>
+          <div class="card"><h3>Moves</h3><div class="rv-moves" id="rvMoves"></div></div>
+        </div>
+      </div>
+      <details class="card rv-how"><summary>How moves are labelled</summary>
+        <p>Each move is compared with Stockfish's best move, by how much it changes the chance of winning (Lichess's published scale, 0 to 100).</p>
+        <ul>
+          <li><b>Best</b>: the engine's top move, or one that loses nothing. <b>Excellent</b>: up to 2 points lost. <b>Good</b>: up to 5.</li>
+          <li><b>Inaccuracy</b>: up to 10 points. <b>Mistake</b>: up to 20. <b>Blunder</b>: more than 20.</li>
+          <li><b>Miss</b>: the other side had just gone wrong and left a real advantage, and it was let go.</li>
+          <li><b>Great</b>: the only move that works, when the second-best is at least 10 points worse.</li>
+          <li><b>Brilliant</b>: a sound piece sacrifice: the best move (or within 2 points), offering at least a piece for a pawn or the exchange, when you weren't already winning easily.</li>
+          <li><b>Book</b>: a named opening position. <b>Forced</b>: the only legal move.</li>
+        </ul>
+        <p class="note">These are this app's own rules, in the spirit of the labels on Chess.com, whose exact rules aren't published; expect some differences. Accuracy uses <a href="https://lichess.org/page/accuracy" target="_blank" rel="noopener">Lichess's formula</a>. Opening names: <a href="https://github.com/lichess-org/chess-openings" target="_blank" rel="noopener">lichess-org/chess-openings</a> (public domain).</p>
+      </details>
+    </div>
+  </section>
+
   <footer>
     Games come from the <a href="https://www.chess.com/news/view/published-data-api" target="_blank" rel="noopener">Chess.com Published-Data API</a> and the
     <a href="https://lichess.org/api" target="_blank" rel="noopener">Lichess API</a>, straight to this device. Analysis by
     <a href="https://stockfishchess.org/" target="_blank" rel="noopener">Stockfish</a> 19 lite (GPL-3, via stockfish.js), running in your browser. Move rules by chess.js (BSD-2).
-    Pieces by Colin M.L. Burnett (GPLv2+). Mistake sizes use Lichess's win-percentage scale. See <a href="LICENSES.md">licences</a>.
+    Pieces by Colin M.L. Burnett (GPLv2+). Mistake sizes use Lichess's win-percentage scale. Opening names from lichess-org/chess-openings (public domain). See <a href="LICENSES.md">licences</a>.
     <br><a href="../">← News</a>
   </footer>
 </div>

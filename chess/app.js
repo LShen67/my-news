@@ -1,6 +1,7 @@
 // Chess Coach: patterns across a player's Chess.com / Lichess games, mistakes found by Stockfish on this device,
 // and puzzles made from those mistakes. Everything stays in this browser (IndexedDB + localStorage).
 import { Chess } from './vendor/chess.js';
+import { initReview } from './review.js';
 
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -284,6 +285,31 @@ class Engine {
     this.chain = p.catch(() => {});
     return p;
   }
+  // The best few lines (scores from White's point of view), deepest first seen last; onInfo hears them as they deepen
+  analyse(fen, { depth = 16, multipv = 1, onInfo } = {}) {
+    const job = async () => {
+      const sign = fen.split(' ')[1] === 'w' ? 1 : -1, lines = [];
+      const f = (l) => {
+        if (!l.startsWith('info') || / (lowerbound|upperbound)/.test(l)) return;
+        const m = l.match(/ depth (\d+) .*?multipv (\d+) score (cp|mate) (-?\d+)/), pv = l.match(/ pv (.+)$/);
+        if (!m || !pv) return;
+        lines[+m[2] - 1] = { depth: +m[1], [m[3]]: +m[4] * sign, pv: pv[1].split(' ') };
+        if (onInfo) onInfo(lines.filter(Boolean), +m[1]);
+      };
+      this.listeners.push(f);
+      this.w.postMessage('setoption name MultiPV value ' + multipv);
+      this.w.postMessage('position fen ' + fen);
+      const bm = await this.cmd('go depth ' + depth, (l) => l.startsWith('bestmove'));
+      this.listeners = this.listeners.filter((x) => x !== f);
+      this.w.postMessage('setoption name MultiPV value 1');
+      const best = bm.split(' ')[1];
+      return { lines: lines.filter(Boolean), best: best && best !== '(none)' ? best : null };
+    };
+    const p = this.chain.then(job);
+    this.chain = p.catch(() => {});
+    return p;
+  }
+  stop() { this.w.postMessage('stop'); }   // ends the search in progress; it still reports its best so far
 }
 
 // Lichess's win-percentage scale: how much a move changes your winning chances (https://lichess.org/page/accuracy)
@@ -536,7 +562,8 @@ function solved(text) {
 
 /* ---------------- Start-up ---------------- */
 
-function showAll() { renderReport(GAMES); renderMistakes(); renderPuzzles(); }
+const review = initReview({ $, esc, Engine, boardHtml, endEval, idb, store, games: () => GAMES });
+function showAll() { renderReport(GAMES); renderMistakes(); renderPuzzles(); if (review) review.fillPick(); }
 // once games are loaded, the form folds to one line (it takes the whole screen on a phone)
 function showSetup(open, text) {
   $('setupCard').hidden = !open;
@@ -574,6 +601,7 @@ document.querySelector('.tabs').onclick = (e) => {
   if (!b) return;
   for (const x of document.querySelectorAll('.tabs button')) x.classList.toggle('on', x === b);
   for (const t of document.querySelectorAll('.tab')) t.classList.toggle('on', t.id === 'tab-' + b.getAttribute('data-tab'));
+  if (b.getAttribute('data-tab') === 'review' && review) review.shown();
 };
 $('load').onclick = loadGames;
 $('change').onclick = () => showSetup(true);
@@ -591,7 +619,7 @@ for (const id of ['cc', 'li']) $(id).addEventListener('keydown', (e) => { if (e.
     showAll();
   }
 })();
-window.chessCoachDebug = { puzzles: () => PUZZLES.map((p) => ({ id: p.id, fen: p.m.fen, best: p.m.best, played: p.m.played, cat: p.cat })) };   // for the tests
+window.chessCoachDebug = { review: () => review && review.state(), puzzles: () => PUZZLES.map((p) => ({ id: p.id, fen: p.m.fen, best: p.m.best, played: p.m.played, cat: p.cat })) };   // for the tests
 if ('serviceWorker' in navigator) {   // the News app's offline support covers this page too
   try {
     navigator.serviceWorker.onmessage = (e) => {   // a newer version of this page was saved in the background
