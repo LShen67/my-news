@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-23T02:50+00:00",
+ "updated": "2026-12-23T06:21+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -31,7 +31,7 @@
        "source": "Reuters",
        "summary": "",
        "time": "2026-12-21T19:39:43+00:00",
-       "outlets": 9,
+       "outlets": 10,
        "new": false
       }
      ],
@@ -46,7 +46,7 @@
        "source": "BBC",
        "summary": "",
        "time": "2026-12-16T10:58:13+00:00",
-       "outlets": 4,
+       "outlets": 3,
        "new": false
       },
       {
@@ -59,11 +59,11 @@
        "new": false
       },
       {
-       "title": "Cyber attacks in UK finance hit record as AI fuels ‘relentless’ hacks",
-       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPY2VmUlNxUFRZaWpneGwzb3lnU3lCNFhIakFOdDVuczNzWi1ZcktCaWp2Y3NaaUtEdzF3b08xVnVpYUFwYmdNOFItT291WkRtb2hzY29abERKVU4tQ08weWZ5NFB4cUtlRExoalNBakhWekJrM0IzT2RwUGVxYW9OSEY3T18?oc=5",
-       "source": "Financial Times",
+       "title": "Banks should refuse to pay when your AI falls for a scam",
+       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORF9qdEVjQUkyN3oxOXptOFJnQ2pnamhTc09nWWdjMGk5azREZGZXQUQ3NnlYNUJYRGJ6Vl9vRnhha2xRcUFBT1FtZm8xWGJ4dEsyNEJ2RWFHTjljaDhRTjBYaGp4UnZNMEgyVktrWU1XSS1ZRzdFZU9PUVk2VnBqc2NmTzNWVTZ5d3JvM3kwMEJ0ZU5VZHZDYkw1bEhmMk5oR19VNUFxeDM5QWVLZWJOUw?oc=5",
+       "source": "The Telegraph",
        "summary": "",
-       "time": "2026-12-22T05:00:14+00:00",
+       "time": "2026-12-22T08:00:00+00:00",
        "outlets": 1,
        "new": false
       }
@@ -268,11 +268,11 @@
        "new": false
       },
       {
-       "title": "Experian and Mitek Systems Join Forces to Advance Age Assurance for a New Era of Digital Compliance",
-       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNY0hCYm9wSG04MDg3enZBWVVPNWNoMFVaeldKbERtbG5fazkzWUZZUXE4OHoxZ3FRcnhpdXJrMWVrWThPYUVvdlBBMnFoUmJWQXdYTmlDSy03czctY1ZPeTUzWTVnVjlnVGpmUzlIdDZqMFFWU1ZacTh0aDE0MUkxREs2WTQ5YkNDcUE1Ty1HY1FlaFZnVDBsSWJZbw?oc=5",
-       "source": "Yahoo Finance",
+       "title": "Man refused credit card for $108 post-bankruptcy debt; Experian not liable",
+       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZ1JTMGI1eUp5OTBMWGRWNU01ZThSQ1FUbmQwTV85bHVHVURQM0xad2NpV09NYkpram4xY0JJd09SblltTTBkMHRiSm5FUmRWQ1hjX2oyRGNjWDduclJHYVlmVl94Q0I2cHN2S09XREdiVlV0b2M2cUFpVG5ZTm5WcVJuR0loZ2lTazhLdFRxbE9Jdi1QUy1zYjFnR01ZdldB?oc=5",
+       "source": "FlipItMoney",
        "summary": "",
-       "time": "2026-12-17T14:00:00+00:00",
+       "time": "2026-12-16T15:53:05+00:00",
        "outlets": 1,
        "tag": "Experian",
        "new": false
@@ -493,20 +493,6 @@
      "last": {
       "text": "Last: Leeds 3–0 Fulham (Lost)",
       "date": "2026-12-19"
-     },
-     "videos": [
-      {
-       "title": "Elland Road Defeat | Leeds United 3-0 Fulham | Premier League Highlights",
-       "link": "https://www.youtube.com/watch?v=K-weAYcH-NY",
-       "time": "2026-12-19T22:58:19+00:00",
-       "channel": "Fulham FC"
-      }
-     ],
-     "video": {
-      "title": "Elland Road Defeat | Leeds United 3-0 Fulham | Premier League Highlights",
-      "link": "https://www.youtube.com/watch?v=K-weAYcH-NY",
-      "time": "2026-12-19T22:58:19+00:00",
-      "channel": "Fulham FC"
      },
      "name": "Fulham (men's team)",
      "type": "feed"
@@ -1532,7 +1518,7 @@
    "iGaming Leaders Sceptical of Pay by Bank Adoption Compared to Other Digital Sectors (FF News)"
   ],
   "by": "headlines",
-  "made": "2026-12-23T02:50+00:00"
+  "made": "2026-12-23T06:21+00:00"
  },
  "jokes": {
   "date": "2026-12-23",
