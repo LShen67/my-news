@@ -2091,8 +2091,9 @@
         if (go === SCREEN) { window.scrollTo(0, 0); } else { setScreen(go, true); }
         return;
       }
-      var m = /^#(sec\w+)$/.exec(a.getAttribute('href') || ''), t = m && $(m[1]);
-      var to = t && t.parentNode && t.parentNode.getAttribute ? t.parentNode.getAttribute('data-screen') || 'news' : '';
+      var m = /^#((?:sec|xb)\w+)$/.exec(a.getAttribute('href') || ''), t = m && $(m[1]), sec = t;
+      while (sec && !(sec.getAttribute && (' ' + sec.className + ' ').indexOf(' sec ') >= 0)) { sec = sec.parentNode; }   // the section holding the target
+      var to = sec ? sec.getAttribute('data-screen') || 'news' : '';
       if (to && to !== SCREEN) {  // e.g. the "Price alerts" card opens the Price watch screen
         e.preventDefault();
         setScreen(to, true);
@@ -2264,6 +2265,7 @@
       for (var qb = 0; qb < data.sections[q].blocks.length; qb++) { if (data.sections[q].blocks[qb].type === 'learn') { learnSec = q; } }
     }
     var lockedN = 0;
+    MONEY_MORE = [];
     for (var i = 0; i < data.sections.length; i++) {
       var s = data.sections[i];
       if (s['private'] && !s.blocks.length) { SEC_SCREEN[i] = ''; lockedN++; continue; }  // private mode, not unlocked here
@@ -2303,7 +2305,9 @@
       if (isMoney) { MONEY = s.blocks; h += '<div class="block wide todo" id="moneyTop"></div>'; }   // filled by moneyTop()
       for (var j = 0; j < s.blocks.length; j++) {
         var bl = s.blocks[j];
-        h += isMoney ? block(bl, SUBT ? areaOf(s, j) : j).replace('<div class="block', '<div id="mb' + j + '" class="block') : block(bl, SUBT ? areaOf(s, j) : j);
+        var more = !isMoney && !VIEW_DATE && bl.attention ? 'xb' + i + '_' + j : '';   // a box elsewhere that can ask for attention (home, car)
+        if (more) { MONEY_MORE.push({ b: bl, to: '#' + more }); }
+        h += isMoney || more ? block(bl, SUBT ? areaOf(s, j) : j).replace('<div class="block', '<div id="' + (more || 'mb' + j) + '" class="block') : block(bl, SUBT ? areaOf(s, j) : j);
         if (bl.type === 'swap' && !bl.error) { swap = bl; swapSec = '#sec' + i; }
         if (bl.type === 'watchlist' && !bl.error) { watch = bl; watchSec = '#sec' + i; }
         if (bl.type === 'sleep' && !bl.error) { sleepB = bl; healthSec = '#sec' + i; }
@@ -2716,7 +2720,7 @@
       'Index weights: <a href="https://www.lseg.com/en/ftse-russell/indices/ftseall-world" target="_blank" rel="noopener">FTSE Russell</a>, ' + day(gap.index_date) + '.</p>';
   }
   // Top of Money: only what needs doing. Each check answers for one box; most days there is nothing.
-  var MONEY = null, MONEY_PRICES = null;
+  var MONEY = null, MONEY_PRICES = null, MONEY_MORE = [];   // MONEY_MORE: boxes on other screens whose "attention" lines also show here
   function moneyTodo(blocks, prices, now) {
     var out = [], k, d, best;
     function days(iso) { return (parseIso(iso) - now) / 86400000; }
@@ -2750,6 +2754,9 @@
     MONEY_PRICES = prices || MONEY_PRICES;
     if (!el || !MONEY) { return; }
     var list = moneyTodo(MONEY, MONEY_PRICES, new Date().getTime());
+    for (k = 0; k < MONEY_MORE.length; k++) {
+      for (var ma = 0; ma < MONEY_MORE[k].b.attention.length; ma++) { list.push({ t: MONEY_MORE[k].b.attention[ma], to: MONEY_MORE[k].to }); }
+    }
     for (k = 0; k < list.length; k++) { h += '<li><a href="' + list[k].to + '">' + esc(list[k].t) + '</a></li>'; }
     el.innerHTML = list.length ? '<p><b>⚠ Needs attention</b></p><ul>' + h + '</ul>' : '<p><b>✓ Nothing to do today</b></p>';
   }
