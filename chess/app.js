@@ -1,4 +1,4 @@
-// Chess Coach: patterns across a player's Chess.com / Lichess games, mistakes found by Stockfish on this device,
+// Li Chess: patterns across a player's Chess.com / Lichess games, mistakes found by Stockfish on this device,
 // and puzzles made from those mistakes. Everything stays in this browser (IndexedDB + localStorage).
 import { Chess } from './vendor/chess.js';
 import { initReview } from './review.js';
@@ -620,7 +620,7 @@ for (const id of ['cc', 'li']) $(id).addEventListener('keydown', (e) => { if (e.
   }
 })();
 window.chessCoachDebug = { review: () => review && review.state(), puzzles: () => PUZZLES.map((p) => ({ id: p.id, fen: p.m.fen, best: p.m.best, played: p.m.played, cat: p.cat })) };   // for the tests
-// Chess Coach can be installed as an app of its own (its manifest is separate from the News app's). Where the browser
+// Li Chess can be installed as an app of its own (its manifest is separate from the News app's). Where the browser
 // offers that, show a button; it stays hidden once installed, and in browsers that only install from their own menu.
 let installEvent = null;
 window.addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); installEvent = e; $('install').hidden = false; });
@@ -636,7 +636,7 @@ if ('serviceWorker' in navigator) {   // the News app's offline support covers t
   try {
     navigator.serviceWorker.onmessage = (e) => {   // a newer version of this page was saved in the background
       if (e.data && e.data.type === 'new-version' && !$('reloadLink')) {
-        $('loadStatus').insertAdjacentHTML('beforeend', ' <a href="#" id="reloadLink">Chess Coach has been updated · Reload</a>');
+        $('loadStatus').insertAdjacentHTML('beforeend', ' <a href="#" id="reloadLink">Li Chess has been updated · Reload</a>');
         $('reloadLink').onclick = (ev) => { ev.preventDefault(); location.reload(); };
         showSetup(true);
       }

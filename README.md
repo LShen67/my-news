@@ -62,7 +62,7 @@ Recent filings from the Companies House API, mostly director appointments and re
 ## When a news source is busy
 Google News searches are cached for 3 hours (`google_cache.json`), so the hourly refresh asks Google about a third as often. If Google refuses, the last saved results (up to 2 days old) are used, and after 3 refusals in a run it stops asking until the next run. If a box still comes out thinner than earlier in the day, it keeps today's earlier stories (from `archive/`) and the page notes "Some stories are from an earlier update".
 
-## Chess Coach (`chess/`)
+## Li Chess (`chess/`)
 
 An ad-free chess analysis app at <https://lshen67.github.io/my-news/chess/> (installable like News). Type a Chess.com and/or Lichess username and it downloads your games straight to your device (Chess.com Published-Data API, monthly archives; Lichess API game export, streamed), then shows:
 - **Report**: score overall, as White and as Black; openings by colour (best and weakest with 5+ games); results by time control, opponent rating (100+ below, within 100, 100+ above) and game length; how games end; how you do when short of time (under 10% of the clock, from the clock times in the games); a rating chart; and a "What to work on" list worked out from these numbers.
