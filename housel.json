@@ -1,5 +1,5 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "conf": "{\"name\": \"\\ud83d\\udcac Morgan Housel\", \"new_days\": 7, \"type\": \"housel\"}|v2",
  "authors": {
   "https://collabfund.com/blog/valuable-things-compound/": "Ted Lamade",
@@ -25,14 +25,14 @@
  "block": {
   "quotes": [
    {
-    "text": "Average returns sustained for an above-average period of time leads to extraordinary returns.",
-    "post": "Rules, Truths, Beliefs",
-    "link": "https://collabfund.com/blog/rules-truths-beliefs/",
-    "date": "2021-08-25",
+    "text": "Irrational trends rarely follow rational timelines. Unsustainable things can last longer than you think.",
+    "post": "A Few Short Stories",
+    "link": "https://collabfund.com/blog/a-few-short-stories/",
+    "date": "2025-04-24",
     "new": false
    }
   ],
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "total": 35
  }
 }

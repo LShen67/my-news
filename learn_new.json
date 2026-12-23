@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-22",
+ "checked": "2026-12-23",
  "seen": {
   "https://academy.claude.com/courses/ai-capabilities-and-limitations": {
    "found": "",
@@ -241,6 +241,18 @@
    "length": "5 min",
    "title": "Choosing between Claude Cowork or Chat"
   },
+  "https://academy.claude.com/tutorials/choosing-the-right-effort-level-in-claude-code": {
+   "found": "2026-12-23",
+   "kind": "Tutorial",
+   "length": "15 min",
+   "title": "Choosing the right effort level in Claude Code"
+  },
+  "https://academy.claude.com/tutorials/cloud-session-or-remote-control": {
+   "found": "2026-12-23",
+   "kind": "Tutorial",
+   "length": "10 min",
+   "title": "Choose between a cloud session and Remote Control for a long task"
+  },
   "https://academy.claude.com/tutorials/configuration-and-multi-file-skills": {
    "found": "",
    "kind": "Tutorial",
@@ -276,6 +288,12 @@
    "kind": "Tutorial",
    "length": "10 min",
    "title": "Anthropic Education Report: How people check Claude's work"
+  },
+  "https://academy.claude.com/tutorials/get-reliable-json-output-from-claude": {
+   "found": "2026-12-23",
+   "kind": "Tutorial",
+   "length": "8 min",
+   "title": "Get reliable JSON output from Claude"
   },
   "https://academy.claude.com/tutorials/get-started-in-claude-cowork-in-three-steps": {
    "found": "",
@@ -319,6 +337,12 @@
    "length": "6 min",
    "title": "How to customize plugins in Claude"
   },
+  "https://academy.claude.com/tutorials/how-to-use-the-fhir-developer-agent-skill-with-claude-code": {
+   "found": "2026-12-23",
+   "kind": "Tutorial",
+   "length": "3 min",
+   "title": "How to use the FHIR Developer agent skill with Claude Code"
+  },
   "https://academy.claude.com/tutorials/intro-to-projects": {
    "found": "",
    "kind": "Tutorial",
@@ -336,6 +360,12 @@
    "kind": "Tutorial",
    "length": "20 min",
    "title": "How context affects Claude's performance and cost"
+  },
+  "https://academy.claude.com/tutorials/send-claude-the-whole-conversation": {
+   "found": "2026-12-23",
+   "kind": "Tutorial",
+   "length": "5 min",
+   "title": "Send Claude the whole conversation with each new message"
   },
   "https://academy.claude.com/tutorials/set-up-claude-in-amazon-bedrock": {
    "found": "",
@@ -569,7 +599,7 @@
    "source": "Claude on YouTube · Building with Claude",
    "title": "Hill climbing with Claude Code",
    "video": true,
-   "views": 473142
+   "views": 482485
   },
   {
    "date": "2026-12-10",
@@ -578,7 +608,16 @@
    "source": "Claude on YouTube · Building with Claude",
    "title": "Claude Code Review, explained",
    "video": true,
-   "views": 705681
+   "views": 710635
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "",
+   "link": "https://www.youtube.com/watch?v=hSEQpCT99fA",
+   "source": "Claude on YouTube",
+   "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+   "video": true,
+   "views": 87901
   },
   {
    "date": "2026-12-19",
@@ -587,7 +626,7 @@
    "source": "Claude on YouTube",
    "title": "Everything new in Claude this month",
    "video": true,
-   "views": 206310
+   "views": 267272
   },
   {
    "date": "2026-12-16",
@@ -596,7 +635,7 @@
    "source": "Claude on YouTube",
    "title": "A day with Claude Duet",
    "video": true,
-   "views": 18525
+   "views": 21835
   },
   {
    "date": "2026-12-15",
@@ -605,7 +644,7 @@
    "source": "Claude on YouTube",
    "title": "Hill climbing with Claude Code",
    "video": true,
-   "views": 473107
+   "views": 482485
   },
   {
    "date": "2026-12-14",
@@ -614,25 +653,7 @@
    "source": "Claude on YouTube",
    "title": "How Harvey counts on Claude to reason like a lawyer",
    "video": true,
-   "views": 157756
-  },
-  {
-   "date": "2026-12-12",
-   "kind": "",
-   "link": "https://www.youtube.com/watch?v=GdhaI9s6Unc",
-   "source": "Claude on YouTube",
-   "title": "How to get the most out of Claude Duet",
-   "video": true,
-   "views": 375600
-  },
-  {
-   "date": "2026-12-11",
-   "kind": "",
-   "link": "https://www.youtube.com/watch?v=FGnR--LaNJM",
-   "source": "Claude on YouTube",
-   "title": "Claude Code Review, explained",
-   "video": true,
-   "views": 11490
+   "views": 160894
   },
   {
    "date": "2026-12-17",
@@ -641,7 +662,7 @@
    "source": "Anthropic on YouTube",
    "title": "Introducing Claude Conjectures",
    "video": true,
-   "views": 264256
+   "views": 280227
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-22T21:38+00:00",
+ "updated": "2026-12-23T02:08+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -31,8 +31,8 @@
        "source": "Reuters",
        "summary": "",
        "time": "2026-12-21T19:39:43+00:00",
-       "outlets": 12,
-       "new": true
+       "outlets": 9,
+       "new": false
       }
      ],
      "name": "Claude",
@@ -65,7 +65,7 @@
        "summary": "",
        "time": "2026-12-22T05:00:14+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
       }
      ],
      "name": "AI in lending & fintech",
@@ -145,15 +145,15 @@
        "time": "2026-12-22T11:33:13+00:00",
        "outlets": 1,
        "tag": "Abound",
-       "new": true
+       "new": false
       },
       {
-       "title": "Latham Advises Monzo on US$500 Million Series J Funding Round",
-       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTE91RmpRcDR5blRaOVBiQ2FLeGo4RF9GWHZSdm42YnFmUF9DY2RYS3Q2ZUlwMmZ4ak5oV01NRnRFVVZZem4yR0JJV3pZOTJBOHgtMkRJN3VjdVdHODVfeDdzMW1kNTdleEtsTnoyUHRidnctYzlTaTBxejJVMnFBSXBVamJyNnlaOEphd0hn?oc=5",
-       "source": "Legal Desire",
+       "title": "Monzo Bank, Ltd. Stolen Credit Cards: 14,809 Recovered",
+       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8tLWFuYVR2ZjNTai1KQ25UMDRvY1Jld0FVUFRmQkRxN1RJOHgzTmIySHJramtjMkJNaUpIdmJDR05DOUNDcWhvLXF5WlZ3YkhWV3NjdzlZNUF6ZzM2QnZmV0FJQlZpRmQ1dzRPdmZ4bWhjWkdURDhyZDVn?oc=5",
+       "source": "SOCRadar",
        "summary": "",
-       "time": "2026-12-16T04:25:05+00:00",
-       "outlets": 3,
+       "time": "2026-12-21T19:40:09+00:00",
+       "outlets": 1,
        "tag": "Monzo",
        "new": true
       },
@@ -163,7 +163,7 @@
        "source": "Bloomberg.com",
        "summary": "",
        "time": "2026-12-17T09:28:54+00:00",
-       "outlets": 13,
+       "outlets": 14,
        "tag": "Revolut",
        "new": false
       },
@@ -275,7 +275,7 @@
        "time": "2026-12-17T14:00:00+00:00",
        "outlets": 1,
        "tag": "Experian",
-       "new": true
+       "new": false
       },
       {
        "title": "Compare the Market axing customer perks from January 16 with customers warned",
@@ -310,7 +310,7 @@
        "summary": "",
        "time": "2026-12-22T11:51:19+00:00",
        "outlets": 5,
-       "new": true
+       "new": false
       },
       {
        "title": "Equifax fined £781,000 after being tricked into sharing UK data",
@@ -328,20 +328,20 @@
     {
      "items": [
       {
+       "title": "iGaming Leaders Sceptical of Pay by Bank Adoption Compared to Other Digital Sectors",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZVFwa2ZTdEppN2ZtSVBESVVRWkFxLVNia09uLTVjeUhXSHQxUldwR0NtdzBMUFlTeHpZLTlDQ0NKclBHd0haZDJLQU94ZHYybXNVcDVaQ1dpVTBNbXF3UUVKZTkxbHEzam9MZEkxNFpTTksyQy1iT0tvRXVLVlU0Ni1RLXl5TER3MzdpYk5fWnU0NUM5SWNzVVVUU3Jab1BQT01vUDBKX0NxM1Q5VTkyVE5YWQ?oc=5",
+       "source": "FF News",
+       "summary": "",
+       "time": "2026-12-18T10:11:45+00:00",
+       "outlets": 3,
+       "new": false
+      },
+      {
        "title": "Average Open Banking fraud value falls by 23%",
        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcG5COU1QWlBQdmhtdnpVclc5LXdnRzhFUzBJUWk1cHBZSGlTUE1OblQ4YXp3M2trY1JBb2tjUXRLQ0dEMFZxRzAtVHpOd1lZWDNNYXBwUzA0UlhnUFZ6LXRvNGNESXpFZmdaNGpYQVFDZDcyTXRPUFBRTmltSDZwZ0Q5ak43elByZnc?oc=5",
        "source": "Open Banking Expo",
        "summary": "",
        "time": "2026-12-16T13:12:25+00:00",
-       "outlets": 2,
-       "new": false
-      },
-      {
-       "title": "Payment leaders in iGaming may be nearly 3x more sceptical about Pay by Bank as other sectors",
-       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5fRnkyaEdtV1NRMDVWRG1FUGJDMmN4bkdMOXg0T1VjQ3BTYTJ2cGVNUFZweEZWaTFkaUVTRWFyOTNKa0xQcDlZRXMtZHJ3Tzd0bTRRNVNNclNtZ00tWnhUZEhVcGtRcTI3VE4xb0Zvcw?oc=5",
-       "source": "JBKlutse",
-       "summary": "",
-       "time": "2026-12-18T09:37:45+00:00",
        "outlets": 2,
        "new": false
       },
@@ -435,7 +435,7 @@
        "summary": "From fighting for the Formula 1 world championship a year prior, Oscar Piastri suffered his first real setback in 2026 as the Australian found it hard to cope with the McLaren…",
        "time": "2026-12-22T09:25:53+00:00",
        "outlets": 2,
-       "new": true
+       "new": false
       },
       {
        "title": "Ferrari cannot justify favouring Lewis Hamilton or Charles Leclerc, according to Eddie Irvine",
@@ -514,14 +514,14 @@
     {
      "quotes": [
       {
-       "text": "Average returns sustained for an above-average period of time leads to extraordinary returns.",
-       "post": "Rules, Truths, Beliefs",
-       "link": "https://collabfund.com/blog/rules-truths-beliefs/",
-       "date": "2021-08-25",
+       "text": "Irrational trends rarely follow rational timelines. Unsustainable things can last longer than you think.",
+       "post": "A Few Short Stories",
+       "link": "https://collabfund.com/blog/a-few-short-stories/",
+       "date": "2025-04-24",
        "new": false
       }
      ],
-     "checked": "2026-12-22",
+     "checked": "2026-12-23",
      "total": 35,
      "name": "💬 Morgan Housel",
      "type": "housel"
@@ -847,6 +847,46 @@
     {
      "lessons": [
       {
+       "title": "Choosing the right effort level in Claude Code",
+       "link": "https://academy.claude.com/tutorials/choosing-the-right-effort-level-in-claude-code",
+       "kind": "Tutorial",
+       "length": "15 min",
+       "source": "Claude Academy",
+       "date": "2026-12-23"
+      },
+      {
+       "title": "Choose between a cloud session and Remote Control for a long task",
+       "link": "https://academy.claude.com/tutorials/cloud-session-or-remote-control",
+       "kind": "Tutorial",
+       "length": "10 min",
+       "source": "Claude Academy",
+       "date": "2026-12-23"
+      },
+      {
+       "title": "How to use the FHIR Developer agent skill with Claude Code",
+       "link": "https://academy.claude.com/tutorials/how-to-use-the-fhir-developer-agent-skill-with-claude-code",
+       "kind": "Tutorial",
+       "length": "3 min",
+       "source": "Claude Academy",
+       "date": "2026-12-23"
+      },
+      {
+       "title": "Get reliable JSON output from Claude",
+       "link": "https://academy.claude.com/tutorials/get-reliable-json-output-from-claude",
+       "kind": "Tutorial",
+       "length": "8 min",
+       "source": "Claude Academy",
+       "date": "2026-12-23"
+      },
+      {
+       "title": "Send Claude the whole conversation with each new message",
+       "link": "https://academy.claude.com/tutorials/send-claude-the-whole-conversation",
+       "kind": "Tutorial",
+       "length": "5 min",
+       "source": "Claude Academy",
+       "date": "2026-12-23"
+      },
+      {
        "title": "Build an MCP server",
        "link": "https://academy.claude.com/courses/build-an-mcp-server",
        "kind": "Course",
@@ -879,71 +919,62 @@
        "date": "2026-12-09"
       },
       {
-       "date": "2026-12-10",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
-       "source": "Claude on YouTube · Building with Claude",
        "title": "Claude Code Review, explained",
-       "video": true,
-       "views": 705681
-      },
-      {
-       "date": "2026-12-15",
+       "link": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
        "kind": "",
-       "link": "https://www.youtube.com/watch?v=rjI-Xieb9v8",
        "source": "Claude on YouTube · Building with Claude",
+       "date": "2026-12-10",
+       "video": true,
+       "views": 710635
+      },
+      {
        "title": "Hill climbing with Claude Code",
+       "link": "https://www.youtube.com/watch?v=rjI-Xieb9v8",
+       "kind": "",
+       "source": "Claude on YouTube · Building with Claude",
+       "date": "2026-12-15",
        "video": true,
-       "views": 473142
+       "views": 482485
       },
       {
-       "date": "2026-12-12",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=GdhaI9s6Unc",
-       "source": "Claude on YouTube",
-       "title": "How to get the most out of Claude Duet",
-       "video": true,
-       "views": 375600
-      },
-      {
-       "date": "2026-12-17",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=1tyywaRhWck",
-       "source": "Anthropic on YouTube",
        "title": "Introducing Claude Conjectures",
+       "link": "https://www.youtube.com/watch?v=1tyywaRhWck",
+       "kind": "",
+       "source": "Anthropic on YouTube",
+       "date": "2026-12-17",
        "video": true,
-       "views": 264256
+       "views": 280227
       },
       {
-       "date": "2026-12-19",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=KM40iaIkzPY",
-       "source": "Claude on YouTube",
        "title": "Everything new in Claude this month",
+       "link": "https://www.youtube.com/watch?v=KM40iaIkzPY",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-12-19",
        "video": true,
-       "views": 206310
+       "views": 267272
       },
       {
-       "date": "2026-12-14",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=AODgOqW4DGw",
-       "source": "Claude on YouTube",
        "title": "How Harvey counts on Claude to reason like a lawyer",
+       "link": "https://www.youtube.com/watch?v=AODgOqW4DGw",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-12-14",
        "video": true,
-       "views": 157756
+       "views": 160894
       },
       {
-       "date": "2026-12-16",
+       "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+       "link": "https://www.youtube.com/watch?v=hSEQpCT99fA",
        "kind": "",
-       "link": "https://www.youtube.com/watch?v=0vH2F5fSEbI",
        "source": "Claude on YouTube",
-       "title": "A day with Claude Duet",
+       "date": "2026-12-21",
        "video": true,
-       "views": 18525
+       "views": 87901
       }
      ],
      "show": 6,
-     "checked": "2026-12-22",
+     "checked": "2026-12-23",
      "name": "New to try",
      "type": "learn_new",
      "tab": "New"
@@ -1074,7 +1105,7 @@
        "mins": 40,
        "outlets": 1,
        "pocketcasts": "https://pca.st/episode/1e715d4a-246e-42d8-b3c2-db2959144e8e",
-       "new": true
+       "new": false
       },
       {
        "title": "617R: How to Start a Big Leadership Role, with Carol Kauffman",
@@ -1130,6 +1161,26 @@
        "new": false
       },
       {
+       "title": "How to Communicate with Confidence in Executive Meetings",
+       "link": "https://levelupwithethanevans.substack.com/p/how-to-communicate-with-confidence",
+       "source": "Level Up Newsletter",
+       "summary": "Stop undermining your authority, command greater respect, and remain open to feedback without sacrificing conviction and gravitas",
+       "time": "2026-12-22T13:31:38+00:00",
+       "mins": 3,
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "Why Strong Candidates Fail Behavioral Interviews",
+       "link": "https://levelupwithethanevans.substack.com/p/why-strong-candidates-fail-behavioral",
+       "source": "Level Up Newsletter",
+       "summary": "And How to Fix It as a Hiring Manager and as a Candidate",
+       "time": "2026-12-17T13:31:45+00:00",
+       "mins": 12,
+       "outlets": 1,
+       "new": false
+      },
+      {
        "title": "PS26/30: Mortgage rule review – supporting first-time buyers and underserved consumers",
        "link": "https://www.fca.org.uk/publications/policy-statements/ps26-30-mortgage-rule-review-supporting-first-time-buyers-underserved-consumers",
        "source": "FCA",
@@ -1147,26 +1198,7 @@
        "mins": 40,
        "outlets": 1,
        "pocketcasts": "https://pca.st/episode/1e715d4a-246e-42d8-b3c2-db2959144e8e",
-       "new": true
-      },
-      {
-       "title": "Mani Sharma to join Costain board",
-       "link": "https://boardagenda.com/2026/12/22/mani-sharma-to-join-costain-board/",
-       "source": "Board Agenda",
-       "summary": "AstraZeneca’s global head of finance will become a non-executive director of the construction engineering group from 1 February 2027. The post Mani Sharma to join Costain board…",
-       "time": "2026-12-22T11:08:13+00:00",
-       "mins": 1,
-       "outlets": 1,
-       "new": true
-      },
-      {
-       "title": "Investor expectations: raising questions about AI",
-       "link": "https://boardagenda.com/2026/12/22/investor-expectations-raising-questions-about-ai/",
-       "source": "Board Agenda",
-       "summary": "Companies are being asked by stakeholders about AI governance, but there is no shared view of what that should look like. The post Investor expectations: raising questions about…",
-       "time": "2026-12-22T09:00:09+00:00",
-       "outlets": 1,
-       "new": true
+       "new": false
       },
       {
        "title": "617R: How to Start a Big Leadership Role, with Carol Kauffman",
@@ -1483,147 +1515,147 @@
  "kept": [],
  "tips": {
   "claude": {
-   "tip": "In Claude Code, press Shift+Tab to switch to plan mode, where Claude explores and proposes an approach without editing files or running commands.",
-   "source": "https://support.claude.com/en/articles/14553413-claude-code-cheatsheet"
+   "tip": "In Claude Code, use /clear between unrelated tasks so the next task doesn't keep paying for the previous one's conversation history.",
+   "source": "https://code.claude.com/docs/en/best-practices"
   },
   "ai": {
-   "tip": "Under the EU AI Act, people must be told when they are interacting with an AI system, and deepfakes must be disclosed as artificially generated.",
-   "source": "https://artificialintelligenceact.eu/article/50/"
+   "tip": "The UK's 2023 AI white paper set five principles: safety, transparency, fairness, accountability and contestability. They make a handy checklist for any AI use.",
+   "source": "https://www.gov.uk/government/publications/ai-regulation-a-pro-innovation-approach/white-paper"
   }
  },
  "briefing": {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "bullets": [
    "Revolut Rolls Out UK Credit Cards in Bid to Broaden Offering (Bloomberg.com)",
    "FCA fines Equifax for failing to protect consumer credit data (Finextra Research)",
    "Equifax fined £781,000 by UK FCA (FinTech Futures)",
    "Burnham warns AI-led cyber attacks could target bank accounts (BBC)",
-   "Latham Advises Monzo on US$500 Million Series J Funding Round (Legal Desire)"
+   "iGaming Leaders Sceptical of Pay by Bank Adoption Compared to Other Digital Sectors (FF News)"
   ],
   "by": "headlines",
-  "made": "2026-12-22T21:38+00:00"
+  "made": "2026-12-23T02:08+00:00"
  },
  "jokes": {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "list": [
    {
-    "text": "What do colourblind people do when they are told to eat their greens?",
-    "by": "Flo and Joan",
+    "text": "I took out a loan to pay for an exorcism. If I don’t pay it back, I’m going to get repossessed.",
+    "by": "Olaf Falafel",
     "year": 2018,
     "lang": "en"
    },
    {
-    "text": "As a kid I was made to walk the plank. We couldn't afford a dog.",
-    "by": "Gary Delaney",
-    "year": 2010,
+    "text": "Growing up rich is a hereditary condition. It affects 1% of people.",
+    "by": "Olga Koch",
+    "year": 2024,
     "lang": "en"
    },
    {
-    "text": "A lady with a clipboard stopped me in the street the other day. She said, “Can you spare a few minutes for cancer research?” I said, “All right, but we’re not going to get much done.”",
+    "text": "A spa hotel? It's like a normal hotel, only in reception there's a picture of a pebble.",
+    "by": "Rhod Gilbert",
+    "year": 2009,
+    "lang": "en"
+   },
+   {
+    "text": "Money can't buy you happiness? Well, check this out, I bought myself a Happy Meal.",
+    "by": "Paul F Taylor",
+    "year": 2014,
+    "lang": "en"
+   },
+   {
+    "text": "My attempts to combine nitrous oxide and Oxo cubes made me a laughing stock.",
+    "by": "Olaf Falafel",
+    "year": 2022,
+    "lang": "en"
+   },
+   {
+    "text": "I used to work in a shoe-recycling shop. It was sole-destroying.",
+    "by": "Alex Horne",
+    "year": 2013,
+    "lang": "en"
+   },
+   {
+    "text": "I, of course, don’t have an accent. This is just how things sound when they are pronounced properly.",
     "by": "Jimmy Carr",
-    "year": 2004,
+    "year": null,
     "lang": "en"
    },
    {
-    "text": "Combine Harvesters. And you'll have a really big restaurant.",
-    "by": "Mark Simmons",
+    "text": "To the people who've got iPhones: you just bought one, you didn't invent it.",
+    "by": "Marcus Brigstocke",
+    "year": 2009,
+    "lang": "en"
+   },
+   {
+    "text": "I spent the whole morning building a time machine, so that's four hours of my life that I'm definitely getting back.",
+    "by": "Olaf Falafel",
+    "year": 2022,
+    "lang": "en"
+   },
+   {
+    "text": "Most of us have a skeleton in the cupboard. David Beckham takes his out in public.",
+    "by": "Andrew Laurence",
+    "year": 2008,
+    "lang": "en"
+   },
+   {
+    "text": "My friend told me he was going to a fancy dress party as an Italian island. I said to him 'Don't be Sicily'",
+    "by": "Tim Vine",
+    "year": 2013,
+    "lang": "en"
+   },
+   {
+    "text": "I like to imagine the guy who invented the umbrella was going to call it the 'brella'. But he hesitated.",
+    "by": "Andy Field",
     "year": 2017,
     "lang": "en"
    },
    {
-    "text": "I was in a band which we called The Prevention, because we hoped people would say we were better than The Cure.",
-    "by": "Alan Sharp",
-    "year": 2011,
-    "lang": "en"
-   },
-   {
-    "text": "My favourite road sign is ‘Falling Rocks’. What exactly am I supposed to do with that information? They may as well have a sign saying, ‘Random accidents ahead’; ‘Life’s a lottery, Be lucky.’",
-    "by": "Jimmy Carr",
-    "year": null,
-    "lang": "en"
-   },
-   {
-    "text": "I can give you the cause of anaphylactic shock in a nutshell.",
-    "by": "Gary Delaney",
-    "year": 2013,
-    "lang": "en"
-   },
-   {
-    "text": "Why are they calling it Brexit and not The Great British Break Off?",
-    "by": "Alex Edelman",
-    "year": 2018,
-    "lang": "en"
-   },
-   {
-    "text": "Surely every car is a people carrier.",
-    "by": "Adam Hess",
-    "year": 2015,
-    "lang": "en"
-   },
-   {
-    "text": "Always leave them wanting more, my uncle used to say to me. Which is why he lost his job in disaster relief.",
-    "by": "Mark Watson",
-    "year": 2014,
-    "lang": "en"
-   },
-   {
-    "text": "Elton John hates ordering Chinese food. Soya seems to be the hardest word.",
-    "by": "Phil Nicol",
-    "year": 2016,
-    "lang": "en"
-   },
-   {
-    "text": "I accidentally booked myself onto an escapology course; I’m really struggling to get out of it.",
-    "by": "Adele Cliff",
+    "text": "To be or not to be a horse rider, that is equestrian.",
+    "by": "Mark Simmons",
     "year": 2019,
     "lang": "en"
    },
    {
-    "text": "I often confuse Americans and Canadians. By using long words.",
-    "by": "Gary Delaney",
-    "year": 2016,
+    "text": "I'm rubbish with names. It's not my fault, it's a condition. There's a name for it..",
+    "by": "Jimeoin",
+    "year": 2017,
     "lang": "en"
    },
    {
-    "text": "The good thing about lending someone your time machine is that you basically get it back immediately.",
-    "by": "Chris Coltrane",
-    "year": 2013,
+    "text": "I lost a friend after we had an argument about the Tardis. I thought it was a little thing, but it seemed much bigger once we got into it.",
+    "by": "Adele Cliff",
+    "year": 2018,
     "lang": "en"
    },
    {
-    "text": "Eighteen years since the Chernobyl disaster. Is it just me surprised? Still no superheroes!",
-    "by": "Jimmy Carr",
-    "year": null,
+    "text": "Working at the JobCentre has to be a tense job – knowing that if you get fired, you still have to come in the next day.",
+    "by": "Adam Rowe",
+    "year": 2018,
     "lang": "en"
    },
    {
-    "text": "I was given some Sudoku toilet paper. It didn't work. You could only fill it in with number 1s and number 2s.",
-    "by": "Bec Hill",
-    "year": 2014,
-    "lang": "en"
-   },
-   {
-    "text": "I spotted a marmite van on the motorway. It was heading yeastbound.",
-    "by": "Roger Swift",
-    "year": 2016,
-    "lang": "en"
-   },
-   {
-    "text": "I hate those e-mails where they try to sell you penis enhancers. I got ten just the other day. Eight of them from my girlfriend. It’s the two from my Mum that really hurt.",
-    "by": "Jimmy Carr",
-    "year": null,
-    "lang": "en"
-   },
-   {
-    "text": "Crime in multi-storey car parks. That is wrong on so many different levels.",
+    "text": "I took part in the sun tanning Olympics - I just got Bronze.",
     "by": "Tim Vine",
-    "year": 2011,
+    "year": 2012,
     "lang": "en"
    },
    {
-    "text": "The first time I met my wife, I knew she was a keeper. She was wearing massive gloves.",
-    "by": "Alun Cochrane",
-    "year": 2015,
+    "text": "I've given up asking rhetorical questions. What's the point?",
+    "by": "Alexei Sayle",
+    "year": 2017,
+    "lang": "en"
+   },
+   {
+    "text": "I had a job drilling holes for water – it was well boring.",
+    "by": "Leo Kearse",
+    "year": 2018,
+    "lang": "en"
+   },
+   {
+    "text": "The universe implodes. No matter.",
+    "by": "Liam Williams",
+    "year": 2013,
     "lang": "en"
    }
   ]
