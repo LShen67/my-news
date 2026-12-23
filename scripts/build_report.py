@@ -4140,6 +4140,39 @@ def plan_kind(type_key):
     return "cardio" if t in PLAN_CARDIO or "cycling" in t else "other"
 
 
+def plan_paces(metres, seconds):
+    """Training paces in seconds per km from a recent best time: Daniels and Gilbert's oxygen-cost equations (the ones
+    behind the VDOT tables). Easy is 61-68% of the fitness score and hard repeats 97.5%, which match the published
+    calculator's easy and interval paces (a 25:00 5K gives 38.3, easy about 6:33 and intervals 4:51 per km)."""
+    t = seconds / 60.0
+    v = metres / t
+    score = (-4.60 + 0.182258 * v + 0.000104 * v * v) / (0.8 + 0.1894393 * math.exp(-0.012778 * t) + 0.2989558 * math.exp(-0.1932605 * t))
+    def pace(share):
+        speed = (-0.182258 + math.sqrt(0.182258 ** 2 + 4 * 0.000104 * (4.60 + score * share))) / (2 * 0.000104)
+        return int(round(60000.0 / speed / 5.0) * 5)   # to the nearest 5 seconds
+    return {"score": round(score, 1), "easy": [pace(0.68), pace(0.61)], "hard": pace(0.975)}
+
+
+def plan_best_5k(runs, since):
+    """Fastest 5K among outdoor runs on or after `since`: (seconds, date), from Garmin's fastest-5K split, or the whole
+    run's pace when it was at least 5 km. The same checks as the running bests box."""
+    best = None
+    for day, a in runs:
+        if day < since:
+            continue
+        cands, avg = [], a.get("averageSpeed") or 0
+        t = a.get("fastestSplit_5000")
+        if t and not (t < 900 or (avg and 5000.0 / t > 1.6 * avg)):
+            cands.append(t)
+        d, t0 = a.get("distance") or 0, a.get("movingDuration") or a.get("duration")
+        if d >= 4900 and t0 and t0 * 5000.0 / d >= 900:
+            cands.append(t0 * 5000.0 / d)
+        for t in cands:
+            if best is None or t < best[0]:
+                best = (t, day)
+    return best
+
+
 def plan_week(acts, targets, run_min):
     """A week's sessions against the plan. acts: [(kind, minutes)]. The outdoor run counts once it reaches 80% of the
     target time; anything beyond the first run and first swim (or a treadmill or other cardio session) is the extra."""
@@ -4170,30 +4203,77 @@ def block_training_plan(b):
         w = min(max(w, 1), total)
         p = next((x for x in b["phases"] if w <= x["to_week"]), b["phases"][-1])
         cut = (lambda m: int(round(m * 2 / 3.0 / 5.0) * 5)) if light else (lambda m: m)
-        return {"phase": p["name"], "run_min": cut(p["run_min"]), "swim_min": cut(p["swim_min"]), "lifts": p["lifts"],
+        run = (b.get("run_mins") or [])[w - 1:w]   # the long run week by week (steps of 10% or less), else the phase's
+        return {"phase": p["name"], "run_min": cut(run[0] if run else p["run_min"]), "swim_min": cut(p["swim_min"]), "lifts": p["lifts"],
+                "hard": (b.get("test_week") or {}).get("hard", "") if light else p.get("hard", ""), "swim": p.get("swim", ""),
+                "hard_pace": bool(p.get("hard_pace")) and not light,   # the hard effort is run at the paces' "hard" speed
                 "note": p.get("note", ""), "light": light}
 
     out = {"start": b["start"], "weeks": total, "week": week, "targets": targets, "now": targets_of(week),
-           "sessions": b.get("sessions", {}), "rules": b.get("rules", []), "week_start": monday.isoformat(),
+           "sessions": b.get("sessions", {}), "rules": b.get("rules", []), "why": b.get("why", []), "week_start": monday.isoformat(),
            "ended": week > total, "core_of": 2 + int(targets["strength"])}
+    # Tests: before the plan starts, then in each lighter week. The 5K is read from Garmin; the others are typed on the page.
+    tests = [{"week": 0, "label": "Start"}]
+    for k in range(1, total + 1):
+        if b.get("test_week") and b.get("easy_every") and k % int(b["easy_every"]) == 0:
+            w0 = start + timedelta(days=7 * (k - 1))
+            tests.append({"week": k, "label": "Week %d" % k, "from": w0.isoformat(), "to": (w0 + timedelta(days=6)).isoformat()})
+    if b.get("test_week"):
+        out["tests"] = {"rows": tests, "items": b["test_week"].get("items", [])}
     key = os.environ.get("GARMIN_PERSONAL_API_KEY", "").strip()
     if not key:
         return dict(out, untracked="Connect Garmin to count sessions automatically.")
     try:
         since = min(monday, start) if week <= total + 4 else monday   # the whole plan so far; afterwards just this week
-        acts = garmin_get(garmin_token(key), "/activitylist-service/activities/search/activities",
-                          {"start": 0, "limit": 200, "startDate": since.isoformat(), "endDate": today.isoformat()})
+        far = min(since, today - timedelta(days=182))                 # six months, for the paces and the long-run cap
+        if week <= total + 4:
+            far = min(far, start - timedelta(days=182))               # and the six months before the plan, for its starting 5K
+        token, acts, at = garmin_token(key), [], 0
+        while True:
+            page = garmin_get(token, "/activitylist-service/activities/search/activities",
+                              {"start": at, "limit": 100, "startDate": far.isoformat(), "endDate": today.isoformat()})
+            page = page if isinstance(page, list) else []
+            acts += page
+            if len(page) < 100 or at >= 900:
+                break
+            at += 100
     except Exception as e:   # the plan itself is still worth showing
         print("  plan tracking unavailable:", type(e).__name__, file=sys.stderr)
         return dict(out, untracked="Garmin didn't answer this time, so sessions aren't counted yet.")
-    by_week = {}
-    for a in acts if isinstance(acts, list) else []:
+    by_week, runs, lifted = {}, [], ""
+    for a in acts:
         day = str(a.get("startTimeLocal") or "")[:10]
         if not re.fullmatch(r"\d{4}-\d\d-\d\d", day):
             continue
         d = datetime.strptime(day, "%Y-%m-%d").date()
+        kind = plan_kind((a.get("activityType") or {}).get("typeKey"))
+        if kind == "run":
+            runs.append((day, a))
+        if kind == "strength":
+            lifted = max(lifted, day)
+        if d < since:
+            continue
         by_week.setdefault((d - timedelta(days=d.weekday())).isoformat(), []).append(
-            (plan_kind((a.get("activityType") or {}).get("typeKey")), round((a.get("movingDuration") or a.get("duration") or 0) / 60)))
+            (kind, round((a.get("movingDuration") or a.get("duration") or 0) / 60)))
+    # Paces from the best 5K of the last six months, so they follow your fitness (and each test)
+    best = plan_best_5k(runs, (today - timedelta(days=182)).isoformat())
+    if best:
+        out["paces"] = dict(plan_paces(5000, best[0]), s=int(round(best[0])), date=best[1])
+    # The long-run cap: 10% over the longest outdoor run of the last 30 days
+    recent = [(a.get("distance") or 0, day) for day, a in runs if day >= (today - timedelta(days=30)).isoformat() and day < today.isoformat()]
+    if recent and max(recent)[0] >= 1000:
+        far_run = max(recent)
+        out["cap"] = {"km": round(far_run[0] * 1.1 / 1000.0, 1), "longest_km": round(far_run[0] / 1000.0, 1), "date": far_run[1], "days": 30, "over": 10}
+    if lifted >= (today - timedelta(days=3)).isoformat():
+        out["lifted"] = lifted          # the page suggests leaving two days before the hard run
+    for t in out.get("tests", {}).get("rows", []):
+        # the starting point is the best 5K of the six months before the plan; after that, the fastest 5K run in the test week
+        if t["week"] == 0:
+            got = plan_best_5k([r for r in runs if r[0] < b["start"]], (start - timedelta(days=182)).isoformat())
+        else:
+            got = plan_best_5k([r for r in runs if r[0] <= t["to"]], t["from"])
+        if got:
+            t["five_k"] = {"s": int(round(got[0])), "date": got[1]}
     out["this"] = plan_week(by_week.get(monday.isoformat(), []), targets, out["now"]["run_min"])
     out["history"] = []
     for k in range(1, min(week, total) + 1):
