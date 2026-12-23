@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-23T15:07+00:00",
+ "updated": "2026-12-23T16:03+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -246,11 +246,11 @@
        "new": false
       },
       {
-       "title": "Man refused credit card for $108 post-bankruptcy debt; Experian not liable",
-       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZ1JTMGI1eUp5OTBMWGRWNU01ZThSQ1FUbmQwTV85bHVHVURQM0xad2NpV09NYkpram4xY0JJd09SblltTTBkMHRiSm5FUmRWQ1hjX2oyRGNjWDduclJHYVlmVl94Q0I2cHN2S09XREdiVlV0b2M2cUFpVG5ZTm5WcVJuR0loZ2lTazhLdFRxbE9Jdi1QUy1zYjFnR01ZdldB?oc=5",
-       "source": "FlipItMoney",
+       "title": "Experian and Mitek Systems Join Forces to Advance Age Assurance for a New Era of Digital Compliance",
+       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNY0hCYm9wSG04MDg3enZBWVVPNWNoMFVaeldKbERtbG5fazkzWUZZUXE4OHoxZ3FRcnhpdXJrMWVrWThPYUVvdlBBMnFoUmJWQXdYTmlDSy03czctY1ZPeTUzWTVnVjlnVGpmUzlIdDZqMFFWU1ZacTh0aDE0MUkxREs2WTQ5YkNDcUE1Ty1HY1FlaFZnVDBsSWJZbw?oc=5",
+       "source": "Yahoo Finance",
        "summary": "",
-       "time": "2026-12-16T15:53:05+00:00",
+       "time": "2026-12-17T14:00:00+00:00",
        "outlets": 1,
        "tag": "Experian",
        "new": false
@@ -1139,6 +1139,26 @@
        "new": false
       },
       {
+       "title": "How to Communicate with Confidence in Executive Meetings",
+       "link": "https://levelupwithethanevans.substack.com/p/how-to-communicate-with-confidence",
+       "source": "Level Up Newsletter",
+       "summary": "Stop undermining your authority, command greater respect, and remain open to feedback without sacrificing conviction and gravitas",
+       "time": "2026-12-22T13:31:38+00:00",
+       "mins": 3,
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "Why Strong Candidates Fail Behavioral Interviews",
+       "link": "https://levelupwithethanevans.substack.com/p/why-strong-candidates-fail-behavioral",
+       "source": "Level Up Newsletter",
+       "summary": "And How to Fix It as a Hiring Manager and as a Candidate",
+       "time": "2026-12-17T13:31:45+00:00",
+       "mins": 12,
+       "outlets": 1,
+       "new": false
+      },
+      {
        "title": "PS26/30: Mortgage rule review – supporting first-time buyers and underserved consumers",
        "link": "https://www.fca.org.uk/publications/policy-statements/ps26-30-mortgage-rule-review-supporting-first-time-buyers-underserved-consumers",
        "source": "FCA",
@@ -1146,25 +1166,6 @@
        "time": "2026-12-17T00:09:00+00:00",
        "outlets": 1,
        "new": false
-      },
-      {
-       "title": "2026 round-up: this year in governance",
-       "link": "https://boardagenda.com/2026/12/23/2026-round-up-this-year-in-governance/",
-       "source": "Board Agenda",
-       "summary": "From AI and cyber resilience to diversity, human rights, corporate reporting and board pay, here's a look back at this year's news. The post 2026 round-up: this year in governance…",
-       "time": "2026-12-23T08:14:26+00:00",
-       "mins": 9,
-       "outlets": 1,
-       "new": false
-      },
-      {
-       "title": "Governance and the ‘bad apple’",
-       "link": "https://boardagenda.com/2026/12/23/governance-and-the-bad-apple/",
-       "source": "Board Agenda",
-       "summary": "Growth without oversight and accountability is as much a danger today as it was when Nick Leeson brought down Barings Bank. The post Governance and the ‘bad apple’ appeared first…",
-       "time": "2026-12-23T07:52:48+00:00",
-       "outlets": 1,
-       "new": true
       },
       {
        "title": "335. The four principles that multiply a leader's impact",
@@ -1510,7 +1511,7 @@
    "91% of Finance Chiefs Expect AI Agents to Boost Profits, but Trust Remains a Barrier (Financial IT)"
   ],
   "by": "headlines",
-  "made": "2026-12-23T15:07+00:00"
+  "made": "2026-12-23T16:03+00:00"
  },
  "jokes": {
   "date": "2026-12-23",
