@@ -4,6 +4,21 @@ import { Chess } from './vendor/chess.js';
 import { initReview } from './review.js';
 
 const $ = (id) => document.getElementById(id);
+
+// The service worker opens this page from its saved copy while the code comes fresh, so just after an update an old page
+// can meet new code and fail to start. If starting fails, save the current page and open it again (once a minute at most).
+let started = false;
+async function freshPage() {
+  try {
+    if (Date.now() - (+sessionStorage.getItem('chesscoach.fresh') || 0) < 60000) return;
+    sessionStorage.setItem('chesscoach.fresh', Date.now());
+    const key = location.origin + location.pathname.replace(/index\.html$/, ''), res = await fetch(key, { cache: 'no-store' });
+    if (!res.ok) return;
+    if ('caches' in window) await (await caches.open('my-news-v1')).put(key, res);   // the cache and key sw.js uses
+    location.reload();
+  } catch (e) { /* offline: leave the page as it is */ }
+}
+window.addEventListener('error', () => { if (!started) freshPage(); });
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const pct = (x) => Math.round(x * 100) + '%';
 const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
@@ -564,7 +579,8 @@ function solved(text) {
 
 /* ---------------- Start-up ---------------- */
 
-const review = initReview({ $, esc, Engine, boardHtml, endEval, idb, store, games: () => GAMES });
+let review = null;
+try { review = initReview({ $, esc, Engine, boardHtml, endEval, idb, store, games: () => GAMES }); } catch (e) { console.error(e); freshPage(); }   // loading games must work even if this can't
 function showAll() { renderReport(GAMES); renderMistakes(); renderPuzzles(); if (review) review.fillPick(); }
 // once games are loaded, the form folds to one line (it takes the whole screen on a phone)
 function showSetup(open, text) {
@@ -634,6 +650,7 @@ $('install').onclick = async () => {
   installEvent = null;
   $('install').hidden = true;
 };
+started = true;
 if ('serviceWorker' in navigator) {   // the News app's offline support covers this page too
   try {
     navigator.serviceWorker.onmessage = (e) => {   // a newer version of this page was saved in the background
