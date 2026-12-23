@@ -620,6 +620,18 @@ for (const id of ['cc', 'li']) $(id).addEventListener('keydown', (e) => { if (e.
   }
 })();
 window.chessCoachDebug = { review: () => review && review.state(), puzzles: () => PUZZLES.map((p) => ({ id: p.id, fen: p.m.fen, best: p.m.best, played: p.m.played, cat: p.cat })) };   // for the tests
+// Chess Coach can be installed as an app of its own (its manifest is separate from the News app's). Where the browser
+// offers that, show a button; it stays hidden once installed, and in browsers that only install from their own menu.
+let installEvent = null;
+window.addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); installEvent = e; $('install').hidden = false; });
+window.addEventListener('appinstalled', () => { installEvent = null; $('install').hidden = true; });
+$('install').onclick = async () => {
+  if (!installEvent) return;
+  installEvent.prompt();
+  try { await installEvent.userChoice; } catch (e) { /* closed */ }
+  installEvent = null;
+  $('install').hidden = true;
+};
 if ('serviceWorker' in navigator) {   // the News app's offline support covers this page too
   try {
     navigator.serviceWorker.onmessage = (e) => {   // a newer version of this page was saved in the background
