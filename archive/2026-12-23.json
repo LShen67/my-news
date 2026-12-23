@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-23T14:15+00:00",
+ "updated": "2026-12-23T14:27+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -188,16 +188,6 @@
        "new": false
       },
       {
-       "title": "Zable Launches New AI Driven Car Insurance Product -",
-       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPay1pYjZPUVlhcDVQVU40SmtWRUhoWEdRUjdSaUczaTg0ckthTlR5LUhhd0p6WjU5X2V2R2p5UkdUeTFsbXpjX1htMk1XMTJPVVlDaU5jcDZvVWotZ0NWb1VweXV4RTYxMnVuZnhPdXhoaUcxV2dxOUVDTTBhMHlKdjM0TjVRWHNxaFFqTTNyaVFscG8?oc=5",
-       "source": "Insurance Edge",
-       "summary": "",
-       "time": "2026-12-16T11:17:40+00:00",
-       "outlets": 2,
-       "tag": "Zable (Lendable)",
-       "new": false
-      },
-      {
        "title": "Zilch: Philip Belamant on Family Offices, the UK & IPOs",
        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1NnZPanhxdWZyWXRCQVRtX1FrZmdDUlRSRVZlSExTeWs0eXNacWJjQ042V2VBc215SmxlOGo4M2wtT0RyOWlSYWtPX1BMUV9Jd0NqQWhPeFQ2NmxqVHZRVGY3UHVVUThPY3dpUWFvVFQ?oc=5",
        "source": "Business Leader",
@@ -206,6 +196,17 @@
        "outlets": 1,
        "tag": "Zilch",
        "new": true
+      },
+      {
+       "title": "Zable Launches New AI Driven Car Insurance Product -",
+       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPay1pYjZPUVlhcDVQVU40SmtWRUhoWEdRUjdSaUczaTg0ckthTlR5LUhhd0p6WjU5X2V2R2p5UkdUeTFsbXpjX1htMk1XMTJPVVlDaU5jcDZvVWotZ0NWb1VweXV4RTYxMnVuZnhPdXhoaUcxV2dxOUVDTTBhMHlKdjM0TjVRWHNxaFFqTTNyaVFscG8?oc=5",
+       "source": "Insurance Edge",
+       "summary": "",
+       "time": "2026-12-16T11:17:40+00:00",
+       "outlets": 2,
+       "tag": "Zable (Lendable)",
+       "new": false,
+       "earlier": true
       },
       {
        "title": "Zopa Bank Research: 38% of UK Consumers Ignore Main Bank Benefits as 'Second Account' Demand Rises",
@@ -1638,9 +1639,7 @@
    ]
   }
  ],
- "kept": [
-  "Lenders"
- ],
+ "kept": [],
  "tips": {
   "claude": {
    "tip": "In Claude Code, use /clear between unrelated tasks so the next task doesn't keep paying for the previous one's conversation history.",
@@ -1661,7 +1660,7 @@
    "91% of Finance Chiefs Expect AI Agents to Boost Profits, but Trust Remains a Barrier (Financial IT)"
   ],
   "by": "headlines",
-  "made": "2026-12-23T14:15+00:00"
+  "made": "2026-12-23T14:27+00:00"
  },
  "jokes": {
   "date": "2026-12-23",
