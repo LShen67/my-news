@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-24T09:45+00:00",
+ "updated": "2026-12-24T14:17+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -31,7 +31,7 @@
        "source": "Reuters",
        "summary": "",
        "time": "2026-12-21T19:39:43+00:00",
-       "outlets": 13,
+       "outlets": 9,
        "new": false
       }
      ],
@@ -89,7 +89,7 @@
        "source": "FCA",
        "summary": "The FCA has fined Equifax Limited (Equifax) £781,000 after it gave an unregulated overseas firm access to UK consumers’ data when it should not have had access. Equifax is a…",
        "time": "2026-12-18T11:27:00+00:00",
-       "outlets": 9,
+       "outlets": 8,
        "new": false
       },
       {
@@ -168,21 +168,21 @@
        "new": false
       },
       {
-       "title": "Early Revolut backer Balderton leads deal for cyberthreat specialist Sablefell",
-       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLTZLdk8tYXBwOEt1ZEFsaU1aM0xWdDhnVTlpeTQ4V1lCLWlwWWk5U0Y5MUl5RmZVOXpvQVNQMXhNSmZESE52Qi1xTm5TRUJpV0NPS3p2cXc5dmw5RkhKWFloWnFCeTJWWkhLZ0RmWnNCcExuV0dWbFBVbHpxY01abi0xSERkSkhUdHNJYzlZUVV0RWtaLWUxODRWNVlUbXZfUlcxYzhQWUt1SmhIYUEwVk5TNWI?oc=5",
-       "source": "Sky News",
+       "title": "Revolut Sets Sights on US Consumers to Become ‘Next JPMorgan’",
+       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNT2owejNsSUI4clB4aXhHVGdqMU9KZlFNamdTa0JwUHI0TEF4ejJ3WTZIOWpVTzJQRVF0N3hsV0RGRlhGU3FNSlNLaG1McEpOTVNITHlIeXczSkRlcmdZdlR4MFAwU2hKR183bEIyaDN6dmdlQXFzTUZMdTF2blQ1a1M1OVNPdUdvaHFtbkI1QWpsY2M3Y3kyeVUwY3pOWmd5ckdXRWV3ZGNMZEVyUDVMcUlOOEFPNU0y?oc=5",
+       "source": "Bloomberg.com",
        "summary": "",
-       "time": "2026-12-17T11:56:28+00:00",
-       "outlets": 2,
+       "time": "2026-12-22T12:02:01+00:00",
+       "outlets": 1,
        "tag": "Revolut",
        "new": true
       },
       {
-       "title": "Funding Circle launches mobile app for SME finance management",
-       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZ2FKSk1SaVpLV2hJYlFLUEU4a1pvWW9OVTFBZko1TXphZmttd2tUVThWdUJrSGZPcEQ5TnA2M2hHV1hRUFF2NFdJWk5CS0t4MFk5SHloaDYwZU5sUUxMTm5FbTdxVm1mcUsyN2o4bUFzRWZEQUVjcWVDMFFZTmdqaldpTk53MjRLZU1iSHROLW1IbW0wRmtENGxYQ2M2YjVjTjhzalZEZlNBLVRTQUVSSkxtdGYtT2dQQnNr?oc=5",
-       "source": "scanx.trade",
+       "title": "FUNDING CIRCLE EXTENDS TNT SPORTS PARTNERSHIP TO BACK THE EMIRATES FA CUP AND WOMEN’S FA CUP",
+       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcXprZ2hfQ0JZNzRpb09kbW5NdjJwS0tpTlFxdkJudFRpVVBYaEVPUTVxc1B3eUtTOTdFdERNb2FOaDZKajRvQUxNbTc2UDlkRUc3M2ZXa2dkdGhUd1p6WldJT2JmZnpOYUhCVzgzcWFWdFhwV3ZjVUN1cGY4RF9VYWlSTHFfdXNBZl9fZmpoZk4ycTNOc293Y2NYT0k0UQ?oc=5",
+       "source": "WBD Sports",
        "summary": "",
-       "time": "2026-12-14T15:38:47+00:00",
+       "time": "2026-12-15T14:49:38+00:00",
        "outlets": 1,
        "older": true,
        "tag": "Funding Circle",
@@ -197,6 +197,29 @@
        "outlets": 1,
        "tag": "Zilch",
        "new": false
+      },
+      {
+       "title": "Early Revolut backer Balderton leads deal for cyberthreat specialist Sablefell",
+       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLTZLdk8tYXBwOEt1ZEFsaU1aM0xWdDhnVTlpeTQ4V1lCLWlwWWk5U0Y5MUl5RmZVOXpvQVNQMXhNSmZESE52Qi1xTm5TRUJpV0NPS3p2cXc5dmw5RkhKWFloWnFCeTJWWkhLZ0RmWnNCcExuV0dWbFBVbHpxY01abi0xSERkSkhUdHNJYzlZUVV0RWtaLWUxODRWNVlUbXZfUlcxYzhQWUt1SmhIYUEwVk5TNWI?oc=5",
+       "source": "Sky News",
+       "summary": "",
+       "time": "2026-12-17T11:56:28+00:00",
+       "outlets": 2,
+       "tag": "Revolut",
+       "new": true,
+       "earlier": true
+      },
+      {
+       "title": "Funding Circle launches mobile app for SME finance management",
+       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZ2FKSk1SaVpLV2hJYlFLUEU4a1pvWW9OVTFBZko1TXphZmttd2tUVThWdUJrSGZPcEQ5TnA2M2hHV1hRUFF2NFdJWk5CS0t4MFk5SHloaDYwZU5sUUxMTm5FbTdxVm1mcUsyN2o4bUFzRWZEQUVjcWVDMFFZTmdqaldpTk53MjRLZU1iSHROLW1IbW0wRmtENGxYQ2M2YjVjTjhzalZEZlNBLVRTQUVSSkxtdGYtT2dQQnNr?oc=5",
+       "source": "scanx.trade",
+       "summary": "",
+       "time": "2026-12-14T15:38:47+00:00",
+       "outlets": 1,
+       "older": true,
+       "tag": "Funding Circle",
+       "new": false,
+       "earlier": true
       },
       {
        "title": "Revolut Rolls Out UK Credit Cards in Bid to Broaden Offering",
@@ -363,21 +386,21 @@
     {
      "items": [
       {
+       "title": "Equifax fined for giving unregulated overseas firm access to consumer records",
+       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdl8tQjI3ZEk1Z3dQTUlHZ3BXd2YyVkRaR0lLNGF6ZmRZdEQyZjZYZFZ2S04tWkJ0OTdCMUJDeWZLbTdldDM5ZFlYWmJJdHhQOVkyQU5DY3dUSmJubzU4MUhmN25KUlRyT3Z3YkFCdGxpaFNtUndFS19LUjBzZEgxdG81emFicWVNbnJ3?oc=5",
+       "source": "London Evening Standard",
+       "summary": "",
+       "time": "2026-12-18T13:17:30+00:00",
+       "outlets": 4,
+       "new": false
+      },
+      {
        "title": "Equifax fined £781,000 by UK FCA",
        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5tTFp2N1BfQVM4aExYYmJhaEFnbHh5TWszS1k1Z04wbEVQY2hZZ3B0YWRVeGxIQUpNNFJhMk5JN2pvakV2VUQwRV9ITVdYaGlXQTZXcVZfWm5HREZXUFlQWU5ObHk3YnpEZXQ2bmpwaURDQ3ZodmdYSGhUZ190UQ?oc=5",
        "source": "FinTech Futures",
        "summary": "",
        "time": "2026-12-22T11:51:19+00:00",
        "outlets": 4,
-       "new": false
-      },
-      {
-       "title": "Equifax fined for giving unregulated overseas firm access to consumer records",
-       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaEVlc25qX2drYTFmX3JQUHo5NnNuSEJSelpTbk5JYUJHVkJla3p6THZ5aGdtem5HZUQxMllxRzJHaG1lemVTXzhab3RNVDFVY3FvSjNXNkVkTFFNVjVGZEpxem5wOTdqZTBxWFBqTXYwTWw4VTVjX0h1cThOVmtVZEtTcHdqajhSTkFrNXNSU09YOWdzTFE?oc=5",
-       "source": "The Independent",
-       "summary": "",
-       "time": "2026-12-18T13:16:00+00:00",
-       "outlets": 3,
        "new": false
       },
       {
@@ -405,6 +428,15 @@
        "new": false
       },
       {
+       "title": "Who Holds the Keys? HSBC Bars AI Agents as Wise and Open Banking Draw Up House Rules",
+       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNDVBQl92WDh2SmIza2JkUHhjR3NnQTFaT1NYVHJmY1lhc2tMenpUeGtOSnd5bFFCNEFmWGZPYUtnSzU4bVpOeTlGeENGOHF4Wk1yWEUzZHVPal9kV2VXbk4zMHhhQTBqcFljbWJ3ZG9sX2E3eUpDSmZjbURjUWszQ21tb1AwbzFGbzdSMUVfWlY1Z1lUbGc?oc=5",
+       "source": "FinanceX Magazine",
+       "summary": "",
+       "time": "2026-12-24T09:29:52+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "United Airlines Is Working To Let You ‘Pay By Bank’ To Buy Tickets",
        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOFFlb2pxQlZPUjctSzdQTFZ2bEpSQ1lzUmJuQWVrRTdsVHhzRUJBNHZhSXYzS2NGN1VncnBaRlpmTGxsbW9lNVJfODZCYUlfeFZrMVlwM29mOG9GLVpCTjUyLVRsdXFQaF9yemJtWFVEai00ejJhUlJacTBuV2F5OEFfSklDbVRMb0VQM3F4WUJ5RFlsRzVkNQ?oc=5",
        "source": "View from the Wing",
@@ -420,7 +452,8 @@
        "summary": "",
        "time": "2026-12-18T09:37:45+00:00",
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       },
       {
        "title": "Manx Financial Group Targets Further Growth Through Open Banking Expansion, Shore Capital",
@@ -577,6 +610,12 @@
        "title": "Elland Road Defeat | Leeds United 3-0 Fulham | Premier League Highlights",
        "link": "https://www.youtube.com/watch?v=K-weAYcH-NY",
        "time": "2026-12-19T22:58:19+00:00",
+       "channel": "Fulham FC"
+      },
+      {
+       "title": "Smith Rowe and Larsson Back in Contention | Álvaro Arbeloa Press Conference | Fulham v Brighton",
+       "link": "https://www.youtube.com/watch?v=GVmjtQt1aKU",
+       "time": "2026-12-24T12:33:37+00:00",
        "channel": "Fulham FC"
       }
      ],
@@ -1239,22 +1278,21 @@
        "new": false
       },
       {
-       "title": "How to Communicate with Confidence in Executive Meetings",
-       "link": "https://levelupwithethanevans.substack.com/p/how-to-communicate-with-confidence",
-       "source": "Level Up Newsletter",
-       "summary": "Stop undermining your authority, command greater respect, and remain open to feedback without sacrificing conviction and gravitas",
-       "time": "2026-12-22T13:31:38+00:00",
-       "mins": 3,
+       "title": "2026 round-up: this year in governance",
+       "link": "https://boardagenda.com/2026/12/23/2026-round-up-this-year-in-governance/",
+       "source": "Board Agenda",
+       "summary": "From AI and cyber resilience to diversity, human rights, corporate reporting and board pay, here's a look back at this year's news. The post 2026 round-up: this year in governance…",
+       "time": "2026-12-23T08:14:26+00:00",
+       "mins": 9,
        "outlets": 1,
        "new": false
       },
       {
-       "title": "Why Strong Candidates Fail Behavioral Interviews",
-       "link": "https://levelupwithethanevans.substack.com/p/why-strong-candidates-fail-behavioral",
-       "source": "Level Up Newsletter",
-       "summary": "And How to Fix It as a Hiring Manager and as a Candidate",
-       "time": "2026-12-17T13:31:45+00:00",
-       "mins": 12,
+       "title": "Governance and the ‘bad apple’",
+       "link": "https://boardagenda.com/2026/12/23/governance-and-the-bad-apple/",
+       "source": "Board Agenda",
+       "summary": "Growth without oversight and accountability is as much a danger today as it was when Nick Leeson brought down Barings Bank. The post Governance and the ‘bad apple’ appeared first…",
+       "time": "2026-12-23T07:52:48+00:00",
        "outlets": 1,
        "new": false
       },
@@ -1281,22 +1319,23 @@
        "new": false
       },
       {
-       "title": "2026 round-up: this year in governance",
-       "link": "https://boardagenda.com/2026/12/23/2026-round-up-this-year-in-governance/",
-       "source": "Board Agenda",
-       "summary": "From AI and cyber resilience to diversity, human rights, corporate reporting and board pay, here's a look back at this year's news. The post 2026 round-up: this year in governance…",
-       "time": "2026-12-23T08:14:26+00:00",
-       "mins": 9,
+       "title": "How to Communicate with Confidence in Executive Meetings",
+       "link": "https://levelupwithethanevans.substack.com/p/how-to-communicate-with-confidence",
+       "source": "Level Up Newsletter",
+       "summary": "Stop undermining your authority, command greater respect, and remain open to feedback without sacrificing conviction and gravitas",
+       "time": "2026-12-22T13:31:38+00:00",
+       "mins": 3,
        "outlets": 1,
        "new": false,
        "earlier": true
       },
       {
-       "title": "Governance and the ‘bad apple’",
-       "link": "https://boardagenda.com/2026/12/23/governance-and-the-bad-apple/",
-       "source": "Board Agenda",
-       "summary": "Growth without oversight and accountability is as much a danger today as it was when Nick Leeson brought down Barings Bank. The post Governance and the ‘bad apple’ appeared first…",
-       "time": "2026-12-23T07:52:48+00:00",
+       "title": "Why Strong Candidates Fail Behavioral Interviews",
+       "link": "https://levelupwithethanevans.substack.com/p/why-strong-candidates-fail-behavioral",
+       "source": "Level Up Newsletter",
+       "summary": "And How to Fix It as a Hiring Manager and as a Candidate",
+       "time": "2026-12-17T13:31:45+00:00",
+       "mins": 12,
        "outlets": 1,
        "new": false,
        "earlier": true
@@ -1618,12 +1657,12 @@
   "bullets": [
    "FCA fines Equifax £781,000 over failures to protect consumer credit data (FCA)",
    "Equifax fined £781,000 by UK FCA (FinTech Futures)",
-   "Early Revolut backer Balderton leads deal for cyberthreat specialist Sablefell (Sky News)",
    "Motor Finance Redress Scheme abandoned: Where does the FCA’s U-turn leave lenders? (Addleshaw Goddard)",
-   "Zable Launches New AI Driven Car Insurance Product - (Insurance Edge)"
+   "Zable Launches New AI Driven Car Insurance Product - (Insurance Edge)",
+   "Compare the Market axing customer perks from January 16 with customers warned (Birmingham Live)"
   ],
   "by": "headlines",
-  "made": "2026-12-24T09:45+00:00"
+  "made": "2026-12-24T14:17+00:00"
  },
  "jokes": {
   "date": "2026-12-24",
