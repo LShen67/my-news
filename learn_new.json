@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23",
+ "checked": "2026-12-24",
  "seen": {
   "https://academy.claude.com/courses/ai-capabilities-and-limitations": {
    "found": "",
@@ -599,7 +599,7 @@
    "source": "Claude on YouTube · Building with Claude",
    "title": "Hill climbing with Claude Code",
    "video": true,
-   "views": 482485
+   "views": 485940
   },
   {
    "date": "2026-12-10",
@@ -608,7 +608,7 @@
    "source": "Claude on YouTube · Building with Claude",
    "title": "Claude Code Review, explained",
    "video": true,
-   "views": 710635
+   "views": 712871
   },
   {
    "date": "2026-12-21",
@@ -617,7 +617,7 @@
    "source": "Claude on YouTube",
    "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
    "video": true,
-   "views": 87901
+   "views": 109065
   },
   {
    "date": "2026-12-19",
@@ -626,7 +626,7 @@
    "source": "Claude on YouTube",
    "title": "Everything new in Claude this month",
    "video": true,
-   "views": 267272
+   "views": 277125
   },
   {
    "date": "2026-12-16",
@@ -635,7 +635,7 @@
    "source": "Claude on YouTube",
    "title": "A day with Claude Duet",
    "video": true,
-   "views": 21835
+   "views": 22733
   },
   {
    "date": "2026-12-15",
@@ -644,7 +644,7 @@
    "source": "Claude on YouTube",
    "title": "Hill climbing with Claude Code",
    "video": true,
-   "views": 482485
+   "views": 485940
   },
   {
    "date": "2026-12-14",
@@ -653,7 +653,7 @@
    "source": "Claude on YouTube",
    "title": "How Harvey counts on Claude to reason like a lawyer",
    "video": true,
-   "views": 160894
+   "views": 161762
   },
   {
    "date": "2026-12-17",
@@ -662,7 +662,7 @@
    "source": "Anthropic on YouTube",
    "title": "Introducing Claude Conjectures",
    "video": true,
-   "views": 280227
+   "views": 284188
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "conf": "{\"name\": \"\\ud83d\\udcac Morgan Housel\", \"new_days\": 7, \"type\": \"housel\"}|v2",
  "authors": {
   "https://collabfund.com/blog/valuable-things-compound/": "Ted Lamade",
@@ -25,14 +25,14 @@
  "block": {
   "quotes": [
    {
-    "text": "Irrational trends rarely follow rational timelines. Unsustainable things can last longer than you think.",
-    "post": "A Few Short Stories",
-    "link": "https://collabfund.com/blog/a-few-short-stories/",
-    "date": "2025-04-24",
+    "text": "The best way to deal with uncertainty without hiding in a bunker is to save like a pessimist and invest like an optimist.",
+    "post": "A Few Beliefs",
+    "link": "https://collabfund.com/blog/a-few-beliefs/",
+    "date": "2022-05-09",
     "new": false
    }
   ],
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "total": 35
  }
 }
