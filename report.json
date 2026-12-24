@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-24T20:34+00:00",
+ "updated": "2026-12-24T20:49+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -265,21 +265,21 @@
     {
      "items": [
       {
-       "title": "Equifax fined for giving unregulated overseas firm access to consumer records",
-       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdl8tQjI3ZEk1Z3dQTUlHZ3BXd2YyVkRaR0lLNGF6ZmRZdEQyZjZYZFZ2S04tWkJ0OTdCMUJDeWZLbTdldDM5ZFlYWmJJdHhQOVkyQU5DY3dUSmJubzU4MUhmN25KUlRyT3Z3YkFCdGxpaFNtUndFS19LUjBzZEgxdG81emFicWVNbnJ3?oc=5",
-       "source": "London Evening Standard",
-       "summary": "",
-       "time": "2026-12-18T13:17:30+00:00",
-       "outlets": 4,
-       "new": false
-      },
-      {
        "title": "Equifax fined £781,000 by UK FCA",
        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5tTFp2N1BfQVM4aExYYmJhaEFnbHh5TWszS1k1Z04wbEVQY2hZZ3B0YWRVeGxIQUpNNFJhMk5JN2pvakV2VUQwRV9ITVdYaGlXQTZXcVZfWm5HREZXUFlQWU5ObHk3YnpEZXQ2bmpwaURDQ3ZodmdYSGhUZ190UQ?oc=5",
        "source": "FinTech Futures",
        "summary": "",
        "time": "2026-12-22T11:51:19+00:00",
        "outlets": 4,
+       "new": false
+      },
+      {
+       "title": "Equifax fined for giving unregulated overseas firm access to consumer records",
+       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdl8tQjI3ZEk1Z3dQTUlHZ3BXd2YyVkRaR0lLNGF6ZmRZdEQyZjZYZFZ2S04tWkJ0OTdCMUJDeWZLbTdldDM5ZFlYWmJJdHhQOVkyQU5DY3dUSmJubzU4MUhmN25KUlRyT3Z3YkFCdGxpaFNtUndFS19LUjBzZEgxdG81emFicWVNbnJ3?oc=5",
+       "source": "London Evening Standard",
+       "summary": "",
+       "time": "2026-12-18T13:17:30+00:00",
+       "outlets": 3,
        "new": false
       },
       {
@@ -1499,7 +1499,7 @@
    "Compare the Market axing customer perks from January 16 with customers warned (Birmingham Live)"
   ],
   "by": "headlines",
-  "made": "2026-12-24T20:34+00:00"
+  "made": "2026-12-24T20:49+00:00"
  },
  "jokes": {
   "date": "2026-12-24",
