@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-25T01:41+00:00",
+ "updated": "2026-12-25T06:20+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -31,7 +31,7 @@
        "source": "Reuters",
        "summary": "",
        "time": "2026-12-21T19:39:43+00:00",
-       "outlets": 10,
+       "outlets": 11,
        "new": false
       }
      ],
@@ -92,13 +92,23 @@
        "new": true
       },
       {
+       "title": "UK government borrows less than expected in November",
+       "link": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News",
+       "summary": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
+       "time": "2026-12-22T10:32:49+00:00",
+       "outlets": 1,
+       "new": false
+      },
+      {
        "title": "Motor Finance Redress Scheme abandoned: Where does the FCA’s U-turn leave lenders?",
        "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOYVM2ZE9va00yVEpwWXVUUXl6TW1zaGpyc1pBQldxbS15cUdoUkNIYzJIQWQ1TFFUakZKSGswTzE3ZHA3S0cta1ByYTBDOWtOWklVZUZmOUo5RmRvSExydXQ3cWVTVnBtT1pURzRKTnh1MW1kVy1lLUMwSjZSNC03d0F5RUFnd2tuOVdyZm95QmtEb01PblQwX1EtNjhUS3VySkFBLWlOb3Q2ZVZKSWlvb21WWUJSSm03WDJja3BiclVUTEhEckV2anM5QmZUZ2RNR0lfWVVVdkY0YVdYWUs3RXpqa1BxMFl0UEx0aERqV0U4c0Z0Z1pPV0JYSVJoMGt6SWE1RUQ5ZUo3Qkh0V1BNeXN3X3ZHc21mZVBobnI1NkMyVktFeERDc2EwSWV0VldLeU16dEcydnFvbXR4TXBnY1d0cldEWFQy?oc=5",
        "source": "Addleshaw Goddard",
        "summary": "",
        "time": "2026-12-21T15:36:23+00:00",
        "outlets": 2,
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "Regulation & consumer credit",
@@ -226,15 +236,15 @@
     {
      "items": [
       {
-       "title": "Homeowners coming off fixes in Jan could be £308 a month worse off: MoneySuperMarket",
-       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPa2pCcGlBZ0E1Sml1TngyRjhLOXRiQWdvbEFGMEtXRTMzdEdmVEtHRjJlbXhqaGNZeFFNTlAyMEpOaWRYT1NXbzE5M2l5S0QyR21RVXU5UzZIZENtZl9GdWpoaWowNVBrUXBscExLTnZxOWVBQnZNdmNFMHZuSng3MEU0VFZReUpYRXVJREU3ekpJSGVkVFdudUlQOW9sZ1V6NmJ5UVJ0YXBrRkwya0hERzBqZDJjMF9zQ0NVek1zdW8?oc=5",
-       "source": "Mortgage Strategy",
+       "title": "MONY Group: a 5.4% dividend yield could boost your income portfolio",
+       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4xUXFMekE1NHJMZDFvSTIwNlhSRFFhejBVcmZEZ2x6blVUWVlCVnRmUERyenZMYkJKNmtOZkU0ajRKdjYyZ01vT3dEb2lFWGdKVVhycVRQS1NPaEJKUl85MEtHMUV4M1dLZWtReWVyRWowYXREdXYzMFBlZGw?oc=5",
+       "source": "Yahoo Finance UK",
        "summary": "",
-       "time": "2026-12-17T14:46:54+00:00",
+       "time": "2026-12-13T08:00:00+00:00",
        "outlets": 1,
        "older": true,
        "tag": "MONY Group",
-       "new": false
+       "new": true
       },
       {
        "title": "Man refused credit card for $108 post-bankruptcy debt; Experian not liable",
@@ -256,6 +266,18 @@
        "outlets": 2,
        "tag": "Compare the Market",
        "new": false
+      },
+      {
+       "title": "Homeowners coming off fixes in Jan could be £308 a month worse off: MoneySuperMarket",
+       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPa2pCcGlBZ0E1Sml1TngyRjhLOXRiQWdvbEFGMEtXRTMzdEdmVEtHRjJlbXhqaGNZeFFNTlAyMEpOaWRYT1NXbzE5M2l5S0QyR21RVXU5UzZIZENtZl9GdWpoaWowNVBrUXBscExLTnZxOWVBQnZNdmNFMHZuSng3MEU0VFZReUpYRXVJREU3ekpJSGVkVFdudUlQOW9sZ1V6NmJ5UVJ0YXBrRkwya0hERzBqZDJjMF9zQ0NVek1zdW8?oc=5",
+       "source": "Mortgage Strategy",
+       "summary": "",
+       "time": "2026-12-17T14:46:54+00:00",
+       "outlets": 1,
+       "older": true,
+       "tag": "MONY Group",
+       "new": false,
+       "earlier": true
       }
      ],
      "note": "No news in the last 14 days for: ClearScore",
@@ -298,6 +320,15 @@
     {
      "items": [
       {
+       "title": "iGaming Leaders Sceptical of Pay by Bank Adoption Compared to Other Digital Sectors",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZVFwa2ZTdEppN2ZtSVBESVVRWkFxLVNia09uLTVjeUhXSHQxUldwR0NtdzBMUFlTeHpZLTlDQ0NKclBHd0haZDJLQU94ZHYybXNVcDVaQ1dpVTBNbXF3UUVKZTkxbHEzam9MZEkxNFpTTksyQy1iT0tvRXVLVlU0Ni1RLXl5TER3MzdpYk5fWnU0NUM5SWNzVVVUU3Jab1BQT01vUDBKX0NxM1Q5VTkyVE5YWQ?oc=5",
+       "source": "FF News",
+       "summary": "",
+       "time": "2026-12-18T10:11:45+00:00",
+       "outlets": 2,
+       "new": false
+      },
+      {
        "title": "Insight: Since 2018, UK Open Banking has connected the data. In 2027, AI will unlock its value.",
        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQb1ZEc0g5aTFTYUMyNkE1S29FWk9IdXhyWlBscF9uS013NWtaaXMxaklpb0lMS1pfVEZ5UHVvM1pqenBkN2ZRRDU2NEpGNEt0UURjSEdWcDNMeUhnNFNrTWFfUV9kNmRjZEZhZUQ2TWk4U21WWm45RnZvSUZZN3Q2NUhLdWpJNElNNXc3OGJKY3V4aDdtZzl5Y3M4N3F0SVJZYjhmcUJnM3hqclJBcnNYNVhjVE9FNC0zal9hX1VCV3p4dEdFSExIVG4yaV8?oc=5",
        "source": "Open Banking Expo",
@@ -311,7 +342,7 @@
        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNDVBQl92WDh2SmIza2JkUHhjR3NnQTFaT1NYVHJmY1lhc2tMenpUeGtOSnd5bFFCNEFmWGZPYUtnSzU4bVpOeTlGeENGOHF4Wk1yWEUzZHVPal9kV2VXbk4zMHhhQTBqcFljbWJ3ZG9sX2E3eUpDSmZjbURjUWszQ21tb1AwbzFGbzdSMUVfWlY1Z1lUbGc?oc=5",
        "source": "FinanceX Magazine",
        "summary": "",
-       "time": "2026-12-24T09:32:54+00:00",
+       "time": "2026-12-24T16:25:49+00:00",
        "outlets": 1,
        "new": false
       },
@@ -322,7 +353,8 @@
        "summary": "",
        "time": "2026-12-21T12:04:58+00:00",
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "Open banking",
@@ -463,26 +495,6 @@
      "last": {
       "text": "Last: Leeds 3–0 Fulham (Lost)",
       "date": "2026-12-19"
-     },
-     "videos": [
-      {
-       "title": "Elland Road Defeat | Leeds United 3-0 Fulham | Premier League Highlights",
-       "link": "https://www.youtube.com/watch?v=K-weAYcH-NY",
-       "time": "2026-12-19T22:58:19+00:00",
-       "channel": "Fulham FC"
-      },
-      {
-       "title": "Smith Rowe and Larsson Back in Contention | Álvaro Arbeloa Press Conference | Fulham v Brighton",
-       "link": "https://www.youtube.com/watch?v=GVmjtQt1aKU",
-       "time": "2026-12-24T12:33:37+00:00",
-       "channel": "Fulham FC"
-      }
-     ],
-     "video": {
-      "title": "Elland Road Defeat | Leeds United 3-0 Fulham | Premier League Highlights",
-      "link": "https://www.youtube.com/watch?v=K-weAYcH-NY",
-      "time": "2026-12-19T22:58:19+00:00",
-      "channel": "Fulham FC"
      },
      "name": "Fulham (men's team)",
      "type": "feed"
@@ -1496,10 +1508,10 @@
    "Equifax fined £781,000 by UK FCA (FinTech Futures)",
    "FCA opens investigation into Own Gold Global Limited (FCA)",
    "Cyber attacks in UK finance hit record as AI fuels ‘relentless’ hacks (Financial Times)",
-   "Motor Finance Redress Scheme abandoned: Where does the FCA’s U-turn leave lenders? (Addleshaw Goddard)"
+   "Zable Launches New AI Driven Car Insurance Product - (Insurance Edge)"
   ],
   "by": "headlines",
-  "made": "2026-12-25T01:41+00:00"
+  "made": "2026-12-25T06:20+00:00"
  },
  "jokes": {
   "date": "2026-12-25",
