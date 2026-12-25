@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-25T14:14+00:00",
+ "updated": "2026-12-25T14:21+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -180,16 +180,6 @@
        "new": false
       },
       {
-       "title": "A&O Shearman advises Morgan Stanley on Abound’s first public securitisation",
-       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbkZlQWhULV9ETGw1UndWZHhqRnQyQUFzVWVtckVuQjhkRUk5OVpTWF9sa3NhYWZyNl9ZUmxmRkhWTElqQ1FHNlJOWHlXX3V6azNxYTNkazczSGFlZUhBNDJtbWtTb0NTdGM4OUU0WEVhc09qLTZHYVNhczJZTm9fYkk2UWlGZWI4WEc4djhTTjY5RDV5eHFtYkp0eS1yV0E3dk9scWhkeHV1OW1u?oc=5",
-       "source": "A&O Shearman",
-       "summary": "",
-       "time": "2026-12-22T11:33:13+00:00",
-       "outlets": 1,
-       "tag": "Abound",
-       "new": false
-      },
-      {
        "title": "Consumer finance platform Zilch picks banks to lead £2bn London float",
        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdm1HSXFKbjhvbGcwNWdqVHk0akpaQjk2T0VvMFozbXB0YlJmM1pKcG1zNTZQaU03eTN6UUwtSDYzRjZVRENYQkVxbnJwQUlOX1ZiR2J3dWV1QkpGOWs2U0pYSTN1UDMyRXdnWDlaanpIcXpBXzNDYXV5aURVOVZIUXlfV0JTVjQwVHd2WjQzLUJieUdOVHhyRlNwV29RRHhCN0NiWFVFTQ?oc=5",
        "source": "Sky News",
@@ -199,6 +189,17 @@
        "older": true,
        "tag": "Zilch",
        "new": false
+      },
+      {
+       "title": "A&O Shearman advises Morgan Stanley on Abound’s first public securitisation",
+       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbkZlQWhULV9ETGw1UndWZHhqRnQyQUFzVWVtckVuQjhkRUk5OVpTWF9sa3NhYWZyNl9ZUmxmRkhWTElqQ1FHNlJOWHlXX3V6azNxYTNkazczSGFlZUhBNDJtbWtTb0NTdGM4OUU0WEVhc09qLTZHYVNhczJZTm9fYkk2UWlGZWI4WEc4djhTTjY5RDV5eHFtYkp0eS1yV0E3dk9scWhkeHV1OW1u?oc=5",
+       "source": "A&O Shearman",
+       "summary": "",
+       "time": "2026-12-22T11:33:13+00:00",
+       "outlets": 1,
+       "tag": "Abound",
+       "new": false,
+       "earlier": true
       },
       {
        "title": "Zilch: Philip Belamant on Family Offices, the UK & IPOs",
@@ -1213,25 +1214,6 @@
        "new": false
       },
       {
-       "title": "2026 round-up: this year in governance",
-       "link": "https://boardagenda.com/2026/12/23/2026-round-up-this-year-in-governance/",
-       "source": "Board Agenda",
-       "summary": "From AI and cyber resilience to diversity, human rights, corporate reporting and board pay, here's a look back at this year's news. The post 2026 round-up: this year in governance…",
-       "time": "2026-12-23T08:14:26+00:00",
-       "mins": 9,
-       "outlets": 1,
-       "new": false
-      },
-      {
-       "title": "Governance and the ‘bad apple’",
-       "link": "https://boardagenda.com/2026/12/23/governance-and-the-bad-apple/",
-       "source": "Board Agenda",
-       "summary": "Growth without oversight and accountability is as much a danger today as it was when Nick Leeson brought down Barings Bank. The post Governance and the ‘bad apple’ appeared first…",
-       "time": "2026-12-23T07:52:48+00:00",
-       "outlets": 1,
-       "new": false
-      },
-      {
        "title": "335. The four principles that multiply a leader's impact",
        "link": "https://omny.fm/shows/inside-the-strategy-room/335-the-four-principles-that-multiply-a-leaders-impact",
        "source": "Inside the Strategy Room",
@@ -1252,6 +1234,27 @@
        "outlets": 1,
        "pocketcasts": "https://pca.st/itunes/458827716",
        "new": false
+      },
+      {
+       "title": "2026 round-up: this year in governance",
+       "link": "https://boardagenda.com/2026/12/23/2026-round-up-this-year-in-governance/",
+       "source": "Board Agenda",
+       "summary": "From AI and cyber resilience to diversity, human rights, corporate reporting and board pay, here's a look back at this year's news. The post 2026 round-up: this year in governance…",
+       "time": "2026-12-23T08:14:26+00:00",
+       "mins": 9,
+       "outlets": 1,
+       "new": false,
+       "earlier": true
+      },
+      {
+       "title": "Governance and the ‘bad apple’",
+       "link": "https://boardagenda.com/2026/12/23/governance-and-the-bad-apple/",
+       "source": "Board Agenda",
+       "summary": "Growth without oversight and accountability is as much a danger today as it was when Nick Leeson brought down Barings Bank. The post Governance and the ‘bad apple’ appeared first…",
+       "time": "2026-12-23T07:52:48+00:00",
+       "outlets": 1,
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "🆕 New this week",
@@ -1554,9 +1557,7 @@
    ]
   }
  ],
- "kept": [
-  "Lenders"
- ],
+ "kept": [],
  "tips": {
   "claude": {
    "tip": "In Claude Code, not sure exactly what you want yet? Ask Claude to interview you with questions until it could write the spec for you.",
@@ -1577,7 +1578,7 @@
    "iGaming Leaders Sceptical of Pay by Bank Adoption Compared to Other Digital Sectors (FF News)"
   ],
   "by": "headlines",
-  "made": "2026-12-25T14:14+00:00"
+  "made": "2026-12-25T14:21+00:00"
  },
  "jokes": {
   "date": "2026-12-25",
