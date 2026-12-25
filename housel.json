@@ -1,5 +1,5 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "conf": "{\"name\": \"\\ud83d\\udcac Morgan Housel\", \"new_days\": 7, \"type\": \"housel\"}|v2",
  "authors": {
   "https://collabfund.com/blog/valuable-things-compound/": "Ted Lamade",
@@ -25,14 +25,14 @@
  "block": {
   "quotes": [
    {
-    "text": "The best way to deal with uncertainty without hiding in a bunker is to save like a pessimist and invest like an optimist.",
-    "post": "A Few Beliefs",
-    "link": "https://collabfund.com/blog/a-few-beliefs/",
-    "date": "2022-05-09",
+    "text": "If your expectations grow faster than your income you’ll never be happy with your money no matter how much you accumulate.",
+    "post": "Little Rules About Big Things",
+    "link": "https://collabfund.com/blog/little-rules-about-big-things/",
+    "date": "2025-08-13",
     "new": false
    }
   ],
-  "checked": "2026-12-24",
+  "checked": "2026-12-25",
   "total": 35
  }
 }
