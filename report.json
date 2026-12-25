@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-25T14:21+00:00",
+ "updated": "2026-12-25T14:40+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -1130,6 +1130,25 @@
        "new": false
       },
       {
+       "title": "2026 round-up: this year in governance",
+       "link": "https://boardagenda.com/2026/12/23/2026-round-up-this-year-in-governance/",
+       "source": "Board Agenda",
+       "summary": "From AI and cyber resilience to diversity, human rights, corporate reporting and board pay, here's a look back at this year's news. The post 2026 round-up: this year in governance…",
+       "time": "2026-12-23T08:14:26+00:00",
+       "mins": 9,
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "Governance and the ‘bad apple’",
+       "link": "https://boardagenda.com/2026/12/23/governance-and-the-bad-apple/",
+       "source": "Board Agenda",
+       "summary": "Growth without oversight and accountability is as much a danger today as it was when Nick Leeson brought down Barings Bank. The post Governance and the ‘bad apple’ appeared first…",
+       "time": "2026-12-23T07:52:48+00:00",
+       "outlets": 1,
+       "new": false
+      },
+      {
        "title": "335. The four principles that multiply a leader's impact",
        "link": "https://omny.fm/shows/inside-the-strategy-room/335-the-four-principles-that-multiply-a-leaders-impact",
        "source": "Inside the Strategy Room",
@@ -1473,7 +1492,7 @@
    "iGaming Leaders Sceptical of Pay by Bank Adoption Compared to Other Digital Sectors (FF News)"
   ],
   "by": "headlines",
-  "made": "2026-12-25T14:21+00:00"
+  "made": "2026-12-25T14:40+00:00"
  },
  "jokes": {
   "date": "2026-12-25",
