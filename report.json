@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-25T15:04+00:00",
+ "updated": "2026-12-25T20:30+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -31,7 +31,7 @@
        "source": "Reuters",
        "summary": "",
        "time": "2026-12-21T19:39:43+00:00",
-       "outlets": 11,
+       "outlets": 10,
        "new": false
       }
      ],
@@ -160,6 +160,16 @@
        "new": false
       },
       {
+       "title": "A&O Shearman advises Morgan Stanley on Abound’s first public securitisation",
+       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbkZlQWhULV9ETGw1UndWZHhqRnQyQUFzVWVtckVuQjhkRUk5OVpTWF9sa3NhYWZyNl9ZUmxmRkhWTElqQ1FHNlJOWHlXX3V6azNxYTNkazczSGFlZUhBNDJtbWtTb0NTdGM4OUU0WEVhc09qLTZHYVNhczJZTm9fYkk2UWlGZWI4WEc4djhTTjY5RDV5eHFtYkp0eS1yV0E3dk9scWhkeHV1OW1u?oc=5",
+       "source": "A&O Shearman",
+       "summary": "",
+       "time": "2026-12-22T11:33:13+00:00",
+       "outlets": 1,
+       "tag": "Abound",
+       "new": false
+      },
+      {
        "title": "Consumer finance platform Zilch picks banks to lead £2bn London float",
        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdm1HSXFKbjhvbGcwNWdqVHk0akpaQjk2T0VvMFozbXB0YlJmM1pKcG1zNTZQaU03eTN6UUwtSDYzRjZVRENYQkVxbnJwQUlOX1ZiR2J3dWV1QkpGOWs2U0pYSTN1UDMyRXdnWDlaanpIcXpBXzNDYXV5aURVOVZIUXlfV0JTVjQwVHd2WjQzLUJieUdOVHhyRlNwV29RRHhCN0NiWFVFTQ?oc=5",
        "source": "Sky News",
@@ -167,6 +177,16 @@
        "time": "2026-12-16T10:22:55+00:00",
        "outlets": 1,
        "older": true,
+       "tag": "Zilch",
+       "new": false
+      },
+      {
+       "title": "Zilch: Philip Belamant on Family Offices, the UK & IPOs",
+       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1NnZPanhxdWZyWXRCQVRtX1FrZmdDUlRSRVZlSExTeWs0eXNacWJjQ042V2VBc215SmxlOGo4M2wtT0RyOWlSYWtPX1BMUV9Jd0NqQWhPeFQ2NmxqVHZRVGY3UHVVUThPY3dpUWFvVFQ?oc=5",
+       "source": "Business Leader",
+       "summary": "",
+       "time": "2026-12-22T16:54:37+00:00",
+       "outlets": 1,
        "tag": "Zilch",
        "new": false
       }
@@ -248,6 +268,17 @@
        "outlets": 2,
        "tag": "Compare the Market",
        "new": false
+      },
+      {
+       "title": "Homeowners coming off fixes in Jan could be £308 a month worse off: MoneySuperMarket",
+       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPa2pCcGlBZ0E1Sml1TngyRjhLOXRiQWdvbEFGMEtXRTMzdEdmVEtHRjJlbXhqaGNZeFFNTlAyMEpOaWRYT1NXbzE5M2l5S0QyR21RVXU5UzZIZENtZl9GdWpoaWowNVBrUXBscExLTnZxOWVBQnZNdmNFMHZuSng3MEU0VFZReUpYRXVJREU3ekpJSGVkVFdudUlQOW9sZ1V6NmJ5UVJ0YXBrRkwya0hERzBqZDJjMF9zQ0NVek1zdW8?oc=5",
+       "source": "Mortgage Strategy",
+       "summary": "",
+       "time": "2026-12-17T14:46:54+00:00",
+       "outlets": 1,
+       "older": true,
+       "tag": "MONY Group",
+       "new": false
       }
      ],
      "note": "No news in the last 14 days for: ClearScore",
@@ -256,15 +287,6 @@
     },
     {
      "items": [
-      {
-       "title": "Equifax fined £781,000 after being tricked into sharing UK data",
-       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQM0dlYnJVQV92NG1lMUdyV3A4WG9UYzlSWkk5czF1clo4UTU2SVJmb2h5SnJfdHRlMG1kdG9uYzNrUkh0am5wMFh6eGgyT01OTmFFMHBlNzhWZE9WY3JHVktrZC1HNmQ1LWtiY3BEbDFUQTBCNjZUM0RfWnZhbnlVaXJUOHNRM3hGUER0dEZOSE41T0JiemE3eVVBXzQ4cVNWbXJhQ1NEQUZGMC1QLUMtRlNhaUItTkdTMWNNMW13RVNmZDEwdGlyXzBSOA?oc=5",
-       "source": "The Times",
-       "summary": "",
-       "time": "2026-12-18T16:32:57+00:00",
-       "outlets": 1,
-       "new": false
-      },
       {
        "title": "Equifax fined £781,000 after overseas firm accessed UK data",
        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdjQzbklxWVB0RkpPV19LMVhHUGpTNnhONHIwS2xLMTJfVmtVaEVzLUREWjdDMkY1MU1ud3YtYmtnQ29WRHV3SGhRZzl2ci1Yel9NRlNqQnVFN1JpVHhlV1otWlBlZmxrYmlPLUsyVDF6V21tT2hCZXV3d3V2aEdpakM4NnVIS3N4TVFEaDBwc1BNUVkzd0g0?oc=5",
@@ -282,6 +304,33 @@
        "time": "2026-12-23T13:17:00+00:00",
        "outlets": 1,
        "new": true
+      },
+      {
+       "title": "Credit Agency Equifax Fined £781,000 by FCA",
+       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVmw3Snoyand0WEVaNmtlTTJGeXRnYzNuSVhQNEpPdHN4U2xQWnpHbVRSb09JZkE5cDdlNHNoTW8xNzdHLUJtcDlGYmRrT3VNZEczVWh2Z1NlcHRiVzRTX2F5b1lrQzYxdWljU1hndC1YNzZlRTFKWTZ1ZTZxYmVnWUVUWTQ?oc=5",
+       "source": "LeapRate",
+       "summary": "",
+       "time": "2026-12-21T17:00:09+00:00",
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "Equifax fined £781,000 after being tricked into sharing UK data",
+       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQM0dlYnJVQV92NG1lMUdyV3A4WG9UYzlSWkk5czF1clo4UTU2SVJmb2h5SnJfdHRlMG1kdG9uYzNrUkh0am5wMFh6eGgyT01OTmFFMHBlNzhWZE9WY3JHVktrZC1HNmQ1LWtiY3BEbDFUQTBCNjZUM0RfWnZhbnlVaXJUOHNRM3hGUER0dEZOSE41T0JiemE3eVVBXzQ4cVNWbXJhQ1NEQUZGMC1QLUMtRlNhaUItTkdTMWNNMW13RVNmZDEwdGlyXzBSOA?oc=5",
+       "source": "The Times",
+       "summary": "",
+       "time": "2026-12-18T16:32:57+00:00",
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "Equifax fined £781,000 by UK FCA",
+       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5tTFp2N1BfQVM4aExYYmJhaEFnbHh5TWszS1k1Z04wbEVQY2hZZ3B0YWRVeGxIQUpNNFJhMk5JN2pvakV2VUQwRV9ITVdYaGlXQTZXcVZfWm5HREZXUFlQWU5ObHk3YnpEZXQ2bmpwaURDQ3ZodmdYSGhUZ190UQ?oc=5",
+       "source": "FinTech Futures",
+       "summary": "",
+       "time": "2026-12-22T11:51:19+00:00",
+       "outlets": 4,
+       "new": false
       }
      ],
      "name": "Credit bureaus",
@@ -315,6 +364,15 @@
        "time": "2026-12-18T10:11:45+00:00",
        "outlets": 2,
        "older": true,
+       "new": false
+      },
+      {
+       "title": "United Airlines Is Working To Let You ‘Pay By Bank’ To Buy Tickets",
+       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOFFlb2pxQlZPUjctSzdQTFZ2bEpSQ1lzUmJuQWVrRTdsVHhzRUJBNHZhSXYzS2NGN1VncnBaRlpmTGxsbW9lNVJfODZCYUlfeFZrMVlwM29mOG9GLVpCTjUyLVRsdXFQaF9yemJtWFVEai00ejJhUlJacTBuV2F5OEFfSklDbVRMb0VQM3F4WUJ5RFlsRzVkNQ?oc=5",
+       "source": "View from the Wing",
+       "summary": "",
+       "time": "2026-12-21T12:04:58+00:00",
+       "outlets": 1,
        "new": false
       }
      ],
@@ -383,6 +441,15 @@
     {
      "items": [
       {
+       "title": "Oscar Piastri: First time in my career I had to adapt so much",
+       "link": "https://www.autosport.com/f1/news/oscar-piastri-first-time-in-my-career-i-had-to-adapt-so-much/10884897/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+       "source": "Autosport",
+       "summary": "Oscar Piastri says that 2026's Formula 1 cars have required \"a fundamental overhaul\" in driving style, and feels he's never had to work on adapting to a new car as much in his…",
+       "time": "2026-12-25T15:30:05+00:00",
+       "outlets": 2,
+       "new": true
+      },
+      {
        "title": "David Croft argues Lando Norris drove better in 2026 than in his F1 title-winning season",
        "link": "https://www.motorsport.com/f1/news/david-croft-argues-lando-norris-drove-better-in-2026-than-in-his-f1-title-winning-season/10884191/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
        "source": "Motorsport.com",
@@ -398,15 +465,6 @@
        "summary": "From fighting for the Formula 1 world championship a year prior, Oscar Piastri suffered his first real setback in 2026 as the Australian found it hard to cope with the McLaren…",
        "time": "2026-12-22T09:25:53+00:00",
        "outlets": 2,
-       "new": false
-      },
-      {
-       "title": "Lando Norris shocked at Oscar Piastri’s seafood Christmas meal",
-       "link": "https://www.motorsport.com/f1/news/lando-norris-shocked-at-oscar-piastris-seafood-christmas-meal/10884676/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-       "source": "Motorsport.com",
-       "summary": "2025 Formula 1 champion Lando Norris was left stunned after McLaren team-mate Oscar Piastri revealed what an Australian Christmas lunch looks like. In a video posted by McLaren,…",
-       "time": "2026-12-23T21:00:02+00:00",
-       "outlets": 1,
        "new": false
       }
      ],
@@ -1471,7 +1529,12 @@
    ]
   }
  ],
- "kept": [],
+ "kept": [
+  "Lenders",
+  "Price comparison & credit marketplaces",
+  "Credit bureaus",
+  "Open banking"
+ ],
  "tips": {
   "claude": {
    "tip": "In Claude Code, not sure exactly what you want yet? Ask Claude to interview you with questions until it could write the spec for you.",
@@ -1485,14 +1548,14 @@
  "briefing": {
   "date": "2026-12-25",
   "bullets": [
+   "Equifax fined £781,000 by UK FCA (FinTech Futures)",
    "FCA opens investigation into Own Gold Global Limited (FCA)",
+   "Oscar Piastri: First time in my career I had to adapt so much (Autosport)",
    "Cyber attacks in UK finance hit record as AI fuels ‘relentless’ hacks (Financial Times)",
-   "Zable Launches New AI Driven Car Insurance Product - (Insurance Edge)",
-   "Compare the Market axing customer perks from January 16 with customers warned (Birmingham Live)",
-   "iGaming Leaders Sceptical of Pay by Bank Adoption Compared to Other Digital Sectors (FF News)"
+   "Zable Launches New AI Driven Car Insurance Product - (Insurance Edge)"
   ],
   "by": "headlines",
-  "made": "2026-12-25T15:04+00:00"
+  "made": "2026-12-25T20:30+00:00"
  },
  "jokes": {
   "date": "2026-12-25",
