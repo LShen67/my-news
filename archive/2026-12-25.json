@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-25T20:30+00:00",
+ "updated": "2026-12-25T20:48+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -180,16 +180,6 @@
        "new": false
       },
       {
-       "title": "A&O Shearman advises Morgan Stanley on Abound’s first public securitisation",
-       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbkZlQWhULV9ETGw1UndWZHhqRnQyQUFzVWVtckVuQjhkRUk5OVpTWF9sa3NhYWZyNl9ZUmxmRkhWTElqQ1FHNlJOWHlXX3V6azNxYTNkazczSGFlZUhBNDJtbWtTb0NTdGM4OUU0WEVhc09qLTZHYVNhczJZTm9fYkk2UWlGZWI4WEc4djhTTjY5RDV5eHFtYkp0eS1yV0E3dk9scWhkeHV1OW1u?oc=5",
-       "source": "A&O Shearman",
-       "summary": "",
-       "time": "2026-12-22T11:33:13+00:00",
-       "outlets": 1,
-       "tag": "Abound",
-       "new": false
-      },
-      {
        "title": "Consumer finance platform Zilch picks banks to lead £2bn London float",
        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdm1HSXFKbjhvbGcwNWdqVHk0akpaQjk2T0VvMFozbXB0YlJmM1pKcG1zNTZQaU03eTN6UUwtSDYzRjZVRENYQkVxbnJwQUlOX1ZiR2J3dWV1QkpGOWs2U0pYSTN1UDMyRXdnWDlaanpIcXpBXzNDYXV5aURVOVZIUXlfV0JTVjQwVHd2WjQzLUJieUdOVHhyRlNwV29RRHhCN0NiWFVFTQ?oc=5",
        "source": "Sky News",
@@ -201,6 +191,17 @@
        "new": false
       },
       {
+       "title": "A&O Shearman advises Morgan Stanley on Abound’s first public securitisation",
+       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbkZlQWhULV9ETGw1UndWZHhqRnQyQUFzVWVtckVuQjhkRUk5OVpTWF9sa3NhYWZyNl9ZUmxmRkhWTElqQ1FHNlJOWHlXX3V6azNxYTNkazczSGFlZUhBNDJtbWtTb0NTdGM4OUU0WEVhc09qLTZHYVNhczJZTm9fYkk2UWlGZWI4WEc4djhTTjY5RDV5eHFtYkp0eS1yV0E3dk9scWhkeHV1OW1u?oc=5",
+       "source": "A&O Shearman",
+       "summary": "",
+       "time": "2026-12-22T11:33:13+00:00",
+       "outlets": 1,
+       "tag": "Abound",
+       "new": false,
+       "earlier": true
+      },
+      {
        "title": "Zilch: Philip Belamant on Family Offices, the UK & IPOs",
        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1NnZPanhxdWZyWXRCQVRtX1FrZmdDUlRSRVZlSExTeWs0eXNacWJjQ042V2VBc215SmxlOGo4M2wtT0RyOWlSYWtPX1BMUV9Jd0NqQWhPeFQ2NmxqVHZRVGY3UHVVUThPY3dpUWFvVFQ?oc=5",
        "source": "Business Leader",
@@ -208,7 +209,8 @@
        "time": "2026-12-22T16:54:37+00:00",
        "outlets": 1,
        "tag": "Zilch",
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "note": "No news in the last 14 days for: Zopa, Abound, Fluro, 118 118 Money, Capital One UK, Upcredit, Carmoola, Vanquis, NewDay, Intriva",
@@ -298,7 +300,8 @@
        "outlets": 1,
        "older": true,
        "tag": "MONY Group",
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "note": "No news in the last 14 days for: ClearScore",
@@ -341,7 +344,8 @@
        "summary": "",
        "time": "2026-12-18T16:32:57+00:00",
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       },
       {
        "title": "Equifax fined £781,000 by UK FCA",
@@ -350,7 +354,8 @@
        "summary": "",
        "time": "2026-12-22T11:51:19+00:00",
        "outlets": 4,
-       "new": false
+       "new": false,
+       "earlier": true
       },
       {
        "title": "Equifax fined for giving unregulated overseas firm access to consumer records",
@@ -403,7 +408,8 @@
        "summary": "",
        "time": "2026-12-21T12:04:58+00:00",
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "Open banking",
@@ -1569,12 +1575,7 @@
    ]
   }
  ],
- "kept": [
-  "Lenders",
-  "Price comparison & credit marketplaces",
-  "Credit bureaus",
-  "Open banking"
- ],
+ "kept": [],
  "tips": {
   "claude": {
    "tip": "In Claude Code, not sure exactly what you want yet? Ask Claude to interview you with questions until it could write the spec for you.",
@@ -1588,14 +1589,14 @@
  "briefing": {
   "date": "2026-12-25",
   "bullets": [
-   "Equifax fined £781,000 by UK FCA (FinTech Futures)",
    "FCA opens investigation into Own Gold Global Limited (FCA)",
    "Oscar Piastri: First time in my career I had to adapt so much (Autosport)",
    "Cyber attacks in UK finance hit record as AI fuels ‘relentless’ hacks (Financial Times)",
-   "Zable Launches New AI Driven Car Insurance Product - (Insurance Edge)"
+   "Zable Launches New AI Driven Car Insurance Product - (Insurance Edge)",
+   "Compare the Market axing customer perks from January 16 with customers warned (Birmingham Live)"
   ],
   "by": "headlines",
-  "made": "2026-12-25T20:30+00:00"
+  "made": "2026-12-25T20:48+00:00"
  },
  "jokes": {
   "date": "2026-12-25",
