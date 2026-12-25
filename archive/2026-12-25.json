@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-25T06:20+00:00",
+ "updated": "2026-12-25T14:14+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -74,15 +74,6 @@
     {
      "items": [
       {
-       "title": "FCA fines Equifax £781,000 over failures to protect consumer credit data",
-       "link": "https://www.fca.org.uk/news/press-releases/fca-fines-equifax-failures-protect-consumer-credit-data",
-       "source": "FCA",
-       "summary": "The FCA has fined Equifax Limited (Equifax) £781,000 after it gave an unregulated overseas firm access to UK consumers’ data when it should not have had access. Equifax is a…",
-       "time": "2026-12-18T11:27:00+00:00",
-       "outlets": 8,
-       "new": false
-      },
-      {
        "title": "FCA opens investigation into Own Gold Global Limited",
        "link": "https://www.fca.org.uk/news/press-releases/fca-opens-investigation-own-gold-global-limited",
        "source": "FCA",
@@ -101,6 +92,25 @@
        "new": false
       },
       {
+       "title": "Minutes of the Money Market Committee meeting – December 2026",
+       "link": "https://www.bankofengland.co.uk/minutes/2026/money-markets-committee-minutes-december-2026",
+       "source": "Bank of England",
+       "summary": "The Money Markets Committee is a forum for market participants and authorities to discuss the UK unsecured deposits and funding market and securities lending and repo markets.",
+       "time": "2026-12-21T12:38:39+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
+       "title": "FCA fines Equifax £781,000 over failures to protect consumer credit data",
+       "link": "https://www.fca.org.uk/news/press-releases/fca-fines-equifax-failures-protect-consumer-credit-data",
+       "source": "FCA",
+       "summary": "The FCA has fined Equifax Limited (Equifax) £781,000 after it gave an unregulated overseas firm access to UK consumers’ data when it should not have had access. Equifax is a…",
+       "time": "2026-12-18T11:27:00+00:00",
+       "outlets": 8,
+       "new": false,
+       "earlier": true
+      },
+      {
        "title": "Motor Finance Redress Scheme abandoned: Where does the FCA’s U-turn leave lenders?",
        "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOYVM2ZE9va00yVEpwWXVUUXl6TW1zaGpyc1pBQldxbS15cUdoUkNIYzJIQWQ1TFFUakZKSGswTzE3ZHA3S0cta1ByYTBDOWtOWklVZUZmOUo5RmRvSExydXQ3cWVTVnBtT1pURzRKTnh1MW1kVy1lLUMwSjZSNC03d0F5RUFnd2tuOVdyZm95QmtEb01PblQwX1EtNjhUS3VySkFBLWlOb3Q2ZVZKSWlvb21WWUJSSm03WDJja3BiclVUTEhEckV2anM5QmZUZ2RNR0lfWVVVdkY0YVdYWUs3RXpqa1BxMFl0UEx0aERqV0U4c0Z0Z1pPV0JYSVJoMGt6SWE1RUQ5ZUo3Qkh0V1BNeXN3X3ZHc21mZVBobnI1NkMyVktFeERDc2EwSWV0VldLeU16dEcydnFvbXR4TXBnY1d0cldEWFQy?oc=5",
        "source": "Addleshaw Goddard",
@@ -117,16 +127,6 @@
     {
      "items": [
       {
-       "title": "Lendable Arm To Invest $5M In Mufin Green Finance Advancing Electric Mobility",
-       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQc1hkWW9SY3gtQkJhMlNHdDlqb3Q2eFdsUnd6QWdwTDB0OUNuOFIxTW83aEVtV2VkS1NYWDUwT1EzNjE1TXBNci1QLTl3M0pNM0dqeFR5LUNvX245M3lPekZROTZRZWFmeUozeTJCYzBGb01veFlXUUJicGNwaV9MdG9KRDRDMnJIVkhXd2lNSnI4b05BY25vZVEzQThmQ1VFa08xMVZETE5yX0YtNEx6a2Vidk1rRzRKMEVucGhmQm9rajQ?oc=5",
-       "source": "Electronics For You BUSINESS",
-       "summary": "",
-       "time": "2026-12-18T06:30:45+00:00",
-       "outlets": 1,
-       "tag": "Zable (Lendable)",
-       "new": false
-      },
-      {
        "title": "Zable Launches New AI Driven Car Insurance Product -",
        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPay1pYjZPUVlhcDVQVU40SmtWRUhoWEdRUjdSaUczaTg0ckthTlR5LUhhd0p6WjU5X2V2R2p5UkdUeTFsbXpjX1htMk1XMTJPVVlDaU5jcDZvVWotZ0NWb1VweXV4RTYxMnVuZnhPdXhoaUcxV2dxOUVDTTBhMHlKdjM0TjVRWHNxaFFqTTNyaVFscG8?oc=5",
        "source": "Insurance Edge",
@@ -138,13 +138,14 @@
        "new": false
       },
       {
-       "title": "A&O Shearman advises Morgan Stanley on Abound’s first public securitisation",
-       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbkZlQWhULV9ETGw1UndWZHhqRnQyQUFzVWVtckVuQjhkRUk5OVpTWF9sa3NhYWZyNl9ZUmxmRkhWTElqQ1FHNlJOWHlXX3V6azNxYTNkazczSGFlZUhBNDJtbWtTb0NTdGM4OUU0WEVhc09qLTZHYVNhczJZTm9fYkk2UWlGZWI4WEc4djhTTjY5RDV5eHFtYkp0eS1yV0E3dk9scWhkeHV1OW1u?oc=5",
-       "source": "A&O Shearman",
+       "title": "Lendable Arm To Invest $5M In Mufin Green Finance Advancing Electric Mobility",
+       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQc1hkWW9SY3gtQkJhMlNHdDlqb3Q2eFdsUnd6QWdwTDB0OUNuOFIxTW83aEVtV2VkS1NYWDUwT1EzNjE1TXBNci1QLTl3M0pNM0dqeFR5LUNvX245M3lPekZROTZRZWFmeUozeTJCYzBGb01veFlXUUJicGNwaV9MdG9KRDRDMnJIVkhXd2lNSnI4b05BY25vZVEzQThmQ1VFa08xMVZETE5yX0YtNEx6a2Vidk1rRzRKMEVucGhmQm9rajQ?oc=5",
+       "source": "Electronics For You BUSINESS",
        "summary": "",
-       "time": "2026-12-22T11:33:13+00:00",
+       "time": "2026-12-18T06:30:45+00:00",
        "outlets": 1,
-       "tag": "Abound",
+       "older": true,
+       "tag": "Zable (Lendable)",
        "new": false
       },
       {
@@ -179,6 +180,27 @@
        "new": false
       },
       {
+       "title": "A&O Shearman advises Morgan Stanley on Abound’s first public securitisation",
+       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbkZlQWhULV9ETGw1UndWZHhqRnQyQUFzVWVtckVuQjhkRUk5OVpTWF9sa3NhYWZyNl9ZUmxmRkhWTElqQ1FHNlJOWHlXX3V6azNxYTNkazczSGFlZUhBNDJtbWtTb0NTdGM4OUU0WEVhc09qLTZHYVNhczJZTm9fYkk2UWlGZWI4WEc4djhTTjY5RDV5eHFtYkp0eS1yV0E3dk9scWhkeHV1OW1u?oc=5",
+       "source": "A&O Shearman",
+       "summary": "",
+       "time": "2026-12-22T11:33:13+00:00",
+       "outlets": 1,
+       "tag": "Abound",
+       "new": false
+      },
+      {
+       "title": "Consumer finance platform Zilch picks banks to lead £2bn London float",
+       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdm1HSXFKbjhvbGcwNWdqVHk0akpaQjk2T0VvMFozbXB0YlJmM1pKcG1zNTZQaU03eTN6UUwtSDYzRjZVRENYQkVxbnJwQUlOX1ZiR2J3dWV1QkpGOWs2U0pYSTN1UDMyRXdnWDlaanpIcXpBXzNDYXV5aURVOVZIUXlfV0JTVjQwVHd2WjQzLUJieUdOVHhyRlNwV29RRHhCN0NiWFVFTQ?oc=5",
+       "source": "Sky News",
+       "summary": "",
+       "time": "2026-12-16T10:22:55+00:00",
+       "outlets": 1,
+       "older": true,
+       "tag": "Zilch",
+       "new": false
+      },
+      {
        "title": "Zilch: Philip Belamant on Family Offices, the UK & IPOs",
        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1NnZPanhxdWZyWXRCQVRtX1FrZmdDUlRSRVZlSExTeWs0eXNacWJjQ042V2VBc215SmxlOGo4M2wtT0RyOWlSYWtPX1BMUV9Jd0NqQWhPeFQ2NmxqVHZRVGY3UHVVUThPY3dpUWFvVFQ?oc=5",
        "source": "Business Leader",
@@ -186,10 +208,11 @@
        "time": "2026-12-22T16:54:37+00:00",
        "outlets": 1,
        "tag": "Zilch",
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
-     "note": "No news in the last 14 days for: Zopa, Fluro, 118 118 Money, Capital One UK, Upcredit, Carmoola, Vanquis, NewDay, Intriva",
+     "note": "No news in the last 14 days for: Zopa, Abound, Fluro, 118 118 Money, Capital One UK, Upcredit, Carmoola, Vanquis, NewDay, Intriva",
      "name": "Lenders",
      "type": "companies"
     },
@@ -287,13 +310,41 @@
     {
      "items": [
       {
+       "title": "Equifax fined £781,000 after being tricked into sharing UK data",
+       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQM0dlYnJVQV92NG1lMUdyV3A4WG9UYzlSWkk5czF1clo4UTU2SVJmb2h5SnJfdHRlMG1kdG9uYzNrUkh0am5wMFh6eGgyT01OTmFFMHBlNzhWZE9WY3JHVktrZC1HNmQ1LWtiY3BEbDFUQTBCNjZUM0RfWnZhbnlVaXJUOHNRM3hGUER0dEZOSE41T0JiemE3eVVBXzQ4cVNWbXJhQ1NEQUZGMC1QLUMtRlNhaUItTkdTMWNNMW13RVNmZDEwdGlyXzBSOA?oc=5",
+       "source": "The Times",
+       "summary": "",
+       "time": "2026-12-18T16:32:57+00:00",
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "Equifax fined £781,000 after overseas firm accessed UK data",
+       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdjQzbklxWVB0RkpPV19LMVhHUGpTNnhONHIwS2xLMTJfVmtVaEVzLUREWjdDMkY1MU1ud3YtYmtnQ29WRHV3SGhRZzl2ci1Yel9NRlNqQnVFN1JpVHhlV1otWlBlZmxrYmlPLUsyVDF6V21tT2hCZXV3d3V2aEdpakM4NnVIS3N4TVFEaDBwc1BNUVkzd0g0?oc=5",
+       "source": "FinTech Global",
+       "summary": "",
+       "time": "2026-12-21T09:34:37+00:00",
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "TransUnion CIBIL Introduces TruIQ Analytics Studio to Help Financial Institutions Build Customized Credit Risk Models and Lending Policies",
+       "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNU0o1eWc0Q003MjVZSVRsTmlfeXV4RHQ0MnlackVodkRZS1B2c21RbkJndzBySVp3WnI4WG5McWRiUFNyTjFkZ3JhSmROWFJIcWlpaHBLbmJIY3BXUTdJX013cmM2clp2blUwU19LekJpbWl4NHkxVWY5bURIakV2eHc0U0VDbi1SM1dSNDhYUVFjSURZUEotNVlSTXBuV0VCWWNtUk5nWmhsbTBFUzcza3I4WGtLTkhQMjQyTkJQTDhsaE5rSUFndkxTRWxTM0tRU3FHTUpSVl82M0szZkxFRjBzNnd0cTJ2Qkc0VDU1bVZhNDFONl9NdmFhZ1AtRG5yemdITjI5Ulg5Zmpaa1E1aHln?oc=5",
+       "source": "Big News Network.com",
+       "summary": "",
+       "time": "2026-12-23T13:17:00+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "Equifax fined £781,000 by UK FCA",
        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5tTFp2N1BfQVM4aExYYmJhaEFnbHh5TWszS1k1Z04wbEVQY2hZZ3B0YWRVeGxIQUpNNFJhMk5JN2pvakV2VUQwRV9ITVdYaGlXQTZXcVZfWm5HREZXUFlQWU5ObHk3YnpEZXQ2bmpwaURDQ3ZodmdYSGhUZ190UQ?oc=5",
        "source": "FinTech Futures",
        "summary": "",
        "time": "2026-12-22T11:51:19+00:00",
        "outlets": 4,
-       "new": false
+       "new": false,
+       "earlier": true
       },
       {
        "title": "Equifax fined for giving unregulated overseas firm access to consumer records",
@@ -302,16 +353,8 @@
        "summary": "",
        "time": "2026-12-18T13:16:00+00:00",
        "outlets": 3,
-       "new": false
-      },
-      {
-       "title": "Equifax fined £781,000 after being tricked into sharing UK data",
-       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQM0dlYnJVQV92NG1lMUdyV3A4WG9UYzlSWkk5czF1clo4UTU2SVJmb2h5SnJfdHRlMG1kdG9uYzNrUkh0am5wMFh6eGgyT01OTmFFMHBlNzhWZE9WY3JHVktrZC1HNmQ1LWtiY3BEbDFUQTBCNjZUM0RfWnZhbnlVaXJUOHNRM3hGUER0dEZOSE41T0JiemE3eVVBXzQ4cVNWbXJhQ1NEQUZGMC1QLUMtRlNhaUItTkdTMWNNMW13RVNmZDEwdGlyXzBSOA?oc=5",
-       "source": "The Times",
-       "summary": "",
-       "time": "2026-12-18T16:32:57+00:00",
-       "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "Credit bureaus",
@@ -319,15 +362,6 @@
     },
     {
      "items": [
-      {
-       "title": "iGaming Leaders Sceptical of Pay by Bank Adoption Compared to Other Digital Sectors",
-       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZVFwa2ZTdEppN2ZtSVBESVVRWkFxLVNia09uLTVjeUhXSHQxUldwR0NtdzBMUFlTeHpZLTlDQ0NKclBHd0haZDJLQU94ZHYybXNVcDVaQ1dpVTBNbXF3UUVKZTkxbHEzam9MZEkxNFpTTksyQy1iT0tvRXVLVlU0Ni1RLXl5TER3MzdpYk5fWnU0NUM5SWNzVVVUU3Jab1BQT01vUDBKX0NxM1Q5VTkyVE5YWQ?oc=5",
-       "source": "FF News",
-       "summary": "",
-       "time": "2026-12-18T10:11:45+00:00",
-       "outlets": 2,
-       "new": false
-      },
       {
        "title": "Insight: Since 2018, UK Open Banking has connected the data. In 2027, AI will unlock its value.",
        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQb1ZEc0g5aTFTYUMyNkE1S29FWk9IdXhyWlBscF9uS013NWtaaXMxaklpb0lMS1pfVEZ5UHVvM1pqenBkN2ZRRDU2NEpGNEt0UURjSEdWcDNMeUhnNFNrTWFfUV9kNmRjZEZhZUQ2TWk4U21WWm45RnZvSUZZN3Q2NUhLdWpJNElNNXc3OGJKY3V4aDdtZzl5Y3M4N3F0SVJZYjhmcUJnM3hqclJBcnNYNVhjVE9FNC0zal9hX1VCV3p4dEdFSExIVG4yaV8?oc=5",
@@ -344,6 +378,16 @@
        "summary": "",
        "time": "2026-12-24T16:25:49+00:00",
        "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "iGaming Leaders Sceptical of Pay by Bank Adoption Compared to Other Digital Sectors",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZVFwa2ZTdEppN2ZtSVBESVVRWkFxLVNia09uLTVjeUhXSHQxUldwR0NtdzBMUFlTeHpZLTlDQ0NKclBHd0haZDJLQU94ZHYybXNVcDVaQ1dpVTBNbXF3UUVKZTkxbHEzam9MZEkxNFpTTksyQy1iT0tvRXVLVlU0Ni1RLXl5TER3MzdpYk5fWnU0NUM5SWNzVVVUU3Jab1BQT01vUDBKX0NxM1Q5VTkyVE5YWQ?oc=5",
+       "source": "FF News",
+       "summary": "",
+       "time": "2026-12-18T10:11:45+00:00",
+       "outlets": 2,
+       "older": true,
        "new": false
       },
       {
@@ -495,6 +539,26 @@
      "last": {
       "text": "Last: Leeds 3–0 Fulham (Lost)",
       "date": "2026-12-19"
+     },
+     "videos": [
+      {
+       "title": "Elland Road Defeat | Leeds United 3-0 Fulham | Premier League Highlights",
+       "link": "https://www.youtube.com/watch?v=K-weAYcH-NY",
+       "time": "2026-12-19T22:58:19+00:00",
+       "channel": "Fulham FC"
+      },
+      {
+       "title": "Smith Rowe and Larsson Back in Contention | Álvaro Arbeloa Press Conference | Fulham v Brighton",
+       "link": "https://www.youtube.com/watch?v=GVmjtQt1aKU",
+       "time": "2026-12-24T12:33:37+00:00",
+       "channel": "Fulham FC"
+      }
+     ],
+     "video": {
+      "title": "Elland Road Defeat | Leeds United 3-0 Fulham | Premier League Highlights",
+      "link": "https://www.youtube.com/watch?v=K-weAYcH-NY",
+      "time": "2026-12-19T22:58:19+00:00",
+      "channel": "Fulham FC"
      },
      "name": "Fulham (men's team)",
      "type": "feed"
@@ -1490,7 +1554,9 @@
    ]
   }
  ],
- "kept": [],
+ "kept": [
+  "Lenders"
+ ],
  "tips": {
   "claude": {
    "tip": "In Claude Code, not sure exactly what you want yet? Ask Claude to interview you with questions until it could write the spec for you.",
@@ -1504,14 +1570,14 @@
  "briefing": {
   "date": "2026-12-25",
   "bullets": [
-   "FCA fines Equifax £781,000 over failures to protect consumer credit data (FCA)",
-   "Equifax fined £781,000 by UK FCA (FinTech Futures)",
    "FCA opens investigation into Own Gold Global Limited (FCA)",
    "Cyber attacks in UK finance hit record as AI fuels ‘relentless’ hacks (Financial Times)",
-   "Zable Launches New AI Driven Car Insurance Product - (Insurance Edge)"
+   "Zable Launches New AI Driven Car Insurance Product - (Insurance Edge)",
+   "Compare the Market axing customer perks from January 16 with customers warned (Birmingham Live)",
+   "iGaming Leaders Sceptical of Pay by Bank Adoption Compared to Other Digital Sectors (FF News)"
   ],
   "by": "headlines",
-  "made": "2026-12-25T06:20+00:00"
+  "made": "2026-12-25T14:14+00:00"
  },
  "jokes": {
   "date": "2026-12-25",
