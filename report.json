@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-25T20:48+00:00",
+ "updated": "2026-12-26T01:03+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -31,7 +31,7 @@
        "source": "Reuters",
        "summary": "",
        "time": "2026-12-21T19:39:43+00:00",
-       "outlets": 10,
+       "outlets": 11,
        "new": false
       }
      ],
@@ -80,7 +80,7 @@
        "summary": "The FCA is investigating Own Gold Global Limited, which has been offering loan note investments. A loan note or mini-bond usually involves lending money to a company for a set…",
        "time": "2026-12-23T10:11:00+00:00",
        "outlets": 2,
-       "new": true
+       "new": false
       },
       {
        "title": "UK government borrows less than expected in November",
@@ -98,7 +98,7 @@
        "summary": "The Money Markets Committee is a forum for market participants and authorities to discuss the UK unsecured deposits and funding market and securities lending and repo markets.",
        "time": "2026-12-21T12:38:39+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
       }
      ],
      "name": "Regulation & consumer credit",
@@ -226,7 +226,7 @@
        "outlets": 1,
        "older": true,
        "tag": "MONY Group",
-       "new": true
+       "new": false
       },
       {
        "title": "Man refused credit card for $108 post-bankruptcy debt; Experian not liable",
@@ -257,13 +257,13 @@
     {
      "items": [
       {
-       "title": "Equifax fined £781,000 after overseas firm accessed UK data",
-       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdjQzbklxWVB0RkpPV19LMVhHUGpTNnhONHIwS2xLMTJfVmtVaEVzLUREWjdDMkY1MU1ud3YtYmtnQ29WRHV3SGhRZzl2ci1Yel9NRlNqQnVFN1JpVHhlV1otWlBlZmxrYmlPLUsyVDF6V21tT2hCZXV3d3V2aEdpakM4NnVIS3N4TVFEaDBwc1BNUVkzd0g0?oc=5",
-       "source": "FinTech Global",
+       "title": "FCA fines Equifax for wrongly sharing personal data with unauthorized firm",
+       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQmw0ZXFDTzY4RWpDV0RNX2xqaVA2cGZaUEdFbXVYN0o1OXlZQmkzLVZsbnJ2SUJWQ0xVTnl4aGp2T0dfeU1WbzFpeWFjdVNnVDNWRkIyN3lDU3p4TEQxVFUxNC12ZkVOUkZYMHFnVmIwZXdIRGZFcmtFaEpvaWxlRWlrdnpyQ3MxNEVJZHU0c3Rmb01rV2tqRl85N1FDRTNZd05ORTVkQUZpeHFTaC1lZ2pOUURzdTVYaVd4VDRIdTJZOXpvM08zLQ?oc=5",
+       "source": "Compliance Week",
        "summary": "",
-       "time": "2026-12-21T09:34:37+00:00",
+       "time": "2026-12-26T01:06:59+00:00",
        "outlets": 1,
-       "new": false
+       "new": true
       },
       {
        "title": "TransUnion CIBIL Introduces TruIQ Analytics Studio to Help Financial Institutions Build Customized Credit Risk Models and Lending Policies",
@@ -272,7 +272,7 @@
        "summary": "",
        "time": "2026-12-23T13:17:00+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
       },
       {
        "title": "Credit Agency Equifax Fined £781,000 by FCA",
@@ -389,7 +389,7 @@
        "summary": "Oscar Piastri says that 2026's Formula 1 cars have required \"a fundamental overhaul\" in driving style, and feels he's never had to work on adapting to a new car as much in his…",
        "time": "2026-12-25T15:30:05+00:00",
        "outlets": 2,
-       "new": true
+       "new": false
       },
       {
        "title": "David Croft argues Lando Norris drove better in 2026 than in his F1 title-winning season",
@@ -459,12 +459,6 @@
      },
      "videos": [
       {
-       "title": "Elland Road Defeat | Leeds United 3-0 Fulham | Premier League Highlights",
-       "link": "https://www.youtube.com/watch?v=K-weAYcH-NY",
-       "time": "2026-12-19T22:58:19+00:00",
-       "channel": "Fulham FC"
-      },
-      {
        "title": "Smith Rowe and Larsson Back in Contention | Álvaro Arbeloa Press Conference | Fulham v Brighton",
        "link": "https://www.youtube.com/watch?v=GVmjtQt1aKU",
        "time": "2026-12-24T12:33:37+00:00",
@@ -472,9 +466,9 @@
       }
      ],
      "video": {
-      "title": "Elland Road Defeat | Leeds United 3-0 Fulham | Premier League Highlights",
-      "link": "https://www.youtube.com/watch?v=K-weAYcH-NY",
-      "time": "2026-12-19T22:58:19+00:00",
+      "title": "Smith Rowe and Larsson Back in Contention | Álvaro Arbeloa Press Conference | Fulham v Brighton",
+      "link": "https://www.youtube.com/watch?v=GVmjtQt1aKU",
+      "time": "2026-12-24T12:33:37+00:00",
       "channel": "Fulham FC"
      },
      "name": "Fulham (men's team)",
@@ -483,14 +477,14 @@
     {
      "quotes": [
       {
-       "text": "If your expectations grow faster than your income you’ll never be happy with your money no matter how much you accumulate.",
-       "post": "Little Rules About Big Things",
-       "link": "https://collabfund.com/blog/little-rules-about-big-things/",
-       "date": "2025-08-13",
+       "text": "As the world improves, our threshold for complaining drops.",
+       "post": "Minimum Levels of Stress",
+       "link": "https://collabfund.com/blog/minimum-levels-of-stress/",
+       "date": "2025-01-13",
        "new": false
       }
      ],
-     "checked": "2026-12-25",
+     "checked": "2026-12-26",
      "total": 35,
      "name": "💬 Morgan Housel",
      "type": "housel"
@@ -888,62 +882,62 @@
        "date": "2026-12-09"
       },
       {
-       "date": "2026-12-10",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
-       "source": "Claude on YouTube · Building with Claude",
        "title": "Claude Code Review, explained",
-       "video": true,
-       "views": 714489
-      },
-      {
-       "date": "2026-12-15",
+       "link": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
        "kind": "",
-       "link": "https://www.youtube.com/watch?v=rjI-Xieb9v8",
        "source": "Claude on YouTube · Building with Claude",
+       "date": "2026-12-10",
+       "video": true,
+       "views": 715925
+      },
+      {
        "title": "Hill climbing with Claude Code",
+       "link": "https://www.youtube.com/watch?v=rjI-Xieb9v8",
+       "kind": "",
+       "source": "Claude on YouTube · Building with Claude",
+       "date": "2026-12-15",
        "video": true,
-       "views": 488310
+       "views": 490946
       },
       {
-       "date": "2026-12-17",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=1tyywaRhWck",
-       "source": "Anthropic on YouTube",
-       "title": "Introducing Claude Conjectures",
-       "video": true,
-       "views": 286998
-      },
-      {
-       "date": "2026-12-19",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=KM40iaIkzPY",
-       "source": "Claude on YouTube",
        "title": "Everything new in Claude this month",
+       "link": "https://www.youtube.com/watch?v=KM40iaIkzPY",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-12-19",
        "video": true,
-       "views": 284554
+       "views": 290833
       },
       {
-       "date": "2026-12-14",
+       "title": "Introducing Claude Conjectures",
+       "link": "https://www.youtube.com/watch?v=1tyywaRhWck",
        "kind": "",
-       "link": "https://www.youtube.com/watch?v=AODgOqW4DGw",
-       "source": "Claude on YouTube",
+       "source": "Anthropic on YouTube",
+       "date": "2026-12-17",
+       "video": true,
+       "views": 289222
+      },
+      {
        "title": "How Harvey counts on Claude to reason like a lawyer",
+       "link": "https://www.youtube.com/watch?v=AODgOqW4DGw",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-12-14",
        "video": true,
-       "views": 162462
+       "views": 163119
       },
       {
-       "date": "2026-12-21",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=hSEQpCT99fA",
-       "source": "Claude on YouTube",
        "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+       "link": "https://www.youtube.com/watch?v=hSEQpCT99fA",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-12-21",
        "video": true,
-       "views": 137461
+       "views": 160199
       }
      ],
      "show": 6,
-     "checked": "2026-12-25",
+     "checked": "2026-12-26",
      "name": "New to try",
      "type": "learn_new",
      "tab": "New"
@@ -1474,147 +1468,147 @@
  "kept": [],
  "tips": {
   "claude": {
-   "tip": "In Claude Code, not sure exactly what you want yet? Ask Claude to interview you with questions until it could write the spec for you.",
-   "source": "https://code.claude.com/docs/en/best-practices"
+   "tip": "On the Claude API, send large non-urgent jobs through the Message Batches API: it cuts costs by 50 per cent, and most batches finish within an hour.",
+   "source": "https://platform.claude.com/docs/en/build-with-claude/batch-processing"
   },
   "ai": {
-   "tip": "To learn rather than just get answers, ask the AI to quiz you, give hints and ask guiding questions, the approach behind learning modes such as ChatGPT's study mode.",
-   "source": "https://openai.com/index/chatgpt-study-mode/"
+   "tip": "Even your questions can reveal secrets. The NCSC notes that who is asking, and when, can make a query sensitive, such as a chief executive asking about lay-offs.",
+   "source": "https://www.ncsc.gov.uk/blog-post/chatgpt-and-large-language-models-whats-the-risk"
   }
  },
  "briefing": {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "bullets": [
-   "FCA opens investigation into Own Gold Global Limited (FCA)",
-   "Oscar Piastri: First time in my career I had to adapt so much (Autosport)",
    "Cyber attacks in UK finance hit record as AI fuels ‘relentless’ hacks (Financial Times)",
+   "FCA opens investigation into Own Gold Global Limited (FCA)",
    "Zable Launches New AI Driven Car Insurance Product - (Insurance Edge)",
-   "Compare the Market axing customer perks from January 16 with customers warned (Birmingham Live)"
+   "Compare the Market axing customer perks from January 16 with customers warned (Birmingham Live)",
+   "iGaming Leaders Sceptical of Pay by Bank Adoption Compared to Other Digital Sectors (FF News)"
   ],
   "by": "headlines",
-  "made": "2026-12-25T20:48+00:00"
+  "made": "2026-12-26T01:03+00:00"
  },
  "jokes": {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "list": [
    {
-    "text": "Red sky at night. Shepherd's delight. Blue sky at night. Day.",
-    "by": "Tom Parry",
-    "year": 2015,
-    "lang": "en"
-   },
-   {
-    "text": "I was raised as an only child, which really annoyed my sister.",
-    "by": "Will Marsh",
-    "year": 2012,
-    "lang": "en"
-   },
-   {
-    "text": "I started dating a zookeeper, but it turned out he was a cheetah.",
-    "by": "Lorna Rose Treen",
-    "year": 2023,
-    "lang": "en"
-   },
-   {
-    "text": "I hate funerals – I'm not a mourning person.",
-    "by": "Will Mars",
-    "year": 2022,
-    "lang": "en"
-   },
-   {
-    "text": "A thesaurus is great. There’s no other word for it.",
-    "by": "Ross Smith",
-    "year": 2019,
-    "lang": "en"
-   },
-   {
-    "text": "You know you're working class when your TV is bigger than your book case.",
-    "by": "Rob Beckett",
-    "year": 2012,
-    "lang": "en"
-   },
-   {
-    "text": "Drive-Thru McDonalds was more expensive than I thought... once you've hired the car..",
-    "by": "Tim Key",
-    "year": 2011,
-    "lang": "en"
-   },
-   {
-    "text": "I used to live hand to mouth. Do you know what changed my life? Cutlery.",
-    "by": "Tim Vine",
-    "year": 2022,
-    "lang": "en"
-   },
-   {
-    "text": "I went to a Pretenders gig. It was a tribute act.",
-    "by": "Tim Vine",
-    "year": 2017,
-    "lang": "en"
-   },
-   {
-    "text": "After learning six hours of basic semaphore, I was flagging.",
-    "by": "Richard Pulsford",
-    "year": 2019,
-    "lang": "en"
-   },
-   {
-    "text": "The world is a dangerous place; only yesterday I went into Boots and punched someone in the face.",
-    "by": "Jeremy Limb",
-    "year": 2004,
-    "lang": "en"
-   },
-   {
-    "text": "If you’re being chased by a police dog, try not to go through a tunnel, then on to a little seesaw, then jump through a hoop of fire. They’re trained for that.",
-    "by": "Milton Jones",
-    "year": 2004,
-    "lang": "en"
-   },
-   {
-    "text": "I’ve decided to sell my hoover... well, it was just collecting dust.",
-    "by": "Tim Vine",
-    "year": 2014,
-    "lang": "en"
-   },
-   {
-    "text": "I was watching the London Marathon and saw one runner dressed as a chicken and another runner dressed as an egg. I thought: 'This could be interesting'",
-    "by": "Paddy Lennox",
-    "year": 2009,
-    "lang": "en"
-   },
-   {
-    "text": "Ate horse at a restaurant once – wasn't great. Starter was all right, but the mane was dreadful.",
-    "by": "Alex Kitson",
+    "text": "I'm an extremely emotionally needy non-binary person: my pronouns are 'there there'.",
+    "by": "Sarah Keyworth",
     "year": 2024,
     "lang": "en"
    },
    {
-    "text": "Whenever someone says, 'I don't believe in coincidences.' I say, 'Oh my God, me neither!'",
-    "by": "Alasdair Beckett-King",
-    "year": 2017,
-    "lang": "en"
-   },
-   {
-    "text": "I was playing chess with my friend and he said, 'Let's make this interesting'. So we stopped playing chess.",
-    "by": "Matt Kirshen",
-    "year": 2011,
-    "lang": "en"
-   },
-   {
-    "text": "I keep randomly shouting out ‘broccoli’ and ‘cauliflower’ – I think I might have florets.",
-    "by": "Olaf Falafel",
-    "year": 2019,
-    "lang": "en"
-   },
-   {
-    "text": "Swimming is good for you, especially if you’re drowning. Not only do you get a cardiovascular workout, but you also don’t die.",
+    "text": "When someone close to you dies, move seats.",
     "by": "Jimmy Carr",
     "year": null,
     "lang": "en"
    },
    {
-    "text": "I remember thinking, as I taped a piranha to my boomerang, this could come back to bite me.",
-    "by": "Olaf Falafel",
-    "year": 2026,
+    "text": "As a vegan, I think people who sell meat are disgusting; but apparently people who sell fruit and veg are grocer.",
+    "by": "Adele Cliff",
+    "year": 2017,
+    "lang": "en"
+   },
+   {
+    "text": "I’ve got an Eton-themed Advent calendar, where all the doors are opened for me by my dad’s contacts.",
+    "by": "Ivo Graham",
+    "year": 2019,
+    "lang": "en"
+   },
+   {
+    "text": "Hedgehogs - why can't they just share the hedge.",
+    "by": "Dan Antopolski",
+    "year": 2009,
+    "lang": "en"
+   },
+   {
+    "text": "I have two boys, 5 and 6. We're no good at naming things in our house.",
+    "by": "Ed Byrne",
+    "year": 2017,
+    "lang": "en"
+   },
+   {
+    "text": "My dad is Irish and my mum is Iranian, which meant that we spent most of our family holidays in Customs.",
+    "by": "Patrick Monahan",
+    "year": 2004,
+    "lang": "en"
+   },
+   {
+    "text": "Boxers don’t have sex before a fight. Do you know why that is? They don’t fancy each other.",
+    "by": "Jimmy Carr",
+    "year": null,
+    "lang": "en"
+   },
+   {
+    "text": "I sailed through my driving test. That's why I failed it.",
+    "by": "Arthur Smith",
+    "year": 2024,
+    "lang": "en"
+   },
+   {
+    "text": "I've been reading the news about there being a civil war in Madagascar. Well, I've seen it six times and there isn't.",
+    "by": "Dan Antopolski",
+    "year": 2009,
+    "lang": "en"
+   },
+   {
+    "text": "I heard a rumour that Cadbury is bringing out an oriental chocolate bar. Could be a Chinese Wispa.",
+    "by": "Rob Auton",
+    "year": 2013,
+    "lang": "en"
+   },
+   {
+    "text": "I was walking the streets of Glasgow the other week and I saw this sign: “This door is alarmed.” I said to myself: “How do you think I feel?”",
+    "by": "Arnold Brown",
+    "year": 2004,
+    "lang": "en"
+   },
+   {
+    "text": "I did a sponsored walk once. In the end, I’d managed to raise so much money, I could afford a taxi.",
+    "by": "Jimmy Carr",
+    "year": null,
+    "lang": "en"
+   },
+   {
+    "text": "I realised I was dyslexic when I went to a toga party dressed as a goat.",
+    "by": "Marcus Brigstocke",
+    "year": 2004,
+    "lang": "en"
+   },
+   {
+    "text": "I'm not a fan of the new pound coin, but then again, I hate all change.",
+    "by": "Ken Cheng",
+    "year": 2017,
+    "lang": "en"
+   },
+   {
+    "text": "Velcro. What a rip-off.",
+    "by": "Tim Vine",
+    "year": 2008,
+    "lang": "en"
+   },
+   {
+    "text": "Brexit is a terrible name, sounds like cereal you eat when you are constipated.",
+    "by": "Tiff Stevenson",
+    "year": 2016,
+    "lang": "en"
+   },
+   {
+    "text": "What's the difference between a 'hippo' and a 'Zippo'? One is really heavy, the other is a little lighter.",
+    "by": "Masai Graham",
+    "year": 2015,
+    "lang": "en"
+   },
+   {
+    "text": "I love the Olympics. My friend and I invented a new type of relay baton. Well, he came up with the idea, I ran with it.",
+    "by": "Mark Simmons",
+    "year": 2024,
+    "lang": "en"
+   },
+   {
+    "text": "I admire these phone hackers. I think they have a lot of patience. I can't even be bothered to check my OWN voicemails.",
+    "by": "Andrew Lawrence",
+    "year": 2011,
     "lang": "en"
    }
   ]
