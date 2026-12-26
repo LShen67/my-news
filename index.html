@@ -23,6 +23,7 @@
   header { border-bottom: 3px solid #111111; padding-bottom: 10px; }
   h1 { font-family: "Fredoka", "Avenir Next", sans-serif; font-size: 36px; font-weight: 600; margin: 0; line-height: 1.1; }
   .sub { font-size: 15px; color: #555555; margin-top: 4px; }
+  #updated a { text-decoration: underline; }
   h2 { font-family: "Fredoka", "Avenir Next", sans-serif; font-size: 24px; font-weight: 600; margin: 22px 0 8px; }
   .block { padding: 10px 0; border-top: 1px solid #BBBBBB; }
   h3 { font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; color: #555555; margin: 0 0 4px; }
@@ -629,7 +630,8 @@
   }
   // Sync ticks across your devices (Learn and Career) through a private gist on your own GitHub account.
   // Set up once per device with a token that can only use gists; the token stays in this browser.
-  var SYNC = null, SYNCING = false, SYNC_AGAIN = false, SYNC_TIMER = null, SYNC_MSG = '', SYNC_FILE = 'my-news-learned.json';
+  // SYNCING: when the running sync began (0: none). SYNC_STATE: '', 'ok', 'wait' (it will try again) or 'bad' (it needs you).
+  var SYNC = null, SYNCING = 0, SYNC_RUN = 0, SYNC_AGAIN = false, SYNC_TIMER = null, SYNC_TRIED = 0, SYNC_MSG = '', SYNC_STATE = '', SYNC_FILE = 'my-news-learned.json';
   try { SYNC = JSON.parse(localStorage.getItem('mynews.sync') || 'null'); } catch (e) { SYNC = null; }
   function gh(method, path, body, cb) {
     var x = new XMLHttpRequest();
@@ -637,18 +639,41 @@
     x.setRequestHeader('Accept', 'application/vnd.github+json');
     x.setRequestHeader('Authorization', 'Bearer ' + SYNC.token);
     if (body) { x.setRequestHeader('Content-Type', 'application/json'); }
+    ghSend(x, body ? JSON.stringify(body) : null, cb);
+  }
+  // cb(error, answer): error 0 = fine, 429 = GitHub asks to slow down, 1 = no answer (also when none has come after 20 seconds)
+  function ghSend(x, text, cb) {
+    var over = false, limit = setTimeout(function () { end(1, null); try { x.abort(); } catch (e) {} }, 20000);
+    function end(err, j) { if (!over) { over = true; clearTimeout(limit); cb(err, j); } }
     x.onreadystatechange = function () {
       if (x.readyState !== 4) { return; }
-      var j = null; try { j = JSON.parse(x.responseText); } catch (e) {}
-      cb(x.status >= 200 && x.status < 300 ? 0 : (x.status || 1), j);
+      var j = null, s = x.status; try { j = JSON.parse(x.responseText); } catch (e) {}
+      if (s === 403) { try { if (x.getResponseHeader('x-ratelimit-remaining') === '0') { s = 429; } } catch (e) {} }
+      end(s >= 200 && s < 300 ? 0 : (s || 1), j);
     };
-    x.send(body ? JSON.stringify(body) : null);
+    x.send(text);
+  }
+  function readShared(cb) {  // the shared record. ?t=: GitHub lets a browser reuse an answer for a minute, which would hide what another device just did
+    gh('GET', '/gists/' + SYNC.gist + '?t=' + new Date().getTime(), null, function (err, g) {
+      var f = !err && g && g.files && g.files[SYNC_FILE];
+      if (err) { return cb(err); }
+      if (!f) { return cb(0, {}); }
+      if (!f.truncated) { var r = {}; try { r = JSON.parse(f.content) || {}; } catch (e) {} return cb(0, r); }
+      var x = new XMLHttpRequest();  // over 1 MB GitHub sends only the beginning: fetch the whole file from its own address
+      x.open('GET', f.raw_url, true);
+      ghSend(x, null, function (err2, whole) { cb(err2 || (whole ? 0 : 1), whole); });
+    });
   }
   function syncLine() {
     var els = byClass('sync-msg');
     for (var i = 0; i < els.length; i++) { els[i].innerHTML = esc(SYNC_MSG); }
   }
-  function setSyncMsg(m) { SYNC_MSG = m; syncLine(); }
+  function setSyncMsg(m, state) { SYNC_MSG = m; if (state !== undefined) { SYNC_STATE = state; } syncLine(); statusLine(); }
+  function recent(map, days) {  // without what is too old to matter, so the shared record can't grow for ever (kids' items are kept)
+    var out = {}, cut = new Date().getTime() - days * 86400000;
+    for (var k in map) { if (map.hasOwnProperty(k) && (map[k] >= cut || k.indexOf('kids:') === 0)) { out[k] = map[k]; } }
+    return out;
+  }
   function mergeRemote(on, off) {  // the latest change wins, tick or untick; returns the lessons that changed here
     var changed = [], l;
     for (l in on) { if (on.hasOwnProperty(l) && !(LEARNED[l] >= on[l]) && !(UNLEARNED[l] >= on[l])) { LEARNED[l] = on[l]; delete UNLEARNED[l]; changed.push([l, true]); } }
@@ -674,14 +699,27 @@
   }
   function syncState() { return JSON.stringify({ on: LEARNED, off: UNLEARNED, read: READ, gone: GONE, ungone: UNGONE, watched: WATCHED }); }
   function syncSoon() { if (SYNC) { clearTimeout(SYNC_TIMER); SYNC_TIMER = setTimeout(syncNow, 1500); } }
+  function syncLeaving() { if (SYNC_TIMER) { syncNow(); } }  // the app is being left: send what is waiting now, a sleeping app sends nothing
   function syncNow() {
     if (!SYNC || !MODERN) { return; }
-    if (SYNCING) { SYNC_AGAIN = true; return; }
-    SYNCING = true;
-    var done = function (msg) { SYNCING = false; setSyncMsg(msg); if (SYNC_AGAIN) { SYNC_AGAIN = false; syncNow(); } };
-    gh('GET', '/gists/' + SYNC.gist, null, function (err, g) {
-      if (err) { return done(err === 401 || err === 403 || err === 404 ? 'sync stopped: the token or gist no longer works, turn sync off and on again' : 'not synced (offline?), will try again'); }
-      var remote = {}; try { remote = JSON.parse(g.files[SYNC_FILE].content) || {}; } catch (e) {}
+    var began = new Date().getTime();
+    if (SYNCING && began - SYNCING < 25000) { SYNC_AGAIN = true; return; }  // older than that: the app went to sleep halfway, so start again
+    clearTimeout(SYNC_TIMER); SYNC_TIMER = null;
+    SYNCING = SYNC_TRIED = began;
+    var run = ++SYNC_RUN, mine = SYNC;
+    var done = function (msg, state) {
+      if (run !== SYNC_RUN) { return; }
+      SYNCING = 0;
+      setSyncMsg(msg, state);
+      if (SYNC_AGAIN) { SYNC_AGAIN = false; syncNow(); }
+    };
+    var failed = function (err) {
+      if (err === 401 || err === 403 || err === 404) { return done('sync stopped: the token or gist no longer works, put in a new token', 'bad'); }
+      done(err === 429 ? 'GitHub asked for a pause, will try again' : 'not synced (offline?), will try again', 'wait');
+    };
+    readShared(function (err, remote) {
+      if (run !== SYNC_RUN || SYNC !== mine) { return; }
+      if (err) { return failed(err); }
       var ron = remote.on || {}, roff = remote.off || {}, changed = mergeRemote(ron, roff);
       if (changed.length) {
         saveLearned();
@@ -690,11 +728,13 @@
       }
       // the rest of the app: stories opened, stories swiped away (and brought back), videos watched
       var rread = remote.read || {}, rgone = remote.gone || {}, rungone = remote.ungone || {}, rwatched = remote.watched || {};
-      var more = mergeTimes(READ, rread, null);
-      more = mergeTimes(WATCHED, rwatched, null) || more;
-      more = mergeTimes(GONE, rgone, UNGONE) || more;
-      for (var uk in rungone) {
-        if (rungone.hasOwnProperty(uk) && !(UNGONE[uk] >= rungone[uk]) && !(GONE[uk] > rungone[uk])) {
+      READ = recent(READ, 14); WATCHED = recent(WATCHED, 30); GONE = recent(GONE, 30); UNGONE = recent(UNGONE, 30);
+      var more = mergeTimes(READ, recent(rread, 14), null);
+      more = mergeTimes(WATCHED, recent(rwatched, 30), null) || more;
+      more = mergeTimes(GONE, recent(rgone, 30), UNGONE) || more;
+      var newUn = recent(rungone, 30);
+      for (var uk in newUn) {
+        if (newUn.hasOwnProperty(uk) && !(UNGONE[uk] >= rungone[uk]) && !(GONE[uk] > rungone[uk])) {
           if (GONE[uk]) { delete GONE[uk]; more = true; }
           UNGONE[uk] = rungone[uk];
         }
@@ -704,21 +744,30 @@
           localStorage.setItem('mynews.read', JSON.stringify(READ)); localStorage.setItem('mynews.watched', JSON.stringify(WATCHED));
           localStorage.setItem('mynews.hidden', JSON.stringify(GONE)); localStorage.setItem('mynews.unhidden', JSON.stringify(UNGONE));
         } catch (e) {}
-        if (SHOWN) { show(SHOWN); }  // grey out, hide and recount on this screen too
+        syncRedraw();
       }
       var t = new Date(), hm = t.getHours() + ':' + (t.getMinutes() < 10 ? '0' : '') + t.getMinutes();
-      if (sameMap(LEARNED, ron) && sameMap(UNLEARNED, roff) && sameMap(READ, rread) && sameMap(GONE, rgone) && sameMap(UNGONE, rungone) && sameMap(WATCHED, rwatched)) { return done('synced ' + hm); }
+      if (sameMap(LEARNED, ron) && sameMap(UNLEARNED, roff) && sameMap(READ, rread) && sameMap(GONE, rgone) && sameMap(UNGONE, rungone) && sameMap(WATCHED, rwatched)) { return done('synced ' + hm, 'ok'); }
       var files = {}; files[SYNC_FILE] = { content: syncState() };
-      gh('PATCH', '/gists/' + SYNC.gist, { files: files }, function (err2) { done(err2 ? 'not synced (offline?), will try again' : 'synced ' + hm); });
+      gh('PATCH', '/gists/' + SYNC.gist, { files: files }, function (err2) { if (err2) { failed(err2); } else { done('synced ' + hm, 'ok'); } });
     });
+  }
+  function syncRedraw(tries) {  // grey out, hide and recount on this screen too, without losing the place or a swipe that is under way
+    if (swipe && swipe.side && !(tries > 4)) { setTimeout(function () { syncRedraw((tries || 0) + 1); }, 600); return; }
+    if (!SHOWN) { return; }
+    var y = window.pageYOffset || 0;
+    show(SHOWN);
+    window.scrollTo(0, y);
   }
   function syncOn() {
     var token = window.prompt('Paste a GitHub token that can only use gists (see the README: "Sync across devices"). It stays in this browser.', '');
     if (!token) { return; }
+    var before = SYNC;  // a new token in place of one that has run out
     SYNC = { token: token.replace(/\s/g, '') };
+    SYNC_RUN++; SYNCING = 0;
     setSyncMsg('connecting…');
-    gh('GET', '/gists?per_page=100', null, function (err, list) {  // use your existing progress gist if another device made one
-      if (err) { SYNC = null; return setSyncMsg(err === 401 || err === 403 ? 'that token didn\'t work: it needs Gists read and write' : 'couldn\'t reach GitHub, try again'); }
+    gh('GET', '/gists?per_page=100&t=' + new Date().getTime(), null, function (err, list) {  // use your existing progress gist if another device made one
+      if (err) { SYNC = before; return setSyncMsg(err === 401 || err === 403 ? 'that token didn\'t work: it needs Gists read and write' : 'couldn\'t reach GitHub, try again', before ? SYNC_STATE : 'wait'); }
       for (var i = 0; list && i < list.length; i++) { if (list[i].files && list[i].files[SYNC_FILE]) { SYNC.gist = list[i].id; } }
       var ready = function () {
         try { localStorage.setItem('mynews.sync', JSON.stringify(SYNC)); } catch (e) {}
@@ -728,7 +777,7 @@
       if (SYNC.gist) { return ready(); }
       var files = {}; files[SYNC_FILE] = { content: syncState() };
       gh('POST', '/gists', { description: 'News app: learning progress (synced between my devices)', 'public': false, files: files }, function (err2, g) {
-        if (err2 || !g || !g.id) { SYNC = null; return setSyncMsg('couldn\'t create the sync gist: the token needs Gists read and write'); }
+        if (err2 || !g || !g.id) { SYNC = before; return setSyncMsg('couldn\'t create the sync gist: the token needs Gists read and write', before ? SYNC_STATE : 'wait'); }
         SYNC.gist = g.id;
         ready();
       });
@@ -736,7 +785,8 @@
   }
   function syncOff() {
     if (!window.confirm('Stop syncing ticks on this device? Your ticks stay here and on your other devices.')) { return; }
-    SYNC = null; SYNC_MSG = '';
+    SYNC = null; SYNC_MSG = ''; SYNC_STATE = ''; SYNC_RUN++; SYNCING = 0;
+    statusLine();
     try { localStorage.removeItem('mynews.sync'); } catch (e) {}
     learnProgress();
   }
@@ -894,7 +944,7 @@
       if (up) {
         up.innerHTML = '<h3>Up next' + (next ? ' · ' + esc(next.box) : '') + '</h3>' +
           (next ? stepRow(next.s, next.n, next.label, next.ask) : '<p class="note">All ' + total + ' lessons done.' + (tracks[t] === 'learn' ? ' New ones appear in "New to try" below.' : '') + '</p>') +
-          (SYNC ? '<p class="note">✓ Synced across your devices (ticks, stories read and hidden, videos) · <span class="sync-msg">' + esc(SYNC_MSG) + '</span> · <button type="button" class="unfold-btn" data-sync="off">Turn off</button></p>'
+          (SYNC ? '<p class="note">' + (SYNC_STATE === 'bad' ? '' : '✓ ') + 'Synced across your devices (ticks, stories read and hidden, videos) · <span class="sync-msg">' + esc(SYNC_MSG) + '</span> · <button type="button" class="unfold-btn" data-sync="off">Turn off</button></p>'
             : MODERN ? '<p class="note">Keep ticks in step on all your devices: <button type="button" class="unfold-btn" data-sync="on">Turn on sync</button> · or <button type="button" class="unfold-btn" data-progress="1">copy a progress link</button> <b class="sync-msg">' + esc(SYNC_MSG) + '</b></p>'
             : '<p class="note">Move your ticks to another device: <button type="button" class="unfold-btn" data-progress="1">Copy progress link</button></p>');
       }
@@ -2255,6 +2305,12 @@
     BUILD_MSG = '';
     maybeRebuild(true);
   }
+  function syncStatus() {  // on every screen: is this device in step with the others?
+    if (!MODERN) { return ''; }
+    if (!SYNC) { return SYNC_MSG ? ' · ' + esc(SYNC_MSG) + ' · <a href="#" data-sync="on">try again</a>' : APP ? ' · <a href="#" data-sync="on">turn on sync</a>' : ''; }
+    if (SYNC_STATE === 'bad') { return ' · <b>sync has stopped on this device</b> · <a href="#" data-sync="on">put in a new token</a>'; }
+    return SYNC_MSG ? ' · ' + esc(SYNC_MSG) : '';
+  }
   function statusLine() {
     var rt = document.documentElement;
     rt.className = rt.className.replace(/\s*\bloading\b/g, '') + (NET === 'wait' ? ' loading' : '');
@@ -2263,7 +2319,7 @@
     var now = new Date();
     $('updated').innerHTML = DAYS[now.getDay()] + ' ' + now.getDate() + ' ' + MON[now.getMonth()] + ' · report built ' + ago(SHOWN.updated) +
       (NET === 'wait' ? ' · updating…' : NET === 'fail' ? ' · saved copy, no connection' : navigator.onLine === false ? ' · offline copy' : '') +
-      (MODERN && NET !== 'wait' ? ' · ↻' : '') +
+      (MODERN && NET !== 'wait' ? ' · ↻' : '') + syncStatus() +
       (BUILD_MSG ? ' · <b>' + esc(BUILD_MSG) + '</b>' + (/can't/.test(BUILD_MSG) ? ' · <a href="#" data-autobuild="1">fix</a>' : '') :
         MODERN && !buildToken() && staleNews() ? ' · <a href="#" data-autobuild="1">turn on auto-update</a>' : '');
   }
@@ -3207,6 +3263,7 @@
       ptrEl.style.transform = 'translateY(64px)';
       ptrEl.firstChild.style.transform = '';
       refresh(0);
+      syncNow();
       maybeRebuild(true);
       var waited = 0, t = setInterval(function () {
         waited += 250;
@@ -3216,10 +3273,15 @@
   }
   if (document.addEventListener) {
     document.addEventListener('visibilitychange', function () {
+      if (document.visibilityState === 'hidden') { syncLeaving(); }
       if (document.visibilityState === 'visible') { if (NEW_PAGE) { location.reload(); return; } refresh(10 * 60 * 1000); syncNow(); maybeRebuild(); checkPage(); }
     });
     window.addEventListener('pageshow', function (e) { if (e.persisted) { refresh(10 * 60 * 1000); } });
-    window.addEventListener('online', function () { if (NET === 'fail') { refresh(0); } });
+    window.addEventListener('online', function () { if (NET === 'fail') { refresh(0); } syncNow(); });
+    window.addEventListener('pagehide', syncLeaving);
+    setInterval(function () {  // two devices open side by side: look once a minute for what the other one did
+      if (SYNC && SYNC_STATE !== 'bad' && document.visibilityState === 'visible' && new Date().getTime() - SYNC_TRIED > 55000) { syncNow(); }
+    }, 15000);
   }
   // A new version of the page itself was saved in the background (sw.js): offer to switch to it now
   // A newer version of the page is saved on this device: reload now if you're not looking, otherwise offer Reload and
@@ -3493,10 +3555,11 @@
   // Refresh by hand: tap the "report built … ago" line, or the ↻ button in the app
   $('updated').onclick = function (e) {
     var t = (e || window.event).target || (e || window.event).srcElement;
+    if (t && t.getAttribute && t.getAttribute('data-sync')) { if (e && e.preventDefault) { e.preventDefault(); } syncOn(); return; }
     if (t && t.getAttribute && t.getAttribute('data-autobuild')) { if (e && e.preventDefault) { e.preventDefault(); } autoBuildOn(); return; }
-    refresh(0); maybeRebuild(true);
+    refresh(0); syncNow(); maybeRebuild(true);
   };
-  $('refreshBtn').onclick = function () { refresh(0); maybeRebuild(true); };
+  $('refreshBtn').onclick = function () { refresh(0); syncNow(); maybeRebuild(true); };
   // Search from any screen in the app: the search box opens as a panel over the current screen
   function closeSearch() { var r = document.documentElement; r.className = r.className.replace(/\s*\bsearching\b/g, ''); }
   $('searchBtn').onclick = function () {

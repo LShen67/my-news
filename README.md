@@ -40,11 +40,13 @@ GitHub sometimes delays or drops the hourly build (scheduled runs can be late or
 
 ## Sync across devices
 
-What you do in the app is saved in each device's browser: Learn and Career ticks, stories you've opened (greyed out, and no longer counted as NEW), stories you swiped away (and Undo), and videos you've watched. To keep all of it in step on your phone, iPad and Chromebook, tap **Turn on sync** in an Up next card (Learn or Career) on each device and paste a GitHub token. Everything then syncs on its own: when you tick, when you open the app, and when you come back to it (the latest change wins).
+What you do in the app is saved in each device's browser: Learn and Career ticks, stories you've opened (greyed out, and no longer counted as NEW), stories you swiped away (and Undo), and videos you've watched. To keep all of it in step on your phone, iPad and Chromebook, tap **turn on sync** in the line at the top of the News screen (or in an Up next card, Learn or Career) on each device and paste a GitHub token. Everything then syncs on its own: when you tick, when you leave the app, when you open it or come back to it, with ↻, and once a minute while it is open (the latest change wins).
+
+The line at the top always says how it is going: `synced 10:42`, `not synced (offline?), will try again`, or `sync has stopped on this device` with a link to put in a new token. On an iPad or iPhone, Safari and the app on the Home Screen keep their own data, so turn sync on in the one you use.
 
 - **Make the token once** on GitHub: Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token. Give it no repository access and one account permission: **Gists: Read and write** ([GitHub docs](https://docs.github.com/en/rest/authentication/permissions-required-for-fine-grained-personal-access-tokens)). Paste the same token on each device.
 - **Where progress is kept:** a private (secret) gist on your account, `my-news-learned.json`, made by the first device; the others find it. It holds only links and times: lessons ticked or unticked, stories opened (last 14 days) or hidden (last 30 days), videos watched (last 30 days).
-- **The token stays in the browser** of each device (`localStorage`); it is never in this repository or the website. **Turn off** in the Up next card removes it from that device and keeps your ticks. If the token expires, the card says so: turn sync off and on again with a new token.
+- **The token stays in the browser** of each device (`localStorage`); it is never in this repository or the website. **Turn off** in the Up next card removes it from that device and keeps your ticks. If the token expires, the line at the top says so and takes a new one.
 - Not on the Kindle; the **progress link** still works everywhere as a manual alternative.
 
 ## Choosing stories
