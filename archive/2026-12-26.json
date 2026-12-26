@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-26T06:21+00:00",
+ "updated": "2026-12-26T13:38+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -31,7 +31,7 @@
        "source": "Reuters",
        "summary": "",
        "time": "2026-12-21T19:39:43+00:00",
-       "outlets": 11,
+       "outlets": 13,
        "new": false
       }
      ],
@@ -257,6 +257,7 @@
        "summary": "",
        "time": "2026-12-19T06:30:00+00:00",
        "outlets": 2,
+       "older": true,
        "tag": "Compare the Market",
        "new": false
       }
@@ -286,22 +287,22 @@
        "new": true
       },
       {
-       "title": "Equifax Car Finance Data Breach: Were You Affected?",
-       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83RGVTc2tUbjVFUFltUjJxeUZ1YktQYUMyX1JPXzNyalFCVXhLZ3dhVXdFNkNac09wcVZ3Rkw5X2dHTVVNY0kyeUpjQjVocDRaRlV5dUR1d3ZEdnJYVXAzSjJmcl9JdGdBWlVieTczcjFpMmh0NEE?oc=5",
-       "source": "Lawyer Monthly",
-       "summary": "",
-       "time": "2026-12-20T11:08:20+00:00",
-       "outlets": 1,
-       "new": true
-      },
-      {
        "title": "TransUnion CIBIL Introduces TruIQ Analytics Studio to Help Financial Institutions Build Customized Credit Risk Models and Lending Policies",
        "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNU0o1eWc0Q003MjVZSVRsTmlfeXV4RHQ0MnlackVodkRZS1B2c21RbkJndzBySVp3WnI4WG5McWRiUFNyTjFkZ3JhSmROWFJIcWlpaHBLbmJIY3BXUTdJX013cmM2clp2blUwU19LekJpbWl4NHkxVWY5bURIakV2eHc0U0VDbi1SM1dSNDhYUVFjSURZUEotNVlSTXBuV0VCWWNtUk5nWmhsbTBFUzcza3I4WGtLTkhQMjQyTkJQTDhsaE5rSUFndkxTRWxTM0tRU3FHTUpSVl82M0szZkxFRjBzNnd0cTJ2Qkc0VDU1bVZhNDFONl9NdmFhZ1AtRG5yemdITjI5Ulg5Zmpaa1E1aHln?oc=5",
        "source": "Big News Network.com",
        "summary": "",
        "time": "2026-12-23T13:17:00+00:00",
        "outlets": 1,
-       "new": false,
+       "new": false
+      },
+      {
+       "title": "Equifax Car Finance Data Breach: Were You Affected?",
+       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83RGVTc2tUbjVFUFltUjJxeUZ1YktQYUMyX1JPXzNyalFCVXhLZ3dhVXdFNkNac09wcVZ3Rkw5X2dHTVVNY0kyeUpjQjVocDRaRlV5dUR1d3ZEdnJYVXAzSjJmcl9JdGdBWlVieTczcjFpMmh0NEE?oc=5",
+       "source": "Lawyer Monthly",
+       "summary": "",
+       "time": "2026-12-20T11:08:20+00:00",
+       "outlets": 1,
+       "new": true,
        "earlier": true
       }
      ],
@@ -477,6 +478,20 @@
      "last": {
       "text": "Last: Leeds 3–0 Fulham (Lost)",
       "date": "2026-12-19"
+     },
+     "videos": [
+      {
+       "title": "Smith Rowe and Larsson Back in Contention | Álvaro Arbeloa Press Conference | Fulham v Brighton",
+       "link": "https://www.youtube.com/watch?v=GVmjtQt1aKU",
+       "time": "2026-12-24T12:33:37+00:00",
+       "channel": "Fulham FC"
+      }
+     ],
+     "video": {
+      "title": "Smith Rowe and Larsson Back in Contention | Álvaro Arbeloa Press Conference | Fulham v Brighton",
+      "link": "https://www.youtube.com/watch?v=GVmjtQt1aKU",
+      "time": "2026-12-24T12:33:37+00:00",
+      "channel": "Fulham FC"
      },
      "name": "Fulham (men's team)",
      "type": "feed"
@@ -1493,7 +1508,7 @@
    "Credit Agency Equifax Fined £781,000 by FCA (LeapRate)"
   ],
   "by": "headlines",
-  "made": "2026-12-26T06:21+00:00"
+  "made": "2026-12-26T13:38+00:00"
  },
  "jokes": {
   "date": "2026-12-26",
