@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-26T19:03+00:00",
+ "updated": "2026-12-26T22:43+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -31,7 +31,7 @@
        "source": "Reuters",
        "summary": "",
        "time": "2026-12-21T19:39:43+00:00",
-       "outlets": 14,
+       "outlets": 7,
        "new": false
       }
      ],
@@ -143,7 +143,7 @@
        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSFJ0WVlHY05veUlDelNLcUZSQ3BOZzF0TlBUaWtlMWhWOTBTcmRDdU1oM0o0a2QwTTFERHkxRzNuQWQ0S0pfejNHQ3RSZTNhd2UyOGg0UFYwMERWLWhhZGZLbkNJZTJuOFo3SlNsV1JrT0NNSnFmVEI4bkJySW50RU1XMV8?oc=5",
        "source": "Financial Times",
        "summary": "",
-       "time": "2026-12-26T05:00:20+00:00",
+       "time": "2026-12-26T05:05:15+00:00",
        "outlets": 1,
        "tag": "Monzo",
        "new": true
@@ -299,6 +299,15 @@
        "new": false
       },
       {
+       "title": "Last Chance to Claim Up to $280 From Equifax's $100 Million Settlement",
+       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQck85MUp6QXV6VlowU0FENjRyNXdid1hrWmptTDhRQ01SVFNKTmFVSlhTckNzRWg2emszblpsNW1VQTM3R28xSXJvUXNiV3g4czk2SXFRMHBCV3R6c2Q5MFZOYXE2YnNrT3RoSXNCMFBJeW1NUzRSVXlyOWxKQmRrSjRR?oc=5",
+       "source": "AOL.co.uk",
+       "summary": "",
+       "time": "2026-12-26T16:00:00+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "FCA fines Equifax for wrongly sharing personal data with unauthorized firm",
        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQmw0ZXFDTzY4RWpDV0RNX2xqaVA2cGZaUEdFbXVYN0o1OXlZQmkzLVZsbnJ2SUJWQ0xVTnl4aGp2T0dfeU1WbzFpeWFjdVNnVDNWRkIyN3lDU3p4TEQxVFUxNC12ZkVOUkZYMHFnVmIwZXdIRGZFcmtFaEpvaWxlRWlrdnpyQ3MxNEVJZHU0c3Rmb01rV2tqRl85N1FDRTNZd05ORTVkQUZpeHFTaC1lZ2pOUURzdTVYaVd4VDRIdTJZOXpvM08zLQ?oc=5",
        "source": "Compliance Week",
@@ -314,7 +323,8 @@
        "summary": "",
        "time": "2026-12-23T13:17:00+00:00",
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       },
       {
        "title": "Equifax Car Finance Data Breach: Were You Affected?",
@@ -477,13 +487,32 @@
     {
      "items": [
       {
+       "title": "Hinshelwood stars as Brighton dominate struggling Fulham",
+       "link": "https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Sport",
+       "summary": "Jack Hinshelwood scores twice as Brighton dispatch Fulham 4-0 at Craven Cottage to move up to second in the Premier League.",
+       "time": "2026-12-26T22:37:14+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
+       "title": "Magical Manzambi produces again as Fulham pushing self-destruct button",
+       "link": "https://www.skysports.com/football/news/12040/13627465/johan-manzambi-becoming-the-assist-king-liverpool-finishing-costly-and-fulham-self-destructing-premier-league-hits-and-misses",
+       "source": "Sky Sports",
+       "summary": "",
+       "time": "2026-12-26T18:00:00+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "Jack Hinshelwood double keeps Brighton riding high and Fulham in tailspin",
        "link": "https://www.theguardian.com/football/2026/dec/26/fulham-brighton-premier-league-match-report",
        "source": "The Guardian",
        "summary": "With an hour gone at Craven Cottage, Brighton already 3-0 up, and the away fans amusing themselves in a near-silent Boxing Day stadium by singing a song that ends with “this year,…",
        "time": "2026-12-26T17:13:45+00:00",
        "outlets": 1,
-       "new": true
+       "new": true,
+       "earlier": true
       },
       {
        "title": "Fulham thrashed by Brighton as fans turn on Arbeloa",
@@ -492,7 +521,8 @@
        "summary": "Fulham were booed off at Craven Cottage as a 4-0 thrashing by Brighton intensified the pressure on head coach Alvaro Arbeloa.",
        "time": "2026-12-26T17:00:00+00:00",
        "outlets": 1,
-       "new": true
+       "new": true,
+       "earlier": true
       },
       {
        "title": "Fulham fan: ‘Robinson’s red card killed us’ in Leeds defeat",
@@ -532,10 +562,16 @@
      },
      "videos": [
       {
-       "title": "Kostoulas SHINES as Seagulls thump Cottagers ⭐️ | Fulham 0-4 Brighton | Premier League Highlights",
+       "title": "Kostoulas shines as Seagulls thump Cottagers ⭐️ | Fulham 0-4 Brighton | Premier League Highlights",
        "link": "https://www.youtube.com/watch?v=1f1d45PTihA",
        "time": "2026-12-26T17:26:23+00:00",
        "channel": "Sky Sports Premier League"
+      },
+      {
+       "title": "Defeat at the Cottage | Fulham 0-4 Brighton | Premier League Highlights",
+       "link": "https://www.youtube.com/watch?v=wVg7yKaaRjM",
+       "time": "2026-12-26T22:00:16+00:00",
+       "channel": "Fulham FC"
       },
       {
        "title": "Smith Rowe and Larsson Back in Contention | Álvaro Arbeloa Press Conference | Fulham v Brighton",
@@ -545,7 +581,7 @@
       }
      ],
      "video": {
-      "title": "Kostoulas SHINES as Seagulls thump Cottagers ⭐️ | Fulham 0-4 Brighton | Premier League Highlights",
+      "title": "Kostoulas shines as Seagulls thump Cottagers ⭐️ | Fulham 0-4 Brighton | Premier League Highlights",
       "link": "https://www.youtube.com/watch?v=1f1d45PTihA",
       "time": "2026-12-26T17:26:23+00:00",
       "channel": "Sky Sports Premier League"
@@ -1576,7 +1612,7 @@
    "Credit Agency Equifax Fined £781,000 by FCA (LeapRate)"
   ],
   "by": "headlines",
-  "made": "2026-12-26T19:03+00:00"
+  "made": "2026-12-26T22:43+00:00"
  },
  "jokes": {
   "date": "2026-12-26",
