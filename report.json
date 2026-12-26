@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-26T01:35+00:00",
+ "updated": "2026-12-26T06:21+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -129,14 +129,14 @@
        "new": false
       },
       {
-       "title": "Monzo Bank, Ltd. Stolen Credit Cards: 14,809 Recovered",
-       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8tLWFuYVR2ZjNTai1KQ25UMDRvY1Jld0FVUFRmQkRxN1RJOHgzTmIySHJramtjMkJNaUpIdmJDR05DOUNDcWhvLXF5WlZ3YkhWV3NjdzlZNUF6ZzM2QnZmV0FJQlZpRmQ1dzRPdmZ4bWhjWkdURDhyZDVn?oc=5",
-       "source": "SOCRadar",
+       "title": "Revolut and Monzo account for a quarter of UK bank fraud complaints",
+       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSFJ0WVlHY05veUlDelNLcUZSQ3BOZzF0TlBUaWtlMWhWOTBTcmRDdU1oM0o0a2QwTTFERHkxRzNuQWQ0S0pfejNHQ3RSZTNhd2UyOGg0UFYwMERWLWhhZGZLbkNJZTJuOFo3SlNsV1JrT0NNSnFmVEI4bkJySW50RU1XMV8?oc=5",
+       "source": "Financial Times",
        "summary": "",
-       "time": "2026-12-21T19:40:09+00:00",
+       "time": "2026-12-26T05:00:20+00:00",
        "outlets": 1,
        "tag": "Monzo",
-       "new": false
+       "new": true
       },
       {
        "title": "Revolut Sets Sights on US Consumers to Become ‘Next JPMorgan’",
@@ -257,6 +257,15 @@
     {
      "items": [
       {
+       "title": "Credit Agency Equifax Fined £781,000 by FCA",
+       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVmw3Snoyand0WEVaNmtlTTJGeXRnYzNuSVhQNEpPdHN4U2xQWnpHbVRSb09JZkE5cDdlNHNoTW8xNzdHLUJtcDlGYmRrT3VNZEczVWh2Z1NlcHRiVzRTX2F5b1lrQzYxdWljU1hndC1YNzZlRTFKWTZ1ZTZxYmVnWUVUWTQ?oc=5",
+       "source": "LeapRate",
+       "summary": "",
+       "time": "2026-12-21T17:00:09+00:00",
+       "outlets": 2,
+       "new": false
+      },
+      {
        "title": "FCA fines Equifax for wrongly sharing personal data with unauthorized firm",
        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQmw0ZXFDTzY4RWpDV0RNX2xqaVA2cGZaUEdFbXVYN0o1OXlZQmkzLVZsbnJ2SUJWQ0xVTnl4aGp2T0dfeU1WbzFpeWFjdVNnVDNWRkIyN3lDU3p4TEQxVFUxNC12ZkVOUkZYMHFnVmIwZXdIRGZFcmtFaEpvaWxlRWlrdnpyQ3MxNEVJZHU0c3Rmb01rV2tqRl85N1FDRTNZd05ORTVkQUZpeHFTaC1lZ2pOUURzdTVYaVd4VDRIdTJZOXpvM08zLQ?oc=5",
        "source": "Compliance Week",
@@ -266,22 +275,13 @@
        "new": true
       },
       {
-       "title": "TransUnion CIBIL Introduces TruIQ Analytics Studio to Help Financial Institutions Build Customized Credit Risk Models and Lending Policies",
-       "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNU0o1eWc0Q003MjVZSVRsTmlfeXV4RHQ0MnlackVodkRZS1B2c21RbkJndzBySVp3WnI4WG5McWRiUFNyTjFkZ3JhSmROWFJIcWlpaHBLbmJIY3BXUTdJX013cmM2clp2blUwU19LekJpbWl4NHkxVWY5bURIakV2eHc0U0VDbi1SM1dSNDhYUVFjSURZUEotNVlSTXBuV0VCWWNtUk5nWmhsbTBFUzcza3I4WGtLTkhQMjQyTkJQTDhsaE5rSUFndkxTRWxTM0tRU3FHTUpSVl82M0szZkxFRjBzNnd0cTJ2Qkc0VDU1bVZhNDFONl9NdmFhZ1AtRG5yemdITjI5Ulg5Zmpaa1E1aHln?oc=5",
-       "source": "Big News Network.com",
+       "title": "Equifax Car Finance Data Breach: Were You Affected?",
+       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83RGVTc2tUbjVFUFltUjJxeUZ1YktQYUMyX1JPXzNyalFCVXhLZ3dhVXdFNkNac09wcVZ3Rkw5X2dHTVVNY0kyeUpjQjVocDRaRlV5dUR1d3ZEdnJYVXAzSjJmcl9JdGdBWlVieTczcjFpMmh0NEE?oc=5",
+       "source": "Lawyer Monthly",
        "summary": "",
-       "time": "2026-12-23T13:17:00+00:00",
+       "time": "2026-12-20T11:08:20+00:00",
        "outlets": 1,
-       "new": false
-      },
-      {
-       "title": "Credit Agency Equifax Fined £781,000 by FCA",
-       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVmw3Snoyand0WEVaNmtlTTJGeXRnYzNuSVhQNEpPdHN4U2xQWnpHbVRSb09JZkE5cDdlNHNoTW8xNzdHLUJtcDlGYmRrT3VNZEczVWh2Z1NlcHRiVzRTX2F5b1lrQzYxdWljU1hndC1YNzZlRTFKWTZ1ZTZxYmVnWUVUWTQ?oc=5",
-       "source": "LeapRate",
-       "summary": "",
-       "time": "2026-12-21T17:00:09+00:00",
-       "outlets": 1,
-       "new": false
+       "new": true
       }
      ],
      "name": "Credit bureaus",
@@ -456,20 +456,6 @@
      "last": {
       "text": "Last: Leeds 3–0 Fulham (Lost)",
       "date": "2026-12-19"
-     },
-     "videos": [
-      {
-       "title": "Smith Rowe and Larsson Back in Contention | Álvaro Arbeloa Press Conference | Fulham v Brighton",
-       "link": "https://www.youtube.com/watch?v=GVmjtQt1aKU",
-       "time": "2026-12-24T12:33:37+00:00",
-       "channel": "Fulham FC"
-      }
-     ],
-     "video": {
-      "title": "Smith Rowe and Larsson Back in Contention | Álvaro Arbeloa Press Conference | Fulham v Brighton",
-      "link": "https://www.youtube.com/watch?v=GVmjtQt1aKU",
-      "time": "2026-12-24T12:33:37+00:00",
-      "channel": "Fulham FC"
      },
      "name": "Fulham (men's team)",
      "type": "feed"
@@ -1483,10 +1469,10 @@
    "FCA opens investigation into Own Gold Global Limited (FCA)",
    "Zable Launches New AI Driven Car Insurance Product - (Insurance Edge)",
    "Compare the Market axing customer perks from January 16 with customers warned (Birmingham Live)",
-   "iGaming Leaders Sceptical of Pay by Bank Adoption Compared to Other Digital Sectors (FF News)"
+   "Credit Agency Equifax Fined £781,000 by FCA (LeapRate)"
   ],
   "by": "headlines",
-  "made": "2026-12-26T01:35+00:00"
+  "made": "2026-12-26T06:21+00:00"
  },
  "jokes": {
   "date": "2026-12-26",
