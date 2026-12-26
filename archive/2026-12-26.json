@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-26T15:02+00:00",
+ "updated": "2026-12-26T18:47+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -31,7 +31,7 @@
        "source": "Reuters",
        "summary": "",
        "time": "2026-12-21T19:39:43+00:00",
-       "outlets": 13,
+       "outlets": 14,
        "new": false
       }
      ],
@@ -59,13 +59,23 @@
        "new": false
       },
       {
+       "title": "Banks should refuse to pay when your AI falls for a scam",
+       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORF9qdEVjQUkyN3oxOXptOFJnQ2pnamhTc09nWWdjMGk5azREZGZXQUQ3NnlYNUJYRGJ6Vl9vRnhha2xRcUFBT1FtZm8xWGJ4dEsyNEJ2RWFHTjljaDhRTjBYaGp4UnZNMEgyVktrWU1XSS1ZRzdFZU9PUVk2VnBqc2NmTzNWVTZ5d3JvM3kwMEJ0ZU5VZHZDYkw1bEhmMk5oR19VNUFxeDM5QWVLZWJOUw?oc=5",
+       "source": "The Telegraph",
+       "summary": "",
+       "time": "2026-12-22T08:00:00+00:00",
+       "outlets": 1,
+       "new": false
+      },
+      {
        "title": "TrueLayer connects UK bank accounts to Claude via open banking",
        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQXN4bHBTTnEtUjUzbmpSeEZqVkxleDRXYnhXaDkwVTlIVUFvNmI0LVZhbkhCRlpRSEdGR2hPNWpZZ1R5UGI0ZkhWcVkxZ1dvRnU3UWJla3B1UExUR1pIcGtzR293UTFBQXBBZmFVUnBqY0lWdzU0WW5rOGJabk51dVhlc2h2Y2V1blU5RW1fR0tLZ1U?oc=5",
        "source": "The Fintech Times",
        "summary": "",
        "time": "2026-12-24T08:02:10+00:00",
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "AI in lending & fintech",
@@ -149,15 +159,14 @@
        "new": false
       },
       {
-       "title": "FUNDING CIRCLE EXTENDS TNT SPORTS PARTNERSHIP TO BACK THE EMIRATES FA CUP AND WOMEN’S FA CUP",
-       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcXprZ2hfQ0JZNzRpb09kbW5NdjJwS0tpTlFxdkJudFRpVVBYaEVPUTVxc1B3eUtTOTdFdERNb2FOaDZKajRvQUxNbTc2UDlkRUc3M2ZXa2dkdGhUd1p6WldJT2JmZnpOYUhCVzgzcWFWdFhwV3ZjVUN1cGY4RF9VYWlSTHFfdXNBZl9fZmpoZk4ycTNOc293Y2NYT0k0UQ?oc=5",
-       "source": "WBD Sports",
+       "title": "Funding Circle Holdings Stock Price Forecast. Should You Buy FCH.L?",
+       "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9abmF6SE5USDZKUVA0UGJZVmNjekhFLTljR1pEZmx5SXRIRGNCVGN4WHVRdkpyYTZBbXZjLUQ5SEhIVG54UkZRbEFR?oc=5",
+       "source": "StockInvest.us",
        "summary": "",
-       "time": "2026-12-15T14:49:38+00:00",
+       "time": "2026-12-23T08:00:00+00:00",
        "outlets": 1,
-       "older": true,
        "tag": "Funding Circle",
-       "new": false
+       "new": true
       },
       {
        "title": "Consumer finance platform Zilch picks banks to lead £2bn London float",
@@ -169,6 +178,18 @@
        "older": true,
        "tag": "Zilch",
        "new": false
+      },
+      {
+       "title": "FUNDING CIRCLE EXTENDS TNT SPORTS PARTNERSHIP TO BACK THE EMIRATES FA CUP AND WOMEN’S FA CUP",
+       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcXprZ2hfQ0JZNzRpb09kbW5NdjJwS0tpTlFxdkJudFRpVVBYaEVPUTVxc1B3eUtTOTdFdERNb2FOaDZKajRvQUxNbTc2UDlkRUc3M2ZXa2dkdGhUd1p6WldJT2JmZnpOYUhCVzgzcWFWdFhwV3ZjVUN1cGY4RF9VYWlSTHFfdXNBZl9fZmpoZk4ycTNOc293Y2NYT0k0UQ?oc=5",
+       "source": "WBD Sports",
+       "summary": "",
+       "time": "2026-12-15T14:49:38+00:00",
+       "outlets": 1,
+       "older": true,
+       "tag": "Funding Circle",
+       "new": false,
+       "earlier": true
       },
       {
        "title": "Monzo Bank, Ltd. Stolen Credit Cards: 14,809 Recovered",
@@ -405,6 +426,15 @@
     {
      "items": [
       {
+       "title": "Karun Chandhok identifies where Oscar Piastri’s McLaren title fight with Lando Norris broke open",
+       "link": "https://www.motorsport.com/f1/news/oscar-piastri-was-a-long-way-off-lando-norris-on-sundays-in-2026-says-karun-chandhok/10884582/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+       "source": "Motorsport.com",
+       "summary": "13 points separated Oscar Piastri and Lando Norris at the end of 2025’s title fight. Twelve months later, that margin exploded to 84 points - and on the Sky Sports F1 Show Season…",
+       "time": "2026-12-26T17:48:12+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "Oscar Piastri: First time in my career I had to adapt so much",
        "link": "https://www.autosport.com/f1/news/oscar-piastri-first-time-in-my-career-i-had-to-adapt-so-much/10884897/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
        "source": "Autosport",
@@ -429,7 +459,8 @@
        "summary": "From fighting for the Formula 1 world championship a year prior, Oscar Piastri suffered his first real setback in 2026 as the Australian found it hard to cope with the McLaren…",
        "time": "2026-12-22T09:25:53+00:00",
        "outlets": 2,
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "next": null,
@@ -446,13 +477,32 @@
     {
      "items": [
       {
+       "title": "Jack Hinshelwood double keeps Brighton riding high and Fulham in tailspin",
+       "link": "https://www.theguardian.com/football/2026/dec/26/fulham-brighton-premier-league-match-report",
+       "source": "The Guardian",
+       "summary": "With an hour gone at Craven Cottage, Brighton already 3-0 up, and the away fans amusing themselves in a near-silent Boxing Day stadium by singing a song that ends with “this year,…",
+       "time": "2026-12-26T17:13:45+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
+       "title": "Fulham thrashed by Brighton as fans turn on Arbeloa",
+       "link": "https://www.skysports.com/football/fulham-vs-brighton-and-hove-albion/report/559608",
+       "source": "Sky Sports",
+       "summary": "Fulham were booed off at Craven Cottage as a 4-0 thrashing by Brighton intensified the pressure on head coach Alvaro Arbeloa.",
+       "time": "2026-12-26T17:00:00+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "Fulham fan: ‘Robinson’s red card killed us’ in Leeds defeat",
        "link": "https://www.bbc.co.uk/sport/football/videos/c58j4jvged9xo?at_medium=RSS&at_campaign=rss",
        "source": "BBC Sport",
        "summary": "Fulham fan John Charles said his team had the edge over Leeds in the first half until Antonee Robinson's red card.",
        "time": "2026-12-19T18:32:38+00:00",
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       },
       {
        "title": "Calvert-Lewin strikes as Leeds punish 10-man Fulham to extend unbeaten home run",
@@ -461,15 +511,16 @@
        "summary": "As Christmas specials go, Leeds eventually played all the right notes, but not necessarily in the right order, as they secured victory despite a disjointed display. It was a…",
        "time": "2026-12-19T17:34:56+00:00",
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "next": {
-      "what": "Brighton (H)",
+      "what": "Arsenal (H)",
       "home": "Fulham",
-      "away": "Brighton",
+      "away": "Arsenal",
       "where": "Craven Cottage",
-      "time": "2026-12-26T15:00:00Z",
+      "time": "2026-12-30T19:30:00Z",
       "listen": "https://www.bbc.co.uk/sport/football/teams/fulham"
      },
      "standing": {
@@ -481,6 +532,12 @@
      },
      "videos": [
       {
+       "title": "Kostoulas SHINES as Seagulls thump Cottagers ⭐️ | Fulham 0-4 Brighton | Premier League Highlights",
+       "link": "https://www.youtube.com/watch?v=1f1d45PTihA",
+       "time": "2026-12-26T17:26:23+00:00",
+       "channel": "Sky Sports Premier League"
+      },
+      {
        "title": "Smith Rowe and Larsson Back in Contention | Álvaro Arbeloa Press Conference | Fulham v Brighton",
        "link": "https://www.youtube.com/watch?v=GVmjtQt1aKU",
        "time": "2026-12-24T12:33:37+00:00",
@@ -488,10 +545,10 @@
       }
      ],
      "video": {
-      "title": "Smith Rowe and Larsson Back in Contention | Álvaro Arbeloa Press Conference | Fulham v Brighton",
-      "link": "https://www.youtube.com/watch?v=GVmjtQt1aKU",
-      "time": "2026-12-24T12:33:37+00:00",
-      "channel": "Fulham FC"
+      "title": "Kostoulas SHINES as Seagulls thump Cottagers ⭐️ | Fulham 0-4 Brighton | Premier League Highlights",
+      "link": "https://www.youtube.com/watch?v=1f1d45PTihA",
+      "time": "2026-12-26T17:26:23+00:00",
+      "channel": "Sky Sports Premier League"
      },
      "name": "Fulham (men's team)",
      "type": "feed"
@@ -1519,7 +1576,7 @@
    "Credit Agency Equifax Fined £781,000 by FCA (LeapRate)"
   ],
   "by": "headlines",
-  "made": "2026-12-26T15:02+00:00"
+  "made": "2026-12-26T18:47+00:00"
  },
  "jokes": {
   "date": "2026-12-26",
