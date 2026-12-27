@@ -15,6 +15,8 @@ jobs:
       prices: ${{ steps.due.outputs.prices }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - id: due
         run: python scripts/run_state.py due prices
   news:   # GitHub's timers run late and in clumps, so any scheduled run also gets the news page going when it is old
@@ -25,10 +27,12 @@ jobs:
       actions: write
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - id: old
         run: python scripts/run_state.py stale 55
       - if: steps.old.outputs.build == 'true'
-        run: gh workflow run news.yml --ref main
+        run: gh workflow run news.yml --ref main -f auto=true
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
@@ -43,6 +47,8 @@ jobs:
       PRIVATE_LOG: private_log_prices.txt   # sealed with the prices, so this job never touches a file the news build saves
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - run: pip install cryptography pypdf==7.4.2
       - run: python scripts/vault.py unseal
       - run: python scripts/quiet.py scripts/update_prices.py

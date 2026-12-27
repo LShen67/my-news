@@ -55,6 +55,20 @@ test('prices and energy', async (p) => {
   assert.match(t, /One, Two block automatic checks/); assert.match(t, /last known £119\.00 at One earlier today/);
   assert.match(t, /Not worth switching yet: the best deal is £120 a year cheaper before exit fees/);
 });
+test('an update asked for by hand', async (p, ctx) => {
+  const q = await ctx.newPage(), asked = []; let online = false;
+  await ctx.route('https://api.github.com/**', (r) => { if (/dispatches/.test(r.request().url())) { asked.push(JSON.parse(r.request().postData() || '{}')); } return online ? r.fulfill({ status: 204, body: '' }) : r.abort(); });
+  await q.addInitScript(() => localStorage.setItem('mynews.buildtoken', 'x'));
+  await q.clock.setFixedTime(new Date('2026-12-27T20:30:00Z')); await q.goto('https://news.test/index.html'); await q.waitForTimeout(1500);
+  const before = asked.length; assert.ok(before >= 1, 'old news: asked for on opening'); online = true;
+  await q.evaluate(() => document.getElementById('refreshBtn').click()); await q.waitForTimeout(700);
+  assert.strictEqual(asked.length, before + 1, 'the button asks again at once'); assert.deepStrictEqual(asked[before], { ref: 'main', inputs: { auto: 'true' } });
+});
+test('a day that is not kept any more', async (p, ctx) => {
+  let asked = 0; const q = await ctx.newPage(); q.on('request', (r) => { if (/archive\/2026-01-01/.test(r.url())) { asked++; } });
+  await q.clock.install({ time: new Date(NOW) }); await q.goto('https://news.test/index.html?date=2026-01-01'); await q.waitForTimeout(400); await q.clock.runFor(120000); await q.waitForTimeout(200);
+  assert.match(await q.innerText('#updated'), /The news from 1 Jan isn't kept any more: only the last 14 days are/); assert.strictEqual(asked, 1);
+});
 test('nothing short enough', async (p) => {
   const tap = (sel) => p.evaluate((s) => document.querySelector(s).click(), sel), note = () => p.evaluate(() => { const n = document.querySelector('.time-none'); return n && n.style.display !== 'none' ? n.textContent : ''; });
   assert.strictEqual(await note(), '');

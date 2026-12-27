@@ -28,6 +28,12 @@ def blocks(r, kind=None):
     return [b for sec in r["sections"] for b in sec["blocks"] if kind is None or b.get("type") == kind]
 
 
+def current(r, kind, today=None):
+    """The boxes read today. One kept from an earlier day (its source is down) would be told again as news."""
+    today = (today or datetime.now(UK).date()).isoformat()
+    return [b for b in blocks(r, kind) if not b.get("kept_from") or datetime.fromisoformat(b["kept_from"]).astimezone(UK).date().isoformat() >= today]
+
+
 def listed(names):
     names = list(names)
     return names[0] if len(names) == 1 else "%s and %s" % (", ".join(names[:-1]), names[-1])
@@ -79,7 +85,7 @@ def tube_lines(r, today=None):
     """Closures, strikes and late starts at your Tube stations, today and tomorrow (the Tube box's own data)."""
     today = today or datetime.now(UK).date()
     groups = {}   # (day, order, what, why, hours) -> stations, so stations with the same news share a line
-    for b in blocks(r, "tfl_stations"):
+    for b in current(r, "tfl_stations", today):
         for row in b.get("rows", []):
             if row.get("today") in ("strike", "reduced service") or re.match(r"no .*trains$", row.get("today") or ""):   # already in force when the page was built
                 to = row.get("today_to") or ""
@@ -134,7 +140,7 @@ def money(r):
     for b in blocks(r, "energy_deals"):  # a cheaper energy deal than your current tariff (after exit fees)
         if b.get("alert"):
             out.append("⚡ Energy deal: %s saves about £%d a year" % (b["alert"]["label"], b["alert"]["net"]))
-    for b in blocks(r, "pension_deals"):  # a new SIPP transfer cashback offer
+    for b in current(r, "pension_deals"):  # a new SIPP transfer cashback offer
         for o in b.get("offers", []):
             if o.get("new") and o.get("top", 0) >= b.get("alert_min", 500):
                 out.append("🏦 Pension deal: %s, %s (ends %s)" % (o["provider"], o["headline"], o.get("deadline") or "?"))
@@ -142,7 +148,7 @@ def money(r):
 
 
 def housel(r):
-    for b in blocks(r, "housel"):  # the key line of a new post of his, on its first day
+    for b in current(r, "housel"):  # the key line of a new post of his, on its first day
         q = next((q for q in b.get("quotes", []) if q.get("new")), None)
         if q:
             return ["💬 New from Morgan Housel: “%s”" % q["text"]]
@@ -156,7 +162,7 @@ def air(r):
 
 
 def running(r):
-    return ["🏃 New running best: %s" % ", ".join(b["new_best"]) for b in blocks(r, "run_bests") if b.get("new_best")]
+    return ["🏃 New running best: %s" % ", ".join(b["new_best"]) for b in current(r, "run_bests") if b.get("new_best")]
 
 
 def homes(r):

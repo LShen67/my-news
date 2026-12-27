@@ -1315,7 +1315,7 @@
       h += '<table class="etf">';
       for (var ec = 0; ec < b.rows.length; ec++) {
         var er = b.rows[ec], dv = er.prev === null || er.prev === undefined ? null : Math.round((er.value - er.prev) * 100) / 100;
-        h += '<tr><td><a href="' + esc(er.link) + '" target="_blank" rel="noopener">' + esc(er.name) + '</a><span class="etf-name">' + esc(er.when) + '</span></td>' +
+        h += '<tr><td><a href="' + esc(er.link) + '" target="_blank" rel="noopener">' + esc(er.name) + '</a><span class="etf-name">' + esc(er.when) + (er.kept ? ' · not refreshed since ' + day(er.kept) : '') + '</span></td>' +
           '<td class="num"><b>' + econ(er.value, er.unit) + '</b></td>' +
           '<td class="num">' + (dv === null ? '' : dv === 0 ? 'unchanged' : (dv > 0 ? '▲ ' : '▼ ') + 'from ' + econ(er.prev, er.unit)) + '</td></tr>';
       }
@@ -1615,7 +1615,7 @@
         if (!nx.length) { h += '<span class="etf-name">No closures in the next ' + Math.round((b.days_ahead || 45) / 7) + ' weeks</span>'; }
         for (var tn = 0; tn < nx.length; tn++) {
           var N = nx[tn], span = tday(N.from) + (N.to && N.to.slice(0, 10) !== N.from.slice(0, 10) ? '–' + tday(N.to) : '');
-          h += '<span class="etf-name">' + (N.strike ? '🪧 ' : '') + esc(span) + ': ' + esc(N.what) + (N.why ? ' (' + esc(N.why) + ')' : '') + '</span>';
+          h += '<span class="etf-name">' + (N.strike ? '🪧 ' : '') + esc(span) + ': ' + esc(N.what) + (N.from.slice(11, 16) >= '12:00' && N.what.indexOf('first train') < 0 ? ' from ' + N.from.slice(11, 16) : '') + (N.why ? ' (' + esc(N.why) + ')' : '') + '</span>';
         }
         h += '</td><td class="num">' + (R.today ? '<b class="up">' + esc(R.today.charAt(0).toUpperCase() + R.today.slice(1)) + '</b>' : '<b class="down">Open</b>') + '<span class="etf-name">today</span></td></tr>';
       }
@@ -1848,7 +1848,7 @@
       }
       var INF = b.inflation;
       if (mf && INF && (easy.length || isa.length)) {
-        var real = function (x) { var r = Math.round((x.rate - INF.rate) * 100) / 100; return (r >= 0 ? '+' : '−') + Math.abs(r).toFixed(2) + '%'; };
+        var real = function (x) { var r = Math.round(((1 + x.rate / 100) / (1 + INF.rate / 100) - 1) * 10000) / 100; return (r >= 0 ? '+' : '−') + Math.abs(r).toFixed(2) + '%'; };
         h += '<p class="note">📉 <b>Inflation ' + INF.rate + '%</b> (<a href="' + esc(INF.link) + '" target="_blank" rel="noopener">CPIH</a>, ' + esc(INF.month) + (INF.prev !== INF.rate ? ', was ' + INF.prev + '%' : '') + '). Real return after inflation: ' +
           (easy.length ? '<b>' + real(easy[0]) + '</b> on the best easy-access (' + esc(easy[0].bank) + ' ' + esc(easy[0].rate_text) + ')' : '') +
           (isa.length ? (easy.length ? ', ' : '') + '<b>' + real(isa[0]) + '</b> on the best cash ISA (' + esc(isa[0].bank) + ' ' + esc(isa[0].rate_text) + ')' : '') + '.</p>';
@@ -2320,7 +2320,9 @@
     refresh(0);
     setTimeout(pollFresh, 60 * 1000);
   }
+  var BUILD_FORCE = false;   // asked for by hand while the report was still loading
   function maybeRebuild(force) {
+    if (force && NET === 'wait') { BUILD_FORCE = true; }
     var now = new Date().getTime(), tok = buildToken();
     if (!MODERN || VIEW_DATE || !tok || NET === 'wait' || !staleNews() || (!force && now - BUILD_ASKED < 20 * 60 * 1000)) { return; }
     BUILD_ASKED = now;
@@ -2337,7 +2339,7 @@
       else { BUILD_MSG = ''; }
       statusLine();
     };
-    x.send(JSON.stringify({ ref: 'main' }));
+    x.send(JSON.stringify({ ref: 'main', inputs: { auto: 'true' } }));
   }
   function autoBuildOn() {
     var t = window.prompt('Auto-update: paste a GitHub token that can run the my-news Actions (fine-grained token, repository my-news, permission "Actions: Read and write"; see the README). ' +
@@ -3266,10 +3268,11 @@
             if (had) { window.scrollTo(0, y); }
           }
           loadPrices();
-          if (!VIEW_DATE) { SEARCH_DAYS = null; dayNav(); maybeRebuild(); }   // only now is it known how old the news really is
+          if (!VIEW_DATE) { SEARCH_DAYS = null; dayNav(); maybeRebuild(BUILD_FORCE); BUILD_FORCE = false; }   // only now is it known how old the news really is
         });
         return;
       }
+      if (VIEW_DATE && xhr.status === 404) { $('updated').innerHTML = 'The news from ' + day(VIEW_DATE) + ' isn\'t kept any more: only the last 14 days are.'; return; }
       if (SHOWN) { NET = 'fail'; statusLine(); } else { $('updated').innerHTML = 'Report unavailable. Trying again soon.'; setTimeout(function () { if (!SHOWN) { refresh(0); } }, 30000); }
     };
     xhr.send();

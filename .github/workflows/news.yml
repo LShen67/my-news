@@ -30,6 +30,11 @@ on:
     - cron: "14 22 * * *"
     - cron: "25 23 * * *"
   workflow_dispatch:
+    inputs:
+      auto:
+        description: "Started by another job or by the app, not by hand: only when the page is old, and shops are not checked more often"
+        required: false
+        default: ""
 permissions:
   contents: write
   issues: write
@@ -41,11 +46,13 @@ jobs:
       build: ${{ steps.old.outputs.build }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # the newest: a run that waited for another one would otherwise start from before it
       - id: old
         run: python scripts/run_state.py stale 25
   build:
     needs: check
-    if: needs.check.outputs.build == 'true' || github.event_name == 'workflow_dispatch'
+    if: needs.check.outputs.build == 'true' || (github.event_name == 'workflow_dispatch' && github.event.inputs.auto != 'true')
     concurrency: report-json
     runs-on: ubuntu-latest
     timeout-minutes: 25
@@ -53,6 +60,8 @@ jobs:
       PRIVATE_PASSPHRASE: ${{ secrets.PRIVATE_PASSPHRASE }}   # private mode is on when this is set (scripts/vault.py)
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # the newest: a run that waited for another one would otherwise start from before it
       - run: pip install openpyxl cryptography
       - name: Open the private files (private mode)
         run: |
@@ -67,7 +76,7 @@ jobs:
           python scripts/run_state.py due watch
           python scripts/run_state.py due appliances
       - name: Price watch (3 times a day; opens a 'Price alert' issue when a target is hit)
-        if: steps.due.outputs.watch == 'true' || github.event_name == 'workflow_dispatch'
+        if: steps.due.outputs.watch == 'true' || (github.event_name == 'workflow_dispatch' && github.event.inputs.auto != 'true')
         run: |
           python scripts/quiet.py scripts/price_watch.py || true
           python scripts/run_state.py done watch

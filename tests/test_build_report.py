@@ -168,6 +168,26 @@ class Dates(Case):
         self.assertEqual(r.date_span("19 Dec - 3 Jan"), ("2026-12-19", "2027-01-03"))
 
 
+class Economy(Case):
+    def test_an_old_figure_says_so_and_goes_after_three_days(self):
+        r.money_and_credit = lambda: [{"name": "Consumer credit", "value": 9.8, "prev": 9.7, "when": "", "link": "x"}]   # the Bank Rate and the ONS don't answer
+        r.PREVIOUS["Economy"] = ({"type": "economy", "name": "Economy", "rows": [{"name": "Bank Rate", "value": 4.0}, {"name": "Consumer credit", "value": 9.7}]}, "2026-12-27T17:00+00:00")
+        for days, want in ((0, [("Bank Rate", "2026-12-27"), ("Consumer credit", None)]), (3, [("Bank Rate", "2026-12-27"), ("Consumer credit", None)]), (4, [("Consumer credit", None)])):
+            r.NOW = NOW + timedelta(days=days)
+            got = r.block_economy({})
+            self.assertEqual([(x["name"], x.get("kept")) for x in got["rows"]], want)
+            r.PREVIOUS["Economy"] = (dict(got, type="economy", name="Economy"), r.NOW.isoformat())
+
+
+class Morning(unittest.TestCase):
+    def test_a_box_from_an_earlier_day_is_not_told_as_news(self):
+        import notify
+        box = {"type": "run_bests", "new_best": ["5K"]}
+        lines = lambda **k: notify.running({"sections": [{"blocks": [dict(box, **k)]}]})
+        self.assertEqual((len(lines()), len(lines(kept_from=datetime.now(timezone.utc).isoformat())), len(lines(kept_from="2026-01-02T08:00+00:00"))), (1, 1, 0))
+        self.assertEqual(notify.portfolio.__name__, "portfolio")
+
+
 class Garmin(Case):
     def error(self, code):
         def token(key):
@@ -195,7 +215,7 @@ class Tube(Case):
                 return {"orderedLineRoutes": [{"naptanIds": ["A", "S", "V", "P", "Z", "Y"]}]}
             if "StopPoint" in path or "/to/" in path:
                 return []
-            return [{"id": line, "name": line.title(), "lineStatuses": [{"statusSeverityDescription": sev, "reason": why, "disruption": {"affectedStops": [{"id": e} for e in ends]},
+            return [{"id": line, "name": {"hammersmith-city": "Hammersmith & City"}.get(line, line.title()), "lineStatuses": [{"statusSeverityDescription": sev, "reason": why, "disruption": {"affectedStops": [{"id": e} for e in ends]},
                      "validityPeriods": [{"fromDate": a, "toDate": z} for a, z in when]}]} for line, sev, why, when, ends in notices]
         r.tfl_json, r.tube_late_starts = tfl_json, lambda *a, **k: []
         return {x["name"]: x for x in r.block_tfl_stations({"stations": self.stations})["rows"]}
@@ -218,6 +238,17 @@ class Tube(Case):
         nights = [("2026-12-%dT22:00:00Z" % d, "2026-12-%dT01:29:00Z" % (d + 1)) for d in (26, 27, 28)]
         got = self.box(("central", "Planned Closure", "CENTRAL LINE: Closed late evenings.", nights, []))["Mill Road"]
         self.assertEqual((got["today"], [n["from"] for n in got["next"]]), ("", ["2026-12-27T22:00", "2026-12-28T22:00"]))
+
+    def test_a_strike_is_never_left_out(self):
+        nights = [("2027-01-%02dT22:00:00Z" % d, "2027-01-%02dT01:29:00Z" % (d + 1)) for d in (4, 5, 6, 7, 11, 12)]
+        got = self.box(("central", "Planned Closure", "CENTRAL LINE: Closed late evenings.", nights, []), ("central", "Special Service", "CENTRAL LINE: Strike action.", [("2027-01-22T00:01:00Z", "2027-01-22T23:59:00Z")], []))["Mill Road"]["next"]
+        self.assertEqual(([n["what"] for n in got], got[-1]["from"][:10]), (["no trains"] * 4 + ["strike"], "2027-01-22"))
+
+    def test_lines_go_by_their_id(self):
+        self.stations = [{"id": "S", "name": "End", "lines": ["circle", "hammersmith-city"]}]
+        when = [("2027-02-06T04:30:00Z", "2027-02-08T01:29:00Z")]
+        named = lambda *ids: [(i, "Planned Closure", "%s LINE: Works." % i.upper(), when, []) for i in ids]
+        self.assertEqual(self.box(*named("circle", "hammersmith-city"))["End"]["next"][0]["what"], "no trains")
 
     def test_summer_time(self):
         self.assertEqual((r.tfl_time("2027-07-03T03:30:00Z"), r.tfl_time("2027-01-03T04:30:00Z"), r.tfl_time(None)), ("2027-07-03T04:30", "2027-01-03T04:30", ""))
@@ -320,6 +351,22 @@ class Alerts(Case):
         r.block_pension_deals({"switch_from": "2027-05-14"})
         self.assertEqual(sent, ["A"])
 
+    def test_an_offer_that_could_not_be_told_is_told_the_next_day(self):
+        offer = lambda p, d="": {"provider": p, "headline": "£900 cashback", "summary": "", "deadline": d, "top": 900, "hold": "", "cashback": True}
+        sent, ok, conf = [], [False], {"switch_from": "2028-05-14"}
+
+        def issue(t, b, l):
+            if not ok[0]:
+                raise TimeoutError()
+            sent.append(t[14:15])
+        r.open_github_issue = issue
+        for day, offers, works, want in ((27, [offer("A", "31 December 2026")], True, []), (28, [offer("A", "31 December 2026"), offer("B", "31 December 2026")], False, []),
+                                         (29, [offer("A", "31 December 2026"), offer("B", "31 December 2026")], True, ["B"]), (60, [], True, ["B"]), (61, [offer("C")], True, ["B", "C"])):
+            r.NOW, ok[0] = datetime(2026, 12, 1, 9, tzinfo=timezone.utc) + timedelta(days=day - 1), works
+            r.pension_offers = lambda offers=offers: ([dict(o) for o in offers], "")
+            r.block_pension_deals(conf)
+            self.assertEqual(sent, want, day)
+
     def test_dates_in_words(self):
         d = datetime(2026, 12, 27).date()
         self.assertEqual([str(r.offer_ends(x, d)) for x in ("31st January 2027", "31st January", "30 November", "ongoing", "31st June 2027")], ["2027-01-31", "2027-01-31", "2026-11-30", "None", "None"])
@@ -417,6 +464,41 @@ class WholeReport(Case):
         self.assertIn("error", self.build({"economy": bad}, box)["sections"][0]["blocks"][0], "too old to show")
         r.NOW = NOW + timedelta(hours=81)
         self.assertNotIn("kept_from", self.build({"economy": good}, box)["sections"][0]["blocks"][0])
+
+    def test_yesterdays_trains_are_not_kept(self):
+        box = [{"name": "Tube", "type": "tfl_stations"}, {"name": "Air", "type": "air_quality"}]
+
+        def bad(b):
+            raise TimeoutError()
+        r.NOW = NOW + timedelta(hours=5)   # 23:00
+        self.build({"tfl_stations": lambda b: {"rows": [{"name": "End", "today": "no trains"}]}, "air_quality": lambda b: {"local": {}}}, box)
+        r.NOW = NOW + timedelta(hours=7)   # after midnight
+        got = self.build({"tfl_stations": bad, "air_quality": bad}, box)["sections"][0]["blocks"]
+        self.assertEqual(("error" in got[0], "kept_from" in got[1]), (True, True))
+
+    def test_the_age_of_old_stories_does_not_start_again(self):
+        box = [{"name": "Filings", "type": "companies_house", "max_age_days": 30}]
+        filing = lambda n: {"title": "Appointment of a director", "key": "k%d" % n, "link": "", "source": "Companies House", "time": ago(2)}
+
+        def bad(b):
+            r.FETCH_FAILS[0] += 1
+            raise TimeoutError()
+        self.build({"companies_house": lambda b: {"items": [filing(1), filing(2)]}}, box)
+        for hours in (24, 60, 80, 81, 100):
+            r.NOW = NOW + timedelta(hours=hours)
+            self.save("archive/%s.json" % r.NOW.date(), json.load(open("report.json")))
+            got = self.build({"companies_house": bad}, box)["sections"][0]["blocks"][0]
+            self.assertEqual((len(got.get("items", [])), got.get("kept_from", "")[:16]), (2, NOW.isoformat()[:16]), hours)
+
+    def test_filings_with_the_same_words_are_all_kept(self):
+        filing = lambda n: {"title": "Appointment of a director", "key": "k%d" % n, "link": "", "source": "Companies House", "time": ago(2)}
+        self.save("archive/2026-12-27.json", {"sections": [{"name": "1. News", "blocks": [{"name": "Filings", "type": "companies_house", "items": [filing(1), filing(2), filing(3)]}]}]})
+
+        def half(b):
+            r.FETCH_FAILS[0] += 1
+            return {"items": [filing(1)]}
+        got = self.build({"companies_house": half}, [{"name": "Filings", "type": "companies_house", "max_age_days": 30}])
+        self.assertEqual(([i["key"] for i in got["sections"][0]["blocks"][0]["items"]], got["kept"]), (["k1", "k2", "k3"], ["Filings"]))
 
     def test_a_refill_does_not_bring_back_dropped_stories(self):
         story = lambda n, **k: dict({"title": "Story number %s about topic%s" % (n, n), "link": "l%s" % n, "source": "BBC", "time": ago(1)}, **k)

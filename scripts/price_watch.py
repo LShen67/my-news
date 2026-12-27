@@ -267,9 +267,15 @@ def main():
     out = []
     for item in cfg["items"]:
         offers, blocked, errors, t0 = [], [], [], time.time()
+        silent, origin = set(), {}   # the sources that didn't answer, and which one each offer came from
         for s in item["sources"]:
+            src = "%s|%s" % (s["type"], s.get("url", ""))
+            silent.add(src)
             try:
-                offers += SOURCES[s["type"]](s)
+                got = SOURCES[s["type"]](s)
+                offers += got
+                origin.update((id(o), src) for o in got)
+                silent.discard(src)
             except urllib.error.HTTPError as e:
                 if e.code in (401, 403, 429):
                     blocked.append(s.get("retailer") or "the shop")
@@ -287,7 +293,7 @@ def main():
         res = {"id": item["id"], "name": item["name"], "rule": item["rule"], "target": item.get("target"),
                "regular": item.get("regular"), "note": item.get("note"), "link": item["sources"][0]["url"], "best": best, "hits": hits[:3],
                "blocked": blocked, "errors": errors, "checked": NOW.isoformat(timespec="minutes"),
-               "alerted_price": prev.get("alerted_price"),
+               "alerted_price": prev.get("alerted_price"), "alerted_at": prev.get("alerted_at"),
                "offers": [{"detail": o["detail"], "link": o["link"]} for o in offers if o.get("promo_key")][:6] or None,
                "seen_keys": sorted(set(seen_keys or []) | set(keys)) if keys else seen_keys}
         if new_posts:   # a new offer post: alert once for it
@@ -313,11 +319,11 @@ def main():
                 lines += ["", "Checked %s UTC by the daily price watch (my-news)." % NOW.strftime("%d %b %Y %H:%M")]
                 try:
                     open_issue("Price alert: %s £%.2f at %s" % (item["name"].split(" (")[0], h["price"], h["retailer"]), "\n".join(lines))
-                    res["alerted_price"] = h["price"]
+                    res["alerted_price"], res["alerted_at"] = h["price"], origin.get(id(h))
                 except Exception as e:
                     print("  couldn't open issue:", type(e).__name__, e)
-        elif priced and not blocked and not errors:
-            res["alerted_price"] = None  # every shop answered and none is at the target: the next deal alerts again
+        elif (prev["alerted_at"] not in silent) if prev.get("alerted_at") else not silent:
+            res["alerted_price"] = res["alerted_at"] = None  # the shop with the deal answered, and it is over: the next one alerts again
         print(item["id"], "->", best and best.get("price"), best and best.get("retailer"), "| hits:", len(hits), "| blocked:", blocked, "| errors:", errors, "| %.0fs" % (time.time() - t0))
         # Daily best-price history (90 days): lowest seen and the trend over the last week
         hist = dict(prev.get("history") or {})

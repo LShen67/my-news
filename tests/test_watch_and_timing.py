@@ -37,15 +37,24 @@ class Stale(InATempFolder):
 
 class OneDealOneAlert(InATempFolder):
     def test_a_check_that_fails_does_not_make_it_a_new_deal(self):
-        self.save("watchlist.json", {"items": [{"id": "k", "name": "Kettle", "rule": "below", "target": 105, "sources": [{"type": "t", "url": "https://x.example", "retailer": "Shop"}]}]})
+        self.deals([])
+
+    def test_a_shop_that_always_refuses_does_not_silence_the_others(self):
+        self.deals([{"type": "never", "url": "https://y.example", "retailer": "Other"}])
+
+    def deals(self, others):
+        self.save("watchlist.json", {"items": [{"id": "k", "name": "Kettle", "rule": "below", "target": 105, "sources": [{"type": "t", "url": "https://x.example", "retailer": "Shop"}] + others}]})
         sent, real, now = [], (price_watch.SOURCES, price_watch.open_issue), [None]
         offer = lambda p: [{"retailer": "Shop", "price": p, "was": None, "delivery": "free", "link": "https://x.example", "detail": ""}]
+
+        def refuses(s):
+            raise urllib.error.HTTPError("u", 403, "no", {}, None)
 
         def source(s):
             if isinstance(now[0], Exception):
                 raise now[0]
             return offer(now[0])
-        price_watch.SOURCES, price_watch.open_issue = {"t": source}, lambda t, b: sent.append(t)
+        price_watch.SOURCES, price_watch.open_issue = {"t": source, "never": refuses}, lambda t, b: sent.append(t)
         try:
             counts = []
             for step in (99, urllib.error.HTTPError("u", 403, "no", {}, None), 99, TimeoutError(), 99, 120, 99):

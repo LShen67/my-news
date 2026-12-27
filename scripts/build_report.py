@@ -324,8 +324,11 @@ def kept_box(b):
     old, at = PREVIOUS.get(b["name"]) or (None, None)
     if not old or old.get("type") != b["type"]:
         return None
-    if (NOW - datetime.fromisoformat(at)).total_seconds() / 3600 > KEEP_BOX_HOURS.get(b["type"], 72):
+    read = datetime.fromisoformat(at)
+    if (NOW - read).total_seconds() / 3600 > KEEP_BOX_HOURS.get(b["type"], 72):
         return None
+    if b["type"] == "tfl_stations" and read.astimezone(uk_now().tzinfo).date() < uk_now().date():
+        return None   # "no trains today" was about yesterday
     return dict(old, kept_from=at)
 
 
@@ -1392,8 +1395,13 @@ def block_economy(b):
             print("  %s failed: %s" % (name, type(e).__name__))
     if not out["rows"]:
         raise RuntimeError("no economy data")
-    before = previous_block("economy").get("rows") or []
+    at = next((t for b, t in PREVIOUS.values() if b.get("type") == "economy"), "")[:10]
     have = {r["name"]: r for r in out["rows"]}
+    before = []
+    for r in previous_block("economy").get("rows") or []:   # for 3 days, and the page says since when
+        r = r if r["name"] in have else dict(r, kept=r.get("kept") or at)
+        if r["name"] in have or r["kept"] >= (NOW - timedelta(days=3)).date().isoformat():
+            before.append(r)
     if any(r["name"] not in have for r in before):
         order = [r["name"] for r in before]
         out["rows"] = [have.get(r["name"], r) for r in before] + [r for r in out["rows"] if r["name"] not in order]
@@ -2757,7 +2765,7 @@ def tube_late_starts(stations, routes, works, today, days=7, late_min=45):
     def shut(st, d):   # no trains all day on every line at the station
         a, z = d.isoformat() + "T06:00", d.isoformat() + "T22:00"
         return any(w["kind"] in ("Planned Closure", "Service Closed") and st["name"] in w["stations"] and w["from"] <= a
-                   and (not w["to"] or w["to"] >= z) and set(st["lines"]) <= {l.lower() for l in w["lines"]} for w in works)
+                   and (not w["to"] or w["to"] >= z) and set(st["lines"]) <= set(w.get("ids") or []) for w in works)
 
     special = lambda d: (d.isoformat() in hols or d.strftime("%m-%d") in ("12-26", "01-01")
                          or any(shut(st, d - timedelta(days=1)) for st in stations))
@@ -2838,7 +2846,7 @@ def block_tfl_stations(b):
                     return True
         return False
 
-    works = {}
+    works, called = {}, {}
     for path in ("/Line/%s/Status?detail=true" % ",".join(lines),
                  "/Line/%s/Status/%s/to/%s?detail=true" % (",".join(lines), today.isoformat(), (today + timedelta(days=b.get("days_ahead", 45))).isoformat())):
         for ln in tfl_json(path):
@@ -2853,11 +2861,13 @@ def block_tfl_stations(b):
                 # each period on its own: three evening closures are not one that lasts from Tuesday to Friday
                 for frm, to in [(tfl_time(p.get("fromDate")), tfl_time(p.get("toDate"))) for p in stt.get("validityPeriods") or []] or [(uk_now().strftime("%Y-%m-%dT%H:%M"), "")]:
                     key = (re.sub(r"^[A-Z &,]+: ", "", reason)[:120], frm, to)
-                    w = works.setdefault(key, {"title": re.sub(r"^[A-Z &,]+(?: LINES?)?: ", "", reason), "lines": [], "stations": [],
+                    w = works.setdefault(key, {"title": re.sub(r"^[A-Z &,]+(?: LINES?)?: ", "", reason), "lines": [], "ids": [], "stations": [],
                                                "kind": stt.get("statusSeverityDescription"), "from": frm, "to": to,
                                                "strike": bool(re.search(r"strike|industrial action", reason, re.I))})
                     if name not in w["lines"]:
                         w["lines"].append(name)
+                        w["ids"].append(ln["id"])
+                        called[ln["id"]] = re.sub(r"\s+line$", "", name)
                     for a in affected:
                         if a not in w["stations"]:
                             w["stations"].append(a)
@@ -2884,10 +2894,10 @@ def block_tfl_stations(b):
     rows = []
 
     def trains(st, ws):   # "no trains", or only "no District line trains" when another line still calls there
-        shut = {l.lower() for w in ws for l in w["lines"]} & set(st["lines"])
+        shut = {l for w in ws for l in w.get("ids") or []} & set(st["lines"])
         if not shut or shut == set(st["lines"]):
             return "no trains"
-        names = [l.title() for l in st["lines"] if l in shut]
+        names = [called.get(l) or l.title() for l in st["lines"] if l in shut]
         return "no %s line trains" % (names[0] if len(names) == 1 else "%s or %s" % (", ".join(names[:-1]), names[-1]))
 
     for st in stations:   # the key facts per station: today, then the next closures
@@ -2918,7 +2928,7 @@ def block_tfl_stations(b):
                      "today": trains(st, cur) if now_kind == "no trains" else now_kind.lower() if now_kind not in what.values() else now_kind,
                      "today_why": short(cur[0]) if cur else "",
                      "today_to": max((last_day(w["from"], w["to"]) for w in cur), default="") if cur else "",
-                     "next": nxt[:4], "notes": notes})
+                     "next": sorted([n for n in nxt if n["strike"]] + [n for n in nxt if not n["strike"]][:4], key=lambda n: n["from"]), "notes": notes})
     # Late starts, worked out once a day (the earlier answer is kept in report.json for the day's other builds)
     try:
         prev = next(x for s in json.load(open("report.json", encoding="utf-8"))["sections"] for x in s["blocks"] if x.get("type") == "tfl_stations")
@@ -3943,7 +3953,7 @@ def block_pension_deals(b):
     offers, upd = pension_offers()
     offers = [o for o in offers if not (offer_ends(o["deadline"], today) or today) < today]   # over
     seen, alerted, listed = cache.get("seen") or {}, cache.get("alerted") or [], dict(cache.get("listed") or {})
-    first_run = not seen
+    first_run = "seen" not in cache
     for k in seen:
         listed.setdefault(k, today.isoformat())
     min_alert = int(b.get("alert_min", 500))
@@ -3960,6 +3970,8 @@ def block_pension_deals(b):
                                   o["summary"], o["deadline"] or "not stated", ("Holding period: " + o["hold"] + ".") if o["hold"] else "",
                                   move.strftime("%-d %B %Y"), PENSION_SOURCE), "pension-alert"):
                 alerted.append(key)
+            else:   # not told: it is still new at the next check
+                del seen[key]
     rkey = "remind|" + b["switch_from"]
     if remind <= today <= move and rkey not in alerted:
         best = sorted([o for o in offers if o["cashback"]], key=lambda o: -o["top"])
@@ -4749,11 +4761,12 @@ def main():
         for b in sec["blocks"]:
             quiet = PRIVATE_MODE and sec.get("private")
             with hushed(quiet):
-                fails_before = FETCH_FAILS[0]
+                fails_before, since = FETCH_FAILS[0], None
                 try:
                     data = HANDLERS[b["type"]](b)
                 except Exception as e:  # one failing source shouldn't break the report
                     print("Failed:", b["name"], type(e).__name__, str(e)[:300], file=sys.stderr, flush=True)   # stderr: shows at once
+                    since = PREVIOUS.get(b["name"], (None, None))[1]
                     data = kept_box(b) or {"error": "Couldn't load this today."}
                 failed = data.pop("failed", None) if b.get("type") == "companies" else None
                 # A source failed and the box came out thinner than before: keep today's earlier stories for it
@@ -4762,11 +4775,13 @@ def main():
                         and len(data.get("items") or []) < len(old):
                     cut = NOW - timedelta(days=b.get("max_age_days", 14))
                     items = data.get("items") or []
-                    have = set(i.get("link") for i in items) | set(i.get("title") for i in items)
+                    same = lambda i: i.get("key") or i.get("link") or i.get("title")   # filings can have the same words and no link
+                    have = set(same(i) for i in items) | set(i.get("title") for i in items if not i.get("key"))
+                    before = len(items)
                     for i in old:
                         if len(items) >= len(old):
                             break
-                        if (i.get("link") in have or i.get("title") in have or not i.get("time")
+                        if (same(i) in have or i.get("title") in have or not i.get("time")
                                 or datetime.fromisoformat(i["time"]) < cut):
                             continue
                         items.append(i)
@@ -4777,9 +4792,13 @@ def main():
                             items = items[: b["limit"]]
                         data["note"] = companies_note(b, items, failed or [])
                     data["items"] = items
-                    data.pop("error", None)
-                    out["kept"].append(b["name"])
-                    print("  kept earlier stories for", b["name"], "(a source was unavailable)")
+                    if items:
+                        data.pop("error", None)
+                    if len(items) > before:
+                        out["kept"].append(b["name"])
+                        if since:
+                            data["kept_from"] = since
+                        print("  kept earlier stories for", b["name"], "(a source was unavailable)")
                 data.update({"name": b["name"], "type": b["type"]})
                 if b.get("about"):  # a line for the box's note (what is being watched)
                     data["about"] = b["about"]

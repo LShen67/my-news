@@ -26,10 +26,12 @@ jobs:
       actions: write
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - id: old
         run: python scripts/run_state.py stale 55
       - if: steps.old.outputs.build == 'true'
-        run: gh workflow run news.yml --ref main
+        run: gh workflow run news.yml --ref main -f auto=true
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
@@ -38,6 +40,8 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - run: pip install cryptography
       - name: Fetch and encrypt (nothing readable is saved or printed)
         run: python scripts/spend.py --connect "$CONNECT" --finish "$FINISH"
