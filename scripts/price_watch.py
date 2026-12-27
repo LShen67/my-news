@@ -96,14 +96,16 @@ def src_page_price(s):
     """A product page's own price (JSON-LD or price fields); a block is reported as such."""
     page = fetch(s["url"])
     title = re.search(r"<title>(.*?)</title>", page, re.S)
-    prices = [float(x) for x in re.findall(r'"price"\s*:\s*"?(\d+(?:\.\d+)?)', page)]
+    number = r"(\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+(?:\.\d+)?)"   # 1299.00 or 1,299.00
+    prices = [float(x.replace(",", "")) for x in re.findall(r'"price"\s*:\s*"?' + number, page)]
     if not prices:
         prices = [float(x.replace(",", "")) for x in re.findall(r"£\s?([\d,]+\.\d\d)", page)]
     if not prices:
         raise RuntimeError("no price on page")
-    was = re.findall(r'(?:was|original|list|compareAt)[Pp]rice"?\s*:\s*"?(\d+(?:\.\d+)?)', page)
+    was = re.findall(r'(?:was|original|list|compareAt)[Pp]rice"?\s*:\s*"?' + number, page)
     price = prices[0]
-    was = float(was[0]) if was and float(was[0]) > price else None
+    was = float(was[0].replace(",", "")) if was else None
+    was = was if was and was > price else None
     return [{"retailer": s["retailer"], "price": price, "was": was, "delivery": delivery_text(None),
              "link": s["url"], "detail": html.unescape(title.group(1).strip()) if title else ""}]
 

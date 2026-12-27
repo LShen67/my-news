@@ -266,9 +266,9 @@ def google(q, days=None):
     if hit and age < GOOGLE_FRESH_HOURS:
         return [dict(i) for i in hit["items"]]
     if GOOGLE_FAILS >= 3:  # Google is refusing this run: don't keep knocking
-        FETCH_FAILS[0] += 1
         if hit and age < GOOGLE_KEEP_HOURS:
             return [dict(i) for i in hit["items"]]
+        FETCH_FAILS[0] += 1   # with saved results nothing is missing
         raise RuntimeError("Google News unavailable this run")
     time.sleep(2)  # be gentle with Google News
     full = "%s when:%dd" % (q, days) if days else q  # ask Google News for recent stories only
@@ -277,10 +277,10 @@ def google(q, days=None):
             {"q": full, "hl": "en-GB", "gl": "GB", "ceid": "GB:en"}))
     except Exception:
         GOOGLE_FAILS += 1
-        FETCH_FAILS[0] += 1
         if hit and age < GOOGLE_KEEP_HOURS:
             print("  Google refused; using saved results for", q)
             return [dict(i) for i in hit["items"]]
+        FETCH_FAILS[0] += 1
         raise
     GOOGLE_FAILS = 0
     GCACHE[key] = {"at": NOW.isoformat(timespec="minutes"), "items": items}
@@ -655,7 +655,7 @@ def block_search(b):
 
 
 def block_companies(b):
-    items, failed = [], []
+    items, failed, start = [], [], len(SHOWN)
     for c in b["companies"]:
         try:
             raw = google(c["q"], b["max_age_days"])
@@ -681,6 +681,7 @@ def block_companies(b):
     items.sort(key=lambda i: prio.get(i.get("tag"), 1))  # stable: keeps the list order within each priority
     if b.get("limit"):
         items = items[: b["limit"]]
+    SHOWN[start:] = [headline_words(i["title"]) for i in items]   # a story cut by the limit may still be shown by a later box
     return {"items": items, "note": companies_note(b, items, failed), "failed": failed}
 
 
@@ -1409,28 +1410,26 @@ def block_economy(b):
 
 
 def claude_release_notes(url, days):
-    """Feature headlines from Claude's official release notes page (newest first)."""
+    """What's new in Claude, from its official changelog (newest first), each with its own link."""
+    from urllib.parse import urljoin
     page = fetch(url).decode("utf-8", "replace")
-    page = re.sub(r"(?s)<script.*?</script>|<style.*?</style>", "", page)
-    parts = re.split(r"(?s)<h3[^>]*>(.*?)</h3>", page)
-    out, cutoff = [], NOW - timedelta(days=days)
-    txt = lambda h: clean(h)
-    for k in range(1, len(parts) - 1, 2):
+    out, dated, cutoff = [], 0, NOW - timedelta(days=days)
+    for post in re.findall(r"(?s)<article\b.*?</article>", page):
+        day = re.search(r'(?s)<span[^>]*postDate[^>]*>(.*?)</span>', post)
+        head = re.search(r'(?s)<h2[^>]*>\s*<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', post)
         try:
-            when = datetime.strptime(txt(parts[k]), "%B %d, %Y").replace(hour=12, tzinfo=timezone.utc)
-        except ValueError:
+            when = datetime.strptime(clean(day.group(1)), "%b %d, %Y").replace(hour=12, tzinfo=timezone.utc)
+        except (AttributeError, ValueError):
             continue
-        if when < cutoff:
-            break
-        body = parts[k + 1]
-        paras = [txt(x) for x in re.findall(r"(?s)<p[^>]*>(.*?)</p>", body)]
-        heads = [txt(x) for x in re.findall(r"(?s)<(?:h4|b|strong)[^>]*>(.*?)</(?:h4|b|strong)>", body)]
-        for h in heads:
-            if h in paras:  # a feature title (sub-headings that are only link labels are skipped)
-                i = paras.index(h)
-                desc = paras[i + 1] if i + 1 < len(paras) else ""
-                out.append({"title": h, "link": url, "source": "Claude release notes", "summary": clean(desc, 180),
-                            "time": when.isoformat(), "outlets": 1})
+        if not head:
+            continue
+        dated += 1
+        if when >= cutoff:
+            desc = re.search(r"(?s)<p[^>]*>(.*?)</p>", post)
+            out.append({"title": clean(head.group(2)), "link": urljoin(url, html.unescape(head.group(1))), "source": "Claude release notes",
+                        "summary": clean(desc.group(1), 180) if desc else "", "time": when.isoformat(), "outlets": 1})
+    if not dated:   # the page has changed: say so in the log rather than look like "nothing new"
+        raise RuntimeError("no dated entries on the changelog page")
     return out
 
 
@@ -1552,7 +1551,7 @@ def block_companies_house(b):
             if any(x in ch_text(f).lower() for x in b.get("skip_text", [])):  # routine filings
                 continue
             # Everyone else: only people changes (director appointments and resignations), headline only
-            if not full and not (f.get("category") == "officers" and f.get("type", "")[:2] in ("AP", "TM")):
+            if not full and not (f.get("category") == "officers" and re.match(r"(LL)?(AP|TM)", f.get("type") or "")):   # LLAP, LLTM: an LLP's members
                 continue
             tid = f.get("transaction_id")
             link = (CH_SITE + "/company/%s/filing-history/%s/document?format=pdf&download=0" % (c["number"], tid) if tid
@@ -1698,7 +1697,8 @@ def block_learn_new(b):
         cache = json.load(open(LEARN_FILE, encoding="utf-8"))
     except (OSError, ValueError):
         cache = {}
-    if cache.get("checked") != today or cache.get("sig") != sig:
+    again = cache.get("failed") and cache.get("tried", "") < (NOW - timedelta(hours=2)).isoformat()   # a feed that didn't answer is asked again
+    if cache.get("checked") != today or cache.get("sig") != sig or again:
         seen, first_check, ok = cache.get("seen", {}), not cache.get("seen"), False
         for url in b.get("academy", []):
             try:
@@ -1711,17 +1711,18 @@ def block_learn_new(b):
                 if l["link"] not in seen:
                     seen[l["link"]] = {"found": "" if first_check else today, "title": l["title"],
                                        "kind": l["kind"], "length": l["length"]}
-        vids, vids_ok = [], False  # playlists first, so a video in one is labelled with its playlist
+        vids, missed = [], []  # playlists first, so a video in one is labelled with its playlist
         feeds = [("playlist_id=" + p["id"], "Claude on YouTube · " + p["name"], None) for p in b.get("playlists", [])] + \
                 [("channel_id=" + c["id"], c["name"] + " on YouTube", c.get("must")) for c in b.get("channels", [])]
         for feed, source, must in feeds:
             try:
                 vids += yt_videos(feed, source, days, must)
-                vids_ok = True
             except Exception as e:
+                missed.append(source)
+                vids += [v for v in cache.get("videos", []) if v.get("source") == source]   # what it had last time
                 print("  YouTube feed failed:", source, type(e).__name__, e)
         cache = {"checked": today if ok else cache.get("checked", ""), "sig": sig if ok else cache.get("sig", ""),
-                 "seen": seen, "videos": vids if vids_ok else cache.get("videos", [])}
+                 "seen": seen, "videos": vids, "failed": missed, "tried": NOW.isoformat()}
         with open(LEARN_FILE, "w", encoding="utf-8") as f:
             json.dump(cache, f, indent=1, ensure_ascii=False, sort_keys=True)
     curated = set(s["link"] for sec in json.load(open("report_config.json", encoding="utf-8"))["sections"]
@@ -2526,6 +2527,8 @@ def museum_vam(m):
         try:
             page = kids_page(url)
         except Exception:
+            if page_no == 1:
+                raise   # it didn't answer: not the same as no events
             break
         for a in re.finditer(r'<a[^>]+href="(/event/[^"#]+)"[^>]*>(.*?)</a>', page, re.S):
             parts = [x for x in (clean(t) for t in re.split(r"<[^>]+>", a.group(2))) if x]
@@ -2829,15 +2832,21 @@ def block_tfl_stations(b):
 
     def hit(line, st, status):
         reason = (status.get("reason") or "")
-        name = re.escape(st["name"].replace("'", "").replace("\u2019", ""))   # the station, not the line of the same name ("CENTRAL LINE: ...")
-        if re.search(r"strike|industrial action", reason, re.I) or re.search(r"\b%s\b(?!\s+lines?\b)" % name, reason.replace("'", "").replace("\u2019", ""), re.I):
+        if re.search(r"strike|industrial action", reason, re.I):
             return True
         sev = status.get("statusSeverityDescription", "")
         ends = [x.get("naptanId") or x.get("id") for x in ((status.get("disruption") or {}).get("affectedStops") or [])]
+        # Named in the text: the station, not the line of the same name ("CENTRAL LINE: ..."). Only when TfL doesn't list the
+        # stops itself, as the text also names where replacement buses start and where trains still run
+        name = re.escape(st["name"].replace("'", "").replace("\u2019", ""))
+        if len(ends) < 2 and line in st["lines"] and re.search(r"\b%s\b(?!\s+lines?\b)" % name, reason.replace("'", "").replace("\u2019", ""), re.I):
+            return True
         if sev in ("Planned Closure", "Suspended", "Service Closed") or (not ends and sev not in ("Good Service", "Information")):
             return line in st["lines"]
         if line not in st["lines"] or len(ends) < 2:
             return False
+        if st["id"] in ends:
+            return True
         for r in routes.get(line, []):   # our station lies between two ends of the closed section
             if st["id"] in r:
                 i = r.index(st["id"])
@@ -2900,6 +2909,10 @@ def block_tfl_stations(b):
         names = [called.get(l) or l.title() for l in st["lines"] if l in shut]
         return "no %s line trains" % (names[0] if len(names) == 1 else "%s or %s" % (", ".join(names[:-1]), names[-1]))
 
+    def past(w):   # over with yesterday's last trains, or only a few hours of the Night Tube: no day without trains
+        return bool(w["to"]) and (last_day(w["from"], w["to"])[:10] < today.isoformat()
+                                  or (not w["strike"] and w["from"][:10] == w["to"][:10] and w["to"][11:16] <= "05:00"))
+
     for st in stations:   # the key facts per station: today, then the next closures
         notes = []   # station notices (entrances, exits): trains still run, so they're notes, not the station's status
         for w in out:
@@ -2910,7 +2923,7 @@ def block_tfl_stations(b):
                 t = t.split(". ")[0][:90]
                 if t not in notes:
                     notes.append(t)
-        mine = [w for w in out if st["name"] in w["stations"] and w["lines"]]
+        mine = [w for w in out if st["name"] in w["stations"] and w["lines"] and not past(w)]
         cur = [w for w in mine if w["from"] <= now and (not w["to"] or w["to"] >= now)]
         kind = lambda w: "strike" if w["strike"] else what.get(w["kind"], w["title"][:60])
         short = lambda w: next((x for x in [w["title"].split(",")[0]] if len(x) < 30 and not re.search(r"\d", x)), "")
@@ -3294,6 +3307,8 @@ def bright_days(user, pw, today, ndays):
         with urllib.request.urlopen(req, timeout=40) as r:
             tok = json.load(r).get("token")
     except urllib.error.HTTPError as e:
+        if e.code not in (400, 401, 403):
+            raise   # trouble at Bright, not the login: the box keeps its last figures
         raise RuntimeError("Bright didn't accept the login (HTTP %d)" % e.code)
     h = {"Content-Type": "application/json", "applicationId": BRIGHT_APP, "token": tok}
     get = lambda path: json.loads(fetch(BRIGHT + path, timeout=40, headers=h))
@@ -3555,16 +3570,17 @@ def mf_products(url, group):
         fee = bool(re.search(r"monthly fee", key_info, re.I))
         rank = (round(p["AER"], 2), not fee)
         prov = (p.get("ProviderName") or "").strip()
-        if prov in best and best[prov][0] >= rank:
-            continue
         name = re.sub(r"\s+", " ", p.get("ProductName") or "").strip()
+        limited = bool(LIMITED_ACCESS.search(name))
+        slot = (prov, limited and group == "easy")   # a limited account must not hide the same bank's easy-access one
+        if slot in best and best[slot][0] >= rank:
+            continue
         bonus = re.sub(r"\s+", " ", p.get("IntroBonusNote") or "").strip(" .")
         bonus = re.sub(r"\b1 months\b", "1 month", re.sub(r"^Rate includes ", "incl. ", bonus))
         portion = re.sub(r"Lower rate paid on portion of balance over ", "lower rate over ", p.get("PortionText") or "")
         portion = re.sub(r"£(\d{4,})", lambda m: "£{:,}".format(int(m.group(1))), portion)
         how = "app only" if p.get("OpenMobileApp") and not p.get("OpenOnline") and not p.get("OpenBranch") else "online" if p.get("OpenOnline") else ""
-        limited = bool(LIMITED_ACCESS.search(name))
-        best[prov] = (rank, {"id": p.get("MoneyfactsID") or "", "bank": prov, "product": name, "rate": round(p["AER"], 2),
+        best[slot] = (rank, {"id": p.get("MoneyfactsID") or "", "bank": prov, "product": name, "rate": round(p["AER"], 2),
                              "rate_text": "%.2f%%" % p["AER"], "group": group if not limited or group == "isa" else "limited",
                              "label": key_info, "how": how, "max": portion, "conditions": bonus,
                              "open": "", "limited": limited})
@@ -3743,6 +3759,12 @@ def kraken_get(url):
     return json.loads(fetch(url, timeout=60).decode("utf-8"))
 
 
+def energy_family(code):
+    """A tariff's code without its date or version: OE-FIX-12M-26-12-16 and next week's OE-FIX-12M-26-12-23 are one tariff."""
+    dated = re.sub(r"-\d\d-\d\d-\d\d$", "", code)
+    return re.sub(r"_GAS(?=_|$)", "", dated if dated != code else re.sub(r"[-_]V?\d+(_\d+)?$", "", code))
+
+
 def energy_tariffs(region):
     """Standard tariffs on sale now in one region, newest version of each, with their unit rates and standing charges
     (pence, VAT included as the supplier states it)."""
@@ -3758,8 +3780,7 @@ def energy_tariffs(region):
             if p.get("direction") != "IMPORT" or p.get("is_business") or p.get("is_restricted") or \
                     ENERGY_SKIP.search(p.get("code", "")) or ENERGY_SKIP.search(p.get("display_name", "")):
                 continue
-            key = re.sub(r"_GAS(?=_|$)", "", re.sub(r"[-_]V?\d+(_\d+)?$", "", p["code"]))
-            key = re.sub(r"-\d\d-\d\d-\d\d$", "", key)
+            key = energy_family(p["code"])
             if key not in fam or (p.get("available_from") or "") > (fam[key].get("available_from") or ""):
                 fam[key] = p
         for p in fam.values():
@@ -3821,8 +3842,8 @@ def block_energy_deals(b):
     alert = alert if alert["net"] >= threshold else None
     alerted = cache.get("alerted") or []
     if alert:
-        about, band = "%s|%s|" % (cur["ends"], alert["code"]), int(alert["net"] // 25)
-        told = [int(k[len(about):]) for k in alerted if k.startswith(about)]
+        about, band = "%s|%s|" % (cur["ends"], energy_family(alert["code"])), int(alert["net"] // 25)
+        told = [int(k[2]) for k in (x.split("|") for x in alerted) if len(k) == 3 and k[0] == cur["ends"] and energy_family(k[1]) == energy_family(alert["code"])]
         if not told or band > max(told):   # again only when it has become better still
             if tell("Energy alert: %s could save £%d a year" % (alert["label"], alert["net"]),
                               "On your usage (%s kWh electricity, %s kWh gas a year), **%s** (%s) would cost about **£%s a year**, "
@@ -4033,14 +4054,17 @@ def block_housel(b):
         cache = {}
     cache = cache if isinstance(cache, dict) else {}
     conf = json.dumps(b, sort_keys=True) + "|v2"
-    if cache.get("date") == today.isoformat() and cache.get("conf") == conf and cache.get("block"):
+    again = cache.get("failed") and cache["failed"] < (NOW - timedelta(hours=2)).isoformat()   # the feed didn't answer: ask it again
+    if cache.get("date") == today.isoformat() and cache.get("conf") == conf and cache.get("block") and not again:
         return cache["block"]
+    failed = ""
     lib = json.load(open(HOUSEL_LIBRARY, encoding="utf-8"))["quotes"]
     authors, posts = cache.get("authors") or {}, []
     try:
         posts, authors = housel_new_posts(cache)
     except Exception as e:   # the feed is only for new posts: the checked set still gives today's quote
         print("  Housel feed failed:", type(e).__name__, e)
+        failed = NOW.isoformat()
     order = list(range(len(lib)))
     random.Random(len(lib)).shuffle(order)   # a fixed order, so each quote comes round once before any repeats
     quotes = [dict(lib[order[today.toordinal() % len(lib)]], new=False)]
@@ -4052,7 +4076,7 @@ def block_housel(b):
         told = told + ([q["link"]] if q["link"] not in told else [])
     block = {"quotes": quotes, "checked": today.isoformat(), "total": len(lib)}
     with open(HOUSEL_FILE, "w", encoding="utf-8") as f:
-        json.dump({"date": today.isoformat(), "conf": conf, "authors": authors, "told": told[-50:], "block": block}, f,
+        json.dump({"date": today.isoformat(), "conf": conf, "authors": authors, "told": told[-50:], "block": block, "failed": failed}, f,
                   ensure_ascii=False, indent=1)
     return block
 
@@ -4771,20 +4795,34 @@ def main():
                 failed = data.pop("failed", None) if b.get("type") == "companies" else None
                 # A source failed and the box came out thinner than before: keep today's earlier stories for it
                 old = good.get(b["name"]) or []
+                fresh = lambda items: sum(1 for i in items if not i.get("older"))   # older stories that fill the gap don't count
                 if FETCH_FAILS[0] > fails_before and old and isinstance(data.get("items", []), list) \
-                        and len(data.get("items") or []) < len(old):
-                    cut = NOW - timedelta(days=b.get("max_age_days", 14))
+                        and (len(data.get("items") or []) < len(old) or fresh(data.get("items") or []) < fresh(old)):
+                    cut = NOW - timedelta(days=b.get("max_age_days") or b.get("days", 14))
                     items = data.get("items") or []
                     same = lambda i: i.get("key") or i.get("link") or i.get("title")   # filings can have the same words and no link
                     have = set(same(i) for i in items) | set(i.get("title") for i in items if not i.get("key"))
-                    before = len(items)
+                    told = ([] if b.get("tab_only") else list(SHOWN)) + [headline_words(i.get("title") or "") for i in items]
+                    size, added = max(len(old), len(items)), 0
                     for i in old:
-                        if len(items) >= len(old):
-                            break
                         if (same(i) in have or i.get("title") in have or not i.get("time")
                                 or datetime.fromisoformat(i["time"]) < cut):
                             continue
-                        items.append(i)
+                        if b.get("type") == "companies" and i.get("tag") not in (failed or []):
+                            continue   # that search worked: the story has dropped out of it
+                        words = headline_words(i.get("title") or "")
+                        if not i.get("key") and any(same_story(words, w) for w in told):
+                            continue   # already told, here or in another box, in other words
+                        if len(items) >= size:   # full: a story from this week takes the place of an older one
+                            filler = next((k for k in range(len(items) - 1, -1, -1) if items[k].get("older")), None)
+                            if filler is None or i.get("older"):
+                                continue
+                            items.pop(filler)
+                            items.insert(next((k for k, x in enumerate(items) if x.get("older")), len(items)), i)
+                        else:
+                            items.append(i)
+                        told.append(words)
+                        added += 1
                     if b.get("type") == "companies":  # keep the original companies first and the box limit
                         prio = {c["name"]: c.get("priority", 1) for c in b["companies"]}
                         items.sort(key=lambda i: prio.get(i.get("tag"), 1))
@@ -4794,7 +4832,7 @@ def main():
                     data["items"] = items
                     if items:
                         data.pop("error", None)
-                    if len(items) > before:
+                    if added:
                         out["kept"].append(b["name"])
                         if since:
                             data["kept_from"] = since

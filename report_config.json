@@ -26,7 +26,7 @@
           "name": "Claude",
           "type": "claude",
           "max_age_days": 14,
-          "release_notes": "https://support.claude.com/en/articles/12138966-release-notes",
+          "release_notes": "https://claude.com/changelog",
           "max_release_notes": 2,
           "also_search": [
             "Anthropic Claude"
@@ -702,7 +702,8 @@
             "earnings",
             "(tru)",
             "(efx)",
-            "up 6%"
+            "up 6%",
+            "claim up to $"
           ],
           "feeds": [
             "https://www.moneysavingexpert.com/news/feeds/news.rss",
@@ -874,8 +875,7 @@
           "feeds": [
             "https://feeds.bbci.co.uk/sport/football/teams/fulham/rss.xml",
             "https://www.theguardian.com/football/fulham/rss",
-            "https://www.skysports.com/rss/12040",
-            "https://www.football.london/fulham-fc/?service=rss"
+            "https://www.skysports.com/rss/12040"
           ],
           "exclude": [
             "women"

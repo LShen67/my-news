@@ -427,6 +427,8 @@ def main():
         rows.append(row)
         print(row)
     out = {"updated": datetime.now(timezone.utc).isoformat(timespec="minutes"), "rows": rows}
+    if old_out.get("track"):
+        out["track"] = old_out["track"]   # the chart's past days stay, also when the units can't be read this time
     out["watch"], out["fx"] = watchlist(cfg, old_out)
     out["indices"] = []
     prev_idx = {x["code"]: x for x in old_out.get("indices", [])}

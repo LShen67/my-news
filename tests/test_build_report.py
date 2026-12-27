@@ -188,6 +188,75 @@ class Morning(unittest.TestCase):
         self.assertEqual(notify.portfolio.__name__, "portfolio")
 
 
+class Claude(Case):
+    post = '<article class="C__post" data-post=""><div><span class="C__postDate x">%s</span><h2 class="h"><a href="/changelog/%s">%s</a></h2><div><p class="b">What it does.</p></div></div></article>'
+
+    def test_the_changelog(self):
+        r.fetch = lambda url, *a, **k: (self.post % ("Dec 22, 2026", "one", "Projects &amp; messages") + self.post % ("Dec 1, 2026", "two", "Old")).encode()
+        got = r.claude_release_notes("https://claude.com/changelog", 14)
+        self.assertEqual([(i["title"], i["link"], i["summary"], i["time"][:10]) for i in got], [("Projects & messages", "https://claude.com/changelog/one", "What it does.", "2026-12-22")])
+        r.fetch = lambda url, *a, **k: b"<h1>A new design</h1>"
+        with self.assertRaises(RuntimeError):
+            r.claude_release_notes("https://claude.com/changelog", 14)
+
+    def test_a_channel_that_did_not_answer_keeps_its_videos(self):
+        self.save("report_config.json", {"sections": []})
+        video = lambda n, source: {"title": n, "link": n, "kind": "", "source": source, "date": "2026-12-20", "video": True, "views": 1}
+        down = []
+
+        def yt(feed, source, days, must):
+            if source.split()[0] in down:
+                raise TimeoutError()
+            return [video(source.split()[0] + " video", source)]
+        r.yt_videos, r.academy_lessons = yt, lambda url: [{"link": "a", "title": "A", "kind": "", "length": ""}]
+        conf = {"academy": ["x"], "channels": [{"id": "1", "name": "Claude"}, {"id": "2", "name": "Anthropic"}]}
+        shown = lambda: sorted(x["title"] for x in r.block_learn_new(conf)["lessons"])
+        r.NOW = NOW - timedelta(days=1)
+        self.assertEqual(len(shown()), 2)
+        r.NOW, down[:] = NOW - timedelta(hours=3), ["Claude"]
+        self.assertEqual(shown(), ["Anthropic video", "Claude video"])
+        down[:] = ["Anthropic"]
+        self.assertEqual(json.load(open(r.LEARN_FILE))["failed"], ["Claude on YouTube"])
+        r.NOW = NOW
+        shown()
+        self.assertEqual(json.load(open(r.LEARN_FILE))["failed"], ["Anthropic on YouTube"], "asked again the same day")
+
+
+class SmartMeter(Case):
+    def test_only_a_refusal_blames_the_login(self):
+        def answer(code):
+            def urlopen(*a, **k):
+                raise urllib.error.HTTPError("u", code, "x", {}, None)
+            return urlopen
+        real = r.urllib.request.urlopen
+        try:
+            r.urllib.request.urlopen = answer(503)
+            with self.assertRaises(urllib.error.HTTPError):
+                r.bright_days("u", "p", NOW.date(), 31)
+            r.urllib.request.urlopen = answer(401)
+            with self.assertRaises(RuntimeError):
+                r.bright_days("u", "p", NOW.date(), 31)
+        finally:
+            r.urllib.request.urlopen = real
+
+
+class Housel(Case):
+    def test_a_feed_that_did_not_answer_is_asked_again(self):
+        self.save(r.HOUSEL_LIBRARY, {"quotes": [{"text": "Old line", "link": "o"}]})
+        post = {"text": "New line", "link": "n", "date": "2026-12-27"}
+
+        def down(cache):
+            raise TimeoutError()
+        first = lambda: r.block_housel({})["quotes"][0]["text"]
+        r.NOW, r.housel_new_posts = NOW - timedelta(hours=10), down
+        self.assertEqual(first(), "Old line")
+        r.housel_new_posts = lambda cache: ([post], {})
+        r.NOW = NOW - timedelta(hours=9)
+        self.assertEqual(first(), "Old line", "not every hour")
+        r.NOW = NOW - timedelta(hours=7)
+        self.assertEqual(first(), "New line")
+
+
 class Garmin(Case):
     def error(self, code):
         def token(key):
@@ -249,6 +318,22 @@ class Tube(Case):
         when = [("2027-02-06T04:30:00Z", "2027-02-08T01:29:00Z")]
         named = lambda *ids: [(i, "Planned Closure", "%s LINE: Works." % i.upper(), when, []) for i in ids]
         self.assertEqual(self.box(*named("circle", "hammersmith-city"))["End"]["next"][0]["what"], "no trains")
+
+    def test_a_station_that_is_only_mentioned_is_open(self):
+        when = [("2027-02-06T04:30:00Z", "2027-02-08T01:29:00Z")]
+        got = self.box(("central", "Part Closure", "CENTRAL LINE: No service between Zoo and Yard. Buses run from Mill Road.", when, ["Z", "Y"]))
+        self.assertEqual(got["Mill Road"]["next"], [])
+        got = self.box(("circle", "Special Service", "CIRCLE LINE: Trains do not stop at Mill Road.", when, []))
+        self.assertEqual(got["Mill Road"]["next"], [], "not one of its lines")
+
+    def test_a_few_hours_of_the_night_tube_are_not_a_day_without_trains(self):
+        got = self.box(("central", "Part Closure", "CENTRAL LINE: No service.", [("2027-01-03T02:15:00Z", "2027-01-03T04:45:00Z"), ("2027-01-03T04:46:00Z", "2027-01-04T01:29:00Z")], ["V", "Z"]))
+        self.assertEqual([n["from"] for n in got["Mill Road"]["next"]], ["2027-01-03T04:46"])
+
+    def test_after_midnight_yesterdays_closure_is_over(self):
+        r.NOW = datetime(2026, 12, 28, 0, 20, tzinfo=timezone.utc)
+        got = self.box(("central", "Planned Closure", "CENTRAL LINE: Works.", [("2026-12-27T04:30:00Z", "2026-12-28T01:29:00Z")], []))["Mill Road"]
+        self.assertEqual((got["today"], got["next"]), ("", []))
 
     def test_summer_time(self):
         self.assertEqual((r.tfl_time("2027-07-03T03:30:00Z"), r.tfl_time("2027-01-03T04:30:00Z"), r.tfl_time(None)), ("2027-07-03T04:30", "2027-01-03T04:30", ""))
@@ -394,6 +479,12 @@ class Energy(Case):
         self.assertEqual(self.deals(("Own supplier", 174), alerted=told)[0], [], "less is no news")
         self.assertEqual(len(self.deals(("Own supplier", 240), alerted=told)[0]), 1)
 
+    def test_the_same_tariff_with_a_new_date_is_no_news(self):
+        told = ["2027-05-31|OE-FIX-12M-26-12-16|7"]   # as earlier versions noted it
+        self.assertEqual(self.deals(("OE-FIX-12M-26-12-23", 186), alerted=told)[0], [])
+        self.assertEqual(len(self.deals(("OE-FIX-18M-26-12-23", 186), alerted=told)[0]), 1)
+        self.assertEqual([r.energy_family(c) for c in ("VAR-22-11-01", "NEXT_FIX_12M_V63", "NEXT_FIX_12M_GAS_V63")], ["VAR", "NEXT_FIX_12M", "NEXT_FIX_12M"])
+
 
 class BestBuys(Case):
     def test_a_part_that_failed_is_read_again_and_keeps_the_last_figure(self):
@@ -501,7 +592,8 @@ class WholeReport(Case):
         self.assertEqual(([i["key"] for i in got["sections"][0]["blocks"][0]["items"]], got["kept"]), (["k1", "k2", "k3"], ["Filings"]))
 
     def test_a_refill_does_not_bring_back_dropped_stories(self):
-        story = lambda n, **k: dict({"title": "Story number %s about topic%s" % (n, n), "link": "l%s" % n, "source": "BBC", "time": ago(1)}, **k)
+        titles = ["", "Bank Rate held again", "Lenders tighten mortgage checks", "Budget date announced", "Payday firm fined"]
+        story = lambda n, **k: dict({"title": titles[n], "link": "l%s" % n, "source": "BBC", "time": ago(1)}, **k)
         self.save("archive/2026-12-27.json", {"sections": [{"name": "1. News", "blocks": [{"name": "Box", "type": "feed", "items": [story(1), story(2), story(3, earlier=True), story(4, earlier=True)]}]}]})
 
         def one_failed(b):
@@ -509,6 +601,52 @@ class WholeReport(Case):
             return {"items": [story(1)]}
         got = self.build({"feed": one_failed}, [{"name": "Box", "type": "feed", "max_age_days": 14}])
         self.assertEqual([i["link"] for i in got["sections"][0]["blocks"][0]["items"]], ["l1", "l2"])
+
+    def refill(self, now, old, before=(), **conf):
+        """What a box shows when a source failed: it has `now`, and showed `old` earlier today; `before` is in the box above it."""
+        conf = dict({"name": "Box", "type": "feed", "max_age_days": 14}, **conf)
+        self.save("archive/2026-12-27.json", {"sections": [{"name": "1. News", "blocks": [{"name": "Box", "type": conf["type"], "items": old}]}]})
+        failed = conf.pop("failed", None)
+
+        def half(b):
+            r.FETCH_FAILS[0] += 1
+            return dict({"items": now}, **({"failed": failed} if failed is not None else {}))
+        got = self.build({"top": lambda b: {"items": list(before)}, conf["type"]: half}, [{"name": "Top", "type": "top"}, conf])
+        return [i["title"] for i in got["sections"][0]["blocks"][1]["items"]], got["kept"]
+
+    @staticmethod
+    def told(title, days=1, **k):
+        return dict({"title": title, "link": "l:" + title, "source": "BBC", "time": ago(days)}, **k)
+
+    def test_filings_of_the_last_month_come_back(self):
+        filings = [self.told("Filing %d" % d, d, key="k%d" % d) for d in (3, 10, 20, 28)]
+        self.assertEqual(len(self.refill(filings[:1], filings, type="companies_house", days=30, max_age_days=None)[0]), 4)
+
+    def test_a_refill_does_not_repeat_a_story_in_other_words(self):
+        top = self.told("FCA fines Equifax £781,000 over failures in complaints handling")
+        again = self.told("UK regulator fines Equifax £781,000 over complaints handling failures")
+        self.assertEqual(self.refill([], [again, self.told("Experian opens Leeds office")], [top])[0], ["Experian opens Leeds office"])
+
+    def test_an_old_filler_does_not_hide_that_a_source_failed(self):
+        sky, guardian, old = self.told("Fulham win at Everton"), self.told("Silva praises young striker"), self.told("Robinson red card appeal rejected", 8, older=True)
+        self.assertEqual(self.refill([guardian, old], [sky, guardian]), (["Silva praises young striker", "Fulham win at Everton"], ["Box"]))
+
+    def test_only_the_company_that_failed_is_refilled(self):
+        monzo, zable, zilch = self.told("Monzo opens in Leeds", tag="Monzo"), self.told("Zable launches car insurance", tag="Zable"), self.told("Zilch raises money", tag="Zilch")
+        got = self.refill([monzo], [monzo, zable, zilch], type="companies", failed=["Zilch"], companies=[{"name": n} for n in ("Monzo", "Zable", "Zilch")])
+        self.assertEqual(got[0], ["Monzo opens in Leeds", "Zilch raises money"])
+
+    def test_saved_results_are_no_failure(self):
+        r.GCACHE["q|7"] = {"at": ago(0.5), "items": [self.told("A")]}
+        r.rss, r.time.sleep, sleep = r.fetch, lambda s: None, r.time.sleep
+        try:
+            self.assertEqual((len(r.google("q", 7)), r.FETCH_FAILS[0]), (1, 0))
+            with self.assertRaises(TimeoutError):
+                r.google("other", 7)
+            self.assertEqual(r.FETCH_FAILS[0], 1)
+        finally:
+            r.time.sleep = sleep
+            r.GCACHE.pop("q|7", None)
 
     def test_old_stories_are_not_new_and_not_todays_headlines(self):
         self.save("seen_history.json", {"2026-12-22": {"links": ["l3"], "titles": ["Seen before Christmas entirely"]}, "2026-12-26": {"links": [], "titles": []}})

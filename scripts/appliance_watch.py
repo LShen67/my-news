@@ -380,8 +380,8 @@ def alerts(m, offers, old, when, unchecked, absent):
             out.append(("%s: %s, your alert price" % (m["short"], pounds(total(best))),
                         message(m, best, "At or below your alert price of %s." % pounds(m["alert"]), when, unchecked, absent), best["link"]))
             told = total(best)
-    elif best:
-        told = None                                                        # above it again: the next time counts again
+    elif best and not any((old.get("shops") or {}).get(u["retailer"], m["alert"] + 1) <= m["alert"] + 0.001 for u in unchecked):
+        told = None                                                        # above it again (and not just unreadable today): the next time counts again
     pref = next((o for o in offers if any(s.get("preferred") and s["retailer"] == o["retailer"] for s in m["shops"])), None)
     if pref and old.get("first_in") is False and not (out and pref is best):
         out.append(("%s: back in stock at %s, %s" % (m["short"], pref["retailer"], pounds(total(pref))),

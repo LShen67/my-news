@@ -156,6 +156,14 @@ class Alerts(unittest.TestCase):
         _, msgs = go(self.m, dict(pages, fields=page(price="1100")), state, DAY + timedelta(days=4))
         self.assertEqual(len(msgs), 1, "after it was above, it counts again")
 
+    def test_a_day_the_shop_refused_does_not_make_it_a_new_deal(self):
+        both = {"fields": page(price="1100"), "hughes": page(price="1370")}
+        state, _ = go(self.m, both)
+        for i in (1, 2):
+            state, msgs = go(self.m, dict(both, fields=w.Refused("refuses automatic checks")), state, DAY + timedelta(days=i))
+            self.assertEqual(msgs, [])
+        self.assertEqual(go(self.m, both, state, DAY + timedelta(days=3))[1], [], "already told")
+
     def test_above_the_alert_by_a_penny_is_quiet(self):
         self.assertEqual(go(self.m, {"fields": page(price="1100.01"), "hughes": page(price="1500")})[1], [])
 

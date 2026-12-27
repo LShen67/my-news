@@ -66,5 +66,17 @@ class OneDealOneAlert(InATempFolder):
         self.assertEqual(counts, [1, 1, 1, 1, 1, 1, 2], "again only after the price was really back above the target")
 
 
+class PagePrice(unittest.TestCase):
+    def test_a_comma_in_the_price(self):
+        real = price_watch.fetch
+        try:
+            for text, want in (('{"price":"1,299.00","listPrice":"1,479.00"}', (1299, 1479)), ('{"price":89.5,"x":1}', (89.5, None)), ('{"price": "1299"}', (1299, None))):
+                price_watch.fetch = lambda url: text
+                got = price_watch.src_page_price({"url": "u", "retailer": "r"})[0]
+                self.assertEqual((got["price"], got["was"]), want)
+        finally:
+            price_watch.fetch = real
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -103,10 +103,10 @@ class EB:
     def finish(self, code):
         s = self.call("POST", "/sessions", {"code": code})
         return {"id": s["session_id"], "bank": (s.get("aspsp") or {}).get("name", ""), "expires": ((s.get("access") or {}).get("valid_until") or "")[:10],
-                "accounts": [{"uid": a["uid"], "name": a.get("name") or a.get("product") or "Account", "product": a.get("product") or "",
+                "accounts": [{"uid": a["uid"], "hash": a.get("identification_hash") or "", "name": a.get("name") or a.get("product") or "Account", "product": a.get("product") or "",
                               "type": a.get("cash_account_type") or "", "currency": a.get("currency") or "GBP",
                               "last4": ((a.get("account_id") or {}).get("iban") or ((a.get("account_id") or {}).get("other") or {}).get("identification") or "")[-4:]}
-                             for a in s.get("accounts") or []]}
+                             for a in s.get("accounts") or [] if a.get("uid")]}   # no uid: a closed or blocked account
 
     def transactions(self, uid, date_from):
         out, key = [], None
@@ -146,6 +146,30 @@ def tx_rows(got, uid):
     return rows
 
 
+def renew(old, sessions, new):
+    """A bank approved again gives its accounts new ids (only identification_hash stays). Move what is kept to the new ids and
+    drop the old ones, or every payment would be counted twice."""
+    same = lambda a, b: a["hash"] == b["hash"] if a.get("hash") and b.get("hash") else bool(a["last4"]) and (a["last4"], a["name"]) == (b["last4"], b["name"])
+    ids = {}
+    for sid, s in list(sessions.items()):
+        if sid == new["id"] or s["bank"] != new["bank"]:
+            continue
+        for a in list(s["accounts"]):
+            now = next((b for b in new["accounts"] if same(a, b)), None)
+            if now:
+                ids[a["uid"]] = now["uid"]
+                s["accounts"].remove(a)
+        if not s["accounts"]:
+            del sessions[sid]
+    for t in old.get("transactions", []):
+        if ids.get(t["acct"], t["acct"]) != t["acct"]:
+            t["id"] = ids[t["acct"]] + t["id"][len(t["acct"]):]
+            t["acct"] = ids[t["acct"]]
+    for was, now in ids.items():
+        if was != now and was in (old.get("accounts") or {}):
+            old["accounts"][now] = old["accounts"].pop(was)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--connect", default="", help="bank name(s), comma separated, to start connecting")
@@ -174,6 +198,7 @@ def main():
         try:
             s = eb.finish(args.finish.strip())
             sessions[s["id"]] = s
+            renew(old, sessions, s)
             links = [l for l in links if l["bank"] != s["bank"]]   # that approval is done
         except Exception as e:
             errors.append("Finishing the connection: %s" % str(e)[:200])

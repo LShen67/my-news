@@ -119,7 +119,7 @@
     ['Eating out', /pret|starbucks|costa|caffe nero|deliveroo|uber ?eats|just ?eat|restaurant|cafe|café|pizza|mcdonald|nando|wagamama|itsu|leon|dishoom|\bpub\b|bar |kitchen|grill|burger|sushi|coffee|bakery|greggs|five guys/i],
     ['Transport', /\btfl\b|transport for london|uber(?! ?eats)|\bbolt\b|addison lee|trainline|lner|gwr|avanti|national rail|southern|thameslink|c2c|\bshell\b|bp |esso|texaco|parking|ringgo|paybyphone|santander cycles|\blime\b|zipcar|congestion/i],
     ['Kids', /nursery|famly|smyths|toys ?r|jojo|mothercare|hamleys|childcare|tax-?free childcare|soft play|gymboree/i],
-    ['Bills', /e\.?on|octopus|british gas|thames water|council tax|city council|bt group|\bbt\b|\bsky\b|virgin media|vodafone|\bee\b|\bo2\b|\bthree\b|giffgaff|tv licen|insurance|aviva|direct line|admiral|hsbc mortgage|mortgage|\brent\b|ground rent|service charge/i],
+    ['Bills', /\be\.?on\b|octopus|british gas|thames water|council tax|city council|bt group|\bbt\b|\bsky\b|virgin media|vodafone|\bee\b|\bo2\b|\bthree\b|giffgaff|tv licen|insurance|aviva|direct line|admiral|hsbc mortgage|mortgage|\brent\b|ground rent|service charge/i],
     ['Subscriptions', /netflix|spotify|disney|apple\.com|itunes|google|youtube|amazon prime|prime video|audible|icloud|anthropic|claude|openai|chatgpt|microsoft|adobe|dropbox|patreon|substack|the times|ft\.com|financial times|economist|guardian/i],
     ['Health & fitness', /gym|pure ?gym|third space|equinox|virgin active|f45|pharmacy|boots|superdrug|bupa|physio|dentist|optician|garmin|strava|nhs/i],
     ['Travel', /airbnb|booking\.com|british airways|\bba\b|easyjet|ryanair|jet2|hotel|expedia|eurostar|lastminute|trip\.com|hostel/i],
@@ -260,7 +260,7 @@
     load(pass).then(function (d) {
       if ($('remember').checked) { try { localStorage.setItem('spend.pass', pass); } catch (x) {} }
       $('lockMsg').textContent = ''; show(d);
-    }).catch(function (err) { $('lockMsg').textContent = err.message === 'nodata' ? 'No data yet: add the secrets and connect a bank first.' : 'That passphrase didn\'t unlock it.'; });
+    }).catch(function (err) { $('lockMsg').textContent = err.message === 'nodata' ? 'No data yet: add the secrets and connect a bank first.' : err.name === 'OperationError' ? 'That passphrase didn\'t unlock it.' : 'Couldn\'t load the data: check your connection and try again.'; });
   };
   function ghToken() {   // the news app's GitHub token on this device (it can run this repo's workflows)
     var tok = '';
@@ -292,7 +292,10 @@
     runJob({ connect: name }, $('connectMsg'), 'Started. In about a minute, reload and unlock: an Approve access link appears at the top.');
   };
   var saved = ''; try { saved = localStorage.getItem('spend.pass') || ''; } catch (e) {}
-  if (saved) { load(saved).then(show).catch(function () { try { localStorage.removeItem('spend.pass'); } catch (e) {} }); }
+  if (saved) { load(saved).then(show).catch(function (err) {
+    if (err.name === 'OperationError') { try { localStorage.removeItem('spend.pass'); } catch (e) {} return; }   // a wrong passphrase; being offline is no reason to forget it
+    $('pass').value = saved; $('lockMsg').textContent = err.message === 'nodata' ? 'No data yet: add the secrets and connect a bank first.' : 'Couldn\'t load the data: check your connection and try again.';
+  }); }
 })();
 </script>
 </body>
