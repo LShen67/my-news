@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-27T21:29+00:00",
+ "updated": "2026-12-27T22:46+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -25,6 +25,24 @@
    "blocks": [
     {
      "items": [
+      {
+       "title": "Projects can now message each other",
+       "link": "https://claude.com/changelog/projects-can-message-each-other",
+       "source": "Claude release notes",
+       "summary": "You can now let one project message your other projects, in beta on Pro, Max, and Ultra plans.",
+       "time": "2026-12-22T12:00:00+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
+       "title": "You can now choose a model and effort level in Claude Duet",
+       "link": "https://claude.com/changelog/choose-claude-duet-model-on-more-plans",
+       "source": "Claude release notes",
+       "summary": "Pick a model and effort level for Claude Duet on Pro, Max, and Ultra plans and, where your organization allows it, on Team plans.",
+       "time": "2026-12-21T12:00:00+00:00",
+       "outlets": 1,
+       "new": true
+      },
       {
        "title": "Anthropic launches Claude 5.6 models with tighter safeguards",
        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa1JwZjcybVR4enMxUXpNS0xrbExRbTdkUmpfOUotVWc2aXVFUFQ1U1RYUTMyREVBOTZORTFZSUZjbFRxOEVaYjM5aEwyZTF1NENQdHZ6MEo5LVhfYWw4TERId2dZc2JFM1VobGVHc0R3SVRpY05UdEhMeWRWYm5XYmF4ZDFyR3NoMzhfR3J5RUsyRS16QnBoOUF0bF9RTEFkd29LUWhYZmhWZw?oc=5",
@@ -149,17 +167,6 @@
        "new": false
       },
       {
-       "title": "Zable launches UK’s first car insurance based on spending habits, to lower premiums for responsible drivers",
-       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNd3l0c3ZlTkFhVDlQLXlPbzVZR1JHei14clppZWJKRGVmaGVnTTJDck9IZ0pfYnR5S1VJMnZSTy05OGkzdk9VWVhnczRpNnJTQUJfQjZGWnFKbnVPeExWX05neE05czhUM3FsSjVxYXQxYlFnZk5yZlczNG14QnMzd3pEWlhXbzRQTUV1S3hYV1FpNGsyVmhMSUpfSVlHeEpwZWR1Mk40eF9ESjRxbkhYY1hrTnIydUpuc2NYUnE2WWoxTFJyVWtNRndB?oc=5",
-       "source": "TechBullion",
-       "summary": "",
-       "time": "2026-12-15T07:00:56+00:00",
-       "outlets": 1,
-       "older": true,
-       "tag": "Zable (Lendable)",
-       "new": false
-      },
-      {
        "title": "Consumer finance platform Zilch picks banks to lead £2bn London float",
        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdm1HSXFKbjhvbGcwNWdqVHk0akpaQjk2T0VvMFozbXB0YlJmM1pKcG1zNTZQaU03eTN6UUwtSDYzRjZVRENYQkVxbnJwQUlOX1ZiR2J3dWV1QkpGOWs2U0pYSTN1UDMyRXdnWDlaanpIcXpBXzNDYXV5aURVOVZIUXlfV0JTVjQwVHd2WjQzLUJieUdOVHhyRlNwV29RRHhCN0NiWFVFTQ?oc=5",
        "source": "Sky News",
@@ -275,11 +282,11 @@
        "new": true
       },
       {
-       "title": "Last Chance to Claim Up to $280 From Equifax's $100 Million Settlement",
-       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQck85MUp6QXV6VlowU0FENjRyNXdid1hrWmptTDhRQ01SVFNKTmFVSlhTckNzRWg2emszblpsNW1VQTM3R28xSXJvUXNiV3g4czk2SXFRMHBCV3R6c2Q5MFZOYXE2YnNrT3RoSXNCMFBJeW1NUzRSVXlyOWxKQmRrSjRR?oc=5",
-       "source": "AOL.co.uk",
+       "title": "FCA fines Equifax for wrongly sharing personal data with unauthorized firm",
+       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQmw0ZXFDTzY4RWpDV0RNX2xqaVA2cGZaUEdFbXVYN0o1OXlZQmkzLVZsbnJ2SUJWQ0xVTnl4aGp2T0dfeU1WbzFpeWFjdVNnVDNWRkIyN3lDU3p4TEQxVFUxNC12ZkVOUkZYMHFnVmIwZXdIRGZFcmtFaEpvaWxlRWlrdnpyQ3MxNEVJZHU0c3Rmb01rV2tqRl85N1FDRTNZd05ORTVkQUZpeHFTaC1lZ2pOUURzdTVYaVd4VDRIdTJZOXpvM08zLQ?oc=5",
+       "source": "Compliance Week",
        "summary": "",
-       "time": "2026-12-26T16:00:00+00:00",
+       "time": "2026-12-26T01:06:59+00:00",
        "outlets": 1,
        "new": false
       }
@@ -1426,9 +1433,7 @@
    ]
   }
  ],
- "kept": [
-  "Lenders"
- ],
+ "kept": [],
  "tips": {
   "claude": {
    "tip": "Treat Claude like a brilliant new colleague who lacks context: say who the work is for, what good looks like and any constraints, rather than sending a one-line request.",
@@ -1449,7 +1454,7 @@
    "Why Miami was the first sign Piastri needed to change his driving style for F1 2026 (Autosport)"
   ],
   "by": "headlines",
-  "made": "2026-12-27T21:29+00:00"
+  "made": "2026-12-27T22:46+00:00"
  },
  "jokes": {
   "date": "2026-12-27",
