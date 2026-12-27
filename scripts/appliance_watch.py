@@ -27,6 +27,8 @@ from zoneinfo import ZoneInfo
 UA = "my-news-price-watch/1.0 (personal price alert; github.com/LShen67/my-news)"
 UK = ZoneInfo("Europe/London")
 CONFIG, STATE = "appliance_watch.json", "appliance_prices.json"
+PAGE = "https://lshen67.github.io/my-news/index.html"
+SUMMARY = "Washing machines: the week"
 DROP = 0.05            # a fall of this share since the last check is worth a message
 MOVE_GAP = 4           # days: an older price is not "the day before", so no drop alert from it
 REFUSED = (401, 403, 429, 451)
@@ -413,7 +415,7 @@ def summary(results, when):
         else:
             lines.append("No shop could give a price today." + (" Last: %s at %s on %s." % (pounds(r["last"]["price"]), r["last"]["retailer"], date.fromisoformat(r["last"]["date"]).strftime("%-d %b")) if r.get("last") else ""))
         parts.append("\n".join(lines + hint_words(m) + missing_words(r["unchecked"], r["absent"])))
-    return "Washing machines: the week", "\n\n".join(parts) + "\n\nChecked: " + when.strftime("%-d %b %Y, %H:%M")
+    return SUMMARY, "\n\n".join(parts) + "\n\nChecked: " + when.strftime("%-d %b %Y, %H:%M")
 
 
 def summary_due(last, today):
@@ -434,6 +436,7 @@ def for_page(m, r, when):
         more.append("%s shows from %s, not confirmed" % (m["hint"]["retailer"], pounds(m["hint"]["price"])))
     if r["unchecked"]:
         more.append("couldn't check " + ", ".join(u["retailer"] for u in r["unchecked"]))
+    more.append("checked " + when.strftime("%-d %b %Y"))
     others = ["%s %s" % (o["retailer"], pounds(total(o))) for o in r["offers"][1:6]]
     out = {"id": m["id"], "name": m["name"], "rule": "below", "goal": "Alert at %s or less" % pounds(m["alert"]).replace(".00", ""), "target": m["alert"], "regular": None,
            "best": offer(b) if b else None, "hits": [offer(b)] if b and total(b) <= m["alert"] + 0.001 else [], "blocked": [],
@@ -465,6 +468,22 @@ def tell(title, body, link, tags="label"):
         return False
 
 
+def open_issue(messages, urgent):
+    token, repo = os.environ.get("GITHUB_TOKEN"), os.environ.get("GITHUB_REPOSITORY")
+    if not token or not repo:
+        print("no GITHUB_TOKEN; would open an issue:", messages[0][0])
+        return
+    title, body = messages[0][0], "\n\n".join("**%s**\n\n%s" % (t, b) for t, b, _ in messages)
+    if os.environ.get("PRIVATE_PASSPHRASE", "").strip():
+        title = "Price alert: see your page" if urgent else "Weekly price summary: see your page"
+        body = "The details, with links, are in the price watch on [your page](%s)." % PAGE
+    req = urllib.request.Request("https://api.github.com/repos/%s/issues" % repo, method="POST",
+                                 data=json.dumps({"title": title, "body": body, "labels": ["price-alert"]}).encode(),
+                                 headers={"Authorization": "Bearer " + token, "Accept": "application/vnd.github+json"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        print("opened issue", json.load(r).get("number"))
+
+
 def run(cfg, old, when, read=fetch, wait=1.0):
     """-> (the new state, the messages). Sends nothing itself."""
     today, results, messages = when.date().isoformat(), [], []
@@ -484,7 +503,10 @@ def run(cfg, old, when, read=fetch, wait=1.0):
         r = {"checked": state["checked"], "cheapest": offers[0] if offers else None, "offers": offers, "unchecked": unchecked, "absent": absent,
              "told": told, "hint": m["hint"], "hint_told": hint_told, "history": dict(sorted(hist.items())[-400:]), "shops": shops,
              "last": {"price": total(offers[0]), "retailer": offers[0]["retailer"], "link": offers[0]["link"], "date": today} if offers else prev.get("last")}
-        r["page"] = for_page(m, r, when)
+        # The alerts of the last week stay on the page, with their links: the GitHub message only says to look there
+        week = (when.date() - timedelta(days=6)).isoformat()
+        r["messages"] = [x for x in prev.get("messages") or [] if x["date"] >= week] + [{"date": today, "title": t, "text": b, "link": l} for t, b, l in new + maybe]
+        r["page"] = dict(for_page(m, r, when), alerts=r["messages"])
         state["models"][m["id"]] = r
         results.append((m, r))
         print(m["short"], "|", "lowest %s at %s" % (pounds(total(offers[0])), offers[0]["retailer"]) if offers else "no price", "| offers", len(offers),
@@ -511,10 +533,9 @@ def main():
         return
     unsent = [x for x in messages if not tell(*x)]
     if unsent:
-        # Without the phone notification there is still GitHub's; issues are public, so it says only that there is something
-        import price_watch
+        # Without the phone notification there is still GitHub's; issues are public, so in private mode it only says where to look
         try:
-            price_watch.open_issue(unsent[0][0], "\n\n".join(b for _, b, _ in unsent))
+            open_issue(unsent, any(x in unsent for x in messages if not x[0].startswith(SUMMARY)))
         except Exception as e:
             print("couldn't open an issue:", type(e).__name__, e)
     with open(STATE, "w", encoding="utf-8") as f:

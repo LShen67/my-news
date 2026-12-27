@@ -2046,6 +2046,10 @@
             (x.week_change ? ' · ' + (x.week_change < 0 ? '▼ £' + (-x.week_change).toFixed(2) : '▲ £' + x.week_change.toFixed(2)) + ' this week' : '');
         }
         if (x.more) { h += ' · ' + esc(x.more); }
+        for (var al = 0; al < (x.alerts || []).length; al++) {
+          h += '<br>🔔 ' + day(x.alerts[al].date) + ': <a href="' + esc(x.alerts[al].link) + '" target="_blank" rel="noopener">' + esc(x.alerts[al].title) + '</a>' +
+            ' <details class="info"><summary aria-label="The whole alert">ⓘ</summary>' + esc(x.alerts[al].text).replace(/\n/g, '<br>') + '</details>';
+        }
         if (x.offers && x.offers.length) {
           var ol = [];
           for (var oo = 0; oo < x.offers.length; oo++) { ol.push('<a href="' + esc(x.offers[oo].link) + '" target="_blank" rel="noopener">' + esc(x.offers[oo].detail) + '</a>'); }

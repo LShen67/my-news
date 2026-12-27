@@ -200,6 +200,11 @@ class Hints(unittest.TestCase):
         r = state["models"]["big"]
         self.assertEqual((r["cheapest"]["price"], r["history"]["2026-12-28"], r["page"]["hits"]), (1299.0, 1299.0, []))
         self.assertIn("not confirmed", r["page"]["more"])
+        self.assertEqual([(a["date"], a["link"]) for a in r["page"]["alerts"]], [("2026-12-28", "https://pricespy.co.uk/product.php?p=15")])
+        later, _ = go(self.m, pages, state, DAY + timedelta(days=6))
+        self.assertEqual(len(later["models"]["big"]["page"]["alerts"]), 1, "stays on the page for a week")
+        later, _ = go(self.m, pages, state, DAY + timedelta(days=7))
+        self.assertEqual(later["models"]["big"]["page"]["alerts"], [])
         state, msgs = go(self.m, pages, state, DAY + timedelta(days=1))
         self.assertEqual(msgs, [], "told once")
         _, msgs = go(self.m, dict(pages, pricespyuk=self.over("1,000.00")), state, DAY + timedelta(days=2))
@@ -244,6 +249,27 @@ class ThePage(unittest.TestCase):
         self.assertIn("£86.00 (7.3%) below the baseline", p["more"])
         self.assertIn("Also: Hughes £1,150.00.", p["note"])
         json.dumps(state)
+
+    def test_the_github_message_keeps_the_details_private(self):
+        sent, real = [], w.urllib.request.urlopen
+        class Answer:
+            __enter__ = lambda s: s
+            __exit__ = lambda s, *a: None
+            read = lambda s: b'{"number": 1}'
+        w.urllib.request.urlopen = lambda req, timeout: sent.append(json.loads(req.data)) or Answer()
+        os.environ.update(GITHUB_TOKEN="x", GITHUB_REPOSITORY="a/b", PRIVATE_PASSPHRASE="x")
+        try:
+            w.open_issue([("Miele WEK365", "secret", "l")], True)
+            w.open_issue([(w.SUMMARY, "secret", "l")], False)
+            os.environ.pop("PRIVATE_PASSPHRASE")
+            w.open_issue([("Miele WEK365", "all of it", "l")], True)
+        finally:
+            w.urllib.request.urlopen = real
+            for k in ("GITHUB_TOKEN", "GITHUB_REPOSITORY", "PRIVATE_PASSPHRASE"):
+                os.environ.pop(k, None)
+        self.assertEqual([s["title"] for s in sent], ["Price alert: see your page", "Weekly price summary: see your page", "Miele WEK365"])
+        self.assertNotIn("secret", sent[0]["body"] + sent[1]["body"])
+        self.assertIn("all of it", sent[2]["body"])
 
     def test_the_rules_of_a_shop_are_followed(self):
         w._robots.clear()
