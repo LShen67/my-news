@@ -13,6 +13,7 @@ const report = () => ({
   sections: [
     { name: '1. Health', screen: 'health', blocks: [{ name: 'Last night', type: 'sleep', date: '2026-12-22', score: 80, sleep_s: 28000, hrv: { last: 61, status: 'Balanced', date: '2026-12-22', nights: [] } }] },
     { name: '2. Local', blocks: [{ name: 'News', type: 'feed', items: [{ title: 'Two days ago at night', link: 'https://x.example/a', source: 'BBC', time: '2026-12-25T21:00:00+00:00' }, { title: 'Yesterday', link: 'https://x.example/b', source: 'BBC', time: '2026-12-26T08:00:00+00:00' }] },
+      { name: 'Crime nearby', type: 'crime', month: '2026-10', total: 90, prev_total: 80, year_ago_total: 100, size_km: 1, place: 'around X', categories: [['Other theft', 30], ['Shoplifting', 20], ['Violence and sexual offences', 15], ['Drugs', 5]].map((c) => ({ name: c[0], count: c[1] })) },
       { name: 'Economy', type: 'economy', kept_from: '2026-12-27T13:00+00:00', rows: [{ name: 'Bank Rate', value: 4, prev: 4, when: 'x', link: 'https://x.example/' }] },
       { name: 'Swap', type: 'swap', rate: 4.47, date: '2026-12-17', change_day_bp: 0.5, change_month_bp: -25, month_start: '2026-12-01', years: 1.5, link: 'https://x.example/' }] },
     { name: '3. Kids', screen: 'kids', blocks: [
@@ -48,6 +49,10 @@ test('days and dates', async (p) => {
 test('a box that could not be refreshed says so, and Christmas is no fault', async (p) => {
   const t = await text(p);
   assert.match(t, /Couldn't be refreshed at the last update: this was read [56] hr ago/); assert.doesNotMatch(t, /Swap rate is from/);
+});
+test('crime in two lines', async (p) => {
+  const t = await text(p);
+  assert.match(t, /90 crimes in Oct 2026 · ▼ 10% on a year earlier Mostly other theft 30, shoplifting 20, violence and sexual offences 15\. Police data, about two months late\./); assert.doesNotMatch(t, /Drugs|month before/);
 });
 test('prices and energy', async (p) => {
   const t = await text(p);

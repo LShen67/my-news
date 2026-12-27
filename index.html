@@ -1955,19 +1955,12 @@
       h += '<p class="note">The latest hourly reading from the nearest London Air Quality Network station that\'s reporting (Imperial College). Moderate or higher goes into your morning notification.</p>';
     } else if (b.type === 'crime') {
       // police.uk street-level crime around a public landmark near home (block_crime in scripts/build_report.py)
-      var CC = b.categories || [], cmon = function (ym) { var q = ym.split('-'); return ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][+q[1] - 1] + ' ' + q[0]; };
-      var cchg = function (now, then, label) {
-        if (then === null || then === undefined || !then) { return ''; }
-        var d = now - then;
-        return '<span class="' + (d > 0 ? 'up' : d < 0 ? 'down' : '') + '">' + (d > 0 ? '▲ ' : d < 0 ? '▼ ' : '') + Math.abs(Math.round(100 * d / then)) + '%</span> vs ' + label;
-      };
-      h += '<p class="kids-h">' + b.total + ' crimes recorded in ' + cmon(b.month) + '</p><p class="note">' +
-        [cchg(b.total, b.prev_total, 'the month before'), cchg(b.total, b.year_ago_total, 'a year earlier')].filter(function (z) { return z; }).join(' · ') + '</p>';
-      var crows = [];
-      for (var ci = 0; ci < CC.length; ci++) { crows.push('<tr><td>' + esc(CC[ci].name) + '</td><td class="num"><b>' + CC[ci].count + '</b></td></tr>'); }
-      h += '<table class="etf">' + crows.slice(0, 3).join('') + '</table>';
-      if (crows.length > 3) { h += '<details class="bb-more"><summary>Show ' + (crows.length - 3) + ' more ▾</summary><table class="etf">' + crows.slice(3).join('') + '</table></details>'; }
-      h += '<p class="note">Police street-level data for a ' + b.size_km + ' km square ' + esc(b.place) + ' (<a href="https://data.police.uk/" target="_blank" rel="noopener">data.police.uk</a>). It comes out about two months late, and locations are rounded to nearby points.</p>';
+      // Kept short: the total, against a year earlier (same season), and the three most common kinds
+      var CC = b.categories || [], ctop = [], cq = b.month.split('-'), cthen = b.year_ago_total, cd = b.total - cthen;
+      for (var ci = 0; ci < CC.length && ci < 3; ci++) { ctop.push(esc(CC[ci].name.toLowerCase()) + ' ' + CC[ci].count); }
+      h += '<p class="kids-h">' + b.total + ' crimes in ' + ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][+cq[1] - 1] + ' ' + cq[0] +
+        (cthen ? ' · <span class="' + (cd > 0 ? 'up' : cd < 0 ? 'down' : '') + '">' + (cd > 0 ? '▲ ' : cd < 0 ? '▼ ' : '') + Math.abs(Math.round(100 * cd / cthen)) + '%</span> on a year earlier' : '') + '</p>' +
+        '<p class="note">' + (ctop.length ? 'Mostly ' + ctop.join(', ') + '. ' : '') + '<a href="https://data.police.uk/" target="_blank" rel="noopener">Police data</a>, about two months late.</p>';
     } else if (b.type === 'run_bests') {
       // Running bests from Garmin (block_run_bests in scripts/build_report.py): last 6 months, last 12 months, all time
       var RB = b.rows || [];
