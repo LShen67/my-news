@@ -170,6 +170,15 @@ class Alerts(unittest.TestCase):
         self.assertEqual(go(self.m, {"fields": page(price="1185"), "hughes": page(price="1310")}, state, DAY + timedelta(days=1))[1], [], "4.3% is not enough")
         self.assertEqual(go(self.m, {"fields": page(price="1185"), "hughes": page(price="1300")}, state, DAY + timedelta(days=5))[1], [], "not after a gap of days")
 
+    def test_a_fall_after_a_day_the_shop_refused(self):
+        state, _ = go(self.m, {"fields": page(price="1185"), "hughes": page(price="1370")})
+        for i in (1, 2):
+            state, _ = go(self.m, {"fields": page(price="1185"), "hughes": w.Refused("refuses automatic checks")}, state, DAY + timedelta(days=i))
+        after, msgs = go(self.m, {"fields": page(price="1185"), "hughes": page(price="1300")}, state, DAY + timedelta(days=3))
+        self.assertIn("Dropped from £1,400.00 to £1,330.00 since 28 Dec.", msgs[0][1])
+        self.assertEqual(after["models"]["big"]["seen"], {"Fields": "2026-12-31", "Hughes": "2026-12-31"})
+        self.assertEqual(go(self.m, {"fields": page(price="1185"), "hughes": page(price="1300")}, state, DAY + timedelta(days=5))[1], [], "too long ago")
+
     def test_one_message_when_both_happen(self):
         state, _ = go(self.m, {"fields": page(price="1185"), "hughes": page(price="1370")})
         self.assertEqual(len(go(self.m, {"fields": page(price="1050"), "hughes": page(price="1370")}, state, DAY + timedelta(days=1))[1]), 1)

@@ -364,10 +364,10 @@ def alerts(m, offers, old, when, unchecked, absent):
             told = total(best)
     elif best:
         told = None                                                        # above it again: the next time counts again
-    before, last = old.get("shops") or {}, old.get("checked", "")[:10]
-    recent = bool(last) and (when.date() - date.fromisoformat(last)).days <= MOVE_GAP
+    before, seen = old.get("shops") or {}, old.get("seen") or {}
     for o in offers:
-        was = before.get(o["retailer"])
+        was, last = before.get(o["retailer"]), seen.get(o["retailer"]) or old.get("checked", "")[:10]   # the day this shop last gave a price
+        recent = bool(last) and (when.date() - date.fromisoformat(last)).days <= MOVE_GAP
         if recent and was and total(o) <= was * (1 - DROP) + 0.001 and not (out and o is best):
             out.append(("%s: down %.0f%% at %s" % (m["short"], (1 - total(o) / was) * 100, o["retailer"]),
                         message(m, o, "Dropped from %s to %s since %s." % (pounds(was), pounds(total(o)), date.fromisoformat(last).strftime("%-d %b")), when, unchecked, absent), o["link"]))
@@ -499,9 +499,11 @@ def run(cfg, old, when, read=fetch, wait=1.0):
         if offers:
             hist[today] = min(total(offers[0]), hist.get(today, total(offers[0])))
         shops = {s: p for s, p in (prev.get("shops") or {}).items() if any(u["retailer"] == s for u in unchecked)}   # not seen today: the old price stays
+        seen = {s: (prev.get("seen") or {}).get(s) or prev.get("checked", today)[:10] for s in shops}
         shops.update({o["retailer"]: total(o) for o in offers})
+        seen.update({o["retailer"]: today for o in offers})
         r = {"checked": state["checked"], "cheapest": offers[0] if offers else None, "offers": offers, "unchecked": unchecked, "absent": absent,
-             "told": told, "hint": m["hint"], "hint_told": hint_told, "history": dict(sorted(hist.items())[-400:]), "shops": shops,
+             "told": told, "hint": m["hint"], "hint_told": hint_told, "history": dict(sorted(hist.items())[-400:]), "shops": shops, "seen": seen,
              "last": {"price": total(offers[0]), "retailer": offers[0]["retailer"], "link": offers[0]["link"], "date": today} if offers else prev.get("last")}
         # The alerts of the last week stay on the page, with their links: the GitHub message only says to look there
         week = (when.date() - timedelta(days=6)).isoformat()
