@@ -119,7 +119,7 @@ def nodes(x):
 
 def kind(x, name):
     t = x.get("@type")
-    return name in (t if isinstance(t, list) else [t])
+    return name.lower() in [str(v).lower() for v in (t if isinstance(t, list) else [t])]      # some shops write "product"
 
 
 def money(v):
@@ -157,7 +157,7 @@ def shop_offer(m, shop, page):
         for p in nodes(data):
             if not kind(p, "Product"):
                 continue
-            ids = [p.get(k) for k in ("gtin13", "gtin", "gtin14", "ean")]
+            ids = [p.get(k) for k in ("gtin13", "gtin", "gtin14", "gtin12", "gtin8", "ean")]
             if not is_model(m, p.get("name"), p.get("sku"), p.get("mpn"), p.get("model") if isinstance(p.get("model"), str) else "", gtins=ids):
                 why = why or "its page is for another model"
                 continue
@@ -175,13 +175,13 @@ def shop_offer(m, shop, page):
                 elif seller and not same_shop(seller, shop["retailer"]):
                     why = "only has it from a marketplace seller"
                 elif stock not in ("instock", "limitedavailability", "onlineonly"):
-                    why = "has it out of stock" if stock in ("outofstock", "soldout", "discontinued", "backorder", "preorder") else "does not say whether it is in stock"
+                    why = "has it out of stock at %s" % pounds(price) if stock in ("outofstock", "soldout", "discontinued", "backorder", "preorder") else "does not say whether it is in stock"
                 else:
                     found.append({"price": price, "delivery": delivery_of(o, shop), "name": html.unescape(html.unescape(str(p.get("name"))))[:90]})
     if not found:
         raise LookupError(why or "shows no price that can be read")
     best = min(found, key=lambda o: o["price"])
-    best["extras"] = extras_of(page, m) or list(shop.get("extras") or [])   # else what its services page said when it was looked up
+    best["extras"] = (extras_of(page, m) or list(shop.get("extras") or [])) + ([shop["note"]] if shop.get("note") else [])   # else what its services page said
     return best
 
 
@@ -335,6 +335,21 @@ def hint_words(m):
     return ["%s shows it from %s, but not which shop, whether it is new and in stock, or the delivery cost. Check: %s" % (h["retailer"], pounds(h["price"]), h["link"])] if h else []
 
 
+def first_choice(m, offers, unchecked, absent):
+    """How it stands at the shop you would rather buy from. -> (words or None, in stock: True, False or None when not known)"""
+    shop = next((s["retailer"] for s in m["shops"] if s.get("preferred")), None)
+    if not shop:
+        return None, None
+    o = next((o for o in offers if o["retailer"] == shop), None)
+    if o:
+        return "%s, your first choice: %s, in stock, %s" % (shop, pounds(total(o)), delivery_words(o)), True
+    for rows, state in ((absent, False), (unchecked, None)):
+        for x in rows:
+            if x["retailer"] == shop:
+                return "%s, your first choice: %s" % (shop, x["why"] if state is False else "could not be checked"), state
+    return None, None
+
+
 def missing_words(unchecked, absent):
     out = []
     if unchecked:
@@ -349,6 +364,9 @@ def message(m, o, why, when, unchecked, absent):
              "Checked: %s" % when.strftime("%-d %b %Y, %H:%M"), "Compared: %s" % against(total(o), m["baseline"])]
     if o.get("extras"):
         lines.append("Extras: " + ", ".join(o["extras"]))
+    first = first_choice(m, [], unchecked, absent)[0] if o["retailer"] not in [s["retailer"] for s in m["shops"] if s.get("preferred")] else None
+    if first or m.get("first"):
+        lines.append(first or m["first"])
     return "\n".join(lines + hint_words(m) + missing_words(unchecked, absent))
 
 
@@ -364,11 +382,15 @@ def alerts(m, offers, old, when, unchecked, absent):
             told = total(best)
     elif best:
         told = None                                                        # above it again: the next time counts again
+    pref = next((o for o in offers if any(s.get("preferred") and s["retailer"] == o["retailer"] for s in m["shops"])), None)
+    if pref and old.get("first_in") is False and not (out and pref is best):
+        out.append(("%s: back in stock at %s, %s" % (m["short"], pref["retailer"], pounds(total(pref))),
+                    message(m, pref, "Back in stock at %s, your first choice." % pref["retailer"], when, unchecked, absent), pref["link"]))
     before, seen = old.get("shops") or {}, old.get("seen") or {}
     for o in offers:
         was, last = before.get(o["retailer"]), seen.get(o["retailer"]) or old.get("checked", "")[:10]   # the day this shop last gave a price
         recent = bool(last) and (when.date() - date.fromisoformat(last)).days <= MOVE_GAP
-        if recent and was and total(o) <= was * (1 - DROP) + 0.001 and not (out and o is best):
+        if recent and was and total(o) <= was * (1 - DROP) + 0.001 and not any(o["link"] == x[2] for x in out):
             out.append(("%s: down %.0f%% at %s" % (m["short"], (1 - total(o) / was) * 100, o["retailer"]),
                         message(m, o, "Dropped from %s to %s since %s." % (pounds(was), pounds(total(o)), date.fromisoformat(last).strftime("%-d %b")), when, unchecked, absent), o["link"]))
     return out, told
@@ -412,6 +434,8 @@ def summary(results, when):
                       "%s; %s. Alert at %s." % (against(total(b), m["baseline"]).capitalize(), trend(r["history"], when.date()), pounds(m["alert"]))]
             if b.get("extras"):
                 lines.append("Extras: " + ", ".join(b["extras"]))
+            if r.get("first"):
+                lines.append(r["first"])
         else:
             lines.append("No shop could give a price today." + (" Last: %s at %s on %s." % (pounds(r["last"]["price"]), r["last"]["retailer"], date.fromisoformat(r["last"]["date"]).strftime("%-d %b")) if r.get("last") else ""))
         parts.append("\n".join(lines + hint_words(m) + missing_words(r["unchecked"], r["absent"])))
@@ -430,6 +454,8 @@ def for_page(m, r, when):
     b, hist = r.get("cheapest"), r["history"]
     offer = lambda o: {"retailer": o["retailer"], "price": total(o), "was": None, "delivery": delivery_words(o), "link": o["link"], "detail": o["name"]}
     more = [against(total(b), m["baseline"])] if b else []
+    if r.get("first"):
+        more.append(r["first"])
     if b and b.get("extras"):
         more.append(", ".join(b["extras"]))
     if m.get("hint"):
@@ -492,6 +518,7 @@ def run(cfg, old, when, read=fetch, wait=1.0):
         m = dict({"marketplaces": cfg["marketplaces"], "plausible": cfg["plausible"]}, **m)
         prev = (old.get("models") or {}).get(m["id"], {})
         offers, unchecked, absent = check(m, wait, read)
+        m["first"], first_in = first_choice(m, offers, unchecked, absent)
         new, told = alerts(m, offers, prev, when, unchecked, absent)
         maybe, hint_told = hint_alert(m, offers, prev, when)
         messages += new + maybe
@@ -503,7 +530,7 @@ def run(cfg, old, when, read=fetch, wait=1.0):
         shops.update({o["retailer"]: total(o) for o in offers})
         seen.update({o["retailer"]: today for o in offers})
         r = {"checked": state["checked"], "cheapest": offers[0] if offers else None, "offers": offers, "unchecked": unchecked, "absent": absent,
-             "told": told, "hint": m["hint"], "hint_told": hint_told, "history": dict(sorted(hist.items())[-400:]), "shops": shops, "seen": seen,
+             "told": told, "hint": m["hint"], "hint_told": hint_told, "first": m["first"], "first_in": prev.get("first_in") if first_in is None else first_in, "history": dict(sorted(hist.items())[-400:]), "shops": shops, "seen": seen,
              "last": {"price": total(offers[0]), "retailer": offers[0]["retailer"], "link": offers[0]["link"], "date": today} if offers else prev.get("last")}
         # The alerts of the last week stay on the page, with their links: the GitHub message only says to look there
         week = (when.date() - timedelta(days=6)).isoformat()

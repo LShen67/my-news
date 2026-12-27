@@ -193,6 +193,38 @@ class Alerts(unittest.TestCase):
         self.assertIn("did not answer (TimeoutError)", r["page"]["note"])
 
 
+class FirstChoice(unittest.TestCase):
+    m = model(("Costco", {"preferred": True, "note": "Costco membership needed"}), ("Fields", {"delivery": 0}))
+    ship = {"shippingDetails": {"shippingRate": {"value": 0, "currency": "GBP"}}}
+
+    def costco(self, price="999.99", stock="InStock"):
+        """The way Costco writes it: "product" in small letters, and the EAN under gtin8."""
+        return page(price=price, stock=stock, offer=self.ship, gtin8="4002516789932").replace('"@type": "Product"', '"@type": "product"')
+
+    def test_out_of_stock_then_back(self):
+        state, msgs = go(self.m, {"costco": self.costco(stock="OutOfStock"), "fields": page(price="1299")})
+        r = state["models"]["big"]
+        self.assertEqual((msgs, r["cheapest"]["retailer"], r["first_in"]), ([], "Fields", False), "a price you can't buy at does not count")
+        self.assertIn("Costco, your first choice: has it out of stock at £999.99", r["page"]["more"])
+        held, _ = go(self.m, {"costco": w.Refused("refuses automatic checks"), "fields": page(price="1299")}, state, DAY + timedelta(days=1))
+        self.assertIs(held["models"]["big"]["first_in"], False, "a day without an answer changes nothing")
+        self.assertIn("Costco, your first choice: could not be checked", held["models"]["big"]["page"]["more"])
+        back, msgs = go(self.m, {"costco": self.costco(), "fields": page(price="1299")}, held, DAY + timedelta(days=2))
+        self.assertEqual([t for t, _, _ in msgs], ["Miele WEK365 WCS: £999.99, your alert price"], "one message, not two")
+        self.assertIn("Extras: Costco membership needed", msgs[0][1])
+        self.assertEqual(go(self.m, {"costco": self.costco(), "fields": page(price="1299")}, back, DAY + timedelta(days=3))[1], [])
+
+    def test_back_in_stock_is_told_at_any_price(self):
+        state, _ = go(self.m, {"costco": self.costco("1249.99", "OutOfStock"), "fields": page(price="1199")})
+        _, msgs = go(self.m, {"costco": self.costco("1249.99"), "fields": page(price="1199")}, state, DAY + timedelta(days=1))
+        self.assertEqual([t for t, _, _ in msgs], ["Miele WEK365 WCS: back in stock at Costco, £1,249.99"])
+
+    def test_another_shop_hits_the_price_and_costco_is_named(self):
+        _, msgs = go(self.m, {"costco": self.costco(stock="OutOfStock"), "fields": page(price="1099")})
+        self.assertIn("Shop: Fields", msgs[0][1])
+        self.assertIn("Costco, your first choice: has it out of stock at £999.99", msgs[0][1])
+
+
 class Hints(unittest.TestCase):
     m = model(("Fields", {"delivery": 0}), ("PriceSpy UK", {"type": "overview", "product": 15}))
 
