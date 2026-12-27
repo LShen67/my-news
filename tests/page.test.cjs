@@ -88,12 +88,6 @@ test('the next morning', async (p) => {
   await p.clock.setFixedTime(new Date('2026-12-28T06:45:00Z')); await p.evaluate(() => document.getElementById('refreshBtn').click()); await p.waitForTimeout(500);
   assert.match(await text(p), /Yesterday BBC · 26 Dec/, 'the same news, drawn again for the new day');
 });
-test('search goes by the latest words', async (p, ctx) => {
-  await ctx.route('**/archive/index.json*', async (r) => { await new Promise((z) => setTimeout(z, 700)); return r.fulfill(json({ dates: [] })); });
-  const type = (v) => p.evaluate((s) => { const q = document.getElementById('q'); q.value = s; q.oninput(); }, v), found = () => p.evaluate(() => document.getElementById('searchRes').innerText);
-  await p.clock.setFixedTime(new Date(NOW)); await type('yesterday'); await p.waitForTimeout(350); await type(''); await p.waitForTimeout(1300); assert.strictEqual(await found(), '');
-  await type('yesterday'); await p.waitForTimeout(1300); assert.match(await found(), /1 result for "yesterday"/);
-});
 test('an interrupted swipe puts the story back', async (p) => {
   const at = await p.evaluate(() => {
     const el = document.querySelector('.item'), fire = (type, x) => { const t = new Touch({ identifier: 1, target: el, clientX: x, clientY: 100 }); el.dispatchEvent(new TouchEvent(type, { bubbles: true, cancelable: true, touches: type === 'touchcancel' ? [] : [t], changedTouches: [t] })); };

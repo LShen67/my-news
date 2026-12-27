@@ -39,7 +39,7 @@
   #undoBar, #updateBar { position: fixed; left: 50%; bottom: max(16px, env(safe-area-inset-bottom)); transform: translateX(-50%); z-index: 50;
     background: #222222; color: #FFFFFF; border-radius: 999px; padding: 10px 18px; font-size: 15px; box-shadow: 0 4px 16px rgba(0,0,0,0.25); display: none; white-space: nowrap; }
   #undoBar button, #updateBar button { background: none; border: 0; color: #9EC1FF; font: inherit; font-weight: 600; margin-left: 12px; padding: 0; cursor: pointer; }
-  .short, .sec-nav, .glance, .more-btn, .app-nav, .sec-app, .app-actions, #searchClose { display: none; }
+  .short, .sec-nav, .glance, .more-btn, .app-nav, .sec-app, .app-actions { display: none; }
   .info { display: inline; }
   .info summary { cursor: pointer; display: inline; list-style: none; }
   .info summary::-webkit-details-marker { display: none; }
@@ -84,9 +84,6 @@
   .joke-vote { border: 0; background: none; font-size: 18px; padding: 6px 6px; cursor: pointer; opacity: .55; filter: grayscale(.6); }
   .joke-vote.on { opacity: 1; filter: none; }
   .joke-next { border: 0; background: none; color: var(--accent); font: inherit; font-size: 13px; font-weight: 600; padding: 8px 2px; cursor: pointer; }
-  .search { display: none; }
-  .search-res { margin: 8px 0 0; }
-  .search-res .item { padding: 5px 0; }
   .movers { font-size: 14px; margin: 0 0 14px; line-height: 1.6; }
   .matchday { display: block; margin: 10px 0 0; padding: 8px 12px; border: 2px solid #111111; font-weight: 600; font-size: 15px; }
   .matchday a { display: block; padding: 2px 0; }
@@ -257,11 +254,6 @@
     .trend { border: 0; background: #FDECC8; color: #8A4B00; }
     .standing { color: var(--soft); }
     .briefing { background: var(--card); border: 0; border-left: 4px solid var(--accent); border-radius: 14px; padding: 12px 16px; }
-    .search { display: block; margin: 10px 0 0; }
-    .search input { width: 100%; box-sizing: border-box; font: inherit; font-size: 16px; padding: 10px 12px; border: 1px solid var(--line);
-                    border-radius: 12px; background: var(--card); color: var(--ink); }
-    .search-res { background: var(--card); border-radius: 14px; padding: 8px 16px; }
-    .search-res:empty { display: none; }
     .stamp { color: var(--soft); }
     #updated { cursor: pointer; }   /* tap to refresh */
     @keyframes spin { to { transform: rotate(360deg); } }
@@ -368,7 +360,7 @@
       .app.scr-money #report > :not([data-screen="money"]), .app.scr-watch #report > :not([data-screen="watch"]),
       .app.scr-learn #report > :not([data-screen="learn"]), .app.scr-board #report > :not([data-screen="board"]) { display: none; }
       .app.scr-sub header, .app.scr-sub #matchday, .app.scr-sub .sec-nav, .app.scr-sub .glance, .app.scr-sub #tips, .app.scr-sub #briefing, .app.scr-sub #joke, .app.scr-sub #coming,
-      .app.scr-sub .search, .app.scr-sub .search-res, .app.scr-sub footer { display: none !important; }
+      .app.scr-sub footer { display: none !important; }
       .app.scr-sub .sec-name, .app.scr-watch #report .block > h3 { display: none; }
       .app.scr-sub .sec-app { display: inline; }
       .app .sub-nav { position: sticky; top: 0; z-index: 5; background: var(--bg); margin: 0 -16px 6px; padding: 10px 16px; }  /* stays at the top as you scroll */
@@ -382,7 +374,7 @@
         .app .wrap.screen-fade { animation: scr-in 0.18s ease; }   /* a light slide when you switch screens */
         @keyframes scr-in { from { opacity: 0.3; transform: translateY(10px); } to { opacity: 1; transform: none; } }
       }
-      /* Search and refresh buttons at the top right of every screen */
+      /* Refresh button at the top right of every screen */
       .app .wrap { position: relative; }
       .app .app-actions { display: flex; gap: 8px; position: absolute; top: 10px; right: max(16px, env(safe-area-inset-right)); z-index: 6; }
       .app-actions button { display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; padding: 0; border: 0; border-radius: 50%;
@@ -390,16 +382,7 @@
       .app-actions svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
       .app-actions button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
       .app.loading #refreshBtn svg { animation: spin 0.9s linear infinite; }
-      .app.scr-news header, .app.scr-sub h2 { padding-right: 100px; }
-      /* The search panel opens over whichever screen you're on */
-      .app.searching .search { display: flex !important; gap: 8px; position: fixed; top: 0; left: 0; right: 0; z-index: 30; margin: 0;
-                               padding: 12px max(16px, calc((100% - 1148px) / 2)); background: var(--bg); box-shadow: 0 4px 16px rgba(0,0,0,0.18); }
-      .app.searching .search input { flex: 1 1 auto; width: auto; }
-      .app.searching #searchClose { display: block; flex: 0 0 auto; padding: 0 14px; border: 0; border-radius: 12px; background: var(--card); color: var(--accent);
-                                    font: inherit; font-size: 15px; font-weight: 600; cursor: pointer; }
-      .app.searching .search-res { display: block !important; position: fixed; top: 68px; left: 0; right: 0; bottom: 0; z-index: 29; overflow-y: auto; margin: 0;
-                                   border-radius: 0; padding: 8px max(16px, calc((100% - 1148px) / 2)) 110px; }
-      .app.searching .search-res:empty { display: none !important; }
+      .app.scr-news header, .app.scr-sub h2 { padding-right: 52px; }
     }
     /* Tablet or computer (iPad, Chromebook): the tab bar is centred, icon beside the label */
     @media (min-width: 701px) {
@@ -445,7 +428,6 @@
       .app-badge { position: absolute; top: 2px; left: 50%; margin-left: 10px; }
       .app .wrap { padding-bottom: 32px; }
       .app #undoBar, .app #updateBar { bottom: 24px; margin-left: 44px; }
-      .app.searching .search, .app.searching .search-res { left: calc(88px + env(safe-area-inset-left)); }
     }
     /* Fingers, not mouse pointers: bigger tap targets (Material 48dp / Apple 44pt) */
     @media (pointer: coarse) {
@@ -472,7 +454,6 @@
     <p class="health" id="health" style="display:none"></p>
   </header>
   <div class="app-actions" id="appActions">
-    <button type="button" id="searchBtn" aria-label="Search the last 14 days" title="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></button>
     <button type="button" id="refreshBtn" aria-label="Refresh" title="Refresh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 4v4.5h-4.5"/></svg></button>
   </div>
   <div class="matchday" id="matchday" style="display:none"></div>
@@ -482,8 +463,6 @@
   <div class="briefing" id="briefing" style="display:none"></div>
   <div class="joke" id="joke" style="display:none"></div>
   <div class="coming" id="coming" style="display:none"></div>
-  <div class="search"><input id="q" type="search" placeholder="Search the last 14 days" aria-label="Search the last 14 days" autocomplete="off"><button type="button" id="searchClose" aria-label="Close search">Close</button></div>
-  <div class="search-res" id="searchRes"></div>
   <main id="report"></main>
   <nav class="app-nav" id="appNav" aria-label="Screens">
     <a href="index.html" data-go="news"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h12v16H6.5A2.5 2.5 0 0 1 4 17.5V4z"/><path d="M16 8h4v9.5a2.5 2.5 0 0 1-2.5 2.5H16"/><path d="M7.5 8h5M7.5 12h5M7.5 16h3"/></svg><span>News</span><b class="app-badge info" id="newsBadge" style="display:none"></b></a>
@@ -2203,7 +2182,7 @@
     SCROLL[SCREEN] = window.pageYOffset || 0;
     var changed = s !== SCREEN, r = document.documentElement, links = $('appNav').getElementsByTagName('a');
     SCREEN = s;
-    r.className = r.className.replace(/\s*\bsearching\b/g, '').replace(/\s*\bscr-\w+/g, '') + ' scr-' + s + (s === 'news' ? '' : ' scr-sub');
+    r.className = r.className.replace(/\s*\bscr-\w+/g, '') + ' scr-' + s + (s === 'news' ? '' : ' scr-sub');
     for (var i = 0; i < links.length; i++) {
       var on = links[i].getAttribute('data-go') === s;
       links[i].className = on ? 'on' : '';
@@ -3207,7 +3186,7 @@
         var raw = new Uint8Array(bits);
         openEnvelope(env, raw, function () {
           try { localStorage.setItem(KEY_STORE, JSON.stringify({ salt: env.salt, key: bytesB64(raw) })); } catch (e) {}
-          SHOWN = null; SEARCH_DAYS = null; WX_AT = 0; WX_CARD = '';
+          SHOWN = null; WX_AT = 0; WX_CARD = '';
           load();
         }, no);
       }, no);
@@ -3280,7 +3259,7 @@
             if (had) { window.scrollTo(0, y); }
           }
           loadPrices();
-          if (!VIEW_DATE) { SEARCH_DAYS = null; dayNav(); maybeRebuild(BUILD_FORCE); BUILD_FORCE = false; }   // only now is it known how old the news really is
+          if (!VIEW_DATE) { dayNav(); maybeRebuild(BUILD_FORCE); BUILD_FORCE = false; }   // only now is it known how old the news really is
         });
         return;
       }
@@ -3310,7 +3289,7 @@
       if (!now) { setTimeout(function () { ptrEl.style.transition = ''; }, 250); }
     }
     document.addEventListener('touchstart', function (e) {
-      pull = !/\bsearching\b/.test(document.documentElement.className) && (window.pageYOffset || 0) <= 0 && e.touches.length === 1 && !LOADING && !ptrEl.className ?
+      pull = (window.pageYOffset || 0) <= 0 && e.touches.length === 1 && !LOADING && !ptrEl.className ?
         { x: e.touches[0].clientX, y: e.touches[0].clientY, d: 0 } : null;
     }, { passive: true });
     document.addEventListener('touchmove', function (e) {
@@ -3576,58 +3555,11 @@
     var w = document.documentElement.clientWidth || window.innerWidth || 0;
     if (w > 860) { document.body.style.zoom = (w / 760).toFixed(2); }
   }
-  // Search the last 14 days (today's report plus the daily archive), in this browser
-  var SEARCH_DAYS = null, SEARCH_RUN = 0, searchTimer = null;
-  function getJSON(url, cb, fresh) {  // fresh: check for changes (today's files); past days never change
+  function getJSON(url, cb) {
     var x = new XMLHttpRequest();
-    if (fresh) { openFresh(x, url); } else { x.open('GET', url, true); }
+    x.open('GET', url, true);
     x.onreadystatechange = function () { if (x.readyState === 4) { var d = null; try { d = x.status === 200 ? JSON.parse(x.responseText) : null; } catch (e) {} cb(d); } };
     x.send();
-  }
-  function loadSearchDays(cb) {
-    if (SEARCH_DAYS) { cb(SEARCH_DAYS); return; }
-    getJSON('archive/index.json', function (ix) {
-      var dates = (ix && ix.dates) || [], got = [], left = dates.length + 1;
-      function done() { left--; if (left === 0) { SEARCH_DAYS = got.length ? got : null; cb(got); } }
-      function take(date) { return function (r) { if (!r) { done(); return; } withPrivate(r, false, function (full) { got.push({ date: date, r: full }); done(); }); }; }
-      getJSON('report.json', take('today'), true);
-      for (var i = 0; i < dates.length; i++) {
-        getJSON('archive/' + dates[i] + '.json', take(dates[i]));
-      }
-    }, true);
-  }
-  function runSearch(q) {
-    var out = $('searchRes'), run = ++SEARCH_RUN;
-    q = (q || '').toLowerCase().replace(/^\s+|\s+$/g, '');
-    if (q.length < 2) { out.innerHTML = ''; return; }
-    out.innerHTML = '<p class="note">Searching…</p>';
-    loadSearchDays(function (days) {
-      if (run !== SEARCH_RUN) { return; }   // the words have changed since
-      var seen = {}, hits = [];
-      days.sort(function (a, b) { return a.date === 'today' ? -1 : b.date === 'today' ? 1 : (a.date < b.date ? 1 : -1); });
-      for (var d = 0; d < days.length; d++) {
-        var secs = days[d].r.sections || [];
-        for (var i = 0; i < secs.length; i++) {
-          for (var j = 0; j < secs[i].blocks.length; j++) {
-            var its = secs[i].blocks[j].items || [];
-            for (var k = 0; k < its.length; k++) {
-              var it = its[k], hay = ((it.title || '') + ' ' + (it.source || '') + ' ' + (it.tag || '')).toLowerCase();
-              var id = it.link || it.key; if (id && hay.indexOf(q) >= 0 && !seen[id]) { seen[id] = 1; hits.push({ it: it, box: secs[i].blocks[j].name }); }
-            }
-          }
-        }
-      }
-      var h = '<p class="note">' + hits.length + ' result' + (hits.length === 1 ? '' : 's') + ' for "' + esc(q) + '" in the last 14 days</p>';
-      for (var n = 0; n < hits.length && n < 40; n++) {
-        var x = hits[n].it;
-        h += '<div class="item">' + (x.link ? '<a class="item-link" href="' + esc(x.link) + '" target="_blank" rel="noopener"><span class="title">' + esc(x.title) + '</span></a>' : '<span class="item-link"><span class="title">' + esc(x.title) + '</span></span>') +
-          '<span class="meta">' + esc(x.source) + (x.time ? ' · ' + day(x.time) : '') + ' · ' + esc(hits[n].box) + '</span></div>';
-      }
-      out.innerHTML = h;
-    });
-  }
-  if (MODERN && $('q')) {
-    $('q').oninput = function () { var v = this.value; clearTimeout(searchTimer); searchTimer = setTimeout(function () { runSearch(v); }, 250); };
   }
   // Refresh by hand: tap the "report built … ago" line, or the ↻ button in the app
   $('updated').onclick = function (e) {
@@ -3637,16 +3569,6 @@
     refresh(0); syncNow(); maybeRebuild(true);
   };
   $('refreshBtn').onclick = function () { refresh(0); syncNow(); maybeRebuild(true); };
-  // Search from any screen in the app: the search box opens as a panel over the current screen
-  function closeSearch() { var r = document.documentElement; r.className = r.className.replace(/\s*\bsearching\b/g, ''); }
-  $('searchBtn').onclick = function () {
-    var r = document.documentElement;
-    if (/\bsearching\b/.test(r.className)) { closeSearch(); return; }
-    r.className += ' searching';
-    try { $('q').focus(); } catch (e) {}
-  };
-  $('searchClose').onclick = closeSearch;
-  if (document.addEventListener) { document.addEventListener('keydown', function (e) { if ((e.key === 'Escape' || e.keyCode === 27) && /\bsearching\b/.test(document.documentElement.className)) { closeSearch(); } }); }
   if (MODERN && 'serviceWorker' in navigator) {
     try {
       navigator.serviceWorker.onmessage = function (e) { if (e.data && e.data.type === 'new-version') { updateBar(); } };

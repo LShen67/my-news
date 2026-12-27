@@ -1,4 +1,4 @@
-"""Keep each UK day's report in archive/YYYY-MM-DD.json (14 days), for "Yesterday's news", search and the Sunday recap.
+"""Keep each UK day's report in archive/YYYY-MM-DD.json (14 days), for "Yesterday's news" and the Sunday recap.
 
 The news refreshes every hour, so a story shown in the morning can drop out by the evening. Each run merges
 the new report into that day's archive: every box keeps all the stories it showed at any point that day
