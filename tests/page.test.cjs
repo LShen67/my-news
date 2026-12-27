@@ -13,6 +13,7 @@ const report = () => ({
   sections: [
     { name: '1. Health', screen: 'health', blocks: [{ name: 'Last night', type: 'sleep', date: '2026-12-22', score: 80, sleep_s: 28000, hrv: { last: 61, status: 'Balanced', date: '2026-12-22', nights: [] } }] },
     { name: '2. Local', blocks: [{ name: 'News', type: 'feed', items: [{ title: 'Two days ago at night', link: 'https://x.example/a', source: 'BBC', time: '2026-12-25T21:00:00+00:00' }, { title: 'Yesterday', link: 'https://x.example/b', source: 'BBC', time: '2026-12-26T08:00:00+00:00' }] },
+      { name: 'Home values', type: 'home_values', link: 'https://x.example/', rows: [{ label: 'Flat', area: 'Area flats', pct: 12.3, annual: 1.5, how: 'moved with an index', as_of: 'Oct 2026', range: [5, 20], comps: [{ label: 'Next door', pct: 9.1 }], sites: { names: ['SiteA'], read: '2026-11' } }] },
       { name: 'Crime nearby', type: 'crime', month: '2026-10', total: 90, prev_total: 80, year_ago_total: 100, size_km: 1, place: 'around X', categories: [['Other theft', 30], ['Shoplifting', 20], ['Violence and sexual offences', 15], ['Drugs', 5]].map((c) => ({ name: c[0], count: c[1] })) },
       { name: 'Economy', type: 'economy', kept_from: '2026-12-27T13:00+00:00', rows: [{ name: 'Bank Rate', value: 4, prev: 4, when: 'x', link: 'https://x.example/' }] },
       { name: 'Swap', type: 'swap', rate: 4.47, date: '2026-12-17', change_day_bp: 0.5, change_month_bp: -25, month_start: '2026-12-01', years: 1.5, link: 'https://x.example/' }] },
@@ -49,6 +50,13 @@ test('days and dates', async (p) => {
 test('a box that could not be refreshed says so, and Christmas is no fault', async (p) => {
   const t = await text(p);
   assert.match(t, /Couldn't be refreshed at the last update: this was read [56] hr ago/); assert.doesNotMatch(t, /Swap rate is from/);
+});
+test('home values: the working is folded and opens and closes', async (p) => {
+  const box = () => p.evaluate(() => [...document.querySelectorAll('.block')].find((b) => /Home values/.test(b.textContent)).innerText.replace(/\s+/g, ' '));
+  const tap = () => p.evaluate(() => document.querySelector('.bb-more.both summary').click());
+  let t = await box(); assert.match(t, /Flat \+1\.5% in 12 months \+12\.3% since purchase Show more/); assert.doesNotMatch(t, /likely|Next door|SiteA|Price Index|Show less/);
+  await tap(); t = await box(); assert.match(t, /Show less ▴ Flat Area flats likely \+5% to \+20% Next door: \+9\.1% includes SiteA estimates from Nov 2026/); assert.match(t, /UK House Price Index/); assert.doesNotMatch(t, /Show more/);
+  await tap(); assert.doesNotMatch(await box(), /likely/);
 });
 test('crime in two lines', async (p) => {
   const t = await text(p);
