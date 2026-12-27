@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-27T06:22+00:00",
+ "updated": "2026-12-27T13:00+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -50,31 +50,22 @@
        "new": false
       },
       {
-       "title": "FCA Warns Tech Firms That Autonomous AI Trading Agents May Require Full Regulatory Authorisation",
-       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPR2RxTHQ4bzBHcFVLd1JJN1l0eENod21BUmVDS1RmeHBGZGNFWjRVM28yRWVQRmwycE1URV8tNUJTUnczSk9HdmlEd09BeVdKdHBSTm8yYUpBNWxhdk5zMTBTX1dWdEFyQ3VuRXgzQzlGNFlvYVAxTDZBQThkT3M4TWhNZUx5aFZGUEstUUxQcmVvOVhjck16V3JqMzJzdm51WTlkX1RSa3NsWkh1WHU1NDNJcmNNdzR2VE00UG5oc1lYeWRHZFVEdEI0bw?oc=5",
-       "source": "UKTN",
-       "summary": "",
-       "time": "2026-12-24T20:26:01+00:00",
-       "outlets": 1,
-       "new": false
-      },
-      {
-       "title": "Banks should refuse to pay when your AI falls for a scam",
-       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORF9qdEVjQUkyN3oxOXptOFJnQ2pnamhTc09nWWdjMGk5azREZGZXQUQ3NnlYNUJYRGJ6Vl9vRnhha2xRcUFBT1FtZm8xWGJ4dEsyNEJ2RWFHTjljaDhRTjBYaGp4UnZNMEgyVktrWU1XSS1ZRzdFZU9PUVk2VnBqc2NmTzNWVTZ5d3JvM3kwMEJ0ZU5VZHZDYkw1bEhmMk5oR19VNUFxeDM5QWVLZWJOUw?oc=5",
+       "title": "AI bots want to get into your bank account – will you let them?",
+       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbW5oTzBTeFdGYkxwYnFwWi12UmgxeGZkUm9XTEc0aU5sNk1JaGpYNTVvQWw0WElHeUZBYVBleTZRZ1I1SHFuVnNUOXExX1lOZjFaY1Q5V0ZFcHZySm4ySnRENUFjUjZhbHRxNXZNSGZPc2ZwYnRLTldUSTdodlNQd3RfcnlvNTdfOHJZMm9SUVBIOVR1c291bWtRRTZCanRld1lYdFIzQXFYYjQ?oc=5",
        "source": "The Telegraph",
        "summary": "",
-       "time": "2026-12-22T08:00:00+00:00",
+       "time": "2026-12-27T10:00:00+00:00",
        "outlets": 1,
-       "new": false
+       "new": true
       },
       {
-       "title": "TrueLayer connects UK bank accounts to Claude via open banking",
-       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQXN4bHBTTnEtUjUzbmpSeEZqVkxleDRXYnhXaDkwVTlIVUFvNmI0LVZhbkhCRlpRSEdGR2hPNWpZZ1R5UGI0ZkhWcVkxZ1dvRnU3UWJla3B1UExUR1pIcGtzR293UTFBQXBBZmFVUnBqY0lWdzU0WW5rOGJabk51dVhlc2h2Y2V1blU5RW1fR0tLZ1U?oc=5",
-       "source": "The Fintech Times",
+       "title": "AI can help manage your finances. Banks have concerns",
+       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNLVVzSWpfVzM2ZlNSUWx6blFLQjEzVFkxQXJ0UnQzVHpWMWJSeE5Vcm9BQ1pjcW82bkJySXJ6ZGg2VTdrWDVfME5YZ1RCSk5ZNDBORlU5Wm5vTXV0ckRILXJNQkZmdEN4MkdESHdDWGNVRFY5QUJCQjFqOF9FVnFzdFoydmRpWkJDS2tlZldXdVZhOXI5VFlfcG5naGxYbTJRMGJV?oc=5",
+       "source": "The Independent",
        "summary": "",
-       "time": "2026-12-24T08:02:10+00:00",
+       "time": "2026-12-23T15:14:00+00:00",
        "outlets": 1,
-       "new": false
+       "new": true
       }
      ],
      "name": "AI in lending & fintech",
@@ -247,15 +238,15 @@
     {
      "items": [
       {
-       "title": "MONY Group: a 5.4% dividend yield could boost your income portfolio",
-       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4xUXFMekE1NHJMZDFvSTIwNlhSRFFhejBVcmZEZ2x6blVUWVlCVnRmUERyenZMYkJKNmtOZkU0ajRKdjYyZ01vT3dEb2lFWGdKVVhycVRQS1NPaEJKUl85MEtHMUV4M1dLZWtReWVyRWowYXREdXYzMFBlZGw?oc=5",
-       "source": "Yahoo Finance UK",
+       "title": "Moneysupermarket brings back David Tennant to train deal-seekers",
+       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeWl5eDBkMzVFQzZYTjFQZ1pueC1kaEExVVRFUU1taEdsM0tMQ2d0SzVsTHBmdTZvVXJ0ZDlBR0tBVmxsM3hrbEh4ZzY4RG9NTmRQLVVtSER2YXBUeDZyclBudWFtRzh3aGlyMFhWS0hjckNaU09YZkdDU1JFNUtKYUZSTTlFZHFtbzgwYVhJV1ZRVDZ0anc5X0hmUTF5QTh2VkstbTM5UUFGazlTb2IwcXFjU05uRUozUGRuZ3FwQlNnZjhPVV9FR3dn?oc=5",
+       "source": "Campaign UK",
        "summary": "",
-       "time": "2026-12-13T08:00:00+00:00",
+       "time": "2026-12-15T14:26:57+00:00",
        "outlets": 1,
        "older": true,
        "tag": "MONY Group",
-       "new": false
+       "new": true
       },
       {
        "title": "Man refused credit card for $108 post-bankruptcy debt; Experian not liable",
@@ -305,30 +296,13 @@
        "new": false
       },
       {
-       "title": "FCA fines Equifax for wrongly sharing personal data with unauthorized firm",
-       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQmw0ZXFDTzY4RWpDV0RNX2xqaVA2cGZaUEdFbXVYN0o1OXlZQmkzLVZsbnJ2SUJWQ0xVTnl4aGp2T0dfeU1WbzFpeWFjdVNnVDNWRkIyN3lDU3p4TEQxVFUxNC12ZkVOUkZYMHFnVmIwZXdIRGZFcmtFaEpvaWxlRWlrdnpyQ3MxNEVJZHU0c3Rmb01rV2tqRl85N1FDRTNZd05ORTVkQUZpeHFTaC1lZ2pOUURzdTVYaVd4VDRIdTJZOXpvM08zLQ?oc=5",
-       "source": "Compliance Week",
+       "title": "Equifax fined for giving unregulated overseas firm access to consumer records",
+       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdl8tQjI3ZEk1Z3dQTUlHZ3BXd2YyVkRaR0lLNGF6ZmRZdEQyZjZYZFZ2S04tWkJ0OTdCMUJDeWZLbTdldDM5ZFlYWmJJdHhQOVkyQU5DY3dUSmJubzU4MUhmN25KUlRyT3Z3YkFCdGxpaFNtUndFS19LUjBzZEgxdG81emFicWVNbnJ3?oc=5",
+       "source": "London Evening Standard",
        "summary": "",
-       "time": "2026-12-26T01:06:59+00:00",
-       "outlets": 1,
-       "new": false
-      },
-      {
-       "title": "TransUnion CIBIL Introduces TruIQ Analytics Studio to Help Financial Institutions Build Customized Credit Risk Models and Lending Policies",
-       "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNU0o1eWc0Q003MjVZSVRsTmlfeXV4RHQ0MnlackVodkRZS1B2c21RbkJndzBySVp3WnI4WG5McWRiUFNyTjFkZ3JhSmROWFJIcWlpaHBLbmJIY3BXUTdJX013cmM2clp2blUwU19LekJpbWl4NHkxVWY5bURIakV2eHc0U0VDbi1SM1dSNDhYUVFjSURZUEotNVlSTXBuV0VCWWNtUk5nWmhsbTBFUzcza3I4WGtLTkhQMjQyTkJQTDhsaE5rSUFndkxTRWxTM0tRU3FHTUpSVl82M0szZkxFRjBzNnd0cTJ2Qkc0VDU1bVZhNDFONl9NdmFhZ1AtRG5yemdITjI5Ulg5Zmpaa1E1aHln?oc=5",
-       "source": "Big News Network.com",
-       "summary": "",
-       "time": "2026-12-23T13:17:00+00:00",
-       "outlets": 1,
-       "new": false
-      },
-      {
-       "title": "Equifax Car Finance Data Breach: Were You Affected?",
-       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83RGVTc2tUbjVFUFltUjJxeUZ1YktQYUMyX1JPXzNyalFCVXhLZ3dhVXdFNkNac09wcVZ3Rkw5X2dHTVVNY0kyeUpjQjVocDRaRlV5dUR1d3ZEdnJYVXAzSjJmcl9JdGdBWlVieTczcjFpMmh0NEE?oc=5",
-       "source": "Lawyer Monthly",
-       "summary": "",
-       "time": "2026-12-20T11:08:20+00:00",
-       "outlets": 1,
+       "time": "2026-12-18T08:00:00+00:00",
+       "outlets": 8,
+       "older": true,
        "new": false
       }
      ],
@@ -356,14 +330,14 @@
        "new": false
       },
       {
-       "title": "iGaming Leaders Sceptical of Pay by Bank Adoption Compared to Other Digital Sectors",
-       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZVFwa2ZTdEppN2ZtSVBESVVRWkFxLVNia09uLTVjeUhXSHQxUldwR0NtdzBMUFlTeHpZLTlDQ0NKclBHd0haZDJLQU94ZHYybXNVcDVaQ1dpVTBNbXF3UUVKZTkxbHEzam9MZEkxNFpTTksyQy1iT0tvRXVLVlU0Ni1RLXl5TER3MzdpYk5fWnU0NUM5SWNzVVVUU3Jab1BQT01vUDBKX0NxM1Q5VTkyVE5YWQ?oc=5",
-       "source": "FF News",
+       "title": "Average Open Banking fraud value falls by 23%",
+       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcG5COU1QWlBQdmhtdnpVclc5LXdnRzhFUzBJUWk1cHBZSGlTUE1OblQ4YXp3M2trY1JBb2tjUXRLQ0dEMFZxRzAtVHpOd1lZWDNNYXBwUzA0UlhnUFZ6LXRvNGNESXpFZmdaNGpYQVFDZDcyTXRPUFBRTmltSDZwZ0Q5ak43elByZnc?oc=5",
+       "source": "Open Banking Expo",
        "summary": "",
-       "time": "2026-12-18T10:11:45+00:00",
-       "outlets": 2,
+       "time": "2026-12-16T13:12:25+00:00",
+       "outlets": 1,
        "older": true,
-       "new": false
+       "new": true
       }
      ],
      "name": "Open banking",
@@ -449,12 +423,12 @@
        "new": false
       },
       {
-       "title": "David Croft argues Lando Norris drove better in 2026 than in his F1 title-winning season",
-       "link": "https://www.motorsport.com/f1/news/david-croft-argues-lando-norris-drove-better-in-2026-than-in-his-f1-title-winning-season/10884191/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-       "source": "Motorsport.com",
-       "summary": "Sky Sports Formula 1 lead commentator David Croft has argued that McLaren's Lando Norris drove better in 2026 than he did during his title-winning campaign in 2025. Norris…",
-       "time": "2026-12-21T12:28:08+00:00",
-       "outlets": 1,
+       "title": "Why Miami was the first sign Piastri needed to change his driving style for F1 2026",
+       "link": "https://www.autosport.com/f1/news/why-miami-was-the-first-sign-piastri-needed-to-change-his-driving-style-for-f1-2026/10884348/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+       "source": "Autosport",
+       "summary": "From fighting for the Formula 1 world championship a year prior, Oscar Piastri suffered his first real setback in 2026 as the Australian found it hard to cope with the McLaren…",
+       "time": "2026-12-22T09:25:53+00:00",
+       "outlets": 2,
        "new": false
       }
      ],
@@ -472,21 +446,22 @@
     {
      "items": [
       {
-       "title": "Magical Manzambi produces again as Fulham pushing self-destruct button",
-       "link": "https://www.skysports.com/football/news/12040/13627465/johan-manzambi-becoming-the-assist-king-liverpool-finishing-costly-and-fulham-self-destructing-premier-league-hits-and-misses",
-       "source": "Sky Sports",
-       "summary": "",
-       "time": "2026-12-26T18:00:00+00:00",
-       "outlets": 1,
-       "new": false
-      },
-      {
        "title": "Jack Hinshelwood double keeps Brighton riding high and Fulham in tailspin",
        "link": "https://www.theguardian.com/football/2026/dec/26/fulham-brighton-premier-league-match-report",
        "source": "The Guardian",
        "summary": "With an hour gone at Craven Cottage, Brighton already 3-0 up, and the away fans amusing themselves in a near-silent Boxing Day stadium by singing a song that ends with “this year,…",
        "time": "2026-12-26T17:13:45+00:00",
        "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "Fulham fan: ‘Robinson’s red card killed us’ in Leeds defeat",
+       "link": "https://www.bbc.co.uk/sport/football/videos/c58j4jvged9xo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Sport",
+       "summary": "Fulham fan John Charles said his team had the edge over Leeds in the first half until Antonee Robinson's red card.",
+       "time": "2026-12-19T18:32:38+00:00",
+       "outlets": 1,
+       "older": true,
        "new": false
       }
      ],
@@ -504,6 +479,32 @@
      "last": {
       "text": "Last: Fulham 0–4 Brighton (Lost)",
       "date": "2026-12-26"
+     },
+     "videos": [
+      {
+       "title": "Kostoulas shines as Seagulls thump Cottagers ⭐️ | Fulham 0-4 Brighton | Premier League Highlights",
+       "link": "https://www.youtube.com/watch?v=1f1d45PTihA",
+       "time": "2026-12-26T17:26:23+00:00",
+       "channel": "Sky Sports Premier League"
+      },
+      {
+       "title": "Defeat at the Cottage | Fulham 0-4 Brighton | Premier League Highlights",
+       "link": "https://www.youtube.com/watch?v=wVg7yKaaRjM",
+       "time": "2026-12-26T22:00:16+00:00",
+       "channel": "Fulham FC"
+      },
+      {
+       "title": "Smith Rowe and Larsson Back in Contention | Álvaro Arbeloa Press Conference | Fulham v Brighton",
+       "link": "https://www.youtube.com/watch?v=GVmjtQt1aKU",
+       "time": "2026-12-24T12:33:37+00:00",
+       "channel": "Fulham FC"
+      }
+     ],
+     "video": {
+      "title": "Kostoulas shines as Seagulls thump Cottagers ⭐️ | Fulham 0-4 Brighton | Premier League Highlights",
+      "link": "https://www.youtube.com/watch?v=1f1d45PTihA",
+      "time": "2026-12-26T17:26:23+00:00",
+      "channel": "Sky Sports Premier League"
      },
      "name": "Fulham (men's team)",
      "type": "feed"
@@ -916,11 +917,11 @@
        "date": "2026-12-09"
       },
       {
-       "title": "Introducing Claude Conjectures",
-       "link": "https://www.youtube.com/watch?v=1tyywaRhWck",
-       "kind": "",
-       "source": "Anthropic on YouTube",
        "date": "2026-12-17",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=1tyywaRhWck",
+       "source": "Anthropic on YouTube",
+       "title": "Introducing Claude Conjectures",
        "video": true,
        "views": 292879
       }
@@ -1446,9 +1447,7 @@
   }
  ],
  "kept": [
-  "AI in lending & fintech",
-  "Lenders",
-  "Credit bureaus"
+  "Lenders"
  ],
  "tips": {
   "claude": {
@@ -1463,14 +1462,14 @@
  "briefing": {
   "date": "2026-12-27",
   "bullets": [
+   "Equifax fined for giving unregulated overseas firm access to consumer records (London Evening Standard)",
    "Cyber attacks in UK finance hit record as AI fuels ‘relentless’ hacks (Financial Times)",
    "FCA opens investigation into Own Gold Global Limited (FCA)",
    "Zable Launches New AI Driven Car Insurance Product - (Insurance Edge)",
-   "Compare the Market axing customer perks from January 16 with customers warned (Birmingham Live)",
-   "Credit Agency Equifax Fined £781,000 by FCA (LeapRate)"
+   "Compare the Market axing customer perks from January 16 with customers warned (Birmingham Live)"
   ],
   "by": "headlines",
-  "made": "2026-12-27T06:22+00:00"
+  "made": "2026-12-27T13:00+00:00"
  },
  "jokes": {
   "date": "2026-12-27",
