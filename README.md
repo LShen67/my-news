@@ -50,6 +50,10 @@ The line at the top always says how it is going: `synced 10:42`, `not synced (of
 - **The token stays in the browser** of each device (`localStorage`); it is never in this repository or the website. **Turn off** in the Up next card removes it from that device and keeps your ticks. If the token expires, the line at the top says so and takes a new one.
 - Not on the Kindle; the **progress link** still works everywhere as a manual alternative.
 
+## New things first
+
+A story, home, show or event stays in sight until you have had it on the screen on **4 different days**; from the next day it is folded under "Show N seen before". Boxes whose figures rarely change (UK economy, home values, crime, best savings, energy and pension deals, running bests) fold as a whole in the same way. What changes, such as a new price or a new month, is in sight again for 4 days. Live figures (prices, sleep, trains, weather), alerts, dates and lessons never fold. The count is kept on each device (`foldSeen` in `index.html`).
+
 ## Choosing stories
 
 - Stories are chosen by trust of the outlet, how many outlets carry them, relevance to the box's keywords, and freshness. Those from the last 7 days come first; older ones only fill gaps and are marked "older".

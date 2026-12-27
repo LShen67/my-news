@@ -58,6 +58,30 @@ test('home values: the working is folded and opens and closes', async (p) => {
   await tap(); t = await box(); assert.match(t, /Show less ▴ Flat Area flats likely \+5% to \+20% Next door: \+9\.1% includes SiteA estimates from Nov 2026/); assert.match(t, /UK House Price Index/); assert.doesNotMatch(t, /Show more/);
   await tap(); assert.doesNotMatch(await box(), /likely/);
 });
+test('seen on four days, then folded; what is new or changed comes back', async (p, ctx) => {
+  const story = (t) => ({ title: t, link: 'https://x.example/' + t, source: 'BBC', time: '2026-12-26T08:00:00+00:00' }), act = (n) => ({ name: n, venue: n, walk_min: 5, link: 'https://x.example/' + n });
+  let stories = ['A', 'B', 'C'].map(story), month = '2026-10', regular = ['P', 'Q', 'R'].map(act);
+  await ctx.route('**/report.json*', (r) => r.fulfill(json({ title: 'News', updated: '2026-12-27T18:20+00:00', kept: [], tips: {}, coming_up: [], sections: [
+    { name: '2. Local', blocks: [{ name: 'News', type: 'feed', items: stories }, { name: 'Crime', type: 'crime', month, total: 9, year_ago_total: 10, categories: [] }] }, { name: '3. Kids', blocks: [{ name: 'Days out', type: 'kids', part: 'regular', show_regular: 2, regular }] }] })));
+  const q = await ctx.newPage(); q.on('pageerror', (e) => assert.fail(e.message));
+  const open = async (d) => { await q.clock.setFixedTime(new Date('2026-12-' + d + 'T09:00:00Z')); await q.goto('https://news.test/index.html'); await q.waitForTimeout(150); };
+  const look = async () => { await q.setViewportSize({ width: 412, height: 3000 }); await q.waitForTimeout(1250); };
+  const box = (n) => q.evaluate((name) => [...document.querySelectorAll('.block')].find((b) => b.getAttribute('data-box') === name).innerText.replace(/\s+/g, ' '), n);
+  for (const d of [20, 21, 22, 23]) { await open(d); await look(); assert.match(await box('News'), /A BBC/, 'day ' + d); }
+  stories = [story('New')].concat(stories); regular = regular.concat([act('Fresh')]);
+  await open(24);
+  let t = await box('News'); assert.match(t, /New BBC/); assert.doesNotMatch(t, /A BBC|B BBC/); assert.match(t, /seen before ▾/);
+  assert.strictEqual(await box('Crime'), 'CRIME Show more ▾');
+  t = await box('Days out'); assert.match(t, /Fresh/, 'a new place is not hidden among the old ones'); assert.doesNotMatch(t, /P 🚶/);
+  const tap = () => q.evaluate(() => document.querySelector('.block[data-box=News] .seen-btn').click());
+  await tap(); assert.match(await box('News'), /A BBC.*Show less ▴/); await tap(); assert.doesNotMatch(await box('News'), /A BBC/);
+  month = '2026-11'; await open(24); assert.match(await box('Crime'), /9 crimes in Nov 2026/, 'a new month is news again');
+});
+test('not looked at, not folded', async (p, ctx) => {
+  const q = await ctx.newPage(); await q.setViewportSize({ width: 412, height: 60 });
+  for (const d of [20, 21, 22, 23, 24]) { await q.clock.setFixedTime(new Date('2026-12-' + d + 'T09:00:00Z')); await q.goto('https://news.test/index.html'); await q.waitForTimeout(1200); }
+  assert.strictEqual(await q.evaluate(() => document.querySelectorAll('.seen-old').length), 0);
+});
 test('crime in two lines', async (p) => {
   const t = await text(p);
   assert.match(t, /90 crimes in Oct 2026 · ▼ 10% on a year earlier Mostly other theft 30, shoplifting 20, violence and sexual offences 15\. Police data, about two months late\./); assert.doesNotMatch(t, /Drugs|month before/);
