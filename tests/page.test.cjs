@@ -69,6 +69,38 @@ test('a day that is not kept any more', async (p, ctx) => {
   await q.clock.install({ time: new Date(NOW) }); await q.goto('https://news.test/index.html?date=2026-01-01'); await q.waitForTimeout(400); await q.clock.runFor(120000); await q.waitForTimeout(200);
   assert.match(await q.innerText('#updated'), /The news from 1 Jan isn't kept any more: only the last 14 days are/); assert.strictEqual(asked, 1);
 });
+const json = (body) => ({ contentType: 'application/json', body: JSON.stringify(body) });
+test('ticks of this week stay when a past day is ticked', async (p, ctx) => {
+  const plan = (monday) => json({ title: 'News', updated: '2026-12-29T09:20+00:00', kept: [], tips: {}, coming_up: [], sections: [{ name: '1. Health', screen: 'health', blocks: [{ name: 'Plan', type: 'training_plan', week_start: monday, week: 3, weeks: 12, start: '2026-12-01', targets: { strength: 2 }, 'this': {}, now: {}, core_of: 4 }] }] });
+  await ctx.route('**/report.json*', (r) => r.fulfill(plan('2026-12-28'))); await ctx.route('**/archive/2026-12-27.json*', (r) => r.fulfill(plan('2026-12-21')));
+  const q = await ctx.newPage(), tap = (k) => q.evaluate((s) => document.querySelector('[data-plan=' + s + ']').click(), k); await q.clock.setFixedTime(new Date('2026-12-29T09:30:00Z'));
+  await q.goto('https://news.test/index.html'); await q.waitForTimeout(500); await tap('run');
+  await q.goto('https://news.test/index.html?date=2026-12-27'); await q.waitForTimeout(500); await tap('swim');
+  assert.deepStrictEqual(await q.evaluate(() => JSON.parse(localStorage.getItem('mynews.plan'))), { '2026-12-28': { run: 1 }, '2026-12-21': { swim: 1 } });
+});
+test('no connection does not stop the next request for a build', async (p, ctx) => {
+  let asked = 0; await ctx.route('https://api.github.com/**', (r) => { if (/dispatches/.test(r.request().url())) { asked++; } return r.abort(); });
+  const q = await ctx.newPage(); await q.addInitScript(() => localStorage.setItem('mynews.buildtoken', 'x')); await q.clock.setFixedTime(new Date('2026-12-27T20:30:00Z'));
+  await q.goto('https://news.test/index.html'); await q.waitForTimeout(1500); const before = asked;
+  await q.evaluate(() => window.dispatchEvent(new Event('online'))); await q.waitForTimeout(700); assert.ok(before >= 1 && asked > before);
+});
+test('the next morning', async (p) => {
+  await p.clock.setFixedTime(new Date('2026-12-28T06:45:00Z')); await p.evaluate(() => document.getElementById('refreshBtn').click()); await p.waitForTimeout(500);
+  assert.match(await text(p), /Yesterday BBC · 26 Dec/, 'the same news, drawn again for the new day');
+});
+test('search goes by the latest words', async (p, ctx) => {
+  await ctx.route('**/archive/index.json*', async (r) => { await new Promise((z) => setTimeout(z, 700)); return r.fulfill(json({ dates: [] })); });
+  const type = (v) => p.evaluate((s) => { const q = document.getElementById('q'); q.value = s; q.oninput(); }, v), found = () => p.evaluate(() => document.getElementById('searchRes').innerText);
+  await p.clock.setFixedTime(new Date(NOW)); await type('yesterday'); await p.waitForTimeout(350); await type(''); await p.waitForTimeout(1300); assert.strictEqual(await found(), '');
+  await type('yesterday'); await p.waitForTimeout(1300); assert.match(await found(), /1 result for "yesterday"/);
+});
+test('an interrupted swipe puts the story back', async (p) => {
+  const at = await p.evaluate(() => {
+    const el = document.querySelector('.item'), fire = (type, x) => { const t = new Touch({ identifier: 1, target: el, clientX: x, clientY: 100 }); el.dispatchEvent(new TouchEvent(type, { bubbles: true, cancelable: true, touches: type === 'touchcancel' ? [] : [t], changedTouches: [t] })); };
+    fire('touchstart', 300); fire('touchmove', 250); fire('touchmove', 150); const mid = el.style.transform; fire('touchcancel', 150); return [mid, el.style.transform];
+  });
+  assert.match(at[0], /translateX\(-/); assert.strictEqual(at[1], '');
+});
 test('nothing short enough', async (p) => {
   const tap = (sel) => p.evaluate((s) => document.querySelector(s).click(), sel), note = () => p.evaluate(() => { const n = document.querySelector('.time-none'); return n && n.style.display !== 'none' ? n.textContent : ''; });
   assert.strictEqual(await note(), '');

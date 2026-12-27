@@ -815,7 +815,7 @@
   }
   var PENDING = (/#learned=([0-9a-z.]*)/.exec(location.hash || '') || [])[1];
   function applyPending(data) {  // add the ticks from a progress link (never removes any), then tidy the address bar
-    if (PENDING === undefined) { return; }
+    if (PENDING === undefined || NET === 'wait') { return; }   // not on the saved copy: it may not have the newest lessons
     var want = {}, codes = PENDING.split('.'), added = 0;
     for (var i = 0; i < codes.length; i++) { if (codes[i]) { want[codes[i]] = 1; } }
     for (var si = 0; si < data.sections.length; si++) {
@@ -1133,7 +1133,8 @@
   function rateJoke(dir) {
     var j = JOKES[JOKE_I], v = jokeVotes(), k = jokeKey(j.text), who = j.by || '?';
     if (!v.by[who]) { v.by[who] = [0, 0]; }
-    if (v.up[k] || v.down[k]) { return showJoke(); }  // already rated
+    if (v.down[k] || (v.up[k] && dir === 'up')) { return showJoke(); }  // already rated
+    if (v.up[k]) { delete v.up[k]; v.by[who][0] = Math.max(0, v.by[who][0] - 1); }   // a thumb up by mistake
     if (dir === 'up') { v.up[k] = 1; v.by[who][0]++; } else { v.down[k] = 1; v.by[who][1]++; }
     saveJokeVotes(v);
     if (dir === 'down') { JOKES.splice(JOKE_I, 1); if (!JOKES.length) { $('joke').style.display = 'none'; return; } JOKE_I = JOKE_I % JOKES.length; }
@@ -1282,7 +1283,9 @@
     if (!t || !PLAN) { return; }
     var k = t.getAttribute('data-plan'), of = +t.getAttribute('data-of') || 1, all = planTicks(), w = all[PLAN.week_start] || {}, keep = {};
     w[k] = (+t.getAttribute('data-got') + 1) % (of + 1);   // one more than what shows now, whoever counted it
-    keep[PLAN.week_start] = w;   // only the current week is kept
+    var from = new Date(parseIso(ukNow().slice(0, 10)) - 28 * 86400000).toISOString().slice(0, 10);
+    for (var wk in all) { if (Object.prototype.hasOwnProperty.call(all, wk) && wk >= from) { keep[wk] = all[wk]; } }   // the last weeks stay: a past day's page can be ticked too
+    keep[PLAN.week_start] = w;
     try { localStorage.setItem('mynews.plan', JSON.stringify(keep)); } catch (err) {}
     if ($('planBox')) { $('planBox').innerHTML = planHtml(PLAN); }
   }, false);
@@ -2285,6 +2288,7 @@
       if (!scrollQueued) { scrollQueued = true; (window.requestAnimationFrame || window.setTimeout)(onScrollTick); }
     }, false);
   }
+  var SHOWN_AT = 0, SHOWN_DAY = '';  // when it was drawn: "tomorrow" and "3 hr ago" are only right for a while
   var SHOWN = null;  // today's report, so a progress link pasted into an open tab still works
   var SEC_SCREEN = [], WATCH_JUMPED = false;  // which app screen each section is on (news, money, watch, learn or board)
   function setBadge(id, n) { var b = $(id); if (b) { b.innerHTML = n ? String(n) : ''; b.style.display = n ? '' : 'none'; } }
@@ -2336,7 +2340,8 @@
       if (x.readyState !== 4) { return; }
       if (x.status === 204) { BUILD_MSG = 'fresh news on its way (a few minutes)'; BUILD_POLLS = 0; setTimeout(pollFresh, 90 * 1000); }
       else if (x.status === 401 || x.status === 403 || x.status === 404) { BUILD_MSG = 'auto-update: the token can\'t start builds'; BUILD_ASKED = 0; }
-      else { BUILD_MSG = ''; }
+      else { BUILD_MSG = ''; if (!x.status) { BUILD_ASKED = 0; } }   // no connection: ask again as soon as there is one
+      if (!BUILD_ASKED) { try { localStorage.removeItem('mynews.buildasked'); } catch (e) {} }
       statusLine();
     };
     x.send(JSON.stringify({ ref: 'main', inputs: { auto: 'true' } }));
@@ -2411,7 +2416,7 @@
     dropUnset(data);
     if (!SYNCED_ONCE) { SYNCED_ONCE = true; setTimeout(syncNow, 300); }
     setTimeout(function () { maybeRebuild(); }, 800);  // news over an hour old: ask GitHub for a fresh build (at most every 20 min)
-    SHOWN = data;
+    SHOWN = data; SHOWN_AT = new Date().getTime(); SHOWN_DAY = ukNow().slice(0, 10);
     PICS = data.pictures || {};
     SEC_SCREEN = [];
     aiCount = 0;
@@ -2619,7 +2624,7 @@
     if (msg) { ISSUES[key] = msg; } else { delete ISSUES[key]; }
     var list = [];
     for (var k in ISSUES) { if (ISSUES.hasOwnProperty(k)) { list.push(ISSUES[k]); } }
-    $('health').innerHTML = list.length ? '⚠ ' + list.join(' · ') : '';
+    $('health').innerHTML = list.length ? '⚠ ' + esc(list.join(' · ')) : '';
     $('health').style.display = list.length ? 'block' : 'none';
   }
   function hoursOld(s) { var t = parseIso(s); return t ? (new Date().getTime() - t) / 3600000 : 0; }
@@ -3159,6 +3164,7 @@
   function joinReport(pub, priv) {  // as join_report in scripts/split_report.py
     var out = {}, k, i, top = priv.top || {};
     for (k in pub) { if (Object.prototype.hasOwnProperty.call(pub, k) && k !== 'private') { out[k] = pub[k]; } }
+    out.private_updated = priv.updated;
     out.sections = [];
     for (i = 0; i < pub.sections.length; i++) { out.sections.push((priv.sections || {})[i] || pub.sections[i]); }
     for (k in top) {
@@ -3242,6 +3248,7 @@
           if (SHOWN || (full === d && SEALED && savedKey())) { return; }  // the saved private part is missing: wait for the network
           NET = 'wait';
           try { show(full); } catch (e) { return; }
+          SHOWN_LOCKED = SEALED && full === d;
           function first(pr) { if (pr && !PRICES_NET) { LAST_PRICES = pr; try { showPrices(pr); } catch (e) {} } }
           if (SEALED) { readPrivate('private/prices.enc', true, function (files) { first(sealedPrices(files)); }); } else { cachedJSON('prices.json', first); }
         });
@@ -3260,9 +3267,14 @@
           NET = 'ok';
           var locked = SEALED && full === d;
           if (locked && SHOWN && !SHOWN_LOCKED && savedKey()) { NET = 'fail'; statusLine(); return; }   // the private file didn't come: keep what is on the screen
-          if (SHOWN && SHOWN.updated === d.updated && locked === SHOWN_LOCKED) { statusLine(); } else {  // newer news: redraw, keeping your place
-            var y = window.pageYOffset || 0, had = !!SHOWN;
+          var same = SHOWN && SHOWN.updated === d.updated && SHOWN.private_updated === full.private_updated && locked === SHOWN_LOCKED;
+          var old = SHOWN_DAY !== ukNow().slice(0, 10) || new Date().getTime() - SHOWN_AT > 3 * 3600000;
+          if (same && !old && PENDING === undefined) { statusLine(); } else {  // newer news, or drawn long ago: redraw, keeping your place
+            var y = window.pageYOffset || 0, had = !!SHOWN, typed = document.querySelector ? document.querySelector('.lock-form input') : null;
+            var typing = typed && typed === document.activeElement;
             try { show(full); } catch (e) {}
+            var box = typed && typed.value ? document.querySelector('.lock-form input') : null;   // a passphrase being typed
+            if (box) { box.value = typed.value; if (typing) { box.focus(); } }
             SHOWN_LOCKED = locked;
             if (LAST_PRICES && !locked) { try { showPrices(LAST_PRICES); } catch (e) {} }
             if (had) { window.scrollTo(0, y); }
@@ -3298,7 +3310,7 @@
       if (!now) { setTimeout(function () { ptrEl.style.transition = ''; }, 250); }
     }
     document.addEventListener('touchstart', function (e) {
-      pull = (window.pageYOffset || 0) <= 0 && e.touches.length === 1 && !LOADING && !ptrEl.className ?
+      pull = !/\bsearching\b/.test(document.documentElement.className) && (window.pageYOffset || 0) <= 0 && e.touches.length === 1 && !LOADING && !ptrEl.className ?
         { x: e.touches[0].clientX, y: e.touches[0].clientY, d: 0 } : null;
     }, { passive: true });
     document.addEventListener('touchmove', function (e) {
@@ -3314,6 +3326,7 @@
       ptrEl.style.transform = 'translateY(' + Math.min(dy * 0.45, 112) + 'px)';
       ptrEl.firstChild.style.transform = 'rotate(' + Math.min(dy, 180) + 'deg)';
     }, { passive: false });
+    document.addEventListener('touchcancel', function () { if (pull && pull.d > 0) { ptrReset(false); } pull = null; }, false);   // a call or a system gesture
     document.addEventListener('touchend', function () {
       if (!pull) { return; }
       var d = pull.d;
@@ -3457,9 +3470,9 @@
     swipe.el.style.transform = 'translateX(' + swipe.dx + 'px)';
     swipe.el.style.opacity = String(Math.max(0.3, 1 + swipe.dx / 300));
   }, { passive: false });
-  $('report').addEventListener('touchend', function () {
+  function swipeEnd(e) {
     if (!swipe || !swipe.side) { swipe = null; return; }
-    var el = swipe.el, far = swipe.dx < -Math.min(110, el.offsetWidth * 0.3);
+    var el = swipe.el, far = e.type !== 'touchcancel' && swipe.dx < -Math.min(110, el.offsetWidth * 0.3);   // interrupted: put it back
     if (far) { hideItem(el); }
     else {
       el.className = el.className.replace(/\s*\bswiping\b/g, '') + ' back';
@@ -3467,7 +3480,9 @@
     }
     swipe = null;
     lastSwipeAt = new Date().getTime();
-  });
+  }
+  $('report').addEventListener('touchend', swipeEnd);
+  $('report').addEventListener('touchcancel', swipeEnd);
   // Show or hide a box's AI summary
   $('report').onclick = function (e) {
     if (new Date().getTime() - lastSwipeAt < 400) {  // the end of a swipe is not a tap: don't open the story
@@ -3562,7 +3577,7 @@
     if (w > 860) { document.body.style.zoom = (w / 760).toFixed(2); }
   }
   // Search the last 14 days (today's report plus the daily archive), in this browser
-  var SEARCH_DAYS = null, searchTimer = null;
+  var SEARCH_DAYS = null, SEARCH_RUN = 0, searchTimer = null;
   function getJSON(url, cb, fresh) {  // fresh: check for changes (today's files); past days never change
     var x = new XMLHttpRequest();
     if (fresh) { openFresh(x, url); } else { x.open('GET', url, true); }
@@ -3582,11 +3597,12 @@
     }, true);
   }
   function runSearch(q) {
-    var out = $('searchRes');
+    var out = $('searchRes'), run = ++SEARCH_RUN;
     q = (q || '').toLowerCase().replace(/^\s+|\s+$/g, '');
     if (q.length < 2) { out.innerHTML = ''; return; }
     out.innerHTML = '<p class="note">Searching…</p>';
     loadSearchDays(function (days) {
+      if (run !== SEARCH_RUN) { return; }   // the words have changed since
       var seen = {}, hits = [];
       days.sort(function (a, b) { return a.date === 'today' ? -1 : b.date === 'today' ? 1 : (a.date < b.date ? 1 : -1); });
       for (var d = 0; d < days.length; d++) {

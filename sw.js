@@ -15,14 +15,17 @@ function keyOf(url) {  // ignore cache-busting ?t=… and app screens (?screen=,
 // days, e.g. on a Chromebook, otherwise never see updates). Same check as on opening: fetch, save, and say if it changed.
 self.addEventListener('message', function (e) {
   if (!e.data || e.data.type !== 'check-page' || !e.data.url) { return; }
-  var key = keyOf(e.data.url), client = e.source;
+  var key = keyOf(e.data.url);
   e.waitUntil(fetch(key, { cache: 'no-store' }).then(function (res) {
     if (!res.ok || res.redirected) { return; }
     var keep = res.clone();
     return caches.match(key).then(function (old) {
       return Promise.all([old ? old.text() : Promise.resolve(null), res.text()]).then(function (t) {
         return caches.open(CACHE).then(function (c) { return c.put(key, keep); }).then(function () {
-          if (t[0] !== null && t[0] !== t[1] && client) { client.postMessage({ type: 'new-version' }); }
+          if (t[0] === null || t[0] === t[1]) { return; }
+          return self.clients.matchAll({ type: 'window' }).then(function (cs) {   // every open window: the others would find nothing new any more
+            cs.forEach(function (c) { c.postMessage({ type: 'new-version' }); });
+          });
         });
       });
     });
