@@ -36,6 +36,9 @@ NOT_NEW = re.compile(r"\b(refurb\w*|renewed|re-?conditioned|graded?|b-?grade|ex-
 EXTRAS = [(re.compile(p, re.I), words) for p, words in (
     (r"free (?:standard )?install\w*|install\w* included", "free installation"),
     (r"free (?:recycling|removal|collection)[^.<]{0,40}(?:old|appliance|machine)|(?:old|existing) (?:appliance|machine)[^.<]{0,40}(?:removed|recycled|taken away) (?:for )?free|free (?:old )?(?:appliance|machine) (?:recycling|removal)", "free removal of the old machine"))]
+COSTS = [(re.compile(r"\b%s\s*(?:from\s*)?£\s?(\d+(?:\.\d\d)?)" % p, re.I), words) for p, words in (
+    ("installation", "installation £%g extra"), ("(?:recycling|removal)", "removal of the old machine £%g extra"))]
+OTHERS = re.compile(r"you may also (?:like|need)|related products|similar (?:products|items)|customers? (?:who|also)|people also|recently viewed|frequently bought", re.I)
 WARRANTY = re.compile(r"\b(?:free )?(\d{1,2})[- ]years?'?s?[- ](?:parts (?:and|&) labour |manufacturer'?s? |free |extended )*(?:warranty|guarantee|parts (?:and|&) labour)", re.I)
 VOUCHER = re.compile(r"(?:voucher|discount|promo(?:tion)?(?:al)?)?\s*code:?\s+[\"'“‘]?([A-Z][A-Z0-9]{3,14})\b")
 
@@ -125,7 +128,7 @@ def money(v):
 
 
 def text_of(page):
-    page = re.sub(r"<(script|style|noscript)\b.*?</\1>", " ", page, flags=re.S | re.I)
+    page = re.sub(r"<(script|style|noscript|nav|header|footer)\b.*?</\1>", " ", page, flags=re.S | re.I)
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", page))).strip()
 
 
@@ -142,6 +145,8 @@ def offers_of(p):
 def shop_offer(m, shop, page):
     """The shop's own price for exactly this model. -> {price, delivery, extras, name, stock} or raises LookupError(why not)"""
     found, why = [], None
+    if not listed(m, page):
+        raise LookupError("does not list this model now")
     for block in re.findall(r'<script[^>]*application/ld\+json[^>]*>(.*?)</script>', page, re.S | re.I):
         try:
             data = json.loads(html.unescape(block) if "&quot;" in block else block.strip(), strict=False)
@@ -170,12 +175,26 @@ def shop_offer(m, shop, page):
                 elif stock not in ("instock", "limitedavailability", "onlineonly"):
                     why = "has it out of stock" if stock in ("outofstock", "soldout", "discontinued", "backorder", "preorder") else "does not say whether it is in stock"
                 else:
-                    found.append({"price": price, "delivery": delivery_of(o, shop), "name": str(p.get("name"))[:90]})
+                    found.append({"price": price, "delivery": delivery_of(o, shop), "name": html.unescape(html.unescape(str(p.get("name"))))[:90]})
     if not found:
         raise LookupError(why or "shows no price that can be read")
     best = min(found, key=lambda o: o["price"])
-    best["extras"] = extras_of(page, m)
+    best["extras"] = extras_of(page, m) or list(shop.get("extras") or [])   # else what its services page said when it was looked up
     return best
+
+
+def listed(m, page):
+    """Whether the page names this model at all (a shop that stopped selling it often sends you to its whole range)."""
+    return bool(re.search(r"%s[ -]?%s(?!\d)" % re.match(r"([A-Z]+)(\d+)", m["model"].upper()).groups(), page, re.I))
+
+
+def range_page(m, shop, page):
+    """A shop where no page for this model was found: its page with the whole range tells whether it sells it by now."""
+    if listed(m, page):
+        raise Refused("seems to sell it now, but the price could not be read; open the link")
+    if not re.search(r"\bmiele\b.{0,60}\bW[A-Z]{2}[ -]?\d{3}", page, re.I | re.S):
+        raise Refused("its range page could not be read")
+    raise LookupError("does not list this model")
 
 
 def same_shop(a, b):
@@ -195,11 +214,17 @@ def delivery_of(o, shop):
 
 
 def extras_of(page, m):
-    """What comes with it, as said close to the model on the page: installation, removal, a longer guarantee, a code."""
+    """What comes with it: installation, removal, a longer guarantee, a code. Only from this machine's own part of the page,
+    so without the menus and without the other machines a shop shows below it."""
     t = text_of(page)
-    at = [x.start() for x in re.finditer(re.escape(m["model"].split()[0]), t, re.I)][:6]
-    near = " ".join(t[max(0, i - 300):i + 2500] for i in at) or t[:4000]
+    at = [x.start() for x in re.finditer(re.escape(m["model"].split()[0]), t, re.I)]
+    end = next((x.start() for x in OTHERS.finditer(t) if at and x.start() > at[0]), len(t))
+    near = " ".join(t[i:min(i + 2500, end)] for i in [a for a in at if a < end][-4:])
     out = [words for rx, words in EXTRAS if rx.search(near)]
+    for (rx, words), (_, free) in zip(COSTS, EXTRAS):
+        cost = rx.search(near)
+        if cost and free not in out:
+            out.append(words % float(cost.group(1)))
     years = [int(y) for y in WARRANTY.findall(near) if 2 < int(y) <= 15]     # two years is Miele's standard
     if years:
         out.append("%d-year guarantee mentioned" % max(years))
@@ -235,6 +260,19 @@ def pricespy_offers(m, shop, page):
     return out
 
 
+def pricespy_from(m, shop, page):
+    """PriceSpy's overview only says "from £851": no shop, stock or delivery. So it is a hint to look, never a price that counts."""
+    for x in re.finditer(r'href="/product\.php\?p=%d"' % shop["product"], page):
+        row = re.split(r'href="/product\.php\?p=(?!%d")' % shop["product"], page[x.end():x.end() + 3500])[0]
+        row = html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", row)))
+        price = re.search(r"from £\s?([\d,]+\.\d\d)", row)
+        if price and is_model(m, row[:price.start()]):
+            v = money(price.group(1))
+            if v and m["plausible"][0] <= v <= m["plausible"][1]:
+                return {"retailer": shop["retailer"], "price": v, "link": "https://pricespy.co.uk/product.php?p=%d" % shop["product"]}
+    raise LookupError("does not list this model")
+
+
 # ---- one model at all shops ----
 
 def total(o):
@@ -243,17 +281,25 @@ def total(o):
 
 def check(m, wait=1.0, read=fetch):
     offers, unchecked, absent = [], [], []
+    m["hint"] = None                                                       # filled in from an overview page
     for shop in m["shops"]:
         name = shop["retailer"]
         if not shop.get("url"):
-            absent.append({"retailer": name, "why": shop.get("why", "has no page for this model")})
+            (unchecked if shop.get("unchecked") else absent).append({"retailer": name, "why": shop.get("why", "has no page for this model")})
             continue
         try:
             page = read(shop["url"])
+            if shop.get("type") == "overview":
+                if not any("(on PriceSpy)" in o["retailer"] for o in offers):
+                    m["hint"] = pricespy_from(m, shop, page)
+                continue
+            if shop.get("type") == "range":
+                range_page(m, shop, page)
             got = pricespy_offers(m, shop, page) if shop.get("type") == "pricespy" else [shop_offer(m, shop, page)]
             offers += [dict({"retailer": name, "link": shop["url"]}, **o) for o in got]
         except Refused as e:
-            unchecked.append({"retailer": name, "why": str(e), "link": shop["url"]})
+            if shop.get("type") != "overview":                             # only a hint; its product page has its own line
+                unchecked.append({"retailer": name, "why": str(e), "link": shop["url"]})
         except LookupError as e:
             absent.append({"retailer": name, "why": str(e), "link": shop["url"]})
         except Exception as e:
@@ -282,6 +328,11 @@ def delivery_words(o):
     return "delivery not shown, so it may be extra" if d is None else "free delivery" if d == 0 else "including %s delivery" % pounds(d)
 
 
+def hint_words(m):
+    h = m.get("hint")
+    return ["%s shows it from %s, but not which shop, whether it is new and in stock, or the delivery cost. Check: %s" % (h["retailer"], pounds(h["price"]), h["link"])] if h else []
+
+
 def missing_words(unchecked, absent):
     out = []
     if unchecked:
@@ -296,7 +347,7 @@ def message(m, o, why, when, unchecked, absent):
              "Checked: %s" % when.strftime("%-d %b %Y, %H:%M"), "Compared: %s" % against(total(o), m["baseline"])]
     if o.get("extras"):
         lines.append("Extras: " + ", ".join(o["extras"]))
-    return "\n".join(lines + missing_words(unchecked, absent))
+    return "\n".join(lines + hint_words(m) + missing_words(unchecked, absent))
 
 
 # ---- what is due ----
@@ -319,6 +370,22 @@ def alerts(m, offers, old, when, unchecked, absent):
             out.append(("%s: down %.0f%% at %s" % (m["short"], (1 - total(o) / was) * 100, o["retailer"]),
                         message(m, o, "Dropped from %s to %s since %s." % (pounds(was), pounds(total(o)), date.fromisoformat(last).strftime("%-d %b")), when, unchecked, absent), o["link"]))
     return out, told
+
+
+def hint_alert(m, offers, old, when):
+    """A price in an overview at or below the alert price: worth a look, and said to be unconfirmed. -> (messages, told)"""
+    h, told = m.get("hint"), old.get("hint_told")
+    if not h:
+        return [], told
+    if h["price"] > m["alert"] or (offers and total(offers[0]) <= h["price"]):
+        return [], None if h["price"] > m["alert"] else told
+    if told is not None and h["price"] >= told - 0.01:
+        return [], told
+    body = ["NOT confirmed. " + hint_words(m)[0], "Model: %s" % m["name"], "Checked: %s" % when.strftime("%-d %b %Y, %H:%M"),
+            "Compared: %s. Your alert price is %s." % (against(h["price"], m["baseline"]), pounds(m["alert"]))]
+    if offers:
+        body.append("Lowest confirmed: %s at %s: %s" % (pounds(total(offers[0])), offers[0]["retailer"], offers[0]["link"]))
+    return [("%s: maybe from %s, please check" % (m["short"], pounds(h["price"])), "\n".join(body), h["link"])], h["price"]
 
 
 def trend(history, today):
@@ -345,7 +412,7 @@ def summary(results, when):
                 lines.append("Extras: " + ", ".join(b["extras"]))
         else:
             lines.append("No shop could give a price today." + (" Last: %s at %s on %s." % (pounds(r["last"]["price"]), r["last"]["retailer"], date.fromisoformat(r["last"]["date"]).strftime("%-d %b")) if r.get("last") else ""))
-        parts.append("\n".join(lines + missing_words(r["unchecked"], r["absent"])))
+        parts.append("\n".join(lines + hint_words(m) + missing_words(r["unchecked"], r["absent"])))
     return "Washing machines: the week", "\n\n".join(parts) + "\n\nChecked: " + when.strftime("%-d %b %Y, %H:%M")
 
 
@@ -363,6 +430,8 @@ def for_page(m, r, when):
     more = [against(total(b), m["baseline"])] if b else []
     if b and b.get("extras"):
         more.append(", ".join(b["extras"]))
+    if m.get("hint"):
+        more.append("%s shows from %s, not confirmed" % (m["hint"]["retailer"], pounds(m["hint"]["price"])))
     if r["unchecked"]:
         more.append("couldn't check " + ", ".join(u["retailer"] for u in r["unchecked"]))
     others = ["%s %s" % (o["retailer"], pounds(total(o))) for o in r["offers"][1:6]]
@@ -405,20 +474,21 @@ def run(cfg, old, when, read=fetch, wait=1.0):
         prev = (old.get("models") or {}).get(m["id"], {})
         offers, unchecked, absent = check(m, wait, read)
         new, told = alerts(m, offers, prev, when, unchecked, absent)
-        messages += new
+        maybe, hint_told = hint_alert(m, offers, prev, when)
+        messages += new + maybe
         hist = dict(prev.get("history") or {})
         if offers:
             hist[today] = min(total(offers[0]), hist.get(today, total(offers[0])))
         shops = {s: p for s, p in (prev.get("shops") or {}).items() if any(u["retailer"] == s for u in unchecked)}   # not seen today: the old price stays
         shops.update({o["retailer"]: total(o) for o in offers})
         r = {"checked": state["checked"], "cheapest": offers[0] if offers else None, "offers": offers, "unchecked": unchecked, "absent": absent,
-             "told": told, "history": dict(sorted(hist.items())[-400:]), "shops": shops,
+             "told": told, "hint": m["hint"], "hint_told": hint_told, "history": dict(sorted(hist.items())[-400:]), "shops": shops,
              "last": {"price": total(offers[0]), "retailer": offers[0]["retailer"], "link": offers[0]["link"], "date": today} if offers else prev.get("last")}
         r["page"] = for_page(m, r, when)
         state["models"][m["id"]] = r
         results.append((m, r))
         print(m["short"], "|", "lowest %s at %s" % (pounds(total(offers[0])), offers[0]["retailer"]) if offers else "no price", "| offers", len(offers),
-              "| couldn't check:", ", ".join(u["retailer"] for u in unchecked) or "none", "| nothing at:", ", ".join(a["retailer"] for a in absent) or "none")
+              "| couldn't check:", ", ".join(u["retailer"] for u in unchecked) or "none", "| nothing at:", ", ".join(a["retailer"] for a in absent) or "none", "| hint:", pounds(m["hint"]["price"]) if m["hint"] else "none")
     if summary_due(old.get("summary"), when.date()):
         messages.append(summary(results, when) + (results[0][1]["page"]["link"],))
         state["summary"] = today

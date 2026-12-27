@@ -83,16 +83,40 @@ class ShopPages(unittest.TestCase):
         self.assertIn("does not say", self.why(page(offer={"availability": None})))
         self.assertIn("graded or refurbished", self.why(page(cond="RefurbishedCondition")))
         self.assertIn("graded or refurbished", self.why(page(name="Miele WEK365 WCS 10kg Ex-Display")))
-        self.assertIn("another model", self.why(page(name="Miele WEG365 WCS 9kg")))
+        self.assertIn("another model", self.why(page(name="Miele WEG365 WCS 9kg", extra="See also the WEK365")))
         self.assertIn("marketplace", self.why(page(offer={"seller": {"name": "Bargain Whites Ltd"}})))
         self.assertIn("cannot be right", self.why(page(price="11.85")))
-        self.assertIn("no price that can be read", self.why("<html><body>£1,185</body></html>"))
+        self.assertIn("no price that can be read", self.why("<html><body>WEK365 £1,185</body></html>"))
         self.assertEqual(self.get(page(offer={"seller": {"name": "Fields"}}))["price"], 1185.0)
 
     def test_extras(self):
         got = self.get(page(extra="Free installation. We offer free removal of your old machine. 5 year guarantee. Use code: MIELE50 at checkout."))["extras"]
         self.assertEqual(got, ["free installation", "free removal of the old machine", "5-year guarantee mentioned", "voucher code MIELE50"])
         self.assertEqual(self.get(page(extra="2 year guarantee. Postcode: enter yours."))["extras"], [])
+
+    def test_extras_of_other_machines_do_not_count(self):
+        shown = ("<nav>5 Year Warranty TVs</nav><p>Miele WEK365WCS In Stock Installation £ 39.00 Recycling £ 25.00 2 Years Parts & Labour</p><h2>You May Also Like</h2>"
+                 "<p>Siemens. Save £50 with voucher code: SIEMENS50. Free installation. Claim A Free 5 Year Warranty. Miele WEK365 in black, 10 year guarantee</p>")
+        got = self.get(page().replace("</body>", shown + "</body>"))["extras"]
+        self.assertEqual(got, ["installation £39 extra", "removal of the old machine £25 extra"])
+        self.assertEqual(self.get(page(), dict(self.shop, extras=["installation from £30"]))["extras"], ["installation from £30"])
+
+    def test_a_shop_whose_page_was_never_found(self):
+        m = model(("AO", {"url": None, "unchecked": True, "why": "refuses automatic checks"}), ("Hughes", {"url": None, "why": "does not list this model"}))
+        offers, unchecked, absent = w.check(dict(CFG, **m), 0, reader({}))
+        self.assertEqual(([u["retailer"] for u in unchecked], [a["retailer"] for a in absent]), (["AO"], ["Hughes"]))
+
+    def test_the_range_page_of_a_shop(self):
+        m = model(("John Lewis", {"type": "range"}))
+        def result(p):
+            _, unchecked, absent = w.check(dict(CFG, **m), 0, reader({"johnlewis": p}))
+            return [u["why"] for u in unchecked], [a["why"] for a in absent]
+        self.assertEqual(result("<p>Miele WWK360 Freestanding</p>"), ([], ["does not list this model"]))
+        self.assertIn("seems to sell it now", result("<p>Miele WWK360</p><p>Miele WEK365 WCS</p>")[0][0])
+        self.assertIn("could not be read", result("<p>Please wait</p>")[0][0])
+
+    def test_sent_on_to_the_whole_range(self):
+        self.assertIn("does not list this model now", self.why(page(name="Miele WWD380WCS 9kg")))
 
     def test_pricespy(self):
         def row(shop, price, title="Miele WEK365 WCS", cond="New", stock="in_stock", ship='{"price":{"amount":20}}'):
@@ -158,6 +182,32 @@ class Alerts(unittest.TestCase):
         self.assertEqual(r["shops"]["Fields"], 1185.0, "the last price stays, to compare with")
         self.assertIn("couldn't check Fields, Hughes", r["page"]["more"])
         self.assertIn("did not answer (TimeoutError)", r["page"]["note"])
+
+
+class Hints(unittest.TestCase):
+    m = model(("Fields", {"delivery": 0}), ("PriceSpy UK", {"type": "overview", "product": 15}))
+
+    def over(self, price, name="Miele WEK365 (White)"):
+        card = '<a href="/product.php?p=%d"><p>%s</p></a><p>10 kg, Washing machine</p><span>from</span> <b>£%s</b><a href="/product.php?p=%d">Compare</a>'
+        return card % (14, "Miele WEG365 WCS", "700.00", 14) + card % (15, name, price, 15)
+
+    def test_a_low_price_without_a_shop_is_only_a_hint(self):
+        pages = {"fields": page(price="1299"), "pricespyuk": self.over("1,051.00")}
+        state, msgs = go(self.m, pages)
+        self.assertEqual([t for t, _, _ in msgs], ["Miele WEK365 WCS: maybe from £1,051.00, please check"])
+        self.assertTrue(msgs[0][1].startswith("NOT confirmed."))
+        self.assertIn("Lowest confirmed: £1,299.00 at Fields", msgs[0][1])
+        r = state["models"]["big"]
+        self.assertEqual((r["cheapest"]["price"], r["history"]["2026-12-28"], r["page"]["hits"]), (1299.0, 1299.0, []))
+        self.assertIn("not confirmed", r["page"]["more"])
+        state, msgs = go(self.m, pages, state, DAY + timedelta(days=1))
+        self.assertEqual(msgs, [], "told once")
+        _, msgs = go(self.m, dict(pages, pricespyuk=self.over("1,000.00")), state, DAY + timedelta(days=2))
+        self.assertEqual(len(msgs), 1)
+
+    def test_quiet_when_not_low_or_another_model_or_refused(self):
+        for p in (self.over("1,150.00"), self.over("900.00", "Miele WEG365 WCS"), w.Refused("refuses automatic checks"), "<p>nothing</p>"):
+            self.assertEqual(go(self.m, {"fields": page(price="1299"), "pricespyuk": p})[1], [])
 
 
 class Sundays(unittest.TestCase):
