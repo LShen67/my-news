@@ -1,0 +1,88 @@
+// The page in a real browser, with a made-up report and a set clock. Run: node tests/page.test.cjs   (needs playwright)
+const { chromium } = require('playwright');
+const fs = require('fs'), path = require('path'), assert = require('assert');
+const HERE = process.env.PAGE_DIR || path.join(__dirname, '..');
+const NOW = '2026-12-27T18:30:00Z';   // a Sunday evening
+
+const show = (title, times, more) => Object.assign({ title, venue: 'V', walk_min: 20, travel_min: 20, how: 'walk', start: '2026-12-01', end: '2027-01-10', min_age: 0, max_age: 99, fit: 'both', from: 20, next: times, link: 'https://x.example/' + title,
+  prices: [{ seller: 'SeatPlan', url: 'https://x.example/', low: 10, for: 4, n_low: times.length + 2, dates: times.map((at) => ({ at, link: 'https://x.example/' + at })) }] }, more);
+const TIMES = ['2026-12-27T11:00', '2026-12-27T19:30', '2026-12-29T14:00'];
+const step = (title, length) => ({ title, link: 'https://x.example/' + title, source: 'S', kind: 'Podcast', length });
+const report = () => ({
+  title: 'News', updated: '2026-12-27T18:20+00:00', kept: [], tips: {}, coming_up: [],
+  sections: [
+    { name: '1. Health', screen: 'health', blocks: [{ name: 'Last night', type: 'sleep', date: '2026-12-22', score: 80, sleep_s: 28000, hrv: { last: 61, status: 'Balanced', date: '2026-12-22', nights: [] } }] },
+    { name: '2. Local', blocks: [{ name: 'News', type: 'feed', items: [{ title: 'Two days ago at night', link: 'https://x.example/a', source: 'BBC', time: '2026-12-25T21:00:00+00:00' }, { title: 'Yesterday', link: 'https://x.example/b', source: 'BBC', time: '2026-12-26T08:00:00+00:00' }] },
+      { name: 'Economy', type: 'economy', kept_from: '2026-12-27T13:00+00:00', rows: [{ name: 'Bank Rate', value: 4, prev: 4, when: 'x', link: 'https://x.example/' }] },
+      { name: 'Swap', type: 'swap', rate: 4.47, date: '2026-12-17', change_day_bp: 0.5, change_month_bp: -25, month_start: '2026-12-01', years: 1.5, link: 'https://x.example/' }] },
+    { name: '3. Kids', screen: 'kids', blocks: [
+      { name: 'Weekend', type: 'weekend', days: ['2026-12-27'], picks: [{ kind: 'Show', title: 'Over', when: 'Sun 11:00', times: ['2026-12-27T11:00'], cost: '', link: 'https://x.example/', key: 'a' }, { kind: 'Show', title: 'Tonight', when: 'Sun 11:00, 19:30', times: ['2026-12-27T11:00', '2026-12-27T19:30'], cost: '', link: 'https://x.example/', key: 'b' }] },
+      { name: 'Shows', type: 'shows', grouped: true, shows: [show('Panto', TIMES)] },
+      { name: 'Deals', type: 'ticket_deals', tickets: 4, sellers: ['SeatPlan'], rows: [{ title: 'Panto', venue: 'V', fit: 'both', seller: 'SeatPlan', low: 10, for: 4, n_low: 5, dates: TIMES.map((at) => ({ at, link: 'https://x.example/' })), url: 'https://x.example/', others: [], olt: 20, saving: 10, saving_total: 40 }] }] },
+    { name: '4. Money', blocks: [{ name: 'Energy', type: 'energy_deals', threshold: 50, suppliers: ['A'], count: 3, region_name: 'London', window_from: '2027-04-12',
+      current: { supplier: 'E', tariff: 'T', label: 'E T', ends: '2027-05-31', e_kwh: 1, g_kwh: 1, e_cost: 1, g_cost: 1, total: 1600, e_unit: 1, e_sc: 1, g_unit: 1, g_sc: 1 },
+      deals: [{ label: 'D', supplier: 'S', term: '12m', total: 1480, diff: -120, net: 20, exit_now: 100, e_unit: 1, e_sc: 1, g_unit: 1, g_sc: 1, link: 'https://x.example/' }] }] },
+    { name: '7. Short-term interests', blocks: [{ name: 'Price', type: 'watchlist', updated: '2026-12-27T18:00+00:00', items: [
+      { id: 'w', name: 'Washer', rule: 'below', target: 1100, best: { retailer: 'Shop', price: 1299, was: 1479, delivery: 'free', link: 'https://x.example/', detail: '' }, hits: [], low: 1250, low_date: '2026-12-20', week_change: -20 },
+      { id: 'k', name: 'Kettle', rule: 'below', target: 105, best: null, hits: [], blocked: ['One', 'Two'], errors: [], last: { price: 119, retailer: 'One', link: 'https://x.example/', date: '2026-12-27' } }] }] },
+    { name: '9. Career', screen: 'board', subtabs: true, time_filter: [5, 15, 30], blocks: [{ name: 'Podcasts', type: 'learn', tab: 'Podcasts', steps: [step('Long one', '40 min')] }, { name: 'Reading', type: 'learn', tab: 'Reading', steps: [step('Short one', '4 min')] }] }
+  ]
+});
+
+const tests = {};
+const test = (name, fn) => { tests[name] = fn; };
+const flat = (s) => s.replace(/\s+/g, ' ');
+
+test('what is over is not offered', async (p) => {
+  const t = await text(p);
+  assert.match(t, /next: today 19:30/); assert.doesNotMatch(t, /11:00/);
+  assert.match(t, /Cheapest dates at SeatPlan: Sun 27 Dec 19:30, Tue 29 Dec 14:00 and 2 more/);
+  assert.match(t, /Cheapest dates: Sun 27 Dec 19:30, Tue 29 Dec 14:00 \+2 more/);
+  assert.match(t, /Tonight Show Sun 19:30/); assert.doesNotMatch(t, /Over Show/);
+});
+test('days and dates', async (p) => {
+  const t = await text(p);
+  assert.match(t, /Two days ago at night BBC · 25 Dec/); assert.match(t, /Yesterday BBC · yesterday/);
+  assert.match(t, /HRV · Balanced · 22 Dec/, 'an old night says which one'); assert.match(t, /Sleep score · 22 Dec/);
+});
+test('a box that could not be refreshed says so, and Christmas is no fault', async (p) => {
+  const t = await text(p);
+  assert.match(t, /Couldn't be refreshed at the last update: this was read [56] hr ago/); assert.doesNotMatch(t, /Swap rate is from/);
+});
+test('prices and energy', async (p) => {
+  const t = await text(p);
+  assert.match(t, /now £1,299\.00 \(was £1,479\.00\)/); assert.match(t, /lowest seen £1,250\.00 \(20 Dec\) · ▼ £20\.00 this week/);
+  assert.match(t, /One, Two block automatic checks/); assert.match(t, /last known £119\.00 at One earlier today/);
+  assert.match(t, /Not worth switching yet: the best deal is £120 a year cheaper before exit fees/);
+});
+test('nothing short enough', async (p) => {
+  const tap = (sel) => p.evaluate((s) => document.querySelector(s).click(), sel), note = () => p.evaluate(() => { const n = document.querySelector('.time-none'); return n && n.style.display !== 'none' ? n.textContent : ''; });
+  assert.strictEqual(await note(), '');
+  await tap('[data-time="5"]'); assert.strictEqual(await note(), '', 'the short one fits');
+  await p.evaluate(() => [...document.querySelectorAll('[data-sub]')].find((b) => /Podcasts/.test(b.textContent)).click());
+  assert.strictEqual(await note(), 'Nothing here takes 5 minutes or less.');
+  await tap('[data-time="0"]'); assert.strictEqual(await note(), '');
+});
+test('another window of the same browser', async (p, ctx) => {
+  const q = await ctx.newPage(); await q.goto('https://news.test/index.html');
+  await q.evaluate(() => localStorage.setItem('mynews.learned', JSON.stringify({ one: 1, two: 2 }))); await p.waitForTimeout(300);
+  await p.evaluate(() => document.querySelector('[data-learn]').click()); await p.waitForTimeout(200);
+  assert.strictEqual(await p.evaluate(() => Object.keys(JSON.parse(localStorage.getItem('mynews.learned'))).length), 3);
+});
+
+const text = async (p) => flat(await p.evaluate(() => { document.querySelectorAll('details').forEach((d) => { d.open = true; }); return document.body.innerText + ' ' + document.getElementById('glance').innerText; }));
+(async () => {
+  const b = await chromium.launch(); let bad = 0;
+  await Promise.all(Object.keys(tests).map(async (name) => {
+    const ctx = await b.newContext({ viewport: { width: 412, height: 915 }, timezoneId: 'Europe/London', locale: 'en-GB', serviceWorkers: 'block' }), errors = [];
+    await ctx.route('**/*', (r) => { const u = new URL(r.request().url());
+      if (u.host !== 'news.test') { return r.abort(); }
+      if (u.pathname === '/index.html') { return r.fulfill({ contentType: 'text/html', body: fs.readFileSync(path.join(HERE, 'index.html')) }); }
+      return u.pathname === '/report.json' ? r.fulfill({ contentType: 'application/json', body: JSON.stringify(report()) }) : r.fulfill({ status: 404, body: '' }); });
+    const p = await ctx.newPage(); p.on('pageerror', (e) => errors.push(e.message)); await p.clock.setFixedTime(new Date(NOW));
+    try { await p.goto('https://news.test/index.html'); await p.waitForTimeout(900); await tests[name](p, ctx); assert.deepStrictEqual(errors, []); console.log('ok   ' + name); }
+    catch (e) { bad++; console.log('FAIL ' + name + ': ' + e.message.split('\n').slice(0, 6).join(' ').slice(0, 700)); }
+    await ctx.close();
+  }));
+  await b.close(); console.log(bad ? bad + ' failed' : 'all passed'); process.exit(bad ? 1 : 0);
+})();

@@ -19,7 +19,7 @@ import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 import zipfile
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 
 UA = "my-news/1.0 (personal report)"
@@ -72,6 +72,7 @@ def rss(url):
             title = title[: -len(source) - 3]
         if source and title.lower().startswith(source.lower() + ":"):  # e.g. "The Elite Edge: ..." from The Elite Edge
             title = title[len(source) + 1:].strip()
+        title = re.sub(r"\s+[-\u2013\u2014|]\s*(?:YouTube)?\s*$", "", title)   # "... Product -": the publisher's own title ended in a dash
         dt = parse_date(it.findtext("pubDate"))
         if title and link:
             item = {"title": title, "link": link, "source": source,
@@ -84,6 +85,10 @@ def rss(url):
             if pic:
                 item["pic"] = pic   # taken out again by gather_pictures()
             out.append(item)
+    links = [i["link"] for i in out]
+    for i in out:   # a podcast that gives every episode the same page: "read" and "new" go by the link, so tell them apart
+        if links.count(i["link"]) > 1 and "#" not in i["link"]:
+            i["link"] += "#" + re.sub(r"[^a-z0-9]+", "-", i["title"].lower()).strip("-")[:50]
     return out
 
 
@@ -293,6 +298,37 @@ def save_google_cache():
         json.dump(keep, f, ensure_ascii=False, separators=(",", ":"))
 
 
+PREVIOUS = {}   # each box of the last report by its name, and when it was made: {name: (box, time)}
+KEEP_BOX_HOURS = {"air_quality": 6, "tfl_stations": 12, "weekend": 24}   # how old a box may get when its source is down (others: 3 days)
+
+
+def remember_previous():
+    try:
+        rep = json.load(open("report.json", encoding="utf-8"))
+    except Exception:
+        return
+    for sec in rep.get("sections", []):
+        for b in sec.get("blocks", []):
+            if b.get("name") and not b.get("error"):
+                PREVIOUS[b["name"]] = (b, b.get("kept_from") or rep["updated"])
+
+
+def previous_block(kind):
+    """The last report's box of this type ({} if there is none)."""
+    old = next((b for b, _ in PREVIOUS.values() if b.get("type") == kind), {})
+    return {k: v for k, v in old.items() if k != "kept_from"}
+
+
+def kept_box(b):
+    """What this box said last time, marked with when that was; None if that is too long ago."""
+    old, at = PREVIOUS.get(b["name"]) or (None, None)
+    if not old or old.get("type") != b["type"]:
+        return None
+    if (NOW - datetime.fromisoformat(at)).total_seconds() / 3600 > KEEP_BOX_HOURS.get(b["type"], 72):
+        return None
+    return dict(old, kept_from=at)
+
+
 def last_good_blocks():
     """Each box's stories from today's (and yesterday's) archive, to fall back on when a source fails."""
     from zoneinfo import ZoneInfo
@@ -307,7 +343,8 @@ def last_good_blocks():
         for sec in rep.get("sections", []):
             for b in sec.get("blocks", []):
                 if b.get("items") and b.get("name") not in out:
-                    out[b["name"]] = [dict((k, v) for k, v in i.items() if k not in ("earlier", "new")) for i in b["items"]]
+                    out[b["name"]] = [dict((k, v) for k, v in i.items() if k not in ("earlier", "new"))
+                                      for i in b["items"] if not i.get("earlier")]   # not those that had dropped out by the last build
     return out
 
 
@@ -346,7 +383,7 @@ SHOWN = []  # headline word-sets of stories already placed in the report, so no 
 
 def headline_words(title):
     """Distinctive words of a headline: lower case, no possessive 's, no plural s, no common filler words."""
-    t = re.sub(r"['\u2019]s\b", "", title.lower())
+    t = re.sub(r"(?<=\d),(?=\d)", "", re.sub(r"['\u2019]s\b", "", title.lower()))   # £781,000 is one word
     out = set()
     for w in re.findall(r"[a-z0-9]+", t):
         if len(w) <= 3 or w in STOPWORDS:
@@ -372,8 +409,9 @@ JUNK_TITLE = re.compile(
     r"treasury shares|total voting rights|form 8\.3|block listing|result of (?:the )?agm|net asset value|"
     r"assigns? (?:final |provisional |expected )?ratings|ratings? to [^.]* notes|presale|price target|stock forecast|"
     r"\blatest\b[^|]*\bnews\b\s*$|\bnews\b\s*[-\u2013\u2014]\s*latest|"
-    r"\bshare price\s*:|\bshares? (?:price )?(?:up|down|rises?|falls?) [\d.]+%|\bstock price (?:today|prediction)", re.I)
-JUNK_SOURCES = ("tradingview", "tipranks", "traders union", "marketbeat", "simply wall st", "stocktitan", "marketscreener", "kalkine", "24/7 wall st", "journalarta")
+    r"\bshare price\s*:|\bshares? (?:price )?(?:up|down|rises?|falls?) [\d.]+%|\bstock price (?:today|prediction|and data|forecast)|"
+    r"stolen credit cards?: [\d,]+ recovered", re.I)
+JUNK_SOURCES = ("tradingview", "tipranks", "traders union", "marketbeat", "simply wall st", "stocktitan", "marketscreener", "kalkine", "24/7 wall st", "journalarta", "howl.link")
 
 
 # Stories that are clearly about another country (UK-only boxes): US regulators, US local TV, other markets
@@ -520,11 +558,12 @@ def block_feed(b):
             got = rss(f)
         except Exception as e:  # one broken feed shouldn't empty the box
             print("  feed failed:", f, type(e).__name__)
+            FETCH_FAILS[0] += 1
             continue
         if opts.get("must"):
             got = [i for i in got if any(k in (i["title"] + " " + i["summary"] + " " + i["source"]).lower() for k in opts["must"])]
         if opts.get("title_topic"):
-            got = [i for i in got if any(k in i["title"].lower() for k in opts["title_topic"])]
+            got = [dict(i, own_topic=True) for i in got if any(k in i["title"].lower() for k in opts["title_topic"])]
         if b.get("keywords"):
             got = [i for i in got if any(k in (i["title"] + " " + i["summary"]).lower() for k in b["keywords"])]
         if b.get("feed_must"):
@@ -550,7 +589,9 @@ def block_feed(b):
     if b.get("title_words"):  # whole words, e.g. "AI" but not "said"
         items = [i for i in items if any(re.search(r"\b%s\b" % re.escape(w), i["title"].lower()) for w in b["title_words"])]
     if b.get("title_topic"):
-        items = [i for i in items if any(k in i["title"].lower() for k in b["title_topic"])]
+        items = [i for i in items if i.get("own_topic") or any(k in i["title"].lower() for k in b["title_topic"])]
+    for i in items:
+        i.pop("own_topic", None)
     ranked = fresh_first(recent(items, b["max_age_days"], b.get("rank_keywords") or b.get("keywords")), b.get("fresh_days", 7))
     if b.get("prefer_sources"):  # favourite outlets first, in the order listed (e.g. The Elite Edge, then Level Up)
         pref = [x.lower() for x in b["prefer_sources"]]
@@ -611,12 +652,13 @@ def block_search(b):
 
 
 def block_companies(b):
-    items = []
+    items, failed = [], []
     for c in b["companies"]:
         try:
             raw = google(c["q"], b["max_age_days"])
         except Exception as e:  # one company's search failing shouldn't empty the box
             print("  search failed:", c["name"], type(e).__name__)
+            failed.append(c["name"])
             continue
         found = keep_relevant(raw, c.get("title_must"),
                               (c.get("exclude") or []) + b.get("exclude_all", []), c.get("title_must_cs"))
@@ -636,9 +678,13 @@ def block_companies(b):
     items.sort(key=lambda i: prio.get(i.get("tag"), 1))  # stable: keeps the list order within each priority
     if b.get("limit"):
         items = items[: b["limit"]]
-    return {"items": items, "note": "No news in the last %d days for: %s" % (
-        b["max_age_days"], ", ".join(c["name"] for c in b["companies"] if c.get("priority", 1) == 1
-                                      and not any(i["tag"] == c["name"] for i in items)) or "none")}
+    return {"items": items, "note": companies_note(b, items, failed), "failed": failed}
+
+
+def companies_note(b, items, failed=()):
+    """Which companies have no news; one whose search failed is not said to have none."""
+    quiet = [c["name"] for c in b["companies"] if c.get("priority", 1) == 1 and c["name"] not in failed and not any(i.get("tag") == c["name"] for i in items)]
+    return "No news in the last %d days for: %s" % (b["max_age_days"], ", ".join(quiet) or "none")
 
 
 def block_swap(b):
@@ -658,6 +704,12 @@ def block_swap(b):
     last = pts[-1]
     prev = pts[-2] if len(pts) > 1 else None
     first = pts[0]
+    old = previous_block("swap")
+    if not prev and old.get("rate") and old.get("years") == term:   # the file starts afresh each month: compare with the last close shown
+        if old["date"] < last[0]:
+            prev = first = (old["date"], old["rate"])
+        elif old["date"] == last[0] and old.get("change_day_bp") is not None:
+            return old
     return {"rate": round(last[1], 3), "date": last[0],
             "change_day_bp": round((last[1] - prev[1]) * 100, 1) if prev else None,
             "change_month_bp": round((last[1] - first[1]) * 100, 1), "month_start": first[0],
@@ -727,7 +779,11 @@ def block_sales(b):
     except Exception:
         cache = {}
     conf = json.dumps(b, sort_keys=True) + "|v2"
-    board = board_file(b["url"], "sales.json")
+    try:
+        board = board_file(b["url"], "sales.json")
+    except Exception as e:   # what it told us before is in the cache
+        print("  Family-board's sales failed:", type(e).__name__)
+        board = {}
     passed = set(cache.get("passed") or [])          # flat sales that met the size check
     details = dict(cache.get("details") or {})       # rooms, floor area and found date, kept once Family-board drops them
     for u in board.get("updates", []):
@@ -787,8 +843,9 @@ def hpi_release():
             urls = re.findall(r'https://[^"\\]+?Average-prices-Property-Type-\d{4}-\d{2}\.csv', data)
             if urls:
                 return page, urls[0]
-        except Exception:
-            pass
+        except urllib.error.HTTPError as e:   # that month isn't out yet; any other trouble must not pass for it
+            if e.code not in (404, 410):
+                raise
         m -= 1
         if m == 0:
             y, m = y - 1, 12
@@ -1144,6 +1201,10 @@ def block_listings(b):
                 d = otm_state("https://www.onthemarket.com" + it["details-url"])
             except Exception as e:
                 print("  listing page failed:", lid, type(e).__name__, e)
+                had = next((x for x in cache.get("listings", []) if lid in x["ids"]), None)
+                if had:
+                    items.append(dict(had, ids=[lid], agents=list(had["agents"])))
+                    continue
                 d = {}
             prop = d.get("property") or {}
             status = ((d.get("metadata") or {}).get("dataLayer") or {}).get("status") or ""
@@ -1331,6 +1392,11 @@ def block_economy(b):
             print("  %s failed: %s" % (name, type(e).__name__))
     if not out["rows"]:
         raise RuntimeError("no economy data")
+    before = previous_block("economy").get("rows") or []
+    have = {r["name"]: r for r in out["rows"]}
+    if any(r["name"] not in have for r in before):
+        order = [r["name"] for r in before]
+        out["rows"] = [have.get(r["name"], r) for r in before] + [r for r in out["rows"] if r["name"] not in order]
     return out
 
 
@@ -1467,6 +1533,7 @@ def block_companies_house(b):
                 data = json.load(r)
         except Exception as e:
             print("  Companies House failed for", c["name"], getattr(e, "code", type(e).__name__))
+            FETCH_FAILS[0] += 1
             failed.append(c["name"])
             continue
         n = 0
@@ -1549,7 +1616,7 @@ def top_headlines(report, n=5):
             continue
         for b in sec["blocks"]:
             if b.get("type") in ("feed", "search", "companies"):
-                items += [i for i in b.get("items") or [] if i.get("title")]
+                items += [i for i in b.get("items") or [] if i.get("title") and not i.get("older")]
     items.sort(key=lambda i: (-(i.get("outlets") or 1), 0 if i.get("new") else 1))
     out, seen = [], []
     for i in items:
@@ -1703,6 +1770,8 @@ def date_span(text):
                 out.append(datetime(y, MONTHS[mon], d).date().isoformat())
             except ValueError:
                 pass
+    if out and out[0] > out[-1]:   # "19 December – 3 January 2027" starts the year before
+        out[0] = "%d%s" % (int(out[0][:4]) - 1, out[0][4:])
     return (out[0], out[-1]) if out else (None, None)
 
 
@@ -1832,10 +1901,17 @@ def block_kids(b):
             "part": b.get("part", ""), "kept": kept}   # kept: venues shown from the earlier answer
 
 
+def uk_now():
+    from zoneinfo import ZoneInfo
+    return NOW.astimezone(ZoneInfo("Europe/London"))
+
+
 def weekend_days(today=None):
     """The Saturday and Sunday to plan for: the coming weekend, or what is left of it once it has started."""
-    from zoneinfo import ZoneInfo
-    today = today or NOW.astimezone(ZoneInfo("Europe/London")).date()
+    now = uk_now()
+    if not today and now.weekday() == 6 and now.hour >= 17:   # Sunday evening: the next one
+        today = now.date() + timedelta(days=1)
+    today = today or now.date()
     if today.weekday() == 6:
         return [today]
     sat = today + timedelta(days=5 - today.weekday())
@@ -1847,7 +1923,7 @@ def weekend_picks(report, limit=6):
     report (shows, museum events, things nearby). One of each kind first, then the next best. No AI: fixed rules."""
     days = weekend_days()
     iso = [d.isoformat() for d in days]
-    first, last = iso[0], iso[-1]
+    first, last, now = iso[0], iso[-1], uk_now().strftime("%Y-%m-%dT%H:%M")
     dow = lambda t: datetime.strptime(t[:10], "%Y-%m-%d").strftime("%a")
     trip = lambda x: "%d min walk" % (x.get("travel_min") or x["walk_min"]) if x.get("how", "walk") == "walk" else \
         "%d min by %s" % (x["travel_min"], x["how"].lower().replace(" + ", " and "))
@@ -1859,7 +1935,7 @@ def weekend_picks(report, limit=6):
                     continue
                 sellers = [p for p in x.get("prices") or [] if p.get("low")]
                 times = sorted({t for t in (x.get("wk") or []) + (x.get("next") or []) +
-                                [d["at"] for p in sellers for d in p.get("dates") or []] if t[:10] in iso})
+                                [d["at"] for p in sellers for d in p.get("dates") or []] if t[:10] in iso and t > now})
                 if not times and x.get("next"):
                     continue   # it lists its performances and has none on these days
                 by_day = {}
@@ -1871,6 +1947,7 @@ def weekend_picks(report, limit=6):
                                price if price is not None else 999, x.get("travel_min") or x["walk_min"]),
                               {"kind": "Show", "title": x["title"], "where": x["venue"], "travel": trip(x),
                                "when": " · ".join("%s %s" % (d, ", ".join(ts)) for d, ts in by_day.items()) or "check times",
+                               "times": times,   # the page drops those that have started by the time you look
                                "cost": ("from £%s%s" % (("%.2f" % price).replace(".00", ""), " at " + best["seller"] if best and best["low"] == price else ""))
                                if price is not None else "",
                                "link": best["url"] if best and best["low"] == price and best.get("url") else x["link"],
@@ -1976,8 +2053,9 @@ def show_details(link, title=""):
         if o.get("@type") != "Product" and re.match(r"\d{4}-\d\d-\d\dT\d\d:\d\d", t) and t >= now \
                 and "/show/" not in (o.get("url") or off.get("url") or ""):
             times.add(t)   # a dated performance (links to an event, not to a show page)
-    wk = {d.isoformat() for d in weekend_days()}
-    return {"from": min(prices) if prices else None, "next": sorted(times)[:3], "wk": sorted(t for t in times if t[:10] in wk)[:8]}
+    days = weekend_days()   # and on a Sunday the next weekend too: from the evening on, that is the one to plan
+    wk = {(d + timedelta(days=k)).isoformat() for d in days for k in ((0, 6, 7) if len(days) == 1 else (0,))}
+    return {"from": min(prices) if prices else None, "next": sorted(times)[:3], "wk": sorted(t for t in times if t[:10] in wk)[:16]}
 
 
 def smith_square_shows(x, ages, today):
@@ -2018,7 +2096,7 @@ def block_shows(b):
         cache = {}
     cache = cache if isinstance(cache, dict) else {}
     ages = sorted(int(x) for x in b.get("ages", []))   # the children's ages (report_config.json): groups shows by who they suit
-    conf = json.dumps(b, sort_keys=True) + "|v5"   # rebuilt the same day if the box's settings (or this code's version) change
+    conf = json.dumps(b, sort_keys=True) + "|v6"   # rebuilt the same day if the box's settings (or this code's version) change
     if cache.get("date") == today and cache.get("block") and cache.get("conf") == conf:
         return cache["block"]
     venues, details = cache.get("venues", {}), {}
@@ -2054,7 +2132,7 @@ def block_shows(b):
             continue
         walk = walk_minutes(b["from"], v["lat"], v["lon"])
         trip = v.get("trip")
-        if walk > b.get("walk_ok", 25) and (not trip or trip.get("checked", "") < (NOW - timedelta(days=30)).date().isoformat()):
+        if walk > b.get("walk_ok", 25) and trip_old(trip):
             try:   # quickest trip by any transport (TfL), checked once a month per venue
                 trip = dict(tfl_trip(b["from"], v["lat"], v["lon"]), checked=today)
                 v["trip"] = trip
@@ -2328,14 +2406,26 @@ def after_cashback(ps):
     return {"seller": best["seller"], "each": round(net(best), 2), "low": best["low"]}
 
 
+def still_on(p, now):
+    """A seller's price without the performances that have started; None if the price was only for those."""
+    dates = [d for d in p.get("dates") or [] if d["at"] > now]
+    gone = len(p.get("dates") or []) - len(dates)
+    left = (p.get("n_low") or 0) - gone
+    return None if gone and left < 1 else dict(p, dates=dates, n_low=max(left, 0))
+
+
 def block_ticket_deals(b):
     """The kids' shows with a price at any ticket seller (from today's Shows box, shows.json): the cheapest seller, the
     price for the family, the saving against Official London Theatre's own lowest price, the cheapest dates, what the
     other sellers charge, and any sale the show is joining. Shows good for both children first, then biggest saving."""
-    shows = (json.load(open(SHOWS_FILE, encoding="utf-8")).get("block") or {}).get("shows") or []
+    saved = json.load(open(SHOWS_FILE, encoding="utf-8"))
+    shows, now = (saved.get("block") or {}).get("shows") or [], uk_now().strftime("%Y-%m-%dT%H:%M")
     rows = []
     for x in shows:
+        if (x.get("end") or "9999") < now[:10]:
+            continue
         ps = x.get("prices") or ([dict(x["todaytix"], seller="TodayTix", fees="included")] if x.get("todaytix") else [])
+        ps = [p for p in (still_on(p, now) for p in ps) if p]
         if not ps:
             continue
         t = ps[0]
@@ -2348,8 +2438,11 @@ def block_ticket_deals(b):
                      "sale": x.get("sale"), "end": x.get("end"), "ages": x.get("ages", "")})
     order = {"both": 0, "older": 1, "younger": 2}   # shows that suit both children first
     rows.sort(key=lambda r: (order.get(r["fit"], 3), bool(r["olt"] and r["olt"] < r["low"] - 0.5), -r["saving"], r["total"]))
-    return {"rows": rows, "tickets": rows[0]["for"] if rows else int(b.get("tickets", 4)),
-            "sellers": [sel["name"] for sel in TICKET_SELLERS]}
+    out = {"rows": rows, "tickets": rows[0]["for"] if rows else int(b.get("tickets", 4)),
+           "sellers": [sel["name"] for sel in TICKET_SELLERS]}
+    if saved.get("date") and saved["date"] < NOW.date().isoformat():   # the shows couldn't be read today
+        out["kept_from"] = saved["date"] + "T06:30+00:00"
+    return out
 
 
 MUSEUMS_FILE = "museums.json"   # public: museums' Art Pass offers and locations, and family events (refreshed daily)
@@ -2487,9 +2580,17 @@ TFL_MODES = {"tube": "Tube", "bus": "bus", "dlr": "DLR", "overground": "Overgrou
              "national-rail": "train", "river-bus": "boat", "tram": "tram", "cable-car": "cable car"}
 
 
+def trip_old(trip):
+    """Journey times change little: checked once a month. Those from the week before Christmas 2026 were for Boxing Day."""
+    at = (trip or {}).get("checked", "")
+    return at < (NOW - timedelta(days=30)).date().isoformat() or "2026-12-19" <= at <= "2026-12-25"
+
+
 def tfl_trip(frm, lat, lon):
     """Quickest trip by any transport (TfL Journey Planner, Powered by TfL Open Data), leaving next Saturday at 10:00."""
     sat = NOW + timedelta(days=(5 - NOW.weekday()) % 7 or 7)
+    while sat.strftime("%m-%d") >= "12-24" or sat.strftime("%m-%d") <= "01-02":   # not Boxing Day's few trains
+        sat += timedelta(days=7)
     url = "https://api.tfl.gov.uk/Journey/JourneyResults/%.5f,%.5f/to/%.5f,%.5f?date=%s&time=1000&timeIs=Departing" % (
         frm[0], frm[1], lat, lon, sat.strftime("%Y%m%d"))
     d = json.loads(fetch(url, timeout=40, headers={"User-Agent": KIDS_UA}))
@@ -2515,8 +2616,11 @@ def block_museums(b):
         cache = {}
     cache = cache if isinstance(cache, dict) else {}
     conf = json.dumps(b, sort_keys=True)
-    if cache.get("date") == today and cache.get("block") and cache.get("conf") == conf:
-        return cache["block"]
+    old = cache.get("block") or {}
+    if cache.get("date") == today and old and cache.get("conf") == conf:
+        if old.get("failed") and cache.get("tried", "") < (NOW - timedelta(hours=2)).isoformat():
+            return retry_museums(b, cache, today)
+        return old
     venues, museums, events, failed = cache.get("venues", {}), [], [], []
     horizon = (NOW + timedelta(days=b.get("days_ahead", 70))).date().isoformat()
     for m in b["museums"]:
@@ -2532,7 +2636,7 @@ def block_museums(b):
             continue
         walk = walk_minutes(b["from"], v["lat"], v["lon"])
         trip = v.get("trip")
-        if walk > b.get("walk_ok", 25) and (not trip or trip.get("checked", "") < (NOW - timedelta(days=30)).date().isoformat()):
+        if walk > b.get("walk_ok", 25) and trip_old(trip):
             try:   # journey times change little: checked once a month
                 trip = dict(tfl_trip(b["from"], v["lat"], v["lon"]), checked=today)
                 v["trip"] = trip
@@ -2554,22 +2658,55 @@ def block_museums(b):
         except Exception as e:
             print("museum events failed:", name, e, file=sys.stderr)
             failed.append(name)
-            continue
+            got = [e for e in old.get("events") or [] if e.get("venue") == name]
         for e in got:
             if (e.get("end") and e["end"] < today) or (e.get("start") and e["start"] > horizon):
                 continue
             e.update({"venue": name, "walk_min": walk, "travel_min": travel, "how": how, "offer": v.get("offer", "")})
             events.append(e)
+    sort_events(events, today)
+    museums.sort(key=lambda x: x["travel_min"])
+    block = {"events": events, "museums": museums, "failed": failed, "max_travel": b.get("max_travel", 60)}
+    with open(MUSEUMS_FILE, "w", encoding="utf-8") as f:
+        json.dump({"date": today, "conf": conf, "tried": NOW.isoformat(), "venues": venues, "block": block}, f, ensure_ascii=False, indent=1)
+    return block
+
+
+def sort_events(events, today):
+    """Upcoming and short-run events first, then long-running exhibitions, then always-on things."""
     soon = (NOW + timedelta(days=14)).date().isoformat()
-    def rank(e):   # upcoming and short-run events first, then long-running exhibitions, then always-on things
+
+    def rank(e):
         if (e.get("start") and e["start"] >= today) or (e.get("end") and e["end"] <= soon):
             return 0
         return 1 if (e.get("start") or e.get("end")) else 2
     events.sort(key=lambda e: (rank(e), max(e.get("start") or today, today), e["travel_min"]))
-    museums.sort(key=lambda x: x["travel_min"])
-    block = {"events": events, "museums": museums, "failed": failed, "max_travel": b.get("max_travel", 60)}
+
+
+def retry_museums(b, cache, today):
+    """Later the same day: only the museums whose events couldn't be read."""
+    block, horizon = cache["block"], (NOW + timedelta(days=b.get("days_ahead", 70))).date().isoformat()
+    info = {m["name"]: m for m in block["museums"]}
+    for m in b["museums"]:
+        name = m.get("name") or (cache.get("venues", {}).get(m["artfund"]) or {}).get("name")
+        if name not in block["failed"] or name not in info or not m.get("source"):
+            continue
+        try:
+            got = MUSEUM_SOURCES[m["source"]](dict(m, url=m.get("events_url")))
+        except Exception as e:
+            print("museum events failed again:", name, e, file=sys.stderr)
+            continue
+        i = info[name]
+        block["failed"].remove(name)
+        block["events"] = [e for e in block["events"] if e.get("venue") != name]
+        for e in got:
+            if (e.get("end") and e["end"] < today) or (e.get("start") and e["start"] > horizon):
+                continue
+            block["events"].append(dict(e, venue=name, walk_min=i["walk_min"], travel_min=i["travel_min"], how=i["how"], offer=i.get("offer", "")))
+    sort_events(block["events"], today)
+    cache["tried"] = NOW.isoformat()
     with open(MUSEUMS_FILE, "w", encoding="utf-8") as f:
-        json.dump({"date": today, "conf": conf, "venues": venues, "block": block}, f, ensure_ascii=False, indent=1)
+        json.dump(cache, f, ensure_ascii=False, indent=1)
     return block
 
 
@@ -2654,12 +2791,29 @@ def tube_late_starts(stations, routes, works, today, days=7, late_min=45):
     return out
 
 
+def tfl_time(s):
+    """TfL's times are in UTC ("2027-07-03T03:30:00Z"): the same in UK time, to the minute."""
+    from zoneinfo import ZoneInfo
+    try:
+        d = datetime.fromisoformat((s or "").replace("Z", "+00:00"))
+    except ValueError:
+        return (s or "")[:16]
+    return (d.astimezone(ZoneInfo("Europe/London")) if d.tzinfo else d).strftime("%Y-%m-%dT%H:%M")
+
+
+def last_day(frm, to):
+    """A Tube day ends after midnight: closed "until Monday 01:29" means until the end of Sunday."""
+    if to and to > frm and to[11:16] < "05:00" and to[:10] > frm[:10]:
+        return (datetime.strptime(to[:10], "%Y-%m-%d") - timedelta(days=1)).strftime("%Y-%m-%d") + "T23:59"
+    return to
+
+
 def block_tfl_stations(b):
     """Planned works, closures and strikes that affect chosen Tube stations, from TfL's status for the coming weeks
     (Powered by TfL Open Data), plus the latest tube-strike news."""
     stations = b["stations"]
     lines = sorted({l for st in stations for l in st["lines"]})
-    today = NOW.date()
+    today = uk_now().date()
     routes = {}
     for line in lines:   # each route's stations in order, to tell whether a part closure includes our station
         seq = tfl_json("/Line/%s/Route/Sequence/outbound?excludeCrowding=true" % line)
@@ -2667,7 +2821,8 @@ def block_tfl_stations(b):
 
     def hit(line, st, status):
         reason = (status.get("reason") or "")
-        if re.search(r"strike|industrial action", reason, re.I) or st["name"].lower().replace("'", "") in reason.lower().replace("'", ""):
+        name = re.escape(st["name"].replace("'", "").replace("\u2019", ""))   # the station, not the line of the same name ("CENTRAL LINE: ...")
+        if re.search(r"strike|industrial action", reason, re.I) or re.search(r"\b%s\b(?!\s+lines?\b)" % name, reason.replace("'", "").replace("\u2019", ""), re.I):
             return True
         sev = status.get("statusSeverityDescription", "")
         ends = [x.get("naptanId") or x.get("id") for x in ((status.get("disruption") or {}).get("affectedStops") or [])]
@@ -2694,29 +2849,26 @@ def block_tfl_stations(b):
                 if not affected:
                     continue
                 reason = clean(stt.get("reason") or stt.get("statusSeverityDescription"))
-                per = stt.get("validityPeriods") or []
-                frm = min((p["fromDate"] for p in per), default=NOW.strftime("%Y-%m-%dT%H:%M:%S"))
-                to = max((p["toDate"] for p in per), default=None)
-                key = re.sub(r"^[A-Z &,]+: ", "", reason)[:120]
-                w = works.setdefault(key, {"title": re.sub(r"^[A-Z &,]+(?: LINES?)?: ", "", reason), "lines": [], "stations": [],
-                                           "kind": stt.get("statusSeverityDescription"), "from": frm[:16], "to": (to or "")[:16],
-                                           "strike": bool(re.search(r"strike|industrial action", reason, re.I))})
                 name = ln.get("name") or ln["id"].title()
-                if name not in w["lines"]:
-                    w["lines"].append(name)
-                for a in affected:
-                    if a not in w["stations"]:
-                        w["stations"].append(a)
-                w["from"] = min(w["from"], frm[:16])
-                w["to"] = max(w["to"], (to or "")[:16])
+                # each period on its own: three evening closures are not one that lasts from Tuesday to Friday
+                for frm, to in [(tfl_time(p.get("fromDate")), tfl_time(p.get("toDate"))) for p in stt.get("validityPeriods") or []] or [(uk_now().strftime("%Y-%m-%dT%H:%M"), "")]:
+                    key = (re.sub(r"^[A-Z &,]+: ", "", reason)[:120], frm, to)
+                    w = works.setdefault(key, {"title": re.sub(r"^[A-Z &,]+(?: LINES?)?: ", "", reason), "lines": [], "stations": [],
+                                               "kind": stt.get("statusSeverityDescription"), "from": frm, "to": to,
+                                               "strike": bool(re.search(r"strike|industrial action", reason, re.I))})
+                    if name not in w["lines"]:
+                        w["lines"].append(name)
+                    for a in affected:
+                        if a not in w["stations"]:
+                            w["stations"].append(a)
     for st in stations:   # station-only problems: entrances, closures (step-free and lift notices are left out below)
         for d in tfl_json("/StopPoint/%s/Disruption" % st["id"]) or []:
             desc = clean(d.get("description") or "")
             if not desc:
                 continue
             w = works.setdefault(desc[:120], {"title": re.sub(r"^[A-Z .'&]+: ", "", desc), "lines": [], "stations": [st["name"]],
-                                              "kind": d.get("type") or "Station", "from": (d.get("fromDate") or "")[:16],
-                                              "to": (d.get("toDate") or "")[:16], "strike": bool(re.search(r"strike", desc, re.I))})
+                                              "kind": d.get("type") or "Station", "from": tfl_time(d.get("fromDate")),
+                                              "to": tfl_time(d.get("toDate")), "strike": bool(re.search(r"strike", desc, re.I))})
     out = sorted(works.values(), key=lambda w: (w["from"], w["title"]))
     news = []
     if b.get("news_q"):
@@ -2728,8 +2880,16 @@ def block_tfl_stations(b):
             print("strike news failed:", e, file=sys.stderr)
     what = {"Planned Closure": "no trains", "Part Closure": "no trains", "Service Closed": "no trains", "Suspended": "no trains",
             "Part Suspended": "no trains", "Severe Delays": "severe delays", "Minor Delays": "minor delays", "Reduced Service": "reduced service"}
-    now = NOW.strftime("%Y-%m-%dT%H:%M")
+    now = uk_now().strftime("%Y-%m-%dT%H:%M")
     rows = []
+
+    def trains(st, ws):   # "no trains", or only "no District line trains" when another line still calls there
+        shut = {l.lower() for w in ws for l in w["lines"]} & set(st["lines"])
+        if not shut or shut == set(st["lines"]):
+            return "no trains"
+        names = [l.title() for l in st["lines"] if l in shut]
+        return "no %s line trains" % (names[0] if len(names) == 1 else "%s or %s" % (", ".join(names[:-1]), names[-1]))
+
     for st in stations:   # the key facts per station: today, then the next closures
         notes = []   # station notices (entrances, exits): trains still run, so they're notes, not the station's status
         for w in out:
@@ -2742,19 +2902,22 @@ def block_tfl_stations(b):
                     notes.append(t)
         mine = [w for w in out if st["name"] in w["stations"] and w["lines"]]
         cur = [w for w in mine if w["from"] <= now and (not w["to"] or w["to"] >= now)]
-        nxt = []
-        for w in mine:
-            if w in cur:
-                continue
-            first = w["title"].split(",")[0]
-            nxt.append({"from": w["from"], "to": w["to"], "strike": w["strike"],
-                        "what": "strike" if w["strike"] else what.get(w["kind"], w["title"][:60]),
-                        "why": first if len(first) < 30 and not re.search(r"\d", first) else ""})
-        why = cur[0]["title"].split(",")[0] if cur else ""
+        kind = lambda w: "strike" if w["strike"] else what.get(w["kind"], w["title"][:60])
+        short = lambda w: next((x for x in [w["title"].split(",")[0]] if len(x) < 30 and not re.search(r"\d", x)), "")
+        nxt, same = [], {}
+        for w in mine:   # the same hours on two lines are one closure
+            if w not in cur and (not w["to"] or w["to"] > now):
+                same.setdefault((w["from"], w["to"], kind(w)), []).append(w)
+        for (frm, to, k), ws in sorted(same.items()):
+            nxt.append({"from": frm, "to": last_day(frm, to), "strike": k == "strike", "what": trains(st, ws) if k == "no trains" else k, "why": short(ws[0])})
+        rank = ["strike", "no trains", "severe delays", "reduced service", "minor delays"]
+        cur.sort(key=lambda w: rank.index(kind(w)) if kind(w) in rank else len(rank))   # the worst of what is on now
+        now_kind = kind(cur[0]) if cur else ""
+        cur = [w for w in cur if kind(w) == now_kind]
         rows.append({"name": st["name"], "lines": [l.title() for l in st["lines"]],
-                     "today": "strike" if any(w["strike"] for w in cur) else what.get(cur[0]["kind"], cur[0]["kind"].lower()) if cur else "",
-                     "today_why": why if len(why) < 30 and not re.search(r"\d", why) else "",
-                     "today_to": max((w["to"] for w in cur), default="") if cur else "",
+                     "today": trains(st, cur) if now_kind == "no trains" else now_kind.lower() if now_kind not in what.values() else now_kind,
+                     "today_why": short(cur[0]) if cur else "",
+                     "today_to": max((last_day(w["from"], w["to"]) for w in cur), default="") if cur else "",
                      "next": nxt[:4], "notes": notes})
     # Late starts, worked out once a day (the earlier answer is kept in report.json for the day's other builds)
     try:
@@ -2776,7 +2939,7 @@ def block_tfl_stations(b):
                                     "what": "first train %s, usually %s" % (s["first"], s["usual"])})
         row["next"].sort(key=lambda x: x["from"])
     latest = max(news, key=lambda i: i.get("time") or "") if news else None
-    return {"rows": rows, "strikes": sum(1 for w in out if w["strike"]), "days_ahead": b.get("days_ahead", 45),
+    return {"rows": rows, "strikes": len({w["title"] for w in out if w["strike"]}), "days_ahead": b.get("days_ahead", 45),
             "starts": starts, "starts_checked": today.isoformat(),
             "strike_news": {"count": len(news), "time": latest.get("time"), "source": latest.get("source"), "link": latest.get("link")} if latest else None,
             "status_link": "https://tfl.gov.uk/tube-dlr-overground/status/"}
@@ -2856,7 +3019,7 @@ def block_sleep(b):
     try:
         token = garmin_token(key)
     except urllib.error.HTTPError as e:
-        return {"error": "Garmin didn't accept the key (HTTP %d): it may have expired. Make a new one and update the secret." % e.code}
+        return garmin_refused(e)
     try:
         hrv = garmin_hrv(token, today)
     except Exception as e:
@@ -2917,6 +3080,13 @@ def run_kind(type_key):
     return "indoor" if any(x in t for x in ("treadmill", "indoor", "virtual")) else "outdoor"
 
 
+def garmin_refused(e):
+    """Only a refusal is about the key. Anything else is Garmin having trouble: raised, so the box keeps its last contents."""
+    if e.code not in (400, 401, 403):
+        raise e
+    return {"error": "Garmin didn't accept the key (HTTP %d): it may have expired. Make a new one and update the secret." % e.code}
+
+
 def block_workouts(b):
     """Recent workouts from Garmin Connect (official Personal API): more detail for outdoor runs, the basics for indoor runs,
     one line for anything else. Start points, routes and GPS data are never published."""
@@ -2928,7 +3098,7 @@ def block_workouts(b):
     try:
         token = garmin_token(key)
     except urllib.error.HTTPError as e:
-        return {"error": "Garmin didn't accept the key (HTTP %d): it may have expired. Make a new one and update the secret." % e.code}
+        return garmin_refused(e)
     days = b.get("days", 14)
     acts = garmin_get(token, "/activitylist-service/activities/search/activities",
                       {"start": 0, "limit": 30, "startDate": (today - timedelta(days=days - 1)).isoformat(), "endDate": today.isoformat()})
@@ -3002,7 +3172,7 @@ def block_health_status(b):
     try:
         token = garmin_token(key)
     except urllib.error.HTTPError as e:
-        return {"error": "Garmin didn't accept the key (HTTP %d): it may have expired. Make a new one and update the secret." % e.code}
+        return garmin_refused(e)
     out, missing = {}, []
 
     def get(path, params=None, label=""):
@@ -3064,8 +3234,16 @@ def block_health_status(b):
         print("Garmin stress: unexpected shape:", json.dumps(st)[:300], file=sys.stderr)
     out["stress7"] = sorted(days7, key=lambda x: x["date"] or "")
     out["missing"] = [m for m in missing if m in ("training readiness", "training status")]
+    lost = [m for m in missing if m not in out["missing"]]
+    old = (cache.get("block") or {}) if cache.get("good", cache.get("at", "")) > (NOW - timedelta(hours=24)).isoformat() else {}
+    for label, keys in (("VO2 max", ("vo2",)), ("fitness age", ("fitness_age",)), ("daily summary", ("rhr", "bb", "stress_yday")), ("stress", ("stress7",))):
+        for k in keys:
+            if label in lost and old.get(k):
+                out[k] = old[k]
+    if lost and not any(out.get(k) for k in ("vo2", "fitness_age", "stress7")) and not (out.get("rhr") or {}).get("today"):
+        raise RuntimeError("Garmin gave no readings")
     with open(HEALTH_FILE, "w", encoding="utf-8") as f:
-        json.dump({"at": NOW.isoformat(), "block": out}, f, ensure_ascii=False, indent=1)
+        json.dump({"at": "" if lost else NOW.isoformat(), "good": cache.get("good", cache.get("at", "")) if lost else NOW.isoformat(), "block": out}, f, ensure_ascii=False, indent=1)
     return out
 
 
@@ -3342,6 +3520,14 @@ def mf_page(url):
     return fetch(url, timeout=90).decode("utf-8", "replace")
 
 
+def mf_when(text):
+    """"6 hours ago" is only true when it is read, and the page shows it all day: the day it stands for."""
+    m = re.match(r"(?:(\d+)|an?)\s+(minute|hour|day|week)s?\s+ago", (text or "").strip(), re.I)
+    if not m:
+        return text or ""
+    return (uk_now() - timedelta(**{m.group(2).lower() + "s": int(m.group(1) or 1)})).strftime("%-d %b")
+
+
 def mf_products(url, group):
     """Best account per provider from a Moneyfacts savings table, best rate first. Where a provider has several tiers
     at the same rate (Revolut), the one without a monthly fee wins."""
@@ -3460,10 +3646,13 @@ def block_bestbuys(b):
     except Exception:
         cache = {}
     cache = cache if isinstance(cache, dict) else {}
-    conf = json.dumps(b, sort_keys=True) + "|v3"   # a config or code change reads the tables again the same day
-    if cache.get("date") == today and cache.get("block") and cache.get("conf") == conf:
+    conf = json.dumps(b, sort_keys=True) + "|v4"   # a config or code change reads the tables again the same day
+    if cache.get("date") == today and cache.get("block") and cache.get("conf") == conf and not (
+            cache.get("retry") and cache.get("tried", "") < (NOW - timedelta(hours=2)).isoformat()):
         return cache["block"]
-    prev = cache.get("block") or {}
+    # what to compare with: yesterday's, also when today's is read a second time because a part of it had failed
+    prev = (cache.get("prev") if cache.get("date") == today and cache.get("retry") else cache.get("block")) or {}
+    retry = []
     easy, s_upd = mf_products(MF_SAVINGS, "easy")
     isas, _ = mf_products(MF_ISAS, "isa")
     cards, c_upd = mf_cards()
@@ -3478,6 +3667,8 @@ def block_bestbuys(b):
             mortgage = mf_mortgage5()
         except Exception as e:   # the savings and cards still show if the mortgage table fails
             print("  mortgage table failed:", type(e).__name__, e, file=sys.stderr)
+            retry.append("mortgage")
+            mortgage = {k: v for k, v in (prev.get("mortgage") or {}).items() if k not in ("new", "was")} or None
         old = prev.get("mortgage") or {}
         if mortgage and old and old.get("id") != mortgage["id"]:
             mortgage["new"] = True
@@ -3500,7 +3691,8 @@ def block_bestbuys(b):
         inflation = ons_cpih()
     except Exception as e:
         print("  CPIH failed:", type(e).__name__, e, file=sys.stderr)
-        inflation = None
+        retry.append("inflation")
+        inflation = prev.get("inflation")
     # When the best easy-access rate last went up, for the "needs attention" line at the top of Money
     top, before = next((x for x in savings if x["group"] == "easy"), None), next((x for x in prev.get("savings", []) if x.get("group") == "easy"), None)
     rise = prev.get("top_rise")
@@ -3508,11 +3700,12 @@ def block_bestbuys(b):
         rise = {"rate": top["rate"], "bank": top["bank"], "was": before["rate"], "since": today}
     elif not top or not rise or top["rate"] != rise["rate"]:
         rise = None
-    block = {"source": "Moneyfacts", "top_rise": rise, "savings": savings, "cards": cards, "mortgage": mortgage, "inflation": inflation, "savings_updated": s_upd,
-             "cards_updated": c_upd, "savings_link": MF_SAVINGS, "isa_link": MF_ISAS, "cards_link": MF_CARDS,
+    block = {"source": "Moneyfacts", "top_rise": rise, "savings": savings, "cards": cards, "mortgage": mortgage, "inflation": inflation, "savings_updated": mf_when(s_upd),
+             "cards_updated": mf_when(c_upd), "savings_link": MF_SAVINGS, "isa_link": MF_ISAS, "cards_link": MF_CARDS,
              "mortgage_link": MF_MORTGAGE5, "checked": today}
     with open(MF_FILE, "w", encoding="utf-8") as f:
-        json.dump({"date": today, "conf": conf, "block": block}, f, ensure_ascii=False, indent=1)
+        json.dump(dict({"date": today, "conf": conf, "block": block}, **({"retry": retry, "tried": NOW.isoformat(), "prev": prev} if retry else {})),
+                  f, ensure_ascii=False, indent=1)
     return block
 
 
@@ -3614,12 +3807,14 @@ def block_energy_deals(b):
             rows.append(x)
     best = rows[0]
     threshold = float(b.get("alert_saving", 50))
-    alert = best if best["net"] >= threshold else None
+    alert = max(rows, key=lambda x: x["net"])   # the biggest saving after exit fees, which need not be the lowest price
+    alert = alert if alert["net"] >= threshold else None
     alerted = cache.get("alerted") or []
     if alert:
-        key = "%s|%s|%d" % (cur["ends"], alert["code"], int(alert["net"] // 25))
-        if key not in alerted:
-            open_github_issue("Energy alert: %s could save £%d a year" % (alert["label"], alert["net"]),
+        about, band = "%s|%s|" % (cur["ends"], alert["code"]), int(alert["net"] // 25)
+        told = [int(k[len(about):]) for k in alerted if k.startswith(about)]
+        if not told or band > max(told):   # again only when it has become better still
+            if tell("Energy alert: %s could save £%d a year" % (alert["label"], alert["net"]),
                               "On your usage (%s kWh electricity, %s kWh gas a year), **%s** (%s) would cost about **£%s a year**, "
                               "against **£%s** on your current %s. That's **£%s a year less**%s.\n\n"
                               "Electricity %.2fp/kWh + %.2fp/day; gas %.2fp/kWh + %.2fp/day (VAT included).\n\n"
@@ -3629,30 +3824,40 @@ def block_energy_deals(b):
                                   "{:,.0f}".format(alert["total"]), "{:,.0f}".format(cur_total), energy_label(cur["supplier"], cur["tariff"]),
                                   "{:,.0f}".format(alert["net"]),
                                   " after £%d exit fees" % alert["exit_now"] if alert["exit_now"] else "",
-                                  alert["e_unit"], alert["e_sc"], alert["g_unit"], alert["g_sc"], alert["link"]), "energy-alert")
-            alerted.append(key)
+                                  alert["e_unit"], alert["e_sc"], alert["g_unit"], alert["g_sc"], alert["link"]), "energy-alert"):
+                alerted.append(about + str(band))
     window_key = "window|" + cur["ends"]
     if window <= today <= ends and window_key not in alerted:
-        open_github_issue("Energy: your fix ends %s, switch now with no exit fee" % ends.strftime("%-d %B %Y"),
+        if tell("Energy: your fix ends %s, switch now with no exit fee" % ends.strftime("%-d %B %Y"),
                           "Your %s ends on %s. From %s you can switch with no exit fee (Ofgem's 49-day rule). "
                           "Today's cheapest deal on your usage: %s, about £%s a year (yours now: £%s). "
                           "See https://lshen67.github.io/my-news/index.html?screen=money" % (
                               energy_label(cur["supplier"], cur["tariff"]), ends.strftime("%-d %B %Y"), window.strftime("%-d %B %Y"),
-                              best["label"], "{:,.0f}".format(best["total"]), "{:,.0f}".format(cur_total)), "energy-alert")
-        alerted.append(window_key)
+                              best["label"], "{:,.0f}".format(best["total"]), "{:,.0f}".format(cur_total)), "energy-alert"):
+            alerted.append(window_key)
     block = {"current": {"supplier": cur["supplier"], "tariff": cur["tariff"], "label": energy_label(cur["supplier"], cur["tariff"]), "ends": cur["ends"],
                          "e_kwh": ce["kwh"], "g_kwh": cg["kwh"], "e_cost": round(cur_e, 2), "g_cost": round(cur_g, 2),
                          "total": round(cur_total, 2), "e_unit": ce["unit_p"] * (1 + ce.get("vat", 0) / 100.0),
                          "e_sc": ce["standing_p"] * (1 + ce.get("vat", 0) / 100.0),
                          "g_unit": round(cg["unit_p"] * (1 + cg.get("vat", 5) / 100.0), 3),
                          "g_sc": round(cg["standing_p"] * (1 + cg.get("vat", 5) / 100.0), 3), "source": cur.get("source", "")},
-             "deals": rows[:int(b.get("show", 5))], "alert": alert, "threshold": threshold,
+             "deals": rows[:int(b.get("show", 5))] + ([alert] if alert and alert not in rows[:int(b.get("show", 5))] else []), "alert": alert, "threshold": threshold,
              "window_from": window.isoformat(), "window_open": window <= today <= ends, "ended": today > ends,
              "region_name": b.get("region_name", ""), "suppliers": [s for s, _, _ in ENERGY_SUPPLIERS],
              "checked": today.isoformat(), "count": len(deals)}
     with open(ENERGY_FILE, "w", encoding="utf-8") as f:
         json.dump({"date": today.isoformat(), "conf": conf, "alerted": alerted[-50:], "block": block}, f, ensure_ascii=False, indent=1)
     return block
+
+
+def tell(title, body, label):
+    """open_github_issue, but trouble at GitHub doesn't lose the box or what was told before it. -> True when it went out"""
+    try:
+        open_github_issue(title, body, label)
+        return True
+    except Exception as e:
+        print("  couldn't open an issue:", type(e).__name__, e, file=sys.stderr)
+        return False
 
 
 def open_github_issue(title, body, label):
@@ -3711,6 +3916,18 @@ def pension_offers():
     return out, upd.group(1) if upd else ""
 
 
+def offer_ends(text, today):
+    """The day in "31st January 2027" or "31st January" (then the one nearest to today); None if there is none."""
+    m = re.search(r"(\d{1,2})(?:st|nd|rd|th)?\s+([A-Za-z]{3})[a-z]*(?:\s+(20\d\d))?", text or "")
+    if not m or m.group(2).lower() not in MONTHS:
+        return None
+    try:
+        days = [date(int(y), MONTHS[m.group(2).lower()], int(m.group(1))) for y in ([m.group(3)] if m.group(3) else (today.year - 1, today.year, today.year + 1))]
+    except ValueError:
+        return None
+    return min(days, key=lambda d: abs((d - today).days))
+
+
 def block_pension_deals(b):
     today = NOW.date()
     move = datetime.strptime(b["switch_from"], "%Y-%m-%d").date()
@@ -3724,37 +3941,43 @@ def block_pension_deals(b):
     if cache.get("date") == today.isoformat() and cache.get("conf") == conf and cache.get("block"):
         return cache["block"]
     offers, upd = pension_offers()
-    seen, alerted = cache.get("seen") or {}, cache.get("alerted") or []
+    offers = [o for o in offers if not (offer_ends(o["deadline"], today) or today) < today]   # over
+    seen, alerted, listed = cache.get("seen") or {}, cache.get("alerted") or [], dict(cache.get("listed") or {})
     first_run = not seen
+    for k in seen:
+        listed.setdefault(k, today.isoformat())
     min_alert = int(b.get("alert_min", 500))
     for o in offers:
         key = o["provider"] + "|" + o["headline"]
         if key not in seen:
             seen[key] = today.isoformat()
-        o["since"] = seen[key]
+        o["since"], listed[key] = seen[key], today.isoformat()
         o["new"] = not first_run and seen[key] == today.isoformat()
         if o["new"] and o["cashback"] and o["top"] >= min_alert and key not in alerted:
-            open_github_issue("Pension deal: %s, %s" % (o["provider"], o["headline"]),
+            if tell("Pension deal: %s, %s" % (o["provider"], o["headline"]),
                               "%s\n\nDeadline: %s. %s\n\nYour pension can move from %s. Read the full terms (minimum transfer, holding "
                               "period, exit fees and any guarantees you'd give up) before transferring: %s" % (
                                   o["summary"], o["deadline"] or "not stated", ("Holding period: " + o["hold"] + ".") if o["hold"] else "",
-                                  move.strftime("%-d %B %Y"), PENSION_SOURCE), "pension-alert")
-            alerted.append(key)
+                                  move.strftime("%-d %B %Y"), PENSION_SOURCE), "pension-alert"):
+                alerted.append(key)
     rkey = "remind|" + b["switch_from"]
     if remind <= today <= move and rkey not in alerted:
         best = sorted([o for o in offers if o["cashback"]], key=lambda o: -o["top"])
-        open_github_issue("Pension: you can move it from %s, today's transfer offers" % move.strftime("%-d %B %Y"),
+        if tell("Pension: you can move it from %s, today's transfer offers" % move.strftime("%-d %B %Y"),
                           "Your pension can be transferred from %s. Offers listed today:\n\n%s\n\nSource: %s" % (
                               move.strftime("%-d %B %Y"),
                               "\n".join("- **%s**: %s (deadline %s)" % (o["provider"], o["headline"], o["deadline"] or "not stated") for o in best) or "- none right now",
-                              PENSION_SOURCE), "pension-alert")
-        alerted.append(rkey)
+                              PENSION_SOURCE), "pension-alert"):
+            alerted.append(rkey)
     offers.sort(key=lambda o: (not o["cashback"], -o["top"]))
     block = {"offers": offers, "updated": upd, "link": PENSION_SOURCE, "switch_from": b["switch_from"],
              "days_left": (move - today).days, "remind_from": remind.isoformat(), "checked": today.isoformat(),
              "alert_min": min_alert}
+    # an offer that has been away for two weeks is forgotten: when it comes back, it is a new one
+    gone = {k for k, d in listed.items() if d < (today - timedelta(days=14)).isoformat()}
+    seen, listed, alerted = {k: v for k, v in seen.items() if k not in gone}, {k: v for k, v in listed.items() if k not in gone}, [k for k in alerted if k not in gone]
     with open(PENSION_FILE, "w", encoding="utf-8") as f:
-        json.dump({"date": today.isoformat(), "conf": conf, "seen": seen, "alerted": alerted[-50:], "block": block}, f, ensure_ascii=False, indent=1)
+        json.dump({"date": today.isoformat(), "conf": conf, "seen": seen, "listed": listed, "alerted": alerted[-50:], "block": block}, f, ensure_ascii=False, indent=1)
     return block
 
 
@@ -4043,7 +4266,7 @@ def block_run_bests(b):
     try:
         token = garmin_token(key)
     except urllib.error.HTTPError as e:
-        return {"error": "Garmin didn't accept the key (HTTP %d): it may have expired. Make a new one and update the secret." % e.code}
+        return garmin_refused(e)
     runs, start = [], 0
     while True:
         page = garmin_get(token, "/activitylist-service/activities/search/activities",
@@ -4120,8 +4343,14 @@ def block_run_bests(b):
                     break
     except Exception as e:
         print("  other activities unavailable:", type(e).__name__, file=sys.stderr)
-    return {"rows": rows, "runs": len(runs), "since": min((str(a.get("startTimeLocal") or "")[:10] for a in runs), default=""),
-            "new_best": [r["label"] for r in rows if r["all"] and r["all"]["date"] >= (today - timedelta(days=1)).isoformat()],
+    before = previous_block("run_bests")
+    had = before.get("best_seen") or {x["label"]: {"s": x["all"]["s"], "at": ""} for x in before.get("rows") or [] if x.get("all")}
+    best_seen = {}
+    for x in rows:   # a run can reach Garmin hours or days later, so "new" goes by when this page first saw it
+        h = had.get(x["label"])
+        best_seen[x["label"]] = h if h and h["s"] <= x["all"]["s"] else {"s": x["all"]["s"], "at": NOW.isoformat() if had else ""}
+    return {"rows": rows, "best_seen": best_seen, "runs": len(runs), "since": min((str(a.get("startTimeLocal") or "")[:10] for a in runs), default=""),
+            "new_best": [k for k, v in best_seen.items() if v["at"] > (NOW - timedelta(hours=24)).isoformat()],
             "checked": today.isoformat(), "latest_best": newest, "weeks": weeks, "months": months}
 
 
@@ -4418,12 +4647,14 @@ def weekly_recap():
         except Exception:
             continue
         for sec in rep["sections"]:
-            if sec["name"].startswith(("4.", "5.")) or (PRIVATE_MODE and sec.get("private")):
+            if sec.get("screen") or (PRIVATE_MODE and sec.get("private")):   # news only: not the Career, Kids and Health screens
                 continue
             for b in sec["blocks"]:
+                if b.get("type") not in ("feed", "search", "companies"):
+                    continue
                 for i in b.get("items") or []:
-                    if not i.get("title"):
-                        continue
+                    if not i.get("title") or (i.get("time") or "")[:10] < (today - timedelta(days=7)).isoformat():
+                        continue   # this week's stories only
                     w = headline_words(i["title"])
                     for c in clusters:
                         if same_story(w, c["words"]):
@@ -4455,7 +4686,7 @@ HISTORY_PRIVATE = "seen_history.private.json"   # private mode: the same for the
 
 
 def mark_new(out):
-    """Flag stories that did not appear in any report from the previous 3 UK days (same link or same story)."""
+    """Flag stories that did not appear in any report from the previous 7 UK days (same link or same story)."""
     from zoneinfo import ZoneInfo
     today = NOW.astimezone(ZoneInfo("Europe/London")).date()
     hists = []
@@ -4467,7 +4698,7 @@ def mark_new(out):
     if PRIVATE_MODE and not os.path.exists(HISTORY_PRIVATE):   # first private run: the mixed history moves out of public view
         hists = [{}, hists[0]]
     days = set(hists[0]) | set(hists[1])
-    earlier = [d for d in days if d < today.isoformat() and d >= (today - timedelta(days=3)).isoformat()]
+    earlier = [d for d in days if d < today.isoformat() and d >= (today - timedelta(days=7)).isoformat()]
     links = set(l for h in hists for d in earlier for l in h.get(d, {}).get("links", []))
     words = [headline_words(t) for h in hists for d in earlier for t in h.get(d, {}).get("titles", [])]
     both = [{"links": [], "titles": []}, {"links": [], "titles": []}]   # public, private
@@ -4481,7 +4712,7 @@ def mark_new(out):
                     i["new"] = (i.get("link") or i.get("key")) not in links  # filings: by link/id (two companies can file the same wording)
                 elif earlier:  # nothing to compare with on the very first day
                     w = headline_words(i["title"])
-                    i["new"] = i.get("link") not in links and not any(same_story(w, x) for x in words)
+                    i["new"] = not i.get("older") and i.get("link") not in links and not any(same_story(w, x) for x in words)
                 shown["links"].append(i.get("link") or i.get("key"))
                 shown["titles"].append(i["title"])
     # Keep every story shown at any point today (the news refreshes hourly), so tomorrow's NEW badges
@@ -4504,6 +4735,7 @@ def main():
     if cfg.get("weather"):   # where the page's weather card and the weather warnings are for
         out["weather"] = cfg["weather"]
     good = last_good_blocks()
+    remember_previous()
     for sec in cfg["sections"]:
         s = {"name": sec["name"], "blocks": []}
         if sec.get("screen"):   # its own screen (tab) in the installed app, e.g. "board"
@@ -4522,7 +4754,8 @@ def main():
                     data = HANDLERS[b["type"]](b)
                 except Exception as e:  # one failing source shouldn't break the report
                     print("Failed:", b["name"], type(e).__name__, str(e)[:300], file=sys.stderr, flush=True)   # stderr: shows at once
-                    data = {"error": "Couldn't load this today."}
+                    data = kept_box(b) or {"error": "Couldn't load this today."}
+                failed = data.pop("failed", None) if b.get("type") == "companies" else None
                 # A source failed and the box came out thinner than before: keep today's earlier stories for it
                 old = good.get(b["name"]) or []
                 if FETCH_FAILS[0] > fails_before and old and isinstance(data.get("items", []), list) \
@@ -4542,6 +4775,7 @@ def main():
                         items.sort(key=lambda i: prio.get(i.get("tag"), 1))
                         if b.get("limit"):
                             items = items[: b["limit"]]
+                        data["note"] = companies_note(b, items, failed or [])
                     data["items"] = items
                     data.pop("error", None)
                     out["kept"].append(b["name"])
@@ -4566,7 +4800,7 @@ def main():
     for s in out["sections"]:   # the plan's "keep today easy" hint uses last night's HRV from the Sleep box
         hrv = next(((x.get("hrv") or {}) for x in s["blocks"] if x.get("type") == "sleep"), {})
         for x in s["blocks"]:
-            if x.get("type") == "training_plan" and hrv.get("status"):
+            if x.get("type") == "training_plan" and hrv.get("status") and (hrv.get("date") or "9") >= (uk_now().date() - timedelta(days=1)).isoformat():
                 x["hrv"] = {"status": hrv["status"], "last": hrv.get("last"), "weekly": hrv.get("weekly"),   # the status follows the 7-day average
                             "low": hrv.get("bal_low"), "high": hrv.get("bal_high")}
     for s in out["sections"]:   # "This weekend" is chosen from the other Kids boxes, so it is filled in once they are all built

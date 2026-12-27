@@ -316,8 +316,8 @@ def main():
                     res["alerted_price"] = h["price"]
                 except Exception as e:
                     print("  couldn't open issue:", type(e).__name__, e)
-        else:
-            res["alerted_price"] = None  # back above target: the next deal alerts again
+        elif priced and not blocked and not errors:
+            res["alerted_price"] = None  # every shop answered and none is at the target: the next deal alerts again
         print(item["id"], "->", best and best.get("price"), best and best.get("retailer"), "| hits:", len(hits), "| blocked:", blocked, "| errors:", errors, "| %.0fs" % (time.time() - t0))
         # Daily best-price history (90 days): lowest seen and the trend over the last week
         hist = dict(prev.get("history") or {})

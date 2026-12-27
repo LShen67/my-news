@@ -11,7 +11,7 @@ A build on GitHub Actions gathers the news every hour, saves it as `report.json`
 | `scripts/build_report.py` | Builds `report.json` |
 | `scripts/notify.py`, `scripts/weather_warnings.py` | The morning phone notification (ntfy), with Met Office warnings |
 | `scripts/price_watch.py`, `scripts/update_prices.py` | Price checks and fund prices |
-| `scripts/appliance_watch.py` | Once a day: the lowest in-stock price of exact appliance models at a list of shops (`appliance_watch.json`, private). Tells the phone at the alert price, after a 5% drop and on Sundays, and names the shops it couldn't check. Tests: `python -m unittest discover tests` |
+| `scripts/appliance_watch.py` | Once a day: the lowest in-stock price of exact appliance models at a list of shops (`appliance_watch.json`, private). Tells the phone at the alert price, after a 5% drop and on Sundays, and names the shops it couldn't check. Tests: `python -m unittest discover tests` and `node tests/page.test.cjs` (the page in a browser) |
 | `scripts/archive_report.py` | Keeps 14 days for "Yesterday's news", search and the Sunday recap |
 | `scripts/run_state.py` | Lets the first run in each UK time window do the once-a-day jobs, as GitHub can delay or drop runs |
 | `scripts/vault.py`, `scripts/split_report.py`, `scripts/quiet.py` | Private mode |
@@ -37,7 +37,7 @@ GitHub sometimes delays or drops the hourly build (scheduled runs can be late or
 
 - **Turn it on** on each device: when the news is over an hour old, the status line shows **turn on auto-update**. Tap it and paste a GitHub token that can run this repository's Actions: a fine-grained token with access to **my-news only** and the permission **Actions: Read and write** (that's what starting a workflow needs). If you already use sync, you can add that permission and repository to your sync token on GitHub instead and leave the box empty.
 - The token stays in that browser (`localStorage`), never in the repository or the website. If it stops working, the status line says so with a **fix** link.
-- The hourly GitHub schedule still runs as before; this only fills the gaps.
+- GitHub starts this repository's scheduled runs hours late and in clumps, so each hour has its own schedule line, a run that comes right after another is skipped, and the price and spending jobs also start a news build when the page is over 55 minutes old. This button fills the gaps that are left.
 
 ## Sync across devices
 

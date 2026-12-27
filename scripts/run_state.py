@@ -6,6 +6,7 @@ schedule, each run asks "has this job been done in its time window today (UK tim
   python scripts/run_state.py due <job>    -> prints true/false (and writes it to $GITHUB_OUTPUT as <job>=...)
   python scripts/run_state.py done <job>   -> records that the job ran in the current window
   python scripts/run_state.py fail <job>   -> records a failed try (the job stays due until MAX_TRIES)
+  python scripts/run_state.py stale <min>  -> is the page older than this many minutes? ($GITHUB_OUTPUT: build=true/false)
 
 Jobs and their windows (UK hours):
   morning  06-23  once a day: phone notification
@@ -49,19 +50,34 @@ def load(job):
         return {}
 
 
+def stale(minutes, now=None):
+    """Was the report built more than this many minutes ago? Also true when that can't be told."""
+    try:
+        built = datetime.fromisoformat(json.load(open("report.json", encoding="utf-8"))["updated"])
+        return ((now or datetime.now(timezone.utc)) - built).total_seconds() > minutes * 60
+    except Exception:
+        return True
+
+
+def output(name, value):
+    print(value)
+    if os.environ.get("GITHUB_OUTPUT"):
+        with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+            f.write("%s=%s\n" % (name, value))
+
+
 def main():
     action, job = sys.argv[1], sys.argv[2]
+    if action == "stale":
+        output("build", "true" if stale(float(job)) else "false")
+        return
     t = now_uk()
     slot = current_slot(job, t)
     state = load(job)
     if action == "due":
         tries = state.get("tries", {})
         due = bool(slot) and state.get(job) != slot and (tries.get("slot") != slot or tries.get("n", 0) < MAX_TRIES)
-        print("true" if due else "false")
-        out = os.environ.get("GITHUB_OUTPUT")
-        if out:
-            with open(out, "a") as f:
-                f.write("%s=%s\n" % (job, "true" if due else "false"))
+        output(job, "true" if due else "false")
     elif action == "done":
         if slot:
             state[job] = slot

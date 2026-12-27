@@ -17,6 +17,22 @@ concurrency: spend-data
 permissions:
   contents: write
 jobs:
+  news:   # GitHub's timers run late and in clumps, so any scheduled run also gets the news page going when it is old
+    if: github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      actions: write
+    steps:
+      - uses: actions/checkout@v4
+      - id: old
+        run: python scripts/run_state.py stale 55
+      - if: steps.old.outputs.build == 'true'
+        run: gh workflow run news.yml --ref main
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
   refresh:
     runs-on: ubuntu-latest
     timeout-minutes: 10

@@ -128,10 +128,22 @@ def tx_row(t, uid):
     party = (t.get("creditor") or {}).get("name") if debit else (t.get("debtor") or {}).get("name")
     text = " ".join(x for x in [party, " ".join(t.get("remittance_information") or []), (t.get("bank_transaction_code") or {}).get("description")] if x)
     date = t.get("booking_date") or t.get("transaction_date") or t.get("value_date") or ""
-    return {"id": t.get("entry_reference") or t.get("transaction_id") or "%s|%s|%s" % (date, value, text[:40]),
+    return {"id": "%s|%s" % (uid, t.get("entry_reference") or t.get("transaction_id") or "%s|%s|%s" % (date, value, text[:40])),   # references are per account
             "acct": uid, "date": date, "amount": round(value, 2), "currency": amt.get("currency") or "GBP",
             "text": " ".join(text.split())[:140], "merchant": (party or "").strip(), "mcc": t.get("merchant_category_code") or "",
             "pending": (t.get("status") or "BOOK") != "BOOK"}
+
+
+def tx_rows(got, uid):
+    """The bank's transactions as rows, each with its own id: two equal payments on one day (two bus fares) are two payments."""
+    rows, times = [], {}
+    for t in got:
+        row = tx_row(t, uid)
+        n = times[row["id"]] = times.get(row["id"], 0) + 1
+        if n > 1 and not (t.get("entry_reference") or t.get("transaction_id")):   # the same reference twice is one payment
+            row["id"] += "|%d" % n
+        rows.append(row)
+    return rows
 
 
 def main():
@@ -187,8 +199,7 @@ def main():
                         if not first:
                             raise
                         got = eb.transactions(a["uid"], (NOW - timedelta(days=89)).date().isoformat())   # bank allows less history
-                    for t in got:
-                        row = tx_row(t, a["uid"])
+                    for row in tx_rows(got, a["uid"]):
                         txs[row["id"]] = row
                     info["checked"] = NOW.isoformat()[:16]
                 except Exception as e:   # banks limit how often they can be asked: keep what we had

@@ -12,6 +12,7 @@ that couldn't be loaded or checked. Each part is built on its own, so one that f
 """
 import json
 import os
+import re
 import sys
 import urllib.request
 from datetime import date, datetime, timedelta
@@ -80,7 +81,7 @@ def tube_lines(r, today=None):
     groups = {}   # (day, order, what, why, hours) -> stations, so stations with the same news share a line
     for b in blocks(r, "tfl_stations"):
         for row in b.get("rows", []):
-            if row.get("today") in ("no trains", "strike", "reduced service"):   # already in force when the page was built
+            if row.get("today") in ("strike", "reduced service") or re.match(r"no .*trains$", row.get("today") or ""):   # already in force when the page was built
                 to = row.get("today_to") or ""
                 until = " until %s" % (to[11:16] if to[:10] == today.isoformat() else date.fromisoformat(to[:10]).strftime("%a %-d %b")) \
                     if to and (to[:10] > today.isoformat() or to[11:16] < "22:00") else ""
@@ -180,6 +181,8 @@ def homes(r):
 
 def portfolio():
     p = json.load(open("prices.json", encoding="utf-8"))
+    if not p.get("groups") or p["groups"][0].get("day") is None:   # no close to compare with
+        return []
     return ["Portfolio last day: %+.1f%%" % p["groups"][0]["day"]]
 
 
@@ -190,6 +193,9 @@ def problems(r, now=None):
     failed = [b["name"] for b in blocks(r) if b.get("error")]
     if failed:
         out.append("🔧 Couldn't load today: %s" % ", ".join(failed))
+    old = [b["name"] for b in blocks(r) if b.get("kept_from") and (now - datetime.fromisoformat(b["kept_from"])).total_seconds() > 24 * 3600]
+    if old:
+        out.append("🔧 Not refreshed for over a day: %s" % ", ".join(old))
     for b in blocks(r, "watchlist"):
         seen = b.get("updated") and datetime.fromisoformat(b["updated"])
         if seen and (now - seen).total_seconds() > 30 * 3600:

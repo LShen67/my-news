@@ -328,6 +328,8 @@
       .more-btn { display: block; margin: 0 0 -4px auto; padding: 8px 2px; border: 0; background: none;
                   color: var(--accent); font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; }
       .block.open .more-btn { display: none; }
+      .time-on .block .item.extra { display: block; }   /* "I have N min": everything that fits, nothing folded away */
+      .time-on .more-btn { display: none; }
       .ask, .share { display: inline-block; padding: 12px 10px; margin: -12px -10px; }
       .tick { width: 44px; }
       .tick button { width: 32px; height: 32px; }
@@ -513,7 +515,18 @@
     var t = parseIso(s); if (!t) { return ''; }
     var h = Math.round((new Date().getTime() - t) / 3600000);
     if (h < 1) { return 'just now'; } if (h < 24) { return h + ' hr ago'; }
-    var d = Math.round(h / 24); return d === 1 ? 'yesterday' : day(s);
+    var n = new Date(); return t >= new Date(n.getFullYear(), n.getMonth(), n.getDate() - 1).getTime() ? 'yesterday' : day(s);
+  }
+  // The time now in London, written like the times in the report ("2026-12-27T18:30"), so the two can be compared
+  function ukNow() {
+    try { var s = new Date().toLocaleString('sv-SE', { timeZone: 'Europe/London' }); if (/^\d{4}-\d\d-\d\d \d\d:\d\d/.test(s)) { return s.slice(0, 16).replace(' ', 'T'); } } catch (e) {}
+    var d = new Date(), p = function (n) { return (n < 10 ? '0' : '') + n; };
+    return d.getFullYear() + '-' + p(d.getMonth() + 1) + '-' + p(d.getDate()) + 'T' + p(d.getHours()) + ':' + p(d.getMinutes());
+  }
+  function ahead(list, at) {  // the performances that haven't started yet
+    var now = ukNow(), out = [];
+    for (var i = 0; i < (list || []).length; i++) { if ((at ? list[i][at] : list[i]) > now) { out.push(list[i]); } }
+    return out;
   }
   function money(n) { return '£' + String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
   function money2(n) { return '£' + n.toFixed(2).replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
@@ -579,7 +592,11 @@
     if (it.title) { k.push('t:' + it.title.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim()); }
     return k;
   }
-  function isGone(it) { var k = goneKeys(it); for (var i = 0; i < k.length; i++) { if (GONE[k[i]]) { return true; } } return false; }
+  function isGone(it) {
+    var k = goneKeys(it), t = parseIso(it.time);
+    for (var i = 0; i < k.length; i++) { if (GONE[k[i]] && !(k[i].indexOf('t:') === 0 && t && t > GONE[k[i]])) { return true; } }  // same headline, but published after you hid it: a new story
+    return false;
+  }
   function saveGone() {
     try {
       var cut = new Date().getTime() - 30 * 86400000;
@@ -896,10 +913,18 @@
     sec.className = sec.className.replace(/\s*\barea-one\b/g, '') + (area !== 'all' ? ' area-one' : '');
     AREA[sec.getAttribute('data-track')] = area;
     try { sessionStorage.setItem('mynews.area', JSON.stringify(AREA)); } catch (e) {}
+    timeNote(sec);
     if (jump && APP && (window.pageYOffset || 0) > 0) { window.scrollTo(0, 0); }  // in the app: the start of the area, under the screen title
   }
   var TIME = {};  // the "I have N min" choice on each screen, kept until the app is closed
   try { TIME = JSON.parse(sessionStorage.getItem('mynews.time') || '{}') || {}; } catch (e) { TIME = {}; }
+  function timeNote(sec) {  // a line instead of a blank tab when nothing in it is short enough
+    var blocks = childWith(sec, 'blocks'), mins = TIME[sec.getAttribute('data-track')] || 0, none = childWith(sec, 'time-none'), any = false;
+    if (!blocks) { return; }
+    for (var i = 0; i < blocks.childNodes.length; i++) { var k = blocks.childNodes[i]; if (k.nodeType === 1 && !/\b(time-empty|area-off)\b/.test(k.className)) { any = true; } }
+    if (mins && !any && !none) { none = document.createElement('p'); none.className = 'empty time-none'; sec.insertBefore(none, blocks); }
+    if (none) { none.innerHTML = 'Nothing here takes ' + mins + ' minutes or less.'; none.style.display = mins && !any ? '' : 'none'; }
+  }
   function setTime(sec, mins) {
     var nav = childWith(sec, 'time-nav'), blocks = childWith(sec, 'blocks'), i;
     if (!nav || !blocks) { return; }
@@ -924,6 +949,7 @@
     }
     sec.className = sec.className.replace(/\s*\btime-on\b/g, '') + (mins ? ' time-on' : '');
     TIME[sec.getAttribute('data-track')] = mins;
+    timeNote(sec);
     try { sessionStorage.setItem('mynews.time', JSON.stringify(TIME)); } catch (e) {}
   }
   function trackId(base, t) { return t === 'learn' ? base : base + '-' + t; }  // Learn Claude keeps its old ids (learnProgress, upNext)
@@ -943,7 +969,7 @@
       var up = $(trackId('upNext', tracks[t]));
       if (up) {
         up.innerHTML = '<h3>Up next' + (next ? ' · ' + esc(next.box) : '') + '</h3>' +
-          (next ? stepRow(next.s, next.n, next.label, next.ask) : '<p class="note">All ' + total + ' lessons done.' + (tracks[t] === 'learn' ? ' New ones appear in "New to try" below.' : '') + '</p>') +
+          (next ? stepRow(next.s, next.n, next.label, next.ask) : '<p class="note">' + (done < total ? (total - done) + ' left, in the boxes below.' : 'All ' + total + ' lessons done.') + (tracks[t] === 'learn' ? ' New ones appear in "New to try" below.' : '') + '</p>') +
           (SYNC ? '<p class="note">' + (SYNC_STATE === 'bad' ? '' : '✓ ') + 'Synced across your devices (ticks, stories read and hidden, videos) · <span class="sync-msg">' + esc(SYNC_MSG) + '</span> · <button type="button" class="unfold-btn" data-sync="off">Turn off</button></p>'
             : MODERN ? '<p class="note">Keep ticks in step on all your devices: <button type="button" class="unfold-btn" data-sync="on">Turn on sync</button> · or <button type="button" class="unfold-btn" data-progress="1">copy a progress link</button> <b class="sync-msg">' + esc(SYNC_MSG) + '</b></p>'
             : '<p class="note">Move your ticks to another device: <button type="button" class="unfold-btn" data-progress="1">Copy progress link</button></p>');
@@ -1136,7 +1162,7 @@
       var x = list[i], left = Math.round((parseIso(x.date) - t0) / 86400000);
       if (left < 0) { continue; }
       n++;
-      h += '<a ' + (x.link ? 'href="' + esc(x.link) + '" target="_blank" rel="noopener"' : 'href="index.html?screen=' + esc(x.screen || 'news') + '" data-go="' + esc(x.screen || 'news') + '"') + '>' +
+      h += '<a ' + (x.link ? 'href="' + esc(x.link) + '" target="_blank" rel="noopener"' : 'href="' + (!APP && SEC_SCREEN.indexOf(x.screen) >= 0 ? '#sec' + SEC_SCREEN.indexOf(x.screen) : 'index.html?screen=' + esc(x.screen || 'news')) + '" data-go="' + esc(x.screen || 'news') + '"') + '>' +
         '<span class="cu-d">' + day(x.date) + '</span><span>' + esc(x.title) + (x.time ? ', ' + esc(x.time) : '') + (x.note ? '<span class="cu-n">' + esc(x.note) + '</span>' : '') + '</span>' +
         '<span class="cu-in' + (left <= 7 ? ' soon' : '') + '">' + (left === 0 ? 'today' : left === 1 ? 'tomorrow' : left < 60 ? 'in ' + left + ' days' : 'in ' + Math.round(left / 30.4) + ' months') + '</span></a>';
     }
@@ -1163,7 +1189,7 @@
       for (var d = 0; d < of; d++) { dots += '<span class="pl-dot' + (d < got ? ' on' : '') + '"></span>'; }
       if (key !== 'extra') { done += got; }
       return '<tr><td><b>' + label + '</b><span class="etf-name">' + detail + '</span>' + (more ? '<span class="etf-name">' + more + '</span>' : '') + (why ? '<span class="etf-name">' + why + '</span>' : '') + '</td>' +
-        '<td class="num"><button type="button" class="pl-tick" data-plan="' + key + '" data-of="' + of + '" aria-label="Tick ' + label + ' by hand">' + dots + '</button>' +
+        '<td class="num"><button type="button" class="pl-tick" data-plan="' + key + '" data-of="' + of + '" data-got="' + got + '" aria-label="Tick ' + label + ' by hand">' + dots + '</button>' +
         '<span class="etf-name">' + got + ' of ' + of + '</span></td></tr>';
     };
     var R = W.run || {}, S = W.strength || {}, SW = W.swim || {}, X = W.extra || {};
@@ -1255,7 +1281,7 @@
     while (t && !(t.getAttribute && t.getAttribute('data-plan'))) { t = t.parentNode; }
     if (!t || !PLAN) { return; }
     var k = t.getAttribute('data-plan'), of = +t.getAttribute('data-of') || 1, all = planTicks(), w = all[PLAN.week_start] || {}, keep = {};
-    w[k] = ((w[k] || 0) + 1) % (of + 1);
+    w[k] = (+t.getAttribute('data-got') + 1) % (of + 1);   // one more than what shows now, whoever counted it
     keep[PLAN.week_start] = w;   // only the current week is kept
     try { localStorage.setItem('mynews.plan', JSON.stringify(keep)); } catch (err) {}
     if ($('planBox')) { $('planBox').innerHTML = planHtml(PLAN); }
@@ -1280,10 +1306,11 @@
     }
     h += '</h3>' + secBox;
     if (b.error) { return h + '<p class="empty">' + esc(b.error) + '</p></div>'; }
+    if (b.kept_from) { h += '<p class="note">⚠ Couldn\'t be refreshed at the last update: this was read ' + ago(b.kept_from) + '.</p>'; }
     if (b.type === 'swap') {
       h += '<p><span class="figure">' + b.rate.toFixed(2) + '%</span>' +
         '<span class="chg ' + (b.change_day_bp > 0 ? 'up' : b.change_day_bp < 0 ? 'down' : '') + '">' + bp(b.change_day_bp) + ' on the day</span></p>' +
-        '<p class="note">' + day(b.date) + ' close · ' + bp(b.change_month_bp) + ' since ' + day(b.month_start) + '<br>' + (b.years || 2) + '-year point of the <a href="' + esc(b.link) + '" target="_blank" rel="noopener">Bank of England SONIA (OIS) curve</a>, published a day or two after the close.</p>';
+        '<p class="note">' + day(b.date) + ' close · ' + bp(b.change_month_bp) + ' since ' + day(b.month_start) + '<br>' + (b.years || 2) + '-year point of the <a href="' + esc(b.link) + '" target="_blank" rel="noopener">Bank of England SONIA (OIS) curve</a>, published a day or two after the close (not over Christmas and New Year).</p>';
     } else if (b.type === 'economy') {
       h += '<table class="etf">';
       for (var ec = 0; ec < b.rows.length; ec++) {
@@ -1414,6 +1441,7 @@
         for (var ko = 0; ko < kon.length; ko++) { h += krow('', kon[ko].title, kbits(kon[ko]), kon[ko].link, 'kids:' + kon[ko].venue + '|' + kon[ko].title); }
       }
       }
+      kreg = kreg.filter(function (g) { return !GONE['kids:' + g.name]; });   // hidden ones don't use up the visible places
       if (kreg.length && kpart !== 'events') {
         var kshow = b.show_regular || 6;
         h += '<p class="kids-h">🌳 Any day</p>';
@@ -1437,10 +1465,19 @@
       for (var wp = 0; wp < WP.length && wn < 3; wp++) {
         var P = WP[wp], pc = (P.cost || '').split(' at ');
         if (GONE[P.key]) { continue; }
+        var ptm = ahead(P.times), pw = P.when;
+        if (P.times && P.times.length) {   // a show: what is left to see
+          if (!ptm.length) { continue; }
+          for (var pi = 0, pd = '', pl = []; pi < ptm.length; pi++) {
+            var pn = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'][new Date(parseIso(ptm[pi])).getUTCDay()];
+            if (pn !== pd) { pl.push(pn + ' ' + ptm[pi].slice(11, 16)); pd = pn; } else { pl[pl.length - 1] += ', ' + ptm[pi].slice(11, 16); }
+          }
+          pw = pl.join(' · ');
+        }
         wn++;
         h += '<tr><td><a href="' + esc(P.link) + '" target="_blank" rel="noopener"><b>' + esc(P.title) + '</b></a>' +
           '<span class="etf-name">' + esc(P.kind) + (P.where ? ' · ' + esc(P.where) : '') + (P.travel ? ' · ' + esc(P.travel) : '') + '</span>' +
-          (P.when ? '<span class="etf-name">' + esc(P.when) + (P.fit === 'both' ? ' · good for both' : '') + '</span>' : '') + '</td>' +
+          (pw ? '<span class="etf-name">' + esc(pw) + (P.fit === 'both' ? ' · good for both' : '') + '</span>' : '') + '</td>' +
           '<td class="num">' + (pc[0] ? '<b>' + esc(pc[0]) + '</b>' : '') + (pc[1] ? '<span class="etf-name">at ' + esc(pc[1]) + '</span>' : '') + '</td></tr>';
       }
       h += '</table>';
@@ -1464,7 +1501,7 @@
         if (x.long_run && x.fit) { m.push(x.fit === 'both' ? 'good for both' : x.fit === 'older' ? 'older one' : x.fit === 'younger' ? 'younger one' : ''); }
         var PS = x.prices || (x.todaytix ? [x.todaytix] : []), T = PS[0], tt = '';
         if (x.from && !(T && T.low)) { m.push('official price from £' + (x.from % 1 ? x.from.toFixed(2) : x.from)); }
-        var nx = x.next && x.next[0], nt = parseIso(nx);
+        var nx = ahead(x.next)[0], nt = parseIso(nx);
         if (nt && nt - st0 < 14 * 86400000) {
           var nd = new Date(nt), mm = nd.getUTCMinutes();
           m.push('next: ' + (nt - st0 < 86400000 ? 'today' : nt - st0 < 2 * 86400000 ? 'tomorrow' : DOW[nd.getUTCDay()] + ' ' + day(nx)) + (mm % 15 ? '' : ' ' + nx.slice(11, 16)));
@@ -1473,9 +1510,9 @@
         if (x.offer) { m.push('🏷 ' + esc(x.offer)); }
         if (T && T.low) {
           var gp = function (v) { return '£' + (v % 1 ? v.toFixed(2) : v); };
-          var tdl = [], tsel = T.seller || 'TodayTix', toth = [], n4 = T['for'];
-          for (var ti = 0; ti < Math.min(2, T.dates.length); ti++) {
-            var ta = T.dates[ti].at, tdd = new Date(parseIso(ta));
+          var tdl = [], tsel = T.seller || 'TodayTix', toth = [], n4 = T['for'], tdts = ahead(T.dates, 'at'), tleft = T.n_low - (T.dates.length - tdts.length);
+          for (var ti = 0; ti < Math.min(2, tdts.length); ti++) {
+            var ta = tdts[ti].at, tdd = new Date(parseIso(ta));
             tdl.push(DOW[tdd.getUTCDay()] + ' ' + day(ta) + ' ' + ta.slice(11, 16));
           }
           for (var tj = 1; tj < PS.length; tj++) { toth.push(esc(PS[tj].seller) + ' ' + gp(PS[tj].low)); }
@@ -1487,8 +1524,8 @@
             (T.standing && !oltLower ? ' · standing tickets' : '') + '</span>' +
             (CB && !oltLower ? '<span class="meta">💷 Via <a href="' + esc(CB.url) + '" target="_blank" rel="noopener">TopCashback</a>' + (CB.plus ? ' Plus' : '') + ': ' + CB.lo + (CB.hi > CB.lo ? '–' + CB.hi : '') + '% back on ' + esc(tsel) + ', about ' + gp(CB.back_lo) + (CB.back_hi > CB.back_lo ? '–' + gp(CB.back_hi) : '') + ' on ' + n4 + ' tickets</span>' : '') +
             '<span class="meta">' + (oltLower ? 'Other sellers from ' + gp(T.low) + ' at ' + esc(tsel) : '') +
-            (tdl.length ? (oltLower ? ' · ' : '') + 'Cheapest dates at ' + esc(tsel) + ': ' + tdl.join(', ') + (T.n_low > tdl.length ? ' and ' + (T.n_low - tdl.length) + ' more' : '') +
-              ' · <a href="' + esc(T.dates[0].link) + '" target="_blank" rel="noopener">' + (tsel === 'TodayTix' ? 'choose ' + n4 + ' seats' : 'book') + '</a>' : '') +
+            (tdl.length ? (oltLower ? ' · ' : '') + 'Cheapest dates at ' + esc(tsel) + ': ' + tdl.join(', ') + (tleft > tdl.length ? ' and ' + (tleft - tdl.length) + ' more' : '') +
+              ' · <a href="' + esc(tdts[0].link) + '" target="_blank" rel="noopener">' + (tsel === 'TodayTix' ? 'choose ' + n4 + ' seats' : 'book') + '</a>' : '') +
             (toth.length ? ' · also ' + toth.join(', ') : '') + '</span>';
         }
         if (x.sale) { tt += '<span class="meta">🏷 <a href="' + esc(x.sale.url) + '" target="_blank" rel="noopener">' + esc(x.sale.name) + '</a>' + (x.sale.note ? ': ' + esc(x.sale.note.charAt(0).toLowerCase() + x.sale.note.slice(1)) : '') + '</span>'; }
@@ -1554,6 +1591,7 @@
       if (mshown > 4) { h += '</details>'; }
       if (!mshown) { h += '<p class="empty">No family events found right now.</p>'; }
       h += '<p class="kids-h">🏛 Museums kids love</p>';
+      mus = mus.filter(function (g) { return !GONE['kids:museum:' + g.name]; });
       for (var mm = 0; mm < mus.length; mm++) {
         if (mm === 4) { h += '<details class="kids-more"><summary>Show ' + (mus.length - 4) + ' more ▾</summary>'; }
         var M = mus[mm], mb = [mtrip(M)];
@@ -1562,7 +1600,7 @@
         if (!M.events_checked && M.note) { mb.push(esc(M.note)); }
         h += mrow('kids:museum:' + M.name, '', M.name, mb, M.link);
       }
-      if (mus.length > 8) { h += '</details>'; }
+      if (mus.length > 4) { h += '</details>'; }
       if (b.failed && b.failed.length) { h += '<p class="note">Couldn\'t check today: ' + esc(b.failed.join(', ')) + '.</p>'; }
       h += '<p class="note">Museums you can reach within ' + (b.max_travel || 60) + ' minutes by any transport: the quickest trip from TfL\'s Journey Planner for a Saturday 10am start (Powered by TfL Open Data), or walking when that\'s quicker. Family events from Tate, the Science Museum, the V&amp;A, Young V&amp;A and the Horniman, checked daily where robots.txt allows. Other museums\' events aren\'t checked (their sites don\'t allow automated checks, or load their listings only in a browser): tap a museum for its own what\'s on. Art Pass offers from <a href="https://www.artfund.org/explore/museums-and-galleries" target="_blank" rel="noopener">Art Fund</a>, refreshed daily; Plus Kids gives your children the same benefits. Swipe a row left to hide it.</p>';
     } else if (b.type === 'tfl_stations') {
@@ -1856,7 +1894,8 @@
       if (AL) {
         h += '<p class="kids-h"><span class="new">ALERT</span> ' + esc(AL.label) + ' would save ' + gbp0(AL.net) + ' a year' + (AL.exit_now ? ' after ' + gbp0(AL.exit_now) + ' exit fees' : '') + '</p>';
       } else if (ED.length) {
-        h += '<p class="kids-h">✓ Nothing cheaper today: the best deal on your usage costs ' + gbp0(ED[0].diff) + ' a year more</p>';
+        h += '<p class="kids-h">✓ ' + (ED[0].diff < 0 ? 'Not worth switching yet: the best deal is ' + gbp0(-ED[0].diff) + ' a year cheaper before exit fees' :
+          'Nothing cheaper today: the best deal on your usage costs ' + gbp0(ED[0].diff) + ' a year more') + '</p>';
       }
       if (b.window_open) { h += '<p class="note"><b>Your fix ends ' + dshort(EC.ends) + ': you can switch now with no exit fee.</b></p>'; }
       if (b.ended) { h += '<p class="note"><b>Your fix ended ' + dshort(EC.ends) + '. Put your new tariff in report_config.json so the comparison stays right.</b></p>'; }
@@ -1971,9 +2010,10 @@
       var TD = b.rows || [], tdr = [], TDOW = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
       var p2 = function (v) { return '£' + (v % 1 ? v.toFixed(2) : v); };
       for (var tq = 0; tq < TD.length; tq++) {
-        var D2 = TD[tq], dl = [], oth = [];
-        for (var tz = 0; tz < Math.min(2, D2.dates.length); tz++) {
-          var za = D2.dates[tz].at, zd = new Date(parseIso(za));
+        var D2 = TD[tq], dl = [], oth = [], ddts = ahead(D2.dates, 'at'), dleft = D2.n_low - (D2.dates.length - ddts.length);
+        if (D2.dates.length && !ddts.length && dleft < 1) { continue; }   // that price was for performances that are over
+        for (var tz = 0; tz < Math.min(2, ddts.length); tz++) {
+          var za = ddts[tz].at, zd = new Date(parseIso(za));
           dl.push(TDOW[zd.getUTCDay()] + ' ' + day(za) + ' ' + za.slice(11, 16));
         }
         for (var to = 0; to < (D2.others || []).length; to++) { oth.push(esc(D2.others[to].seller) + ' ' + p2(D2.others[to].low)); }
@@ -1984,9 +2024,9 @@
           '<span class="etf-name">Best price <b>' + p2(bestEach) + '</b> at ' + esc(bestSeller) + ' · Official price ' + (D2.olt ? '<b>' + p2(D2.olt) + '</b>' : 'not listed') + (D2.standing && !oltLow ? ' · standing tickets' : '') + '</span>' +
           (CB2 && !oltLow ? '<span class="etf-name">💷 TopCashback' + (CB2.plus ? ' Plus' : '') + ' ' + CB2.lo + (CB2.hi > CB2.lo ? '–' + CB2.hi : '') + '% back: about ' + p2(CB2.back_lo) + (CB2.back_hi > CB2.back_lo ? '–' + p2(CB2.back_hi) : '') + ' on ' + n4 + '</span>' : '') +
           (AC ? '<span class="etf-name">💷 With TopCashback, ' + esc(AC.seller) + ' works out cheapest: ' + p2(AC.low) + ' each, about ' + p2(AC.each) + ' after cashback</span>' : '') +
-          '<span class="etf-name">' + (dl.length ? 'Cheapest dates: ' + dl.join(', ') + (D2.n_low > dl.length ? ' +' + (D2.n_low - dl.length) + ' more' : '') : '') +
-          (D2.dates.length ? (dl.length ? ' · ' : '') + '<a href="' + esc(D2.dates[0].link) + '" target="_blank" rel="noopener">' + (seller === 'TodayTix' ? 'choose ' + n4 + ' seats' : 'book at ' + esc(seller)) + '</a>' : '') +
-          (oth.length ? (dl.length || D2.dates.length ? ' · ' : '') + 'also ' + oth.join(', ') : '') + '</span>' +
+          '<span class="etf-name">' + (dl.length ? 'Cheapest dates: ' + dl.join(', ') + (dleft > dl.length ? ' +' + (dleft - dl.length) + ' more' : '') : '') +
+          (ddts.length ? (dl.length ? ' · ' : '') + '<a href="' + esc(ddts[0].link) + '" target="_blank" rel="noopener">' + (seller === 'TodayTix' ? 'choose ' + n4 + ' seats' : 'book at ' + esc(seller)) + '</a>' : '') +
+          (oth.length ? (dl.length ? ' · ' : '') + 'also ' + oth.join(', ') : '') + '</span>' +
           (D2.sale ? '<span class="etf-name">🏷 <a href="' + esc(D2.sale.url) + '" target="_blank" rel="noopener">' + esc(D2.sale.name) + '</a>' + (D2.sale.note ? ': ' + esc(D2.sale.note.charAt(0).toLowerCase() + D2.sale.note.slice(1)) : '') + '</span>' : '') + '</td>' +
           '<td class="num"><b>' + p2(Math.round(bestEach * n4 * 100) / 100) + '</b><span class="etf-name">for ' + n4 + '</span>' +
           (D2.saving && !oltLow ? '<span class="etf-name down">save ' + p2(D2.saving_total) + '</span>' : '') + '</td></tr>');
@@ -2036,14 +2076,14 @@
         h += '<div class="item"><span class="title">' + (isHit ? '<span class="new">TARGET HIT</span>' : '') + esc(x.name) + '</span><span class="meta">' + goal;
         if (isHit) { o = x.hits[0]; }
         if (o && o.price !== null && o.price !== undefined) {
-          h += ' · ' + (isHit ? 'now ' : 'now ') + '<b>£' + o.price.toFixed(2) + '</b>' + (o.was ? ' (was £' + o.was.toFixed(2) + ')' : '') +
+          h += ' · now <b>' + money2(o.price) + '</b>' + (o.was ? ' (was ' + money2(o.was) + ')' : '') +
             ' at <a href="' + esc(o.link) + '" target="_blank" rel="noopener">' + esc(o.retailer) + '</a> · ' + esc(o.delivery) + (/ for \d+ people|checked \d/.test(o.detail || '') ? ' · ' + esc(o.detail) : '');
         } else if (o && o.detail) {
           h += ' · ' + esc(o.retailer) + ': ' + esc(o.detail);
         }
         if (x.low !== undefined && x.low !== null && o && o.price) {
-          h += ' · lowest seen £' + x.low.toFixed(2) + ' (' + day(x.low_date) + ')' +
-            (x.week_change ? ' · ' + (x.week_change < 0 ? '▼ £' + (-x.week_change).toFixed(2) : '▲ £' + x.week_change.toFixed(2)) + ' this week' : '');
+          h += ' · lowest seen ' + money2(x.low) + ' (' + day(x.low_date) + ')' +
+            (x.week_change ? ' · ' + (x.week_change < 0 ? '▼ ' + money2(-x.week_change) : '▲ ' + money2(x.week_change)) + ' this week' : '');
         }
         if (x.more) { h += ' · ' + esc(x.more); }
         for (var al = 0; al < (x.alerts || []).length; al++) {
@@ -2056,10 +2096,10 @@
           h += ' · offers now: ' + ol.join('; ');
         }
         if (x.blocked && x.blocked.length) {
-          h += ' · ' + esc(x.blocked.join(', ')) + ' blocks automatic checks · <a href="' + esc(x.link || '') + '" target="_blank" rel="noopener">Open product</a>';
+          h += ' · ' + esc(x.blocked.join(', ')) + (x.blocked.length > 1 ? ' block' : ' blocks') + ' automatic checks' + (x.link ? ' · <a href="' + esc(x.link) + '" target="_blank" rel="noopener">Open product</a>' : '');
         }
         if (x.last && x.last.price && !(o && o.price)) {
-          h += ' · last known <b>£' + x.last.price.toFixed(2) + '</b>' + (x.last.retailer ? ' at <a href="' + esc(x.last.link) + '" target="_blank" rel="noopener">' + esc(x.last.retailer) + '</a>' : '') + ' on ' + day(x.last.date) + ', couldn\'t check since';
+          h += ' · last known <b>' + money2(x.last.price) + '</b>' + (x.last.retailer ? ' at <a href="' + esc(x.last.link) + '" target="_blank" rel="noopener">' + esc(x.last.retailer) + '</a>' : '') + (x.last.date === ukNow().slice(0, 10) ? ' earlier today, couldn\'t check just now' : ' on ' + day(x.last.date) + ', couldn\'t check since');
         } else if (x.errors && x.errors.length && !(o && o.price)) { h += ' · couldn\'t check today'; }
         if (x.note) { h += ' <details class="info"><summary aria-label="More about this watch">ⓘ</summary>' + esc(x.note) + '</details>'; }
         h += '</span></div>';
@@ -2282,7 +2322,7 @@
   }
   function maybeRebuild(force) {
     var now = new Date().getTime(), tok = buildToken();
-    if (!MODERN || VIEW_DATE || !tok || !staleNews() || (!force && now - BUILD_ASKED < 20 * 60 * 1000)) { return; }
+    if (!MODERN || VIEW_DATE || !tok || NET === 'wait' || !staleNews() || (!force && now - BUILD_ASKED < 20 * 60 * 1000)) { return; }
     BUILD_ASKED = now;
     try { localStorage.setItem('mynews.buildasked', String(now)); } catch (e) {}
     var x = new XMLHttpRequest();
@@ -2329,6 +2369,12 @@
         MODERN && !buildToken() && staleNews() ? ' · <a href="#" data-autobuild="1">turn on auto-update</a>' : '');
   }
   if (window.addEventListener) {
+    window.addEventListener('storage', function (e) {  // another window of the same browser saved something: use it, or the next save here would undo it
+      var v = {};
+      try { v = JSON.parse(e.newValue || '{}') || {}; } catch (x) { return; }
+      if (e.key === 'mynews.learned') { LEARNED = v; } else if (e.key === 'mynews.unlearned') { UNLEARNED = v; } else if (e.key === 'mynews.read') { READ = v; }
+      else if (e.key === 'mynews.hidden') { GONE = v; } else if (e.key === 'mynews.unhidden') { UNGONE = v; } else if (e.key === 'mynews.watched') { WATCHED = v; }
+    });
     window.addEventListener('hashchange', function () {
       var m = /#learned=([0-9a-z.]*)/.exec(location.hash || '');
       if (!m || !SHOWN) { return; }
@@ -2478,13 +2524,14 @@
       health('report', hoursOld(data.updated) > 26 ? 'News not refreshed since ' + day(data.updated) : '');
       health('failed', failed.length ? 'Couldn\'t load today: ' + failed.join(', ') : '');
       health('kept', data.kept && data.kept.length ? 'Some stories are from an earlier update (a news source was busy): ' + data.kept.join(', ') : '');
-      health('swap', swap && hoursOld(swap.date) > 24 * 6 ? 'Swap rate is from ' + day(swap.date) : '');
+      var xmas = swap && /-12-(1[5-9]|[23]\d)$/.test(swap.date) && ukNow().slice(0, 10) <= (+swap.date.slice(0, 4) + 1) + '-01-07';
+      health('swap', swap && !xmas && hoursOld(swap.date) > 24 * 6 ? 'Swap rate is from ' + day(swap.date) : '');
       if (watch && hoursOld(watch.updated) > 30) { health('watch', 'Price last checked ' + day(watch.updated)); } else { health('watch', ''); }
     }
     var bf = data.briefing, bb = $('briefing');
     var bfAge = bf && parseIso(bf.date);  // an old briefing (the AI has been unavailable for days) is hidden, not shown as today's
     if (bf && bf.bullets && bf.bullets.length && bfAge && new Date().getTime() - bfAge < 2.5 * 86400000) {
-      var bl2 = '', bfToday = bf.date === new Date().toISOString().slice(0, 10);
+      var bl2 = '', bfToday = bf.date === ukNow().slice(0, 10);
       for (var bi = 0; bi < bf.bullets.length; bi++) { bl2 += '<li>' + esc(bf.bullets[bi]) + '</li>'; }
       bb.innerHTML = '<h3>' + (bfToday ? 'Today' : esc(day(bf.date))) + ' in 60 seconds</h3><ul>' + bl2 + '</ul><p class="ai-note">' +
         (bf.by === 'headlines' ? 'the day\'s most-covered headlines, no AI involved' :
@@ -2505,14 +2552,16 @@
     // Health first (from Garmin: HRV, training readiness, VO2 max), then the portfolio; each opens its tab
     var hv = sleepB && sleepB.hrv, rd = hsB && hsB.readiness, vo = hsB && hsB.vo2;
     var hvCls = hv && hv.status ? (/^balanced$/i.test(hv.status) ? 'down' : /low|poor/i.test(hv.status) ? 'up' : '') : '';
+    var aged = function (d) { return d && parseIso(d) < parseIso(ukNow().slice(0, 10)) - 86400000 ? ' · ' + day(d) : ''; };   // from before last night: say so
     $('glance').innerHTML =
-      (hv && hv.last ? glanceCard('glHrv', healthSec, hv.last + ' ms', 'HRV' + (hv.status ? ' · ' + esc(hv.status) : ''), hvCls) : '') +
+      (hv && hv.last ? glanceCard('glHrv', healthSec, hv.last + ' ms', 'HRV' + (hv.status ? ' · ' + esc(hv.status) : '') + aged(hv.date), hvCls) : '') +
       (rd ? glanceCard('glReady', healthSec, String(rd.score), 'Training readiness' + (rd.level ? ' · ' + esc(rd.level) : '')) :
-        sleepB && sleepB.score ? glanceCard('glReady', healthSec, String(sleepB.score), 'Sleep score · readiness n/a') : '') +
+        sleepB && sleepB.score ? glanceCard('glReady', healthSec, String(sleepB.score), 'Sleep score' + (aged(sleepB.date) || ' · readiness n/a')) : '') +
       (vo ? glanceCard('glVo2', healthSec, String(vo.value), 'VO2 max' + (vo.change ? ' · ' + (vo.change > 0 ? '+' : '') + vo.change : '')) : '') +
       (lockedN ? '' : glanceCard('glPf', moneySec || '#', '…', 'Portfolio today'));
     var wb = $('watchBadge');  // app tab: how many price alerts hit their target
     if (wb) { wb.innerHTML = hits ? String(hits) : ''; wb.style.display = hits ? '' : 'none'; }
+    if (LAST_PRICES && !lockedN) { try { showPrices(LAST_PRICES); } catch (e) {} }   // a redraw empties the prices box: fill it again
     weather();
     newsBadge();
     statusLine();
@@ -2842,9 +2891,9 @@
       for (d = 0; d < (b.attention || []).length; d++) { out.push({ t: b.attention[d], to: to }); }
       if (b.type === 'energy_deals' && b.current) {
         best = null;
-        for (d = 0; d < (b.deals || []).length; d++) { if (b.deals[d].net >= (b.alert_saving || 50) && (!best || b.deals[d].net > best.net)) { best = b.deals[d]; } }
+        for (d = 0; d < (b.deals || []).length; d++) { if (b.deals[d].net >= (b.threshold || 50) && (!best || b.deals[d].net > best.net)) { best = b.deals[d]; } }
         if (best) { out.push({ t: 'Cheaper energy: ' + best.label + ' saves about £' + Math.round(best.net) + ' a year after exit fees', to: to }); }
-        else if (b.current.ends && days(b.current.ends) <= 49) { out.push({ t: 'Your energy fix ends ' + day(b.current.ends) + ': you can switch now with no exit fee', to: to }); }
+        else if (b.current.ends && !b.ended && days(b.current.ends) >= 0 && days(b.current.ends) <= 49) { out.push({ t: 'Your energy fix ends ' + day(b.current.ends) + ': you can switch now with no exit fee', to: to }); }
       }
       if (b.type === 'bestbuys' && b.top_rise && days(b.top_rise.since) > -3) {
         out.push({ t: 'New best easy-access rate: ' + b.top_rise.rate.toFixed(2) + '% (' + b.top_rise.bank + '), up from ' + b.top_rise.was.toFixed(2) + '%', to: to });
@@ -2902,8 +2951,9 @@
     if (!VIEW_DATE) { health('prices', hoursOld(data.updated) > 14 ? 'Prices not refreshed since ' + day(data.updated) : ''); }
     if (data.groups && data.groups.length && $('glPf')) {
       var d0 = data.groups[0].day, dd = data.day_date, known = d0 !== null && d0 !== undefined;
+      if (known && Math.abs(d0) < 0.05) { d0 = 0; }   // not a red "-0.0%"
       $('glPf').innerHTML = '<b class="' + (d0 > 0 ? 'down' : d0 < 0 ? 'up' : '') + '">' + (known ? (d0 > 0 ? '+' : '') + d0.toFixed(1) + '%' : '–') + '</b><span>Portfolio' +
-        (!dd || dd === new Date().toISOString().slice(0, 10) ? ' today' : ', ' + day(dd)) + '</span>';
+        (!dd || dd === ukNow().slice(0, 10) ? ' today' : ', ' + day(dd)) + '</span>';
     }
     if (!box) { return; }
     var since = data.since_date ? day(data.since_date) : 'start';
@@ -2939,8 +2989,8 @@
     }
     mv.sort(function (a, b) { return b.change_pct - a.change_pct; });
     var ups = [], downs = [];
-    for (var u = 0; u < mv.length && ups.length < 2; u++) { if (mv[u].change_pct > 0) { ups.push(mv[u]); } }
-    for (var dn = mv.length - 1; dn >= 0 && downs.length < 2; dn--) { if (mv[dn].change_pct < 0) { downs.push(mv[dn]); } }
+    for (var u = 0; u < mv.length && ups.length < 2; u++) { if (mv[u].change_pct >= 0.05) { ups.push(mv[u]); } }
+    for (var dn = mv.length - 1; dn >= 0 && downs.length < 2; dn--) { if (mv[dn].change_pct <= -0.05) { downs.push(mv[dn]); } }
     function shortFund(n) { return n.replace(/ (?:[A-Z] )?(?:Acc|Inc|Dist)$/, ''); }
     if (ups.length || downs.length) {
       var mvh = [];
@@ -3170,9 +3220,9 @@
       if (xhr.readyState !== 4 || xhr.status !== 200) { return; }
       var dates = [], prev = '', h = '';
       try { dates = JSON.parse(xhr.responseText).dates || []; } catch (e) { return; }
-      var ref = VIEW_DATE || dates[dates.length - 1] || '';
+      var ref = VIEW_DATE || dates[dates.length - 1] || '', yday = new Date(parseIso(ukNow().slice(0, 10)) - 86400000).toISOString().slice(0, 10);
       for (var i = 0; i < dates.length; i++) { if (dates[i] < ref) { prev = dates[i]; } }
-      if (prev) { h += '<a href="?date=' + prev + '">← ' + (VIEW_DATE ? day(prev) : 'Yesterday\'s news') + '</a>'; }
+      if (prev) { h += '<a href="?date=' + prev + '">← ' + (!VIEW_DATE && prev === yday ? 'Yesterday\'s news' : day(prev)) + '</a>'; }
       if (VIEW_DATE) { h += '<a href="index.html">Back to today →</a>'; }
       $('dayNav').innerHTML = h;
     };
@@ -3207,6 +3257,7 @@
         withPrivate(d, false, function (full) {
           NET = 'ok';
           var locked = SEALED && full === d;
+          if (locked && SHOWN && !SHOWN_LOCKED && savedKey()) { NET = 'fail'; statusLine(); return; }   // the private file didn't come: keep what is on the screen
           if (SHOWN && SHOWN.updated === d.updated && locked === SHOWN_LOCKED) { statusLine(); } else {  // newer news: redraw, keeping your place
             var y = window.pageYOffset || 0, had = !!SHOWN;
             try { show(full); } catch (e) {}
@@ -3215,10 +3266,11 @@
             if (had) { window.scrollTo(0, y); }
           }
           loadPrices();
+          if (!VIEW_DATE) { SEARCH_DAYS = null; dayNav(); maybeRebuild(); }   // only now is it known how old the news really is
         });
         return;
       }
-      if (SHOWN) { NET = 'fail'; statusLine(); } else { $('updated').innerHTML = 'Report unavailable. Trying again soon.'; }
+      if (SHOWN) { NET = 'fail'; statusLine(); } else { $('updated').innerHTML = 'Report unavailable. Trying again soon.'; setTimeout(function () { if (!SHOWN) { refresh(0); } }, 30000); }
     };
     xhr.send();
   }
@@ -3226,7 +3278,7 @@
   // Every refresh goes through here. maxAge 0: now (↻, tapping the date line, the connection coming back);
   // otherwise only if the last try is older than that (back in the app: 10 minutes; on screen: every 30 minutes)
   function refresh(maxAge) {
-    if (LOADING || (maxAge && (VIEW_DATE || !SHOWN || new Date().getTime() - LAST_TRY < maxAge))) { return; }
+    if (LOADING || (maxAge && SHOWN && (VIEW_DATE || new Date().getTime() - LAST_TRY < maxAge))) { return; }
     load();
   }
   // Pull down from the top of a screen to fetch the latest news (the installed app has no browser refresh)
@@ -3282,7 +3334,7 @@
       if (document.visibilityState === 'visible') { if (NEW_PAGE) { location.reload(); return; } refresh(10 * 60 * 1000); syncNow(); maybeRebuild(); checkPage(); }
     });
     window.addEventListener('pageshow', function (e) { if (e.persisted) { refresh(10 * 60 * 1000); } });
-    window.addEventListener('online', function () { if (NET === 'fail') { refresh(0); } syncNow(); });
+    window.addEventListener('online', function () { if (!VIEW_DATE) { refresh(0); } syncNow(); });   // offline, sw.js answers with the saved copy, so it may look fine
     window.addEventListener('pagehide', syncLeaving);
     setInterval(function () {  // two devices open side by side: look once a minute for what the other one did
       if (SYNC && SYNC_STATE !== 'bad' && document.visibilityState === 'visible' && new Date().getTime() - SYNC_TRIED > 55000) { syncNow(); }
@@ -3325,6 +3377,7 @@
           for (var i = 0, unow = new Date().getTime(); i < lastGone.keys.length; i++) { delete GONE[lastGone.keys[i]]; UNGONE[lastGone.keys[i]] = unow; }
           saveGone();
           newsBadge();
+          if (!$('report').contains(lastGone.parent)) { lastGone = null; bar.style.display = 'none'; syncRedraw(); return; }   // the page was redrawn meanwhile
           lastGone.parent.insertBefore(lastGone.el, lastGone.next);
           lastGone.el.className = lastGone.el.className.replace(/\s*\b(gone|swiping)\b/g, '') + ' back';
           lastGone.el.style.transform = ''; lastGone.el.style.opacity = '';
@@ -3517,7 +3570,7 @@
     if (SEARCH_DAYS) { cb(SEARCH_DAYS); return; }
     getJSON('archive/index.json', function (ix) {
       var dates = (ix && ix.dates) || [], got = [], left = dates.length + 1;
-      function done() { left--; if (left === 0) { SEARCH_DAYS = got; cb(got); } }
+      function done() { left--; if (left === 0) { SEARCH_DAYS = got.length ? got : null; cb(got); } }
       function take(date) { return function (r) { if (!r) { done(); return; } withPrivate(r, false, function (full) { got.push({ date: date, r: full }); done(); }); }; }
       getJSON('report.json', take('today'), true);
       for (var i = 0; i < dates.length; i++) {

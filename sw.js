@@ -7,6 +7,7 @@ var CACHE = 'my-news-v1';
 self.addEventListener('install', function (e) { self.skipWaiting(); });
 self.addEventListener('activate', function (e) { e.waitUntil(self.clients.claim()); });
 function keyOf(url) {  // ignore cache-busting ?t=… and app screens (?screen=, ?app=), but keep ?date= pages apart
+  url = url.split('#')[0];   // a section's link (#sec4) is the same page
   if (/[?&]date=/.test(url)) { return url.replace(/[?&]t=\d+/, ''); }
   return url.split('?')[0].replace(/\/index\.html$/, '/');   // the same page by either name (the installed app opens index.html)
 }
@@ -33,7 +34,8 @@ self.addEventListener('fetch', function (e) {
   var key = keyOf(req.url);
   if (req.mode === 'navigate') {
     // copies are made as soon as the network answers, before anything reads the response
-    var net = fetch(req).then(function (res) { return { res: res, keep: res.clone(), cmp: res.clone() }; });
+    // no-cache: ask the server, or the browser's own 10-minute copy could put an old page back over a new one
+    var net = fetch(req, { cache: 'no-cache' }).then(function (res) { return { res: res, keep: res.clone(), cmp: res.clone() }; });
     e.respondWith(caches.match(key).then(function (hit) {
       return hit || net.then(function (n) { return n.res; }).catch(function () {
         return caches.match(self.registration.scope).then(function (h) { return h || Response.error(); });
