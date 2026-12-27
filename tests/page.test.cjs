@@ -77,6 +77,26 @@ test('seen on four days, then folded; what is new or changed comes back', async 
   await tap(); assert.match(await box('News'), /A BBC.*Show less ▴/); await tap(); assert.doesNotMatch(await box('News'), /A BBC/);
   month = '2026-11'; await open(24); assert.match(await box('Crime'), /9 crimes in Nov 2026/, 'a new month is news again');
 });
+test('two devices share the days', async (p, ctx) => {
+  const F = 'my-news-learned.json'; let gist = '{}', saves = 0;
+  const route = async (c) => { await c.route('https://api.github.com/**', (r) => {
+    if (r.request().method() === 'PATCH') { saves++; gist = JSON.parse(r.request().postData()).files[F].content; return r.fulfill(json({})); }
+    return r.fulfill(json({ files: { [F]: { content: gist } } })); }); };
+  const other = await ctx.browser().newContext({ viewport: { width: 412, height: 6000 }, timezoneId: 'Europe/London', serviceWorkers: 'block' });
+  await other.route('**/*', (r) => { const u = new URL(r.request().url()); return u.pathname === '/index.html' ? r.fulfill({ contentType: 'text/html', body: fs.readFileSync(path.join(HERE, 'index.html')) }) : u.pathname === '/report.json' ? r.fulfill(json(report())) : r.fulfill({ status: 404, body: '' }); });
+  await route(ctx); await route(other);
+  const phone = await ctx.newPage(), pad = await other.newPage(); await phone.setViewportSize({ width: 412, height: 6000 });
+  for (const q of [phone, pad]) { q.on('pageerror', (e) => assert.fail(e.message)); await q.addInitScript(() => localStorage.setItem('mynews.sync', '{"token":"t","gist":"g"}')); }
+  const send = async (q) => { await q.evaluate(() => { document.dispatchEvent(new Event('visibilitychange')); }); await q.waitForTimeout(250); };
+  const on = async (q, d) => { await q.clock.setFixedTime(new Date('2026-12-' + d + 'T09:00:00Z')); await q.goto('https://news.test/index.html'); await q.waitForTimeout(1350); await send(q); };
+  const folded = (q) => q.evaluate(() => !!document.querySelector('.block[data-box="Home values"] .seen-old'));
+  await on(phone, 20); await on(pad, 20); await on(pad, 21); await on(phone, 22); assert.strictEqual(await folded(phone), false);
+  await on(phone, 23); assert.strictEqual(await folded(phone), false, 'three days before today: the same day on both counts once');
+  await on(phone, 24); await on(pad, 24); assert.deepStrictEqual([await folded(phone), await folded(pad)], [true, true], 'the other device has never shown it on four days');
+  assert.doesNotMatch(JSON.stringify(JSON.parse(gist).seen), /example|Flat|News|kids|box/); assert.ok(Object.keys(JSON.parse(gist).seen).length > 3);
+  const n = saves; await send(phone); await send(pad); await send(phone); assert.strictEqual(saves, n, 'nothing new: nothing sent');
+  await other.close();
+});
 test('not looked at, not folded', async (p, ctx) => {
   const q = await ctx.newPage(); await q.setViewportSize({ width: 412, height: 60 });
   for (const d of [20, 21, 22, 23, 24]) { await q.clock.setFixedTime(new Date('2026-12-' + d + 'T09:00:00Z')); await q.goto('https://news.test/index.html'); await q.waitForTimeout(1200); }

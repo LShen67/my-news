@@ -699,7 +699,7 @@
     }
     return ch;
   }
-  function syncState() { return JSON.stringify({ on: LEARNED, off: UNLEARNED, read: READ, gone: GONE, ungone: UNGONE, watched: WATCHED }); }
+  function syncState() { return JSON.stringify({ on: LEARNED, off: UNLEARNED, read: READ, gone: GONE, ungone: UNGONE, watched: WATCHED, seen: seenShared(seenLoad()) }); }
   function syncSoon() { if (SYNC) { clearTimeout(SYNC_TIMER); SYNC_TIMER = setTimeout(syncNow, 1500); } }
   function syncLeaving() { if (SYNC_TIMER) { syncNow(); } }  // the app is being left: send what is waiting now, a sleeping app sends nothing
   function syncNow() {
@@ -746,10 +746,11 @@
           localStorage.setItem('mynews.read', JSON.stringify(READ)); localStorage.setItem('mynews.watched', JSON.stringify(WATCHED));
           localStorage.setItem('mynews.hidden', JSON.stringify(GONE)); localStorage.setItem('mynews.unhidden', JSON.stringify(UNGONE));
         } catch (e) {}
-        syncRedraw();
       }
+      var rseen = mergeSeen(remote.seen || {});   // days things were seen (foldSeen)
+      if (more || rseen[0]) { syncRedraw(); }
       var t = new Date(), hm = t.getHours() + ':' + (t.getMinutes() < 10 ? '0' : '') + t.getMinutes();
-      if (sameMap(LEARNED, ron) && sameMap(UNLEARNED, roff) && sameMap(READ, rread) && sameMap(GONE, rgone) && sameMap(UNGONE, rungone) && sameMap(WATCHED, rwatched)) { return done('synced ' + hm, 'ok'); }
+      if (sameMap(LEARNED, ron) && sameMap(UNLEARNED, roff) && sameMap(READ, rread) && sameMap(GONE, rgone) && sameMap(UNGONE, rungone) && sameMap(WATCHED, rwatched) && !rseen[1]) { return done('synced ' + hm, 'ok'); }
       var files = {}; files[SYNC_FILE] = { content: syncState() };
       gh('PATCH', '/gists/' + SYNC.gist, { files: files }, function (err2) { if (err2) { failed(err2); } else { done('synced ' + hm, 'ok'); } });
     });
@@ -1286,7 +1287,8 @@
   }
   // New things stay in sight for four days, then fold away: a story, home, show or event (each row), or a whole box whose figures
   // change rarely. A day counts when it was really on the screen for a second. What changes (a new price, a new figure) counts as
-  // new again. Kept on this device: {key: [days seen, last day, day it first appeared, 1 if it was there from the start]}
+  // new again. Kept on this device, and shared by sync: {code: [days it was seen (the first four), day it first appeared here,
+  // 1 if it was there from the start]}. The code is a short number made from the key, so no address or title is in it.
   var SEEN_DAYS = 4, SEEN_IO = null;
   function seenBox(b) {   // boxes that fold as a whole, with the figures that make them new again
     var sig = b.type === 'crime' ? [b.month] :
@@ -1298,14 +1300,58 @@
       b.type === 'energy_deals' ? (b.deals || []).slice(0, 3).map(function (d) { return [d.label, Math.round((d.net || 0) / 25)]; }) : null;
     return sig ? ' data-seen-box="' + esc('box:' + b.name + ':' + linkCode(JSON.stringify(sig))) + '"' : '';
   }
-  function seenLoad() { var v = null; try { v = JSON.parse(localStorage.getItem('mynews.seen') || 'null'); } catch (e) {} return v || {}; }
+  var SEEN_KEEP = 120;   // days after which what was seen is forgotten
+  function dayNo() { return Math.round(Date.parse(ukNow().slice(0, 10)) / 86400000); }
+  function seenLoad() {
+    var v = null, out = {}, k;
+    try { v = JSON.parse(localStorage.getItem('mynews.seen') || 'null'); } catch (e) {}
+    for (k in v || {}) {
+      if (!Object.prototype.hasOwnProperty.call(v, k)) { continue; }
+      if (typeof v[k][0] === 'number') {   // as kept on the first day of this rule
+        out[k.charAt(0) === '#' ? k : linkCode(k)] = [v[k][1] ? [Math.round(Date.parse(v[k][1]) / 86400000)] : [], Math.round(Date.parse(v[k][2]) / 86400000), v[k][3]];
+      } else { out[k] = v[k]; }
+    }
+    return out;
+  }
+  function seenOld(x, today) {   // seen on four days before today: nothing goes in the middle of a day
+    for (var i = 0, n = 0; x && i < x[0].length; i++) { if (x[0][i] < today) { n++; } }
+    return n >= SEEN_DAYS;
+  }
+  function seenShared(v) {   // what sync shares: only the days
+    var out = {}, cut = dayNo() - SEEN_KEEP;
+    for (var k in v) { if (Object.prototype.hasOwnProperty.call(v, k) && k.charAt(0) !== '#' && v[k][0].length && v[k][0][v[k][0].length - 1] >= cut) { out[k] = v[k][0]; } }
+    return out;
+  }
+  function seenDays(a, b) {   // the first four different days of both, so every device comes to the same answer
+    var all = a.concat(b).filter(function (d) { return typeof d === 'number'; }).sort(function (x, y) { return x - y; });
+    return all.filter(function (d, i) { return !i || d !== all[i - 1]; }).slice(0, SEEN_DAYS);
+  }
+  function mergeSeen(remote) {   // -> [is something folded that wasn't, does the shared record miss something]
+    var v = seenLoad(), today = dayNo(), cut = today - SEEN_KEEP, folds = false, ch = false, k;
+    for (k in remote) {
+      if (!Object.prototype.hasOwnProperty.call(remote, k) || k.charAt(0) === '#' || !(remote[k] instanceof Array)) { continue; }
+      var days = seenDays(remote[k], []), x = v[k];
+      if (!days.length || days[days.length - 1] < cut) { continue; }
+      var both = seenDays(x ? x[0] : [], days);
+      if (x && both.join() === x[0].join()) { continue; }
+      var y = [both, x ? x[1] : days[0], x ? x[2] : 0];
+      if (seenOld(y, today) && !seenOld(x, today)) { folds = true; }
+      v[k] = y; ch = true;
+    }
+    if (ch) { seenSave(v); }
+    var mine = seenShared(v), miss = false;
+    for (k in mine) { if (!(remote[k] instanceof Array) || remote[k].join() !== mine[k].join()) { miss = true; } }
+    for (k in remote) { if (Object.prototype.hasOwnProperty.call(remote, k) && !mine[k]) { miss = true; } }
+    return [folds, miss];
+  }
   function seenSave(v) { try { localStorage.setItem('mynews.seen', JSON.stringify(v)); } catch (e) {} }
-  function seenKey(row) { return row.getAttribute('data-seen') || (row.getAttribute('data-gone') || '').split('\n')[0] || row.getAttribute('data-link') || ''; }
+  function seenKey(row) { var k = row.getAttribute('data-seen') || (row.getAttribute('data-gone') || '').split('\n')[0] || row.getAttribute('data-link') || ''; return k && linkCode(k); }
   function markSeen(key) {
-    var v = seenLoad(), today = ukNow().slice(0, 10), x = v[key] || [0, '', today, 0];
-    if (x[1] === today) { return; }
-    v[key] = [x[0] + 1, today, x[2], x[3]];
+    var v = seenLoad(), today = dayNo(), x = v[key] || [[], today, 0];
+    if (x[0].length >= SEEN_DAYS || x[0].indexOf(today) >= 0) { return; }
+    v[key] = [seenDays(x[0], [today]), x[1], x[2]];
     seenSave(v);
+    if (SYNC && !SYNC_TIMER) { SYNC_TIMER = setTimeout(syncNow, 10000); }   // no hurry: send a screenful at once
   }
   function seenLabel(btn, box) {
     var open = /\bshow-seen\b/.test(box.className), n = 0, rows = box.getElementsByTagName('div');
@@ -1317,12 +1363,11 @@
   function foldSeen() {
     if (SEEN_IO) { SEEN_IO.disconnect(); SEEN_IO = null; }
     if (VIEW_DATE || !MODERN || !window.IntersectionObserver || !document.querySelectorAll) { return; }
-    var v = seenLoad(), today = ukNow().slice(0, 10), now = Date.parse(today), here = {}, watch = [], i, j;
-    var days = function (d) { return d ? (now - Date.parse(d)) / 86400000 : 999; };
-    var old = function (key) { var x = v[key]; return !!x && x[0] - (x[1] === today ? 1 : 0) >= SEEN_DAYS; };   // nothing goes in the middle of a day
+    var v = seenLoad(), today = dayNo(), here = {}, watch = [], i, j;
+    var old = function (key) { return seenOld(v[key], today); };
     var boxes = $('report').querySelectorAll('.block[data-box]');
     for (i = 0; i < boxes.length; i++) {
-      var box = boxes[i], whole = box.getAttribute('data-seen-box'), folded = false, c;
+      var box = boxes[i], whole = box.getAttribute('data-seen-box') && linkCode(box.getAttribute('data-seen-box')), folded = false, c;
       if (whole) {
         here[whole] = 1;
         watch.push([box, whole]);
@@ -1336,11 +1381,11 @@
           var row = rows[j], key = seenKey(row), up = row.parentNode;
           if (!key) { continue; }
           here[key] = 1;
-          if (!v[key]) { v[key] = [0, '', today, first ? 1 : 0]; }
+          if (!v[key]) { v[key] = [[], today, first ? 1 : 0]; }
           watch.push([row, key]);
           if (old(key)) {
             if (up === box) { row.className = row.className.replace(/\s*\bextra\b/g, '') + ' seen-old'; folded = true; }
-          } else if (up !== box && up.parentNode === box && /\bkids-more\b/.test(up.className) && !v[key][3] && days(v[key][2]) < SEEN_DAYS) {
+          } else if (up !== box && up.parentNode === box && /\bkids-more\b/.test(up.className) && !v[key][2] && today - v[key][1] < SEEN_DAYS) {
             box.insertBefore(row, up);   // newly listed: not hidden among the ones that were always there
             var sm = up.getElementsByTagName('summary')[0];
             if (sm) { sm.innerHTML = sm.innerHTML.replace(/Show (\d+) more/, function (m, n) { return 'Show ' + (n - 1) + ' more'; }); }
@@ -1349,7 +1394,7 @@
             if (shown < 2) { row.className = row.className.replace(/\s*\bextra\b/g, ''); shown++; } else { extra++; }
           } else if (up === box) { shown++; }
         }
-        if (rows.length) { here[mark] = 1; v[mark] = v[mark] || [0, '', today, 1]; }
+        if (rows.length) { here[mark] = 1; v[mark] = v[mark] || [[], today, 1]; }
         if (folded) {
           var more = box.querySelector('.more-btn');
           if (more) { if (extra) { more.innerHTML = 'Show ' + extra + ' more ▾'; } else { more.style.display = 'none'; } }
@@ -1369,7 +1414,10 @@
         seenLabel(btn, box);
       }
     }
-    for (var k in v) { if (Object.prototype.hasOwnProperty.call(v, k) && !here[k] && days(v[k][1] || v[k][2]) > 90) { delete v[k]; } }
+    for (var k in v) { 
+      if (!Object.prototype.hasOwnProperty.call(v, k) || k.charAt(0) === '#' || today - (v[k][0].length ? v[k][0][v[k][0].length - 1] : v[k][1]) <= SEEN_KEEP) { continue; }
+      if (here[k]) { v[k][0] = []; } else { delete v[k]; }
+    }
     seenSave(v);
     var timers = {};
     SEEN_IO = new IntersectionObserver(function (es) {
