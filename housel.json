@@ -1,5 +1,5 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "conf": "{\"name\": \"\\ud83d\\udcac Morgan Housel\", \"new_days\": 7, \"type\": \"housel\"}|v2",
  "authors": {
   "https://collabfund.com/blog/valuable-things-compound/": "Ted Lamade",
@@ -25,14 +25,14 @@
  "block": {
   "quotes": [
    {
-    "text": "As the world improves, our threshold for complaining drops.",
-    "post": "Minimum Levels of Stress",
-    "link": "https://collabfund.com/blog/minimum-levels-of-stress/",
-    "date": "2025-01-13",
+    "text": "But there’s only one way to stay wealthy: some combination of frugality and paranoia.",
+    "post": "Getting Wealthy vs. Staying Wealthy",
+    "link": "https://collabfund.com/blog/getting-wealthy-vs-staying-wealthy/",
+    "date": "2022-11-28",
     "new": false
    }
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "total": 35
  }
 }

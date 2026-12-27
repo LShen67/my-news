@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-26T22:58+00:00",
+ "updated": "2026-12-27T06:22+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -64,6 +64,15 @@
        "source": "The Telegraph",
        "summary": "",
        "time": "2026-12-22T08:00:00+00:00",
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "TrueLayer connects UK bank accounts to Claude via open banking",
+       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQXN4bHBTTnEtUjUzbmpSeEZqVkxleDRXYnhXaDkwVTlIVUFvNmI0LVZhbkhCRlpRSEdGR2hPNWpZZ1R5UGI0ZkhWcVkxZ1dvRnU3UWJla3B1UExUR1pIcGtzR293UTFBQXBBZmFVUnBqY0lWdzU0WW5rOGJabk51dVhlc2h2Y2V1blU5RW1fR0tLZ1U?oc=5",
+       "source": "The Fintech Times",
+       "summary": "",
+       "time": "2026-12-24T08:02:10+00:00",
        "outlets": 1,
        "new": false
       }
@@ -136,7 +145,7 @@
        "time": "2026-12-26T05:05:15+00:00",
        "outlets": 1,
        "tag": "Monzo",
-       "new": true
+       "new": false
       },
       {
        "title": "Revolut Sets Sights on US Consumers to Become ‘Next JPMorgan’",
@@ -156,7 +165,28 @@
        "time": "2026-12-23T08:00:00+00:00",
        "outlets": 1,
        "tag": "Funding Circle",
-       "new": true
+       "new": false
+      },
+      {
+       "title": "FUNDING CIRCLE EXTENDS TNT SPORTS PARTNERSHIP TO BACK THE EMIRATES FA CUP AND WOMEN’S FA CUP",
+       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcXprZ2hfQ0JZNzRpb09kbW5NdjJwS0tpTlFxdkJudFRpVVBYaEVPUTVxc1B3eUtTOTdFdERNb2FOaDZKajRvQUxNbTc2UDlkRUc3M2ZXa2dkdGhUd1p6WldJT2JmZnpOYUhCVzgzcWFWdFhwV3ZjVUN1cGY4RF9VYWlSTHFfdXNBZl9fZmpoZk4ycTNOc293Y2NYT0k0UQ?oc=5",
+       "source": "WBD Sports",
+       "summary": "",
+       "time": "2026-12-15T14:49:38+00:00",
+       "outlets": 1,
+       "older": true,
+       "tag": "Funding Circle",
+       "new": false
+      },
+      {
+       "title": "Monzo Bank, Ltd. Stolen Credit Cards: 14,809 Recovered",
+       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8tLWFuYVR2ZjNTai1KQ25UMDRvY1Jld0FVUFRmQkRxN1RJOHgzTmIySHJramtjMkJNaUpIdmJDR05DOUNDcWhvLXF5WlZ3YkhWV3NjdzlZNUF6ZzM2QnZmV0FJQlZpRmQ1dzRPdmZ4bWhjWkdURDhyZDVn?oc=5",
+       "source": "SOCRadar",
+       "summary": "",
+       "time": "2026-12-21T19:40:09+00:00",
+       "outlets": 1,
+       "tag": "Monzo",
+       "new": false
       },
       {
        "title": "Consumer finance platform Zilch picks banks to lead £2bn London float",
@@ -272,7 +302,7 @@
        "summary": "",
        "time": "2026-12-26T16:00:00+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
       },
       {
        "title": "FCA fines Equifax for wrongly sharing personal data with unauthorized firm",
@@ -281,7 +311,25 @@
        "summary": "",
        "time": "2026-12-26T01:06:59+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
+      },
+      {
+       "title": "TransUnion CIBIL Introduces TruIQ Analytics Studio to Help Financial Institutions Build Customized Credit Risk Models and Lending Policies",
+       "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNU0o1eWc0Q003MjVZSVRsTmlfeXV4RHQ0MnlackVodkRZS1B2c21RbkJndzBySVp3WnI4WG5McWRiUFNyTjFkZ3JhSmROWFJIcWlpaHBLbmJIY3BXUTdJX013cmM2clp2blUwU19LekJpbWl4NHkxVWY5bURIakV2eHc0U0VDbi1SM1dSNDhYUVFjSURZUEotNVlSTXBuV0VCWWNtUk5nWmhsbTBFUzcza3I4WGtLTkhQMjQyTkJQTDhsaE5rSUFndkxTRWxTM0tRU3FHTUpSVl82M0szZkxFRjBzNnd0cTJ2Qkc0VDU1bVZhNDFONl9NdmFhZ1AtRG5yemdITjI5Ulg5Zmpaa1E1aHln?oc=5",
+       "source": "Big News Network.com",
+       "summary": "",
+       "time": "2026-12-23T13:17:00+00:00",
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "Equifax Car Finance Data Breach: Were You Affected?",
+       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83RGVTc2tUbjVFUFltUjJxeUZ1YktQYUMyX1JPXzNyalFCVXhLZ3dhVXdFNkNac09wcVZ3Rkw5X2dHTVVNY0kyeUpjQjVocDRaRlV5dUR1d3ZEdnJYVXAzSjJmcl9JdGdBWlVieTczcjFpMmh0NEE?oc=5",
+       "source": "Lawyer Monthly",
+       "summary": "",
+       "time": "2026-12-20T11:08:20+00:00",
+       "outlets": 1,
+       "new": false
       }
      ],
      "name": "Credit bureaus",
@@ -389,7 +437,7 @@
        "summary": "13 points separated Oscar Piastri and Lando Norris at the end of 2025’s title fight. Twelve months later, that margin exploded to 84 points - and on the Sky Sports F1 Show Season…",
        "time": "2026-12-26T17:48:12+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
       },
       {
        "title": "Oscar Piastri: First time in my career I had to adapt so much",
@@ -424,22 +472,22 @@
     {
      "items": [
       {
-       "title": "Hinshelwood stars as Brighton dominate struggling Fulham",
-       "link": "https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo?at_medium=RSS&at_campaign=rss",
-       "source": "BBC Sport",
-       "summary": "Jack Hinshelwood scores twice as Brighton dispatch Fulham 4-0 at Craven Cottage to move up to second in the Premier League.",
-       "time": "2026-12-26T22:37:14+00:00",
-       "outlets": 1,
-       "new": true
-      },
-      {
        "title": "Magical Manzambi produces again as Fulham pushing self-destruct button",
        "link": "https://www.skysports.com/football/news/12040/13627465/johan-manzambi-becoming-the-assist-king-liverpool-finishing-costly-and-fulham-self-destructing-premier-league-hits-and-misses",
        "source": "Sky Sports",
        "summary": "",
        "time": "2026-12-26T18:00:00+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
+      },
+      {
+       "title": "Jack Hinshelwood double keeps Brighton riding high and Fulham in tailspin",
+       "link": "https://www.theguardian.com/football/2026/dec/26/fulham-brighton-premier-league-match-report",
+       "source": "The Guardian",
+       "summary": "With an hour gone at Craven Cottage, Brighton already 3-0 up, and the away fans amusing themselves in a near-silent Boxing Day stadium by singing a song that ends with “this year,…",
+       "time": "2026-12-26T17:13:45+00:00",
+       "outlets": 1,
+       "new": false
       }
      ],
      "next": {
@@ -451,37 +499,11 @@
       "listen": "https://www.bbc.co.uk/sport/football/teams/fulham"
      },
      "standing": {
-      "text": "Premier League: 17th of 20 · 13 pts from 16 games (goal difference -8)"
+      "text": "Premier League: 17th of 20 · 13 pts from 17 games (goal difference -12)"
      },
      "last": {
-      "text": "Last: Leeds 3–0 Fulham (Lost)",
-      "date": "2026-12-19"
-     },
-     "videos": [
-      {
-       "title": "Kostoulas shines as Seagulls thump Cottagers ⭐️ | Fulham 0-4 Brighton | Premier League Highlights",
-       "link": "https://www.youtube.com/watch?v=1f1d45PTihA",
-       "time": "2026-12-26T17:26:23+00:00",
-       "channel": "Sky Sports Premier League"
-      },
-      {
-       "title": "Defeat at the Cottage | Fulham 0-4 Brighton | Premier League Highlights",
-       "link": "https://www.youtube.com/watch?v=wVg7yKaaRjM",
-       "time": "2026-12-26T22:00:16+00:00",
-       "channel": "Fulham FC"
-      },
-      {
-       "title": "Smith Rowe and Larsson Back in Contention | Álvaro Arbeloa Press Conference | Fulham v Brighton",
-       "link": "https://www.youtube.com/watch?v=GVmjtQt1aKU",
-       "time": "2026-12-24T12:33:37+00:00",
-       "channel": "Fulham FC"
-      }
-     ],
-     "video": {
-      "title": "Kostoulas shines as Seagulls thump Cottagers ⭐️ | Fulham 0-4 Brighton | Premier League Highlights",
-      "link": "https://www.youtube.com/watch?v=1f1d45PTihA",
-      "time": "2026-12-26T17:26:23+00:00",
-      "channel": "Sky Sports Premier League"
+      "text": "Last: Fulham 0–4 Brighton (Lost)",
+      "date": "2026-12-26"
      },
      "name": "Fulham (men's team)",
      "type": "feed"
@@ -489,14 +511,14 @@
     {
      "quotes": [
       {
-       "text": "As the world improves, our threshold for complaining drops.",
-       "post": "Minimum Levels of Stress",
-       "link": "https://collabfund.com/blog/minimum-levels-of-stress/",
-       "date": "2025-01-13",
+       "text": "But there’s only one way to stay wealthy: some combination of frugality and paranoia.",
+       "post": "Getting Wealthy vs. Staying Wealthy",
+       "link": "https://collabfund.com/blog/getting-wealthy-vs-staying-wealthy/",
+       "date": "2022-11-28",
        "new": false
       }
      ],
-     "checked": "2026-12-26",
+     "checked": "2026-12-27",
      "total": 35,
      "name": "💬 Morgan Housel",
      "type": "housel"
@@ -894,62 +916,17 @@
        "date": "2026-12-09"
       },
       {
-       "date": "2026-12-10",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
-       "source": "Claude on YouTube · Building with Claude",
-       "title": "Claude Code Review, explained",
-       "video": true,
-       "views": 715925
-      },
-      {
-       "date": "2026-12-15",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=rjI-Xieb9v8",
-       "source": "Claude on YouTube · Building with Claude",
-       "title": "Hill climbing with Claude Code",
-       "video": true,
-       "views": 490946
-      },
-      {
-       "date": "2026-12-19",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=KM40iaIkzPY",
-       "source": "Claude on YouTube",
-       "title": "Everything new in Claude this month",
-       "video": true,
-       "views": 290833
-      },
-      {
-       "date": "2026-12-17",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=1tyywaRhWck",
-       "source": "Anthropic on YouTube",
        "title": "Introducing Claude Conjectures",
-       "video": true,
-       "views": 289222
-      },
-      {
-       "date": "2026-12-14",
+       "link": "https://www.youtube.com/watch?v=1tyywaRhWck",
        "kind": "",
-       "link": "https://www.youtube.com/watch?v=AODgOqW4DGw",
-       "source": "Claude on YouTube",
-       "title": "How Harvey counts on Claude to reason like a lawyer",
+       "source": "Anthropic on YouTube",
+       "date": "2026-12-17",
        "video": true,
-       "views": 163119
-      },
-      {
-       "date": "2026-12-21",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=hSEQpCT99fA",
-       "source": "Claude on YouTube",
-       "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
-       "video": true,
-       "views": 160199
+       "views": 292879
       }
      ],
      "show": 6,
-     "checked": "2026-12-26",
+     "checked": "2026-12-27",
      "name": "New to try",
      "type": "learn_new",
      "tab": "New"
@@ -1136,21 +1113,12 @@
        "new": false
       },
       {
-       "title": "2026 round-up: this year in governance",
-       "link": "https://boardagenda.com/2026/12/23/2026-round-up-this-year-in-governance/",
-       "source": "Board Agenda",
-       "summary": "From AI and cyber resilience to diversity, human rights, corporate reporting and board pay, here's a look back at this year's news. The post 2026 round-up: this year in governance…",
-       "time": "2026-12-23T08:14:26+00:00",
-       "mins": 9,
-       "outlets": 1,
-       "new": false
-      },
-      {
-       "title": "Governance and the ‘bad apple’",
-       "link": "https://boardagenda.com/2026/12/23/governance-and-the-bad-apple/",
-       "source": "Board Agenda",
-       "summary": "Growth without oversight and accountability is as much a danger today as it was when Nick Leeson brought down Barings Bank. The post Governance and the ‘bad apple’ appeared first…",
-       "time": "2026-12-23T07:52:48+00:00",
+       "title": "How to Communicate with Confidence in Executive Meetings",
+       "link": "https://levelupwithethanevans.substack.com/p/how-to-communicate-with-confidence",
+       "source": "Level Up Newsletter",
+       "summary": "Stop undermining your authority, command greater respect, and remain open to feedback without sacrificing conviction and gravitas",
+       "time": "2026-12-22T13:31:38+00:00",
+       "mins": 3,
        "outlets": 1,
        "new": false
       },
@@ -1477,19 +1445,23 @@
    ]
   }
  ],
- "kept": [],
+ "kept": [
+  "AI in lending & fintech",
+  "Lenders",
+  "Credit bureaus"
+ ],
  "tips": {
   "claude": {
-   "tip": "On the Claude API, send large non-urgent jobs through the Message Batches API: it cuts costs by 50 per cent, and most batches finish within an hour.",
-   "source": "https://platform.claude.com/docs/en/build-with-claude/batch-processing"
+   "tip": "Treat Claude like a brilliant new colleague who lacks context: say who the work is for, what good looks like and any constraints, rather than sending a one-line request.",
+   "source": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices#be-clear-and-direct"
   },
   "ai": {
-   "tip": "Even your questions can reveal secrets. The NCSC notes that who is asking, and when, can make a query sensitive, such as a chief executive asking about lay-offs.",
+   "tip": "Don't paste sensitive information into public AI chatbots. The NCSC advises against asking anything that would cause problems if it were made public.",
    "source": "https://www.ncsc.gov.uk/blog-post/chatgpt-and-large-language-models-whats-the-risk"
   }
  },
  "briefing": {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "bullets": [
    "Cyber attacks in UK finance hit record as AI fuels ‘relentless’ hacks (Financial Times)",
    "FCA opens investigation into Own Gold Global Limited (FCA)",
@@ -1498,134 +1470,197 @@
    "Credit Agency Equifax Fined £781,000 by FCA (LeapRate)"
   ],
   "by": "headlines",
-  "made": "2026-12-26T22:58+00:00"
+  "made": "2026-12-27T06:22+00:00"
  },
  "jokes": {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "list": [
    {
-    "text": "I'm an extremely emotionally needy non-binary person: my pronouns are 'there there'.",
-    "by": "Sarah Keyworth",
-    "year": 2024,
+    "text": "My mum's so pessimistic, that if there was an Olympics for pessimism... she wouldn't fancy her chances.",
+    "by": "Nish Kumar",
+    "year": 2012,
     "lang": "en"
    },
    {
-    "text": "When someone close to you dies, move seats.",
-    "by": "Jimmy Carr",
-    "year": null,
+    "text": "This show is about perception and perspective. But it depends how you look at it.",
+    "by": "Felicity Ward",
+    "year": 2014,
     "lang": "en"
    },
    {
-    "text": "As a vegan, I think people who sell meat are disgusting; but apparently people who sell fruit and veg are grocer.",
-    "by": "Adele Cliff",
-    "year": 2017,
+    "text": "I've been married for 10 years, I haven't made a decision for seven.",
+    "by": "Jason Cook",
+    "year": 2014,
     "lang": "en"
    },
    {
-    "text": "I’ve got an Eton-themed Advent calendar, where all the doors are opened for me by my dad’s contacts.",
-    "by": "Ivo Graham",
-    "year": 2019,
+    "text": "I’ve got a new job collecting all the jumpers left in the park at the weekends, but it’s not easy. They keep moving the goalposts.",
+    "by": "Darren Walsh",
+    "year": 2018,
     "lang": "en"
    },
    {
-    "text": "Hedgehogs - why can't they just share the hedge.",
-    "by": "Dan Antopolski",
-    "year": 2009,
-    "lang": "en"
-   },
-   {
-    "text": "I have two boys, 5 and 6. We're no good at naming things in our house.",
-    "by": "Ed Byrne",
-    "year": 2017,
-    "lang": "en"
-   },
-   {
-    "text": "My dad is Irish and my mum is Iranian, which meant that we spent most of our family holidays in Customs.",
-    "by": "Patrick Monahan",
-    "year": 2004,
-    "lang": "en"
-   },
-   {
-    "text": "Boxers don’t have sex before a fight. Do you know why that is? They don’t fancy each other.",
-    "by": "Jimmy Carr",
-    "year": null,
-    "lang": "en"
-   },
-   {
-    "text": "I sailed through my driving test. That's why I failed it.",
-    "by": "Arthur Smith",
-    "year": 2024,
-    "lang": "en"
-   },
-   {
-    "text": "I've been reading the news about there being a civil war in Madagascar. Well, I've seen it six times and there isn't.",
-    "by": "Dan Antopolski",
-    "year": 2009,
-    "lang": "en"
-   },
-   {
-    "text": "I heard a rumour that Cadbury is bringing out an oriental chocolate bar. Could be a Chinese Wispa.",
-    "by": "Rob Auton",
-    "year": 2013,
-    "lang": "en"
-   },
-   {
-    "text": "I was walking the streets of Glasgow the other week and I saw this sign: “This door is alarmed.” I said to myself: “How do you think I feel?”",
-    "by": "Arnold Brown",
-    "year": 2004,
-    "lang": "en"
-   },
-   {
-    "text": "I did a sponsored walk once. In the end, I’d managed to raise so much money, I could afford a taxi.",
-    "by": "Jimmy Carr",
-    "year": null,
-    "lang": "en"
-   },
-   {
-    "text": "I realised I was dyslexic when I went to a toga party dressed as a goat.",
-    "by": "Marcus Brigstocke",
-    "year": 2004,
-    "lang": "en"
-   },
-   {
-    "text": "I'm not a fan of the new pound coin, but then again, I hate all change.",
-    "by": "Ken Cheng",
-    "year": 2017,
-    "lang": "en"
-   },
-   {
-    "text": "Velcro. What a rip-off.",
-    "by": "Tim Vine",
-    "year": 2008,
-    "lang": "en"
-   },
-   {
-    "text": "Brexit is a terrible name, sounds like cereal you eat when you are constipated.",
-    "by": "Tiff Stevenson",
-    "year": 2016,
-    "lang": "en"
-   },
-   {
-    "text": "What's the difference between a 'hippo' and a 'Zippo'? One is really heavy, the other is a little lighter.",
+    "text": "I tried to steal spaghetti from the shop, but the female guard saw me and I couldn't get pasta.",
     "by": "Masai Graham",
-    "year": 2015,
+    "year": 2022,
     "lang": "en"
    },
    {
-    "text": "I love the Olympics. My friend and I invented a new type of relay baton. Well, he came up with the idea, I ran with it.",
+    "text": "I'm good friends with 25 letters of the alphabet... I don't know why.",
+    "by": "Chris Turner",
+    "year": 2012,
+    "lang": "en"
+   },
+   {
+    "text": "I needed a password eight characters long so I picked Snow White and the Seven Dwarves.",
+    "by": "Nick Helm",
+    "year": 2011,
+    "lang": "en"
+   },
+   {
+    "text": "My father always used to say, ‘What doesn’t kill you, makes you stronger.’ Until the accident.",
+    "by": "Jimmy Carr",
+    "year": null,
+    "lang": "en"
+   },
+   {
+    "text": "I saw a documentary on how ships are kept together. Riveting!",
+    "by": "Stewart Francis",
+    "year": 2012,
+    "lang": "en"
+   },
+   {
+    "text": "Last night me and my girlfriend watched three DVDs back to back. Luckily I was the one facing the telly.",
+    "by": "Tim Vine",
+    "year": 2012,
+    "lang": "en"
+   },
+   {
+    "text": "You know who really gives kids a bad name? Posh and Becks.",
+    "by": "Stewart Francis",
+    "year": 2012,
+    "lang": "en"
+   },
+   {
+    "text": "I sent a food parcel to my first wife. FedEx.",
+    "by": "Richard Pulsford",
+    "year": 2022,
+    "lang": "en"
+   },
+   {
+    "text": "A friend tricked me into going to Wimbledon by telling me it was a men's singles event.",
+    "by": "Angela Barnes",
+    "year": 2017,
+    "lang": "en"
+   },
+   {
+    "text": "I like to go into The Body Shop and shout out really loud, ‘I’ve already got one!’",
+    "by": "Jimmy Carr",
+    "year": null,
+    "lang": "en"
+   },
+   {
+    "text": "I was going to sail around the globe in the world's smallest ship, but I bottled it.",
     "by": "Mark Simmons",
     "year": 2024,
     "lang": "en"
    },
    {
-    "text": "I admire these phone hackers. I think they have a lot of patience. I can't even be bothered to check my OWN voicemails.",
-    "by": "Andrew Lawrence",
-    "year": 2011,
+    "text": "I enjoy using the comedy technique of self-deprecation – but I’m not very good at it.",
+    "by": "Arnold Brown",
+    "year": 2004,
+    "lang": "en"
+   },
+   {
+    "text": "I've written a joke about a fat badger, but I couldn't fit it into my set.",
+    "by": "Masai Graham",
+    "year": 2014,
+    "lang": "en"
+   },
+   {
+    "text": "If I could take just one thing to a desert island I probably wouldn't go.",
+    "by": "Dave Green",
+    "year": 2015,
+    "lang": "en"
+   },
+   {
+    "text": "When you eat a lot of spicy food, you can lose your taste. When I was in India last summer, I was listening to a lot of Michael Bolton.",
+    "by": "Jimmy Carr",
+    "year": null,
+    "lang": "en"
+   },
+   {
+    "text": "Scotland had oil, but it's running out thanks to all that deep frying.",
+    "by": "Scott Capurro",
+    "year": 2014,
     "lang": "en"
    }
   ]
  },
- "recap": null,
+ "recap": {
+  "items": [
+   {
+    "title": "2026 round-up: this year in governance",
+    "link": "https://boardagenda.com/2026/12/23/2026-round-up-this-year-in-governance/",
+    "source": "Board Agenda",
+    "summary": "From AI and cyber resilience to diversity, human rights, corporate reporting and board pay, here's a look back at this year's news. The post 2026 round-up: this year in governance…",
+    "time": "2026-12-23T08:14:26+00:00",
+    "mins": 9,
+    "outlets": 1,
+    "new": false,
+    "box": "🆕 New this week"
+   },
+   {
+    "title": "Ep. 620 - Redirect Health Founder and CEO Dave Berg - The Cost of Healthcare Is Logistics",
+    "link": "https://cooalliance.com/podcasts/",
+    "source": "Second in Command",
+    "summary": "Health plan costs keep jumping 10% to 20% a year. What if yours rose only 4.5% for twelve years straight? In this episode, Cameron Herold sits down with Dave Berg, founder and CEO…",
+    "time": "2026-12-15T08:00:00+00:00",
+    "mins": 28,
+    "outlets": 1,
+    "older": true,
+    "pocketcasts": "https://pca.st/episode/9c7fbca3-b8c4-453c-8fb0-9d47c3481c6f",
+    "new": false,
+    "box": "🎧 New podcast episodes"
+   },
+   {
+    "title": "Innovation Summit 2026: IDEO’s Mike Peng on How to Lead Innovation",
+    "link": "https://hbr.org/podcast/2026/12/innovation-summit-2026-ideos-mike-peng-on-how-to-lead-innovation",
+    "source": "HBR IdeaCast",
+    "summary": "In this special bonus episode, recorded live at HBR’s Innovation Summit, Mike Peng, CEO of IDEO, talks with Adi Ignatius about how leaders anticipate change, how they empower…",
+    "time": "2026-12-10T11:03:51+00:00",
+    "mins": 25,
+    "outlets": 1,
+    "older": true,
+    "pocketcasts": "https://pca.st/episode/9f02be01-cbbd-440d-b7e9-c132d1b56f19",
+    "new": false,
+    "box": "🎧 New podcast episodes"
+   },
+   {
+    "title": "🎄 Happy Holidays, and Thank You for 2026 ✨",
+    "link": "https://eliterecruiter-newsletter.beehiiv.com/p/the-elite-edge-2026-year-in-review-part-1",
+    "source": "The Elite Edge",
+    "summary": "Doing The Research For You.",
+    "time": "2026-12-21T12:00:00+00:00",
+    "mins": 5,
+    "outlets": 1,
+    "new": false,
+    "box": "🆕 New this week"
+   },
+   {
+    "title": "617R: How to Start a Big Leadership Role, with Carol Kauffman",
+    "link": "https://coachingforleaders.com/podcast/rebroadcast-617/",
+    "source": "Coaching for Leaders",
+    "summary": "Carol Kauffman: Real-Time Leadership Carol Kauffman is an international leader in the field of coaching and has more than 40,000 hours of practice. Her clients are C-level leaders…",
+    "time": "2026-12-21T04:00:57+00:00",
+    "mins": 40,
+    "outlets": 1,
+    "pocketcasts": "https://pca.st/itunes/458827716",
+    "new": false,
+    "box": "🎧 New podcast episodes"
+   }
+  ]
+ },
  "private": {
   "file": "private/report.enc"
  }
