@@ -4,6 +4,7 @@
   "private/vault.enc": [
    "private_config.json", "private_notes.md",
    "watchlist.json",
+   "appliance_watch.json",
    "prices_config.json",
    "home_values.json",
    "private_watch.json", "private_watch_2.json", "scripts/private_blocks.py",
@@ -23,6 +24,7 @@
   ],
   "private/live.enc": [
    "price_watch.json",
+   "appliance_prices.json",
    "sleep.json",
    "workouts.json",
    "health.json",
@@ -50,6 +52,7 @@
   "jokes.json",
   "run_state_morning.json",
   "run_state_watch.json",
+  "run_state_appliances.json",
   "run_state_prices.json"
  ]
 }

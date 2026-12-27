@@ -1257,8 +1257,13 @@ def block_manual_prices(b):
 
 
 def block_watchlist(b):
-    """Today's results from scripts/price_watch.py (run just before this script)."""
-    return json.load(open("price_watch.json", encoding="utf-8"))
+    """Today's results from scripts/price_watch.py and scripts/appliance_watch.py (run just before this script)."""
+    out = json.load(open("price_watch.json", encoding="utf-8"))
+    try:
+        extra = [r["page"] for r in json.load(open("appliance_prices.json", encoding="utf-8"))["models"].values()]
+    except Exception:   # not set up, or no check yet
+        extra = []
+    return dict(out, items=extra + out.get("items", []))
 
 
 def money_and_credit():

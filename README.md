@@ -11,6 +11,7 @@ A build on GitHub Actions gathers the news every hour, saves it as `report.json`
 | `scripts/build_report.py` | Builds `report.json` |
 | `scripts/notify.py`, `scripts/weather_warnings.py` | The morning phone notification (ntfy), with Met Office warnings |
 | `scripts/price_watch.py`, `scripts/update_prices.py` | Price checks and fund prices |
+| `scripts/appliance_watch.py` | Once a day: the lowest in-stock price of exact appliance models at a list of shops (`appliance_watch.json`, private). Tells the phone at the alert price, after a 5% drop and on Sundays, and names the shops it couldn't check. Tests: `python -m unittest discover tests` |
 | `scripts/archive_report.py` | Keeps 14 days for "Yesterday's news", search and the Sunday recap |
 | `scripts/run_state.py` | Lets the first run in each UK time window do the once-a-day jobs, as GitHub can delay or drop runs |
 | `scripts/vault.py`, `scripts/split_report.py`, `scripts/quiet.py` | Private mode |

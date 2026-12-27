@@ -10,6 +10,7 @@ schedule, each run asks "has this job been done in its time window today (UK tim
 Jobs and their windows (UK hours):
   morning  06-23  once a day: phone notification
   watch    06-11 / 12-17 / 18-23  price watch, three times a day
+  appliances 06-23  once a day: the washing machine prices
   prices   05-16 / 17-23  portfolio prices, 5am and 5pm
   failnote all day  the phone note that an update failed, once a day
 """
@@ -24,6 +25,7 @@ STATE = "run_state_%s.json"  # one file per job, so the news and price workflows
 WINDOWS = {
     "morning": [(6, 24)],
     "watch": [(6, 12), (12, 18), (18, 24)],
+    "appliances": [(6, 24)],
     "prices": [(5, 17), (17, 24)],
     "failnote": [(0, 24)],
 }

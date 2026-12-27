@@ -2032,7 +2032,7 @@
       var wi = b.items || [];
       for (var n = 0; n < wi.length; n++) {
         var x = wi[n], o = x.best, isHit = x.hits && x.hits.length;
-        var goal = x.rule === 'below' ? 'Under £' + String(x.target).replace(/\B(?=(\d{3})+(?!\d))/g, ',') : x.regular ? 'On promotion (usually £' + x.regular + ')' : 'Alert on a promotion';
+        var goal = x.goal ? esc(x.goal) : x.rule === 'below' ? 'Under £' + String(x.target).replace(/\B(?=(\d{3})+(?!\d))/g, ',') : x.regular ? 'On promotion (usually £' + x.regular + ')' : 'Alert on a promotion';
         h += '<div class="item"><span class="title">' + (isHit ? '<span class="new">TARGET HIT</span>' : '') + esc(x.name) + '</span><span class="meta">' + goal;
         if (isHit) { o = x.hits[0]; }
         if (o && o.price !== null && o.price !== undefined) {
@@ -2045,6 +2045,7 @@
           h += ' · lowest seen £' + x.low.toFixed(2) + ' (' + day(x.low_date) + ')' +
             (x.week_change ? ' · ' + (x.week_change < 0 ? '▼ £' + (-x.week_change).toFixed(2) : '▲ £' + x.week_change.toFixed(2)) + ' this week' : '');
         }
+        if (x.more) { h += ' · ' + esc(x.more); }
         if (x.offers && x.offers.length) {
           var ol = [];
           for (var oo = 0; oo < x.offers.length; oo++) { ol.push('<a href="' + esc(x.offers[oo].link) + '" target="_blank" rel="noopener">' + esc(x.offers[oo].detail) + '</a>'); }

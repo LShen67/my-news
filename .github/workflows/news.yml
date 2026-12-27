@@ -30,12 +30,22 @@ jobs:
         run: |
           python scripts/run_state.py due morning
           python scripts/run_state.py due watch
+          python scripts/run_state.py due appliances
       - name: Price watch (3 times a day; opens a 'Price alert' issue when a target is hit)
         if: steps.due.outputs.watch == 'true' || github.event_name == 'workflow_dispatch'
         run: |
           python scripts/quiet.py scripts/price_watch.py || true
           python scripts/run_state.py done watch
         env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Washing machine prices (once a day; tells the phone at the alert price or after a 5% drop, and on Sundays)
+        if: steps.due.outputs.appliances == 'true'
+        continue-on-error: true
+        run: |
+          test -f appliance_watch.json || exit 0
+          python scripts/quiet.py scripts/appliance_watch.py && python scripts/run_state.py done appliances || python scripts/run_state.py fail appliances
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - run: python scripts/build_report.py
         env:
