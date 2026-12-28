@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-28T12:24+00:00",
+ "updated": "2026-12-28T13:38+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -120,13 +120,23 @@
        "new": false
       },
       {
+       "title": "High Court Considers Discretion To Grant Remedies Under S.140B Of The Consumer Credit Act 1974 In Motor Finance Commission Case",
+       "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNSXFiU0lJTUc3b1VpenJoWE5Oa3QtYVB6dUw3aTBFeDFfekFoU2xfcExBNEU0R1RGSjQ4WUVDZWpEVW9LSlQ2RUgwYlMtUDBveUlZOUl3OVN3T3VEM21EaEs3QmUzWEc3ZWlHMm5VMDBQMDNzLUhJTTJxLThBMXZXMmZrTmV2T0VLWFY1QlJDR3NTc3JYTzNCS2ZHYkEwaVJuYlczT0VZb3ZKUzI4eU1OTEFac29lbk8wWXQxdkE1ZjRaMS14WWdSYlUzX2JjRjh1QVNLcGF5RktLbXJyenAyODdwa29QOWxoWmRkTVFUdldNdTZDY3VIR0ZDbW9nZ3ZKRTJmNFhXY2U3WVprUDhqTWUxdnRxTXNmVzRxR3czaGhQa3BWV3c?oc=5",
+       "source": "Legal 500",
+       "summary": "",
+       "time": "2026-12-22T15:38:51+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "Minutes of the Money Market Committee meeting – December 2026",
        "link": "https://www.bankofengland.co.uk/minutes/2026/money-markets-committee-minutes-december-2026",
        "source": "Bank of England",
        "summary": "The Money Markets Committee is a forum for market participants and authorities to discuss the UK unsecured deposits and funding market and securities lending and repo markets.",
        "time": "2026-12-21T12:38:39+00:00",
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "Regulation & consumer credit",
@@ -418,13 +428,23 @@
        "new": false
       },
       {
+       "title": "The factors behind Red Bull's slow start to F1 2026",
+       "link": "https://www.autosport.com/f1/news/the-three-factors-behind-red-bulls-slow-start-to-f1-2026/10885233/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+       "source": "Autosport",
+       "summary": "Max Verstappen will head into the 2027 Formula 1 season as the bookmakers’ favourite to clinch his fifth world title - but that was a very unrealistic scenario in only July this…",
+       "time": "2026-12-28T09:14:06+00:00",
+       "outlets": 2,
+       "new": true
+      },
+      {
        "title": "Why Miami was the first sign Piastri needed to change his driving style for F1 2026",
        "link": "https://www.autosport.com/f1/news/why-miami-was-the-first-sign-piastri-needed-to-change-his-driving-style-for-f1-2026/10884348/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
        "source": "Autosport",
        "summary": "From fighting for the Formula 1 world championship a year prior, Oscar Piastri suffered his first real setback in 2026 as the Australian found it hard to cope with the McLaren…",
        "time": "2026-12-22T09:25:53+00:00",
        "outlets": 2,
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "next": null,
@@ -1526,14 +1546,14 @@
  "briefing": {
   "date": "2026-12-28",
   "bullets": [
+   "The factors behind Red Bull's slow start to F1 2026 (Autosport)",
    "Cyber attacks in UK finance hit record as AI fuels ‘relentless’ hacks (Financial Times)",
    "FCA opens investigation into Own Gold Global Limited (FCA)",
    "Revolut and Monzo account for a quarter of UK bank fraud complaints (Financial Times)",
-   "Credit Agency Equifax Fined £781,000 by FCA (LeapRate)",
-   "Oscar Piastri: First time in my career I had to adapt so much (Autosport)"
+   "Credit Agency Equifax Fined £781,000 by FCA (LeapRate)"
   ],
   "by": "headlines",
-  "made": "2026-12-28T12:24+00:00"
+  "made": "2026-12-28T13:38+00:00"
  },
  "jokes": {
   "date": "2026-12-28",
