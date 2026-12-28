@@ -69,6 +69,7 @@
   .coming { margin: 10px 0 0; padding: 10px 14px 6px; border-radius: 14px; background: var(--card); }
   .coming a { display: table; width: 100%; padding: 6px 0; color: inherit; text-decoration: none; }
   .coming a > span { display: table-cell; vertical-align: top; font-size: 15px; line-height: 1.35; }
+  .bf-none { margin: 4px 0 8px; font-size: 15px; }
   .coming .cu-d { width: 58px; font-weight: 700; white-space: nowrap; }
   .coming .cu-n { display: block; font-size: 13px; color: var(--soft); }
   .coming .cu-in { padding-left: 8px; text-align: right; white-space: nowrap; font-size: 13px; color: var(--soft); }
@@ -365,7 +366,7 @@
       .app.scr-health #report > :not([data-screen="health"]), .app.scr-kids #report > :not([data-screen="kids"]),
       .app.scr-money #report > :not([data-screen="money"]), .app.scr-watch #report > :not([data-screen="watch"]),
       .app.scr-learn #report > :not([data-screen="learn"]), .app.scr-board #report > :not([data-screen="board"]) { display: none; }
-      .app.scr-sub header, .app.scr-sub #matchday, .app.scr-sub .sec-nav, .app.scr-sub .glance, .app.scr-sub #tips, .app.scr-sub #briefing, .app.scr-sub #joke, .app.scr-sub #coming,
+      .app.scr-sub header, .app.scr-sub #matchday, .app.scr-sub .sec-nav, .app.scr-sub .glance, .app.scr-sub #tips, .app.scr-sub #briefing, .app.scr-sub #joke, .app.scr-sub #coming, .app.scr-sub #brief,
       .app.scr-sub footer { display: none !important; }
       .app.scr-sub .sec-name, .app.scr-watch #report .block > h3 { display: none; }
       .app.scr-sub .sec-app { display: inline; }
@@ -466,6 +467,7 @@
   <nav class="sec-nav" id="secNav" aria-label="Sections"></nav>
   <div class="glance" id="glance"></div>
   <div class="tips" id="tips" style="display:none"></div>
+  <div class="coming" id="brief" style="display:none"></div>
   <div class="briefing" id="briefing" style="display:none"></div>
   <div class="joke" id="joke" style="display:none"></div>
   <div class="coming" id="coming" style="display:none"></div>
@@ -1142,6 +1144,22 @@
   }
 
   // Coming up: your key dates (coming_up() in scripts/build_report.py), counted down from today's date on this device
+  // The morning brief (scripts/brief.py): at most five lines on what is different from yesterday. Private: it comes with the sealed part
+  function drawBrief(bf) {
+    var box = $('brief'), h = '';
+    if (!box) { return; }
+    if (bf && !VIEW_DATE && bf.date === ukNow().slice(0, 10)) {
+      for (var i = 0; i < bf.lines.length; i++) {
+        var scr = bf.lines[i].screen;
+        h += '<a href="' + (!APP && SEC_SCREEN.indexOf(scr) >= 0 ? '#sec' + SEC_SCREEN.indexOf(scr) : 'index.html?screen=' + esc(scr)) + '"' + (APP ? ' data-go="' + esc(scr) + '"' : '') + '><span>' + esc(bf.lines[i].text) + '</span></a>';
+      }
+      h = '<span class="joke-h">☀️ ' + (bf.since ? 'Since ' + (bf.since === dayBefore(bf.date) ? 'yesterday' : esc(day(bf.since))) : 'Today') + '</span>' + (h || '<p class="bf-none">Nothing new that needs you.</p>');
+    }
+    box.innerHTML = h;
+    box.style.display = h ? 'block' : 'none';
+  }
+  function dayBefore(iso) { return new Date(parseIso(iso) - 86400000).toISOString().slice(0, 10); }
+
   function drawComing(list) {
     var cb = $('coming'), now = new Date(), t0 = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()), h = '', n = 0;
     if (!cb) { return; }
@@ -2675,6 +2693,7 @@
     } else { bb.style.display = 'none'; }
     drawJokes(data.jokes);
     drawComing(data.coming_up);
+    drawBrief(data.brief);
     var tp = data.tips, tb = $('tips');
     if (tp && (tp.claude || tp.ai) && !tipsPlaced) {
       tb.innerHTML = (tp.claude ? '<p><b>✦ Claude tip</b> ' + esc(tp.claude.tip) + ' <a href="' + esc(tp.claude.source) + '" target="_blank" rel="noopener">source</a></p>' : '') +

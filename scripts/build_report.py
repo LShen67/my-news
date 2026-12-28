@@ -4891,6 +4891,11 @@ def main():
         out["recap"] = weekly_recap()
     except Exception as e:
         print("Recap failed:", type(e).__name__, e)
+    try:   # what is different from yesterday (scripts/brief.py)
+        import brief
+        out["brief"] = brief.make(out, brief.read("report.json").get("brief"), brief.read("prices.json"), NOW)
+    except Exception as e:
+        print("Morning brief failed:", type(e).__name__, "" if PRIVATE_MODE else e)
     try:
         before = json.load(open("report.json", encoding="utf-8")).get("pictures") or {}
     except Exception:

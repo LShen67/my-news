@@ -73,3 +73,6 @@ Google News searches are cached for 3 hours (`google_cache.json`), so the hourly
 
 The chess app moved to its own repository and address: <https://github.com/LShen67/li-chess>, <https://lshen67.github.io/li-chess/>. `chess/` here only sends old links on.
 
+## The morning brief
+
+`scripts/brief.py` puts at most five lines at the top of the News screen: what is different from yesterday (rates, prices, new figures, the portfolio's last move in %, homes nearby, last night's sleep). No AI: each build notes a few facts and compares them with the last ones of an earlier day. It is part of the private half of the report, so it shows on unlocked devices only.

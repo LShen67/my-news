@@ -167,6 +167,20 @@ test('another window of the same browser', async (p, ctx) => {
   assert.strictEqual(await p.evaluate(() => Object.keys(JSON.parse(localStorage.getItem('mynews.learned'))).length), 3);
 });
 
+test('the morning brief: today only, and its lines lead to their screens', async (p, ctx) => {
+  const brief = { date: '2026-12-27', since: '2026-12-26', more: 0, lines: [{ screen: 'health', text: '😴 You slept 7 h 10 min' }, { screen: 'news', text: '<b>x</b> up to 4.75%' }], facts: {}, ref: {} };
+  const see = async (b, app) => {
+    await ctx.unroute('**/report.json*').catch(() => {}); await ctx.route('**/report.json*', (r) => r.fulfill({ contentType: 'application/json', body: JSON.stringify(Object.assign(report(), { brief: b })) }));
+    const q = await ctx.newPage(); q.on('pageerror', (e) => assert.fail(e.message)); await q.clock.setFixedTime(new Date(NOW)); await q.goto('https://news.test/index.html' + (app || '')); await q.waitForTimeout(700); return q;
+  };
+  const box = (q) => q.evaluate(() => { const e = document.getElementById('brief'); return e.offsetParent ? e.innerText.replace(/\s+/g, ' ').trim() : ''; });
+  let q = await see(brief); assert.strictEqual(await box(q), '☀️ SINCE YESTERDAY 😴 You slept 7 h 10 min <b>x</b> up to 4.75%');
+  assert.match(await q.getAttribute('#brief a', 'href'), /^#sec0$/); if (process.env.SHOTS) { await q.screenshot({ path: process.env.SHOTS + '/brief.png' }); } await q.close();
+  q = await see(Object.assign({}, brief, { lines: [], since: '2026-12-24' })); assert.strictEqual(await box(q), '☀️ SINCE 24 DEC Nothing new that needs you.'); await q.close();
+  q = await see(Object.assign({}, brief, { date: '2026-12-26' })); assert.strictEqual(await box(q), ''); await q.close();
+  q = await see(undefined); assert.strictEqual(await box(q), ''); await q.close();
+});
+
 const text = async (p) => flat(await p.evaluate(() => { document.querySelectorAll('details').forEach((d) => { d.open = true; }); return document.body.innerText + ' ' + document.getElementById('glance').innerText; }));
 (async () => {
   const b = await chromium.launch(); let bad = 0;
