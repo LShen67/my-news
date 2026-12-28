@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-28T00:14+00:00",
+ "updated": "2026-12-28T01:41+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -141,7 +141,7 @@
        "source": "Financial Times",
        "summary": "",
        "time": "2026-12-26T05:05:15+00:00",
-       "outlets": 1,
+       "outlets": 2,
        "tag": "Monzo",
        "new": false
       },
@@ -459,7 +459,7 @@
       "listen": "https://www.bbc.co.uk/sport/football/teams/fulham"
      },
      "standing": {
-      "text": "Premier League: 17th of 20 · 13 pts from 17 games (goal difference -12)"
+      "text": "Premier League: 18th of 20 · 13 pts from 17 games (goal difference -12)"
      },
      "last": {
       "text": "Last: Fulham 0–4 Brighton (Lost)",
@@ -896,56 +896,56 @@
        "date": "2026-12-09"
       },
       {
-       "title": "Claude Code Review, explained",
-       "link": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
-       "kind": "",
-       "source": "Claude on YouTube · Building with Claude",
        "date": "2026-12-10",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
+       "source": "Claude on YouTube · Building with Claude",
+       "title": "Claude Code Review, explained",
        "video": true,
        "views": 718697
       },
       {
-       "title": "Hill climbing with Claude Code",
-       "link": "https://www.youtube.com/watch?v=rjI-Xieb9v8",
-       "kind": "",
-       "source": "Claude on YouTube · Building with Claude",
        "date": "2026-12-15",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=rjI-Xieb9v8",
+       "source": "Claude on YouTube · Building with Claude",
+       "title": "Hill climbing with Claude Code",
        "video": true,
        "views": 497719
       },
       {
-       "title": "Everything new in Claude this month",
-       "link": "https://www.youtube.com/watch?v=KM40iaIkzPY",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-12-19",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=KM40iaIkzPY",
+       "source": "Claude on YouTube",
+       "title": "Everything new in Claude this month",
        "video": true,
        "views": 304515
       },
       {
-       "title": "Introducing Claude Conjectures",
-       "link": "https://www.youtube.com/watch?v=1tyywaRhWck",
-       "kind": "",
-       "source": "Anthropic on YouTube",
        "date": "2026-12-17",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=1tyywaRhWck",
+       "source": "Anthropic on YouTube",
+       "title": "Introducing Claude Conjectures",
        "video": true,
        "views": 295689
       },
       {
-       "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
-       "link": "https://www.youtube.com/watch?v=hSEQpCT99fA",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-12-21",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=hSEQpCT99fA",
+       "source": "Claude on YouTube",
+       "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
        "video": true,
        "views": 201307
       },
       {
-       "title": "How Harvey counts on Claude to reason like a lawyer",
-       "link": "https://www.youtube.com/watch?v=AODgOqW4DGw",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-12-14",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=AODgOqW4DGw",
+       "source": "Claude on YouTube",
+       "title": "How Harvey counts on Claude to reason like a lawyer",
        "video": true,
        "views": 164524
       }
@@ -1494,12 +1494,12 @@
   "bullets": [
    "Cyber attacks in UK finance hit record as AI fuels ‘relentless’ hacks (Financial Times)",
    "FCA opens investigation into Own Gold Global Limited (FCA)",
+   "Revolut and Monzo account for a quarter of UK bank fraud complaints (Financial Times)",
    "Credit Agency Equifax Fined £781,000 by FCA (LeapRate)",
-   "Oscar Piastri: First time in my career I had to adapt so much (Autosport)",
-   "Why Miami was the first sign Piastri needed to change his driving style for F1 2026 (Autosport)"
+   "Oscar Piastri: First time in my career I had to adapt so much (Autosport)"
   ],
   "by": "headlines",
-  "made": "2026-12-28T00:14+00:00"
+  "made": "2026-12-28T01:41+00:00"
  },
  "jokes": {
   "date": "2026-12-28",
