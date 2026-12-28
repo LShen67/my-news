@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-28T23:00+00:00",
+ "updated": "2026-12-28T23:52+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -578,6 +578,15 @@
     {
      "items": [
       {
+       "title": "Fulham eye Vítor Pereira as replacement for under-fire Arbeloa",
+       "link": "https://www.theguardian.com/football/2026/dec/28/fulham-vitor-pereira-alvaro-arbeloa-replacement-premier-league",
+       "source": "The Guardian",
+       "summary": "Arbeloa winless in nine as relegation threat grows Pereira kept up Wolves and Forest in previous roles Fulham have identified Vítor Pereira as a potential replacement for Álvaro…",
+       "time": "2026-12-28T23:18:38+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "Jack Hinshelwood double keeps Brighton riding high and Fulham in tailspin",
        "link": "https://www.theguardian.com/football/2026/dec/26/fulham-brighton-premier-league-match-report",
        "source": "The Guardian",
@@ -594,7 +603,8 @@
        "time": "2026-12-19T18:32:38+00:00",
        "outlets": 1,
        "older": true,
-       "new": false
+       "new": false,
+       "earlier": true
       },
       {
        "title": "Why Gomez is the Premier League's most unusual player",
@@ -1680,7 +1690,7 @@
    "Oscar Piastri: First time in my career I had to adapt so much (Autosport)"
   ],
   "by": "headlines",
-  "made": "2026-12-28T23:00+00:00"
+  "made": "2026-12-28T23:52+00:00"
  },
  "jokes": {
   "date": "2026-12-28",
