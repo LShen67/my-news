@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-28T13:38+00:00",
+ "updated": "2026-12-28T14:16+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -431,22 +431,21 @@
     {
      "items": [
       {
+       "title": "Why Gomez is the Premier League's most unique player",
+       "link": "https://www.skysports.com/football/news/12040/13628030/diego-gomez-brightons-midfielder-turned-winger-is-the-premier-leagues-most-unique-player",
+       "source": "Sky Sports",
+       "summary": "Alvaro Arbeloa had warned his Fulham players to be wary of Brighton's diagonal passes out to Diego Gomez. \"We knew that they like to play long to the right side and try to win the…",
+       "time": "2026-12-28T09:29:00+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "Jack Hinshelwood double keeps Brighton riding high and Fulham in tailspin",
        "link": "https://www.theguardian.com/football/2026/dec/26/fulham-brighton-premier-league-match-report",
        "source": "The Guardian",
        "summary": "With an hour gone at Craven Cottage, Brighton already 3-0 up, and the away fans amusing themselves in a near-silent Boxing Day stadium by singing a song that ends with “this year,…",
        "time": "2026-12-26T17:13:45+00:00",
        "outlets": 1,
-       "new": false
-      },
-      {
-       "title": "Fulham fan: ‘Robinson’s red card killed us’ in Leeds defeat",
-       "link": "https://www.bbc.co.uk/sport/football/videos/c58j4jvged9xo?at_medium=RSS&at_campaign=rss",
-       "source": "BBC Sport",
-       "summary": "Fulham fan John Charles said his team had the edge over Leeds in the first half until Antonee Robinson's red card.",
-       "time": "2026-12-19T18:32:38+00:00",
-       "outlets": 1,
-       "older": true,
        "new": false
       }
      ],
@@ -1489,7 +1488,7 @@
    "Credit Agency Equifax Fined £781,000 by FCA (LeapRate)"
   ],
   "by": "headlines",
-  "made": "2026-12-28T13:38+00:00"
+  "made": "2026-12-28T14:16+00:00"
  },
  "jokes": {
   "date": "2026-12-28",
