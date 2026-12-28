@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-28T08:48+00:00",
+ "updated": "2026-12-28T09:59+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -68,20 +68,20 @@
        "new": false
       },
       {
+       "title": "Worrying trend? AI encryption risks prompt UK consumers to open backup bank accounts, GlobalData finds",
+       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPczY3N0VEbFZZYjFWTEZ5TnB5dnZJbnRfVmhsT2lvRUdKcHVhWHMwYWlFenotMU9GVUs5ZTVTTDVsTFFCTTA2aTdzLUV5UHhVYk51RjRMLWIzSnBjeFVyMUpOYnBGajc0djNqbHE3SGNON0RjWS02THBaM21iRzYtTVdhdFFwQkk3M1g5YVd6dDRabkg1X1hNaElxMU5ybm9VekcwdmxabDhSUDRCU0g4Vk40Y2l6SmN4dW9OcXlUQmltbERJMEdTbXhDUWxrVWNtaWxnWk9HT2Q?oc=5",
+       "source": "IOL",
+       "summary": "",
+       "time": "2026-12-28T03:48:26+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "AI bots want to get into your bank account – will you let them?",
        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbW5oTzBTeFdGYkxwYnFwWi12UmgxeGZkUm9XTEc0aU5sNk1JaGpYNTVvQWw0WElHeUZBYVBleTZRZ1I1SHFuVnNUOXExX1lOZjFaY1Q5V0ZFcHZySm4ySnRENUFjUjZhbHRxNXZNSGZPc2ZwYnRLTldUSTdodlNQd3RfcnlvNTdfOHJZMm9SUVBIOVR1c291bWtRRTZCanRld1lYdFIzQXFYYjQ?oc=5",
        "source": "The Telegraph",
        "summary": "",
        "time": "2026-12-27T10:00:00+00:00",
-       "outlets": 1,
-       "new": false
-      },
-      {
-       "title": "AI can help manage your finances. Banks have concerns",
-       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNLVVzSWpfVzM2ZlNSUWx6blFLQjEzVFkxQXJ0UnQzVHpWMWJSeE5Vcm9BQ1pjcW82bkJySXJ6ZGg2VTdrWDVfME5YZ1RCSk5ZNDBORlU5Wm5vTXV0ckRILXJNQkZmdEN4MkdESHdDWGNVRFY5QUJCQjFqOF9FVnFzdFoydmRpWkJDS2tlZldXdVZhOXI5VFlfcG5naGxYbTJRMGJV?oc=5",
-       "source": "The Independent",
-       "summary": "",
-       "time": "2026-12-23T15:14:00+00:00",
        "outlets": 1,
        "new": false
       }
@@ -1489,7 +1489,7 @@
    "Oscar Piastri: First time in my career I had to adapt so much (Autosport)"
   ],
   "by": "headlines",
-  "made": "2026-12-28T08:48+00:00"
+  "made": "2026-12-28T09:59+00:00"
  },
  "jokes": {
   "date": "2026-12-28",
