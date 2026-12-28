@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-28T09:59+00:00",
+ "updated": "2026-12-28T12:24+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -1138,14 +1138,14 @@
     {
      "items": [
       {
-       "title": "🎄 Happy Holidays, and Thank You for 2026 ✨",
-       "link": "https://eliterecruiter-newsletter.beehiiv.com/p/the-elite-edge-2026-year-in-review-part-1",
+       "title": "🧭 Find Your Ikigai Before 2027 ✨",
+       "link": "https://eliterecruiter-newsletter.beehiiv.com/p/the-elite-edge-2026-year-in-review-part-2",
        "source": "The Elite Edge",
        "summary": "Doing The Research For You.",
-       "time": "2026-12-21T12:00:00+00:00",
-       "mins": 5,
+       "time": "2026-12-28T12:00:00+00:00",
+       "mins": 7,
        "outlets": 1,
-       "new": false
+       "new": true
       },
       {
        "title": "2026 round-up: this year in governance",
@@ -1176,6 +1176,17 @@
        "outlets": 1,
        "pocketcasts": "https://pca.st/episode/1e715d4a-246e-42d8-b3c2-db2959144e8e",
        "new": false
+      },
+      {
+       "title": "🎄 Happy Holidays, and Thank You for 2026 ✨",
+       "link": "https://eliterecruiter-newsletter.beehiiv.com/p/the-elite-edge-2026-year-in-review-part-1",
+       "source": "The Elite Edge",
+       "summary": "Doing The Research For You.",
+       "time": "2026-12-21T12:00:00+00:00",
+       "mins": 5,
+       "outlets": 1,
+       "new": false,
+       "earlier": true
       },
       {
        "title": "How to Communicate with Confidence in Executive Meetings",
@@ -1522,7 +1533,7 @@
    "Oscar Piastri: First time in my career I had to adapt so much (Autosport)"
   ],
   "by": "headlines",
-  "made": "2026-12-28T09:59+00:00"
+  "made": "2026-12-28T12:24+00:00"
  },
  "jokes": {
   "date": "2026-12-28",
