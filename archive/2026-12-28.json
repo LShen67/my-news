@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-28T17:00+00:00",
+ "updated": "2026-12-28T18:05+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -295,15 +295,6 @@
     {
      "items": [
       {
-       "title": "FCA Fines Equifax £781,000 After Overseas Firm Conducts 61,386 Credit Record Searches",
-       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNc0RVVnlhdzQ3cGlLTzZlcUVtVDJjU0tSU0lPT1A2X1JjSklPTlQxSGNUdnUyczcxZ18tQUZlSFJYUjRWWUZmeWg5cEdTaHNUR244cGlVblZKYTFzaGcyakNJejBlZVV0MXVmSEpBUEloRHhKOUZwWUF6dWRUajMyOVdoMjNYcVE5Tjh2dVhvV05qcGkwY2FKcW5VVWlZMmxNY0tUS1YtZlFSR05l?oc=5",
-       "source": "FinanceFeeds",
-       "summary": "",
-       "time": "2026-12-21T17:52:16+00:00",
-       "outlets": 2,
-       "new": true
-      },
-      {
        "title": "Credit card debt gets its own day. Experian puts the saving at £14.2m",
        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZmdpU1psbzFkRkxYa3JWUVJQSnduVG91ZmNSeExtdGh0ZFoyOGpFeFdzbjlzTzNEejA1Z3FwbjhKMHYwQW05LTAtcEdUeUhIYzFHam5zeEJIdkgtaF9RY0MzOWptUmVsaUNFUWxFSlpYUzZDbnBPNEc2NDNyLW5ianNjWTRHSDd0TTMyaTVn?oc=5",
        "source": "PPC Land",
@@ -322,22 +313,31 @@
        "new": false
       },
       {
-       "title": "Credit Agency Equifax Fined £781,000 by FCA",
-       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVmw3Snoyand0WEVaNmtlTTJGeXRnYzNuSVhQNEpPdHN4U2xQWnpHbVRSb09JZkE5cDdlNHNoTW8xNzdHLUJtcDlGYmRrT3VNZEczVWh2Z1NlcHRiVzRTX2F5b1lrQzYxdWljU1hndC1YNzZlRTFKWTZ1ZTZxYmVnWUVUWTQ?oc=5",
-       "source": "LeapRate",
-       "summary": "",
-       "time": "2026-12-21T17:00:09+00:00",
-       "outlets": 2,
-       "new": false,
-       "earlier": true
-      },
-      {
        "title": "FCA fines Equifax for wrongly sharing personal data with unauthorized firm",
        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQmw0ZXFDTzY4RWpDV0RNX2xqaVA2cGZaUEdFbXVYN0o1OXlZQmkzLVZsbnJ2SUJWQ0xVTnl4aGp2T0dfeU1WbzFpeWFjdVNnVDNWRkIyN3lDU3p4TEQxVFUxNC12ZkVOUkZYMHFnVmIwZXdIRGZFcmtFaEpvaWxlRWlrdnpyQ3MxNEVJZHU0c3Rmb01rV2tqRl85N1FDRTNZd05ORTVkQUZpeHFTaC1lZ2pOUURzdTVYaVd4VDRIdTJZOXpvM08zLQ?oc=5",
        "source": "Compliance Week",
        "summary": "",
        "time": "2026-12-26T01:06:59+00:00",
        "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "FCA Fines Equifax £781,000 After Overseas Firm Conducts 61,386 Credit Record Searches",
+       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNc0RVVnlhdzQ3cGlLTzZlcUVtVDJjU0tSU0lPT1A2X1JjSklPTlQxSGNUdnUyczcxZ18tQUZlSFJYUjRWWUZmeWg5cEdTaHNUR244cGlVblZKYTFzaGcyakNJejBlZVV0MXVmSEpBUEloRHhKOUZwWUF6dWRUajMyOVdoMjNYcVE5Tjh2dVhvV05qcGkwY2FKcW5VVWlZMmxNY0tUS1YtZlFSR05l?oc=5",
+       "source": "FinanceFeeds",
+       "summary": "",
+       "time": "2026-12-21T17:52:16+00:00",
+       "outlets": 2,
+       "new": true,
+       "earlier": true
+      },
+      {
+       "title": "Credit Agency Equifax Fined £781,000 by FCA",
+       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVmw3Snoyand0WEVaNmtlTTJGeXRnYzNuSVhQNEpPdHN4U2xQWnpHbVRSb09JZkE5cDdlNHNoTW8xNzdHLUJtcDlGYmRrT3VNZEczVWh2Z1NlcHRiVzRTX2F5b1lrQzYxdWljU1hndC1YNzZlRTFKWTZ1ZTZxYmVnWUVUWTQ?oc=5",
+       "source": "LeapRate",
+       "summary": "",
+       "time": "2026-12-21T17:00:09+00:00",
+       "outlets": 2,
        "new": false,
        "earlier": true
       }
@@ -471,13 +471,23 @@
        "new": false
       },
       {
+       "title": "Isack Hadjar delighted as Max Verstappen recalls his first F1 pole lap time",
+       "link": "https://www.motorsport.com/f1/news/isack-hadjar-delighted-as-max-verstappen-recalls-his-first-f1-pole-lap-time/10885330/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+       "source": "Motorsport.com",
+       "summary": "Red Bull Formula 1 driver Isack Hadjar was left delighted after his team-mate and four-time champion Max Verstappen remembered the lap time that earned him his first F1 pole…",
+       "time": "2026-12-28T17:00:05+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "The crucial lesson Perez didn’t expect to learn at Cadillac",
        "link": "https://www.autosport.com/f1/news/the-crucial-lesson-perez-didnt-expect-to-learn-at-cadillac/10885311/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
        "source": "Autosport",
        "summary": "“It’s better to be alone than in bad company,” a quote popularly attributed to George Washington, ought to be a lesson to all Formula 1 drivers who have struggled in some regard…",
        "time": "2026-12-28T15:00:03+00:00",
        "outlets": 2,
-       "new": true
+       "new": true,
+       "earlier": true
       },
       {
        "title": "The factors behind Red Bull's slow start to F1 2026",
@@ -1245,6 +1255,27 @@
        "new": true
       },
       {
+       "title": "How to Communicate with Confidence in Executive Meetings",
+       "link": "https://levelupwithethanevans.substack.com/p/how-to-communicate-with-confidence",
+       "source": "Level Up Newsletter",
+       "summary": "Stop undermining your authority, command greater respect, and remain open to feedback without sacrificing conviction and gravitas",
+       "time": "2026-12-22T13:31:38+00:00",
+       "mins": 3,
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "335. The four principles that multiply a leader's impact",
+       "link": "https://omny.fm/shows/inside-the-strategy-room/335-the-four-principles-that-multiply-a-leaders-impact",
+       "source": "Inside the Strategy Room",
+       "summary": "Leaders are wired to scan for risk, but advantage comes from spotting opportunity. The Discovery Group founder and CEO Adrian Gore joins McKinsey CFO Yuval Atsmon to discuss his…",
+       "time": "2026-12-22T20:00:00+00:00",
+       "mins": 40,
+       "outlets": 1,
+       "pocketcasts": "https://pca.st/episode/1e715d4a-246e-42d8-b3c2-db2959144e8e",
+       "new": false
+      },
+      {
        "title": "2026 round-up: this year in governance",
        "link": "https://boardagenda.com/2026/12/23/2026-round-up-this-year-in-governance/",
        "source": "Board Agenda",
@@ -1261,18 +1292,8 @@
        "summary": "Growth without oversight and accountability is as much a danger today as it was when Nick Leeson brought down Barings Bank. The post Governance and the ‘bad apple’ appeared first…",
        "time": "2026-12-23T07:52:48+00:00",
        "outlets": 1,
-       "new": false
-      },
-      {
-       "title": "335. The four principles that multiply a leader's impact",
-       "link": "https://omny.fm/shows/inside-the-strategy-room/335-the-four-principles-that-multiply-a-leaders-impact",
-       "source": "Inside the Strategy Room",
-       "summary": "Leaders are wired to scan for risk, but advantage comes from spotting opportunity. The Discovery Group founder and CEO Adrian Gore joins McKinsey CFO Yuval Atsmon to discuss his…",
-       "time": "2026-12-22T20:00:00+00:00",
-       "mins": 40,
-       "outlets": 1,
-       "pocketcasts": "https://pca.st/episode/1e715d4a-246e-42d8-b3c2-db2959144e8e",
-       "new": false
+       "new": false,
+       "earlier": true
       },
       {
        "title": "🎄 Happy Holidays, and Thank You for 2026 ✨",
@@ -1281,17 +1302,6 @@
        "summary": "Doing The Research For You.",
        "time": "2026-12-21T12:00:00+00:00",
        "mins": 5,
-       "outlets": 1,
-       "new": false,
-       "earlier": true
-      },
-      {
-       "title": "How to Communicate with Confidence in Executive Meetings",
-       "link": "https://levelupwithethanevans.substack.com/p/how-to-communicate-with-confidence",
-       "source": "Level Up Newsletter",
-       "summary": "Stop undermining your authority, command greater respect, and remain open to feedback without sacrificing conviction and gravitas",
-       "time": "2026-12-22T13:31:38+00:00",
-       "mins": 3,
        "outlets": 1,
        "new": false,
        "earlier": true
@@ -1609,7 +1619,9 @@
    ]
   }
  ],
- "kept": [],
+ "kept": [
+  "🆕 New this week"
+ ],
  "tips": {
   "claude": {
    "tip": "Before sending a complicated prompt, imagine handing it to a colleague with no background on the task. If they would be confused, Claude probably will be too.",
@@ -1625,12 +1637,12 @@
   "bullets": [
    "Revolut and Monzo account for a quarter of UK bank fraud complaints (Financial Times)",
    "EXPGY: Experian Joins MEDITECH Alliance Program (GuruFocus)",
-   "FCA Fines Equifax £781,000 After Overseas Firm Conducts 61,386 Credit Record Searches (FinanceFeeds)",
-   "The crucial lesson Perez didn’t expect to learn at Cadillac (Autosport)",
-   "Cyber attacks in UK finance hit record as AI fuels ‘relentless’ hacks (Financial Times)"
+   "Cyber attacks in UK finance hit record as AI fuels ‘relentless’ hacks (Financial Times)",
+   "FCA opens investigation into Own Gold Global Limited (FCA)",
+   "Oscar Piastri: First time in my career I had to adapt so much (Autosport)"
   ],
   "by": "headlines",
-  "made": "2026-12-28T17:00+00:00"
+  "made": "2026-12-28T18:05+00:00"
  },
  "jokes": {
   "date": "2026-12-28",
