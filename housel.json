@@ -1,5 +1,5 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "conf": "{\"name\": \"\\ud83d\\udcac Morgan Housel\", \"new_days\": 7, \"type\": \"housel\"}|v2",
  "authors": {
   "https://collabfund.com/blog/valuable-things-compound/": "Ted Lamade",
@@ -25,14 +25,15 @@
  "block": {
   "quotes": [
    {
-    "text": "But there’s only one way to stay wealthy: some combination of frugality and paranoia.",
-    "post": "Getting Wealthy vs. Staying Wealthy",
-    "link": "https://collabfund.com/blog/getting-wealthy-vs-staying-wealthy/",
-    "date": "2022-11-28",
+    "text": "The only way to build wealth is to have a gap between your ego and your income.",
+    "post": "Little Rules About Big Things",
+    "link": "https://collabfund.com/blog/little-rules-about-big-things/",
+    "date": "2025-08-13",
     "new": false
    }
   ],
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "total": 35
- }
+ },
+ "failed": ""
 }
