@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-28T02:57+00:00",
+ "updated": "2026-12-28T06:08+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -49,7 +49,7 @@
        "source": "Reuters",
        "summary": "",
        "time": "2026-12-21T19:39:43+00:00",
-       "outlets": 5,
+       "outlets": 12,
        "new": false
       }
      ],
@@ -240,7 +240,7 @@
        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZmdpU1psbzFkRkxYa3JWUVJQSnduVG91ZmNSeExtdGh0ZFoyOGpFeFdzbjlzTzNEejA1Z3FwbjhKMHYwQW05LTAtcEdUeUhIYzFHam5zeEJIdkgtaF9RY0MzOWptUmVsaUNFUWxFSlpYUzZDbnBPNEc2NDNyLW5ianNjWTRHSDd0TTMyaTVn?oc=5",
        "source": "PPC Land",
        "summary": "",
-       "time": "2026-12-27T20:48:45+00:00",
+       "time": "2026-12-27T20:56:51+00:00",
        "outlets": 1,
        "tag": "Experian",
        "new": false
@@ -310,7 +310,7 @@
        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNDVBQl92WDh2SmIza2JkUHhjR3NnQTFaT1NYVHJmY1lhc2tMenpUeGtOSnd5bFFCNEFmWGZPYUtnSzU4bVpOeTlGeENGOHF4Wk1yWEUzZHVPal9kV2VXbk4zMHhhQTBqcFljbWJ3ZG9sX2E3eUpDSmZjbURjUWszQ21tb1AwbzFGbzdSMUVfWlY1Z1lUbGc?oc=5",
        "source": "FinanceX Magazine",
        "summary": "",
-       "time": "2026-12-24T16:25:49+00:00",
+       "time": "2026-12-24T09:32:18+00:00",
        "outlets": 1,
        "new": false
       },
@@ -464,26 +464,6 @@
      "last": {
       "text": "Last: Fulham 0–4 Brighton (Lost)",
       "date": "2026-12-26"
-     },
-     "videos": [
-      {
-       "title": "Defeat at the Cottage | Fulham 0-4 Brighton | Premier League Highlights",
-       "link": "https://www.youtube.com/watch?v=wVg7yKaaRjM",
-       "time": "2026-12-26T22:00:16+00:00",
-       "channel": "Fulham FC"
-      },
-      {
-       "title": "Smith Rowe and Larsson Back in Contention | Álvaro Arbeloa Press Conference | Fulham v Brighton",
-       "link": "https://www.youtube.com/watch?v=GVmjtQt1aKU",
-       "time": "2026-12-24T12:33:37+00:00",
-       "channel": "Fulham FC"
-      }
-     ],
-     "video": {
-      "title": "Defeat at the Cottage | Fulham 0-4 Brighton | Premier League Highlights",
-      "link": "https://www.youtube.com/watch?v=wVg7yKaaRjM",
-      "time": "2026-12-26T22:00:16+00:00",
-      "channel": "Fulham FC"
      },
      "name": "Fulham (men's team)",
      "type": "feed"
@@ -1103,6 +1083,7 @@
        "time": "2026-12-21T04:00:57+00:00",
        "mins": 40,
        "outlets": 1,
+       "older": true,
        "pocketcasts": "https://pca.st/itunes/458827716",
        "new": false
       },
@@ -1164,17 +1145,6 @@
        "mins": 40,
        "outlets": 1,
        "pocketcasts": "https://pca.st/episode/1e715d4a-246e-42d8-b3c2-db2959144e8e",
-       "new": false
-      },
-      {
-       "title": "617R: How to Start a Big Leadership Role, with Carol Kauffman",
-       "link": "https://coachingforleaders.com/podcast/rebroadcast-617/",
-       "source": "Coaching for Leaders",
-       "summary": "Carol Kauffman: Real-Time Leadership Carol Kauffman is an international leader in the field of coaching and has more than 40,000 hours of practice. Her clients are C-level leaders…",
-       "time": "2026-12-21T04:00:57+00:00",
-       "mins": 40,
-       "outlets": 1,
-       "pocketcasts": "https://pca.st/itunes/458827716",
        "new": false
       }
      ],
@@ -1499,7 +1469,7 @@
    "Oscar Piastri: First time in my career I had to adapt so much (Autosport)"
   ],
   "by": "headlines",
-  "made": "2026-12-28T02:57+00:00"
+  "made": "2026-12-28T06:08+00:00"
  },
  "jokes": {
   "date": "2026-12-28",
