@@ -71,6 +71,52 @@ class Brief(unittest.TestCase):
         self.assertEqual(text(b), ["📈 Portfolio: -1.2% on the last trading day"])
         self.assertNotIn("123456", json.dumps(b))
 
+    def test_one_price_or_figure_that_could_not_be_read_is_remembered(self):
+        b = brief.make(report(), None, now=YESTERDAY)
+        r = report()
+        r["sections"][0]["blocks"][1]["rows"][0]["kept"] = "2026-12-27"
+        r["sections"][1]["blocks"][1]["items"][0]["best"] = None
+        r["sections"][1]["blocks"][1]["items"].append({"name": "Lamp", "best": {"price": 9.0, "retailer": "S"}, "hits": []})
+        b = brief.make(r, b, now=NOW)
+        self.assertEqual(text(b), [])
+        self.assertEqual(text(brief.make(report(cpi=(3.9, "2026 Dec"), kettle=20.0), b, now=NOW + timedelta(days=1))),
+                         ["🇬🇧 CPI inflation: 3.9%, was 3.2% (2026 Dec)", "🏷 Kettle is cheaper: £20 at Shop C (was £40)"])
+
+    def test_a_source_that_fails_later_the_same_day(self):
+        b = brief.make(report(easy=4.75), brief.make(report(), None, now=YESTERDAY), now=NOW)
+        gone = report()
+        gone["sections"][1]["blocks"][0] = {"type": "bestbuys", "name": "B", "error": "x"}
+        evening = brief.make(gone, b, now=NOW + timedelta(hours=10))
+        self.assertEqual(text(evening), text(b))
+        self.assertEqual(text(brief.make(report(easy=4.75), evening, now=NOW + timedelta(days=1))), [])
+
+    def test_a_deal_that_ends_and_comes_back_is_told_again(self):
+        hit = report(hits=[{"price": 24.5, "retailer": "Shop D"}])
+        b = brief.make(hit, None, now=YESTERDAY)
+        b = brief.make(report(), b, now=NOW)
+        self.assertEqual(len(text(brief.make(hit, b, now=NOW + timedelta(days=1)))), 1)
+
+    def test_an_offer_has_no_alert_price(self):
+        r = report(hits=[{"price": 38.0, "retailer": "Shop D"}])
+        r["sections"][1]["blocks"][1]["items"][0]["rule"] = "promo"
+        self.assertEqual(text(brief.make(r, brief.make(report(), None, now=YESTERDAY), now=NOW)), ["🏷 Kettle: £38 at Shop D, on offer"])
+
+    def test_the_same_energy_deal_is_told_once(self):
+        def deal(net):
+            r = report()
+            r["sections"][1]["blocks"].append({"type": "energy_deals", "name": "E", "alert": {"label": "T", "net": net}})
+            return r
+        b = brief.make(deal(80), brief.make(report(), None, now=YESTERDAY), now=NOW)
+        self.assertEqual(text(b), ["⚡ Energy deal: T saves about £80 a year"])
+        b = brief.make(deal(82), b, now=NOW + timedelta(days=1))
+        self.assertEqual(text(b), [])
+        self.assertEqual(len(text(brief.make(deal(130), b, now=NOW + timedelta(days=2)))), 1, "better still")
+
+    def test_the_same_trading_day_is_told_once(self):
+        p = lambda day, rows: {"groups": [{"day": day}], "day_date": "2026-12-24", "rows": [{"date": rows}]}
+        b = brief.make(report(), None, p(1.42, "2026-12-24"), now=YESTERDAY)
+        self.assertEqual(text(brief.make(report(), b, p(1.43, "2026-12-28"), now=NOW)), [])
+
     def test_at_most_five_lines_the_days_own_news_first(self):
         first = brief.make(report(), None, now=YESTERDAY)
         r = report(swap=3.0, swap_date="2026-12-27", easy=5, fix=3.5, cpi=(3.0, "2026 Dec"), kettle=30.0, new=3)

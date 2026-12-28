@@ -30,7 +30,7 @@ def facts_of(r, prices=None):
         if b.get("rate") is not None:
             out["swap"] = [b["rate"], b.get("date"), b.get("years")]
     for b in notify.blocks(r, "economy"):
-        out["economy"] = {x["name"]: [x["value"], x.get("when"), x.get("unit") or ""] for x in b.get("rows", []) if not x.get("kept")}
+        out.setdefault("economy", {}).update({x["name"]: [x["value"], x.get("when"), x.get("unit") or ""] for x in b.get("rows") or [] if not x.get("kept")})
     for b in notify.blocks(r, "bestbuys"):
         top = next((x for x in b.get("savings", []) if x.get("group") == "easy" and x.get("rate") is not None), None)
         if top:
@@ -45,21 +45,39 @@ def facts_of(r, prices=None):
             if w.get("hits"):
                 h = w["hits"][0]
                 out.setdefault("hits", {})[w["name"]] = [h.get("price"), h.get("retailer") or h.get("detail") or ""]
+                if w.get("rule", "below") != "below":
+                    out.setdefault("offers", []).append(w["name"])   # watched for an offer: there is no alert price
+            elif best.get("price"):
+                out.setdefault("hits", {})[w["name"]] = None   # checked, and over: the next one is news again
+    for b in notify.blocks(r, "energy_deals"):
+        if not b.get("error"):
+            out["energy"] = [b["alert"]["label"], int(b["alert"]["net"] // 25)] if b.get("alert") else None   # in steps of £25, as its own alert
     g = ((prices or {}).get("groups") or [{}])[0]
     if g.get("day") is not None:
-        out["portfolio"] = [g["day"], max([str(x.get("date") or "") for x in prices.get("rows") or []] or [""])]   # and the day it is about
+        out["portfolio"] = [g["day"], prices.get("day_date") or max([str(x.get("date") or "") for x in prices.get("rows") or []] or [""])]   # and the day it is about
+    return out
+
+
+def carried(old, new):
+    """What is known after this build: new laid over old, item by item, so what could not be read now is not forgotten."""
+    out = dict(old, **new)
+    for k in ("economy", "prices", "hits"):
+        if k in old or k in new:
+            out[k] = dict(old.get(k) or {}, **(new.get(k) or {}))
     return out
 
 
 def changes(now, was):
     """[(how much it matters, screen, line)] for the facts that moved. A fact that wasn't there before is not a change."""
     out = []
-    for name, (price, shop) in (now.get("hits") or {}).items():
-        if (was.get("hits") or {}).get(name) != [price, shop]:
-            out.append((1, "money", "🏷 %s: %s" % (short(name), "%s at %s, at or below your alert price" % (pounds(price), shop) if price else "new offer, " + shop)))
+    for name, hit in (now.get("hits") or {}).items():
+        if hit and (was.get("hits") or {}).get(name) != hit:
+            price, shop = hit
+            why = "on offer" if name in (now.get("offers") or []) else "at or below your alert price"
+            out.append((1, "money", "🏷 %s: %s" % (short(name), "%s at %s, %s" % (pounds(price), shop, why) if price else "new offer, " + shop)))
     for name, (price, shop) in (now.get("prices") or {}).items():
         old = (was.get("prices") or {}).get(name)
-        if old and name not in (now.get("hits") or {}) and old[0] - price >= max(1, old[0] * 0.02):
+        if old and not (now.get("hits") or {}).get(name) and old[0] - price >= max(1, old[0] * 0.02):
             out.append((3, "money", "🏷 %s is cheaper: %s at %s (was %s)" % (short(name), pounds(price), shop, pounds(old[0]))))
     a, b = now.get("savings"), was.get("savings")
     if a and b and abs(a[0] - b[0]) > 0.001:
@@ -76,7 +94,7 @@ def changes(now, was):
             show = lambda v: "£%gbn" % v if unit == "bn" else "%g%%" % v
             out.append((2, "news", "🇬🇧 %s: %s%s (%s)" % (name, show(value), "" if old[0] == value else ", was " + show(old[0]), when)))
     a, b = now.get("portfolio"), was.get("portfolio")
-    if a and (not b or a != b) and abs(a[0]) >= 0.05:
+    if a and (not b or a[1] != b[1]) and abs(a[0]) >= 0.05:   # the same day's figure, corrected later, is not news
         out.append((2 if abs(a[0]) >= 1 else 4, "money", "📈 Portfolio: %+.1f%% on the last trading day" % a[0]))
     return out
 
@@ -123,13 +141,13 @@ def make(r, before, prices=None, now=None):
         ref, since = before.get("facts") or {}, before["date"]
     else:
         ref, since = before.get("ref") or {}, before.get("since")
-    facts = facts_of(r, prices)
-    lines = today_lines(r, today) + (changes(facts, ref) if since else []) + sleep_line(r, today) + new_stories(r)
+    facts = carried(before.get("facts") or {}, facts_of(r, prices))   # with this morning's, if a source has failed since
+    told, deal = ref.get("energy"), facts.get("energy")
+    known = told and deal and told[0] == deal[0] and deal[1] <= told[1]   # the same energy deal as yesterday, no better
+    lines = [x for x in today_lines(r, today) if not (known and x[2].startswith("⚡"))] + (changes(facts, ref) if since else []) + sleep_line(r, today) + new_stories(r)
     lines.sort(key=lambda x: x[0])   # stable: equal ones keep the order above
-    # A fact that could not be read today is carried on, so tomorrow still has something to compare with
-    kept = dict(ref, **facts)
     return {"date": today.isoformat(), "lines": [{"screen": s, "text": t} for _, s, t in lines[:MOST]], "more": max(0, len(lines) - MOST),
-            "facts": kept, "ref": ref, "since": since}
+            "facts": facts, "ref": ref, "since": since}
 
 
 def read(path):
