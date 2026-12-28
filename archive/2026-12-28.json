@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-28T19:58+00:00",
+ "updated": "2026-12-28T20:56+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -44,13 +44,23 @@
        "new": false
       },
       {
+       "title": "Don't kill humanity or take control of it: Claude's new rules for an increasingly autonomous AI",
+       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zTFItVkttRGN4OHlzNUNFbWxvaUlEaHdhRzFvV1BhOUxuZFp4blJrYTJyR2RWQmFBT2haTDM0VkhzS3ZkX1M1Z05xR2RXRlBVdmRDb2V6TkxFVmZ2aHhTSlhndC1QVzRRYmZCdw?oc=5",
+       "source": "Ynetnews",
+       "summary": "",
+       "time": "2026-12-23T12:31:49+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "Anthropic launches Claude Opus 5.6 with new, stricter safeguards",
        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10ZlRSQU1TY0tJampoQl9NLUdTTkJ3T2pWZEFrb0U3bG8xM29iWFZyOTVMUGNiblB3aVB4Qy1CdzkyTFFBdWF0eGw5alpIbDB0RXlLLTBpNzY0UFgyNW1rYw?oc=5",
        "source": "Mashable",
        "summary": "",
        "time": "2026-12-22T10:18:00+00:00",
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       },
       {
        "title": "Anthropic launches Claude 5.6 models with tighter safeguards",
@@ -171,7 +181,7 @@
        "source": "Financial Times",
        "summary": "",
        "time": "2026-12-26T05:05:15+00:00",
-       "outlets": 4,
+       "outlets": 5,
        "tag": "Monzo",
        "new": false
       },
@@ -305,6 +315,24 @@
     {
      "items": [
       {
+       "title": "Equifax credit score settlement deadline is here. Consumers may receive up to $280",
+       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORnNKeC1WaDhHN1BvZHpzQWV6MzV4cXBFU3RDc1ppSTZhRlhaTk0zbzhYa2RxWW5zZHlGTVdicU1nRm9VNGpmTzJqX2lQaG9pTmcxdGVjcDhnM20wY3FseWx0U291NmNFMmdNSHpRUl9qbHh1bWZpSEJYVWMycDVfaTBnd1FEdzNHMmY0Yg?oc=5",
+       "source": "The Independent",
+       "summary": "",
+       "time": "2026-12-28T18:46:00+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
+       "title": "Final hours to claim payment from $100 million Equifax settlement - here’s who qualifies",
+       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOFgyZ2dIQnlHODJkaXVTZzc1aHdpbml4VkR5NVo1YjRLV1F0dGZITkJDOUkwMVNkdmVtOVE1U2NTTjMzeWlxT2VBRU9FQjJ1cTZPcndKLUZqMktjLTVKQVgwc2lxTTFFRjM1V0NLQjJNZ1lNcWdrRW9JZTNSTFVpaw?oc=5",
+       "source": "AOL.co.uk",
+       "summary": "",
+       "time": "2026-12-28T20:36:27+00:00",
+       "outlets": 1,
+       "new": false
+      },
+      {
        "title": "Credit card debt gets its own day. Experian puts the saving at £14.2m",
        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZmdpU1psbzFkRkxYa3JWUVJQSnduVG91ZmNSeExtdGh0ZFoyOGpFeFdzbjlzTzNEejA1Z3FwbjhKMHYwQW05LTAtcEdUeUhIYzFHam5zeEJIdkgtaF9RY0MzOWptUmVsaUNFUWxFSlpYUzZDbnBPNEc2NDNyLW5ianNjWTRHSDd0TTMyaTVn?oc=5",
        "source": "PPC Land",
@@ -320,7 +348,8 @@
        "summary": "",
        "time": "2026-12-27T14:23:17+00:00",
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       },
       {
        "title": "FCA fines Equifax for wrongly sharing personal data with unauthorized firm",
@@ -329,7 +358,8 @@
        "summary": "",
        "time": "2026-12-26T01:06:59+00:00",
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       },
       {
        "title": "FCA Fines Equifax £781,000 After Overseas Firm Conducts 61,386 Credit Record Searches",
@@ -548,15 +578,6 @@
     {
      "items": [
       {
-       "title": "Why Gomez is the Premier League's most unusual player",
-       "link": "https://www.skysports.com/football/news/12040/13628030/diego-gomez-brightons-midfielder-turned-winger-is-the-premier-leagues-most-unique-player",
-       "source": "Sky Sports",
-       "summary": "Alvaro Arbeloa had warned his Fulham players to be wary of Brighton's diagonal passes out to Diego Gomez. \"We knew that they like to play long to the right side and try to win the…",
-       "time": "2026-12-28T09:29:00+00:00",
-       "outlets": 1,
-       "new": true
-      },
-      {
        "title": "Jack Hinshelwood double keeps Brighton riding high and Fulham in tailspin",
        "link": "https://www.theguardian.com/football/2026/dec/26/fulham-brighton-premier-league-match-report",
        "source": "The Guardian",
@@ -573,7 +594,16 @@
        "time": "2026-12-19T18:32:38+00:00",
        "outlets": 1,
        "older": true,
-       "new": false,
+       "new": false
+      },
+      {
+       "title": "Why Gomez is the Premier League's most unusual player",
+       "link": "https://www.skysports.com/football/news/12040/13628030/diego-gomez-brightons-midfielder-turned-winger-is-the-premier-leagues-most-unique-player",
+       "source": "Sky Sports",
+       "summary": "Alvaro Arbeloa had warned his Fulham players to be wary of Brighton's diagonal passes out to Diego Gomez. \"We knew that they like to play long to the right side and try to win the…",
+       "time": "2026-12-28T09:29:00+00:00",
+       "outlets": 1,
+       "new": true,
        "earlier": true
       }
      ],
@@ -1650,7 +1680,7 @@
    "Oscar Piastri: First time in my career I had to adapt so much (Autosport)"
   ],
   "by": "headlines",
-  "made": "2026-12-28T19:58+00:00"
+  "made": "2026-12-28T20:56+00:00"
  },
  "jokes": {
   "date": "2026-12-28",
