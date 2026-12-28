@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-28T19:28+00:00",
+ "updated": "2026-12-28T19:58+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -44,12 +44,12 @@
        "new": false
       },
       {
-       "title": "Anthropic launches Claude 5.6 models with tighter safeguards",
-       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa1JwZjcybVR4enMxUXpNS0xrbExRbTdkUmpfOUotVWc2aXVFUFQ1U1RYUTMyREVBOTZORTFZSUZjbFRxOEVaYjM5aEwyZTF1NENQdHZ6MEo5LVhfYWw4TERId2dZc2JFM1VobGVHc0R3SVRpY05UdEhMeWRWYm5XYmF4ZDFyR3NoMzhfR3J5RUsyRS16QnBoOUF0bF9RTEFkd29LUWhYZmhWZw?oc=5",
-       "source": "Reuters",
+       "title": "Anthropic launches Claude Opus 5.6 with new, stricter safeguards",
+       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10ZlRSQU1TY0tJampoQl9NLUdTTkJ3T2pWZEFrb0U3bG8xM29iWFZyOTVMUGNiblB3aVB4Qy1CdzkyTFFBdWF0eGw5alpIbDB0RXlLLTBpNzY0UFgyNW1rYw?oc=5",
+       "source": "Mashable",
        "summary": "",
-       "time": "2026-12-21T19:39:43+00:00",
-       "outlets": 12,
+       "time": "2026-12-22T10:18:00+00:00",
+       "outlets": 1,
        "new": false
       }
      ],
@@ -1504,7 +1504,7 @@
    "Oscar Piastri: First time in my career I had to adapt so much (Autosport)"
   ],
   "by": "headlines",
-  "made": "2026-12-28T19:28+00:00"
+  "made": "2026-12-28T19:58+00:00"
  },
  "jokes": {
   "date": "2026-12-28",
