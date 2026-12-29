@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-29T18:10+00:00",
+ "updated": "2026-12-29T19:03+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -44,11 +44,11 @@
        "new": false
       },
       {
-       "title": "Anthropic turns off ‘secret’ Claude feature that counted users' key presses and mouse movements after bei",
-       "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxOd3E5MEtNNGFHVnppbW5sdzBxNkF3V2g4a3lSWUdGcERqNjFvVkhtal9DUWdkbDhwekhBbC16cHRENm5zbk1oRmpHNFpuMjF0ck5jSHpObUlzTm9CWUpBNTlUbDBWYjE3MURiMjFNTWhvcnJJVkljbXVuT09YZXR0MFVlRUc0WUFGWXVzeUNwSDFYcnc1UGJfU2FFNE5CSXdRdldNanZmbFQ4cEJQVjJsemM0TC10TC1PN2xpb29FWVdaYkR3aTNjM2VKTWdRWHMxa2E2UjFmcWF3Zkd3OXpDZjNvZlgta2ZKNUNZczNPU1lSUWZDUkMtRnlFTmdRc0ZydlJIQ3FPOV9ESlNmVVBxeWVuVFphWHlKQm9JR0E3aWYxa0YxTmVUTnM4UllVd2wzOWJELXpWU2gzbHNRWVBpd2g3UGZWUmlOeWdR0gHQAkFVX3lxTE5GM2RScGtYVTZWUW4wbzZfVE9WbTl4Q2VMa2VUZldjVm1pUEd6NThzeGV4NW03bUFWQmJDQmhnNU5lNkpybk5YUlVOZkJ5UzBpaTdZN3BvUHBIdEVGRUEwTHpndE5FUld5bXFGaWJLM2t3SEJUOTdTV3dxcE5mWFJoN20zQWRIRkF6YVhzWUNGYThxT2Ixemt5V2lNb0RZZXl3WGZVdEU0dkduUTkzeHhYVzNsN202TnZDNjNpbFpKOGlCWmxXdkhjYU9JdWs1cWpLUEFZVi11NkJtc3FWZW9tV29YWjJ1bzFzWmoyX2pURTJwSm1mU18wai0wT2tvN0I0emNDVlhVYkdYaVdQMmppQW83N08zc0VHSktnYjBCWU83NGZxcUZvS08wT3RiYXR0UVFhWFVYemNNeFhVc2xzR3hIMGxVMWlNNVoyalMyVQ?oc=5",
-       "source": "The Times of India",
+       "title": "Claude update allowed it to collect information about your computer",
+       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVEZYNldtQU5obkZaQnZTWjRLMDF2VTZXaUs0YmIyVmdJQzFEejhtX0otOFJxVDYwbEgxdjl1NmE4QkF0WjZzVGNjRG4zYlNaMlRNM2pyYmRQd18wOEtIVnplTkVDbWt6Z3ZxNm12TnR2V2hXQUk1Z0dNeEpiQ2ctQ3ZFVkNuTVhLSFlMdDhOVQ?oc=5",
+       "source": "The Independent",
        "summary": "",
-       "time": "2026-12-28T15:30:00+00:00",
+       "time": "2026-12-29T17:09:00+00:00",
        "outlets": 1,
        "new": true
       }
@@ -125,6 +125,17 @@
     },
     {
      "items": [
+      {
+       "title": "Lendable backs Vietnam solar with $8.5 million",
+       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLXBlRmIzMldzNDhVMGVCZWtQWndjNkdvRkliS3dwd2JTWDlWVkRCYm1LdHZ1S1FzWW41d3BiMmcyRUNRSHNpd3JFQ2ZaaXBUWW9iQWFmRHpXdTBIenA3b0hCR1FiaUh0TGhCNWh1Njd6c2dzNVhrSW9tbFBROXZvVw?oc=5",
+       "source": "Vietnam Investment Review - VIR",
+       "summary": "",
+       "time": "2026-12-17T08:00:00+00:00",
+       "outlets": 1,
+       "older": true,
+       "tag": "Zable (Lendable)",
+       "new": false
+      },
       {
        "title": "Zable Launches New AI Driven Car Insurance Product",
        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPay1pYjZPUVlhcDVQVU40SmtWRUhoWEdRUjdSaUczaTg0ckthTlR5LUhhd0p6WjU5X2V2R2p5UkdUeTFsbXpjX1htMk1XMTJPVVlDaU5jcDZvVWotZ0NWb1VweXV4RTYxMnVuZnhPdXhoaUcxV2dxOUVDTTBhMHlKdjM0TjVRWHNxaFFqTTNyaVFscG8?oc=5",
@@ -252,11 +263,11 @@
        "new": false
       },
       {
-       "title": "Final hours to claim payment from $100 million Equifax settlement - here’s who qualifies",
-       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOFgyZ2dIQnlHODJkaXVTZzc1aHdpbml4VkR5NVo1YjRLV1F0dGZITkJDOUkwMVNkdmVtOVE1U2NTTjMzeWlxT2VBRU9FQjJ1cTZPcndKLUZqMktjLTVKQVgwc2lxTTFFRjM1V0NLQjJNZ1lNcWdrRW9JZTNSTFVpaw?oc=5",
-       "source": "AOL.co.uk",
+       "title": "Final hours to claim $280 payment from Equifax settlement",
+       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWG44eHZ6Q18wcGctUVphWWhwM3JoeVhLQUl4LUNFd0JpRHFER3JETV9zMnl1Ulg1TTZSR2NWX05hb0xONWhxWV9rcXVDZkppNjlBR1Y2YkFsS3l2eDhWUHZTYWt3VXdXUlN3ZHJxQ01Xb21KZjdWalZYSk5QM0p4RDdCa2tVX2N6amYwaVJXLVRKdHV5S3N3SXptb1RVZw?oc=5",
+       "source": "The Independent",
        "summary": "",
-       "time": "2026-12-28T20:36:27+00:00",
+       "time": "2026-12-28T20:36:00+00:00",
        "outlets": 1,
        "new": false
       },
@@ -1493,7 +1504,7 @@
    "FCA opens investigation into Own Gold Global Limited (FCA)"
   ],
   "by": "headlines",
-  "made": "2026-12-29T18:10+00:00"
+  "made": "2026-12-29T19:03+00:00"
  },
  "jokes": {
   "date": "2026-12-29",
