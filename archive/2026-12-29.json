@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-29T06:22+00:00",
+ "updated": "2026-12-29T06:57+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -131,6 +131,15 @@
        "new": false
       },
       {
+       "title": "Cost of living increases raise debt concerns",
+       "link": "https://www.bbc.co.uk/news/articles/cwkgg05kpddmo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC News",
+       "summary": "One charity says it is expecting \"record numbers of clients coming to register for help\".",
+       "time": "2026-12-29T06:28:44+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "UK government borrows less than expected in November",
        "link": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
        "source": "BBC News",
@@ -146,7 +155,8 @@
        "summary": "",
        "time": "2026-12-22T15:38:51+00:00",
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "Regulation & consumer credit",
@@ -1500,7 +1510,7 @@
    "Equifax credit score settlement deadline is here. Consumers may receive up to $280 (The Independent)"
   ],
   "by": "headlines",
-  "made": "2026-12-29T06:22+00:00"
+  "made": "2026-12-29T06:57+00:00"
  },
  "jokes": {
   "date": "2026-12-29",
