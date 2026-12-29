@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-29T13:00+00:00",
+ "updated": "2026-12-29T13:30+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -69,13 +69,41 @@
     {
      "items": [
       {
+       "title": "UK regulator warns consumers against sharing bank details with AI agents",
+       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9lVWwyWE4xTGszNWM0ZzN5NUx6OTYxNV9OcEUtRmRveXZIV1BiOFUxWXhoY3lCcnhuRktPbFRyOWZCbGdhZldjX1pZOE1YNEJYVkJoM3BfbW1RVVQ5WHBDSkJTVjdmZjA0anVUVWJqazZBNVBzckt1LXFmSUU0cGM?oc=5",
+       "source": "PRESS Insider",
+       "summary": "",
+       "time": "2026-12-29T13:20:00+00:00",
+       "outlets": 16,
+       "new": true
+      },
+      {
+       "title": "UK Watchdog Warns Against Giving AI Agents Bank Access",
+       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xc3BSV1RDYmZDaEpjbnlRdDNob0t0cmFGSUplbkVfM1oyZG1vcFBjMUJuMEVNX1FsT1V4UFJOZ0prcUNfY0JaVjRCcTFibkpnZ3V4N0pvbzMweG1Nb0t4UUNiTkRjR0k1?oc=5",
+       "source": "Demokratis.co.id",
+       "summary": "",
+       "time": "2026-12-29T13:12:07+00:00",
+       "outlets": 3,
+       "new": true
+      },
+      {
+       "title": "FCA urges consumers to stay in control, as 1 in 8 comfortable letting AI agents invest on their behalf",
+       "link": "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf",
+       "source": "FCA",
+       "summary": "One in 8 UK adults (12%) said they would be comfortable allowing a personal AI agent to invest on their behalf without approving every trade, when asked to imagine they had £100…",
+       "time": "2026-12-29T10:00:00+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "UK financial watchdog warns of risks sharing bank data with AI",
        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWXZIVE1OcUVjNzYwb3JuX0NjZDI5a2JaMEpTU1ZkYjB6X0c0eURjSW5ZdkJlaC1hZlZqOFNZa2hsNXdVaHpaTk5tcFVzTnI4d2hLc0dxZ3JydlNRTVFtWGRGeEhrVVIzMkZ5MlMxSXF3aW0ydHpiekpJWFdZYnFfY2pCcFBaenluOXhuTTd0ZzNkeE0zYjV1dnNxQ1QxU05tWmMxQWJlbnVHTEFJM0HSAbMBQVVfeXFMTVpnNHVSaGlpNHhsVFhOMU5BZEN3em5DaG1POXU0N0MxaFhyVGVINElXVkF1dExNeHk1RTRKaFhubzRuc3o1bjAxUXU0TjNnU1JlODZNRUg5eVc4WmtnVlIwd0laaEd3X3BaWXlMN1VIRG50ZFZYaDdnZGxubDFaeUFvSzg1S3g2LWVub2g3b2JnakxoRExDeWRyZGxaQThrNjN6amFnYzUtMTU0aF95bXh2XzQ?oc=5",
        "source": "Nessma TV",
        "summary": "",
        "time": "2026-12-29T09:39:34+00:00",
        "outlets": 6,
-       "new": true
+       "new": true,
+       "earlier": true
       },
       {
        "title": "Don't give an AI agent your bank password, UK watchdog warns",
@@ -84,7 +112,8 @@
        "summary": "",
        "time": "2026-12-29T08:55:00+00:00",
        "outlets": 5,
-       "new": true
+       "new": true,
+       "earlier": true
       },
       {
        "title": "UK's FCA Warns Against Sharing Banking Details With AI Agents",
@@ -93,7 +122,8 @@
        "summary": "",
        "time": "2026-12-29T06:39:54+00:00",
        "outlets": 2,
-       "new": true
+       "new": true,
+       "earlier": true
       },
       {
        "title": "Bank consumers warned against sharing passwords, login details with AI agents",
@@ -1653,14 +1683,14 @@
  "briefing": {
   "date": "2026-12-29",
   "bullets": [
-   "UK financial watchdog warns of risks sharing bank data with AI (Nessma TV)",
-   "Don't give an AI agent your bank password, UK watchdog warns (3News)",
+   "UK regulator warns consumers against sharing bank details with AI agents (PRESS Insider)",
    "Revolut and Monzo account for a quarter of UK bank fraud complaints (Financial Times)",
-   "UK's FCA Warns Against Sharing Banking Details With AI Agents (Tempo.co English)",
-   "Red Bull ties down two more key F1 figures after Verstappen and Mekies (Autosport)"
+   "UK Watchdog Warns Against Giving AI Agents Bank Access (Demokratis.co.id)",
+   "Red Bull ties down two more key F1 figures after Verstappen and Mekies (Autosport)",
+   "FCA opens investigation into Own Gold Global Limited (FCA)"
   ],
   "by": "headlines",
-  "made": "2026-12-29T13:00+00:00"
+  "made": "2026-12-29T13:30+00:00"
  },
  "jokes": {
   "date": "2026-12-29",
