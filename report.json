@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-28T23:52+00:00",
+ "updated": "2026-12-29T00:48+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -50,7 +50,7 @@
        "summary": "",
        "time": "2026-12-23T12:31:49+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
       }
      ],
      "name": "Claude",
@@ -74,7 +74,7 @@
        "summary": "",
        "time": "2026-12-28T03:48:26+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
       },
       {
        "title": "AI bots want to get into your bank account – will you let them?",
@@ -116,7 +116,7 @@
        "summary": "",
        "time": "2026-12-22T15:38:51+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
       }
      ],
      "name": "Regulation & consumer credit",
@@ -243,11 +243,11 @@
        "time": "2026-12-28T12:12:13+00:00",
        "outlets": 2,
        "tag": "Experian",
-       "new": true
+       "new": false
       },
       {
        "title": "Compare the Market axing customer perks from January 16 with customers warned",
-       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYkxpSmt3Vkp6RVM3c0VXN2M1eWlNTnlEbFNNRjV5SjJIOHUzWHZTQlVidzNrREZOYXpnNHNSdjFzaDVpUFBSWFBIU0xTZnkzbnRCUFJ5VEcxXzBiOFFaX0xVM042VUlzU2gtX3RabzhEZlpPWUdLQzZhMTFhTmZKaDBKSnU0QXZWWG9BV0hjN2JHVy1Kai1BWEdoeTXSAaIBQVVfeXFMT3YtQ3UxdTU3aGpWc2dDcmswbDdIR2JUaXM0Ujk3S3hrZm1nMk11VzNBTm9aeGtCWjMzMS1CUDZYM0dsTE5PRkxIREZFQ1F4ZXRfQU9DQTJNLUlGWkg0ak81LXNobUI1TmVXWldIRUpSU3VPV1ZQRVktTHQzWkRhdV9ha0pzUzhZZUYwWGFZdzhYUzl1ZkNlamVHemlGblpzNjJR?oc=5",
+       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ0phUmR3UjVFQU1pSnkya253R04zSjdkN0VIOTFKUGZfNXFwcWlDMW0zai1Ra0RlRVNITlFhM0NBeTRFc1BfaVRWWnR4ZGYyOGhDdjFvY3BGTUh5LUx6Ml96QldrN1dhZkJiWi1MMGRKUVJBa1IzdVVvVC0xNFNBc0FjUkgzWER0REVzNjRmeVV1bXBGYUVIUWdiZjN4bFpOdUFBRWgzS3BnOElYaVZLRdIBogFBVV95cUxPdi1DdTF1NTdoalZzZ0NyazBsN0hHYlRpczRSOTdLeGtmbWcyTXVXM0FOb1p4a0JaMzMxLUJQNlgzR2xMTk9GTEhERkVDUXhldF9BT0NBMk0tSUZaSDRqTzUtc2htQjVOZVdaV0hFSlJTdU9XVlBFWS1MdDNaRGF1X2FrSnNTOFllRjBYYVl3OFhTOXVmQ2VqZUd6aUZuWnM2MlE?oc=5",
        "source": "Birmingham Live",
        "summary": "",
        "time": "2026-12-19T08:00:00+00:00",
@@ -270,7 +270,7 @@
        "summary": "",
        "time": "2026-12-28T18:46:00+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
       },
       {
        "title": "Final hours to claim payment from $100 million Equifax settlement - here’s who qualifies",
@@ -416,7 +416,7 @@
        "summary": "Red Bull Formula 1 driver Isack Hadjar was left delighted after his team-mate and four-time champion Max Verstappen remembered the lap time that earned him his first F1 pole…",
        "time": "2026-12-28T17:00:05+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
       }
      ],
      "next": null,
@@ -453,7 +453,7 @@
        "summary": "Arbeloa winless in nine as relegation threat grows Pereira kept up Wolves and Forest in previous roles Fulham have identified Vítor Pereira as a potential replacement for Álvaro…",
        "time": "2026-12-28T23:18:38+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
       },
       {
        "title": "Jack Hinshelwood double keeps Brighton riding high and Fulham in tailspin",
@@ -506,14 +506,14 @@
     {
      "quotes": [
       {
-       "text": "The only way to build wealth is to have a gap between your ego and your income.",
-       "post": "Little Rules About Big Things",
-       "link": "https://collabfund.com/blog/little-rules-about-big-things/",
-       "date": "2025-08-13",
+       "text": "Everyone’s busy. Make your point using as few words as possible and get out of their way.",
+       "post": "Useful and Overlooked Skills",
+       "link": "https://collabfund.com/blog/useful-and-overlooked-skills/",
+       "date": "2024-06-14",
        "new": false
       }
      ],
-     "checked": "2026-12-28",
+     "checked": "2026-12-29",
      "total": 35,
      "name": "💬 Morgan Housel",
      "type": "housel"
@@ -911,62 +911,62 @@
        "date": "2026-12-09"
       },
       {
-       "date": "2026-12-10",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
-       "source": "Claude on YouTube · Building with Claude",
        "title": "Claude Code Review, explained",
-       "video": true,
-       "views": 718697
-      },
-      {
-       "date": "2026-12-15",
+       "link": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
        "kind": "",
-       "link": "https://www.youtube.com/watch?v=rjI-Xieb9v8",
        "source": "Claude on YouTube · Building with Claude",
+       "date": "2026-12-10",
+       "video": true,
+       "views": 720481
+      },
+      {
        "title": "Hill climbing with Claude Code",
+       "link": "https://www.youtube.com/watch?v=rjI-Xieb9v8",
+       "kind": "",
+       "source": "Claude on YouTube · Building with Claude",
+       "date": "2026-12-15",
        "video": true,
-       "views": 497719
+       "views": 500800
       },
       {
-       "date": "2026-12-19",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=KM40iaIkzPY",
-       "source": "Claude on YouTube",
        "title": "Everything new in Claude this month",
+       "link": "https://www.youtube.com/watch?v=KM40iaIkzPY",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-12-19",
        "video": true,
-       "views": 304515
+       "views": 312980
       },
       {
-       "date": "2026-12-17",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=1tyywaRhWck",
-       "source": "Anthropic on YouTube",
        "title": "Introducing Claude Conjectures",
+       "link": "https://www.youtube.com/watch?v=1tyywaRhWck",
+       "kind": "",
+       "source": "Anthropic on YouTube",
+       "date": "2026-12-17",
        "video": true,
-       "views": 295689
+       "views": 299238
       },
       {
-       "date": "2026-12-21",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=hSEQpCT99fA",
-       "source": "Claude on YouTube",
        "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+       "link": "https://www.youtube.com/watch?v=hSEQpCT99fA",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-12-21",
        "video": true,
-       "views": 201307
+       "views": 215276
       },
       {
-       "date": "2026-12-14",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=AODgOqW4DGw",
-       "source": "Claude on YouTube",
        "title": "How Harvey counts on Claude to reason like a lawyer",
+       "link": "https://www.youtube.com/watch?v=AODgOqW4DGw",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-12-14",
        "video": true,
-       "views": 164524
+       "views": 165139
       }
      ],
      "show": 6,
-     "checked": "2026-12-28",
+     "checked": "2026-12-29",
      "name": "New to try",
      "type": "learn_new",
      "tab": "New"
@@ -1150,7 +1150,18 @@
        "time": "2026-12-28T12:00:00+00:00",
        "mins": 7,
        "outlets": 1,
-       "new": true
+       "new": false
+      },
+      {
+       "title": "335. The four principles that multiply a leader's impact",
+       "link": "https://omny.fm/shows/inside-the-strategy-room/335-the-four-principles-that-multiply-a-leaders-impact",
+       "source": "Inside the Strategy Room",
+       "summary": "Leaders are wired to scan for risk, but advantage comes from spotting opportunity. The Discovery Group founder and CEO Adrian Gore joins McKinsey CFO Yuval Atsmon to discuss his…",
+       "time": "2026-12-22T20:00:00+00:00",
+       "mins": 40,
+       "outlets": 1,
+       "pocketcasts": "https://pca.st/episode/1e715d4a-246e-42d8-b3c2-db2959144e8e",
+       "new": false
       },
       {
        "title": "2026 round-up: this year in governance",
@@ -1169,17 +1180,6 @@
        "summary": "Growth without oversight and accountability is as much a danger today as it was when Nick Leeson brought down Barings Bank. The post Governance and the ‘bad apple’ appeared first…",
        "time": "2026-12-23T07:52:48+00:00",
        "outlets": 1,
-       "new": false
-      },
-      {
-       "title": "335. The four principles that multiply a leader's impact",
-       "link": "https://omny.fm/shows/inside-the-strategy-room/335-the-four-principles-that-multiply-a-leaders-impact",
-       "source": "Inside the Strategy Room",
-       "summary": "Leaders are wired to scan for risk, but advantage comes from spotting opportunity. The Discovery Group founder and CEO Adrian Gore joins McKinsey CFO Yuval Atsmon to discuss his…",
-       "time": "2026-12-22T20:00:00+00:00",
-       "mins": 40,
-       "outlets": 1,
-       "pocketcasts": "https://pca.st/episode/1e715d4a-246e-42d8-b3c2-db2959144e8e",
        "new": false
       }
      ],
@@ -1483,150 +1483,152 @@
    ]
   }
  ],
- "kept": [],
+ "kept": [
+  "🆕 New this week"
+ ],
  "tips": {
   "claude": {
-   "tip": "Before sending a complicated prompt, imagine handing it to a colleague with no background on the task. If they would be confused, Claude probably will be too.",
+   "tip": "When the order of steps matters, write your instructions as a numbered list so Claude follows them in sequence and does not skip any.",
    "source": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices#be-clear-and-direct"
   },
   "ai": {
-   "tip": "Read an AI tool's terms of use and privacy policy before asking it anything sensitive. The provider, and possibly its partners, may be able to read your queries.",
+   "tip": "Ask questions neutrally. The NCSC notes chatbots are often gullible with leading questions, so \"What are the pros and cons?\" beats \"Isn't this a great idea?\"",
    "source": "https://www.ncsc.gov.uk/blog-post/chatgpt-and-large-language-models-whats-the-risk"
   }
  },
  "briefing": {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "bullets": [
    "Revolut and Monzo account for a quarter of UK bank fraud complaints (Financial Times)",
-   "EXPGY: Experian Joins MEDITECH Alliance Program (GuruFocus)",
    "Cyber attacks in UK finance hit record as AI fuels ‘relentless’ hacks (Financial Times)",
    "FCA opens investigation into Own Gold Global Limited (FCA)",
+   "EXPGY: Experian Joins MEDITECH Alliance Program (GuruFocus)",
    "Oscar Piastri: First time in my career I had to adapt so much (Autosport)"
   ],
   "by": "headlines",
-  "made": "2026-12-28T23:52+00:00"
+  "made": "2026-12-29T00:48+00:00"
  },
  "jokes": {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "list": [
    {
-    "text": "Why is Henry's wife covered in tooth marks? Because he's Tudor.",
-    "by": "Adele Cliff",
+    "text": "I often confuse Americans and Canadians. By using long words.",
+    "by": "Gary Delaney",
     "year": 2016,
     "lang": "en"
    },
    {
-    "text": "Clowns divorce. Custardy battle.",
-    "by": "Simon Munnery",
-    "year": 2015,
-    "lang": "en"
-   },
-   {
-    "text": "I waited an hour for my starter so I complained: 'It's not rocket salad'",
-    "by": "Lou Sanders",
-    "year": 2012,
-    "lang": "en"
-   },
-   {
-    "text": "They're always telling me to live my dreams. But I don't want to be naked in an exam I haven't revised for...",
-    "by": "Grace The Child",
-    "year": 2015,
-    "lang": "en"
-   },
-   {
-    "text": "I had to visit the trauma unit last weekend. He prefers the term Dad.",
-    "by": "Andy Gleeks",
-    "year": 2025,
-    "lang": "en"
-   },
-   {
-    "text": "When I was a kid I asked my mum what a couple was and she said 'oh, two or three'. And she wonders why her marriage didn't work.",
-    "by": "Josie Long",
-    "year": 2008,
-    "lang": "en"
-   },
-   {
-    "text": "The conspiracy theory about the moon being made of cheese was started by the hallouminati.",
-    "by": "Olaf Falafel",
-    "year": 2024,
-    "lang": "en"
-   },
-   {
-    "text": "In Pizza Express you can get garlic bread with cheese and tomato. Now correct me if I’m wrong, but that’s a pizza.",
-    "by": "Jimmy Carr",
-    "year": null,
-    "lang": "en"
-   },
-   {
-    "text": "What do colourblind people do when they are told to eat their greens?",
-    "by": "Flo and Joan",
-    "year": 2018,
-    "lang": "en"
-   },
-   {
-    "text": "As a kid I was made to walk the plank. We couldn't afford a dog.",
-    "by": "Gary Delaney",
-    "year": 2010,
-    "lang": "en"
-   },
-   {
-    "text": "A lady with a clipboard stopped me in the street the other day. She said, “Can you spare a few minutes for cancer research?” I said, “All right, but we’re not going to get much done.”",
-    "by": "Jimmy Carr",
-    "year": 2004,
-    "lang": "en"
-   },
-   {
-    "text": "Combine Harvesters. And you'll have a really big restaurant.",
-    "by": "Mark Simmons",
-    "year": 2017,
-    "lang": "en"
-   },
-   {
-    "text": "I was in a band which we called The Prevention, because we hoped people would say we were better than The Cure.",
-    "by": "Alan Sharp",
-    "year": 2011,
-    "lang": "en"
-   },
-   {
-    "text": "My favourite road sign is ‘Falling Rocks’. What exactly am I supposed to do with that information? They may as well have a sign saying, ‘Random accidents ahead’; ‘Life’s a lottery, Be lucky.’",
-    "by": "Jimmy Carr",
-    "year": null,
-    "lang": "en"
-   },
-   {
-    "text": "I can give you the cause of anaphylactic shock in a nutshell.",
-    "by": "Gary Delaney",
+    "text": "The good thing about lending someone your time machine is that you basically get it back immediately.",
+    "by": "Chris Coltrane",
     "year": 2013,
     "lang": "en"
    },
    {
-    "text": "Why are they calling it Brexit and not The Great British Break Off?",
-    "by": "Alex Edelman",
-    "year": 2018,
+    "text": "Eighteen years since the Chernobyl disaster. Is it just me surprised? Still no superheroes!",
+    "by": "Jimmy Carr",
+    "year": null,
     "lang": "en"
    },
    {
-    "text": "Surely every car is a people carrier.",
-    "by": "Adam Hess",
-    "year": 2015,
-    "lang": "en"
-   },
-   {
-    "text": "Always leave them wanting more, my uncle used to say to me. Which is why he lost his job in disaster relief.",
-    "by": "Mark Watson",
+    "text": "I was given some Sudoku toilet paper. It didn't work. You could only fill it in with number 1s and number 2s.",
+    "by": "Bec Hill",
     "year": 2014,
     "lang": "en"
    },
    {
-    "text": "Elton John hates ordering Chinese food. Soya seems to be the hardest word.",
-    "by": "Phil Nicol",
+    "text": "I spotted a marmite van on the motorway. It was heading yeastbound.",
+    "by": "Roger Swift",
     "year": 2016,
     "lang": "en"
    },
    {
-    "text": "I accidentally booked myself onto an escapology course; I’m really struggling to get out of it.",
-    "by": "Adele Cliff",
-    "year": 2019,
+    "text": "I hate those e-mails where they try to sell you penis enhancers. I got ten just the other day. Eight of them from my girlfriend. It’s the two from my Mum that really hurt.",
+    "by": "Jimmy Carr",
+    "year": null,
+    "lang": "en"
+   },
+   {
+    "text": "Crime in multi-storey car parks. That is wrong on so many different levels.",
+    "by": "Tim Vine",
+    "year": 2011,
+    "lang": "en"
+   },
+   {
+    "text": "The first time I met my wife, I knew she was a keeper. She was wearing massive gloves.",
+    "by": "Alun Cochrane",
+    "year": 2015,
+    "lang": "en"
+   },
+   {
+    "text": "I took out a loan to pay for an exorcism. If I don’t pay it back, I’m going to get repossessed.",
+    "by": "Olaf Falafel",
+    "year": 2018,
+    "lang": "en"
+   },
+   {
+    "text": "Growing up rich is a hereditary condition. It affects 1% of people.",
+    "by": "Olga Koch",
+    "year": 2024,
+    "lang": "en"
+   },
+   {
+    "text": "A spa hotel? It's like a normal hotel, only in reception there's a picture of a pebble.",
+    "by": "Rhod Gilbert",
+    "year": 2009,
+    "lang": "en"
+   },
+   {
+    "text": "Money can't buy you happiness? Well, check this out, I bought myself a Happy Meal.",
+    "by": "Paul F Taylor",
+    "year": 2014,
+    "lang": "en"
+   },
+   {
+    "text": "My attempts to combine nitrous oxide and Oxo cubes made me a laughing stock.",
+    "by": "Olaf Falafel",
+    "year": 2022,
+    "lang": "en"
+   },
+   {
+    "text": "I used to work in a shoe-recycling shop. It was sole-destroying.",
+    "by": "Alex Horne",
+    "year": 2013,
+    "lang": "en"
+   },
+   {
+    "text": "I, of course, don’t have an accent. This is just how things sound when they are pronounced properly.",
+    "by": "Jimmy Carr",
+    "year": null,
+    "lang": "en"
+   },
+   {
+    "text": "To the people who've got iPhones: you just bought one, you didn't invent it.",
+    "by": "Marcus Brigstocke",
+    "year": 2009,
+    "lang": "en"
+   },
+   {
+    "text": "I spent the whole morning building a time machine, so that's four hours of my life that I'm definitely getting back.",
+    "by": "Olaf Falafel",
+    "year": 2022,
+    "lang": "en"
+   },
+   {
+    "text": "Most of us have a skeleton in the cupboard. David Beckham takes his out in public.",
+    "by": "Andrew Laurence",
+    "year": 2008,
+    "lang": "en"
+   },
+   {
+    "text": "My friend told me he was going to a fancy dress party as an Italian island. I said to him 'Don't be Sicily'",
+    "by": "Tim Vine",
+    "year": 2013,
+    "lang": "en"
+   },
+   {
+    "text": "I like to imagine the guy who invented the umbrella was going to call it the 'brella'. But he hesitated.",
+    "by": "Andy Field",
+    "year": 2017,
     "lang": "en"
    }
   ]
