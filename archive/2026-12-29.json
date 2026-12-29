@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-29T11:37+00:00",
+ "updated": "2026-12-29T13:00+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -83,7 +83,7 @@
        "source": "3News",
        "summary": "",
        "time": "2026-12-29T08:55:00+00:00",
-       "outlets": 4,
+       "outlets": 5,
        "new": true
       },
       {
@@ -226,14 +226,14 @@
        "new": false
       },
       {
-       "title": "Revolut Sets Sights on US Consumers to Become ‘Next JPMorgan’",
-       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNT2owejNsSUI4clB4aXhHVGdqMU9KZlFNamdTa0JwUHI0TEF4ejJ3WTZIOWpVTzJQRVF0N3hsV0RGRlhGU3FNSlNLaG1McEpOTVNITHlIeXczSkRlcmdZdlR4MFAwU2hKR183bEIyaDN6dmdlQXFzTUZMdTF2blQ1a1M1OVNPdUdvaHFtbkI1QWpsY2M3Y3kyeVUwY3pOWmd5ckdXRWV3ZGNMZEVyUDVMcUlOOEFPNU0y?oc=5",
-       "source": "Bloomberg.com",
+       "title": "Revolut tops UK banking fraud complaints",
+       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE00YjdaeEdpQ0JXdFhJSlBDWmZ3VmlXM3NmdlFZU2ZIXzkxMnEtajQ2NF92QzBMLU1wOWdnZzBSLThmaWMxd1Bla1J4d1RneUVSNThKX2ZlVkZvYVV6OHotb2U0YTF6M08zcGFnRC1YQlZfSU5NbUR3N2NB?oc=5",
+       "source": "BGNES",
        "summary": "",
-       "time": "2026-12-22T12:02:01+00:00",
+       "time": "2026-12-27T07:21:56+00:00",
        "outlets": 1,
        "tag": "Revolut",
-       "new": false
+       "new": true
       },
       {
        "title": "FUNDING CIRCLE EXTENDS TNT SPORTS PARTNERSHIP TO BACK THE EMIRATES FA CUP AND WOMEN’S FA CUP",
@@ -256,6 +256,17 @@
        "older": true,
        "tag": "Zilch",
        "new": false
+      },
+      {
+       "title": "Revolut Sets Sights on US Consumers to Become ‘Next JPMorgan’",
+       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNT2owejNsSUI4clB4aXhHVGdqMU9KZlFNamdTa0JwUHI0TEF4ejJ3WTZIOWpVTzJQRVF0N3hsV0RGRlhGU3FNSlNLaG1McEpOTVNITHlIeXczSkRlcmdZdlR4MFAwU2hKR183bEIyaDN6dmdlQXFzTUZMdTF2blQ1a1M1OVNPdUdvaHFtbkI1QWpsY2M3Y3kyeVUwY3pOWmd5ckdXRWV3ZGNMZEVyUDVMcUlOOEFPNU0y?oc=5",
+       "source": "Bloomberg.com",
+       "summary": "",
+       "time": "2026-12-22T12:02:01+00:00",
+       "outlets": 1,
+       "tag": "Revolut",
+       "new": false,
+       "earlier": true
       }
      ],
      "note": "No news in the last 14 days for: Zopa, Abound, Fluro, 118 118 Money, Capital One UK, Upcredit, Carmoola, Vanquis, NewDay, Intriva",
@@ -490,13 +501,23 @@
        "new": true
       },
       {
+       "title": "Bruno Senna on missing out on Brawn’s title-winning F1 seat: “You have to take the gambles”",
+       "link": "https://www.motorsport.com/f1/news/bruno-senna-on-missing-out-on-brawns-title-winning-f1-seat-you-have-to-take-the-gambles/10885425/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+       "source": "Motorsport.com",
+       "summary": "Former Formula 1 driver Bruno Senna has recalled how he came close to a seat with the team that went on to win the 2009 world championship. After finishing as runner-up in GP2 in…",
+       "time": "2026-12-29T12:08:31+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "Oscar Piastri: First time in my career I had to adapt so much",
        "link": "https://www.autosport.com/f1/news/oscar-piastri-first-time-in-my-career-i-had-to-adapt-so-much/10884897/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
        "source": "Autosport",
        "summary": "Oscar Piastri says that 2026's Formula 1 cars have required \"a fundamental overhaul\" in driving style, and feels he's never had to work on adapting to a new car as much in his…",
        "time": "2026-12-25T15:30:05+00:00",
        "outlets": 2,
-       "new": false
+       "new": false,
+       "earlier": true
       },
       {
        "title": "Isack Hadjar delighted as Max Verstappen recalls his first F1 pole lap time",
@@ -1189,6 +1210,17 @@
     {
      "items": [
       {
+       "title": "The Conversations Leaders Need to Keep Having in 2027",
+       "link": "https://hbr.org/podcast/2026/12/the-conversations-leaders-need-to-keep-having-in-2027",
+       "source": "HBR IdeaCast",
+       "summary": "As 2026 comes to a close, IdeaCast co-hosts Alison Beard and Adi Ignatius revisit some of their most insightful interviews of the year and reflect on what those conversations…",
+       "time": "2026-12-29T11:04:03+00:00",
+       "mins": 26,
+       "outlets": 1,
+       "pocketcasts": "https://pca.st/episode/df5c48ad-de7e-43c0-87c4-5901cda8dd3b",
+       "new": true
+      },
+      {
        "title": "Ep. 622 - Fan Favorite - Checkr COO Lindsey Scrase - Do Fewer Things Well",
        "link": "https://cooalliance.com/podcasts/#ep-622-fan-favorite-checkr-coo-lindsey-scrase-do-f",
        "source": "Second in Command",
@@ -1232,7 +1264,8 @@
        "outlets": 1,
        "older": true,
        "pocketcasts": "https://pca.st/episode/9f02be01-cbbd-440d-b7e9-c132d1b56f19",
-       "new": false
+       "new": false,
+       "earlier": true
       },
       {
        "title": "Ep. 621 - Taxibox COO Adam Shapiro - Get Comfortable Being Uncomfortable",
@@ -1263,6 +1296,17 @@
        "mins": 7,
        "outlets": 1,
        "new": false
+      },
+      {
+       "title": "The Conversations Leaders Need to Keep Having in 2027",
+       "link": "https://hbr.org/podcast/2026/12/the-conversations-leaders-need-to-keep-having-in-2027",
+       "source": "HBR IdeaCast",
+       "summary": "As 2026 comes to a close, IdeaCast co-hosts Alison Beard and Adi Ignatius revisit some of their most insightful interviews of the year and reflect on what those conversations…",
+       "time": "2026-12-29T11:04:03+00:00",
+       "mins": 26,
+       "outlets": 1,
+       "pocketcasts": "https://pca.st/episode/df5c48ad-de7e-43c0-87c4-5901cda8dd3b",
+       "new": true
       },
       {
        "title": "2026 round-up: this year in governance",
@@ -1610,13 +1654,13 @@
   "date": "2026-12-29",
   "bullets": [
    "UK financial watchdog warns of risks sharing bank data with AI (Nessma TV)",
-   "Revolut and Monzo account for a quarter of UK bank fraud complaints (Financial Times)",
    "Don't give an AI agent your bank password, UK watchdog warns (3News)",
+   "Revolut and Monzo account for a quarter of UK bank fraud complaints (Financial Times)",
    "UK's FCA Warns Against Sharing Banking Details With AI Agents (Tempo.co English)",
    "Red Bull ties down two more key F1 figures after Verstappen and Mekies (Autosport)"
   ],
   "by": "headlines",
-  "made": "2026-12-29T11:37+00:00"
+  "made": "2026-12-29T13:00+00:00"
  },
  "jokes": {
   "date": "2026-12-29",
