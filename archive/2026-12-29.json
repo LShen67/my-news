@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-29T00:48+00:00",
+ "updated": "2026-12-29T01:18+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -911,56 +911,56 @@
        "date": "2026-12-09"
       },
       {
-       "title": "Claude Code Review, explained",
-       "link": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
-       "kind": "",
-       "source": "Claude on YouTube · Building with Claude",
        "date": "2026-12-10",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
+       "source": "Claude on YouTube · Building with Claude",
+       "title": "Claude Code Review, explained",
        "video": true,
        "views": 720481
       },
       {
-       "title": "Hill climbing with Claude Code",
-       "link": "https://www.youtube.com/watch?v=rjI-Xieb9v8",
-       "kind": "",
-       "source": "Claude on YouTube · Building with Claude",
        "date": "2026-12-15",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=rjI-Xieb9v8",
+       "source": "Claude on YouTube · Building with Claude",
+       "title": "Hill climbing with Claude Code",
        "video": true,
        "views": 500800
       },
       {
-       "title": "Everything new in Claude this month",
-       "link": "https://www.youtube.com/watch?v=KM40iaIkzPY",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-12-19",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=KM40iaIkzPY",
+       "source": "Claude on YouTube",
+       "title": "Everything new in Claude this month",
        "video": true,
        "views": 312980
       },
       {
-       "title": "Introducing Claude Conjectures",
-       "link": "https://www.youtube.com/watch?v=1tyywaRhWck",
-       "kind": "",
-       "source": "Anthropic on YouTube",
        "date": "2026-12-17",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=1tyywaRhWck",
+       "source": "Anthropic on YouTube",
+       "title": "Introducing Claude Conjectures",
        "video": true,
        "views": 299238
       },
       {
-       "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
-       "link": "https://www.youtube.com/watch?v=hSEQpCT99fA",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-12-21",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=hSEQpCT99fA",
+       "source": "Claude on YouTube",
+       "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
        "video": true,
        "views": 215276
       },
       {
-       "title": "How Harvey counts on Claude to reason like a lawyer",
-       "link": "https://www.youtube.com/watch?v=AODgOqW4DGw",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-12-14",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=AODgOqW4DGw",
+       "source": "Claude on YouTube",
+       "title": "How Harvey counts on Claude to reason like a lawyer",
        "video": true,
        "views": 165139
       }
@@ -1153,17 +1153,6 @@
        "new": false
       },
       {
-       "title": "335. The four principles that multiply a leader's impact",
-       "link": "https://omny.fm/shows/inside-the-strategy-room/335-the-four-principles-that-multiply-a-leaders-impact",
-       "source": "Inside the Strategy Room",
-       "summary": "Leaders are wired to scan for risk, but advantage comes from spotting opportunity. The Discovery Group founder and CEO Adrian Gore joins McKinsey CFO Yuval Atsmon to discuss his…",
-       "time": "2026-12-22T20:00:00+00:00",
-       "mins": 40,
-       "outlets": 1,
-       "pocketcasts": "https://pca.st/episode/1e715d4a-246e-42d8-b3c2-db2959144e8e",
-       "new": false
-      },
-      {
        "title": "2026 round-up: this year in governance",
        "link": "https://boardagenda.com/2026/12/23/2026-round-up-this-year-in-governance/",
        "source": "Board Agenda",
@@ -1180,6 +1169,17 @@
        "summary": "Growth without oversight and accountability is as much a danger today as it was when Nick Leeson brought down Barings Bank. The post Governance and the ‘bad apple’ appeared first…",
        "time": "2026-12-23T07:52:48+00:00",
        "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "335. The four principles that multiply a leader's impact",
+       "link": "https://omny.fm/shows/inside-the-strategy-room/335-the-four-principles-that-multiply-a-leaders-impact",
+       "source": "Inside the Strategy Room",
+       "summary": "Leaders are wired to scan for risk, but advantage comes from spotting opportunity. The Discovery Group founder and CEO Adrian Gore joins McKinsey CFO Yuval Atsmon to discuss his…",
+       "time": "2026-12-22T20:00:00+00:00",
+       "mins": 40,
+       "outlets": 1,
+       "pocketcasts": "https://pca.st/episode/1e715d4a-246e-42d8-b3c2-db2959144e8e",
        "new": false
       }
      ],
@@ -1483,9 +1483,7 @@
    ]
   }
  ],
- "kept": [
-  "🆕 New this week"
- ],
+ "kept": [],
  "tips": {
   "claude": {
    "tip": "When the order of steps matters, write your instructions as a numbered list so Claude follows them in sequence and does not skip any.",
@@ -1506,7 +1504,7 @@
    "Oscar Piastri: First time in my career I had to adapt so much (Autosport)"
   ],
   "by": "headlines",
-  "made": "2026-12-29T00:48+00:00"
+  "made": "2026-12-29T01:18+00:00"
  },
  "jokes": {
   "date": "2026-12-29",
