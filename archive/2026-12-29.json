@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-29T19:03+00:00",
+ "updated": "2026-12-29T20:29+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -79,12 +79,21 @@
     {
      "items": [
       {
-       "title": "UK Watchdog Warns Against Giving AI Agents Bank Access",
-       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSeFVXNTkxcDZoa3NaTU9nT1AzaUNjWTVJdkR2OE1IamF3ZndDNTJVcU1raTR6bWh6ckx2Q0wtYjFRUjlxMzVGM1JROVJKakhVNllkTlpyZTlfbXNxUGRhRWdHSzZSQ3ZKT3JaZA?oc=5",
-       "source": "BeritaJejaring.co.id",
+       "title": "FCA warns UK consumers not to give AI agents bank logins",
+       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOX1pHN0pRQmJEenpUZ1BmdmRTX0VuUmlZWFZuZU5BaWc0dXFXajg1V091Ui1ESXBrM01hSmx3RmZQVzlBX3AyQzVya0tvaGlNMlRzSEo3Z0dWWWR5TFV6RkpOZUhZY0loRU1xZTNuYndQSUxOUzN3LWFkZk14SC02RnpmSVpMdEVLRUlLdjctZUhLQ0haOENv?oc=5",
+       "source": "Daily Voice Of Asia",
        "summary": "",
-       "time": "2026-12-29T13:54:39+00:00",
-       "outlets": 21,
+       "time": "2026-12-29T18:02:36+00:00",
+       "outlets": 17,
+       "new": true
+      },
+      {
+       "title": "UK Regulator Warns Consumers Against Giving AI Agents Control Of Their Money",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdVVUZDRGS2hlekhuckhMSzFkWll6SGZPT29VWUk2aF9uYU9xd1BkX1h4UG1kZVV2OUk4R19CSW1mdFN4eXV2YUN0QVhoczlaR0dEbXF2YUp5aVpYOVVrS1p2dTN2QjYwcTNCZFByWHFMWk5YQmtKbEV3X01Sc2k3ZE02a3hnalNBY05DZFdMbE50cjd2YktJRFVEU1NBellBWW4xRlAwM1NQLTVxdTRJUm9qWQ?oc=5",
+       "source": "CU Today",
+       "summary": "",
+       "time": "2026-12-29T17:41:24+00:00",
+       "outlets": 5,
        "new": true
       },
       {
@@ -97,13 +106,24 @@
        "new": true
       },
       {
+       "title": "UK Watchdog Warns Against Giving AI Agents Bank Access",
+       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSeFVXNTkxcDZoa3NaTU9nT1AzaUNjWTVJdkR2OE1IamF3ZndDNTJVcU1raTR6bWh6ckx2Q0wtYjFRUjlxMzVGM1JROVJKakhVNllkTlpyZTlfbXNxUGRhRWdHSzZSQ3ZKT3JaZA?oc=5",
+       "source": "BeritaJejaring.co.id",
+       "summary": "",
+       "time": "2026-12-29T13:54:39+00:00",
+       "outlets": 21,
+       "new": true,
+       "earlier": true
+      },
+      {
        "title": "Never give AI agents your bank login, FCA tells consumers",
        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvV2k0MUExN0hPX0ZOUDNVYmwyWFl6bENYSGZzUzhiWmdzcmxlcml6c01Bem5vTEVuOE84dkd1SWQ0TWhQaTAxQkt0SXF0OGU2bElfZVdHMWt4Rk55Zkx4UWM3Q2VlLW9lNXRmbTZ1NWY?oc=5",
        "source": "Business Matters",
        "summary": "",
        "time": "2026-12-29T13:30:00+00:00",
        "outlets": 1,
-       "new": true
+       "new": true,
+       "earlier": true
       },
       {
        "title": "UK regulator warns consumers against sharing bank details with AI agents",
@@ -661,22 +681,22 @@
        "new": false
       },
       {
-       "title": "Fulham latest: I am right man to turn things around, insists Arbeloa",
-       "link": "https://www.skysports.com/football/live-blog/12040/13279313/fulham-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-       "source": "Sky Sports",
-       "summary": "",
-       "time": "2026-12-28T12:00:00+00:00",
-       "outlets": 1,
-       "new": true
-      },
-      {
        "title": "Jack Hinshelwood double keeps Brighton riding high and Fulham in tailspin",
        "link": "https://www.theguardian.com/football/2026/dec/26/fulham-brighton-premier-league-match-report",
        "source": "The Guardian",
        "summary": "With an hour gone at Craven Cottage, Brighton already 3-0 up, and the away fans amusing themselves in a near-silent Boxing Day stadium by singing a song that ends with “this year,…",
        "time": "2026-12-26T17:13:45+00:00",
        "outlets": 1,
-       "new": false,
+       "new": false
+      },
+      {
+       "title": "Fulham latest: I am right man to turn things around, insists Arbeloa",
+       "link": "https://www.skysports.com/football/live-blog/12040/13279313/fulham-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+       "source": "Sky Sports",
+       "summary": "",
+       "time": "2026-12-28T12:00:00+00:00",
+       "outlets": 1,
+       "new": true,
        "earlier": true
       }
      ],
@@ -1333,6 +1353,7 @@
        "time": "2026-12-22T20:00:00+00:00",
        "mins": 40,
        "outlets": 1,
+       "older": true,
        "pocketcasts": "https://pca.st/episode/1e715d4a-246e-42d8-b3c2-db2959144e8e",
        "new": false
       },
@@ -1430,7 +1451,8 @@
        "mins": 40,
        "outlets": 1,
        "pocketcasts": "https://pca.st/episode/1e715d4a-246e-42d8-b3c2-db2959144e8e",
-       "new": false
+       "new": false,
+       "earlier": true
       },
       {
        "title": "10 Things I Told Amazonians on My Last Day",
@@ -1758,14 +1780,14 @@
  "briefing": {
   "date": "2026-12-29",
   "bullets": [
-   "UK Watchdog Warns Against Giving AI Agents Bank Access (BeritaJejaring.co.id)",
+   "FCA warns UK consumers not to give AI agents bank logins (Daily Voice Of Asia)",
+   "UK Regulator Warns Consumers Against Giving AI Agents Control Of Their Money (CU Today)",
    "Revolut and Monzo account for a quarter of UK bank fraud complaints (Financial Times)",
    "\"Then I'm like the Pogacar of F1\" – Verstappen jokes about yo-yo racing in 2026 (Autosport)",
-   "Red Bull ties down two more key F1 figures after Verstappen and Mekies (Autosport)",
-   "FCA opens investigation into Own Gold Global Limited (FCA)"
+   "Red Bull ties down two more key F1 figures after Verstappen and Mekies (Autosport)"
   ],
   "by": "headlines",
-  "made": "2026-12-29T19:03+00:00"
+  "made": "2026-12-29T20:29+00:00"
  },
  "jokes": {
   "date": "2026-12-29",
