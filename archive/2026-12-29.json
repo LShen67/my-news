@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-29T06:57+00:00",
+ "updated": "2026-12-29T08:19+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -44,13 +44,23 @@
        "new": false
       },
       {
+       "title": "Anthropic turns off ‘secret’ Claude feature that counted users' key presses and mouse movements after bei",
+       "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxOd3E5MEtNNGFHVnppbW5sdzBxNkF3V2g4a3lSWUdGcERqNjFvVkhtal9DUWdkbDhwekhBbC16cHRENm5zbk1oRmpHNFpuMjF0ck5jSHpObUlzTm9CWUpBNTlUbDBWYjE3MURiMjFNTWhvcnJJVkljbXVuT09YZXR0MFVlRUc0WUFGWXVzeUNwSDFYcnc1UGJfU2FFNE5CSXdRdldNanZmbFQ4cEJQVjJsemM0TC10TC1PN2xpb29FWVdaYkR3aTNjM2VKTWdRWHMxa2E2UjFmcWF3Zkd3OXpDZjNvZlgta2ZKNUNZczNPU1lSUWZDUkMtRnlFTmdRc0ZydlJIQ3FPOV9ESlNmVVBxeWVuVFphWHlKQm9JR0E3aWYxa0YxTmVUTnM4UllVd2wzOWJELXpWU2gzbHNRWVBpd2g3UGZWUmlOeWdR0gHQAkFVX3lxTE5GM2RScGtYVTZWUW4wbzZfVE9WbTl4Q2VMa2VUZldjVm1pUEd6NThzeGV4NW03bUFWQmJDQmhnNU5lNkpybk5YUlVOZkJ5UzBpaTdZN3BvUHBIdEVGRUEwTHpndE5FUld5bXFGaWJLM2t3SEJUOTdTV3dxcE5mWFJoN20zQWRIRkF6YVhzWUNGYThxT2Ixemt5V2lNb0RZZXl3WGZVdEU0dkduUTkzeHhYVzNsN202TnZDNjNpbFpKOGlCWmxXdkhjYU9JdWs1cWpLUEFZVi11NkJtc3FWZW9tV29YWjJ1bzFzWmoyX2pURTJwSm1mU18wai0wT2tvN0I0emNDVlhVYkdYaVdQMmppQW83N08zc0VHSktnYjBCWU83NGZxcUZvS08wT3RiYXR0UVFhWFVYemNNeFhVc2xzR3hIMGxVMWlNNVoyalMyVQ?oc=5",
+       "source": "The Times of India",
+       "summary": "",
+       "time": "2026-12-28T15:30:00+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "Don't kill humanity or take control of it: Claude's new rules for an increasingly autonomous AI",
        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zTFItVkttRGN4OHlzNUNFbWxvaUlEaHdhRzFvV1BhOUxuZFp4blJrYTJyR2RWQmFBT2haTDM0VkhzS3ZkX1M1Z05xR2RXRlBVdmRDb2V6TkxFVmZ2aHhTSlhndC1QVzRRYmZCdw?oc=5",
        "source": "Ynetnews",
        "summary": "",
        "time": "2026-12-23T12:31:49+00:00",
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "Claude",
@@ -467,6 +477,20 @@
       "text": "Last race: Abu Dhabi Grand Prix – 1. Verstappen 2. Piastri 3. Antonelli",
       "date": "2026-12-06"
      },
+     "videos": [
+      {
+       "title": "Top 100 Onboards | 2026 Season | Qatar Airways",
+       "link": "https://www.youtube.com/watch?v=AEdL5zvVRm8",
+       "time": "2026-12-28T16:00:16+00:00",
+       "channel": "FORMULA 1"
+      }
+     ],
+     "video": {
+      "title": "Top 100 Onboards | 2026 Season | Qatar Airways",
+      "link": "https://www.youtube.com/watch?v=AEdL5zvVRm8",
+      "time": "2026-12-28T16:00:16+00:00",
+      "channel": "FORMULA 1"
+     },
      "name": "Formula 1",
      "type": "feed"
     },
@@ -505,6 +529,26 @@
      "last": {
       "text": "Last: Fulham 0–4 Brighton (Lost)",
       "date": "2026-12-26"
+     },
+     "videos": [
+      {
+       "title": "Defeat at the Cottage | Fulham 0-4 Brighton | Premier League Highlights",
+       "link": "https://www.youtube.com/watch?v=wVg7yKaaRjM",
+       "time": "2026-12-26T22:00:16+00:00",
+       "channel": "Fulham FC"
+      },
+      {
+       "title": "Smith Rowe and Larsson Back in Contention | Álvaro Arbeloa Press Conference | Fulham v Brighton",
+       "link": "https://www.youtube.com/watch?v=GVmjtQt1aKU",
+       "time": "2026-12-24T12:33:37+00:00",
+       "channel": "Fulham FC"
+      }
+     ],
+     "video": {
+      "title": "Defeat at the Cottage | Fulham 0-4 Brighton | Premier League Highlights",
+      "link": "https://www.youtube.com/watch?v=wVg7yKaaRjM",
+      "time": "2026-12-26T22:00:16+00:00",
+      "channel": "Fulham FC"
      },
      "name": "Fulham (men's team)",
      "type": "feed"
@@ -1095,6 +1139,17 @@
     {
      "items": [
       {
+       "title": "Ep. 622 - Fan Favorite - Checkr COO Lindsey Scrase - Do Fewer Things Well",
+       "link": "https://cooalliance.com/podcasts/#ep-622-fan-favorite-checkr-coo-lindsey-scrase-do-f",
+       "source": "Second in Command",
+       "summary": "Can a company grow fast and be profitable at the same time? In this Fan Favorite episode, Cameron Herold sits down with Lindsey Scrase, COO of Checkr, to revisit one of the show's…",
+       "time": "2026-12-29T08:00:00+00:00",
+       "mins": 41,
+       "outlets": 1,
+       "pocketcasts": "https://pca.st/episode/7b2065ed-16fd-4dae-96bf-ac2313d67225",
+       "new": true
+      },
+      {
        "title": "335. The four principles that multiply a leader's impact",
        "link": "https://omny.fm/shows/inside-the-strategy-room/335-the-four-principles-that-multiply-a-leaders-impact",
        "source": "Inside the Strategy Room",
@@ -1103,17 +1158,6 @@
        "mins": 40,
        "outlets": 1,
        "pocketcasts": "https://pca.st/episode/1e715d4a-246e-42d8-b3c2-db2959144e8e",
-       "new": false
-      },
-      {
-       "title": "Ep. 621 - Taxibox COO Adam Shapiro - Get Comfortable Being Uncomfortable",
-       "link": "https://cooalliance.com/podcasts/#ep-621-taxibox-coo-adam-shapiro-get-comfortable-be",
-       "source": "Second in Command",
-       "summary": "What would change if your leadership team stopped talking about the market? In this episode, our co-host, Lindsay Smith, sits down with Adam Shapiro, COO of Taxibox, one of…",
-       "time": "2026-12-22T08:00:00+00:00",
-       "mins": 58,
-       "outlets": 1,
-       "pocketcasts": "https://pca.st/episode/de54d132-cd58-4968-b319-e9c23d6168cb",
        "new": false
       },
       {
@@ -1139,6 +1183,18 @@
        "older": true,
        "pocketcasts": "https://pca.st/episode/9f02be01-cbbd-440d-b7e9-c132d1b56f19",
        "new": false
+      },
+      {
+       "title": "Ep. 621 - Taxibox COO Adam Shapiro - Get Comfortable Being Uncomfortable",
+       "link": "https://cooalliance.com/podcasts/#ep-621-taxibox-coo-adam-shapiro-get-comfortable-be",
+       "source": "Second in Command",
+       "summary": "What would change if your leadership team stopped talking about the market? In this episode, our co-host, Lindsay Smith, sits down with Adam Shapiro, COO of Taxibox, one of…",
+       "time": "2026-12-22T08:00:00+00:00",
+       "mins": 58,
+       "outlets": 1,
+       "pocketcasts": "https://pca.st/episode/de54d132-cd58-4968-b319-e9c23d6168cb",
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "🎧 New podcast episodes",
@@ -1510,7 +1566,7 @@
    "Equifax credit score settlement deadline is here. Consumers may receive up to $280 (The Independent)"
   ],
   "by": "headlines",
-  "made": "2026-12-29T06:57+00:00"
+  "made": "2026-12-29T08:19+00:00"
  },
  "jokes": {
   "date": "2026-12-29",
