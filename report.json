@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-29T15:15+00:00",
+ "updated": "2026-12-29T15:55+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -110,12 +110,13 @@
        "new": true
       },
       {
-       "title": "High Court Considers Discretion To Grant Remedies Under S.140B Of The Consumer Credit Act 1974 In Motor Finance Commission Case",
-       "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNSXFiU0lJTUc3b1VpenJoWE5Oa3QtYVB6dUw3aTBFeDFfekFoU2xfcExBNEU0R1RGSjQ4WUVDZWpEVW9LSlQ2RUgwYlMtUDBveUlZOUl3OVN3T3VEM21EaEs3QmUzWEc3ZWlHMm5VMDBQMDNzLUhJTTJxLThBMXZXMmZrTmV2T0VLWFY1QlJDR3NTc3JYTzNCS2ZHYkEwaVJuYlczT0VZb3ZKUzI4eU1OTEFac29lbk8wWXQxdkE1ZjRaMS14WWdSYlUzX2JjRjh1QVNLcGF5RktLbXJyenAyODdwa29QOWxoWmRkTVFUdldNdTZDY3VIR0ZDbW9nZ3ZKRTJmNFhXY2U3WVprUDhqTWUxdnRxTXNmVzRxR3czaGhQa3BWV3c?oc=5",
-       "source": "Legal 500",
-       "summary": "",
-       "time": "2026-12-22T15:38:51+00:00",
-       "outlets": 1,
+       "title": "FCA fines Equifax £781,000 over failures to protect consumer credit data",
+       "link": "https://www.fca.org.uk/news/press-releases/fca-fines-equifax-failures-protect-consumer-credit-data",
+       "source": "FCA",
+       "summary": "The FCA has fined Equifax Limited (Equifax) £781,000 after it gave an unregulated overseas firm access to UK consumers’ data when it should not have had access. Equifax is a…",
+       "time": "2026-12-18T11:27:00+00:00",
+       "outlets": 6,
+       "older": true,
        "new": false
       }
      ],
@@ -379,21 +380,21 @@
        "new": false
       },
       {
+       "title": "\"Then I'm like the Pogacar of F1\" – Verstappen jokes about yo-yo racing in 2026",
+       "link": "https://www.autosport.com/f1/news/then-im-like-the-pogacar-of-f1-max-verstappen-jokes-about-yo-yo-racing-in-2026/10885470/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+       "source": "Autosport",
+       "summary": "Although Max Verstappen is certainly no fan of the current Formula 1 regulations, the Dutchman demonstrated in both Las Vegas and Abu Dhabi that he has mastered the energy…",
+       "time": "2026-12-29T15:34:20+00:00",
+       "outlets": 2,
+       "new": true
+      },
+      {
        "title": "Red Bull ties down two more key F1 figures after Verstappen and Mekies",
        "link": "https://www.autosport.com/f1/news/red-bull-ties-down-two-more-key-f1-figures-after-max-verstappen-and-laurent-mekies/10885384/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
        "source": "Autosport",
        "summary": "Red Bull has prioritised stability in 2026. Max Verstappen announced a contract extension until the end of 2030 ahead of his final home race at Zandvoort, and Laurent Mekies…",
        "time": "2026-12-29T08:56:45+00:00",
        "outlets": 2,
-       "new": true
-      },
-      {
-       "title": "Bruno Senna on missing out on Brawn’s title-winning F1 seat: “You have to take the gambles”",
-       "link": "https://www.motorsport.com/f1/news/bruno-senna-on-missing-out-on-brawns-title-winning-f1-seat-you-have-to-take-the-gambles/10885425/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-       "source": "Motorsport.com",
-       "summary": "Former Formula 1 driver Bruno Senna has recalled how he came close to a seat with the team that went on to win the 2009 world championship. After finishing as runner-up in GP2 in…",
-       "time": "2026-12-29T12:08:31+00:00",
-       "outlets": 1,
        "new": true
       }
      ],
@@ -1130,16 +1131,6 @@
        "new": false
       },
       {
-       "title": "10 Things I Told Amazonians on My Last Day",
-       "link": "https://levelupwithethanevans.substack.com/p/10-things-i-told-amazonians-on-my",
-       "source": "Level Up Newsletter",
-       "summary": "15 years of wins, failures, and calculated risks that took me from Senior Manager to VP",
-       "time": "2026-12-29T13:31:34+00:00",
-       "mins": 4,
-       "outlets": 1,
-       "new": true
-      },
-      {
        "title": "The Conversations Leaders Need to Keep Having in 2027",
        "link": "https://hbr.org/podcast/2026/12/the-conversations-leaders-need-to-keep-having-in-2027",
        "source": "HBR IdeaCast",
@@ -1151,6 +1142,25 @@
        "new": true
       },
       {
+       "title": "2026 round-up: this year in governance",
+       "link": "https://boardagenda.com/2026/12/23/2026-round-up-this-year-in-governance/",
+       "source": "Board Agenda",
+       "summary": "From AI and cyber resilience to diversity, human rights, corporate reporting and board pay, here's a look back at this year's news. The post 2026 round-up: this year in governance…",
+       "time": "2026-12-23T08:14:26+00:00",
+       "mins": 9,
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "Governance and the ‘bad apple’",
+       "link": "https://boardagenda.com/2026/12/23/governance-and-the-bad-apple/",
+       "source": "Board Agenda",
+       "summary": "Growth without oversight and accountability is as much a danger today as it was when Nick Leeson brought down Barings Bank. The post Governance and the ‘bad apple’ appeared first…",
+       "time": "2026-12-23T07:52:48+00:00",
+       "outlets": 1,
+       "new": false
+      },
+      {
        "title": "335. The four principles that multiply a leader's impact",
        "link": "https://omny.fm/shows/inside-the-strategy-room/335-the-four-principles-that-multiply-a-leaders-impact",
        "source": "Inside the Strategy Room",
@@ -1159,16 +1169,6 @@
        "mins": 40,
        "outlets": 1,
        "pocketcasts": "https://pca.st/episode/1e715d4a-246e-42d8-b3c2-db2959144e8e",
-       "new": false
-      },
-      {
-       "title": "2026 round-up: this year in governance",
-       "link": "https://boardagenda.com/2026/12/23/2026-round-up-this-year-in-governance/",
-       "source": "Board Agenda",
-       "summary": "From AI and cyber resilience to diversity, human rights, corporate reporting and board pay, here's a look back at this year's news. The post 2026 round-up: this year in governance…",
-       "time": "2026-12-23T08:14:26+00:00",
-       "mins": 9,
-       "outlets": 1,
        "new": false
       }
      ],
@@ -1472,9 +1472,7 @@
    ]
   }
  ],
- "kept": [
-  "🆕 New this week"
- ],
+ "kept": [],
  "tips": {
   "claude": {
    "tip": "When the order of steps matters, write your instructions as a numbered list so Claude follows them in sequence and does not skip any.",
@@ -1491,11 +1489,11 @@
    "UK regulator warns consumers against sharing bank details with AI agents (PRESS Insider)",
    "Revolut and Monzo account for a quarter of UK bank fraud complaints (Financial Times)",
    "UK Watchdog Warns Against Giving AI Agents Bank Access (Demokratis.co.id)",
-   "Red Bull ties down two more key F1 figures after Verstappen and Mekies (Autosport)",
-   "FCA opens investigation into Own Gold Global Limited (FCA)"
+   "\"Then I'm like the Pogacar of F1\" – Verstappen jokes about yo-yo racing in 2026 (Autosport)",
+   "Red Bull ties down two more key F1 figures after Verstappen and Mekies (Autosport)"
   ],
   "by": "headlines",
-  "made": "2026-12-29T15:15+00:00"
+  "made": "2026-12-29T15:55+00:00"
  },
  "jokes": {
   "date": "2026-12-29",
