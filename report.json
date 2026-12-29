@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-29T04:43+00:00",
+ "updated": "2026-12-29T06:22+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -59,22 +59,13 @@
     {
      "items": [
       {
-       "title": "UK watchdog warns against sharing bank details with AI agents as cyberattacks rattle global banking",
-       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSjJoR0RyRUgwcXBLbVA4WEhYZ0JsQTVjQlFTVXJxd1RrUm1zaHY2b2k5Z3h5MUdYbFhIb1hZdDh3ajRmeF9uM0xfMFZtVktIR3hIYWdJd3lFa2Fla2tUOFJvVXZraFl3ZjJBNUVTSU45cWl6alVvSWhVeXAzLUYxc0NjQVotMHV5RnM3dFJZNUluZnhNQVJ4dWRLNUJUbVVCOUpDN1pLb0U0YmRUeHZWSG1n0gG3AUFVX3lxTE5NV19aMGE1ZDRpZFkxUldsSnl3cXBaVWdHcThSTW1oTmZ1c3J5V0piU0hndVhaU0ZZQ2JrRzVBLUJ4NUtweWFTczFnYVJYeXZxUDZVUmlCM3BMVUlFaFU0dlZBSEdHUmF2U2l3SHRRRU9xTS1LTVJKby1zUzR0WS1sMlJuRE9CMFpSaXp3by13TmhSUlpMQndjNlNLZDk1MWZmamZhbmhDbl9odG9ta1N5YktxUWpTYw?oc=5",
-       "source": "Firstpost",
+       "title": "Bank consumers warned against sharing passwords, login details with AI agents",
+       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMlVNU0JVNTlCeEJ6THk2VGtkTzRwazV1VzlmOUlVNUpIWEJpX0JVUm9ENFR0MGtvVHRLSU9UMGdVV0JpSW1pdU1ROVVmVEVXdW95U1M4MDZ2MmhBVXhMZHRTR0p2UEFsZGRHTGFOTy1YRk43ZnJZN0hYQnJscXZzUG83NzNaUlRjQ19DSW5JUERnWVAwWGlKUHB6RVEwZ29Kb0lUVWRSeXQxcGdESTNrdGlBdTVOZ3N0dVRuSg?oc=5",
+       "source": "Daily Pakistan",
        "summary": "",
-       "time": "2026-12-29T00:33:12+00:00",
-       "outlets": 3,
+       "time": "2026-12-29T06:19:28+00:00",
+       "outlets": 9,
        "new": true
-      },
-      {
-       "title": "Cyber attacks in UK finance hit record as AI fuels ‘relentless’ hacks",
-       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPY2VmUlNxUFRZaWpneGwzb3lnU3lCNFhIakFOdDVuczNzWi1ZcktCaWp2Y3NaaUtEdzF3b08xVnVpYUFwYmdNOFItT291WkRtb2hzY29abERKVU4tQ08weWZ5NFB4cUtlRExoalNBakhWekJrM0IzT2RwUGVxYW9OSEY3T18?oc=5",
-       "source": "Financial Times",
-       "summary": "",
-       "time": "2026-12-22T05:01:11+00:00",
-       "outlets": 2,
-       "new": false
       },
       {
        "title": "UK FCA Warns: Don't Hand Your Bank Passwords to AI Agents — One in Eight Adults Would Let Them Invest £100",
@@ -84,6 +75,15 @@
        "time": "2026-12-29T00:35:00+00:00",
        "outlets": 1,
        "new": true
+      },
+      {
+       "title": "Worrying trend? AI encryption risks prompt UK consumers to open backup bank accounts, GlobalData finds",
+       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPczY3N0VEbFZZYjFWTEZ5TnB5dnZJbnRfVmhsT2lvRUdKcHVhWHMwYWlFenotMU9GVUs5ZTVTTDVsTFFCTTA2aTdzLUV5UHhVYk51RjRMLWIzSnBjeFVyMUpOYnBGajc0djNqbHE3SGNON0RjWS02THBaM21iRzYtTVdhdFFwQkk3M1g5YVd6dDRabkg1X1hNaElxMU5ybm9VekcwdmxabDhSUDRCU0g4Vk40Y2l6SmN4dW9OcXlUQmltbERJMEdTbXhDUWxrVWNtaWxnWk9HT2Q?oc=5",
+       "source": "IOL",
+       "summary": "",
+       "time": "2026-12-28T03:48:26+00:00",
+       "outlets": 1,
+       "new": false
       }
      ],
      "name": "AI in lending & fintech",
@@ -1463,14 +1463,14 @@
  "briefing": {
   "date": "2026-12-29",
   "bullets": [
+   "Bank consumers warned against sharing passwords, login details with AI agents (Daily Pakistan)",
    "Revolut and Monzo account for a quarter of UK bank fraud complaints (Financial Times)",
-   "UK watchdog warns against sharing bank details with AI agents as cyberattacks rattle global banking (Firstpost)",
-   "Cyber attacks in UK finance hit record as AI fuels ‘relentless’ hacks (Financial Times)",
    "FCA opens investigation into Own Gold Global Limited (FCA)",
-   "EXPGY: Experian Joins MEDITECH Alliance Program (GuruFocus)"
+   "EXPGY: Experian Joins MEDITECH Alliance Program (GuruFocus)",
+   "Equifax credit score settlement deadline is here. Consumers may receive up to $280 (The Independent)"
   ],
   "by": "headlines",
-  "made": "2026-12-29T04:43+00:00"
+  "made": "2026-12-29T06:22+00:00"
  },
  "jokes": {
   "date": "2026-12-29",
