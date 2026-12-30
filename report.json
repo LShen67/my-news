@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-30T16:37+00:00",
+ "updated": "2026-12-30T17:49+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -64,7 +64,7 @@
        "source": "Daily Voice Of Asia",
        "summary": "",
        "time": "2026-12-29T18:02:36+00:00",
-       "outlets": 17,
+       "outlets": 18,
        "new": false
       },
       {
@@ -406,20 +406,20 @@
     {
      "items": [
       {
+       "title": "Fulham vs Arsenal build-up LIVE!",
+       "link": "https://www.skysports.com/football/fulham-vs-arsenal/live/559618",
+       "source": "Sky Sports",
+       "summary": "",
+       "time": "2026-12-30T17:30:00+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "Fulham eye Vítor Pereira as replacement for under-fire Arbeloa",
        "link": "https://www.theguardian.com/football/2026/dec/28/fulham-vitor-pereira-alvaro-arbeloa-replacement-premier-league",
        "source": "The Guardian",
        "summary": "Arbeloa winless in nine as relegation threat grows Pereira kept up Wolves and Forest in previous roles Fulham have identified Vítor Pereira as a potential replacement for Álvaro…",
        "time": "2026-12-28T23:18:38+00:00",
-       "outlets": 1,
-       "new": false
-      },
-      {
-       "title": "Jack Hinshelwood double keeps Brighton riding high and Fulham in tailspin",
-       "link": "https://www.theguardian.com/football/2026/dec/26/fulham-brighton-premier-league-match-report",
-       "source": "The Guardian",
-       "summary": "With an hour gone at Craven Cottage, Brighton already 3-0 up, and the away fans amusing themselves in a near-silent Boxing Day stadium by singing a song that ends with “this year,…",
-       "time": "2026-12-26T17:13:45+00:00",
        "outlets": 1,
        "new": false
       }
@@ -1450,7 +1450,7 @@
    "EXPGY: Experian Joins MEDITECH Alliance Program (GuruFocus)"
   ],
   "by": "headlines",
-  "made": "2026-12-30T16:37+00:00"
+  "made": "2026-12-30T17:49+00:00"
  },
  "jokes": {
   "date": "2026-12-30",
