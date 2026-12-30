@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-30T11:15+00:00",
+ "updated": "2026-12-30T12:13+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -158,17 +158,6 @@
        "new": false
       },
       {
-       "title": "Zable Launches New AI Driven Car Insurance Product",
-       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPay1pYjZPUVlhcDVQVU40SmtWRUhoWEdRUjdSaUczaTg0ckthTlR5LUhhd0p6WjU5X2V2R2p5UkdUeTFsbXpjX1htMk1XMTJPVVlDaU5jcDZvVWotZ0NWb1VweXV4RTYxMnVuZnhPdXhoaUcxV2dxOUVDTTBhMHlKdjM0TjVRWHNxaFFqTTNyaVFscG8?oc=5",
-       "source": "Insurance Edge",
-       "summary": "",
-       "time": "2026-12-16T11:17:40+00:00",
-       "outlets": 1,
-       "older": true,
-       "tag": "Zable (Lendable)",
-       "new": false
-      },
-      {
        "title": "Revolut and Monzo account for a quarter of UK bank fraud complaints",
        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSFJ0WVlHY05veUlDelNLcUZSQ3BOZzF0TlBUaWtlMWhWOTBTcmRDdU1oM0o0a2QwTTFERHkxRzNuQWQ0S0pfejNHQ3RSZTNhd2UyOGg0UFYwMERWLWhhZGZLbkNJZTJuOFo3SlNsV1JrT0NNSnFmVEI4bkJySW50RU1XMV8?oc=5",
        "source": "Financial Times",
@@ -198,6 +187,18 @@
        "older": true,
        "tag": "Zilch",
        "new": false
+      },
+      {
+       "title": "Zable Launches New AI Driven Car Insurance Product",
+       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPay1pYjZPUVlhcDVQVU40SmtWRUhoWEdRUjdSaUczaTg0ckthTlR5LUhhd0p6WjU5X2V2R2p5UkdUeTFsbXpjX1htMk1XMTJPVVlDaU5jcDZvVWotZ0NWb1VweXV4RTYxMnVuZnhPdXhoaUcxV2dxOUVDTTBhMHlKdjM0TjVRWHNxaFFqTTNyaVFscG8?oc=5",
+       "source": "Insurance Edge",
+       "summary": "",
+       "time": "2026-12-16T11:17:40+00:00",
+       "outlets": 1,
+       "older": true,
+       "tag": "Zable (Lendable)",
+       "new": false,
+       "earlier": true
       },
       {
        "title": "Revolut tops UK banking fraud complaints",
@@ -1195,6 +1196,16 @@
        "new": false
       },
       {
+       "title": "10 Things I Told Amazonians on My Last Day",
+       "link": "https://levelupwithethanevans.substack.com/p/10-things-i-told-amazonians-on-my",
+       "source": "Level Up Newsletter",
+       "summary": "15 years of wins, failures, and calculated risks that took me from Senior Manager to VP",
+       "time": "2026-12-29T13:31:34+00:00",
+       "mins": 4,
+       "outlets": 1,
+       "new": false
+      },
+      {
        "title": "The Conversations Leaders Need to Keep Having in 2027",
        "link": "https://hbr.org/podcast/2026/12/the-conversations-leaders-need-to-keep-having-in-2027",
        "source": "HBR IdeaCast",
@@ -1222,17 +1233,6 @@
        "source": "Board Agenda",
        "summary": "Growth without oversight and accountability is as much a danger today as it was when Nick Leeson brought down Barings Bank. The post Governance and the ‘bad apple’ appeared first…",
        "time": "2026-12-23T07:52:48+00:00",
-       "outlets": 1,
-       "new": false,
-       "earlier": true
-      },
-      {
-       "title": "10 Things I Told Amazonians on My Last Day",
-       "link": "https://levelupwithethanevans.substack.com/p/10-things-i-told-amazonians-on-my",
-       "source": "Level Up Newsletter",
-       "summary": "15 years of wins, failures, and calculated risks that took me from Senior Manager to VP",
-       "time": "2026-12-29T13:31:34+00:00",
-       "mins": 4,
        "outlets": 1,
        "new": false,
        "earlier": true
@@ -1559,7 +1559,7 @@
    "EXPGY: Experian Joins MEDITECH Alliance Program (GuruFocus)"
   ],
   "by": "headlines",
-  "made": "2026-12-30T11:15+00:00"
+  "made": "2026-12-30T12:13+00:00"
  },
  "jokes": {
   "date": "2026-12-30",
