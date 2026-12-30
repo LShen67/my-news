@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-30T20:48+00:00",
+ "updated": "2026-12-30T21:37+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -406,7 +406,7 @@
     {
      "items": [
       {
-       "title": "Tzolis gives Arsenal lead at Fulham LIVE!",
+       "title": "Reaction as Arsenal hold on for slender win at Fulham LIVE!",
        "link": "https://www.skysports.com/football/fulham-vs-arsenal/live/559618",
        "source": "Sky Sports",
        "summary": "",
@@ -415,13 +415,13 @@
        "new": true
       },
       {
-       "title": "Fulham eye Vítor Pereira as replacement for under-fire Arbeloa",
-       "link": "https://www.theguardian.com/football/2026/dec/28/fulham-vitor-pereira-alvaro-arbeloa-replacement-premier-league",
-       "source": "The Guardian",
-       "summary": "Arbeloa winless in nine as relegation threat grows Pereira kept up Wolves and Forest in previous roles Fulham have identified Vítor Pereira as a potential replacement for Álvaro…",
-       "time": "2026-12-28T23:18:38+00:00",
+       "title": "Arsenal edge past Fulham to go six clear as pressure heaps on Arbeloa",
+       "link": "https://www.skysports.com/football/fulham-vs-arsenal/report/559618",
+       "source": "Sky Sports",
+       "summary": "Arsenal moved six points clear at the top of the Premier League with a 2-1 victory over Fulham, increasing the pressure of Alvaro Arbeloa at Craven Cottage.",
+       "time": "2026-12-30T21:28:00+00:00",
        "outlets": 1,
-       "new": false
+       "new": true
       }
      ],
      "next": {
@@ -1106,6 +1106,16 @@
        "new": false
       },
       {
+       "title": "10 Things I Told Amazonians on My Last Day",
+       "link": "https://levelupwithethanevans.substack.com/p/10-things-i-told-amazonians-on-my",
+       "source": "Level Up Newsletter",
+       "summary": "15 years of wins, failures, and calculated risks that took me from Senior Manager to VP",
+       "time": "2026-12-29T13:31:34+00:00",
+       "mins": 4,
+       "outlets": 1,
+       "new": false
+      },
+      {
        "title": "The Conversations Leaders Need to Keep Having in 2027",
        "link": "https://hbr.org/podcast/2026/12/the-conversations-leaders-need-to-keep-having-in-2027",
        "source": "HBR IdeaCast",
@@ -1114,16 +1124,6 @@
        "mins": 26,
        "outlets": 1,
        "pocketcasts": "https://pca.st/episode/df5c48ad-de7e-43c0-87c4-5901cda8dd3b",
-       "new": false
-      },
-      {
-       "title": "10 Things I Told Amazonians on My Last Day",
-       "link": "https://levelupwithethanevans.substack.com/p/10-things-i-told-amazonians-on-my",
-       "source": "Level Up Newsletter",
-       "summary": "15 years of wins, failures, and calculated risks that took me from Senior Manager to VP",
-       "time": "2026-12-29T13:31:34+00:00",
-       "mins": 4,
-       "outlets": 1,
        "new": false
       }
      ],
@@ -1427,9 +1427,7 @@
    ]
   }
  ],
- "kept": [
-  "🆕 New this week"
- ],
+ "kept": [],
  "tips": {
   "claude": {
    "tip": "Explain why you want something, not just what. \"Keep it brief because it will be read on a phone\" gets better results than a bare \"keep it brief\".",
@@ -1450,7 +1448,7 @@
    "EXPGY: Experian Joins MEDITECH Alliance Program (GuruFocus)"
   ],
   "by": "headlines",
-  "made": "2026-12-30T20:48+00:00"
+  "made": "2026-12-30T21:37+00:00"
  },
  "jokes": {
   "date": "2026-12-30",
