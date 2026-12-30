@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-30T12:13+00:00",
+ "updated": "2026-12-30T12:50+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -262,11 +262,11 @@
        "new": false
       },
       {
-       "title": "Experian CTO Rodrigo Rodrigues Gives Engineers a Bigger Role in Product Design",
-       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMllWMzJYd1lPYUNPT1dIalJjblFKVkVsQWZmRFNrMko1OUhDV19maS1qQXBGTEk3NTUtb0pRdXF1THdkTVB0Unl4aWRadjB2ZmE0NkdfWjNXVjFhZ0NOaXRGalFTd1czWkJCanNyb1dtU0NhQWl2UGRSVjNrUldybQ?oc=5",
-       "source": "Observer",
+       "title": "Equifax never called the client. An outsider ran 61,386 credit searches",
+       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaVBoekhoc0hxNkl5dzhWSGNwTS1vMC1YdGxmbG51TENGNU1KRnVsaWdUQUFxSV9RbVdJMUJUUmM3VUZmUW9ndTVUeFVPVlF2bm5jQktsZmN1YkI4eGt3SC1Cay11U19aaHhla2lhRW9kTHBMWTA1TnNuOUlrczUyNE9rbEI5UC04U3BCVEZWTXNndw?oc=5",
+       "source": "PPC Land",
        "summary": "",
-       "time": "2026-12-30T03:09:40+00:00",
+       "time": "2026-12-30T10:57:25+00:00",
        "outlets": 1,
        "new": true
       }
@@ -465,12 +465,6 @@
        "title": "Defeat at the Cottage | Fulham 0-4 Brighton | Premier League Highlights",
        "link": "https://www.youtube.com/watch?v=wVg7yKaaRjM",
        "time": "2026-12-26T22:00:16+00:00",
-       "channel": "Fulham FC"
-      },
-      {
-       "title": "Smith Rowe and Larsson Back in Contention | Álvaro Arbeloa Press Conference | Fulham v Brighton",
-       "link": "https://www.youtube.com/watch?v=GVmjtQt1aKU",
-       "time": "2026-12-24T12:33:37+00:00",
        "channel": "Fulham FC"
       }
      ],
@@ -1133,16 +1127,6 @@
        "new": false
       },
       {
-       "title": "10 Things I Told Amazonians on My Last Day",
-       "link": "https://levelupwithethanevans.substack.com/p/10-things-i-told-amazonians-on-my",
-       "source": "Level Up Newsletter",
-       "summary": "15 years of wins, failures, and calculated risks that took me from Senior Manager to VP",
-       "time": "2026-12-29T13:31:34+00:00",
-       "mins": 4,
-       "outlets": 1,
-       "new": false
-      },
-      {
        "title": "The Conversations Leaders Need to Keep Having in 2027",
        "link": "https://hbr.org/podcast/2026/12/the-conversations-leaders-need-to-keep-having-in-2027",
        "source": "HBR IdeaCast",
@@ -1151,6 +1135,16 @@
        "mins": 26,
        "outlets": 1,
        "pocketcasts": "https://pca.st/episode/df5c48ad-de7e-43c0-87c4-5901cda8dd3b",
+       "new": false
+      },
+      {
+       "title": "10 Things I Told Amazonians on My Last Day",
+       "link": "https://levelupwithethanevans.substack.com/p/10-things-i-told-amazonians-on-my",
+       "source": "Level Up Newsletter",
+       "summary": "15 years of wins, failures, and calculated risks that took me from Senior Manager to VP",
+       "time": "2026-12-29T13:31:34+00:00",
+       "mins": 4,
+       "outlets": 1,
        "new": false
       }
      ],
@@ -1454,7 +1448,9 @@
    ]
   }
  ],
- "kept": [],
+ "kept": [
+  "🆕 New this week"
+ ],
  "tips": {
   "claude": {
    "tip": "Explain why you want something, not just what. \"Keep it brief because it will be read on a phone\" gets better results than a bare \"keep it brief\".",
@@ -1475,7 +1471,7 @@
    "EXPGY: Experian Joins MEDITECH Alliance Program (GuruFocus)"
   ],
   "by": "headlines",
-  "made": "2026-12-30T12:13+00:00"
+  "made": "2026-12-30T12:50+00:00"
  },
  "jokes": {
   "date": "2026-12-30",
