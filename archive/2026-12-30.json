@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-30T09:38+00:00",
+ "updated": "2026-12-30T11:15+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -102,15 +102,6 @@
     {
      "items": [
       {
-       "title": "FCA opens investigation into Own Gold Global Limited",
-       "link": "https://www.fca.org.uk/news/press-releases/fca-opens-investigation-own-gold-global-limited",
-       "source": "FCA",
-       "summary": "The FCA is investigating Own Gold Global Limited, which has been offering loan note investments. A loan note or mini-bond usually involves lending money to a company for a set…",
-       "time": "2026-12-23T10:11:00+00:00",
-       "outlets": 2,
-       "new": false
-      },
-      {
        "title": "Cost of living increases debt concerns",
        "link": "https://www.bbc.co.uk/news/articles/cwkgg05kpddmo?at_medium=RSS&at_campaign=rss",
        "source": "BBC News",
@@ -128,6 +119,26 @@
        "outlets": 6,
        "older": true,
        "new": false
+      },
+      {
+       "title": "FCA confirms changes to help widen access to home ownership",
+       "link": "https://www.fca.org.uk/news/press-releases/fca-confirms-changes-help-widen-access-home-ownership",
+       "source": "FCA",
+       "summary": "Lenders will have more flexibility to help first time buyers, older borrowers and the self-employed get on the housing ladder, as part of a raft of changes confirmed by the FCA.…",
+       "time": "2026-12-17T09:06:00+00:00",
+       "outlets": 3,
+       "older": true,
+       "new": false
+      },
+      {
+       "title": "FCA opens investigation into Own Gold Global Limited",
+       "link": "https://www.fca.org.uk/news/press-releases/fca-opens-investigation-own-gold-global-limited",
+       "source": "FCA",
+       "summary": "The FCA is investigating Own Gold Global Limited, which has been offering loan note investments. A loan note or mini-bond usually involves lending money to a company for a set…",
+       "time": "2026-12-23T10:11:00+00:00",
+       "outlets": 2,
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "Regulation & consumer credit",
@@ -1545,10 +1556,10 @@
    "Revolut and Monzo account for a quarter of UK bank fraud complaints (Financial Times)",
    "UK Watchdog Warns Against Giving AI Agents Bank Access (BeritaJejaring.co.id)",
    "Red Bull details what caused Verstappen's mysterious issue in 2026 (Autosport)",
-   "FCA opens investigation into Own Gold Global Limited (FCA)"
+   "EXPGY: Experian Joins MEDITECH Alliance Program (GuruFocus)"
   ],
   "by": "headlines",
-  "made": "2026-12-30T09:38+00:00"
+  "made": "2026-12-30T11:15+00:00"
  },
  "jokes": {
   "date": "2026-12-30",
