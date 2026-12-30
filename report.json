@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-30T00:56+00:00",
+ "updated": "2026-12-30T01:35+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -901,56 +901,56 @@
        "date": "2026-12-09"
       },
       {
-       "title": "Claude Code Review, explained",
-       "link": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
-       "kind": "",
-       "source": "Claude on YouTube · Building with Claude",
        "date": "2026-12-10",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
+       "source": "Claude on YouTube · Building with Claude",
+       "title": "Claude Code Review, explained",
        "video": true,
        "views": 722094
       },
       {
-       "title": "Hill climbing with Claude Code",
-       "link": "https://www.youtube.com/watch?v=rjI-Xieb9v8",
-       "kind": "",
-       "source": "Claude on YouTube · Building with Claude",
        "date": "2026-12-15",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=rjI-Xieb9v8",
+       "source": "Claude on YouTube · Building with Claude",
+       "title": "Hill climbing with Claude Code",
        "video": true,
        "views": 503580
       },
       {
-       "title": "Everything new in Claude this month",
-       "link": "https://www.youtube.com/watch?v=KM40iaIkzPY",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-12-19",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=KM40iaIkzPY",
+       "source": "Claude on YouTube",
+       "title": "Everything new in Claude this month",
        "video": true,
        "views": 318746
       },
       {
-       "title": "Introducing Claude Conjectures",
-       "link": "https://www.youtube.com/watch?v=1tyywaRhWck",
-       "kind": "",
-       "source": "Anthropic on YouTube",
        "date": "2026-12-17",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=1tyywaRhWck",
+       "source": "Anthropic on YouTube",
+       "title": "Introducing Claude Conjectures",
        "video": true,
        "views": 302251
       },
       {
-       "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
-       "link": "https://www.youtube.com/watch?v=hSEQpCT99fA",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-12-21",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=hSEQpCT99fA",
+       "source": "Claude on YouTube",
+       "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
        "video": true,
        "views": 224755
       },
       {
-       "title": "How Harvey counts on Claude to reason like a lawyer",
-       "link": "https://www.youtube.com/watch?v=AODgOqW4DGw",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-12-14",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=AODgOqW4DGw",
+       "source": "Claude on YouTube",
+       "title": "How Harvey counts on Claude to reason like a lawyer",
        "video": true,
        "views": 165757
       }
@@ -1143,16 +1143,6 @@
        "new": false
       },
       {
-       "title": "10 Things I Told Amazonians on My Last Day",
-       "link": "https://levelupwithethanevans.substack.com/p/10-things-i-told-amazonians-on-my",
-       "source": "Level Up Newsletter",
-       "summary": "15 years of wins, failures, and calculated risks that took me from Senior Manager to VP",
-       "time": "2026-12-29T13:31:34+00:00",
-       "mins": 4,
-       "outlets": 1,
-       "new": false
-      },
-      {
        "title": "The Conversations Leaders Need to Keep Having in 2027",
        "link": "https://hbr.org/podcast/2026/12/the-conversations-leaders-need-to-keep-having-in-2027",
        "source": "HBR IdeaCast",
@@ -1170,6 +1160,15 @@
        "summary": "From AI and cyber resilience to diversity, human rights, corporate reporting and board pay, here's a look back at this year's news. The post 2026 round-up: this year in governance…",
        "time": "2026-12-23T08:14:26+00:00",
        "mins": 9,
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "Governance and the ‘bad apple’",
+       "link": "https://boardagenda.com/2026/12/23/governance-and-the-bad-apple/",
+       "source": "Board Agenda",
+       "summary": "Growth without oversight and accountability is as much a danger today as it was when Nick Leeson brought down Barings Bank. The post Governance and the ‘bad apple’ appeared first…",
+       "time": "2026-12-23T07:52:48+00:00",
        "outlets": 1,
        "new": false
       }
@@ -1474,9 +1473,7 @@
    ]
   }
  ],
- "kept": [
-  "🆕 New this week"
- ],
+ "kept": [],
  "tips": {
   "claude": {
    "tip": "Explain why you want something, not just what. \"Keep it brief because it will be read on a phone\" gets better results than a bare \"keep it brief\".",
@@ -1497,7 +1494,7 @@
    "EXPGY: Experian Joins MEDITECH Alliance Program (GuruFocus)"
   ],
   "by": "headlines",
-  "made": "2026-12-30T00:56+00:00"
+  "made": "2026-12-30T01:35+00:00"
  },
  "jokes": {
   "date": "2026-12-30",
