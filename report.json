@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-29T23:46+00:00",
+ "updated": "2026-12-30T00:56+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -50,7 +50,7 @@
        "summary": "",
        "time": "2026-12-29T17:09:00+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
       }
      ],
      "name": "Claude",
@@ -65,7 +65,7 @@
        "summary": "",
        "time": "2026-12-29T18:02:36+00:00",
        "outlets": 18,
-       "new": true
+       "new": false
       },
       {
        "title": "UK Regulator Warns Consumers Against Giving AI Agents Control Of Their Money",
@@ -74,7 +74,7 @@
        "summary": "",
        "time": "2026-12-29T17:41:24+00:00",
        "outlets": 5,
-       "new": true
+       "new": false
       },
       {
        "title": "FCA urges consumers to stay in control, as 1 in 8 comfortable letting AI agents invest on their behalf",
@@ -83,7 +83,7 @@
        "summary": "One in 8 UK adults (12%) said they would be comfortable allowing a personal AI agent to invest on their behalf without approving every trade, when asked to imagine they had £100…",
        "time": "2026-12-29T10:00:00+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
       }
      ],
      "name": "AI in lending & fintech",
@@ -107,7 +107,7 @@
        "summary": "One charity says it is expecting \"record numbers of clients coming to register for help\".",
        "time": "2026-12-29T06:28:44+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
       },
       {
        "title": "FCA fines Equifax £781,000 over failures to protect consumer credit data",
@@ -165,7 +165,7 @@
        "time": "2026-12-27T07:21:56+00:00",
        "outlets": 1,
        "tag": "Revolut",
-       "new": true
+       "new": false
       },
       {
        "title": "Consumer finance platform Zilch picks banks to lead £2bn London float",
@@ -397,7 +397,7 @@
        "summary": "Although Max Verstappen is certainly no fan of the current Formula 1 regulations, the Dutchman demonstrated in both Las Vegas and Abu Dhabi that he has mastered the energy…",
        "time": "2026-12-29T15:34:20+00:00",
        "outlets": 2,
-       "new": true
+       "new": false
       },
       {
        "title": "Red Bull ties down two more key F1 figures after Verstappen and Mekies",
@@ -406,7 +406,7 @@
        "summary": "Red Bull has prioritised stability in 2026. Max Verstappen announced a contract extension until the end of 2030 ahead of his final home race at Zandvoort, and Laurent Mekies…",
        "time": "2026-12-29T08:56:45+00:00",
        "outlets": 2,
-       "new": true
+       "new": false
       }
      ],
      "next": null,
@@ -496,14 +496,14 @@
     {
      "quotes": [
       {
-       "text": "Everyone’s busy. Make your point using as few words as possible and get out of their way.",
-       "post": "Useful and Overlooked Skills",
-       "link": "https://collabfund.com/blog/useful-and-overlooked-skills/",
-       "date": "2024-06-14",
+       "text": "The goal of some parents is to work so hard that their kids and grandkids get to live a life that appears spoiled by the standards of previous generations.",
+       "post": "Long-Term Money",
+       "link": "https://collabfund.com/blog/long-term-money/",
+       "date": "2026-04-02",
        "new": false
       }
      ],
-     "checked": "2026-12-29",
+     "checked": "2026-12-30",
      "total": 35,
      "name": "💬 Morgan Housel",
      "type": "housel"
@@ -901,62 +901,62 @@
        "date": "2026-12-09"
       },
       {
-       "date": "2026-12-10",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
-       "source": "Claude on YouTube · Building with Claude",
        "title": "Claude Code Review, explained",
-       "video": true,
-       "views": 720481
-      },
-      {
-       "date": "2026-12-15",
+       "link": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
        "kind": "",
-       "link": "https://www.youtube.com/watch?v=rjI-Xieb9v8",
        "source": "Claude on YouTube · Building with Claude",
+       "date": "2026-12-10",
+       "video": true,
+       "views": 722094
+      },
+      {
        "title": "Hill climbing with Claude Code",
+       "link": "https://www.youtube.com/watch?v=rjI-Xieb9v8",
+       "kind": "",
+       "source": "Claude on YouTube · Building with Claude",
+       "date": "2026-12-15",
        "video": true,
-       "views": 500800
+       "views": 503580
       },
       {
-       "date": "2026-12-19",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=KM40iaIkzPY",
-       "source": "Claude on YouTube",
        "title": "Everything new in Claude this month",
+       "link": "https://www.youtube.com/watch?v=KM40iaIkzPY",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-12-19",
        "video": true,
-       "views": 312980
+       "views": 318746
       },
       {
-       "date": "2026-12-17",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=1tyywaRhWck",
-       "source": "Anthropic on YouTube",
        "title": "Introducing Claude Conjectures",
+       "link": "https://www.youtube.com/watch?v=1tyywaRhWck",
+       "kind": "",
+       "source": "Anthropic on YouTube",
+       "date": "2026-12-17",
        "video": true,
-       "views": 299238
+       "views": 302251
       },
       {
-       "date": "2026-12-21",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=hSEQpCT99fA",
-       "source": "Claude on YouTube",
        "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+       "link": "https://www.youtube.com/watch?v=hSEQpCT99fA",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-12-21",
        "video": true,
-       "views": 215276
+       "views": 224755
       },
       {
-       "date": "2026-12-14",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=AODgOqW4DGw",
-       "source": "Claude on YouTube",
        "title": "How Harvey counts on Claude to reason like a lawyer",
+       "link": "https://www.youtube.com/watch?v=AODgOqW4DGw",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-12-14",
        "video": true,
-       "views": 165139
+       "views": 165757
       }
      ],
      "show": 6,
-     "checked": "2026-12-29",
+     "checked": "2026-12-30",
      "name": "New to try",
      "type": "learn_new",
      "tab": "New"
@@ -1087,7 +1087,7 @@
        "mins": 26,
        "outlets": 1,
        "pocketcasts": "https://pca.st/episode/df5c48ad-de7e-43c0-87c4-5901cda8dd3b",
-       "new": true
+       "new": false
       },
       {
        "title": "Ep. 622 - Fan Favorite - Checkr COO Lindsey Scrase - Do Fewer Things Well",
@@ -1098,7 +1098,7 @@
        "mins": 41,
        "outlets": 1,
        "pocketcasts": "https://pca.st/episode/7b2065ed-16fd-4dae-96bf-ac2313d67225",
-       "new": true
+       "new": false
       },
       {
        "title": "335. The four principles that multiply a leader's impact",
@@ -1150,7 +1150,7 @@
        "time": "2026-12-29T13:31:34+00:00",
        "mins": 4,
        "outlets": 1,
-       "new": true
+       "new": false
       },
       {
        "title": "The Conversations Leaders Need to Keep Having in 2027",
@@ -1161,7 +1161,7 @@
        "mins": 26,
        "outlets": 1,
        "pocketcasts": "https://pca.st/episode/df5c48ad-de7e-43c0-87c4-5901cda8dd3b",
-       "new": true
+       "new": false
       },
       {
        "title": "2026 round-up: this year in governance",
@@ -1479,147 +1479,147 @@
  ],
  "tips": {
   "claude": {
-   "tip": "When the order of steps matters, write your instructions as a numbered list so Claude follows them in sequence and does not skip any.",
-   "source": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices#be-clear-and-direct"
+   "tip": "Explain why you want something, not just what. \"Keep it brief because it will be read on a phone\" gets better results than a bare \"keep it brief\".",
+   "source": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices#add-context-to-improve-performance"
   },
   "ai": {
-   "tip": "Ask questions neutrally. The NCSC notes chatbots are often gullible with leading questions, so \"What are the pros and cons?\" beats \"Isn't this a great idea?\"",
-   "source": "https://www.ncsc.gov.uk/blog-post/chatgpt-and-large-language-models-whats-the-risk"
+   "tip": "AI assistants tend to tell you what you want to hear. Anthropic research found leading assistants consistently showed this sycophancy, so ask for counter-arguments.",
+   "source": "https://www.anthropic.com/research/towards-understanding-sycophancy-in-language-models"
   }
  },
  "briefing": {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "bullets": [
    "FCA warns UK consumers not to give AI agents bank logins (Daily Voice Of Asia)",
    "UK Regulator Warns Consumers Against Giving AI Agents Control Of Their Money (CU Today)",
    "Revolut and Monzo account for a quarter of UK bank fraud complaints (Financial Times)",
-   "\"Then I'm like the Pogacar of F1\" – Verstappen jokes about yo-yo racing in 2026 (Autosport)",
-   "Red Bull ties down two more key F1 figures after Verstappen and Mekies (Autosport)"
+   "FCA opens investigation into Own Gold Global Limited (FCA)",
+   "EXPGY: Experian Joins MEDITECH Alliance Program (GuruFocus)"
   ],
   "by": "headlines",
-  "made": "2026-12-29T23:46+00:00"
+  "made": "2026-12-30T00:56+00:00"
  },
  "jokes": {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "list": [
    {
-    "text": "I often confuse Americans and Canadians. By using long words.",
-    "by": "Gary Delaney",
-    "year": 2016,
+    "text": "To be or not to be a horse rider, that is equestrian.",
+    "by": "Mark Simmons",
+    "year": 2019,
     "lang": "en"
    },
    {
-    "text": "The good thing about lending someone your time machine is that you basically get it back immediately.",
-    "by": "Chris Coltrane",
-    "year": 2013,
+    "text": "I'm rubbish with names. It's not my fault, it's a condition. There's a name for it..",
+    "by": "Jimeoin",
+    "year": 2017,
     "lang": "en"
    },
    {
-    "text": "Eighteen years since the Chernobyl disaster. Is it just me surprised? Still no superheroes!",
-    "by": "Jimmy Carr",
-    "year": null,
-    "lang": "en"
-   },
-   {
-    "text": "I was given some Sudoku toilet paper. It didn't work. You could only fill it in with number 1s and number 2s.",
-    "by": "Bec Hill",
-    "year": 2014,
-    "lang": "en"
-   },
-   {
-    "text": "I spotted a marmite van on the motorway. It was heading yeastbound.",
-    "by": "Roger Swift",
-    "year": 2016,
-    "lang": "en"
-   },
-   {
-    "text": "I hate those e-mails where they try to sell you penis enhancers. I got ten just the other day. Eight of them from my girlfriend. It’s the two from my Mum that really hurt.",
-    "by": "Jimmy Carr",
-    "year": null,
-    "lang": "en"
-   },
-   {
-    "text": "Crime in multi-storey car parks. That is wrong on so many different levels.",
-    "by": "Tim Vine",
-    "year": 2011,
-    "lang": "en"
-   },
-   {
-    "text": "The first time I met my wife, I knew she was a keeper. She was wearing massive gloves.",
-    "by": "Alun Cochrane",
-    "year": 2015,
-    "lang": "en"
-   },
-   {
-    "text": "I took out a loan to pay for an exorcism. If I don’t pay it back, I’m going to get repossessed.",
-    "by": "Olaf Falafel",
+    "text": "I lost a friend after we had an argument about the Tardis. I thought it was a little thing, but it seemed much bigger once we got into it.",
+    "by": "Adele Cliff",
     "year": 2018,
     "lang": "en"
    },
    {
-    "text": "Growing up rich is a hereditary condition. It affects 1% of people.",
-    "by": "Olga Koch",
-    "year": 2024,
+    "text": "Working at the JobCentre has to be a tense job – knowing that if you get fired, you still have to come in the next day.",
+    "by": "Adam Rowe",
+    "year": 2018,
     "lang": "en"
    },
    {
-    "text": "A spa hotel? It's like a normal hotel, only in reception there's a picture of a pebble.",
-    "by": "Rhod Gilbert",
-    "year": 2009,
+    "text": "I took part in the sun tanning Olympics - I just got Bronze.",
+    "by": "Tim Vine",
+    "year": 2012,
     "lang": "en"
    },
    {
-    "text": "Money can't buy you happiness? Well, check this out, I bought myself a Happy Meal.",
-    "by": "Paul F Taylor",
+    "text": "I've given up asking rhetorical questions. What's the point?",
+    "by": "Alexei Sayle",
+    "year": 2017,
+    "lang": "en"
+   },
+   {
+    "text": "I had a job drilling holes for water – it was well boring.",
+    "by": "Leo Kearse",
+    "year": 2018,
+    "lang": "en"
+   },
+   {
+    "text": "The universe implodes. No matter.",
+    "by": "Liam Williams",
+    "year": 2013,
+    "lang": "en"
+   },
+   {
+    "text": "Wooden spoons are great. You can either use them to prepare food, or if you can't be bothered with that, just write a number on one and walk into a pub.",
+    "by": "Gareth Richards",
+    "year": 2010,
+    "lang": "en"
+   },
+   {
+    "text": "Cats have nine lives. Which makes them ideal for experimentation.",
+    "by": "Jimmy Carr",
+    "year": 2004,
+    "lang": "en"
+   },
+   {
+    "text": "I went to a pub quiz in Liverpool, had a few drinks so wasn't much use. Just for a laugh I wrote The Beatles or Steven Gerrard for every answer... came second.",
+    "by": "Will Duggan",
+    "year": 2016,
+    "lang": "en"
+   },
+   {
+    "text": "I've just been on a once-in-a-lifetime holiday. I'll tell you what, never again.",
+    "by": "Tim Vine",
+    "year": 2010,
+    "lang": "en"
+   },
+   {
+    "text": "I wanted to do a show about feminism. But my husband wouldn't let me.",
+    "by": "Ria Lina",
     "year": 2014,
     "lang": "en"
    },
    {
-    "text": "My attempts to combine nitrous oxide and Oxo cubes made me a laughing stock.",
+    "text": "Don't you hate it when people assume you're rich because you sound posh and went to private school and have loads of money.",
+    "by": "Annie McGrath",
+    "year": 2016,
+    "lang": "en"
+   },
+   {
+    "text": "I just deleted all the German names off my phone. It's Hans free.",
+    "by": "Darren Walsh",
+    "year": 2015,
+    "lang": "en"
+   },
+   {
+    "text": "I've been happily married for four years - out of a total of 10.",
+    "by": "Mark Watson",
+    "year": 2016,
+    "lang": "en"
+   },
+   {
+    "text": "I thought the word “Caesarean” began with the letter “S” but when I looked in the dictionary, it was in the “C” section.",
+    "by": "Masai Graham",
+    "year": 2021,
+    "lang": "en"
+   },
+   {
+    "text": "My dad used to say to me: “Pints, gallons, litres” – which, I think, speaks volumes.",
     "by": "Olaf Falafel",
-    "year": 2022,
+    "year": 2024,
     "lang": "en"
    },
    {
-    "text": "I used to work in a shoe-recycling shop. It was sole-destroying.",
-    "by": "Alex Horne",
-    "year": 2013,
+    "text": "People say 'I'm taking it one day at a time.' You know what? So is everybody. That's how time works.",
+    "by": "Hannibal Buress",
+    "year": 2011,
     "lang": "en"
    },
    {
-    "text": "I, of course, don’t have an accent. This is just how things sound when they are pronounced properly.",
-    "by": "Jimmy Carr",
-    "year": null,
-    "lang": "en"
-   },
-   {
-    "text": "To the people who've got iPhones: you just bought one, you didn't invent it.",
-    "by": "Marcus Brigstocke",
-    "year": 2009,
-    "lang": "en"
-   },
-   {
-    "text": "I spent the whole morning building a time machine, so that's four hours of my life that I'm definitely getting back.",
-    "by": "Olaf Falafel",
-    "year": 2022,
-    "lang": "en"
-   },
-   {
-    "text": "Most of us have a skeleton in the cupboard. David Beckham takes his out in public.",
-    "by": "Andrew Laurence",
-    "year": 2008,
-    "lang": "en"
-   },
-   {
-    "text": "My friend told me he was going to a fancy dress party as an Italian island. I said to him 'Don't be Sicily'",
-    "by": "Tim Vine",
-    "year": 2013,
-    "lang": "en"
-   },
-   {
-    "text": "I like to imagine the guy who invented the umbrella was going to call it the 'brella'. But he hesitated.",
-    "by": "Andy Field",
-    "year": 2017,
+    "text": "I've got a girlfriend who never stops whining. I wish I'd never bought her that vineyard.",
+    "by": "Roger Swift",
+    "year": 2024,
     "lang": "en"
    }
   ]

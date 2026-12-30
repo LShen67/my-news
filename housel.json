@@ -1,5 +1,5 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "conf": "{\"name\": \"\\ud83d\\udcac Morgan Housel\", \"new_days\": 7, \"type\": \"housel\"}|v2",
  "authors": {
   "https://collabfund.com/blog/valuable-things-compound/": "Ted Lamade",
@@ -25,14 +25,14 @@
  "block": {
   "quotes": [
    {
-    "text": "Everyone’s busy. Make your point using as few words as possible and get out of their way.",
-    "post": "Useful and Overlooked Skills",
-    "link": "https://collabfund.com/blog/useful-and-overlooked-skills/",
-    "date": "2024-06-14",
+    "text": "The goal of some parents is to work so hard that their kids and grandkids get to live a life that appears spoiled by the standards of previous generations.",
+    "post": "Long-Term Money",
+    "link": "https://collabfund.com/blog/long-term-money/",
+    "date": "2026-04-02",
     "new": false
    }
   ],
-  "checked": "2026-12-29",
+  "checked": "2026-12-30",
   "total": 35
  },
  "failed": ""
