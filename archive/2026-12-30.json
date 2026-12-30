@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-30T07:53+00:00",
+ "updated": "2026-12-30T09:38+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -168,6 +168,27 @@
        "new": false
       },
       {
+       "title": "Revolut Wants A Slice Of Britain’s Credit Card Market, Where High-Street Banks Still Own The Balances",
+       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZHVXRWI3WjZ5Tm9GenBJa0U1dFZGR1k5YjRCUERkSGRMTWgxcDVzbXNUMmtpT0lzTmNBb19SSlNZRnE1RzE4cHFTWnBqczFoUDktRGtvZmp6UTNpb2tfYlpGOFdFaW05Q0VhSjQyTnlYSEY2SzB3TENfNllUb1NJMW5lcU5CUVpmdEdvYTdNSjE0V1pZSlJKQnFYbUNSN0ltSXNaVHpadDBBZUNRVVZLbi1vaVZWWEg5c0N6V3dsdWxnR0ZuRGdXWXdQeUdja3NLbUpRZHRXdU9pd0JEX0dQS0lmYXU2RU9W?oc=5",
+       "source": "Forbes",
+       "summary": "",
+       "time": "2026-12-27T00:06:00+00:00",
+       "outlets": 1,
+       "tag": "Revolut",
+       "new": true
+      },
+      {
+       "title": "Consumer finance platform Zilch picks banks to lead £2bn London float",
+       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcGt3SjdaUmtFbWdCdkhIX1MzY2VYUGtxRkxjNVdXeDFSWVgxb2tXdlR1MmE3VGNFTVhDaFV5T3dScUhyMTl1TEkwYW9lQWZpNEpxWkVzUXdNVkdZeXBHMXA4a19GR2I5b1FIVWZ5RkdoMVZPakZTbm1nM1FFUnNRRUx0M1dNXzI5dld0VlI1RWJuQkZoQmdYY3J0N0tDYkxuWkstWnpHUFpORjQ2UWI4ak53?oc=5",
+       "source": "Manx Radio",
+       "summary": "",
+       "time": "2026-12-16T14:23:00+00:00",
+       "outlets": 1,
+       "older": true,
+       "tag": "Zilch",
+       "new": false
+      },
+      {
        "title": "Revolut tops UK banking fraud complaints",
        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAydFZ4UkNHbjUtb1owMXR6NUtTT2pGVTUtVUFMcWwyc3dKWXl1b1BobzA3WHZ2REgxUW1pZHNtS3BUaVA5Z3UyN1g0bnhkcjBnYlZtX1pwTkpJMkF5ZURsR1lMV3JGeHktd1JpRFlHYXYzUUVDUFJKXw?oc=5",
        "source": "BGNES",
@@ -175,18 +196,8 @@
        "time": "2026-12-27T07:21:56+00:00",
        "outlets": 1,
        "tag": "Revolut",
-       "new": false
-      },
-      {
-       "title": "Consumer finance platform Zilch picks banks to lead £2bn London float",
-       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdm1HSXFKbjhvbGcwNWdqVHk0akpaQjk2T0VvMFozbXB0YlJmM1pKcG1zNTZQaU03eTN6UUwtSDYzRjZVRENYQkVxbnJwQUlOX1ZiR2J3dWV1QkpGOWs2U0pYSTN1UDMyRXdnWDlaanpIcXpBXzNDYXV5aURVOVZIUXlfV0JTVjQwVHd2WjQzLUJieUdOVHhyRlNwV29RRHhCN0NiWFVFTQ?oc=5",
-       "source": "Sky News",
-       "summary": "",
-       "time": "2026-12-16T10:22:55+00:00",
-       "outlets": 1,
-       "older": true,
-       "tag": "Zilch",
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "note": "No news in the last 14 days for: Zopa, Abound, Fluro, 118 118 Money, Capital One UK, Upcredit, Carmoola, Funding Circle, Vanquis, NewDay, Intriva",
@@ -402,6 +413,15 @@
     {
      "items": [
       {
+       "title": "Red Bull details what caused Verstappen's mysterious issue in 2026",
+       "link": "https://www.autosport.com/f1/news/red-bull-details-what-caused-verstappens-mysterious-issue-in-2026/10885547/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+       "source": "Autosport",
+       "summary": "Aside from the difficulties associated with the much-discussed Formula 1 regulations, one topic repeatedly cropped up at Red Bull in 2026: car degradation. Max Verstappen spoke…",
+       "time": "2026-12-30T09:13:33+00:00",
+       "outlets": 2,
+       "new": true
+      },
+      {
        "title": "Karun Chandhok identifies where Oscar Piastri’s McLaren title fight with Lando Norris broke open",
        "link": "https://www.motorsport.com/f1/news/oscar-piastri-was-a-long-way-off-lando-norris-on-sundays-in-2026-says-karun-chandhok/10884582/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
        "source": "Motorsport.com",
@@ -426,7 +446,8 @@
        "summary": "Red Bull has prioritised stability in 2026. Max Verstappen announced a contract extension until the end of 2030 ahead of his final home race at Zandvoort, and Laurent Mekies…",
        "time": "2026-12-29T08:56:45+00:00",
        "outlets": 2,
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "next": null,
@@ -436,6 +457,20 @@
      "last": {
       "text": "Last race: Abu Dhabi Grand Prix – 1. Verstappen 2. Piastri 3. Antonelli",
       "date": "2026-12-06"
+     },
+     "videos": [
+      {
+       "title": "Top 100 Onboards | 2026 Season | Qatar Airways",
+       "link": "https://www.youtube.com/watch?v=AEdL5zvVRm8",
+       "time": "2026-12-28T16:00:16+00:00",
+       "channel": "FORMULA 1"
+      }
+     ],
+     "video": {
+      "title": "Top 100 Onboards | 2026 Season | Qatar Airways",
+      "link": "https://www.youtube.com/watch?v=AEdL5zvVRm8",
+      "time": "2026-12-28T16:00:16+00:00",
+      "channel": "FORMULA 1"
      },
      "name": "Formula 1",
      "type": "feed"
@@ -475,6 +510,26 @@
      "last": {
       "text": "Last: Fulham 0–4 Brighton (Lost)",
       "date": "2026-12-26"
+     },
+     "videos": [
+      {
+       "title": "Defeat at the Cottage | Fulham 0-4 Brighton | Premier League Highlights",
+       "link": "https://www.youtube.com/watch?v=wVg7yKaaRjM",
+       "time": "2026-12-26T22:00:16+00:00",
+       "channel": "Fulham FC"
+      },
+      {
+       "title": "Smith Rowe and Larsson Back in Contention | Álvaro Arbeloa Press Conference | Fulham v Brighton",
+       "link": "https://www.youtube.com/watch?v=GVmjtQt1aKU",
+       "time": "2026-12-24T12:33:37+00:00",
+       "channel": "Fulham FC"
+      }
+     ],
+     "video": {
+      "title": "Defeat at the Cottage | Fulham 0-4 Brighton | Premier League Highlights",
+      "link": "https://www.youtube.com/watch?v=wVg7yKaaRjM",
+      "time": "2026-12-26T22:00:16+00:00",
+      "channel": "Fulham FC"
      },
      "name": "Fulham (men's team)",
      "type": "feed"
@@ -1147,7 +1202,8 @@
        "time": "2026-12-23T08:14:26+00:00",
        "mins": 9,
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       },
       {
        "title": "Governance and the ‘bad apple’",
@@ -1488,11 +1544,11 @@
    "FCA warns UK consumers not to give AI agents bank logins (Daily Voice Of Asia)",
    "Revolut and Monzo account for a quarter of UK bank fraud complaints (Financial Times)",
    "UK Watchdog Warns Against Giving AI Agents Bank Access (BeritaJejaring.co.id)",
-   "FCA opens investigation into Own Gold Global Limited (FCA)",
-   "EXPGY: Experian Joins MEDITECH Alliance Program (GuruFocus)"
+   "Red Bull details what caused Verstappen's mysterious issue in 2026 (Autosport)",
+   "FCA opens investigation into Own Gold Global Limited (FCA)"
   ],
   "by": "headlines",
-  "made": "2026-12-30T07:53+00:00"
+  "made": "2026-12-30T09:38+00:00"
  },
  "jokes": {
   "date": "2026-12-30",
