@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-30T12:50+00:00",
+ "updated": "2026-12-30T14:34+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -186,7 +186,8 @@
        "outlets": 1,
        "older": true,
        "tag": "Zilch",
-       "new": false
+       "new": false,
+       "earlier": true
       },
       {
        "title": "Zable Launches New AI Driven Car Insurance Product",
@@ -350,16 +351,6 @@
        "new": false
       },
       {
-       "title": "Average Open Banking fraud value falls by 23%",
-       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcG5COU1QWlBQdmhtdnpVclc5LXdnRzhFUzBJUWk1cHBZSGlTUE1OblQ4YXp3M2trY1JBb2tjUXRLQ0dEMFZxRzAtVHpOd1lZWDNNYXBwUzA0UlhnUFZ6LXRvNGNESXpFZmdaNGpYQVFDZDcyTXRPUFBRTmltSDZwZ0Q5ak43elByZnc?oc=5",
-       "source": "Open Banking Expo",
-       "summary": "",
-       "time": "2026-12-16T13:12:25+00:00",
-       "outlets": 1,
-       "older": true,
-       "new": false
-      },
-      {
        "title": "Payment leaders in iGaming may be nearly 3x more sceptical about Pay by Bank as other sectors",
        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5fRnkyaEdtV1NRMDVWRG1FUGJDMmN4bkdMOXg0T1VjQ3BTYTJ2cGVNUFZweEZWaTFkaUVTRWFyOTNKa0xQcDlZRXMtZHJ3Tzd0bTRRNVNNclNtZ00tWnhUZEhVcGtRcTI3VE4xb0Zvcw?oc=5",
        "source": "JBKlutse",
@@ -368,6 +359,17 @@
        "outlets": 1,
        "older": true,
        "new": false
+      },
+      {
+       "title": "Average Open Banking fraud value falls by 23%",
+       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcG5COU1QWlBQdmhtdnpVclc5LXdnRzhFUzBJUWk1cHBZSGlTUE1OblQ4YXp3M2trY1JBb2tjUXRLQ0dEMFZxRzAtVHpOd1lZWDNNYXBwUzA0UlhnUFZ6LXRvNGNESXpFZmdaNGpYQVFDZDcyTXRPUFBRTmltSDZwZ0Q5ak43elByZnc?oc=5",
+       "source": "Open Banking Expo",
+       "summary": "",
+       "time": "2026-12-16T13:12:25+00:00",
+       "outlets": 1,
+       "older": true,
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "Open banking",
@@ -435,6 +437,15 @@
     {
      "items": [
       {
+       "title": "Max Verstappen edges champion Kimi Antonelli to win F1 team bosses’ 2026 vote",
+       "link": "https://www.motorsport.com/f1/news/max-verstappen-edges-champion-kimi-antonelli-to-win-f1-team-bosses-2026-vote-for-a-sixth-straight-y/10885565/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+       "source": "Motorsport.com",
+       "summary": "Max Verstappen missed out on a fifth Formula 1 title in 2026, finishing 101 points behind new champion Kimi Antonelli. Even so, the pitwall still treats him as the benchmark. In…",
+       "time": "2026-12-30T14:00:02+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "Red Bull details what caused Verstappen's mysterious issue in 2026",
        "link": "https://www.autosport.com/f1/news/red-bull-details-what-caused-verstappens-mysterious-issue-in-2026/10885547/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
        "source": "Autosport",
@@ -459,7 +470,8 @@
        "summary": "Although Max Verstappen is certainly no fan of the current Formula 1 regulations, the Dutchman demonstrated in both Las Vegas and Abu Dhabi that he has mastered the energy…",
        "time": "2026-12-29T15:34:20+00:00",
        "outlets": 2,
-       "new": false
+       "new": false,
+       "earlier": true
       },
       {
        "title": "Red Bull ties down two more key F1 figures after Verstappen and Mekies",
@@ -1565,7 +1577,7 @@
    "EXPGY: Experian Joins MEDITECH Alliance Program (GuruFocus)"
   ],
   "by": "headlines",
-  "made": "2026-12-30T12:50+00:00"
+  "made": "2026-12-30T14:34+00:00"
  },
  "jokes": {
   "date": "2026-12-30",

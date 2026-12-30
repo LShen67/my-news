@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-30T12:50+00:00",
+ "updated": "2026-12-30T14:34+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -156,17 +156,6 @@
        "outlets": 1,
        "tag": "Revolut",
        "new": true
-      },
-      {
-       "title": "Consumer finance platform Zilch picks banks to lead £2bn London float",
-       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcGt3SjdaUmtFbWdCdkhIX1MzY2VYUGtxRkxjNVdXeDFSWVgxb2tXdlR1MmE3VGNFTVhDaFV5T3dScUhyMTl1TEkwYW9lQWZpNEpxWkVzUXdNVkdZeXBHMXA4a19GR2I5b1FIVWZ5RkdoMVZPakZTbm1nM1FFUnNRRUx0M1dNXzI5dld0VlI1RWJuQkZoQmdYY3J0N0tDYkxuWkstWnpHUFpORjQ2UWI4ak53?oc=5",
-       "source": "Manx Radio",
-       "summary": "",
-       "time": "2026-12-16T14:23:00+00:00",
-       "outlets": 1,
-       "older": true,
-       "tag": "Zilch",
-       "new": false
       }
      ],
      "note": "No news in the last 14 days for: Zopa, Abound, Fluro, 118 118 Money, Capital One UK, Upcredit, Carmoola, Funding Circle, Vanquis, NewDay, Intriva",
@@ -287,16 +276,6 @@
        "new": false
       },
       {
-       "title": "Average Open Banking fraud value falls by 23%",
-       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcG5COU1QWlBQdmhtdnpVclc5LXdnRzhFUzBJUWk1cHBZSGlTUE1OblQ4YXp3M2trY1JBb2tjUXRLQ0dEMFZxRzAtVHpOd1lZWDNNYXBwUzA0UlhnUFZ6LXRvNGNESXpFZmdaNGpYQVFDZDcyTXRPUFBRTmltSDZwZ0Q5ak43elByZnc?oc=5",
-       "source": "Open Banking Expo",
-       "summary": "",
-       "time": "2026-12-16T13:12:25+00:00",
-       "outlets": 1,
-       "older": true,
-       "new": false
-      },
-      {
        "title": "Payment leaders in iGaming may be nearly 3x more sceptical about Pay by Bank as other sectors",
        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5fRnkyaEdtV1NRMDVWRG1FUGJDMmN4bkdMOXg0T1VjQ3BTYTJ2cGVNUFZweEZWaTFkaUVTRWFyOTNKa0xQcDlZRXMtZHJ3Tzd0bTRRNVNNclNtZ00tWnhUZEhVcGtRcTI3VE4xb0Zvcw?oc=5",
        "source": "JBKlutse",
@@ -372,6 +351,15 @@
     {
      "items": [
       {
+       "title": "Max Verstappen edges champion Kimi Antonelli to win F1 team bosses’ 2026 vote",
+       "link": "https://www.motorsport.com/f1/news/max-verstappen-edges-champion-kimi-antonelli-to-win-f1-team-bosses-2026-vote-for-a-sixth-straight-y/10885565/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+       "source": "Motorsport.com",
+       "summary": "Max Verstappen missed out on a fifth Formula 1 title in 2026, finishing 101 points behind new champion Kimi Antonelli. Even so, the pitwall still treats him as the benchmark. In…",
+       "time": "2026-12-30T14:00:02+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "Red Bull details what caused Verstappen's mysterious issue in 2026",
        "link": "https://www.autosport.com/f1/news/red-bull-details-what-caused-verstappens-mysterious-issue-in-2026/10885547/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
        "source": "Autosport",
@@ -387,15 +375,6 @@
        "summary": "13 points separated Oscar Piastri and Lando Norris at the end of 2025’s title fight. Twelve months later, that margin exploded to 84 points - and on the Sky Sports F1 Show Season…",
        "time": "2026-12-26T17:48:12+00:00",
        "outlets": 1,
-       "new": false
-      },
-      {
-       "title": "\"Then I'm like the Pogacar of F1\" – Verstappen jokes about yo-yo racing in 2026",
-       "link": "https://www.autosport.com/f1/news/then-im-like-the-pogacar-of-f1-max-verstappen-jokes-about-yo-yo-racing-in-2026/10885470/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-       "source": "Autosport",
-       "summary": "Although Max Verstappen is certainly no fan of the current Formula 1 regulations, the Dutchman demonstrated in both Las Vegas and Abu Dhabi that he has mastered the energy…",
-       "time": "2026-12-29T15:34:20+00:00",
-       "outlets": 2,
        "new": false
       }
      ],
@@ -1471,7 +1450,7 @@
    "EXPGY: Experian Joins MEDITECH Alliance Program (GuruFocus)"
   ],
   "by": "headlines",
-  "made": "2026-12-30T12:50+00:00"
+  "made": "2026-12-30T14:34+00:00"
  },
  "jokes": {
   "date": "2026-12-30",
