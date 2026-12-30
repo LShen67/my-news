@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-30T03:35+00:00",
+ "updated": "2026-12-30T06:07+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -272,13 +272,23 @@
        "new": false
       },
       {
+       "title": "Experian CTO Rodrigo Rodrigues Gives Engineers a Bigger Role in Product Design",
+       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMllWMzJYd1lPYUNPT1dIalJjblFKVkVsQWZmRFNrMko1OUhDV19maS1qQXBGTEk3NTUtb0pRdXF1THdkTVB0Unl4aWRadjB2ZmE0NkdfWjNXVjFhZ0NOaXRGalFTd1czWkJCanNyb1dtU0NhQWl2UGRSVjNrUldybQ?oc=5",
+       "source": "Observer",
+       "summary": "",
+       "time": "2026-12-30T03:09:40+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "Credit card debt gets its own day. Experian puts the saving at £14.2m",
        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZmdpU1psbzFkRkxYa3JWUVJQSnduVG91ZmNSeExtdGh0ZFoyOGpFeFdzbjlzTzNEejA1Z3FwbjhKMHYwQW05LTAtcEdUeUhIYzFHam5zeEJIdkgtaF9RY0MzOWptUmVsaUNFUWxFSlpYUzZDbnBPNEc2NDNyLW5ianNjWTRHSDd0TTMyaTVn?oc=5",
        "source": "PPC Land",
        "summary": "",
        "time": "2026-12-27T20:56:51+00:00",
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "Credit bureaus",
@@ -1109,6 +1119,16 @@
        "new": false
       },
       {
+       "title": "10 Things I Told Amazonians on My Last Day",
+       "link": "https://levelupwithethanevans.substack.com/p/10-things-i-told-amazonians-on-my",
+       "source": "Level Up Newsletter",
+       "summary": "15 years of wins, failures, and calculated risks that took me from Senior Manager to VP",
+       "time": "2026-12-29T13:31:34+00:00",
+       "mins": 4,
+       "outlets": 1,
+       "new": false
+      },
+      {
        "title": "The Conversations Leaders Need to Keep Having in 2027",
        "link": "https://hbr.org/podcast/2026/12/the-conversations-leaders-need-to-keep-having-in-2027",
        "source": "HBR IdeaCast",
@@ -1135,16 +1155,6 @@
        "source": "Board Agenda",
        "summary": "Growth without oversight and accountability is as much a danger today as it was when Nick Leeson brought down Barings Bank. The post Governance and the ‘bad apple’ appeared first…",
        "time": "2026-12-23T07:52:48+00:00",
-       "outlets": 1,
-       "new": false
-      },
-      {
-       "title": "10 Things I Told Amazonians on My Last Day",
-       "link": "https://levelupwithethanevans.substack.com/p/10-things-i-told-amazonians-on-my",
-       "source": "Level Up Newsletter",
-       "summary": "15 years of wins, failures, and calculated risks that took me from Senior Manager to VP",
-       "time": "2026-12-29T13:31:34+00:00",
-       "mins": 4,
        "outlets": 1,
        "new": false,
        "earlier": true
@@ -1450,7 +1460,9 @@
    ]
   }
  ],
- "kept": [],
+ "kept": [
+  "🆕 New this week"
+ ],
  "tips": {
   "claude": {
    "tip": "Explain why you want something, not just what. \"Keep it brief because it will be read on a phone\" gets better results than a bare \"keep it brief\".",
@@ -1471,7 +1483,7 @@
    "EXPGY: Experian Joins MEDITECH Alliance Program (GuruFocus)"
   ],
   "by": "headlines",
-  "made": "2026-12-30T03:35+00:00"
+  "made": "2026-12-30T06:07+00:00"
  },
  "jokes": {
   "date": "2026-12-30",
