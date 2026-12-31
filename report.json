@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-30T23:44+00:00",
+ "updated": "2026-12-31T00:35+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -155,7 +155,7 @@
        "time": "2026-12-27T00:06:00+00:00",
        "outlets": 1,
        "tag": "Revolut",
-       "new": true
+       "new": false
       }
      ],
      "note": "No news in the last 14 days for: Zopa, Abound, Fluro, 118 118 Money, Capital One UK, Upcredit, Carmoola, Funding Circle, Vanquis, NewDay, Intriva",
@@ -183,17 +183,6 @@
        "summary": "SH01",
        "time": "2026-12-14T12:00:00+00:00",
        "tag": "Fluro",
-       "outlets": 1,
-       "new": false
-      },
-      {
-       "title": "Termination of appointment of Paul Alexander Cutter as a director on 27 November 2026",
-       "link": "",
-       "key": "ch:10627575:MzU1ODU2MDM0OGFkaXF6a2N4",
-       "source": "Companies House · Zopa Bank Limited",
-       "summary": "TM01",
-       "time": "2026-11-30T12:00:00+00:00",
-       "tag": "Zopa",
        "outlets": 1,
        "new": false
       }
@@ -257,7 +246,7 @@
        "summary": "",
        "time": "2026-12-30T10:57:25+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
       }
      ],
      "name": "Credit bureaus",
@@ -357,7 +346,7 @@
        "summary": "Max Verstappen missed out on a fifth Formula 1 title in 2026, finishing 101 points behind new champion Kimi Antonelli. Even so, the pitwall still treats him as the benchmark. In…",
        "time": "2026-12-30T14:00:02+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
       },
       {
        "title": "Red Bull details what caused Verstappen's mysterious issue in 2026",
@@ -366,7 +355,7 @@
        "summary": "Aside from the difficulties associated with the much-discussed Formula 1 regulations, one topic repeatedly cropped up at Red Bull in 2026: car degradation. Max Verstappen spoke…",
        "time": "2026-12-30T09:13:33+00:00",
        "outlets": 2,
-       "new": true
+       "new": false
       },
       {
        "title": "Karun Chandhok identifies where Oscar Piastri’s McLaren title fight with Lando Norris broke open",
@@ -412,7 +401,7 @@
        "summary": "Arsenal manager Mikel Arteta reacts after his side come from behind to beat Fulham 2-1 and move six points clear at the top of the Premier League.",
        "time": "2026-12-30T22:59:23+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
       },
       {
        "title": "Arsenal extend lead at the top after fighting back to beat Fulham",
@@ -421,7 +410,7 @@
        "summary": "Arsenal come from behind to beat Fulham 2-1 at Craven Cottage to move six points clear at the top of the Premier League, as Fulham suffer a fourth successive defeat.",
        "time": "2026-12-30T22:28:49+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
       }
      ],
      "next": {
@@ -433,11 +422,11 @@
       "listen": "https://www.bbc.co.uk/sport/football/teams/fulham"
      },
      "standing": {
-      "text": "Premier League: 18th of 20 · 13 pts from 17 games (goal difference -12)"
+      "text": "Premier League: 18th of 20 · 13 pts from 18 games (goal difference -13)"
      },
      "last": {
-      "text": "Last: Fulham 0–4 Brighton (Lost)",
-      "date": "2026-12-26"
+      "text": "Last: Fulham 1–2 Arsenal (Lost)",
+      "date": "2026-12-30"
      },
      "videos": [
       {
@@ -465,14 +454,14 @@
     {
      "quotes": [
       {
-       "text": "The goal of some parents is to work so hard that their kids and grandkids get to live a life that appears spoiled by the standards of previous generations.",
-       "post": "Long-Term Money",
-       "link": "https://collabfund.com/blog/long-term-money/",
-       "date": "2026-04-02",
+       "text": "Optimists and pessimists don’t respond to the information they see as much as they do an interpretation of what they want to see.",
+       "post": "A Few Little Ideas And Short Stories",
+       "link": "https://collabfund.com/blog/a-few-little-ideas/",
+       "date": "2024-08-06",
        "new": false
       }
      ],
-     "checked": "2026-12-30",
+     "checked": "2026-12-31",
      "total": 35,
      "name": "💬 Morgan Housel",
      "type": "housel"
@@ -870,62 +859,62 @@
        "date": "2026-12-09"
       },
       {
-       "date": "2026-12-10",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
-       "source": "Claude on YouTube · Building with Claude",
        "title": "Claude Code Review, explained",
-       "video": true,
-       "views": 722094
-      },
-      {
-       "date": "2026-12-15",
+       "link": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
        "kind": "",
-       "link": "https://www.youtube.com/watch?v=rjI-Xieb9v8",
        "source": "Claude on YouTube · Building with Claude",
+       "date": "2026-12-10",
+       "video": true,
+       "views": 723741
+      },
+      {
        "title": "Hill climbing with Claude Code",
+       "link": "https://www.youtube.com/watch?v=rjI-Xieb9v8",
+       "kind": "",
+       "source": "Claude on YouTube · Building with Claude",
+       "date": "2026-12-15",
        "video": true,
-       "views": 503580
+       "views": 505520
       },
       {
-       "date": "2026-12-19",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=KM40iaIkzPY",
-       "source": "Claude on YouTube",
        "title": "Everything new in Claude this month",
+       "link": "https://www.youtube.com/watch?v=KM40iaIkzPY",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-12-19",
        "video": true,
-       "views": 318746
+       "views": 322712
       },
       {
-       "date": "2026-12-17",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=1tyywaRhWck",
-       "source": "Anthropic on YouTube",
        "title": "Introducing Claude Conjectures",
+       "link": "https://www.youtube.com/watch?v=1tyywaRhWck",
+       "kind": "",
+       "source": "Anthropic on YouTube",
+       "date": "2026-12-17",
        "video": true,
-       "views": 302251
+       "views": 304991
       },
       {
-       "date": "2026-12-21",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=hSEQpCT99fA",
-       "source": "Claude on YouTube",
        "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+       "link": "https://www.youtube.com/watch?v=hSEQpCT99fA",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-12-21",
        "video": true,
-       "views": 224755
+       "views": 238936
       },
       {
-       "date": "2026-12-14",
+       "title": "A day with Claude Duet",
+       "link": "https://www.youtube.com/watch?v=0vH2F5fSEbI",
        "kind": "",
-       "link": "https://www.youtube.com/watch?v=AODgOqW4DGw",
        "source": "Claude on YouTube",
-       "title": "How Harvey counts on Claude to reason like a lawyer",
+       "date": "2026-12-16",
        "video": true,
-       "views": 165757
+       "views": 25009
       }
      ],
      "show": 6,
-     "checked": "2026-12-30",
+     "checked": "2026-12-31",
      "name": "New to try",
      "type": "learn_new",
      "tab": "New"
@@ -1438,147 +1427,147 @@
  ],
  "tips": {
   "claude": {
-   "tip": "Explain why you want something, not just what. \"Keep it brief because it will be read on a phone\" gets better results than a bare \"keep it brief\".",
-   "source": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices#add-context-to-improve-performance"
+   "tip": "Show, don't just tell: include a few examples of the output you want and Claude will match their format, tone and structure more reliably.",
+   "source": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices#use-examples-effectively"
   },
   "ai": {
-   "tip": "AI assistants tend to tell you what you want to hear. Anthropic research found leading assistants consistently showed this sycophancy, so ask for counter-arguments.",
-   "source": "https://www.anthropic.com/research/towards-understanding-sycophancy-in-language-models"
+   "tip": "Don't mistake confidence for accuracy. OpenAI notes its models may express high confidence even when an answer is wrong.",
+   "source": "https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth"
   }
  },
  "briefing": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "bullets": [
    "FCA warns UK consumers not to give AI agents bank logins (Daily Voice Of Asia)",
    "Revolut and Monzo account for a quarter of UK bank fraud complaints (Financial Times)",
    "UK Watchdog Warns Against Giving AI Agents Bank Access (BeritaJejaring.co.id)",
-   "Red Bull details what caused Verstappen's mysterious issue in 2026 (Autosport)",
-   "EXPGY: Experian Joins MEDITECH Alliance Program (GuruFocus)"
+   "EXPGY: Experian Joins MEDITECH Alliance Program (GuruFocus)",
+   "Equifax credit score settlement deadline is here. Consumers may receive up to $280 (The Independent)"
   ],
   "by": "headlines",
-  "made": "2026-12-30T23:44+00:00"
+  "made": "2026-12-31T00:35+00:00"
  },
  "jokes": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "list": [
    {
-    "text": "To be or not to be a horse rider, that is equestrian.",
-    "by": "Mark Simmons",
+    "text": "I'm looking for the girl next door type. I'm just gonna keep moving house till I find her.",
+    "by": "Lew Fitz",
+    "year": 2017,
+    "lang": "en"
+   },
+   {
+    "text": "I think love is like central heating. You turn it on before guests arrive and pretend it’s like this all the time.",
+    "by": "Laura Lexx",
+    "year": 2018,
+    "lang": "en"
+   },
+   {
+    "text": "I can't even be bothered to be apathetic these days.",
+    "by": "Will Duggan",
+    "year": 2022,
+    "lang": "en"
+   },
+   {
+    "text": "A cowboy asked me if I could help him round up 18 cows. I said, ‘Yes, of course. That’s 20 cows.",
+    "by": "Lambert",
     "year": 2019,
     "lang": "en"
    },
    {
-    "text": "I'm rubbish with names. It's not my fault, it's a condition. There's a name for it..",
-    "by": "Jimeoin",
+    "text": "I'm sure wherever my dad is he's looking down on us. He's not dead, just very condescending.",
+    "by": "Jack Whitehall",
+    "year": 2009,
+    "lang": "en"
+   },
+   {
+    "text": "My dad has suggested that I register for a donor card. He's a man after my own heart.",
+    "by": "Masai Graham",
+    "year": 2016,
+    "lang": "en"
+   },
+   {
+    "text": "I wonder how many chameleons snuck onto the Ark.",
+    "by": "Adam Hess",
     "year": 2017,
     "lang": "en"
    },
    {
-    "text": "I lost a friend after we had an argument about the Tardis. I thought it was a little thing, but it seemed much bigger once we got into it.",
-    "by": "Adele Cliff",
-    "year": 2018,
-    "lang": "en"
-   },
-   {
-    "text": "Working at the JobCentre has to be a tense job – knowing that if you get fired, you still have to come in the next day.",
-    "by": "Adam Rowe",
-    "year": 2018,
-    "lang": "en"
-   },
-   {
-    "text": "I took part in the sun tanning Olympics - I just got Bronze.",
-    "by": "Tim Vine",
-    "year": 2012,
-    "lang": "en"
-   },
-   {
-    "text": "I've given up asking rhetorical questions. What's the point?",
-    "by": "Alexei Sayle",
-    "year": 2017,
-    "lang": "en"
-   },
-   {
-    "text": "I had a job drilling holes for water – it was well boring.",
-    "by": "Leo Kearse",
-    "year": 2018,
-    "lang": "en"
-   },
-   {
-    "text": "The universe implodes. No matter.",
-    "by": "Liam Williams",
-    "year": 2013,
-    "lang": "en"
-   },
-   {
-    "text": "Wooden spoons are great. You can either use them to prepare food, or if you can't be bothered with that, just write a number on one and walk into a pub.",
-    "by": "Gareth Richards",
-    "year": 2010,
-    "lang": "en"
-   },
-   {
-    "text": "Cats have nine lives. Which makes them ideal for experimentation.",
+    "text": "I’m not being condescending. I’m too busy thinking about far more important things you wouldn’t understand.",
     "by": "Jimmy Carr",
-    "year": 2004,
+    "year": null,
     "lang": "en"
    },
    {
-    "text": "I went to a pub quiz in Liverpool, had a few drinks so wasn't much use. Just for a laugh I wrote The Beatles or Steven Gerrard for every answer... came second.",
-    "by": "Will Duggan",
-    "year": 2016,
-    "lang": "en"
-   },
-   {
-    "text": "I've just been on a once-in-a-lifetime holiday. I'll tell you what, never again.",
-    "by": "Tim Vine",
-    "year": 2010,
-    "lang": "en"
-   },
-   {
-    "text": "I wanted to do a show about feminism. But my husband wouldn't let me.",
-    "by": "Ria Lina",
-    "year": 2014,
-    "lang": "en"
-   },
-   {
-    "text": "Don't you hate it when people assume you're rich because you sound posh and went to private school and have loads of money.",
-    "by": "Annie McGrath",
-    "year": 2016,
-    "lang": "en"
-   },
-   {
-    "text": "I just deleted all the German names off my phone. It's Hans free.",
-    "by": "Darren Walsh",
+    "text": "Red sky at night. Shepherd's delight. Blue sky at night. Day.",
+    "by": "Tom Parry",
     "year": 2015,
     "lang": "en"
    },
    {
-    "text": "I've been happily married for four years - out of a total of 10.",
-    "by": "Mark Watson",
-    "year": 2016,
+    "text": "I was raised as an only child, which really annoyed my sister.",
+    "by": "Will Marsh",
+    "year": 2012,
     "lang": "en"
    },
    {
-    "text": "I thought the word “Caesarean” began with the letter “S” but when I looked in the dictionary, it was in the “C” section.",
-    "by": "Masai Graham",
-    "year": 2021,
+    "text": "I started dating a zookeeper, but it turned out he was a cheetah.",
+    "by": "Lorna Rose Treen",
+    "year": 2023,
     "lang": "en"
    },
    {
-    "text": "My dad used to say to me: “Pints, gallons, litres” – which, I think, speaks volumes.",
-    "by": "Olaf Falafel",
-    "year": 2024,
+    "text": "I hate funerals – I'm not a mourning person.",
+    "by": "Will Mars",
+    "year": 2022,
     "lang": "en"
    },
    {
-    "text": "People say 'I'm taking it one day at a time.' You know what? So is everybody. That's how time works.",
-    "by": "Hannibal Buress",
+    "text": "A thesaurus is great. There’s no other word for it.",
+    "by": "Ross Smith",
+    "year": 2019,
+    "lang": "en"
+   },
+   {
+    "text": "You know you're working class when your TV is bigger than your book case.",
+    "by": "Rob Beckett",
+    "year": 2012,
+    "lang": "en"
+   },
+   {
+    "text": "Drive-Thru McDonalds was more expensive than I thought... once you've hired the car..",
+    "by": "Tim Key",
     "year": 2011,
     "lang": "en"
    },
    {
-    "text": "I've got a girlfriend who never stops whining. I wish I'd never bought her that vineyard.",
-    "by": "Roger Swift",
-    "year": 2024,
+    "text": "I used to live hand to mouth. Do you know what changed my life? Cutlery.",
+    "by": "Tim Vine",
+    "year": 2022,
+    "lang": "en"
+   },
+   {
+    "text": "I went to a Pretenders gig. It was a tribute act.",
+    "by": "Tim Vine",
+    "year": 2017,
+    "lang": "en"
+   },
+   {
+    "text": "After learning six hours of basic semaphore, I was flagging.",
+    "by": "Richard Pulsford",
+    "year": 2019,
+    "lang": "en"
+   },
+   {
+    "text": "The world is a dangerous place; only yesterday I went into Boots and punched someone in the face.",
+    "by": "Jeremy Limb",
+    "year": 2004,
+    "lang": "en"
+   },
+   {
+    "text": "If you’re being chased by a police dog, try not to go through a tunnel, then on to a little seesaw, then jump through a hoop of fire. They’re trained for that.",
+    "by": "Milton Jones",
+    "year": 2004,
     "lang": "en"
    }
   ]

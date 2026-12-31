@@ -1,30 +1,56 @@
 {
  "title": "News",
- "updated": "2026-12-16T23:56+00:00",
+ "updated": "2026-12-31T00:35+00:00",
  "sections": [
   {
-   "name": "1. AI and credit news",
+   "name": "1. Health",
+   "screen": "health",
+   "private": true,
+   "blocks": []
+  },
+  {
+   "name": "2. Local news and house market",
+   "private": true,
+   "blocks": []
+  },
+  {
+   "name": "3. Kids",
+   "screen": "kids",
+   "subtabs": true,
+   "private": true,
+   "blocks": []
+  },
+  {
+   "name": "4. AI and credit news",
    "blocks": [
     {
      "items": [
       {
-       "title": "Anthropic Launches Claude Reseller Program, Starting in Asia",
-       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTUFNLTZwbXB6b0JuUHBfNjZSdHo1V0wxb2NwWF9kUDNVRWxIMXJNN2dPRFlYRVpoUFFZSTFPT21XMXM2SGozWVdBMHd5N2d0R011eXA1bWFWWWtuQVVqQld3SDBvdE1TMmFTMTlUM1hPQTF6X2I0QjIwdkh6UXZDUnhGVmMzYV9Pby13dmhycHFxREFs?oc=5",
-       "source": "CRN",
-       "summary": "",
-       "time": "2026-12-15T15:25:00+00:00",
-       "outlets": 3,
-       "new": true
+       "title": "Projects can now message each other",
+       "link": "https://claude.com/changelog/projects-can-message-each-other",
+       "source": "Claude release notes",
+       "summary": "You can now let one project message your other projects, in beta on Pro, Max, and Ultra plans.",
+       "time": "2026-12-22T12:00:00+00:00",
+       "outlets": 1,
+       "new": false
       },
       {
-       "title": "Anthropic bars Claude use for new methods to break encryption",
-       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd1p4MDMydFNTcGt2WEZaWFA2OW9FbklWbEVHLVhWR0RBMEdVTTNFYktqZXZfbXF2QnA5MFJidUloYi1WQnR3dXVvSkdUaXdFYlJfZVhGRzNINm1RbWR5QXQ2MWRnUjFZLWZzZHZkcHZwWm5hWV9lbEE4dDdFWS0zdlRFclRwTVo3eG85dXdsWTdUUFljdWUtT0NRUjNuMENyTFAxanNhQVM1SW8?oc=5",
-       "source": "Reuters",
+       "title": "You can now choose a model and effort level in Claude Duet",
+       "link": "https://claude.com/changelog/choose-claude-duet-model-on-more-plans",
+       "source": "Claude release notes",
+       "summary": "Pick a model and effort level for Claude Duet on Pro, Max, and Ultra plans and, where your organization allows it, on Team plans.",
+       "time": "2026-12-21T12:00:00+00:00",
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "Claude update allowed it to collect information about your computer",
+       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVEZYNldtQU5obkZaQnZTWjRLMDF2VTZXaUs0YmIyVmdJQzFEejhtX0otOFJxVDYwbEgxdjl1NmE4QkF0WjZzVGNjRG4zYlNaMlRNM2pyYmRQd18wOEtIVnplTkVDbWt6Z3ZxNm12TnR2V2hXQUk1Z0dNeEpiQ2ctQ3ZFVkNuTVhLSFlMdDhOVQ?oc=5",
+       "source": "The Independent",
        "summary": "",
-       "time": "2026-12-09T08:53:52+00:00",
-       "outlets": 2,
-       "new": false,
-       "earlier": true
+       "time": "2026-12-29T17:09:00+00:00",
+       "outlets": 1,
+       "new": false
       }
      ],
      "name": "Claude",
@@ -33,51 +59,31 @@
     {
      "items": [
       {
-       "title": "AI needs public trust to make a profit, Bank of England's Bailey says",
-       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUllRZ0hSUHl1dlB1UHo0N0l6VzNROEk0SE9ybWRsTXNqaVJMT0VYbV81U1hwQ3o0TVVYM2Nzb0JKT0pxT1RfOVQzZUVFNlUySnpmdF9oMkJDeldOYldyYmJzZHZaMXBCaTJlTVpXb2d0U2lTMXBVTW1kdHpnekRNVmdHcXNTeDA2aTBiRDZsdXZtSGVpQzA3REJHd2VsWVZ1ZnhMQkZzcw?oc=5",
-       "source": "Reuters",
+       "title": "FCA warns UK consumers not to give AI agents bank logins",
+       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOX1pHN0pRQmJEenpUZ1BmdmRTX0VuUmlZWFZuZU5BaWc0dXFXajg1V091Ui1ESXBrM01hSmx3RmZQVzlBX3AyQzVya0tvaGlNMlRzSEo3Z0dWWWR5TFV6RkpOZUhZY0loRU1xZTNuYndQSUxOUzN3LWFkZk14SC02RnpmSVpMdEVLRUlLdjctZUhLQ0haOENv?oc=5",
+       "source": "Daily Voice Of Asia",
        "summary": "",
-       "time": "2026-12-14T13:37:01+00:00",
-       "outlets": 3,
+       "time": "2026-12-29T18:02:36+00:00",
+       "outlets": 18,
        "new": false
       },
       {
-       "title": "TrueLayer Launches Europe's First Open Banking Connection for AI Agents to Revolutionize Financial Planning",
-       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQXNXOGl0ZFJqU29oQUxHOFZFb0dUWGhoTkhka2NPbEo2VmQ3U1NqUDlOUmpOSHRkMTkwZExxU2hPRnFxbWpBcV96SFc4a2ZhMG1lVUg0bHJXMHprNGRYeVZlUmFBYnRjYTJmek13bE9NZTNZT2s1c050R3FndV9GcTZQZmpEaTZYR1NoRUFUdVZQM25XZE5UenhxTEtzZVNNcFZzOW01cw?oc=5",
-       "source": "FF News",
+       "title": "UK Watchdog Warns Against Giving AI Agents Bank Access",
+       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSeFVXNTkxcDZoa3NaTU9nT1AzaUNjWTVJdkR2OE1IamF3ZndDNTJVcU1raTR6bWh6ckx2Q0wtYjFRUjlxMzVGM1JROVJKakhVNllkTlpyZTlfbXNxUGRhRWdHSzZSQ3ZKT3JaZA?oc=5",
+       "source": "BeritaJejaring.co.id",
        "summary": "",
-       "time": "2026-12-15T13:19:54+00:00",
-       "outlets": 2,
+       "time": "2026-12-29T13:54:39+00:00",
+       "outlets": 4,
        "new": false
       },
       {
-       "title": "Burnham warns AI-led cyber attacks could target bank accounts",
-       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3WE9WaFpRMjIxbjNseDlxNndTaDdZWVRnYVJCd0k1Rkg4M1Z3X3lXX2E1TFFNMktmTGcxNG9SRWRBLS0yVEJ2dWtQbUQtdnY0R0tFbF9sYmFISFU?oc=5",
-       "source": "BBC",
-       "summary": "",
-       "time": "2026-12-16T10:58:13+00:00",
+       "title": "FCA urges consumers to stay in control, as 1 in 8 comfortable letting AI agents invest on their behalf",
+       "link": "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf",
+       "source": "FCA",
+       "summary": "One in 8 UK adults (12%) said they would be comfortable allowing a personal AI agent to invest on their behalf without approving every trade, when asked to imagine they had £100…",
+       "time": "2026-12-29T10:00:00+00:00",
        "outlets": 1,
-       "new": true
-      },
-      {
-       "title": "Burnham: AI bank attack could cut off access to savings",
-       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMDB4Xzd4bHhhVDNiQ2t5TndOYTMwQmx4U25tb0N0ZDE0RzdnbDMxcUdyeFhCNDduVGUwcC1vdFdBaTN0Y2V6dUlPU0ptUzJlTVUtN0VXcGNSRzZBRUxOQ25GUkRHUHBxX2pneG5iZ2VtLUF3TzRNRjBxUWZkaE4zTE9HVlY1eWVOS2xRZERoZGVDd3JXejNnam5OcUpjZEFYQThR?oc=5",
-       "source": "The Telegraph",
-       "summary": "",
-       "time": "2026-12-16T06:00:00+00:00",
-       "outlets": 1,
-       "new": true,
-       "earlier": true
-      },
-      {
-       "title": "Bank governor: AI must earn trust to be a game-changer for growth",
-       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdC1RV0Iyakx2Y0FocXFWT1F2eVJJY2pMVmUtU0lPX3M4Q3E5SUROa1ZMLVJPZ2xyelM1R0tkdkg2T09kaUJMY1kyWDVqYXdra0QtRFdsejhjZ2pTYTg5ZnZ5V3ZDZmtyOFFGVXZtM0tsTDNuSEc5UnhJSU1YdDJDb05YdkdPSDhwcWpOTEdhMmItdVBFY0w0QklJUmR0Y3UyNmMtYg?oc=5",
-       "source": "The Times",
-       "summary": "",
-       "time": "2026-12-14T18:00:00+00:00",
-       "outlets": 1,
-       "new": false,
-       "earlier": true
+       "new": false
       }
      ],
      "name": "AI in lending & fintech",
@@ -86,41 +92,33 @@
     {
      "items": [
       {
-       "title": "FCA will not defend motor finance scheme legal challenges and sets out no scheme plans",
-       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMzhlZHZ6clFrbmp1NW15WXlYOUlnTmtYZ1pFX2tGZ3hlUnRHSkF2X0dDaDZBWi1FMU1LLXFvMVEwQjdNVVpxQUhocHNWV0ZhOFFlbFk3R2lxbTJiY2V5a0c5MWVXNGstR29ERXZQbEpudjBDSEh2enQtdzEtUC1xcm03U2swWWU4ckJobGFySWJZSU92bEJKczlmYmVEZERVekVmWXZZLWtxcEdwb1RqNFRFaE4tM0E?oc=5",
-       "source": "Financial Conduct Authority | FCA",
-       "summary": "",
-       "time": "2026-12-15T07:01:32+00:00",
-       "outlets": 2,
-       "new": false
-      },
-      {
-       "title": "FCA drops legal defence of motor finance compensation scheme",
-       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVE5VN2FNcHZDcGdwX2pUOWN3SjdxWjFhVVFIeVNHRk9qYkFlcHAzbmVfcmZqdzJfLTVaMXV2SXlrN1FteXdNWEM5UmVfOENqRjdNLTdGYXlVRExZWGRJOEpMQzdUZjV6S24tTVZfN2IzLWJzbnpxeFBkSWVodXBrRlFiRVRWWFZlZ2lpWFVLMEU2MXhieXdOd25oR1JaOExJ?oc=5",
-       "source": "Credit Connect",
-       "summary": "",
-       "time": "2026-12-15T10:17:04+00:00",
-       "outlets": 2,
-       "new": false
-      },
-      {
-       "title": "motor finance scheme",
-       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0Rno4eVJQUlB0aHBRVHlPQnRobjlIOFhjZDQwWTRPdzJ3VnIyU0lrQkFPUWFFVElFYWdaVDJFdFRrQmF6ckVXYUdpNkRfWUM1MW5lU1JvRG5udENfUU5hZk16YnpvdUVhU1E?oc=5",
-       "source": "Credit Connect",
-       "summary": "",
-       "time": "2026-12-15T08:48:35+00:00",
-       "outlets": 2,
-       "new": false
-      },
-      {
-       "title": "Car finance compensation scheme axed - how does it affect you?",
-       "link": "https://www.bbc.co.uk/news/articles/c2l9vvj097lo?at_medium=RSS&at_campaign=rss",
+       "title": "Cost of living increases debt concerns",
+       "link": "https://www.bbc.co.uk/news/articles/cwkgg05kpddmo?at_medium=RSS&at_campaign=rss",
        "source": "BBC News",
-       "summary": "Millions could be entitled to compensation as a result of commission arrangements between lenders and dealers.",
-       "time": "2026-12-15T14:30:22+00:00",
+       "summary": "One charity says it is expecting \"record numbers of clients coming to register for help\".",
+       "time": "2026-12-29T06:28:44+00:00",
        "outlets": 1,
-       "new": false,
-       "earlier": true
+       "new": false
+      },
+      {
+       "title": "FCA fines Equifax £781,000 over failures to protect consumer credit data",
+       "link": "https://www.fca.org.uk/news/press-releases/fca-fines-equifax-failures-protect-consumer-credit-data",
+       "source": "FCA",
+       "summary": "The FCA has fined Equifax Limited (Equifax) £781,000 after it gave an unregulated overseas firm access to UK consumers’ data when it should not have had access. Equifax is a…",
+       "time": "2026-12-18T11:27:00+00:00",
+       "outlets": 6,
+       "older": true,
+       "new": false
+      },
+      {
+       "title": "FCA confirms changes to help widen access to home ownership",
+       "link": "https://www.fca.org.uk/news/press-releases/fca-confirms-changes-help-widen-access-home-ownership",
+       "source": "FCA",
+       "summary": "Lenders will have more flexibility to help first time buyers, older borrowers and the self-employed get on the housing ladder, as part of a raft of changes confirmed by the FCA.…",
+       "time": "2026-12-17T09:06:00+00:00",
+       "outlets": 3,
+       "older": true,
+       "new": false
       }
      ],
      "name": "Regulation & consumer credit",
@@ -129,101 +127,38 @@
     {
      "items": [
       {
-       "title": "Zable Launches New AI Driven Car Insurance Product -",
-       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPay1pYjZPUVlhcDVQVU40SmtWRUhoWEdRUjdSaUczaTg0ckthTlR5LUhhd0p6WjU5X2V2R2p5UkdUeTFsbXpjX1htMk1XMTJPVVlDaU5jcDZvVWotZ0NWb1VweXV4RTYxMnVuZnhPdXhoaUcxV2dxOUVDTTBhMHlKdjM0TjVRWHNxaFFqTTNyaVFscG8?oc=5",
-       "source": "Insurance Edge",
+       "title": "Lendable backs Vietnam solar with $8.5 million",
+       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLXBlRmIzMldzNDhVMGVCZWtQWndjNkdvRkliS3dwd2JTWDlWVkRCYm1LdHZ1S1FzWW41d3BiMmcyRUNRSHNpd3JFQ2ZaaXBUWW9iQWFmRHpXdTBIenA3b0hCR1FiaUh0TGhCNWh1Njd6c2dzNVhrSW9tbFBROXZvVw?oc=5",
+       "source": "Vietnam Investment Review - VIR",
        "summary": "",
-       "time": "2026-12-16T11:17:40+00:00",
-       "outlets": 2,
-       "tag": "Zable (Lendable)",
-       "new": true
-      },
-      {
-       "title": "Zable launches UK’s first car insurance based on spending habits, to lower premiums for responsible drivers",
-       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNd3l0c3ZlTkFhVDlQLXlPbzVZR1JHei14clppZWJKRGVmaGVnTTJDck9IZ0pfYnR5S1VJMnZSTy05OGkzdk9VWVhnczRpNnJTQUJfQjZGWnFKbnVPeExWX05neE05czhUM3FsSjVxYXQxYlFnZk5yZlczNG14QnMzd3pEWlhXbzRQTUV1S3hYV1FpNGsyVmhMSUpfSVlHeEpwZWR1Mk40eF9ESjRxbkhYY1hrTnIydUpuc2NYUnE2WWoxTFJyVWtNRndB?oc=5",
-       "source": "TechBullion",
-       "summary": "",
-       "time": "2026-12-15T07:00:56+00:00",
-       "outlets": 1,
-       "tag": "Zable (Lendable)",
-       "new": false
-      },
-      {
-       "title": "Domain Money Appoints Chris Larkin as VP of Partnerships as Its Partner Network, Including Abound Wealth and Money with Katie, Continues to Grow",
-       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeGlMbFdpQk9zZElsMDBvQ1lhT1FkM3VRUmxScVZzSHFERmZ2NDdXdFZpTEtLaXFtUHo0eUF0V3N6TFV0aGdCQ1lPakI1RVNMNE1RNXFTQmdDZnc0Z0I4WlVQcHdtTVNSQlZUV1ltVlBLMnlGLURFSk5PMkRPVGlaQWdEbEpRRG1PQUFuSjJJajkzOXNTQzVKVmZwVGVGVm81?oc=5",
-       "source": "Yahoo Finance",
-       "summary": "",
-       "time": "2026-12-08T15:00:00+00:00",
+       "time": "2026-12-17T08:00:00+00:00",
        "outlets": 1,
        "older": true,
-       "tag": "Abound",
+       "tag": "Zable (Lendable)",
        "new": false
       },
       {
-       "title": "Monzo valuation jumps to €8.65bn after fresh funding round",
-       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRHhzZEQxaExvN3J3X3dGSXZHSXBNdjdacEd0UHljSlBXN2trc1NZYVZSS2gwdU91OFBMWFZNbGt1cnJLZ0FwclFUdDZ3MW5GQVl3MXJCbWkxcUFnQnRGRWk3clRUX3B0Z2k3aGVJaVpCekpyc21GSzNNUndHbnhZcE9JTW1fN0xJUklZSjUzbTVQcmFXTExtZnFyYThfNENSbDgtUVZsNFlmWWttX0phSTVveGdNaEU?oc=5",
-       "source": "Irish Independent",
+       "title": "Revolut and Monzo account for a quarter of UK bank fraud complaints",
+       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSFJ0WVlHY05veUlDelNLcUZSQ3BOZzF0TlBUaWtlMWhWOTBTcmRDdU1oM0o0a2QwTTFERHkxRzNuQWQ0S0pfejNHQ3RSZTNhd2UyOGg0UFYwMERWLWhhZGZLbkNJZTJuOFo3SlNsV1JrT0NNSnFmVEI4bkJySW50RU1XMV8?oc=5",
+       "source": "Financial Times",
        "summary": "",
-       "time": "2026-12-15T05:30:00+00:00",
-       "outlets": 14,
+       "time": "2026-12-26T05:05:15+00:00",
+       "outlets": 5,
        "tag": "Monzo",
        "new": false
       },
       {
-       "title": "Revolut to install first UK ATMs at London City Airport",
-       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYXhKb0VCSktEVjdBb3RPNURzYXJXaG54cVI2LWZDNGhHTkx2RW1iR2V5VnhENTBrNWFxempBMTY2X0lOQ3ZmX3VLTVF2UTFYUVFLWlBaTVBxRXhKVVM4WmZEaHNtbnYtOUJMWXdjOFNmNG5XZk1iYzA4dUt4VC1weEd2M3czcVVlVExNbHN3?oc=5",
-       "source": "The Fintech Times",
+       "title": "Revolut Wants A Slice Of Britain’s Credit Card Market, Where High-Street Banks Still Own The Balances",
+       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZHVXRWI3WjZ5Tm9GenBJa0U1dFZGR1k5YjRCUERkSGRMTWgxcDVzbXNUMmtpT0lzTmNBb19SSlNZRnE1RzE4cHFTWnBqczFoUDktRGtvZmp6UTNpb2tfYlpGOFdFaW05Q0VhSjQyTnlYSEY2SzB3TENfNllUb1NJMW5lcU5CUVpmdEdvYTdNSjE0V1pZSlJKQnFYbUNSN0ltSXNaVHpadDBBZUNRVVZLbi1vaVZWWEg5c0N6V3dsdWxnR0ZuRGdXWXdQeUdja3NLbUpRZHRXdU9pd0JEX0dQS0lmYXU2RU9W?oc=5",
+       "source": "Forbes",
        "summary": "",
-       "time": "2026-12-15T10:17:02+00:00",
-       "outlets": 2,
+       "time": "2026-12-27T00:06:00+00:00",
+       "outlets": 1,
        "tag": "Revolut",
-       "new": true
-      },
-      {
-       "title": "Funding Circle launches mobile app for SME finance management",
-       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZ2FKSk1SaVpLV2hJYlFLUEU4a1pvWW9OVTFBZko1TXphZmttd2tUVThWdUJrSGZPcEQ5TnA2M2hHV1hRUFF2NFdJWk5CS0t4MFk5SHloaDYwZU5sUUxMTm5FbTdxVm1mcUsyN2o4bUFzRWZEQUVjcWVDMFFZTmdqaldpTk53MjRLZU1iSHROLW1IbW0wRmtENGxYQ2M2YjVjTjhzalZEZlNBLVRTQUVSSkxtdGYtT2dQQnNr?oc=5",
-       "source": "scanx.trade",
-       "summary": "",
-       "time": "2026-12-14T15:38:47+00:00",
-       "outlets": 1,
-       "tag": "Funding Circle",
-       "new": true
-      },
-      {
-       "title": "Consumer finance platform Zilch picks banks to lead £2bn London float",
-       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdm1HSXFKbjhvbGcwNWdqVHk0akpaQjk2T0VvMFozbXB0YlJmM1pKcG1zNTZQaU03eTN6UUwtSDYzRjZVRENYQkVxbnJwQUlOX1ZiR2J3dWV1QkpGOWs2U0pYSTN1UDMyRXdnWDlaanpIcXpBXzNDYXV5aURVOVZIUXlfV0JTVjQwVHd2WjQzLUJieUdOVHhyRlNwV29RRHhCN0NiWFVFTQ?oc=5",
-       "source": "Sky News",
-       "summary": "",
-       "time": "2026-12-16T10:22:55+00:00",
-       "outlets": 2,
-       "tag": "Zilch",
-       "new": true
-      },
-      {
-       "title": "Gujarat Fluro zooms 81% since April, hits new high; what's driving stock?",
-       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNXZRc3RXUWpTam5tV19qT3ZTS1dWSnY4YjVveURkV1FzQjA0U2g2d1Z2Ui1ib3ZNTFlxRnpWMWRPUVJBbER0YktNVi1JTjc1cmI5RVEtaTVPeVdQZFkzTDZDUEU2N0UwbDNPN0o5bkl1WUJqZHJ5MXM5N2hQX05tbGpsZ2pXMy13NjFpNG44NW4xdzNKRmV6SU45c2M3dldxSVk3VHc3dF9oUkh2NFVGSE43M3R1X3lUNy1HRHFWSXB1aG1vSVYyaUN4YzFpZnRMelHSAdcBQVVfeXFMUFZoNEdXamtSZ2xDaG9OUElONGlSYUJfVzdIOHUxQ3dqd3lVMWU3U0V1NTJlaWZoTzFKbmlDN0FsZFZjVEtlODF6ckZKOG1WZ0pVRHJBX19lOWRlSVJfc19NNmRDaEhWZ0pnQWkwcUpWMDlUbThucjFLZ3JiQTdjbkxyQ1JVUHZmckIyU2lFUlNZeVlqcVNoYkY4MGxVMXZJc2o1VnRTVTdvWmg3S1p5ZVhCMks2TG9vaTdBUjZkNFBRVDMzYWRUbzVtWmdoSHR3NjVWYU1obUk?oc=5",
-       "source": "Business Standard",
-       "summary": "",
-       "time": "2026-12-07T08:00:00+00:00",
-       "outlets": 1,
-       "older": true,
-       "tag": "Fluro",
-       "new": true,
-       "earlier": true
-      },
-      {
-       "title": "Zable launches car insurance offering",
-       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tVG5MOXpTd2VMUlVaeUdVaXpfeFNJVndpSVB2ZFU0X3U3bTVTZTUza0pZcFpPSk5vd3ZDQnlmMEJXSTc1OWE5Y0ZPNnhXY2pnMFBBVU94ZUU2eVRPdmZZTGZEWDdvb2RYcVVzUQ?oc=5",
-       "source": "Coverager",
-       "summary": "",
-       "time": "2026-12-15T19:00:18+00:00",
-       "outlets": 1,
-       "tag": "Zable (Lendable)",
-       "new": true,
-       "earlier": true
+       "new": false
       }
      ],
-     "note": "No news in the last 14 days for: Zopa, Fluro, 118 118 Money, Capital One UK, Upcredit, Carmoola, Vanquis, NewDay, Intriva",
+     "note": "No news in the last 14 days for: Zopa, Abound, Fluro, 118 118 Money, Capital One UK, Upcredit, Carmoola, Funding Circle, Vanquis, NewDay, Intriva",
      "name": "Lenders",
      "type": "companies"
     },
@@ -250,130 +185,66 @@
        "tag": "Fluro",
        "outlets": 1,
        "new": false
-      },
-      {
-       "title": "Termination of appointment of Paul Alexander Cutter as a director on 27 November 2026",
-       "link": "",
-       "key": "ch:10627575:MzU1ODU2MDM0OGFkaXF6a2N4",
-       "source": "Companies House · Zopa Bank Limited",
-       "summary": "TM01",
-       "time": "2026-11-30T12:00:00+00:00",
-       "tag": "Zopa",
-       "outlets": 1,
-       "new": false
-      },
-      {
-       "title": "Termination of appointment of Michael Charles Woodburn as a director on 9 November 2026",
-       "link": "",
-       "key": "ch:10627575:MzU1NzU2MjQ2MWFkaXF6a2N4",
-       "source": "Companies House · Zopa Bank Limited",
-       "summary": "TM01",
-       "time": "2026-11-23T12:00:00+00:00",
-       "tag": "Zopa",
-       "outlets": 1,
-       "new": false
       }
      ],
-     "note": "Last 30 days: director changes for each company; every filing, with links, for Intriva and Fluro.",
+     "note": "Last 30 days: director changes for each company, and every filing for a few.",
      "name": "Companies House filings",
      "type": "companies_house"
     },
     {
      "items": [
       {
-       "title": "ClearScore Home Lending switches to Score as second charge sourcing goes live",
-       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMGZKQ01aaEVVOXVJVFVla3pKZDJVdGZnQVViVGh3MFB2OGxpV1FBQk5PVWRMQlZaOXlPOW4zelBQTW1qOTNnTHpwcTJlVDBHZDBFdk9KNEFBVzlSb2NaTmt4MWRwNHJnWmxRM0VhSnQyQjVyRmJPYkFwZnpJYlVkNmhxb1hvUDVONlI5VTJta3lQSkU5VTM0RktCMlFRbzZHZXRvUFl3SVM?oc=5",
-       "source": "Mortgage Soup",
+       "title": "EXPGY: Experian Joins MEDITECH Alliance Program",
+       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNakttV29BaE1IS2ZvYzZxMGdjQTlVRHN5US05LXVmQkliQkxCSGRfd2ZoSjhOeUFaMktwc2VWcDNrMUFac2J0Sjh2TmVVT0pwY090T1huWlFTenBfZVhjYzRCNngtSnVocU94Wm14QnV1emZoVjBiLTdENk1nUEZGUzd2UmFSR05PbzI3dC1R?oc=5",
+       "source": "GuruFocus",
        "summary": "",
-       "time": "2026-12-09T11:55:08+00:00",
+       "time": "2026-12-28T12:12:13+00:00",
+       "outlets": 2,
+       "tag": "Experian",
+       "new": false
+      },
+      {
+       "title": "Compare the Market axing customer perks from January 16 with customers warned",
+       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ0phUmR3UjVFQU1pSnkya253R04zSjdkN0VIOTFKUGZfNXFwcWlDMW0zai1Ra0RlRVNITlFhM0NBeTRFc1BfaVRWWnR4ZGYyOGhDdjFvY3BGTUh5LUx6Ml96QldrN1dhZkJiWi1MMGRKUVJBa1IzdVVvVC0xNFNBc0FjUkgzWER0REVzNjRmeVV1bXBGYUVIUWdiZjN4bFpOdUFBRWgzS3BnOElYaVZLRdIBogFBVV95cUxPdi1DdTF1NTdoalZzZ0NyazBsN0hHYlRpczRSOTdLeGtmbWcyTXVXM0FOb1p4a0JaMzMxLUJQNlgzR2xMTk9GTEhERkVDUXhldF9BT0NBMk0tSUZaSDRqTzUtc2htQjVOZVdaV0hFSlJTdU9XVlBFWS1MdDNaRGF1X2FrSnNTOFllRjBYYVl3OFhTOXVmQ2VqZUd6aUZuWnM2MlE?oc=5",
+       "source": "Birmingham Live",
+       "summary": "",
+       "time": "2026-12-19T08:00:00+00:00",
        "outlets": 1,
        "older": true,
-       "tag": "ClearScore",
-       "new": false
-      },
-      {
-       "title": "MONY Group: a 5.4% dividend yield could boost your income portfolio",
-       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4xUXFMekE1NHJMZDFvSTIwNlhSRFFhejBVcmZEZ2x6blVUWVlCVnRmUERyenZMYkJKNmtOZkU0ajRKdjYyZ01vT3dEb2lFWGdKVVhycVRQS1NPaEJKUl85MEtHMUV4M1dLZWtReWVyRWowYXREdXYzMFBlZGw?oc=5",
-       "source": "Yahoo Finance UK",
-       "summary": "",
-       "time": "2026-12-13T10:30:00+00:00",
-       "outlets": 1,
-       "tag": "MONY Group",
-       "new": false
-      },
-      {
-       "title": "Man refused credit card for $108 post-bankruptcy debt; Experian not liable",
-       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZ1JTMGI1eUp5OTBMWGRWNU01ZThSQ1FUbmQwTV85bHVHVURQM0xad2NpV09NYkpram4xY0JJd09SblltTTBkMHRiSm5FUmRWQ1hjX2oyRGNjWDduclJHYVlmVl94Q0I2cHN2S09XREdiVlV0b2M2cUFpVG5ZTm5WcVJuR0loZ2lTazhLdFRxbE9Jdi1QUy1zYjFnR01ZdldB?oc=5",
-       "source": "FlipItMoney",
-       "summary": "",
-       "time": "2026-12-16T15:53:05+00:00",
-       "outlets": 1,
-       "tag": "Experian",
-       "new": true
-      },
-      {
-       "title": "Cardiff City's Alex Robertson crowned Compare the Market's Goal Hero of the Month",
-       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYzI5VGgtZVowUmx2ZXpQNkZGVW4zTTBXWXJoNno4WEJiQkVhekJYYVBDaERpR2Y4cGhYZmhsNExoZXllYWt2cDFOTm9rb3EtNV9tVkp0Q0M2LVNvVVUwUkVGeE1fSTAya2pScUJNczVVV1YxbzlNLTg5S3loMXJ3ZXZ0ZnVEamN5Q3AtZEdCT3RMbC1nVDlNYzYtOGJCenkxU19EMmNubTJKdHhNRDN6MEd1Qmg3S1RWTUpweEg0elJ3QQ?oc=5",
-       "source": "EFL",
-       "summary": "",
-       "time": "2026-12-10T16:40:44+00:00",
-       "outlets": 1,
        "tag": "Compare the Market",
-       "new": true
-      },
-      {
-       "title": "Experian stock rating cut to Hold by Deutsche Bank on growth concerns",
-       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPLVF4NjNpTHB2R25rZ0VjM0tpcWlERUhfLU1qR0k4UFA1eHBteGdhWmFUUzB1Y2d2M3g0aTR3STlPYlRnbzNWSHBEbFNIWWpjMUJJc2N5SFB3OVBLdVl3cExBUDliRExOcTNzRnV1S0xtZlMwQ2I5RWhya1A1SjA1WnVBUzBueGQ0cnVycFVCdEdxTURtcUdjVmFoTXZXNjJuMXhfd0NEVTVlUlVMeHVHclNud1RabXhBQjVYZmNIc0tIcTlQMnNUM3Nn?oc=5",
-       "source": "Investing.com Canada",
-       "summary": "",
-       "time": "2026-12-10T12:07:12+00:00",
-       "outlets": 1,
-       "tag": "Experian",
-       "new": false,
-       "earlier": true
-      },
-      {
-       "title": "Community Football Benefits From EFL & Compare The Market’s Goals For Goals Fund",
-       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcERjYVhTRGVtLXJ2bHo0dXJaVEtyZFBKSURnUUo1VGxORXFPYldIbGJxTnhCUS1MQ2lPdEdmQXM2Si1hanBIS3M4ckVFSmJLaGI2U2pnVEtWTmZuRngwRUFkNEM2b0lnbGtaNWIzNVIxSmpFTTlOQ0lLLVFHT0kxYjZPOFd1bzJ2c3BPVjF1WXMwZmQ1Yml5eDZGRzljSVF1NGt1NkExYW52OHFC?oc=5",
-       "source": "fcbusiness",
-       "summary": "",
-       "time": "2026-12-09T16:33:04+00:00",
-       "outlets": 3,
-       "tag": "Compare the Market",
-       "new": false,
-       "earlier": true
+       "new": false
       }
      ],
-     "note": "No news in the last 14 days for: none",
+     "note": "No news in the last 14 days for: ClearScore, MONY Group",
      "name": "Price comparison & credit marketplaces",
      "type": "companies"
     },
     {
      "items": [
       {
-       "title": "Equifax UK Warns of Mortgage Affordability Crisis as 40-Year Terms Surge Among Young Borrowers",
-       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSFpEaEhaWF84eTNBR1F1cFBjY05kc2U0bkl2ZkY0RFVWYXBHSEVCV3pqV3BHd2NqaVoxT1puSnpodm5NNnN1TzNseGJXUHNlS25mV0ZJbm95UEMyUFZ0UV8zdEZZaV9xTlFsdHl4VE44UzN4MXlST2VHRzdDNEFMYWMtNDJWNXBJeURJX294WW1MNmdWSHpaT1hkT3N6dDFwVXpB?oc=5",
-       "source": "FF News",
+       "title": "Equifax credit score settlement deadline is here. Consumers may receive up to $280",
+       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORnNKeC1WaDhHN1BvZHpzQWV6MzV4cXBFU3RDc1ppSTZhRlhaTk0zbzhYa2RxWW5zZHlGTVdicU1nRm9VNGpmTzJqX2lQaG9pTmcxdGVjcDhnM20wY3FseWx0U291NmNFMmdNSHpRUl9qbHh1bWZpSEJYVWMycDVfaTBnd1FEdzNHMmY0Yg?oc=5",
+       "source": "The Independent",
        "summary": "",
-       "time": "2026-12-12T05:16:42+00:00",
+       "time": "2026-12-28T18:46:00+00:00",
+       "outlets": 2,
+       "new": false
+      },
+      {
+       "title": "Final hours to claim $280 payment from Equifax settlement",
+       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWG44eHZ6Q18wcGctUVphWWhwM3JoeVhLQUl4LUNFd0JpRHFER3JETV9zMnl1Ulg1TTZSR2NWX05hb0xONWhxWV9rcXVDZkppNjlBR1Y2YkFsS3l2eDhWUHZTYWt3VXdXUlN3ZHJxQ01Xb21KZjdWalZYSk5QM0p4RDdCa2tVX2N6amYwaVJXLVRKdHV5S3N3SXptb1RVZw?oc=5",
+       "source": "The Independent",
+       "summary": "",
+       "time": "2026-12-28T20:36:00+00:00",
        "outlets": 1,
        "new": false
       },
       {
-       "title": "Borrower sues Equifax, Experian, Trans Union over alleged false bankruptcy marks",
-       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQejdiV1NXQk11dkJfU2hUTk94Qzl2aDdocUxrRDJ6dTk4Y3Z2dklubmh4cWhURWR6UEdJeS1MaXlBazlUdkc5Y29STGVOUFVUZ0NzNU9BbWVFX0lJRXR2d3VUSG8zcDg2bFFjT2tBLWhBM1YxSjBpdmVtQUVjQ0VodWg5N2xJcHU0b09KUzVRQ0lKY0Vlc29palBXSXVBNEI3NThoenpkRVFaaERlSWhVWENXUjZzQ2FPSEhlN1BGNkVuQQ?oc=5",
-       "source": "mpamag.com",
+       "title": "Equifax never called the client. An outsider ran 61,386 credit searches",
+       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaVBoekhoc0hxNkl5dzhWSGNwTS1vMC1YdGxmbG51TENGNU1KRnVsaWdUQUFxSV9RbVdJMUJUUmM3VUZmUW9ndTVUeFVPVlF2bm5jQktsZmN1YkI4eGt3SC1Cay11U19aaHhla2lhRW9kTHBMWTA1TnNuOUlrczUyNE9rbEI5UC04U3BCVEZWTXNndw?oc=5",
+       "source": "PPC Land",
        "summary": "",
-       "time": "2026-12-15T14:29:22+00:00",
-       "outlets": 1,
-       "new": true
-      },
-      {
-       "title": "Credit freezes jump 120-fold in HK as data breach fears lift monitoring demand: TransUnion",
-       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSFlISWlNWWUyUVJfM09ra1NMQTZJaEcteVNJcGowdzZ3WjdPWUhHZXEtVEtMZmEwbEVrZUF1c1ZtZnZjeFREc1BPNlU2dklzZlBpdm1mRHdhWWM2VmRfZFRMYnVod1NQR2lkbno4MzE3ekdCemRTa01McDFFQzhDMFI2ajFfSTdGV1ZoWkpfSTBEVDZCclpKUXFHckxjdVpJeGhIT1NlWUk3RGk5ell1X1ZkTHJMMjRXdFhfTUFmSmp6a1VmN1VudFByVERyaVRnRUNXWkQ3UE1iS00?oc=5",
-       "source": "The Standard (HK)",
-       "summary": "",
-       "time": "2026-12-14T10:57:21+00:00",
+       "time": "2026-12-30T10:57:25+00:00",
        "outlets": 1,
        "new": false
       }
@@ -384,75 +255,39 @@
     {
      "items": [
       {
-       "title": "TrueLayer Brings Open Banking to Claude",
-       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4UWdjRnBVNENLQ3NoVkFvOVE5R0xNZWNRdnhNR0VFWTRaOW1FaGNCX3BhWVlHTzk3aEFfYVBSOF81MkY5alo5cXhmRjRqX1ZLVmhQQXowM1pjTUJGZjFFZHJ5STIzdDBacnM5a1JB?oc=5",
-       "source": "Finovate",
+       "title": "Insight: Since 2018, UK Open Banking has connected the data. In 2027, AI will unlock its value.",
+       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQb1ZEc0g5aTFTYUMyNkE1S29FWk9IdXhyWlBscF9uS013NWtaaXMxaklpb0lMS1pfVEZ5UHVvM1pqenBkN2ZRRDU2NEpGNEt0UURjSEdWcDNMeUhnNFNrTWFfUV9kNmRjZEZhZUQ2TWk4U21WWm45RnZvSUZZN3Q2NUhLdWpJNElNNXc3OGJKY3V4aDdtZzl5Y3M4N3F0SVJZYjhmcUJnM3hqclJBcnNYNVhjVE9FNC0zal9hX1VCV3p4dEdFSExIVG4yaV8?oc=5",
+       "source": "Open Banking Expo",
        "summary": "",
-       "time": "2026-12-11T22:00:58+00:00",
-       "outlets": 2,
+       "time": "2026-12-21T16:35:51+00:00",
+       "outlets": 1,
+       "older": true,
        "new": false
       },
       {
-       "title": "Average Open Banking fraud value falls by 23%",
-       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcG5COU1QWlBQdmhtdnpVclc5LXdnRzhFUzBJUWk1cHBZSGlTUE1OblQ4YXp3M2trY1JBb2tjUXRLQ0dEMFZxRzAtVHpOd1lZWDNNYXBwUzA0UlhnUFZ6LXRvNGNESXpFZmdaNGpYQVFDZDcyTXRPUFBRTmltSDZwZ0Q5ak43elByZnc?oc=5",
-       "source": "Open Banking Expo",
+       "title": "Payment leaders in iGaming may be nearly 3x more sceptical about Pay by Bank as other sectors",
+       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5fRnkyaEdtV1NRMDVWRG1FUGJDMmN4bkdMOXg0T1VjQ3BTYTJ2cGVNUFZweEZWaTFkaUVTRWFyOTNKa0xQcDlZRXMtZHJ3Tzd0bTRRNVNNclNtZ00tWnhUZEhVcGtRcTI3VE4xb0Zvcw?oc=5",
+       "source": "JBKlutse",
        "summary": "",
-       "time": "2026-12-16T13:12:25+00:00",
+       "time": "2026-12-18T09:37:45+00:00",
        "outlets": 1,
-       "new": true
-      },
-      {
-       "title": "Mastercard and PaidBy set sights on mass adoption of cross-border Pay by Bank",
-       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQX1cycEgyVGpPYktmUlRpN2hXVWFUWm9hTHZGM2wwRFF5aWNTSDBjeUZjTGZFSGN6NmgyY3l2a2hrSzZIZWhqYVlVTXhlR2lqazJzbGVtMUR6M2RYMDRVNnd1ekltUzdVTlVJYVloQnpqejR3T0JKRTRjNHgxSjhsakM4MWowdGpPdEJONElpNGVQOEtaZVZGOXNnRWJEdjJnMExfdkF5QXRKcUNqRFluS3RxY0lTQQ?oc=5",
-       "source": "Open Banking Expo",
-       "summary": "",
-       "time": "2026-12-16T13:12:25+00:00",
-       "outlets": 1,
-       "new": true
-      },
-      {
-       "title": "Open banking-based A2A payments: enabling high-value billing and transactions",
-       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOXy1UTWt4NnBQRlRPbkxlX29taFVBNkFka1liMnFRV3J6RHg5UlM3MlBRWGI3dExkNTl0S3FEVjRVbW9NR2FvdUkyblJGWDVQMEN6eHVhdkEzZXhIYTc5WU8wZ0FWRUU5TFZZcjFPN2R3Zjl2cnJfZjlpQkhreDlVcFlEeF92LUpnZldldGpWenRtWkRfdllJNTJLRGhUa2VFODNVb1M1MUxxcnJ3SThSS1o3cFdOQWp1d0FrMXY4WGI4eV9mQXc?oc=5",
-       "source": "UK Finance",
-       "summary": "",
-       "time": "2026-12-11T09:32:06+00:00",
-       "outlets": 1,
-       "new": false,
-       "earlier": true
-      },
-      {
-       "title": "TrueLayer and Papa John's demo UK's first agentic Pay by Bank",
-       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYmlpTjZxaVo2elhjUnRPWXZxSFV2RmNTbFNPWEdDaTdtTzdRWVhpVzM4VkhaTUpEV1VjZmRRd0tpYktRTU5SVjNoemN2QWZLUjhaOTlDSTRLZENjLW1sRFBrQnF4cHV3MWJKMzVmSGhEUm5GRG1jZ0JzRTJyWmttekowNmhPSkJiTXdJVkMtM0N4SGVuak1UOTRTY2o5QQ?oc=5",
-       "source": "The Fintech Times",
-       "summary": "",
-       "time": "2026-12-14T14:47:07+00:00",
-       "outlets": 1,
-       "new": false,
-       "earlier": true
-      },
-      {
-       "title": "Temu integrates TrueLayer Pay by Bank across Europe",
-       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQ1ROYS1UOHdKNEhBSE82VmhMTFY4ZkR5T1d1NnZCekRta2RyaWhxNTBDaW83LU4xeHlPNlFmcTB6SFZvOEJwSUJ4bzQ1SWpfV2hob1V0dmhucGRSVlBWX1U4QXMzMk1peFN0R2EyVU5OS1FQcDk2bGZBeGtRaXBtX29sU1B5SjBtOEoyeFVR?oc=5",
-       "source": "The Fintech Times",
-       "summary": "",
-       "time": "2026-12-13T08:02:10+00:00",
-       "outlets": 1,
-       "new": false,
-       "earlier": true
+       "older": true,
+       "new": false
       }
      ],
      "name": "Open banking",
      "type": "feed"
     },
     {
-     "rate": 4.499,
-     "date": "2026-12-15",
-     "change_day_bp": -3.9,
-     "change_month_bp": -26.5,
+     "rate": 4.473,
+     "date": "2026-12-17",
+     "change_day_bp": 0.5,
+     "change_month_bp": -25.0,
      "month_start": "2026-12-01",
-     "source": "Bank of England UK OIS (SONIA) spot curve, 2-year point",
+     "years": 1.5,
+     "source": "Bank of England UK OIS (SONIA) spot curve, 1.5-year point",
      "link": "https://www.bankofengland.co.uk/statistics/yield-curves",
-     "name": "2-year swap rate",
+     "name": "1.5-year swap rate",
      "type": "swap"
     },
     {
@@ -500,51 +335,36 @@
    ]
   },
   {
-   "name": "2. Local news and house market",
-   "private": true,
-   "blocks": []
-  },
-  {
-   "name": "3. Always-on hobbies",
+   "name": "5. Always-on hobbies",
    "blocks": [
     {
      "items": [
       {
-       "title": "Ferrari CEO explains Fred Vasseur's exit as F1 team boss",
-       "link": "https://www.motorsport.com/f1/news/ferrari-ceo-explains-fred-vasseurs-exit-as-f1-team-boss/10883328/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+       "title": "Max Verstappen edges champion Kimi Antonelli to win F1 team bosses’ 2026 vote",
+       "link": "https://www.motorsport.com/f1/news/max-verstappen-edges-champion-kimi-antonelli-to-win-f1-team-bosses-2026-vote-for-a-sixth-straight-y/10885565/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
        "source": "Motorsport.com",
-       "summary": "Until two days ago, Fred Vasseur was due to be at Ferrari's annual Christmas lunch with the media on Wednesday in his usual role as team principal of the Formula 1 team. His…",
-       "time": "2026-12-16T17:24:23+00:00",
-       "outlets": 4,
+       "summary": "Max Verstappen missed out on a fifth Formula 1 title in 2026, finishing 101 points behind new champion Kimi Antonelli. Even so, the pitwall still treats him as the benchmark. In…",
+       "time": "2026-12-30T14:00:02+00:00",
+       "outlets": 1,
        "new": false
       },
       {
-       "title": "Toto Wolff: 2018 is when I first believed Kimi Antonelli could win an F1 world title",
-       "link": "https://www.motorsport.com/f1/news/toto-wolff-2018-is-when-i-first-believed-kimi-antonelli-could-win-an-f1-world-title/10882818/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-       "source": "Motorsport.com",
-       "summary": "Back in 2018, Kimi Antonelli was an 11-year-old karting driver, but Mercedes team principal Toto Wolff says he already believed the Italian youngster could become a Formula 1…",
-       "time": "2026-12-15T12:01:41+00:00",
-       "outlets": 2,
-       "new": false
-      },
-      {
-       "title": "Hamilton rules out following Alonso and Verstappen into non-F1 competition - for now",
-       "link": "https://www.autosport.com/f1/news/hamilton-rules-out-following-alonso-and-verstappen-into-non-f1-competition/10882449/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+       "title": "Red Bull details what caused Verstappen's mysterious issue in 2026",
+       "link": "https://www.autosport.com/f1/news/red-bull-details-what-caused-verstappens-mysterious-issue-in-2026/10885547/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
        "source": "Autosport",
-       "summary": "The Formula 1 season is particularly long these days – far too long according to many drivers – but that does not stop some of them from venturing outside the pinnacle of…",
-       "time": "2026-12-12T14:00:02+00:00",
+       "summary": "Aside from the difficulties associated with the much-discussed Formula 1 regulations, one topic repeatedly cropped up at Red Bull in 2026: car degradation. Max Verstappen spoke…",
+       "time": "2026-12-30T09:13:33+00:00",
        "outlets": 2,
        "new": false
       },
       {
-       "title": "Jacques Villeneuve: Fred Vasseur was powerless in Lewis Hamilton and Charles Leclerc clashes",
-       "link": "https://www.motorsport.com/f1/news/jacques-villeneuve-blasts-hamilton-and-leclerc-as-children-throwing-their-toys-out-of-the-pram/10882942/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+       "title": "Karun Chandhok identifies where Oscar Piastri’s McLaren title fight with Lando Norris broke open",
+       "link": "https://www.motorsport.com/f1/news/oscar-piastri-was-a-long-way-off-lando-norris-on-sundays-in-2026-says-karun-chandhok/10884582/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
        "source": "Motorsport.com",
-       "summary": "Jacques Villeneuve is not pinning Ferrari’s leadership collapse solely on Fred Vasseur. Speaking on Sky Sports News after Vasseur resigned from his role as team principal with…",
-       "time": "2026-12-16T00:40:18+00:00",
-       "outlets": 2,
-       "new": false,
-       "earlier": true
+       "summary": "13 points separated Oscar Piastri and Lando Norris at the end of 2025’s title fight. Twelve months later, that margin exploded to 84 points - and on the Sky Sports F1 Show Season…",
+       "time": "2026-12-26T17:48:12+00:00",
+       "outlets": 1,
+       "new": false
       }
      ],
      "next": null,
@@ -557,16 +377,16 @@
      },
      "videos": [
       {
-       "title": "Alex Dunne's Best Moments | 2026 FIA Formula 2 Championship",
-       "link": "https://www.youtube.com/watch?v=R4rFolPz_sc",
-       "time": "2026-12-15T15:00:18+00:00",
+       "title": "Top 100 Onboards | 2026 Season | Qatar Airways",
+       "link": "https://www.youtube.com/watch?v=AEdL5zvVRm8",
+       "time": "2026-12-28T16:00:16+00:00",
        "channel": "FORMULA 1"
       }
      ],
      "video": {
-      "title": "Alex Dunne's Best Moments | 2026 FIA Formula 2 Championship",
-      "link": "https://www.youtube.com/watch?v=R4rFolPz_sc",
-      "time": "2026-12-15T15:00:18+00:00",
+      "title": "Top 100 Onboards | 2026 Season | Qatar Airways",
+      "link": "https://www.youtube.com/watch?v=AEdL5zvVRm8",
+      "time": "2026-12-28T16:00:16+00:00",
       "channel": "FORMULA 1"
      },
      "name": "Formula 1",
@@ -575,75 +395,91 @@
     {
      "items": [
       {
-       "title": "Anthony and Lewis-Potter catch Fulham cold to fire Brentford dreams",
-       "link": "https://www.theguardian.com/football/2026/dec/12/fulham-brentford-premier-league-match-report",
-       "source": "The Guardian",
-       "summary": "Brentford’s climb continues. Exponential growth via practical problem solving is proving highly effective while soap operas and dysfunction are played out elsewhere. Keith…",
-       "time": "2026-12-12T17:10:08+00:00",
+       "title": "Mikel Arteta post-match interview - Fulham 1-2 Arsenal",
+       "link": "https://www.bbc.co.uk/sport/football/videos/cjwyyld39d6po?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Sport",
+       "summary": "Arsenal manager Mikel Arteta reacts after his side come from behind to beat Fulham 2-1 and move six points clear at the top of the Premier League.",
+       "time": "2026-12-30T22:59:23+00:00",
        "outlets": 1,
        "new": false
       },
       {
-       "title": "Fulham lose King and Sessegnon for several weeks",
-       "link": "https://www.bbc.co.uk/sport/football/articles/cqvg250ejgz3o?at_medium=RSS&at_campaign=rss",
+       "title": "Arsenal extend lead at the top after fighting back to beat Fulham",
+       "link": "https://www.bbc.co.uk/sport/football/videos/c5gm3eeepypro?at_medium=RSS&at_campaign=rss",
        "source": "BBC Sport",
-       "summary": "Josh King and Ryan Sessegnon are facing extended periods on the sidelines after suffering injuries in Fulham's 2-2 draw with Everton on Sunday.",
-       "time": "2026-12-11T12:06:00+00:00",
+       "summary": "Arsenal come from behind to beat Fulham 2-1 at Craven Cottage to move six points clear at the top of the Premier League, as Fulham suffer a fourth successive defeat.",
+       "time": "2026-12-30T22:28:49+00:00",
        "outlets": 1,
        "new": false
       }
      ],
      "next": {
-      "what": "Leeds (A)",
-      "home": "Leeds",
+      "what": "Nott'm Forest (A)",
+      "home": "Nott'm Forest",
       "away": "Fulham",
-      "where": "Elland Road",
-      "time": "2026-12-19T15:00:00Z"
+      "where": "The City Ground",
+      "time": "2027-01-02T15:00:00Z",
+      "listen": "https://www.bbc.co.uk/sport/football/teams/fulham"
      },
      "standing": {
-      "text": "Premier League: 16th of 20 · 13 pts from 15 games (goal difference -5)"
+      "text": "Premier League: 18th of 20 · 13 pts from 18 games (goal difference -13)"
      },
      "last": {
-      "text": "Last: Fulham 0–2 Brentford (Lost)",
-      "date": "2026-12-12"
+      "text": "Last: Fulham 1–2 Arsenal (Lost)",
+      "date": "2026-12-30"
      },
      "videos": [
       {
-       "title": "Derby Day Defeat | Fulham 0-2 Brentford | Premier League Highlights",
-       "link": "https://www.youtube.com/watch?v=BA1TEAcJRaE",
-       "time": "2026-12-12T22:00:06+00:00",
-       "channel": "Fulham FC"
+       "title": "Hincapie & Tzolis send Gunners 6 points clear! 📊 | Fulham 1-2 Arsenal | Premier League Highlights",
+       "link": "https://www.youtube.com/watch?v=GVwLzWdKc8E",
+       "time": "2026-12-30T22:00:07+00:00",
+       "channel": "Sky Sports Premier League"
       },
       {
-       "title": "Local Derby, Injury Updates, Sell Out  🗣️ | Álvaro Arbeloa Press Conference | Fulham v Brentford",
-       "link": "https://www.youtube.com/watch?v=j4ghlohR4Mg",
-       "time": "2026-12-11T11:22:48+00:00",
+       "title": "Defeat at the Cottage | Fulham 0-4 Brighton | Premier League Highlights",
+       "link": "https://www.youtube.com/watch?v=wVg7yKaaRjM",
+       "time": "2026-12-26T22:00:16+00:00",
        "channel": "Fulham FC"
       }
      ],
      "video": {
-      "title": "Derby Day Defeat | Fulham 0-2 Brentford | Premier League Highlights",
-      "link": "https://www.youtube.com/watch?v=BA1TEAcJRaE",
-      "time": "2026-12-12T22:00:06+00:00",
-      "channel": "Fulham FC"
+      "title": "Hincapie & Tzolis send Gunners 6 points clear! 📊 | Fulham 1-2 Arsenal | Premier League Highlights",
+      "link": "https://www.youtube.com/watch?v=GVwLzWdKc8E",
+      "time": "2026-12-30T22:00:07+00:00",
+      "channel": "Sky Sports Premier League"
      },
      "name": "Fulham (men's team)",
      "type": "feed"
+    },
+    {
+     "quotes": [
+      {
+       "text": "Optimists and pessimists don’t respond to the information they see as much as they do an interpretation of what they want to see.",
+       "post": "A Few Little Ideas And Short Stories",
+       "link": "https://collabfund.com/blog/a-few-little-ideas/",
+       "date": "2024-08-06",
+       "new": false
+      }
+     ],
+     "checked": "2026-12-31",
+     "total": 35,
+     "name": "💬 Morgan Housel",
+     "type": "housel"
     }
    ]
   },
   {
-   "name": "4. Short-term interests",
+   "name": "6. Financial story",
    "private": true,
    "blocks": []
   },
   {
-   "name": "5. Financial story",
+   "name": "7. Short-term interests",
    "private": true,
    "blocks": []
   },
   {
-   "name": "6. Learn Claude",
+   "name": "8. Learn Claude",
    "blocks": [
     {
      "steps": [
@@ -951,6 +787,70 @@
     {
      "lessons": [
       {
+       "title": "Choosing the right effort level in Claude Code",
+       "link": "https://academy.claude.com/tutorials/choosing-the-right-effort-level-in-claude-code",
+       "kind": "Tutorial",
+       "length": "15 min",
+       "source": "Claude Academy",
+       "date": "2026-12-23"
+      },
+      {
+       "title": "Choose between a cloud session and Remote Control for a long task",
+       "link": "https://academy.claude.com/tutorials/cloud-session-or-remote-control",
+       "kind": "Tutorial",
+       "length": "10 min",
+       "source": "Claude Academy",
+       "date": "2026-12-23"
+      },
+      {
+       "title": "Get reliable JSON output from Claude",
+       "link": "https://academy.claude.com/tutorials/get-reliable-json-output-from-claude",
+       "kind": "Tutorial",
+       "length": "8 min",
+       "source": "Claude Academy",
+       "date": "2026-12-23"
+      },
+      {
+       "title": "How to use the FHIR Developer agent skill with Claude Code",
+       "link": "https://academy.claude.com/tutorials/how-to-use-the-fhir-developer-agent-skill-with-claude-code",
+       "kind": "Tutorial",
+       "length": "3 min",
+       "source": "Claude Academy",
+       "date": "2026-12-23"
+      },
+      {
+       "title": "Send Claude the whole conversation with each new message",
+       "link": "https://academy.claude.com/tutorials/send-claude-the-whole-conversation",
+       "kind": "Tutorial",
+       "length": "5 min",
+       "source": "Claude Academy",
+       "date": "2026-12-23"
+      },
+      {
+       "title": "Build an MCP server",
+       "link": "https://academy.claude.com/courses/build-an-mcp-server",
+       "kind": "Course",
+       "length": "2.5 hr",
+       "source": "Claude Academy",
+       "date": "2026-12-22"
+      },
+      {
+       "title": "Give Claude the right context",
+       "link": "https://academy.claude.com/courses/give-claude-the-right-context",
+       "kind": "Course",
+       "length": "2 hr",
+       "source": "Claude Academy",
+       "date": "2026-12-22"
+      },
+      {
+       "title": "Add examples to a prompt",
+       "link": "https://academy.claude.com/tutorials/add-examples-to-a-prompt",
+       "kind": "Tutorial",
+       "length": "7 min",
+       "source": "Claude Academy",
+       "date": "2026-12-22"
+      },
+      {
        "title": "AI Fluency for Scientists (beta)",
        "link": "https://academy.claude.com/courses/ai-fluency-for-scientists",
        "kind": "Course",
@@ -959,53 +859,62 @@
        "date": "2026-12-09"
       },
       {
-       "date": "2026-12-10",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=EGV79NQS7O0",
-       "source": "Claude on YouTube",
-       "title": "Claude Duet: Work has a new rhythm",
-       "video": true,
-       "views": 2753622
-      },
-      {
-       "date": "2026-12-10",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
-       "source": "Claude on YouTube · Building with Claude",
        "title": "Claude Code Review, explained",
-       "video": true,
-       "views": 669011
-      },
-      {
-       "date": "2026-12-12",
+       "link": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
        "kind": "",
-       "link": "https://www.youtube.com/watch?v=GdhaI9s6Unc",
-       "source": "Claude on YouTube",
-       "title": "How to get the most out of Claude Duet",
-       "video": true,
-       "views": 302064
-      },
-      {
-       "date": "2026-12-15",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=rjI-Xieb9v8",
        "source": "Claude on YouTube · Building with Claude",
-       "title": "Hill climbing with Claude Code",
+       "date": "2026-12-10",
        "video": true,
-       "views": 143397
+       "views": 723741
       },
       {
-       "date": "2026-12-14",
+       "title": "Hill climbing with Claude Code",
+       "link": "https://www.youtube.com/watch?v=rjI-Xieb9v8",
        "kind": "",
-       "link": "https://www.youtube.com/watch?v=AODgOqW4DGw",
-       "source": "Claude on YouTube",
-       "title": "How Harvey counts on Claude to reason like a lawyer",
+       "source": "Claude on YouTube · Building with Claude",
+       "date": "2026-12-15",
        "video": true,
-       "views": 115624
+       "views": 505520
+      },
+      {
+       "title": "Everything new in Claude this month",
+       "link": "https://www.youtube.com/watch?v=KM40iaIkzPY",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-12-19",
+       "video": true,
+       "views": 322712
+      },
+      {
+       "title": "Introducing Claude Conjectures",
+       "link": "https://www.youtube.com/watch?v=1tyywaRhWck",
+       "kind": "",
+       "source": "Anthropic on YouTube",
+       "date": "2026-12-17",
+       "video": true,
+       "views": 304991
+      },
+      {
+       "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+       "link": "https://www.youtube.com/watch?v=hSEQpCT99fA",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-12-21",
+       "video": true,
+       "views": 238936
+      },
+      {
+       "title": "A day with Claude Duet",
+       "link": "https://www.youtube.com/watch?v=0vH2F5fSEbI",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-12-16",
+       "video": true,
+       "views": 25009
       }
      ],
      "show": 6,
-     "checked": "2026-12-16",
+     "checked": "2026-12-31",
      "name": "New to try",
      "type": "learn_new",
      "tab": "New"
@@ -1013,7 +922,7 @@
    ]
   },
   {
-   "name": "7. Career",
+   "name": "9. Career",
    "blocks": [
     {
      "steps": [
@@ -1128,47 +1037,49 @@
     {
      "items": [
       {
-       "title": "Ep. 620 - Redirect Health Founder and CEO Dave Berg - The Cost of Healthcare Is Logistics",
-       "link": "https://cooalliance.com/podcasts/",
-       "source": "Second in Command",
-       "summary": "Health plan costs keep jumping 10% to 20% a year. What if yours rose only 4.5% for twelve years straight? In this episode, Cameron Herold sits down with Dave Berg, founder and CEO…",
-       "time": "2026-12-15T08:00:00+00:00",
-       "mins": 28,
-       "outlets": 1,
-       "pocketcasts": "https://pca.st/episode/9c7fbca3-b8c4-453c-8fb0-9d47c3481c6f",
-       "new": false
-      },
-      {
-       "title": "813: How to Lead a Team to Better Results, with Ron Friedman",
-       "link": "https://coachingforleaders.com/podcast/lead-a-team-to-better-results-ron-friedman/",
-       "source": "Coaching for Leaders",
-       "summary": "Ron Friedman: Superteams Ron Friedman is an award-winning social psychologist who studies how great teams produce extraordinary results, and the hidden factors that set them…",
-       "time": "2026-12-14T04:00:35+00:00",
-       "mins": 38,
-       "outlets": 1,
-       "pocketcasts": "https://pca.st/episode/366c76ae-d25e-48af-a7c1-d0263f40fc15",
-       "new": false
-      },
-      {
-       "title": "Innovation Summit 2026: IDEO’s Mike Peng on How to Lead Innovation",
-       "link": "https://hbr.org/podcast/2026/12/innovation-summit-2026-ideos-mike-peng-on-how-to-lead-innovation",
+       "title": "The Conversations Leaders Need to Keep Having in 2027",
+       "link": "https://hbr.org/podcast/2026/12/the-conversations-leaders-need-to-keep-having-in-2027",
        "source": "HBR IdeaCast",
-       "summary": "In this special bonus episode, recorded live at HBR’s Innovation Summit, Mike Peng, CEO of IDEO, talks with Adi Ignatius about how leaders anticipate change, how they empower…",
-       "time": "2026-12-10T11:03:51+00:00",
-       "mins": 25,
+       "summary": "As 2026 comes to a close, IdeaCast co-hosts Alison Beard and Adi Ignatius revisit some of their most insightful interviews of the year and reflect on what those conversations…",
+       "time": "2026-12-29T11:04:03+00:00",
+       "mins": 26,
        "outlets": 1,
-       "pocketcasts": "https://pca.st/episode/9f02be01-cbbd-440d-b7e9-c132d1b56f19",
+       "pocketcasts": "https://pca.st/episode/df5c48ad-de7e-43c0-87c4-5901cda8dd3b",
        "new": false
       },
       {
-       "title": "333. Building an always-on strategy",
-       "link": "https://omny.fm/shows/inside-the-strategy-room/333-building-an-always-on-strategy",
-       "source": "Inside the Strategy Room",
-       "summary": "In an increasingly dynamic environment, winning strategists are moving from periodic strategy reviews to continuous, value-focused decision-making. Matt Banholzer , Sebastien…",
-       "time": "2026-12-10T03:09:36+00:00",
-       "mins": 47,
+       "title": "Ep. 622 - Fan Favorite - Checkr COO Lindsey Scrase - Do Fewer Things Well",
+       "link": "https://cooalliance.com/podcasts/#ep-622-fan-favorite-checkr-coo-lindsey-scrase-do-f",
+       "source": "Second in Command",
+       "summary": "Can a company grow fast and be profitable at the same time? In this Fan Favorite episode, Cameron Herold sits down with Lindsey Scrase, COO of Checkr, to revisit one of the show's…",
+       "time": "2026-12-29T08:00:00+00:00",
+       "mins": 41,
        "outlets": 1,
-       "pocketcasts": "https://pca.st/episode/a533b9da-3d05-4f3c-9bc3-17732575c129",
+       "pocketcasts": "https://pca.st/episode/7b2065ed-16fd-4dae-96bf-ac2313d67225",
+       "new": false
+      },
+      {
+       "title": "335. The four principles that multiply a leader's impact",
+       "link": "https://omny.fm/shows/inside-the-strategy-room/335-the-four-principles-that-multiply-a-leaders-impact",
+       "source": "Inside the Strategy Room",
+       "summary": "Leaders are wired to scan for risk, but advantage comes from spotting opportunity. The Discovery Group founder and CEO Adrian Gore joins McKinsey CFO Yuval Atsmon to discuss his…",
+       "time": "2026-12-22T20:00:00+00:00",
+       "mins": 40,
+       "outlets": 1,
+       "older": true,
+       "pocketcasts": "https://pca.st/episode/1e715d4a-246e-42d8-b3c2-db2959144e8e",
+       "new": false
+      },
+      {
+       "title": "617R: How to Start a Big Leadership Role, with Carol Kauffman",
+       "link": "https://coachingforleaders.com/podcast/rebroadcast-617/",
+       "source": "Coaching for Leaders",
+       "summary": "Carol Kauffman: Real-Time Leadership Carol Kauffman is an international leader in the field of coaching and has more than 40,000 hours of practice. Her clients are C-level leaders…",
+       "time": "2026-12-21T04:00:57+00:00",
+       "mins": 40,
+       "outlets": 1,
+       "older": true,
+       "pocketcasts": "https://pca.st/itunes/458827716",
        "new": false
       }
      ],
@@ -1180,96 +1091,35 @@
     {
      "items": [
       {
-       "title": "🗺️ Your 2027 Career Plan, on One Page 📝",
-       "link": "https://eliterecruiter-newsletter.beehiiv.com/p/the-elite-edge-your-2027-career-plan-on-one-page",
+       "title": "🧭 Find Your Ikigai Before 2027 ✨",
+       "link": "https://eliterecruiter-newsletter.beehiiv.com/p/the-elite-edge-2026-year-in-review-part-2",
        "source": "The Elite Edge",
        "summary": "Doing The Research For You.",
-       "time": "2026-12-14T12:00:00+00:00",
-       "mins": 8,
+       "time": "2026-12-28T12:00:00+00:00",
+       "mins": 7,
        "outlets": 1,
        "new": false
       },
       {
-       "title": "FRC report highlights audit market issues",
-       "link": "https://boardagenda.com/2026/12/16/frc-report-highlights-audit-market-issues/",
-       "source": "Board Agenda",
-       "summary": "Audit quality is ‘not yet consistently high’ and the Big Four still dominate the market, according to the Financial Reporting Council. The post FRC report highlights audit market…",
-       "time": "2026-12-16T15:24:55+00:00",
-       "outlets": 1,
-       "new": true
-      },
-      {
-       "title": "Courage is the key to effective AI challenge",
-       "link": "https://boardagenda.com/2026/12/16/courage-is-the-key-to-effective-ai-challenge/",
-       "source": "Board Agenda",
-       "summary": "Boards must overcome the human tendency to accept a polished answer as the correct one—particularly one written by AI. The post Courage is the key to effective AI challenge…",
-       "time": "2026-12-16T06:40:37+00:00",
-       "outlets": 1,
-       "new": true
-      },
-      {
-       "title": "813: How to Lead a Team to Better Results, with Ron Friedman",
-       "link": "https://coachingforleaders.com/podcast/lead-a-team-to-better-results-ron-friedman/",
-       "source": "Coaching for Leaders",
-       "summary": "Ron Friedman: Superteams Ron Friedman is an award-winning social psychologist who studies how great teams produce extraordinary results, and the hidden factors that set them…",
-       "time": "2026-12-14T04:00:35+00:00",
-       "mins": 38,
-       "outlets": 1,
-       "pocketcasts": "https://pca.st/episode/366c76ae-d25e-48af-a7c1-d0263f40fc15",
-       "new": false
-      },
-      {
-       "title": "Innovation Summit 2026: IDEO’s Mike Peng on How to Lead Innovation",
-       "link": "https://hbr.org/podcast/2026/12/innovation-summit-2026-ideos-mike-peng-on-how-to-lead-innovation",
+       "title": "The Conversations Leaders Need to Keep Having in 2027",
+       "link": "https://hbr.org/podcast/2026/12/the-conversations-leaders-need-to-keep-having-in-2027",
        "source": "HBR IdeaCast",
-       "summary": "In this special bonus episode, recorded live at HBR’s Innovation Summit, Mike Peng, CEO of IDEO, talks with Adi Ignatius about how leaders anticipate change, how they empower…",
-       "time": "2026-12-10T11:03:51+00:00",
-       "mins": 25,
+       "summary": "As 2026 comes to a close, IdeaCast co-hosts Alison Beard and Adi Ignatius revisit some of their most insightful interviews of the year and reflect on what those conversations…",
+       "time": "2026-12-29T11:04:03+00:00",
+       "mins": 26,
        "outlets": 1,
-       "pocketcasts": "https://pca.st/episode/9f02be01-cbbd-440d-b7e9-c132d1b56f19",
+       "pocketcasts": "https://pca.st/episode/df5c48ad-de7e-43c0-87c4-5901cda8dd3b",
        "new": false
       },
       {
-       "title": "333. Building an always-on strategy",
-       "link": "https://omny.fm/shows/inside-the-strategy-room/333-building-an-always-on-strategy",
-       "source": "Inside the Strategy Room",
-       "summary": "In an increasingly dynamic environment, winning strategists are moving from periodic strategy reviews to continuous, value-focused decision-making. Matt Banholzer , Sebastien…",
-       "time": "2026-12-10T03:09:36+00:00",
-       "mins": 47,
-       "outlets": 1,
-       "pocketcasts": "https://pca.st/episode/a533b9da-3d05-4f3c-9bc3-17732575c129",
-       "new": false
-      },
-      {
-       "title": "The Dark Side of Corporate Politics (And How to Navigate It)",
-       "link": "https://levelupwithethanevans.substack.com/p/the-dark-side-of-corporate-politics",
+       "title": "10 Things I Told Amazonians on My Last Day",
+       "link": "https://levelupwithethanevans.substack.com/p/10-things-i-told-amazonians-on-my",
        "source": "Level Up Newsletter",
-       "summary": "Corporate politics can be uncomfortable, unfair, and downright ugly — here’s how you can navigate it with integrity",
-       "time": "2026-12-10T13:31:07+00:00",
-       "mins": 3,
+       "summary": "15 years of wins, failures, and calculated risks that took me from Senior Manager to VP",
+       "time": "2026-12-29T13:31:34+00:00",
+       "mins": 4,
        "outlets": 1,
-       "new": false,
-       "earlier": true
-      },
-      {
-       "title": "Senior City figures make a stand for equality",
-       "link": "https://boardagenda.com/2026/12/15/senior-city-figures-make-a-stand-for-equality/",
-       "source": "Board Agenda",
-       "summary": "Equality Act Taskforce is created after influencer sues UK internship scheme aimed at helping under-represented groups. The post Senior City figures make a stand for equality…",
-       "time": "2026-12-15T14:44:31+00:00",
-       "outlets": 1,
-       "new": false,
-       "earlier": true
-      },
-      {
-       "title": "How to get the board thinking independently",
-       "link": "https://boardagenda.com/2026/12/14/how-to-get-the-board-thinking-independently/",
-       "source": "Board Agenda",
-       "summary": "Boards are great at governing independence of position. It is time to make progress at governing independence of thought. The post How to get the board thinking independently…",
-       "time": "2026-12-14T08:39:44+00:00",
-       "outlets": 1,
-       "new": false,
-       "earlier": true
+       "new": false
       }
      ],
      "name": "🆕 New this week",
@@ -1572,31 +1422,158 @@
    ]
   }
  ],
- "kept": [],
+ "kept": [
+  "🆕 New this week"
+ ],
  "tips": {
   "claude": {
-   "tip": "Claude doesn't generate photos, but it can draw diagrams and charts in the conversation. Try \"draw this as a diagram\" or \"chart this data\".",
-   "source": "https://support.claude.com/en/articles/13979539-custom-visuals-in-chat-and-cowork"
+   "tip": "Show, don't just tell: include a few examples of the output you want and Claude will match their format, tone and structure more reliably.",
+   "source": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices#use-examples-effectively"
   },
   "ai": {
-   "tip": "Bias can come from history. The ICO describes a credit model scoring women lower because past lending data contained fewer female borrowers.",
-   "source": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/how-do-we-ensure-fairness-in-ai/what-about-fairness-bias-and-discrimination/"
+   "tip": "Don't mistake confidence for accuracy. OpenAI notes its models may express high confidence even when an answer is wrong.",
+   "source": "https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth"
   }
  },
  "briefing": {
-  "date": "2026-12-16",
+  "date": "2026-12-31",
   "bullets": [
-   "Monzo valuation jumps to €8.65bn after fresh funding round (Irish Independent)",
-   "FTSE 100 falls 1% ahead of BoE rate decision (Reuters)",
-   "Ferrari CEO explains Fred Vasseur's exit as F1 team boss (Motorsport.com)",
-   "AI needs public trust to make a profit, Bank of England's Bailey says (Reuters)",
-   "Zable Launches New AI Driven Car Insurance Product - (Insurance Edge)"
+   "FCA warns UK consumers not to give AI agents bank logins (Daily Voice Of Asia)",
+   "Revolut and Monzo account for a quarter of UK bank fraud complaints (Financial Times)",
+   "UK Watchdog Warns Against Giving AI Agents Bank Access (BeritaJejaring.co.id)",
+   "EXPGY: Experian Joins MEDITECH Alliance Program (GuruFocus)",
+   "Equifax credit score settlement deadline is here. Consumers may receive up to $280 (The Independent)"
   ],
   "by": "headlines",
-  "made": "2026-12-16T23:56+00:00"
+  "made": "2026-12-31T00:35+00:00"
+ },
+ "jokes": {
+  "date": "2026-12-31",
+  "list": [
+   {
+    "text": "I'm looking for the girl next door type. I'm just gonna keep moving house till I find her.",
+    "by": "Lew Fitz",
+    "year": 2017,
+    "lang": "en"
+   },
+   {
+    "text": "I think love is like central heating. You turn it on before guests arrive and pretend it’s like this all the time.",
+    "by": "Laura Lexx",
+    "year": 2018,
+    "lang": "en"
+   },
+   {
+    "text": "I can't even be bothered to be apathetic these days.",
+    "by": "Will Duggan",
+    "year": 2022,
+    "lang": "en"
+   },
+   {
+    "text": "A cowboy asked me if I could help him round up 18 cows. I said, ‘Yes, of course. That’s 20 cows.",
+    "by": "Lambert",
+    "year": 2019,
+    "lang": "en"
+   },
+   {
+    "text": "I'm sure wherever my dad is he's looking down on us. He's not dead, just very condescending.",
+    "by": "Jack Whitehall",
+    "year": 2009,
+    "lang": "en"
+   },
+   {
+    "text": "My dad has suggested that I register for a donor card. He's a man after my own heart.",
+    "by": "Masai Graham",
+    "year": 2016,
+    "lang": "en"
+   },
+   {
+    "text": "I wonder how many chameleons snuck onto the Ark.",
+    "by": "Adam Hess",
+    "year": 2017,
+    "lang": "en"
+   },
+   {
+    "text": "I’m not being condescending. I’m too busy thinking about far more important things you wouldn’t understand.",
+    "by": "Jimmy Carr",
+    "year": null,
+    "lang": "en"
+   },
+   {
+    "text": "Red sky at night. Shepherd's delight. Blue sky at night. Day.",
+    "by": "Tom Parry",
+    "year": 2015,
+    "lang": "en"
+   },
+   {
+    "text": "I was raised as an only child, which really annoyed my sister.",
+    "by": "Will Marsh",
+    "year": 2012,
+    "lang": "en"
+   },
+   {
+    "text": "I started dating a zookeeper, but it turned out he was a cheetah.",
+    "by": "Lorna Rose Treen",
+    "year": 2023,
+    "lang": "en"
+   },
+   {
+    "text": "I hate funerals – I'm not a mourning person.",
+    "by": "Will Mars",
+    "year": 2022,
+    "lang": "en"
+   },
+   {
+    "text": "A thesaurus is great. There’s no other word for it.",
+    "by": "Ross Smith",
+    "year": 2019,
+    "lang": "en"
+   },
+   {
+    "text": "You know you're working class when your TV is bigger than your book case.",
+    "by": "Rob Beckett",
+    "year": 2012,
+    "lang": "en"
+   },
+   {
+    "text": "Drive-Thru McDonalds was more expensive than I thought... once you've hired the car..",
+    "by": "Tim Key",
+    "year": 2011,
+    "lang": "en"
+   },
+   {
+    "text": "I used to live hand to mouth. Do you know what changed my life? Cutlery.",
+    "by": "Tim Vine",
+    "year": 2022,
+    "lang": "en"
+   },
+   {
+    "text": "I went to a Pretenders gig. It was a tribute act.",
+    "by": "Tim Vine",
+    "year": 2017,
+    "lang": "en"
+   },
+   {
+    "text": "After learning six hours of basic semaphore, I was flagging.",
+    "by": "Richard Pulsford",
+    "year": 2019,
+    "lang": "en"
+   },
+   {
+    "text": "The world is a dangerous place; only yesterday I went into Boots and punched someone in the face.",
+    "by": "Jeremy Limb",
+    "year": 2004,
+    "lang": "en"
+   },
+   {
+    "text": "If you’re being chased by a police dog, try not to go through a tunnel, then on to a little seesaw, then jump through a hoop of fire. They’re trained for that.",
+    "by": "Milton Jones",
+    "year": 2004,
+    "lang": "en"
+   }
+  ]
  },
  "recap": null,
  "private": {
-  "file": "private/days/2026-12-16.json.enc"
+  "file": "private/days/2026-12-31.json.enc"
  }
 }
