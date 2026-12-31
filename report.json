@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-31T15:38+00:00",
+ "updated": "2026-12-31T16:48+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -73,7 +73,7 @@
        "source": "IOL",
        "summary": "",
        "time": "2026-12-31T00:10:34+00:00",
-       "outlets": 14,
+       "outlets": 12,
        "new": false
       },
       {
@@ -1449,7 +1449,7 @@
    "Red Bull details what caused Verstappen's mysterious issue in 2026 (Autosport)"
   ],
   "by": "headlines",
-  "made": "2026-12-31T15:38+00:00"
+  "made": "2026-12-31T16:48+00:00"
  },
  "jokes": {
   "date": "2026-12-31",
