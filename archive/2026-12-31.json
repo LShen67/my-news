@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-31T07:57+00:00",
+ "updated": "2026-12-31T09:39+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -121,6 +121,16 @@
        "new": false
       },
       {
+       "title": "FCA opens investigation into Own Gold Global Limited",
+       "link": "https://www.fca.org.uk/news/press-releases/fca-opens-investigation-own-gold-global-limited",
+       "source": "FCA",
+       "summary": "The FCA is investigating Own Gold Global Limited, which has been offering loan note investments. A loan note or mini-bond usually involves lending money to a company for a set…",
+       "time": "2026-12-23T10:11:00+00:00",
+       "outlets": 1,
+       "older": true,
+       "new": false
+      },
+      {
        "title": "FCA confirms changes to help widen access to home ownership",
        "link": "https://www.fca.org.uk/news/press-releases/fca-confirms-changes-help-widen-access-home-ownership",
        "source": "FCA",
@@ -128,7 +138,8 @@
        "time": "2026-12-17T09:06:00+00:00",
        "outlets": 3,
        "older": true,
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "Regulation & consumer credit",
@@ -136,17 +147,6 @@
     },
     {
      "items": [
-      {
-       "title": "Lendable backs Vietnam solar with $8.5 million",
-       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLXBlRmIzMldzNDhVMGVCZWtQWndjNkdvRkliS3dwd2JTWDlWVkRCYm1LdHZ1S1FzWW41d3BiMmcyRUNRSHNpd3JFQ2ZaaXBUWW9iQWFmRHpXdTBIenA3b0hCR1FiaUh0TGhCNWh1Njd6c2dzNVhrSW9tbFBROXZvVw?oc=5",
-       "source": "Vietnam Investment Review - VIR",
-       "summary": "",
-       "time": "2026-12-17T08:00:00+00:00",
-       "outlets": 1,
-       "older": true,
-       "tag": "Zable (Lendable)",
-       "new": false
-      },
       {
        "title": "Revolut and Monzo account for a quarter of UK bank fraud complaints",
        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSFJ0WVlHY05veUlDelNLcUZSQ3BOZzF0TlBUaWtlMWhWOTBTcmRDdU1oM0o0a2QwTTFERHkxRzNuQWQ0S0pfejNHQ3RSZTNhd2UyOGg0UFYwMERWLWhhZGZLbkNJZTJuOFo3SlNsV1JrT0NNSnFmVEI4bkJySW50RU1XMV8?oc=5",
@@ -166,9 +166,21 @@
        "outlets": 1,
        "tag": "Revolut",
        "new": false
+      },
+      {
+       "title": "Lendable backs Vietnam solar with $8.5 million",
+       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLXBlRmIzMldzNDhVMGVCZWtQWndjNkdvRkliS3dwd2JTWDlWVkRCYm1LdHZ1S1FzWW41d3BiMmcyRUNRSHNpd3JFQ2ZaaXBUWW9iQWFmRHpXdTBIenA3b0hCR1FiaUh0TGhCNWh1Njd6c2dzNVhrSW9tbFBROXZvVw?oc=5",
+       "source": "Vietnam Investment Review - VIR",
+       "summary": "",
+       "time": "2026-12-17T08:00:00+00:00",
+       "outlets": 1,
+       "older": true,
+       "tag": "Zable (Lendable)",
+       "new": false,
+       "earlier": true
       }
      ],
-     "note": "No news in the last 14 days for: Zopa, Abound, Fluro, 118 118 Money, Capital One UK, Upcredit, Carmoola, Funding Circle, Vanquis, NewDay, Intriva",
+     "note": "No news in the last 14 days for: Zopa, Zable (Lendable), Abound, Fluro, 118 118 Money, Capital One UK, Upcredit, Carmoola, Funding Circle, Vanquis, NewDay, Intriva",
      "name": "Lenders",
      "type": "companies"
     },
@@ -396,11 +408,34 @@
       "text": "Last race: Abu Dhabi Grand Prix – 1. Verstappen 2. Piastri 3. Antonelli",
       "date": "2026-12-06"
      },
+     "videos": [
+      {
+       "title": "Top 100 Onboards | 2026 Season | Qatar Airways",
+       "link": "https://www.youtube.com/watch?v=AEdL5zvVRm8",
+       "time": "2026-12-28T16:00:16+00:00",
+       "channel": "FORMULA 1"
+      }
+     ],
+     "video": {
+      "title": "Top 100 Onboards | 2026 Season | Qatar Airways",
+      "link": "https://www.youtube.com/watch?v=AEdL5zvVRm8",
+      "time": "2026-12-28T16:00:16+00:00",
+      "channel": "FORMULA 1"
+     },
      "name": "Formula 1",
      "type": "feed"
     },
     {
      "items": [
+      {
+       "title": "York loanee goalkeeper McNally recalled by Fulham",
+       "link": "https://www.bbc.co.uk/sport/football/articles/crp334vp8021o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Sport",
+       "summary": "York City loanee goalkeeper Alfie McNally is recalled by his parent club Fulham.",
+       "time": "2026-12-31T08:56:08+00:00",
+       "outlets": 1,
+       "new": true
+      },
       {
        "title": "How Arsenal keep finding different ways to win",
        "link": "https://www.bbc.co.uk/sport/football/videos/cjdxxnq7k22qo?at_medium=RSS&at_campaign=rss",
@@ -417,7 +452,8 @@
        "summary": "Arsenal manager Mikel Arteta reacts after his side come from behind to beat Fulham 2-1 and move six points clear at the top of the Premier League.",
        "time": "2026-12-30T22:59:23+00:00",
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       },
       {
        "title": "Arsenal extend lead at the top after fighting back to beat Fulham",
@@ -444,6 +480,32 @@
      "last": {
       "text": "Last: Fulham 1–2 Arsenal (Lost)",
       "date": "2026-12-30"
+     },
+     "videos": [
+      {
+       "title": "Hincapie & Tzolis send Gunners 6 points clear! 📊 | Fulham 1-2 Arsenal | Premier League Highlights",
+       "link": "https://www.youtube.com/watch?v=GVwLzWdKc8E",
+       "time": "2026-12-30T22:00:07+00:00",
+       "channel": "Sky Sports Premier League"
+      },
+      {
+       "title": "Narrow Defeat At Cottage | Fulham 1-2 Arsenal | Premier League Highlights",
+       "link": "https://www.youtube.com/watch?v=Yq1hny_czE4",
+       "time": "2026-12-31T02:00:04+00:00",
+       "channel": "Fulham FC"
+      },
+      {
+       "title": "Defeat at the Cottage | Fulham 0-4 Brighton | Premier League Highlights",
+       "link": "https://www.youtube.com/watch?v=wVg7yKaaRjM",
+       "time": "2026-12-26T22:00:16+00:00",
+       "channel": "Fulham FC"
+      }
+     ],
+     "video": {
+      "title": "Hincapie & Tzolis send Gunners 6 points clear! 📊 | Fulham 1-2 Arsenal | Premier League Highlights",
+      "link": "https://www.youtube.com/watch?v=GVwLzWdKc8E",
+      "time": "2026-12-30T22:00:07+00:00",
+      "channel": "Sky Sports Premier League"
      },
      "name": "Fulham (men's team)",
      "type": "feed"
@@ -1098,16 +1160,6 @@
        "new": false
       },
       {
-       "title": "10 Things I Told Amazonians on My Last Day",
-       "link": "https://levelupwithethanevans.substack.com/p/10-things-i-told-amazonians-on-my",
-       "source": "Level Up Newsletter",
-       "summary": "15 years of wins, failures, and calculated risks that took me from Senior Manager to VP",
-       "time": "2026-12-29T13:31:34+00:00",
-       "mins": 4,
-       "outlets": 1,
-       "new": false
-      },
-      {
        "title": "The Conversations Leaders Need to Keep Having in 2027",
        "link": "https://hbr.org/podcast/2026/12/the-conversations-leaders-need-to-keep-having-in-2027",
        "source": "HBR IdeaCast",
@@ -1116,6 +1168,16 @@
        "mins": 26,
        "outlets": 1,
        "pocketcasts": "https://pca.st/episode/df5c48ad-de7e-43c0-87c4-5901cda8dd3b",
+       "new": false
+      },
+      {
+       "title": "10 Things I Told Amazonians on My Last Day",
+       "link": "https://levelupwithethanevans.substack.com/p/10-things-i-told-amazonians-on-my",
+       "source": "Level Up Newsletter",
+       "summary": "15 years of wins, failures, and calculated risks that took me from Senior Manager to VP",
+       "time": "2026-12-29T13:31:34+00:00",
+       "mins": 4,
+       "outlets": 1,
        "new": false
       }
      ],
@@ -1419,7 +1481,9 @@
    ]
   }
  ],
- "kept": [],
+ "kept": [
+  "🆕 New this week"
+ ],
  "tips": {
   "claude": {
    "tip": "Show, don't just tell: include a few examples of the output you want and Claude will match their format, tone and structure more reliably.",
@@ -1440,7 +1504,7 @@
    "Red Bull details what caused Verstappen's mysterious issue in 2026 (Autosport)"
   ],
   "by": "headlines",
-  "made": "2026-12-31T07:57+00:00"
+  "made": "2026-12-31T09:39+00:00"
  },
  "jokes": {
   "date": "2026-12-31",
