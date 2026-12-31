@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-31T22:52+00:00",
+ "updated": "2026-12-31T23:43+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -64,7 +64,7 @@
        "source": "Daily Voice Of Asia",
        "summary": "",
        "time": "2026-12-29T18:02:36+00:00",
-       "outlets": 9,
+       "outlets": 10,
        "new": false
       },
       {
@@ -73,7 +73,7 @@
        "source": "IOL",
        "summary": "",
        "time": "2026-12-31T00:10:34+00:00",
-       "outlets": 12,
+       "outlets": 13,
        "new": false
       },
       {
@@ -1528,7 +1528,7 @@
    "Red Bull details what caused Verstappen's mysterious issue in 2026 (Autosport)"
   ],
   "by": "headlines",
-  "made": "2026-12-31T22:52+00:00"
+  "made": "2026-12-31T23:43+00:00"
  },
  "jokes": {
   "date": "2026-12-31",
