@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-31T06:07+00:00",
+ "updated": "2026-12-31T06:21+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -395,6 +395,20 @@
      "last": {
       "text": "Last race: Abu Dhabi Grand Prix – 1. Verstappen 2. Piastri 3. Antonelli",
       "date": "2026-12-06"
+     },
+     "videos": [
+      {
+       "title": "Top 100 Onboards | 2026 Season | Qatar Airways",
+       "link": "https://www.youtube.com/watch?v=AEdL5zvVRm8",
+       "time": "2026-12-28T16:00:16+00:00",
+       "channel": "FORMULA 1"
+      }
+     ],
+     "video": {
+      "title": "Top 100 Onboards | 2026 Season | Qatar Airways",
+      "link": "https://www.youtube.com/watch?v=AEdL5zvVRm8",
+      "time": "2026-12-28T16:00:16+00:00",
+      "channel": "FORMULA 1"
      },
      "name": "Formula 1",
      "type": "feed"
@@ -1442,7 +1456,7 @@
    "Red Bull details what caused Verstappen's mysterious issue in 2026 (Autosport)"
   ],
   "by": "headlines",
-  "made": "2026-12-31T06:07+00:00"
+  "made": "2026-12-31T06:21+00:00"
  },
  "jokes": {
   "date": "2026-12-31",
