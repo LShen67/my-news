@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-31T00:35+00:00",
+ "updated": "2026-12-31T01:19+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -143,7 +143,7 @@
        "source": "Financial Times",
        "summary": "",
        "time": "2026-12-26T05:05:15+00:00",
-       "outlets": 5,
+       "outlets": 4,
        "tag": "Monzo",
        "new": false
       },
@@ -395,6 +395,15 @@
     {
      "items": [
       {
+       "title": "How Arsenal keep finding different ways to win",
+       "link": "https://www.bbc.co.uk/sport/football/videos/cjdxxnq7k22qo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Sport",
+       "summary": "Match of the Day pundit Stephen Warnock breaks down how Arsenal keep finding different ways to win in the Premier League, including in their 2-1 victory over Fulham at Craven…",
+       "time": "2026-12-30T23:55:58+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "Mikel Arteta post-match interview - Fulham 1-2 Arsenal",
        "link": "https://www.bbc.co.uk/sport/football/videos/cjwyyld39d6po?at_medium=RSS&at_campaign=rss",
        "source": "BBC Sport",
@@ -410,7 +419,8 @@
        "summary": "Arsenal come from behind to beat Fulham 2-1 at Craven Cottage to move six points clear at the top of the Premier League, as Fulham suffer a fourth successive defeat.",
        "time": "2026-12-30T22:28:49+00:00",
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "next": {
@@ -859,56 +869,56 @@
        "date": "2026-12-09"
       },
       {
-       "title": "Claude Code Review, explained",
-       "link": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
-       "kind": "",
-       "source": "Claude on YouTube · Building with Claude",
        "date": "2026-12-10",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
+       "source": "Claude on YouTube · Building with Claude",
+       "title": "Claude Code Review, explained",
        "video": true,
        "views": 723741
       },
       {
-       "title": "Hill climbing with Claude Code",
-       "link": "https://www.youtube.com/watch?v=rjI-Xieb9v8",
-       "kind": "",
-       "source": "Claude on YouTube · Building with Claude",
        "date": "2026-12-15",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=rjI-Xieb9v8",
+       "source": "Claude on YouTube · Building with Claude",
+       "title": "Hill climbing with Claude Code",
        "video": true,
        "views": 505520
       },
       {
-       "title": "Everything new in Claude this month",
-       "link": "https://www.youtube.com/watch?v=KM40iaIkzPY",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-12-19",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=KM40iaIkzPY",
+       "source": "Claude on YouTube",
+       "title": "Everything new in Claude this month",
        "video": true,
        "views": 322712
       },
       {
-       "title": "Introducing Claude Conjectures",
-       "link": "https://www.youtube.com/watch?v=1tyywaRhWck",
-       "kind": "",
-       "source": "Anthropic on YouTube",
        "date": "2026-12-17",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=1tyywaRhWck",
+       "source": "Anthropic on YouTube",
+       "title": "Introducing Claude Conjectures",
        "video": true,
        "views": 304991
       },
       {
-       "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
-       "link": "https://www.youtube.com/watch?v=hSEQpCT99fA",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-12-21",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=hSEQpCT99fA",
+       "source": "Claude on YouTube",
+       "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
        "video": true,
        "views": 238936
       },
       {
-       "title": "A day with Claude Duet",
-       "link": "https://www.youtube.com/watch?v=0vH2F5fSEbI",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-12-16",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=0vH2F5fSEbI",
+       "source": "Claude on YouTube",
+       "title": "A day with Claude Duet",
        "video": true,
        "views": 25009
       }
@@ -1101,6 +1111,16 @@
        "new": false
       },
       {
+       "title": "10 Things I Told Amazonians on My Last Day",
+       "link": "https://levelupwithethanevans.substack.com/p/10-things-i-told-amazonians-on-my",
+       "source": "Level Up Newsletter",
+       "summary": "15 years of wins, failures, and calculated risks that took me from Senior Manager to VP",
+       "time": "2026-12-29T13:31:34+00:00",
+       "mins": 4,
+       "outlets": 1,
+       "new": false
+      },
+      {
        "title": "The Conversations Leaders Need to Keep Having in 2027",
        "link": "https://hbr.org/podcast/2026/12/the-conversations-leaders-need-to-keep-having-in-2027",
        "source": "HBR IdeaCast",
@@ -1109,16 +1129,6 @@
        "mins": 26,
        "outlets": 1,
        "pocketcasts": "https://pca.st/episode/df5c48ad-de7e-43c0-87c4-5901cda8dd3b",
-       "new": false
-      },
-      {
-       "title": "10 Things I Told Amazonians on My Last Day",
-       "link": "https://levelupwithethanevans.substack.com/p/10-things-i-told-amazonians-on-my",
-       "source": "Level Up Newsletter",
-       "summary": "15 years of wins, failures, and calculated risks that took me from Senior Manager to VP",
-       "time": "2026-12-29T13:31:34+00:00",
-       "mins": 4,
-       "outlets": 1,
        "new": false
       }
      ],
@@ -1422,9 +1432,7 @@
    ]
   }
  ],
- "kept": [
-  "🆕 New this week"
- ],
+ "kept": [],
  "tips": {
   "claude": {
    "tip": "Show, don't just tell: include a few examples of the output you want and Claude will match their format, tone and structure more reliably.",
@@ -1439,13 +1447,13 @@
   "date": "2026-12-31",
   "bullets": [
    "FCA warns UK consumers not to give AI agents bank logins (Daily Voice Of Asia)",
-   "Revolut and Monzo account for a quarter of UK bank fraud complaints (Financial Times)",
    "UK Watchdog Warns Against Giving AI Agents Bank Access (BeritaJejaring.co.id)",
+   "Revolut and Monzo account for a quarter of UK bank fraud complaints (Financial Times)",
    "EXPGY: Experian Joins MEDITECH Alliance Program (GuruFocus)",
    "Equifax credit score settlement deadline is here. Consumers may receive up to $280 (The Independent)"
   ],
   "by": "headlines",
-  "made": "2026-12-31T00:35+00:00"
+  "made": "2026-12-31T01:19+00:00"
  },
  "jokes": {
   "date": "2026-12-31",
