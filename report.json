@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2027-01-01T06:22+00:00",
+ "updated": "2027-01-01T08:15+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -97,7 +97,7 @@
        "source": "FCA",
        "summary": "The FCA has fined Equifax Limited (Equifax) £781,000 after it gave an unregulated overseas firm access to UK consumers’ data when it should not have had access. Equifax is a…",
        "time": "2026-12-18T11:27:00+00:00",
-       "outlets": 5,
+       "outlets": 3,
        "older": true,
        "new": false
       },
@@ -128,17 +128,6 @@
     {
      "items": [
       {
-       "title": "Lendable’s climate fund commits $5 million to Mufin Green Finance",
-       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNR3ozS0lWcWFzY0xVVVZRREVDc2RLSXJXcm55S0VsNVh4dmsySXdZQ3NVelVxSVN5S05Pc21XN2Rjckkxd0dfZWloZkFINVZfaXNqVDFDWlAwcVBfb3psVmt0YUxKZU9HNGgwN1VoUXRiOUZNakVnbi00ek9udXVYRWZsRU9LemxCV2t2ZHhNazlDaEsxMzFhQ2ViZEt5WTZqVTFZRmZGRVZ2QlZYUVE?oc=5",
-       "source": "pv magazine India",
-       "summary": "",
-       "time": "2026-12-18T08:00:00+00:00",
-       "outlets": 1,
-       "older": true,
-       "tag": "Zable (Lendable)",
-       "new": false
-      },
-      {
        "title": "Revolut and Monzo account for a quarter of UK bank fraud complaints",
        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSFJ0WVlHY05veUlDelNLcUZSQ3BOZzF0TlBUaWtlMWhWOTBTcmRDdU1oM0o0a2QwTTFERHkxRzNuQWQ0S0pfejNHQ3RSZTNhd2UyOGg0UFYwMERWLWhhZGZLbkNJZTJuOFo3SlNsV1JrT0NNSnFmVEI4bkJySW50RU1XMV8?oc=5",
        "source": "Financial Times",
@@ -159,7 +148,7 @@
        "new": false
       }
      ],
-     "note": "No news in the last 14 days for: Zopa, Abound, Fluro, 118 118 Money, Capital One UK, Upcredit, Carmoola, Funding Circle, Vanquis, NewDay, Intriva",
+     "note": "No news in the last 14 days for: Zopa, Zable (Lendable), Abound, Fluro, 118 118 Money, Capital One UK, Upcredit, Carmoola, Funding Circle, Vanquis, NewDay, Intriva",
      "name": "Lenders",
      "type": "companies"
     },
@@ -379,6 +368,20 @@
      ],
      "next": null,
      "standing": null,
+     "videos": [
+      {
+       "title": "Top 100 Onboards | 2026 Season | Qatar Airways",
+       "link": "https://www.youtube.com/watch?v=AEdL5zvVRm8",
+       "time": "2026-12-28T16:00:16+00:00",
+       "channel": "FORMULA 1"
+      }
+     ],
+     "video": {
+      "title": "Top 100 Onboards | 2026 Season | Qatar Airways",
+      "link": "https://www.youtube.com/watch?v=AEdL5zvVRm8",
+      "time": "2026-12-28T16:00:16+00:00",
+      "channel": "FORMULA 1"
+     },
      "name": "Formula 1",
      "type": "feed"
     },
@@ -417,6 +420,26 @@
      "last": {
       "text": "Last: Fulham 1–2 Arsenal (Lost)",
       "date": "2026-12-30"
+     },
+     "videos": [
+      {
+       "title": "Narrow Defeat At Cottage | Fulham 1-2 Arsenal | Premier League Highlights",
+       "link": "https://www.youtube.com/watch?v=Yq1hny_czE4",
+       "time": "2026-12-31T02:00:04+00:00",
+       "channel": "Fulham FC"
+      },
+      {
+       "title": "Defeat at the Cottage | Fulham 0-4 Brighton | Premier League Highlights",
+       "link": "https://www.youtube.com/watch?v=wVg7yKaaRjM",
+       "time": "2026-12-26T22:00:16+00:00",
+       "channel": "Fulham FC"
+      }
+     ],
+     "video": {
+      "title": "Narrow Defeat At Cottage | Fulham 1-2 Arsenal | Premier League Highlights",
+      "link": "https://www.youtube.com/watch?v=Yq1hny_czE4",
+      "time": "2026-12-31T02:00:04+00:00",
+      "channel": "Fulham FC"
      },
      "name": "Fulham (men's team)",
      "type": "feed"
@@ -1415,7 +1438,7 @@
    "Equifax credit score settlement deadline is here. Consumers may receive up to $280 (The Independent)"
   ],
   "by": "headlines",
-  "made": "2027-01-01T06:22+00:00"
+  "made": "2027-01-01T08:15+00:00"
  },
  "jokes": {
   "date": "2027-01-01",
