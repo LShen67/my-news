@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2027-01-01T03:51+00:00",
+ "updated": "2027-01-01T06:22+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -59,12 +59,12 @@
     {
      "items": [
       {
-       "title": "FCA warns UK consumers not to give AI agents bank logins",
-       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOX1pHN0pRQmJEenpUZ1BmdmRTX0VuUmlZWFZuZU5BaWc0dXFXajg1V091Ui1ESXBrM01hSmx3RmZQVzlBX3AyQzVya0tvaGlNMlRzSEo3Z0dWWWR5TFV6RkpOZUhZY0loRU1xZTNuYndQSUxOUzN3LWFkZk14SC02RnpmSVpMdEVLRUlLdjctZUhLQ0haOENv?oc=5",
-       "source": "Daily Voice Of Asia",
+       "title": "UK Regulator Warns Consumers Against Giving AI Agents Control Of Their Money",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdVVUZDRGS2hlekhuckhMSzFkWll6SGZPT29VWUk2aF9uYU9xd1BkX1h4UG1kZVV2OUk4R19CSW1mdFN4eXV2YUN0QVhoczlaR0dEbXF2YUp5aVpYOVVrS1p2dTN2QjYwcTNCZFByWHFMWk5YQmtKbEV3X01Sc2k3ZE02a3hnalNBY05DZFdMbE50cjd2YktJRFVEU1NBellBWW4xRlAwM1NQLTVxdTRJUm9qWQ?oc=5",
+       "source": "CU Today",
        "summary": "",
-       "time": "2026-12-29T18:02:36+00:00",
-       "outlets": 9,
+       "time": "2026-12-29T17:41:24+00:00",
+       "outlets": 7,
        "new": false
       },
       {
@@ -73,8 +73,27 @@
        "source": "IOL",
        "summary": "",
        "time": "2026-12-31T00:10:34+00:00",
-       "outlets": 13,
+       "outlets": 14,
        "new": false
+      },
+      {
+       "title": "Never give AI agents your bank login, FCA tells consumers",
+       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvV2k0MUExN0hPX0ZOUDNVYmwyWFl6bENYSGZzUzhiWmdzcmxlcml6c01Bem5vTEVuOE84dkd1SWQ0TWhQaTAxQkt0SXF0OGU2bElfZVdHMWt4Rk55Zkx4UWM3Q2VlLW9lNXRmbTZ1NWY?oc=5",
+       "source": "Business Matters",
+       "summary": "",
+       "time": "2026-12-29T13:30:00+00:00",
+       "outlets": 2,
+       "new": false
+      },
+      {
+       "title": "FCA warns UK consumers not to give AI agents bank logins",
+       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOX1pHN0pRQmJEenpUZ1BmdmRTX0VuUmlZWFZuZU5BaWc0dXFXajg1V091Ui1ESXBrM01hSmx3RmZQVzlBX3AyQzVya0tvaGlNMlRzSEo3Z0dWWWR5TFV6RkpOZUhZY0loRU1xZTNuYndQSUxOUzN3LWFkZk14SC02RnpmSVpMdEVLRUlLdjctZUhLQ0haOENv?oc=5",
+       "source": "Daily Voice Of Asia",
+       "summary": "",
+       "time": "2026-12-29T18:02:36+00:00",
+       "outlets": 9,
+       "new": false,
+       "earlier": true
       },
       {
        "title": "FCA urges consumers to stay in control, as 1 in 8 comfortable letting AI agents invest on their behalf",
@@ -83,7 +102,8 @@
        "summary": "One in 8 UK adults (12%) said they would be comfortable allowing a personal AI agent to invest on their behalf without approving every trade, when asked to imagine they had £100…",
        "time": "2026-12-29T10:00:00+00:00",
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "AI in lending & fintech",
@@ -132,7 +152,7 @@
        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNR3ozS0lWcWFzY0xVVVZRREVDc2RLSXJXcm55S0VsNVh4dmsySXdZQ3NVelVxSVN5S05Pc21XN2Rjckkxd0dfZWloZkFINVZfaXNqVDFDWlAwcVBfb3psVmt0YUxKZU9HNGgwN1VoUXRiOUZNakVnbi00ek9udXVYRWZsRU9LemxCV2t2ZHhNazlDaEsxMzFhQ2ViZEt5WTZqVTFZRmZGRVZ2QlZYUVE?oc=5",
        "source": "pv magazine India",
        "summary": "",
-       "time": "2026-12-18T08:46:51+00:00",
+       "time": "2026-12-18T08:00:00+00:00",
        "outlets": 1,
        "older": true,
        "tag": "Zable (Lendable)",
@@ -379,20 +399,6 @@
      ],
      "next": null,
      "standing": null,
-     "videos": [
-      {
-       "title": "Top 100 Onboards | 2026 Season | Qatar Airways",
-       "link": "https://www.youtube.com/watch?v=AEdL5zvVRm8",
-       "time": "2026-12-28T16:00:16+00:00",
-       "channel": "FORMULA 1"
-      }
-     ],
-     "video": {
-      "title": "Top 100 Onboards | 2026 Season | Qatar Airways",
-      "link": "https://www.youtube.com/watch?v=AEdL5zvVRm8",
-      "time": "2026-12-28T16:00:16+00:00",
-      "channel": "FORMULA 1"
-     },
      "name": "Formula 1",
      "type": "feed"
     },
@@ -431,26 +437,6 @@
      "last": {
       "text": "Last: Fulham 1–2 Arsenal (Lost)",
       "date": "2026-12-30"
-     },
-     "videos": [
-      {
-       "title": "Narrow Defeat At Cottage | Fulham 1-2 Arsenal | Premier League Highlights",
-       "link": "https://www.youtube.com/watch?v=Yq1hny_czE4",
-       "time": "2026-12-31T02:00:04+00:00",
-       "channel": "Fulham FC"
-      },
-      {
-       "title": "Defeat at the Cottage | Fulham 0-4 Brighton | Premier League Highlights",
-       "link": "https://www.youtube.com/watch?v=wVg7yKaaRjM",
-       "time": "2026-12-26T22:00:16+00:00",
-       "channel": "Fulham FC"
-      }
-     ],
-     "video": {
-      "title": "Narrow Defeat At Cottage | Fulham 1-2 Arsenal | Premier League Highlights",
-      "link": "https://www.youtube.com/watch?v=Yq1hny_czE4",
-      "time": "2026-12-31T02:00:04+00:00",
-      "channel": "Fulham FC"
      },
      "name": "Fulham (men's team)",
      "type": "feed"
@@ -1443,13 +1429,13 @@
   "date": "2027-01-01",
   "bullets": [
    "Experts warn against giving AI access to bank accounts (IOL)",
-   "FCA warns UK consumers not to give AI agents bank logins (Daily Voice Of Asia)",
+   "UK Regulator Warns Consumers Against Giving AI Agents Control Of Their Money (CU Today)",
    "Revolut and Monzo account for a quarter of UK bank fraud complaints (Financial Times)",
-   "Equifax credit score settlement deadline is here. Consumers may receive up to $280 (The Independent)",
-   "Red Bull details what caused Verstappen's mysterious issue in 2026 (Autosport)"
+   "Never give AI agents your bank login, FCA tells consumers (Business Matters)",
+   "Equifax credit score settlement deadline is here. Consumers may receive up to $280 (The Independent)"
   ],
   "by": "headlines",
-  "made": "2027-01-01T03:51+00:00"
+  "made": "2027-01-01T06:22+00:00"
  },
  "jokes": {
   "date": "2027-01-01",
