@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2027-01-01T20:31+00:00",
+ "updated": "2027-01-01T21:23+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -337,6 +337,15 @@
     {
      "items": [
       {
+       "title": "How winning the F1 title early affected Kimi Antonelli's focus",
+       "link": "https://www.motorsport.com/f1/news/how-winning-the-f1-title-early-affected-kimi-antonellis-focus/10885916/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+       "source": "Motorsport.com",
+       "summary": "Kimi Antonelli explained how wrapping up the Formula 1 world championship with four races to spare last season affected his concentration in the closing stages of the campaign.…",
+       "time": "2027-01-01T20:37:31+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
        "title": "Max Verstappen edges champion Kimi Antonelli to win F1 team bosses’ 2026 vote",
        "link": "https://www.motorsport.com/f1/news/max-verstappen-edges-champion-kimi-antonelli-to-win-f1-team-bosses-2026-vote-for-a-sixth-straight-y/10885565/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
        "source": "Motorsport.com",
@@ -353,15 +362,6 @@
        "time": "2027-01-01T09:12:13+00:00",
        "outlets": 2,
        "new": true
-      },
-      {
-       "title": "Red Bull details what caused Verstappen's mysterious issue in 2026",
-       "link": "https://www.autosport.com/f1/news/red-bull-details-what-caused-verstappens-mysterious-issue-in-2026/10885547/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-       "source": "Autosport",
-       "summary": "Aside from the difficulties associated with the much-discussed Formula 1 regulations, one topic repeatedly cropped up at Red Bull in 2026: car degradation. Max Verstappen spoke…",
-       "time": "2026-12-30T09:13:33+00:00",
-       "outlets": 2,
-       "new": false
       }
      ],
      "next": null,
@@ -1092,6 +1092,16 @@
        "new": false
       },
       {
+       "title": "10 Things I Told Amazonians on My Last Day",
+       "link": "https://levelupwithethanevans.substack.com/p/10-things-i-told-amazonians-on-my",
+       "source": "Level Up Newsletter",
+       "summary": "15 years of wins, failures, and calculated risks that took me from Senior Manager to VP",
+       "time": "2026-12-29T13:31:34+00:00",
+       "mins": 4,
+       "outlets": 1,
+       "new": false
+      },
+      {
        "title": "The Conversations Leaders Need to Keep Having in 2027",
        "link": "https://hbr.org/podcast/2026/12/the-conversations-leaders-need-to-keep-having-in-2027",
        "source": "HBR IdeaCast",
@@ -1100,16 +1110,6 @@
        "mins": 26,
        "outlets": 1,
        "pocketcasts": "https://pca.st/episode/df5c48ad-de7e-43c0-87c4-5901cda8dd3b",
-       "new": false
-      },
-      {
-       "title": "10 Things I Told Amazonians on My Last Day",
-       "link": "https://levelupwithethanevans.substack.com/p/10-things-i-told-amazonians-on-my",
-       "source": "Level Up Newsletter",
-       "summary": "15 years of wins, failures, and calculated risks that took me from Senior Manager to VP",
-       "time": "2026-12-29T13:31:34+00:00",
-       "mins": 4,
-       "outlets": 1,
        "new": false
       }
      ],
@@ -1413,9 +1413,7 @@
    ]
   }
  ],
- "kept": [
-  "🆕 New this week"
- ],
+ "kept": [],
  "tips": {
   "claude": {
    "tip": "Make your examples varied so Claude does not copy an accidental pattern, and wrap them in <example> tags so it can tell them apart from your instructions.",
@@ -1436,7 +1434,7 @@
    "Verstappen on the dream he shared with Mateschitz and why he may never drive for Ferrari (Autosport)"
   ],
   "by": "headlines",
-  "made": "2027-01-01T20:31+00:00"
+  "made": "2027-01-01T21:23+00:00"
  },
  "jokes": {
   "date": "2027-01-01",
