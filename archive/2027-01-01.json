@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2027-01-01T22:56+00:00",
+ "updated": "2027-01-01T23:50+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -268,14 +268,14 @@
     {
      "items": [
       {
-       "title": "Credit card debt gets its own day. Experian puts the saving at £14.2m",
-       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZmdpU1psbzFkRkxYa3JWUVJQSnduVG91ZmNSeExtdGh0ZFoyOGpFeFdzbjlzTzNEejA1Z3FwbjhKMHYwQW05LTAtcEdUeUhIYzFHam5zeEJIdkgtaF9RY0MzOWptUmVsaUNFUWxFSlpYUzZDbnBPNEc2NDNyLW5ianNjWTRHSDd0TTMyaTVn?oc=5",
-       "source": "PPC Land",
+       "title": "Experian: Outperformance, But My Concerns Are Far From Gone (OTCMKTS:EXPGY)",
+       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVXFtbHg2UG9qdk9KNEdqSVNvWUxnSWlzb2FJcDZiblZjWXJjT29YakhPRW1zSkpQTzZzMTlvb3lQc1YxTUVKdF9mb0tBQzAzR25jWFJoQ1hIcm5kRU5PU1J0TFpRdkd1ZDhZZU1SOXpmS0E2NHl1QkRsNUxoUV9YQWdSZ09ZNlB0WGd0VnFzZmxzb09TZDFlcno2REdaN0k?oc=5",
+       "source": "Seeking Alpha",
        "summary": "",
-       "time": "2026-12-27T20:56:51+00:00",
+       "time": "2026-12-28T22:09:39+00:00",
        "outlets": 1,
        "tag": "Experian",
-       "new": false
+       "new": true
       },
       {
        "title": "Compare the Market axing customer perks from January 16 with customers warned",
@@ -287,6 +287,17 @@
        "older": true,
        "tag": "Compare the Market",
        "new": false
+      },
+      {
+       "title": "Credit card debt gets its own day. Experian puts the saving at £14.2m",
+       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZmdpU1psbzFkRkxYa3JWUVJQSnduVG91ZmNSeExtdGh0ZFoyOGpFeFdzbjlzTzNEejA1Z3FwbjhKMHYwQW05LTAtcEdUeUhIYzFHam5zeEJIdkgtaF9RY0MzOWptUmVsaUNFUWxFSlpYUzZDbnBPNEc2NDNyLW5ianNjWTRHSDd0TTMyaTVn?oc=5",
+       "source": "PPC Land",
+       "summary": "",
+       "time": "2026-12-27T20:56:51+00:00",
+       "outlets": 1,
+       "tag": "Experian",
+       "new": false,
+       "earlier": true
       }
      ],
      "note": "No news in the last 14 days for: ClearScore, MONY Group",
@@ -301,17 +312,17 @@
        "source": "The Independent",
        "summary": "",
        "time": "2026-12-28T20:36:00+00:00",
-       "outlets": 4,
+       "outlets": 5,
        "new": false
       },
       {
-       "title": "Equifax credit score settlement deadline is here. Consumers may receive up to $280",
-       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTEdyYmR4ZTN5N0ZuMkMyUHRlOXdfMkw1VzBkOURtYXIweXpnaXBWMUR4UnNzcjlOMG1kZEo1NjkzcjBZZThNZWhGMEQ1NmFZOG1tT2ctUFF0LUwtZ3VIZ2c4ZUhYLU1OQUJsM0pROGxvMjQ3aWE0c3F6dHNMa2t3S2FGbmc0aE0xWndMU1lsdw?oc=5",
-       "source": "AOL.co.uk",
+       "title": "Mystery loan enquiries emerge after Equifax breach amid staff claims",
+       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUUh3dTlid05XNTZvNzVtQTFYY0M0aldNekFHR1RGT3hHclJTZ3VPZDg3dmdQQ0pfUy1aak93eldjOEFJSmtOWTBlelFNaWRtODluZTQxeDNxUEl0bEo3cWJYTmFHWURMWk05UHc0QldlQ09CRlRxSV96bnVzY19pbTZGXzNKUzhSMmRvRHpaZm5YNllsMTFhOWpyUnpteXVVS3MyRUtBS3lfVS1WSkc2aHJ5MDk?oc=5",
+       "source": "Daily Mail",
        "summary": "",
-       "time": "2026-12-28T23:25:14+00:00",
+       "time": "2026-12-31T03:34:00+00:00",
        "outlets": 1,
-       "new": false
+       "new": true
       },
       {
        "title": "Equifax never called the client. An outsider ran 61,386 credit searches",
@@ -323,13 +334,13 @@
        "new": false
       },
       {
-       "title": "Mystery loan enquiries emerge after Equifax breach amid staff claims",
-       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUUh3dTlid05XNTZvNzVtQTFYY0M0aldNekFHR1RGT3hHclJTZ3VPZDg3dmdQQ0pfUy1aak93eldjOEFJSmtOWTBlelFNaWRtODluZTQxeDNxUEl0bEo3cWJYTmFHWURMWk05UHc0QldlQ09CRlRxSV96bnVzY19pbTZGXzNKUzhSMmRvRHpaZm5YNllsMTFhOWpyUnpteXVVS3MyRUtBS3lfVS1WSkc2aHJ5MDk?oc=5",
-       "source": "Daily Mail",
+       "title": "Equifax credit score settlement deadline is here. Consumers may receive up to $280",
+       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTEdyYmR4ZTN5N0ZuMkMyUHRlOXdfMkw1VzBkOURtYXIweXpnaXBWMUR4UnNzcjlOMG1kZEo1NjkzcjBZZThNZWhGMEQ1NmFZOG1tT2ctUFF0LUwtZ3VIZ2c4ZUhYLU1OQUJsM0pROGxvMjQ3aWE0c3F6dHNMa2t3S2FGbmc0aE0xWndMU1lsdw?oc=5",
+       "source": "AOL.co.uk",
        "summary": "",
-       "time": "2026-12-31T03:34:00+00:00",
+       "time": "2026-12-28T23:25:14+00:00",
        "outlets": 1,
-       "new": true,
+       "new": false,
        "earlier": true
       },
       {
@@ -358,15 +369,6 @@
        "new": false
       },
       {
-       "title": "UK Financial Technology: How Open Banking Is Creating",
-       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQejRFVS00QjRPVGVWLWxORU5LSUM1MWtRZUw5dE5MYmttUkNTZW1LS0llMFg0c1ExbGxsVC1uUU40ZTBDeHljd2c2bHBKblhJMzFCakQwYk5tenhocC15MEVNOGtzTm1DRlF4Q0YtbHh0NXlINDl6ZEs2VGpfZ1RJRi1neHNxQnFta3lNZ3lFWjIzbDJranlXSlZxeVVtR3JNY3ZMUkdxaDR3NjBzSEUtdE9DQmlBVHFxZlY3cld1b2Qwb0d6cksyTEVSRjhkNWJyZkgwTzJKaEpHUQ?oc=5",
-       "source": "Business News This Week",
-       "summary": "",
-       "time": "2026-12-31T10:24:54+00:00",
-       "outlets": 1,
-       "new": false
-      },
-      {
        "title": "Insight: Since 2018, UK Open Banking has connected the data. In 2027, AI will unlock its value.",
        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQb1ZEc0g5aTFTYUMyNkE1S29FWk9IdXhyWlBscF9uS013NWtaaXMxaklpb0lMS1pfVEZ5UHVvM1pqenBkN2ZRRDU2NEpGNEt0UURjSEdWcDNMeUhnNFNrTWFfUV9kNmRjZEZhZUQ2TWk4U21WWm45RnZvSUZZN3Q2NUhLdWpJNElNNXc3OGJKY3V4aDdtZzl5Y3M4N3F0SVJZYjhmcUJnM3hqclJBcnNYNVhjVE9FNC0zal9hX1VCV3p4dEdFSExIVG4yaV8?oc=5",
        "source": "Open Banking Expo",
@@ -375,6 +377,16 @@
        "outlets": 1,
        "older": true,
        "new": false
+      },
+      {
+       "title": "UK Financial Technology: How Open Banking Is Creating",
+       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQejRFVS00QjRPVGVWLWxORU5LSUM1MWtRZUw5dE5MYmttUkNTZW1LS0llMFg0c1ExbGxsVC1uUU40ZTBDeHljd2c2bHBKblhJMzFCakQwYk5tenhocC15MEVNOGtzTm1DRlF4Q0YtbHh0NXlINDl6ZEs2VGpfZ1RJRi1neHNxQnFta3lNZ3lFWjIzbDJranlXSlZxeVVtR3JNY3ZMUkdxaDR3NjBzSEUtdE9DQmlBVHFxZlY3cld1b2Qwb0d6cksyTEVSRjhkNWJyZkgwTzJKaEpHUQ?oc=5",
+       "source": "Business News This Week",
+       "summary": "",
+       "time": "2026-12-31T10:24:54+00:00",
+       "outlets": 1,
+       "new": false,
+       "earlier": true
       },
       {
        "title": "Payment leaders in iGaming may be nearly 3x more sceptical about Pay by Bank as other sectors",
@@ -1566,7 +1578,7 @@
    "Verstappen on the dream he shared with Mateschitz and why he may never drive for Ferrari (Autosport)"
   ],
   "by": "headlines",
-  "made": "2027-01-01T22:56+00:00"
+  "made": "2027-01-01T23:50+00:00"
  },
  "jokes": {
   "date": "2027-01-01",
