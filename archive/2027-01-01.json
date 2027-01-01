@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2027-01-01T08:15+00:00",
+ "updated": "2027-01-01T09:57+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -59,12 +59,12 @@
     {
      "items": [
       {
-       "title": "UK Regulator Warns Consumers Against Giving AI Agents Control Of Their Money",
-       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdVVUZDRGS2hlekhuckhMSzFkWll6SGZPT29VWUk2aF9uYU9xd1BkX1h4UG1kZVV2OUk4R19CSW1mdFN4eXV2YUN0QVhoczlaR0dEbXF2YUp5aVpYOVVrS1p2dTN2QjYwcTNCZFByWHFMWk5YQmtKbEV3X01Sc2k3ZE02a3hnalNBY05DZFdMbE50cjd2YktJRFVEU1NBellBWW4xRlAwM1NQLTVxdTRJUm9qWQ?oc=5",
-       "source": "CU Today",
+       "title": "UK regulator warns consumers against sharing bank details with AI agents",
+       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9lVWwyWE4xTGszNWM0ZzN5NUx6OTYxNV9OcEUtRmRveXZIV1BiOFUxWXhoY3lCcnhuRktPbFRyOWZCbGdhZldjX1pZOE1YNEJYVkJoM3BfbW1RVVQ5WHBDSkJTVjdmZjA0anVUVWJqazZBNVBzckt1LXFmSUU0cGM?oc=5",
+       "source": "PRESS Insider",
        "summary": "",
-       "time": "2026-12-29T17:41:24+00:00",
-       "outlets": 7,
+       "time": "2026-12-29T13:20:00+00:00",
+       "outlets": 6,
        "new": false
       },
       {
@@ -72,7 +72,7 @@
        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ2FKTkNTb01RaHJERUg1Z3pLLXpBQXlQRlBUTzB5ZnZJMzhsQnR2SDlUZXRxM2JHNnNOal9YVVhLc0dQX3RfbW9uWFlEMndoM0FxZVJNRWdtVWIxejVsVHBSb013aWVfSTJvX0FFbWlsckVsRXoxdjN0bUVvUjQ1M0hsQ21iVTRVQ1JKa2xza2xYUjcxY0ZlQThQTExhbFBTMVBtTFZDTDRxT2JrSkVV?oc=5",
        "source": "IOL",
        "summary": "",
-       "time": "2026-12-31T00:10:34+00:00",
+       "time": "2027-01-01T05:28:51+00:00",
        "outlets": 14,
        "new": false
       },
@@ -84,6 +84,16 @@
        "time": "2026-12-29T13:30:00+00:00",
        "outlets": 2,
        "new": false
+      },
+      {
+       "title": "UK Regulator Warns Consumers Against Giving AI Agents Control Of Their Money",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdVVUZDRGS2hlekhuckhMSzFkWll6SGZPT29VWUk2aF9uYU9xd1BkX1h4UG1kZVV2OUk4R19CSW1mdFN4eXV2YUN0QVhoczlaR0dEbXF2YUp5aVpYOVVrS1p2dTN2QjYwcTNCZFByWHFMWk5YQmtKbEV3X01Sc2k3ZE02a3hnalNBY05DZFdMbE50cjd2YktJRFVEU1NBellBWW4xRlAwM1NQLTVxdTRJUm9qWQ?oc=5",
+       "source": "CU Today",
+       "summary": "",
+       "time": "2026-12-29T17:41:24+00:00",
+       "outlets": 7,
+       "new": false,
+       "earlier": true
       },
       {
        "title": "FCA warns UK consumers not to give AI agents bank logins",
@@ -244,21 +254,12 @@
     {
      "items": [
       {
-       "title": "Equifax credit score settlement deadline is here. Consumers may receive up to $280",
-       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORnNKeC1WaDhHN1BvZHpzQWV6MzV4cXBFU3RDc1ppSTZhRlhaTk0zbzhYa2RxWW5zZHlGTVdicU1nRm9VNGpmTzJqX2lQaG9pTmcxdGVjcDhnM20wY3FseWx0U291NmNFMmdNSHpRUl9qbHh1bWZpSEJYVWMycDVfaTBnd1FEdzNHMmY0Yg?oc=5",
-       "source": "The Independent",
-       "summary": "",
-       "time": "2026-12-28T18:46:00+00:00",
-       "outlets": 2,
-       "new": false
-      },
-      {
        "title": "Final hours to claim $280 payment from Equifax settlement",
        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWG44eHZ6Q18wcGctUVphWWhwM3JoeVhLQUl4LUNFd0JpRHFER3JETV9zMnl1Ulg1TTZSR2NWX05hb0xONWhxWV9rcXVDZkppNjlBR1Y2YkFsS3l2eDhWUHZTYWt3VXdXUlN3ZHJxQ01Xb21KZjdWalZYSk5QM0p4RDdCa2tVX2N6amYwaVJXLVRKdHV5S3N3SXptb1RVZw?oc=5",
        "source": "The Independent",
        "summary": "",
        "time": "2026-12-28T20:36:00+00:00",
-       "outlets": 1,
+       "outlets": 5,
        "new": false
       },
       {
@@ -269,6 +270,25 @@
        "time": "2026-12-30T10:57:25+00:00",
        "outlets": 1,
        "new": false
+      },
+      {
+       "title": "Experian CTO Rodrigo Rodrigues Gives Engineers a Bigger Role in Product Design",
+       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMllWMzJYd1lPYUNPT1dIalJjblFKVkVsQWZmRFNrMko1OUhDV19maS1qQXBGTEk3NTUtb0pRdXF1THdkTVB0Unl4aWRadjB2ZmE0NkdfWjNXVjFhZ0NOaXRGalFTd1czWkJCanNyb1dtU0NhQWl2UGRSVjNrUldybQ?oc=5",
+       "source": "Observer",
+       "summary": "",
+       "time": "2026-12-30T03:09:40+00:00",
+       "outlets": 1,
+       "new": false
+      },
+      {
+       "title": "Equifax credit score settlement deadline is here. Consumers may receive up to $280",
+       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORnNKeC1WaDhHN1BvZHpzQWV6MzV4cXBFU3RDc1ppSTZhRlhaTk0zbzhYa2RxWW5zZHlGTVdicU1nRm9VNGpmTzJqX2lQaG9pTmcxdGVjcDhnM20wY3FseWx0U291NmNFMmdNSHpRUl9qbHh1bWZpSEJYVWMycDVfaTBnd1FEdzNHMmY0Yg?oc=5",
+       "source": "The Independent",
+       "summary": "",
+       "time": "2026-12-28T18:46:00+00:00",
+       "outlets": 2,
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "Credit bureaus",
@@ -303,7 +323,8 @@
        "time": "2026-12-18T09:37:45+00:00",
        "outlets": 1,
        "older": true,
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "Open banking",
@@ -380,6 +401,15 @@
        "new": false
       },
       {
+       "title": "Verstappen on the dream he shared with Mateschitz and why he may never drive for Ferrari",
+       "link": "https://www.autosport.com/f1/news/the-dream-max-verstappen-shared-with-dietrich-mateschitz-and-why-he-may-never-drive-for-ferrari/10885820/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+       "source": "Autosport",
+       "summary": "While Max Verstappen seriously considered walking away from Formula 1 on several occasions during the opening months of 2026 – something he spoke openly about in an exclusive…",
+       "time": "2027-01-01T09:12:13+00:00",
+       "outlets": 2,
+       "new": true
+      },
+      {
        "title": "Red Bull details what caused Verstappen's mysterious issue in 2026",
        "link": "https://www.autosport.com/f1/news/red-bull-details-what-caused-verstappens-mysterious-issue-in-2026/10885547/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
        "source": "Autosport",
@@ -395,7 +425,8 @@
        "summary": "13 points separated Oscar Piastri and Lando Norris at the end of 2025’s title fight. Twelve months later, that margin exploded to 84 points - and on the Sky Sports F1 Show Season…",
        "time": "2026-12-26T17:48:12+00:00",
        "outlets": 1,
-       "new": false
+       "new": false,
+       "earlier": true
       }
      ],
      "next": null,
@@ -1126,6 +1157,16 @@
        "new": false
       },
       {
+       "title": "10 Things I Told Amazonians on My Last Day",
+       "link": "https://levelupwithethanevans.substack.com/p/10-things-i-told-amazonians-on-my",
+       "source": "Level Up Newsletter",
+       "summary": "15 years of wins, failures, and calculated risks that took me from Senior Manager to VP",
+       "time": "2026-12-29T13:31:34+00:00",
+       "mins": 4,
+       "outlets": 1,
+       "new": false
+      },
+      {
        "title": "The Conversations Leaders Need to Keep Having in 2027",
        "link": "https://hbr.org/podcast/2026/12/the-conversations-leaders-need-to-keep-having-in-2027",
        "source": "HBR IdeaCast",
@@ -1134,16 +1175,6 @@
        "mins": 26,
        "outlets": 1,
        "pocketcasts": "https://pca.st/episode/df5c48ad-de7e-43c0-87c4-5901cda8dd3b",
-       "new": false
-      },
-      {
-       "title": "10 Things I Told Amazonians on My Last Day",
-       "link": "https://levelupwithethanevans.substack.com/p/10-things-i-told-amazonians-on-my",
-       "source": "Level Up Newsletter",
-       "summary": "15 years of wins, failures, and calculated risks that took me from Senior Manager to VP",
-       "time": "2026-12-29T13:31:34+00:00",
-       "mins": 4,
-       "outlets": 1,
        "new": false
       }
      ],
@@ -1447,9 +1478,7 @@
    ]
   }
  ],
- "kept": [
-  "🆕 New this week"
- ],
+ "kept": [],
  "tips": {
   "claude": {
    "tip": "Make your examples varied so Claude does not copy an accidental pattern, and wrap them in <example> tags so it can tell them apart from your instructions.",
@@ -1464,13 +1493,13 @@
   "date": "2027-01-01",
   "bullets": [
    "Experts warn against giving AI access to bank accounts (IOL)",
-   "UK Regulator Warns Consumers Against Giving AI Agents Control Of Their Money (CU Today)",
+   "UK regulator warns consumers against sharing bank details with AI agents (PRESS Insider)",
    "Revolut and Monzo account for a quarter of UK bank fraud complaints (Financial Times)",
-   "Never give AI agents your bank login, FCA tells consumers (Business Matters)",
-   "Equifax credit score settlement deadline is here. Consumers may receive up to $280 (The Independent)"
+   "Final hours to claim $280 payment from Equifax settlement (The Independent)",
+   "Verstappen on the dream he shared with Mateschitz and why he may never drive for Ferrari (Autosport)"
   ],
   "by": "headlines",
-  "made": "2027-01-01T08:15+00:00"
+  "made": "2027-01-01T09:57+00:00"
  },
  "jokes": {
   "date": "2027-01-01",
