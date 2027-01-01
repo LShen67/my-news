@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2027-01-01T11:49+00:00",
+ "updated": "2027-01-01T13:08+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -59,12 +59,12 @@
     {
      "items": [
       {
-       "title": "UK regulator warns consumers against sharing bank details with AI agents",
-       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9lVWwyWE4xTGszNWM0ZzN5NUx6OTYxNV9OcEUtRmRveXZIV1BiOFUxWXhoY3lCcnhuRktPbFRyOWZCbGdhZldjX1pZOE1YNEJYVkJoM3BfbW1RVVQ5WHBDSkJTVjdmZjA0anVUVWJqazZBNVBzckt1LXFmSUU0cGM?oc=5",
-       "source": "PRESS Insider",
+       "title": "The FCA warns against sharing bank passwords with AI agents",
+       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNUthc0hndjBNZEtuSVktdVlMMnBESjJXcGJWUk5vdkdIZ1BHQmtDTVR4NHZDUUo0YkpPODlhZEdfMHB4eERQUXltZnBEUVRQc2hueE9OTldLVll6dVdmdFJTSW0xVE1TZVN2SDJNTVF1ZEp5enMwcmVnc203TG9DQjVQRGdfcGpwdGVacVFvbnFwV2FVbWZZcTZBT250QXFfY3JF?oc=5",
+       "source": "Foro3D",
        "summary": "",
-       "time": "2026-12-29T13:20:00+00:00",
-       "outlets": 6,
+       "time": "2026-12-31T21:30:09+00:00",
+       "outlets": 10,
        "new": false
       },
       {
@@ -73,16 +73,16 @@
        "source": "IOL",
        "summary": "",
        "time": "2027-01-01T05:28:51+00:00",
-       "outlets": 14,
+       "outlets": 15,
        "new": false
       },
       {
-       "title": "Never give AI agents your bank login, FCA tells consumers",
-       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvV2k0MUExN0hPX0ZOUDNVYmwyWFl6bENYSGZzUzhiWmdzcmxlcml6c01Bem5vTEVuOE84dkd1SWQ0TWhQaTAxQkt0SXF0OGU2bElfZVdHMWt4Rk55Zkx4UWM3Q2VlLW9lNXRmbTZ1NWY?oc=5",
-       "source": "Business Matters",
-       "summary": "",
-       "time": "2026-12-29T13:30:00+00:00",
-       "outlets": 2,
+       "title": "FCA urges consumers to stay in control, as 1 in 8 comfortable letting AI agents invest on their behalf",
+       "link": "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf",
+       "source": "FCA",
+       "summary": "One in 8 UK adults (12%) said they would be comfortable allowing a personal AI agent to invest on their behalf without approving every trade, when asked to imagine they had £100…",
+       "time": "2026-12-29T10:00:00+00:00",
+       "outlets": 1,
        "new": false
       }
      ],
@@ -1422,13 +1422,13 @@
   "date": "2027-01-01",
   "bullets": [
    "Experts warn against giving AI access to bank accounts (IOL)",
-   "UK regulator warns consumers against sharing bank details with AI agents (PRESS Insider)",
+   "The FCA warns against sharing bank passwords with AI agents (Foro3D)",
    "Revolut and Monzo account for a quarter of UK bank fraud complaints (Financial Times)",
    "Final hours to claim $280 payment from Equifax settlement (The Independent)",
    "Verstappen on the dream he shared with Mateschitz and why he may never drive for Ferrari (Autosport)"
   ],
   "by": "headlines",
-  "made": "2027-01-01T11:49+00:00"
+  "made": "2027-01-01T13:08+00:00"
  },
  "jokes": {
   "date": "2027-01-01",
