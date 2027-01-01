@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2027-01-01T02:13+00:00",
+ "updated": "2027-01-01T02:43+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -64,7 +64,7 @@
        "source": "Daily Voice Of Asia",
        "summary": "",
        "time": "2026-12-29T18:02:36+00:00",
-       "outlets": 10,
+       "outlets": 9,
        "new": false
       },
       {
@@ -307,8 +307,7 @@
        "value": 4.0,
        "prev": 3.75,
        "when": "since 5 Nov 2026",
-       "link": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate",
-       "kept": "2027-01-01"
+       "link": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
       },
       {
        "name": "Consumer credit growth",
@@ -1450,7 +1449,7 @@
    "Red Bull details what caused Verstappen's mysterious issue in 2026 (Autosport)"
   ],
   "by": "headlines",
-  "made": "2027-01-01T02:13+00:00"
+  "made": "2027-01-01T02:43+00:00"
  },
  "jokes": {
   "date": "2027-01-01",
