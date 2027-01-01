@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2027-01-01T00:53+00:00",
+ "updated": "2027-01-01T01:40+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -863,56 +863,56 @@
        "date": "2026-12-09"
       },
       {
-       "title": "Claude Code Review, explained",
-       "link": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
-       "kind": "",
-       "source": "Claude on YouTube · Building with Claude",
        "date": "2026-12-10",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
+       "source": "Claude on YouTube · Building with Claude",
+       "title": "Claude Code Review, explained",
        "video": true,
        "views": 724977
       },
       {
-       "title": "Hill climbing with Claude Code",
-       "link": "https://www.youtube.com/watch?v=rjI-Xieb9v8",
-       "kind": "",
-       "source": "Claude on YouTube · Building with Claude",
        "date": "2026-12-15",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=rjI-Xieb9v8",
+       "source": "Claude on YouTube · Building with Claude",
+       "title": "Hill climbing with Claude Code",
        "video": true,
        "views": 506887
       },
       {
-       "title": "Everything new in Claude this month",
-       "link": "https://www.youtube.com/watch?v=KM40iaIkzPY",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-12-19",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=KM40iaIkzPY",
+       "source": "Claude on YouTube",
+       "title": "Everything new in Claude this month",
        "video": true,
        "views": 325878
       },
       {
-       "title": "Introducing Claude Conjectures",
-       "link": "https://www.youtube.com/watch?v=1tyywaRhWck",
-       "kind": "",
-       "source": "Anthropic on YouTube",
        "date": "2026-12-17",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=1tyywaRhWck",
+       "source": "Anthropic on YouTube",
+       "title": "Introducing Claude Conjectures",
        "video": true,
        "views": 307126
       },
       {
-       "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
-       "link": "https://www.youtube.com/watch?v=hSEQpCT99fA",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-12-21",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=hSEQpCT99fA",
+       "source": "Claude on YouTube",
+       "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
        "video": true,
        "views": 266819
       },
       {
-       "title": "Preserving Japanese woodworking with Claude",
-       "link": "https://www.youtube.com/watch?v=zr6kxzhLTU0",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-12-30",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=zr6kxzhLTU0",
+       "source": "Claude on YouTube",
+       "title": "Preserving Japanese woodworking with Claude",
        "video": true,
        "views": 31463
       }
@@ -1105,6 +1105,16 @@
        "new": false
       },
       {
+       "title": "10 Things I Told Amazonians on My Last Day",
+       "link": "https://levelupwithethanevans.substack.com/p/10-things-i-told-amazonians-on-my",
+       "source": "Level Up Newsletter",
+       "summary": "15 years of wins, failures, and calculated risks that took me from Senior Manager to VP",
+       "time": "2026-12-29T13:31:34+00:00",
+       "mins": 4,
+       "outlets": 1,
+       "new": false
+      },
+      {
        "title": "The Conversations Leaders Need to Keep Having in 2027",
        "link": "https://hbr.org/podcast/2026/12/the-conversations-leaders-need-to-keep-having-in-2027",
        "source": "HBR IdeaCast",
@@ -1113,16 +1123,6 @@
        "mins": 26,
        "outlets": 1,
        "pocketcasts": "https://pca.st/episode/df5c48ad-de7e-43c0-87c4-5901cda8dd3b",
-       "new": false
-      },
-      {
-       "title": "10 Things I Told Amazonians on My Last Day",
-       "link": "https://levelupwithethanevans.substack.com/p/10-things-i-told-amazonians-on-my",
-       "source": "Level Up Newsletter",
-       "summary": "15 years of wins, failures, and calculated risks that took me from Senior Manager to VP",
-       "time": "2026-12-29T13:31:34+00:00",
-       "mins": 4,
-       "outlets": 1,
        "new": false
       }
      ],
@@ -1426,9 +1426,7 @@
    ]
   }
  ],
- "kept": [
-  "🆕 New this week"
- ],
+ "kept": [],
  "tips": {
   "claude": {
    "tip": "Make your examples varied so Claude does not copy an accidental pattern, and wrap them in <example> tags so it can tell them apart from your instructions.",
@@ -1449,7 +1447,7 @@
    "Red Bull details what caused Verstappen's mysterious issue in 2026 (Autosport)"
   ],
   "by": "headlines",
-  "made": "2027-01-01T00:53+00:00"
+  "made": "2027-01-01T01:40+00:00"
  },
  "jokes": {
   "date": "2027-01-01",
