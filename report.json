@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2027-01-01T15:58+00:00",
+ "updated": "2027-01-01T16:56+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -64,7 +64,7 @@
        "source": "Foro3D",
        "summary": "",
        "time": "2026-12-31T21:30:09+00:00",
-       "outlets": 10,
+       "outlets": 9,
        "new": false
       },
       {
@@ -112,11 +112,11 @@
        "new": false
       },
       {
-       "title": "FCA secures court order to shut down Beauforce Corporation Limited",
-       "link": "https://www.fca.org.uk/news/news-stories/fca-secures-court-order-shut-down-beauforce-corporation-limited",
-       "source": "FCA",
-       "summary": "We applied to the Court to shut down Beauforce Corporation Limited (Beauforce) following evidence that it had continued providing debt management services despite restrictions put…",
-       "time": "2026-12-18T16:19:00+00:00",
+       "title": "Judge finds no statutory time limit for unfair lending claims",
+       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ2VvVG9ZM1J5X3BZS2xQbEJRMUMxWkU3Mm1ZU01EU29DcC1Bd3RmcHp5ZV93dHFTNzU2aXdKYmhjVS1MMlVJSDlGbGRqel9zbGlOVk1ZeU1MU0xPLWJqVjB1X2x3QzJqcDlJUDE5ekttS1NJZFNtNHBod1BjaFNoQmNRSGIwMllOSnI0Ug?oc=5",
+       "source": "ICLG",
+       "summary": "",
+       "time": "2026-12-23T11:23:20+00:00",
        "outlets": 1,
        "older": true,
        "new": false
@@ -217,8 +217,17 @@
        "source": "The Independent",
        "summary": "",
        "time": "2026-12-28T20:36:00+00:00",
-       "outlets": 5,
+       "outlets": 4,
        "new": false
+      },
+      {
+       "title": "Mystery loan enquiries emerge after Equifax breach amid staff claims",
+       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUUh3dTlid05XNTZvNzVtQTFYY0M0aldNekFHR1RGT3hHclJTZ3VPZDg3dmdQQ0pfUy1aak93eldjOEFJSmtOWTBlelFNaWRtODluZTQxeDNxUEl0bEo3cWJYTmFHWURMWk05UHc0QldlQ09CRlRxSV96bnVzY19pbTZGXzNKUzhSMmRvRHpaZm5YNllsMTFhOWpyUnpteXVVS3MyRUtBS3lfVS1WSkc2aHJ5MDk?oc=5",
+       "source": "Daily Mail",
+       "summary": "",
+       "time": "2026-12-31T03:34:00+00:00",
+       "outlets": 1,
+       "new": true
       },
       {
        "title": "Equifax never called the client. An outsider ran 61,386 credit searches",
@@ -228,15 +237,6 @@
        "time": "2026-12-30T10:57:25+00:00",
        "outlets": 1,
        "new": false
-      },
-      {
-       "title": "Experian CTO Rodrigo Rodrigues Gives Engineers a Bigger Role in Product Design",
-       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMllWMzJYd1lPYUNPT1dIalJjblFKVkVsQWZmRFNrMko1OUhDV19maS1qQXBGTEk3NTUtb0pRdXF1THdkTVB0Unl4aWRadjB2ZmE0NkdfWjNXVjFhZ0NOaXRGalFTd1czWkJCanNyb1dtU0NhQWl2UGRSVjNrUldybQ?oc=5",
-       "source": "Observer",
-       "summary": "",
-       "time": "2026-12-30T03:09:40+00:00",
-       "outlets": 1,
-       "new": false
       }
      ],
      "name": "Credit bureaus",
@@ -244,6 +244,15 @@
     },
     {
      "items": [
+      {
+       "title": "iGaming payment leaders more sceptical of Pay by Bank than peers",
+       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQa1AtZkpiM2tJTTh0eVFuZTlrbTQwWnlGRzlValJtUGJYb2FVYThVdVVQNU5fNTVjdHh4U09YWlhSTjdlMjdMXzM4Q1E4YS0wRUt5WmJHdm9xNDY4YVZXbjN3bXgwNG9BbWZ6UlRxZ2ZrSW1qYU95dkpQaWFqdDEtTnk3YWk4ZWNadmNpVkFVRldEbXNmNGt4eG9R?oc=5",
+       "source": "The Fintech Times",
+       "summary": "",
+       "time": "2027-01-01T10:17:02+00:00",
+       "outlets": 1,
+       "new": false
+      },
       {
        "title": "UK Financial Technology: How Open Banking Is Creating",
        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQejRFVS00QjRPVGVWLWxORU5LSUM1MWtRZUw5dE5MYmttUkNTZW1LS0llMFg0c1ExbGxsVC1uUU40ZTBDeHljd2c2bHBKblhJMzFCakQwYk5tenhocC15MEVNOGtzTm1DRlF4Q0YtbHh0NXlINDl6ZEs2VGpfZ1RJRi1neHNxQnFta3lNZ3lFWjIzbDJranlXSlZxeVVtR3JNY3ZMUkdxaDR3NjBzSEUtdE9DQmlBVHFxZlY3cld1b2Qwb0d6cksyTEVSRjhkNWJyZkgwTzJKaEpHUQ?oc=5",
@@ -1428,7 +1437,7 @@
    "Verstappen on the dream he shared with Mateschitz and why he may never drive for Ferrari (Autosport)"
   ],
   "by": "headlines",
-  "made": "2027-01-01T15:58+00:00"
+  "made": "2027-01-01T16:56+00:00"
  },
  "jokes": {
   "date": "2027-01-01",
