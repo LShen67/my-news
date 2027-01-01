@@ -1,5 +1,5 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "conf": "{\"name\": \"\\ud83d\\udcac Morgan Housel\", \"new_days\": 7, \"type\": \"housel\"}|v2",
  "authors": {
   "https://collabfund.com/blog/valuable-things-compound/": "Ted Lamade",
@@ -25,14 +25,14 @@
  "block": {
   "quotes": [
    {
-    "text": "Optimists and pessimists don’t respond to the information they see as much as they do an interpretation of what they want to see.",
-    "post": "A Few Little Ideas And Short Stories",
-    "link": "https://collabfund.com/blog/a-few-little-ideas/",
-    "date": "2024-08-06",
+    "text": "Small ideas mixing and compounding into big ones – that’s what really drives the world.",
+    "post": "Compounding Optimism",
+    "link": "https://collabfund.com/blog/compounding-optimism/",
+    "date": "2023-06-13",
     "new": false
    }
   ],
-  "checked": "2026-12-31",
+  "checked": "2027-01-01",
   "total": 35
  },
  "failed": ""

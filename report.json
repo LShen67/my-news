@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2026-12-31T23:43+00:00",
+ "updated": "2027-01-01T00:53+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -92,15 +92,6 @@
     {
      "items": [
       {
-       "title": "Cost of living increases debt concerns",
-       "link": "https://www.bbc.co.uk/news/articles/cwkgg05kpddmo?at_medium=RSS&at_campaign=rss",
-       "source": "BBC News",
-       "summary": "One charity says it is expecting \"record numbers of clients coming to register for help\".",
-       "time": "2026-12-29T06:28:44+00:00",
-       "outlets": 1,
-       "new": false
-      },
-      {
        "title": "FCA fines Equifax £781,000 over failures to protect consumer credit data",
        "link": "https://www.fca.org.uk/news/press-releases/fca-fines-equifax-failures-protect-consumer-credit-data",
        "source": "FCA",
@@ -116,6 +107,16 @@
        "source": "FCA",
        "summary": "The FCA is investigating Own Gold Global Limited, which has been offering loan note investments. A loan note or mini-bond usually involves lending money to a company for a set…",
        "time": "2026-12-23T10:11:00+00:00",
+       "outlets": 1,
+       "older": true,
+       "new": false
+      },
+      {
+       "title": "Minutes of the Money Market Committee meeting – December 2026",
+       "link": "https://www.bankofengland.co.uk/minutes/2026/money-markets-committee-minutes-december-2026",
+       "source": "Bank of England",
+       "summary": "The Money Markets Committee is a forum for market participants and authorities to discuss the UK unsecured deposits and funding market and securities lending and repo markets.",
+       "time": "2026-12-21T12:38:39+00:00",
        "outlets": 1,
        "older": true,
        "new": false
@@ -261,7 +262,7 @@
        "summary": "",
        "time": "2026-12-31T10:24:54+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
       },
       {
        "title": "Insight: Since 2018, UK Open Banking has connected the data. In 2027, AI will unlock its value.",
@@ -377,13 +378,7 @@
       }
      ],
      "next": null,
-     "standing": {
-      "text": "Drivers' standings after round 23: 1. Antonelli 442 · 2. Verstappen 341 · 3. Russell 294"
-     },
-     "last": {
-      "text": "Last race: Abu Dhabi Grand Prix – 1. Verstappen 2. Piastri 3. Antonelli",
-      "date": "2026-12-06"
-     },
+     "standing": null,
      "videos": [
       {
        "title": "Top 100 Onboards | 2026 Season | Qatar Airways",
@@ -410,7 +405,7 @@
        "summary": "York City loanee goalkeeper Alfie McNally is recalled by his parent club Fulham.",
        "time": "2026-12-31T08:56:08+00:00",
        "outlets": 1,
-       "new": true
+       "new": false
       },
       {
        "title": "Tzolis seals comeback as scattergun Arsenal edge out battling Fulham",
@@ -463,14 +458,14 @@
     {
      "quotes": [
       {
-       "text": "Optimists and pessimists don’t respond to the information they see as much as they do an interpretation of what they want to see.",
-       "post": "A Few Little Ideas And Short Stories",
-       "link": "https://collabfund.com/blog/a-few-little-ideas/",
-       "date": "2024-08-06",
+       "text": "Small ideas mixing and compounding into big ones – that’s what really drives the world.",
+       "post": "Compounding Optimism",
+       "link": "https://collabfund.com/blog/compounding-optimism/",
+       "date": "2023-06-13",
        "new": false
       }
      ],
-     "checked": "2026-12-31",
+     "checked": "2027-01-01",
      "total": 35,
      "name": "💬 Morgan Housel",
      "type": "housel"
@@ -868,62 +863,62 @@
        "date": "2026-12-09"
       },
       {
-       "date": "2026-12-10",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
-       "source": "Claude on YouTube · Building with Claude",
        "title": "Claude Code Review, explained",
-       "video": true,
-       "views": 723741
-      },
-      {
-       "date": "2026-12-15",
+       "link": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
        "kind": "",
-       "link": "https://www.youtube.com/watch?v=rjI-Xieb9v8",
        "source": "Claude on YouTube · Building with Claude",
+       "date": "2026-12-10",
+       "video": true,
+       "views": 724977
+      },
+      {
        "title": "Hill climbing with Claude Code",
+       "link": "https://www.youtube.com/watch?v=rjI-Xieb9v8",
+       "kind": "",
+       "source": "Claude on YouTube · Building with Claude",
+       "date": "2026-12-15",
        "video": true,
-       "views": 505520
+       "views": 506887
       },
       {
-       "date": "2026-12-19",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=KM40iaIkzPY",
-       "source": "Claude on YouTube",
        "title": "Everything new in Claude this month",
+       "link": "https://www.youtube.com/watch?v=KM40iaIkzPY",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-12-19",
        "video": true,
-       "views": 322712
+       "views": 325878
       },
       {
-       "date": "2026-12-17",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=1tyywaRhWck",
-       "source": "Anthropic on YouTube",
        "title": "Introducing Claude Conjectures",
+       "link": "https://www.youtube.com/watch?v=1tyywaRhWck",
+       "kind": "",
+       "source": "Anthropic on YouTube",
+       "date": "2026-12-17",
        "video": true,
-       "views": 304991
+       "views": 307126
       },
       {
-       "date": "2026-12-21",
-       "kind": "",
-       "link": "https://www.youtube.com/watch?v=hSEQpCT99fA",
-       "source": "Claude on YouTube",
        "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+       "link": "https://www.youtube.com/watch?v=hSEQpCT99fA",
+       "kind": "",
+       "source": "Claude on YouTube",
+       "date": "2026-12-21",
        "video": true,
-       "views": 238936
+       "views": 266819
       },
       {
-       "date": "2026-12-16",
+       "title": "Preserving Japanese woodworking with Claude",
+       "link": "https://www.youtube.com/watch?v=zr6kxzhLTU0",
        "kind": "",
-       "link": "https://www.youtube.com/watch?v=0vH2F5fSEbI",
        "source": "Claude on YouTube",
-       "title": "A day with Claude Duet",
+       "date": "2026-12-30",
        "video": true,
-       "views": 25009
+       "views": 31463
       }
      ],
      "show": 6,
-     "checked": "2026-12-31",
+     "checked": "2027-01-01",
      "name": "New to try",
      "type": "learn_new",
      "tab": "New"
@@ -1436,16 +1431,16 @@
  ],
  "tips": {
   "claude": {
-   "tip": "Show, don't just tell: include a few examples of the output you want and Claude will match their format, tone and structure more reliably.",
+   "tip": "Make your examples varied so Claude does not copy an accidental pattern, and wrap them in <example> tags so it can tell them apart from your instructions.",
    "source": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices#use-examples-effectively"
   },
   "ai": {
-   "tip": "Don't mistake confidence for accuracy. OpenAI notes its models may express high confidence even when an answer is wrong.",
+   "tip": "Check every reference an AI gives you. Chatbots can fabricate quotes, studies and citations to sources that do not exist.",
    "source": "https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth"
   }
  },
  "briefing": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "bullets": [
    "Experts warn against giving AI access to bank accounts (IOL)",
    "FCA warns UK consumers not to give AI agents bank logins (Daily Voice Of Asia)",
@@ -1454,128 +1449,128 @@
    "Red Bull details what caused Verstappen's mysterious issue in 2026 (Autosport)"
   ],
   "by": "headlines",
-  "made": "2026-12-31T23:43+00:00"
+  "made": "2027-01-01T00:53+00:00"
  },
  "jokes": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "list": [
    {
-    "text": "I'm looking for the girl next door type. I'm just gonna keep moving house till I find her.",
-    "by": "Lew Fitz",
-    "year": 2017,
+    "text": "I’ve decided to sell my hoover... well, it was just collecting dust.",
+    "by": "Tim Vine",
+    "year": 2014,
     "lang": "en"
    },
    {
-    "text": "I think love is like central heating. You turn it on before guests arrive and pretend it’s like this all the time.",
-    "by": "Laura Lexx",
-    "year": 2018,
-    "lang": "en"
-   },
-   {
-    "text": "I can't even be bothered to be apathetic these days.",
-    "by": "Will Duggan",
-    "year": 2022,
-    "lang": "en"
-   },
-   {
-    "text": "A cowboy asked me if I could help him round up 18 cows. I said, ‘Yes, of course. That’s 20 cows.",
-    "by": "Lambert",
-    "year": 2019,
-    "lang": "en"
-   },
-   {
-    "text": "I'm sure wherever my dad is he's looking down on us. He's not dead, just very condescending.",
-    "by": "Jack Whitehall",
+    "text": "I was watching the London Marathon and saw one runner dressed as a chicken and another runner dressed as an egg. I thought: 'This could be interesting'",
+    "by": "Paddy Lennox",
     "year": 2009,
     "lang": "en"
    },
    {
-    "text": "My dad has suggested that I register for a donor card. He's a man after my own heart.",
-    "by": "Masai Graham",
-    "year": 2016,
+    "text": "Ate horse at a restaurant once – wasn't great. Starter was all right, but the mane was dreadful.",
+    "by": "Alex Kitson",
+    "year": 2024,
     "lang": "en"
    },
    {
-    "text": "I wonder how many chameleons snuck onto the Ark.",
-    "by": "Adam Hess",
+    "text": "Whenever someone says, 'I don't believe in coincidences.' I say, 'Oh my God, me neither!'",
+    "by": "Alasdair Beckett-King",
     "year": 2017,
     "lang": "en"
    },
    {
-    "text": "I’m not being condescending. I’m too busy thinking about far more important things you wouldn’t understand.",
+    "text": "I was playing chess with my friend and he said, 'Let's make this interesting'. So we stopped playing chess.",
+    "by": "Matt Kirshen",
+    "year": 2011,
+    "lang": "en"
+   },
+   {
+    "text": "I keep randomly shouting out ‘broccoli’ and ‘cauliflower’ – I think I might have florets.",
+    "by": "Olaf Falafel",
+    "year": 2019,
+    "lang": "en"
+   },
+   {
+    "text": "Swimming is good for you, especially if you’re drowning. Not only do you get a cardiovascular workout, but you also don’t die.",
     "by": "Jimmy Carr",
     "year": null,
     "lang": "en"
    },
    {
-    "text": "Red sky at night. Shepherd's delight. Blue sky at night. Day.",
-    "by": "Tom Parry",
-    "year": 2015,
+    "text": "I remember thinking, as I taped a piranha to my boomerang, this could come back to bite me.",
+    "by": "Olaf Falafel",
+    "year": 2026,
     "lang": "en"
    },
    {
-    "text": "I was raised as an only child, which really annoyed my sister.",
-    "by": "Will Marsh",
-    "year": 2012,
+    "text": "I'm an extremely emotionally needy non-binary person: my pronouns are 'there there'.",
+    "by": "Sarah Keyworth",
+    "year": 2024,
     "lang": "en"
    },
    {
-    "text": "I started dating a zookeeper, but it turned out he was a cheetah.",
-    "by": "Lorna Rose Treen",
-    "year": 2023,
+    "text": "When someone close to you dies, move seats.",
+    "by": "Jimmy Carr",
+    "year": null,
     "lang": "en"
    },
    {
-    "text": "I hate funerals – I'm not a mourning person.",
-    "by": "Will Mars",
-    "year": 2022,
-    "lang": "en"
-   },
-   {
-    "text": "A thesaurus is great. There’s no other word for it.",
-    "by": "Ross Smith",
-    "year": 2019,
-    "lang": "en"
-   },
-   {
-    "text": "You know you're working class when your TV is bigger than your book case.",
-    "by": "Rob Beckett",
-    "year": 2012,
-    "lang": "en"
-   },
-   {
-    "text": "Drive-Thru McDonalds was more expensive than I thought... once you've hired the car..",
-    "by": "Tim Key",
-    "year": 2011,
-    "lang": "en"
-   },
-   {
-    "text": "I used to live hand to mouth. Do you know what changed my life? Cutlery.",
-    "by": "Tim Vine",
-    "year": 2022,
-    "lang": "en"
-   },
-   {
-    "text": "I went to a Pretenders gig. It was a tribute act.",
-    "by": "Tim Vine",
+    "text": "As a vegan, I think people who sell meat are disgusting; but apparently people who sell fruit and veg are grocer.",
+    "by": "Adele Cliff",
     "year": 2017,
     "lang": "en"
    },
    {
-    "text": "After learning six hours of basic semaphore, I was flagging.",
-    "by": "Richard Pulsford",
+    "text": "I’ve got an Eton-themed Advent calendar, where all the doors are opened for me by my dad’s contacts.",
+    "by": "Ivo Graham",
     "year": 2019,
     "lang": "en"
    },
    {
-    "text": "The world is a dangerous place; only yesterday I went into Boots and punched someone in the face.",
-    "by": "Jeremy Limb",
+    "text": "Hedgehogs - why can't they just share the hedge.",
+    "by": "Dan Antopolski",
+    "year": 2009,
+    "lang": "en"
+   },
+   {
+    "text": "I have two boys, 5 and 6. We're no good at naming things in our house.",
+    "by": "Ed Byrne",
+    "year": 2017,
+    "lang": "en"
+   },
+   {
+    "text": "My dad is Irish and my mum is Iranian, which meant that we spent most of our family holidays in Customs.",
+    "by": "Patrick Monahan",
     "year": 2004,
     "lang": "en"
    },
    {
-    "text": "If you’re being chased by a police dog, try not to go through a tunnel, then on to a little seesaw, then jump through a hoop of fire. They’re trained for that.",
-    "by": "Milton Jones",
+    "text": "Boxers don’t have sex before a fight. Do you know why that is? They don’t fancy each other.",
+    "by": "Jimmy Carr",
+    "year": null,
+    "lang": "en"
+   },
+   {
+    "text": "I sailed through my driving test. That's why I failed it.",
+    "by": "Arthur Smith",
+    "year": 2024,
+    "lang": "en"
+   },
+   {
+    "text": "I've been reading the news about there being a civil war in Madagascar. Well, I've seen it six times and there isn't.",
+    "by": "Dan Antopolski",
+    "year": 2009,
+    "lang": "en"
+   },
+   {
+    "text": "I heard a rumour that Cadbury is bringing out an oriental chocolate bar. Could be a Chinese Wispa.",
+    "by": "Rob Auton",
+    "year": 2013,
+    "lang": "en"
+   },
+   {
+    "text": "I was walking the streets of Glasgow the other week and I saw this sign: “This door is alarmed.” I said to myself: “How do you think I feel?”",
+    "by": "Arnold Brown",
     "year": 2004,
     "lang": "en"
    }
