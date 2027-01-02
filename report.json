@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2027-01-02T03:33+00:00",
+ "updated": "2027-01-02T05:56+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -126,14 +126,14 @@
     {
      "items": [
       {
-       "title": "Revolut and Monzo account for a quarter of UK bank fraud complaints",
-       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSFJ0WVlHY05veUlDelNLcUZSQ3BOZzF0TlBUaWtlMWhWOTBTcmRDdU1oM0o0a2QwTTFERHkxRzNuQWQ0S0pfejNHQ3RSZTNhd2UyOGg0UFYwMERWLWhhZGZLbkNJZTJuOFo3SlNsV1JrT0NNSnFmVEI4bkJySW50RU1XMV8?oc=5",
-       "source": "Financial Times",
+       "title": "How does the Monzo savings challenge 2027 work? 1p a day or a flat £1.83; join by 31 January for draws",
+       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMjN0ZEk2dWUzVk1XQW14aXZKRzF2RFFyMzdZdnVzbXNmTE9KTzNCRXVHbnloODY5TjRsYzRNc1ZnZ1c2a2JUcGFneGVNZUpFamFiaXVBZmdyblp5Tk43TjR5TjNoMjZMUEwxcjVpODVBVjh3MDlVSXRyZGdNbjZuVGRGU20zRVZnQnl6S2RtWE1sTnN2NV9VN25Qd1luelZQaThwNVNDcVpadDJPaGdKY3pEdjNYUENhZVUxdXItYw?oc=5",
+       "source": "Nacionale",
        "summary": "",
-       "time": "2026-12-26T05:05:15+00:00",
-       "outlets": 5,
+       "time": "2027-01-01T14:59:12+00:00",
+       "outlets": 7,
        "tag": "Monzo",
-       "new": false
+       "new": true
       },
       {
        "title": "Revolut Wants A Slice Of Britain’s Credit Card Market, Where High-Street Banks Still Own The Balances",
@@ -394,20 +394,6 @@
      "last": {
       "text": "Last: Fulham 1–2 Arsenal (Lost)",
       "date": "2026-12-30"
-     },
-     "videos": [
-      {
-       "title": "Narrow Defeat At Cottage | Fulham 1-2 Arsenal | Premier League Highlights",
-       "link": "https://www.youtube.com/watch?v=Yq1hny_czE4",
-       "time": "2026-12-31T02:00:04+00:00",
-       "channel": "Fulham FC"
-      }
-     ],
-     "video": {
-      "title": "Narrow Defeat At Cottage | Fulham 1-2 Arsenal | Premier League Highlights",
-      "link": "https://www.youtube.com/watch?v=Yq1hny_czE4",
-      "time": "2026-12-31T02:00:04+00:00",
-      "channel": "Fulham FC"
      },
      "name": "Fulham (men's team)",
      "type": "feed"
@@ -1401,12 +1387,12 @@
   "bullets": [
    "Experts warn against giving AI access to bank accounts (IOL)",
    "The FCA warns against sharing bank passwords with AI agents (Foro3D)",
-   "Revolut and Monzo account for a quarter of UK bank fraud complaints (Financial Times)",
+   "How does the Monzo savings challenge 2027 work? 1p a day or a flat £1.83; join by 31 January for draws (Nacionale)",
    "Final hours to claim $280 payment from Equifax settlement (The Independent)",
    "Verstappen on the dream he shared with Mateschitz and why he may never drive for Ferrari (Autosport)"
   ],
   "by": "headlines",
-  "made": "2027-01-02T03:33+00:00"
+  "made": "2027-01-02T05:56+00:00"
  },
  "jokes": {
   "date": "2027-01-02",
