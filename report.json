@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2027-01-02T16:58+00:00",
+ "updated": "2027-01-02T17:31+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -373,22 +373,22 @@
     {
      "items": [
       {
-       "title": "Ten-man Forest beat Fulham to heap pressure on Arbeloa LIVE!",
-       "link": "https://www.skysports.com/football/nottingham-forest-vs-fulham/live/559632",
-       "source": "Sky Sports",
-       "summary": "",
-       "time": "2027-01-02T13:30:00+00:00",
+       "title": "Nottingham Forest hold off Fulham despite having Liam Delap sent off",
+       "link": "https://www.theguardian.com/football/2027/jan/02/nottingham-forest-fulham-premier-league-match-report",
+       "source": "The Guardian",
+       "summary": "Nottingham Forest 1-0 Fulham (Williams 73) Defeat piles pressure on Álvaro Arbeloa Neco Williams’ second-half winner clinched Nottingham Forest’s home win against Fulham and…",
+       "time": "2027-01-02T17:29:53+00:00",
        "outlets": 1,
        "new": true
       },
       {
-       "title": "York loanee goalkeeper McNally recalled by Fulham",
-       "link": "https://www.bbc.co.uk/sport/football/articles/crp334vp8021o?at_medium=RSS&at_campaign=rss",
-       "source": "BBC Sport",
-       "summary": "York City loanee goalkeeper Alfie McNally is recalled by his parent club Fulham.",
-       "time": "2026-12-31T08:56:08+00:00",
+       "title": "Forest heap misery on Fulham despite Delap red card",
+       "link": "https://www.skysports.com/football/nottingham-forest-vs-fulham/report/559632",
+       "source": "Sky Sports",
+       "summary": "Nottingham Forest beat Fulham 1-0 through Neco Williams’ goal and even Liam Delap’s red card offered no reprieve for the beleaguered Alvaro Arbeloa.",
+       "time": "2027-01-02T17:00:00+00:00",
        "outlets": 1,
-       "new": false
+       "new": true
       }
      ],
      "next": {
@@ -408,6 +408,12 @@
      },
      "videos": [
       {
+       "title": "Cottagers winless run extends to 11 📉 | Nottingham Forest 1-0 Fulham | Premier League Highlights",
+       "link": "https://www.youtube.com/watch?v=jOXDiA37KYQ",
+       "time": "2027-01-02T17:27:29+00:00",
+       "channel": "Sky Sports Premier League"
+      },
+      {
        "title": "Narrow Defeat At Cottage | Fulham 1-2 Arsenal | Premier League Highlights",
        "link": "https://www.youtube.com/watch?v=Yq1hny_czE4",
        "time": "2026-12-31T02:00:04+00:00",
@@ -415,10 +421,10 @@
       }
      ],
      "video": {
-      "title": "Narrow Defeat At Cottage | Fulham 1-2 Arsenal | Premier League Highlights",
-      "link": "https://www.youtube.com/watch?v=Yq1hny_czE4",
-      "time": "2026-12-31T02:00:04+00:00",
-      "channel": "Fulham FC"
+      "title": "Cottagers winless run extends to 11 📉 | Nottingham Forest 1-0 Fulham | Premier League Highlights",
+      "link": "https://www.youtube.com/watch?v=jOXDiA37KYQ",
+      "time": "2027-01-02T17:27:29+00:00",
+      "channel": "Sky Sports Premier League"
      },
      "name": "Fulham (men's team)",
      "type": "feed"
@@ -1073,6 +1079,16 @@
        "new": false
       },
       {
+       "title": "10 Things I Told Amazonians on My Last Day",
+       "link": "https://levelupwithethanevans.substack.com/p/10-things-i-told-amazonians-on-my",
+       "source": "Level Up Newsletter",
+       "summary": "15 years of wins, failures, and calculated risks that took me from Senior Manager to VP",
+       "time": "2026-12-29T13:31:34+00:00",
+       "mins": 4,
+       "outlets": 1,
+       "new": false
+      },
+      {
        "title": "The Conversations Leaders Need to Keep Having in 2027",
        "link": "https://hbr.org/podcast/2026/12/the-conversations-leaders-need-to-keep-having-in-2027",
        "source": "HBR IdeaCast",
@@ -1081,16 +1097,6 @@
        "mins": 26,
        "outlets": 1,
        "pocketcasts": "https://pca.st/episode/df5c48ad-de7e-43c0-87c4-5901cda8dd3b",
-       "new": false
-      },
-      {
-       "title": "10 Things I Told Amazonians on My Last Day",
-       "link": "https://levelupwithethanevans.substack.com/p/10-things-i-told-amazonians-on-my",
-       "source": "Level Up Newsletter",
-       "summary": "15 years of wins, failures, and calculated risks that took me from Senior Manager to VP",
-       "time": "2026-12-29T13:31:34+00:00",
-       "mins": 4,
-       "outlets": 1,
        "new": false
       }
      ],
@@ -1394,9 +1400,7 @@
    ]
   }
  ],
- "kept": [
-  "🆕 New this week"
- ],
+ "kept": [],
  "tips": {
   "claude": {
    "tip": "When a prompt mixes instructions, background and pasted text, wrap each part in its own tag, such as <instructions> and <document>, so nothing gets muddled.",
@@ -1417,7 +1421,7 @@
    "After 'urgent call' to banks on AI threats, RBI 'hiring notification'; says: RBI is gearing up to meet th (The Times of India)"
   ],
   "by": "headlines",
-  "made": "2027-01-02T16:58+00:00"
+  "made": "2027-01-02T17:31+00:00"
  },
  "jokes": {
   "date": "2027-01-02",
