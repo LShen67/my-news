@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2027-01-02T15:53+00:00",
+ "updated": "2027-01-02T16:58+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -68,15 +68,6 @@
        "new": false
       },
       {
-       "title": "Never give AI agents your bank login, FCA tells consumers",
-       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvV2k0MUExN0hPX0ZOUDNVYmwyWFl6bENYSGZzUzhiWmdzcmxlcml6c01Bem5vTEVuOE84dkd1SWQ0TWhQaTAxQkt0SXF0OGU2bElfZVdHMWt4Rk55Zkx4UWM3Q2VlLW9lNXRmbTZ1NWY?oc=5",
-       "source": "Business Matters",
-       "summary": "",
-       "time": "2026-12-29T13:30:00+00:00",
-       "outlets": 2,
-       "new": false
-      },
-      {
        "title": "FCA urges consumers to stay in control, as 1 in 8 comfortable letting AI agents invest on their behalf",
        "link": "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf",
        "source": "FCA",
@@ -84,6 +75,25 @@
        "time": "2026-12-29T10:00:00+00:00",
        "outlets": 1,
        "new": false
+      },
+      {
+       "title": "After 'urgent call' to banks on AI threats, RBI 'hiring notification'; says: RBI is gearing up to meet th",
+       "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNWk5wZjVLNDczb1lyMmt3cmhlaUo2NkxaV0lsdC03V2tvbjIzcWVLZDNXUjE3VEZhckVzNk1UYUxrVXJwaG1lWUN3ZWhNcmVpRXdfWFEwRTh0NmVIdUxGQmxzQWw0REpPV21KQmFWWGFEYklMQkZyZFRhZUduZVFOX3FEZ0FxNzZzTk5RMjNoSEUwbl9QMl9xZEFpOWpyX0d3SEdyYWFhcUtfbGNyeWZ2SUs1bXZoUk95a3llYkZpdXJ0NGdkbjNUZXU0Z01TOU0yOC14STkyMXgtM3YxOUczZUlhaTJEYTBhMnl6X085WFk4R2FsNlViN1FqckZ0akU2aUE1YThPM1JBMGQyd1dQcXdKei1EN2ZjcHpHNHlhUURFMmxnMW1Dc0o0cEhyMVXSAbQCQVVfeXFMUF9QOFBDdnE0dGNQVlhqaHFaZGFZREo2NnRqNkpzSHZlako0dGtzVFNhZGJibzlLV1c0Mk52QTVONWUtUjdfTFVydEREakpDT1NyS1ZlOGtZcldRSkhKZHlFSnhVSy03aTFLaEl0cDlyZV9vRndSRkQ3bU5GNGdnRE9fU3FCSHc2ZmlQYnoxLUFXNnFOR1YzQW91ekwxVFVfMENXWlo3SGxZeHhxMXRObVh4cUE1QzI0RzFmbmlLblkyNnVjaHM4b3Y2Ulg4cURYbWZDY19DcmtJakpFbVNqcVIyUmRxaFlzNEZ0Si1CUjBpbWc4MTFpaWUxNFIyNlZ1MTRPdHd5c21SMFBST25XbTZKX1l1eU96d1M4U25NUml5OTBiazZIdWZ4cXRHT0dfbEw5UXo?oc=5",
+       "source": "The Times of India",
+       "summary": "",
+       "time": "2027-01-02T09:00:00+00:00",
+       "outlets": 1,
+       "new": true
+      },
+      {
+       "title": "Never give AI agents your bank login, FCA tells consumers",
+       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvV2k0MUExN0hPX0ZOUDNVYmwyWFl6bENYSGZzUzhiWmdzcmxlcml6c01Bem5vTEVuOE84dkd1SWQ0TWhQaTAxQkt0SXF0OGU2bElfZVdHMWt4Rk55Zkx4UWM3Q2VlLW9lNXRmbTZ1NWY?oc=5",
+       "source": "Business Matters",
+       "summary": "",
+       "time": "2026-12-29T13:30:00+00:00",
+       "outlets": 2,
+       "new": false,
+       "earlier": true
       },
       {
        "title": "The FCA warns against sharing bank passwords with AI agents",
@@ -470,7 +480,7 @@
     {
      "items": [
       {
-       "title": "Jesus hits woodwork with header as Forest chase opener against Fulham LIVE!",
+       "title": "Ten-man Forest beat Fulham to heap pressure on Arbeloa LIVE!",
        "link": "https://www.skysports.com/football/nottingham-forest-vs-fulham/live/559632",
        "source": "Sky Sports",
        "summary": "",
@@ -1520,11 +1530,11 @@
    "UK financial watchdog warns against sharing banking details with AI agents amid security concerns (EdexLive)",
    "Monzo Saving Challenge 2027: New Rules and £250K Prize (jeevanutsahnews.in)",
    "Final hours to claim $280 payment from Equifax settlement (The Independent)",
-   "Never give AI agents your bank login, FCA tells consumers (Business Matters)",
-   "Verstappen on the dream he shared with Mateschitz and why he may never drive for Ferrari (Autosport)"
+   "Verstappen on the dream he shared with Mateschitz and why he may never drive for Ferrari (Autosport)",
+   "After 'urgent call' to banks on AI threats, RBI 'hiring notification'; says: RBI is gearing up to meet th (The Times of India)"
   ],
   "by": "headlines",
-  "made": "2027-01-02T15:53+00:00"
+  "made": "2027-01-02T16:58+00:00"
  },
  "jokes": {
   "date": "2027-01-02",
