@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01",
+ "checked": "2027-01-02",
  "failed": [],
  "seen": {
   "https://academy.claude.com/courses/ai-capabilities-and-limitations": {
@@ -592,7 +592,7 @@
   }
  },
  "sig": "aab1088940e1",
- "tried": "2027-01-01T00:53:18.349383+00:00",
+ "tried": "2027-01-02T00:53:30.249275+00:00",
  "videos": [
   {
    "date": "2026-12-15",
@@ -601,7 +601,7 @@
    "source": "Claude on YouTube · Building with Claude",
    "title": "Hill climbing with Claude Code",
    "video": true,
-   "views": 506887
+   "views": 508365
   },
   {
    "date": "2026-12-10",
@@ -610,7 +610,7 @@
    "source": "Claude on YouTube · Building with Claude",
    "title": "Claude Code Review, explained",
    "video": true,
-   "views": 724977
+   "views": 726084
   },
   {
    "date": "2026-12-30",
@@ -619,7 +619,7 @@
    "source": "Claude on YouTube",
    "title": "Preserving Japanese woodworking with Claude",
    "video": true,
-   "views": 31463
+   "views": 43668
   },
   {
    "date": "2026-12-28",
@@ -628,7 +628,7 @@
    "source": "Claude on YouTube",
    "title": "Finding a new dwarf planet with Claude",
    "video": true,
-   "views": 12689
+   "views": 14186
   },
   {
    "date": "2026-12-21",
@@ -637,7 +637,7 @@
    "source": "Claude on YouTube",
    "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
    "video": true,
-   "views": 266819
+   "views": 293984
   },
   {
    "date": "2026-12-19",
@@ -646,7 +646,7 @@
    "source": "Claude on YouTube",
    "title": "Everything new in Claude this month",
    "video": true,
-   "views": 325878
+   "views": 328426
   },
   {
    "date": "2026-12-16",
@@ -655,7 +655,7 @@
    "source": "Claude on YouTube",
    "title": "A day with Claude Duet",
    "video": true,
-   "views": 25203
+   "views": 25394
   },
   {
    "date": "2026-12-15",
@@ -664,7 +664,7 @@
    "source": "Claude on YouTube",
    "title": "Hill climbing with Claude Code",
    "video": true,
-   "views": 506887
+   "views": 508353
   },
   {
    "date": "2026-12-17",
@@ -673,7 +673,7 @@
    "source": "Anthropic on YouTube",
    "title": "Introducing Claude Conjectures",
    "video": true,
-   "views": 307126
+   "views": 308946
   }
  ]
 }

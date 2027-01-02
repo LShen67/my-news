@@ -1,5 +1,5 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "conf": "{\"name\": \"\\ud83d\\udcac Morgan Housel\", \"new_days\": 7, \"type\": \"housel\"}|v2",
  "authors": {
   "https://collabfund.com/blog/valuable-things-compound/": "Ted Lamade",
@@ -25,14 +25,14 @@
  "block": {
   "quotes": [
    {
-    "text": "Small ideas mixing and compounding into big ones – that’s what really drives the world.",
-    "post": "Compounding Optimism",
-    "link": "https://collabfund.com/blog/compounding-optimism/",
-    "date": "2023-06-13",
+    "text": "Rather than using money to build a life, your life is built around money.",
+    "post": "The Art and Science of Spending Money",
+    "link": "https://collabfund.com/blog/the-art-and-science-of-spending-money/",
+    "date": "2023-01-12",
     "new": false
    }
   ],
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "total": 35
  },
  "failed": ""
