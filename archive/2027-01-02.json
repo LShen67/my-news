@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2027-01-02T00:53+00:00",
+ "updated": "2027-01-02T01:38+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -835,56 +835,56 @@
        "date": "2026-12-09"
       },
       {
-       "title": "Claude Code Review, explained",
-       "link": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
-       "kind": "",
-       "source": "Claude on YouTube · Building with Claude",
        "date": "2026-12-10",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
+       "source": "Claude on YouTube · Building with Claude",
+       "title": "Claude Code Review, explained",
        "video": true,
        "views": 726084
       },
       {
-       "title": "Hill climbing with Claude Code",
-       "link": "https://www.youtube.com/watch?v=rjI-Xieb9v8",
-       "kind": "",
-       "source": "Claude on YouTube · Building with Claude",
        "date": "2026-12-15",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=rjI-Xieb9v8",
+       "source": "Claude on YouTube · Building with Claude",
+       "title": "Hill climbing with Claude Code",
        "video": true,
        "views": 508365
       },
       {
-       "title": "Everything new in Claude this month",
-       "link": "https://www.youtube.com/watch?v=KM40iaIkzPY",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-12-19",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=KM40iaIkzPY",
+       "source": "Claude on YouTube",
+       "title": "Everything new in Claude this month",
        "video": true,
        "views": 328426
       },
       {
-       "title": "Introducing Claude Conjectures",
-       "link": "https://www.youtube.com/watch?v=1tyywaRhWck",
-       "kind": "",
-       "source": "Anthropic on YouTube",
        "date": "2026-12-17",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=1tyywaRhWck",
+       "source": "Anthropic on YouTube",
+       "title": "Introducing Claude Conjectures",
        "video": true,
        "views": 308946
       },
       {
-       "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
-       "link": "https://www.youtube.com/watch?v=hSEQpCT99fA",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-12-21",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=hSEQpCT99fA",
+       "source": "Claude on YouTube",
+       "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
        "video": true,
        "views": 293984
       },
       {
-       "title": "Preserving Japanese woodworking with Claude",
-       "link": "https://www.youtube.com/watch?v=zr6kxzhLTU0",
-       "kind": "",
-       "source": "Claude on YouTube",
        "date": "2026-12-30",
+       "kind": "",
+       "link": "https://www.youtube.com/watch?v=zr6kxzhLTU0",
+       "source": "Claude on YouTube",
+       "title": "Preserving Japanese woodworking with Claude",
        "video": true,
        "views": 43668
       }
@@ -1421,7 +1421,7 @@
    "Verstappen on the dream he shared with Mateschitz and why he may never drive for Ferrari (Autosport)"
   ],
   "by": "headlines",
-  "made": "2027-01-02T00:53+00:00"
+  "made": "2027-01-02T01:38+00:00"
  },
  "jokes": {
   "date": "2027-01-02",
