@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2027-01-02T02:42+00:00",
+ "updated": "2027-01-02T03:33+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -64,7 +64,7 @@
        "source": "Foro3D",
        "summary": "",
        "time": "2026-12-31T21:30:09+00:00",
-       "outlets": 9,
+       "outlets": 10,
        "new": false
       },
       {
@@ -101,21 +101,20 @@
        "new": false
       },
       {
+       "title": "Equifax never called the client. An outsider ran 61,386 credit searches",
+       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaVBoekhoc0hxNkl5dzhWSGNwTS1vMC1YdGxmbG51TENGNU1KRnVsaWdUQUFxSV9RbVdJMUJUUmM3VUZmUW9ndTVUeFVPVlF2bm5jQktsZmN1YkI4eGt3SC1Cay11U19aaHhla2lhRW9kTHBMWTA1TnNuOUlrczUyNE9rbEI5UC04U3BCVEZWTXNndw?oc=5",
+       "source": "PPC Land",
+       "summary": "",
+       "time": "2026-12-30T10:57:25+00:00",
+       "outlets": 1,
+       "new": false
+      },
+      {
        "title": "FCA opens investigation into Own Gold Global Limited",
        "link": "https://www.fca.org.uk/news/press-releases/fca-opens-investigation-own-gold-global-limited",
        "source": "FCA",
        "summary": "The FCA is investigating Own Gold Global Limited, which has been offering loan note investments. A loan note or mini-bond usually involves lending money to a company for a set…",
        "time": "2026-12-23T10:11:00+00:00",
-       "outlets": 1,
-       "older": true,
-       "new": false
-      },
-      {
-       "title": "Minutes of the Money Market Committee meeting – December 2026",
-       "link": "https://www.bankofengland.co.uk/minutes/2026/money-markets-committee-minutes-december-2026",
-       "source": "Bank of England",
-       "summary": "The Money Markets Committee is a forum for market participants and authorities to discuss the UK unsecured deposits and funding market and securities lending and repo markets.",
-       "time": "2026-12-21T12:38:39+00:00",
        "outlets": 1,
        "older": true,
        "new": false
@@ -183,11 +182,11 @@
     {
      "items": [
       {
-       "title": "Experian: Outperformance, But My Concerns Are Far From Gone (OTCMKTS:EXPGY)",
-       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVXFtbHg2UG9qdk9KNEdqSVNvWUxnSWlzb2FJcDZiblZjWXJjT29YakhPRW1zSkpQTzZzMTlvb3lQc1YxTUVKdF9mb0tBQzAzR25jWFJoQ1hIcm5kRU5PU1J0TFpRdkd1ZDhZZU1SOXpmS0E2NHl1QkRsNUxoUV9YQWdSZ09ZNlB0WGd0VnFzZmxzb09TZDFlcno2REdaN0k?oc=5",
-       "source": "Seeking Alpha",
+       "title": "When is Balance Transfer Day? Experian expects £36.5m of credit card debt to be moved on 4 January",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWldfME1KeHE4U1JFMFF2ajVkT0dYcXVyeTR6aHJSSTczQ2ZnRkRLTkNXWUJZdTQwcVZpWWp6QU5tZFpGak5SX2ZOa0l2QUd2Ty1ZZEg5T2pocGxvSmJWa0htWTJaSUhtMDNCNmozenZVcVltRnl1emstdlVWbTNaUXZPbnBZMVNsckxvRFVrZ056bWZtb21PRDhuci1YUUZqcFcyb3VHbkpGakU2Tk1NdzRMSQ?oc=5",
+       "source": "Nacionale",
        "summary": "",
-       "time": "2026-12-28T22:09:39+00:00",
+       "time": "2026-12-27T14:23:17+00:00",
        "outlets": 1,
        "tag": "Experian",
        "new": false
@@ -216,7 +215,7 @@
        "source": "The Independent",
        "summary": "",
        "time": "2026-12-28T20:36:00+00:00",
-       "outlets": 5,
+       "outlets": 4,
        "new": false
       },
       {
@@ -229,11 +228,11 @@
        "new": false
       },
       {
-       "title": "Equifax never called the client. An outsider ran 61,386 credit searches",
-       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaVBoekhoc0hxNkl5dzhWSGNwTS1vMC1YdGxmbG51TENGNU1KRnVsaWdUQUFxSV9RbVdJMUJUUmM3VUZmUW9ndTVUeFVPVlF2bm5jQktsZmN1YkI4eGt3SC1Cay11U19aaHhla2lhRW9kTHBMWTA1TnNuOUlrczUyNE9rbEI5UC04U3BCVEZWTXNndw?oc=5",
-       "source": "PPC Land",
+       "title": "Experian CTO Rodrigo Rodrigues Gives Engineers a Bigger Role in Product Design",
+       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMllWMzJYd1lPYUNPT1dIalJjblFKVkVsQWZmRFNrMko1OUhDV19maS1qQXBGTEk3NTUtb0pRdXF1THdkTVB0Unl4aWRadjB2ZmE0NkdfWjNXVjFhZ0NOaXRGalFTd1czWkJCanNyb1dtU0NhQWl2UGRSVjNrUldybQ?oc=5",
+       "source": "Observer",
        "summary": "",
-       "time": "2026-12-30T10:57:25+00:00",
+       "time": "2026-12-30T03:09:40+00:00",
        "outlets": 1,
        "new": false
       }
@@ -357,20 +356,6 @@
      ],
      "next": null,
      "standing": null,
-     "videos": [
-      {
-       "title": "Top 100 Onboards | 2026 Season | Qatar Airways",
-       "link": "https://www.youtube.com/watch?v=AEdL5zvVRm8",
-       "time": "2026-12-28T16:00:16+00:00",
-       "channel": "FORMULA 1"
-      }
-     ],
-     "video": {
-      "title": "Top 100 Onboards | 2026 Season | Qatar Airways",
-      "link": "https://www.youtube.com/watch?v=AEdL5zvVRm8",
-      "time": "2026-12-28T16:00:16+00:00",
-      "channel": "FORMULA 1"
-     },
      "name": "Formula 1",
      "type": "feed"
     },
@@ -1421,7 +1406,7 @@
    "Verstappen on the dream he shared with Mateschitz and why he may never drive for Ferrari (Autosport)"
   ],
   "by": "headlines",
-  "made": "2027-01-02T02:42+00:00"
+  "made": "2027-01-02T03:33+00:00"
  },
  "jokes": {
   "date": "2027-01-02",
