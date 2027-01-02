@@ -1,6 +1,6 @@
 {
  "title": "News",
- "updated": "2027-01-02T06:22+00:00",
+ "updated": "2027-01-02T07:44+00:00",
  "sections": [
   {
    "name": "1. Health",
@@ -64,16 +64,16 @@
        "source": "Foro3D",
        "summary": "",
        "time": "2026-12-31T21:30:09+00:00",
-       "outlets": 10,
+       "outlets": 19,
        "new": false
       },
       {
-       "title": "Experts warn against giving AI access to bank accounts",
-       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ2FKTkNTb01RaHJERUg1Z3pLLXpBQXlQRlBUTzB5ZnZJMzhsQnR2SDlUZXRxM2JHNnNOal9YVVhLc0dQX3RfbW9uWFlEMndoM0FxZVJNRWdtVWIxejVsVHBSb013aWVfSTJvX0FFbWlsckVsRXoxdjN0bUVvUjQ1M0hsQ21iVTRVQ1JKa2xza2xYUjcxY0ZlQThQTExhbFBTMVBtTFZDTDRxT2JrSkVV?oc=5",
-       "source": "IOL",
+       "title": "Never give AI agents your bank login, FCA tells consumers",
+       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvV2k0MUExN0hPX0ZOUDNVYmwyWFl6bENYSGZzUzhiWmdzcmxlcml6c01Bem5vTEVuOE84dkd1SWQ0TWhQaTAxQkt0SXF0OGU2bElfZVdHMWt4Rk55Zkx4UWM3Q2VlLW9lNXRmbTZ1NWY?oc=5",
+       "source": "Business Matters",
        "summary": "",
-       "time": "2027-01-01T05:28:51+00:00",
-       "outlets": 15,
+       "time": "2026-12-29T13:30:00+00:00",
+       "outlets": 2,
        "new": false
       },
       {
@@ -84,6 +84,16 @@
        "time": "2026-12-29T10:00:00+00:00",
        "outlets": 1,
        "new": false
+      },
+      {
+       "title": "Experts warn against giving AI access to bank accounts",
+       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ2FKTkNTb01RaHJERUg1Z3pLLXpBQXlQRlBUTzB5ZnZJMzhsQnR2SDlUZXRxM2JHNnNOal9YVVhLc0dQX3RfbW9uWFlEMndoM0FxZVJNRWdtVWIxejVsVHBSb013aWVfSTJvX0FFbWlsckVsRXoxdjN0bUVvUjQ1M0hsQ21iVTRVQ1JKa2xza2xYUjcxY0ZlQThQTExhbFBTMVBtTFZDTDRxT2JrSkVV?oc=5",
+       "source": "IOL",
+       "summary": "",
+       "time": "2027-01-01T05:28:51+00:00",
+       "outlets": 15,
+       "new": false,
+       "earlier": true
       }
      ],
      "name": "AI in lending & fintech",
@@ -137,11 +147,11 @@
     {
      "items": [
       {
-       "title": "How does the Monzo savings challenge 2027 work? 1p a day or a flat £1.83; join by 31 January for draws",
-       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMjN0ZEk2dWUzVk1XQW14aXZKRzF2RFFyMzdZdnVzbXNmTE9KTzNCRXVHbnloODY5TjRsYzRNc1ZnZ1c2a2JUcGFneGVNZUpFamFiaXVBZmdyblp5Tk43TjR5TjNoMjZMUEwxcjVpODVBVjh3MDlVSXRyZGdNbjZuVGRGU20zRVZnQnl6S2RtWE1sTnN2NV9VN25Qd1luelZQaThwNVNDcVpadDJPaGdKY3pEdjNYUENhZVUxdXItYw?oc=5",
-       "source": "Nacionale",
+       "title": "Monzo Saving Challenge 2027: New Rules and £250K Prize | Jeevan Utsah News",
+       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQN0hJZk5aOEctWHFRQ1VWVHNlM0l0NDhMX2E2cHgwS0ROZW4zR2otbFZEanJKa0pXNXdLNW9FaWFXS1M1Z2JlbEc0bkY0ZlRtTUh6cUV5d1VwMGh2aWR1TmxhamxxdHJaVGk5NGl4UTVUN2Y1dmNDZk50TWdWNjRFU2JpT3dtUENfVlE?oc=5",
+       "source": "jeevanutsahnews.in",
        "summary": "",
-       "time": "2027-01-01T14:59:12+00:00",
+       "time": "2027-01-02T06:04:24+00:00",
        "outlets": 7,
        "tag": "Monzo",
        "new": true
@@ -155,6 +165,17 @@
        "outlets": 1,
        "tag": "Revolut",
        "new": false
+      },
+      {
+       "title": "How does the Monzo savings challenge 2027 work? 1p a day or a flat £1.83; join by 31 January for draws",
+       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMjN0ZEk2dWUzVk1XQW14aXZKRzF2RFFyMzdZdnVzbXNmTE9KTzNCRXVHbnloODY5TjRsYzRNc1ZnZ1c2a2JUcGFneGVNZUpFamFiaXVBZmdyblp5Tk43TjR5TjNoMjZMUEwxcjVpODVBVjh3MDlVSXRyZGdNbjZuVGRGU20zRVZnQnl6S2RtWE1sTnN2NV9VN25Qd1luelZQaThwNVNDcVpadDJPaGdKY3pEdjNYUENhZVUxdXItYw?oc=5",
+       "source": "Nacionale",
+       "summary": "",
+       "time": "2027-01-01T14:59:12+00:00",
+       "outlets": 7,
+       "tag": "Monzo",
+       "new": true,
+       "earlier": true
       },
       {
        "title": "Revolut and Monzo account for a quarter of UK bank fraud complaints",
@@ -204,11 +225,11 @@
     {
      "items": [
       {
-       "title": "When is Balance Transfer Day? Experian expects £36.5m of credit card debt to be moved on 4 January",
-       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWldfME1KeHE4U1JFMFF2ajVkT0dYcXVyeTR6aHJSSTczQ2ZnRkRLTkNXWUJZdTQwcVZpWWp6QU5tZFpGak5SX2ZOa0l2QUd2Ty1ZZEg5T2pocGxvSmJWa0htWTJaSUhtMDNCNmozenZVcVltRnl1emstdlVWbTNaUXZPbnBZMVNsckxvRFVrZ056bWZtb21PRDhuci1YUUZqcFcyb3VHbkpGakU2Tk1NdzRMSQ?oc=5",
-       "source": "Nacionale",
+       "title": "Experian: Outperformance, But My Concerns Are Far From Gone (OTCMKTS:EXPGY)",
+       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVXFtbHg2UG9qdk9KNEdqSVNvWUxnSWlzb2FJcDZiblZjWXJjT29YakhPRW1zSkpQTzZzMTlvb3lQc1YxTUVKdF9mb0tBQzAzR25jWFJoQ1hIcm5kRU5PU1J0TFpRdkd1ZDhZZU1SOXpmS0E2NHl1QkRsNUxoUV9YQWdSZ09ZNlB0WGd0VnFzZmxzb09TZDFlcno2REdaN0k?oc=5",
+       "source": "Seeking Alpha",
        "summary": "",
-       "time": "2026-12-27T14:23:17+00:00",
+       "time": "2026-12-28T22:09:39+00:00",
        "outlets": 1,
        "tag": "Experian",
        "new": false
@@ -225,11 +246,11 @@
        "new": false
       },
       {
-       "title": "Experian: Outperformance, But My Concerns Are Far From Gone (OTCMKTS:EXPGY)",
-       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVXFtbHg2UG9qdk9KNEdqSVNvWUxnSWlzb2FJcDZiblZjWXJjT29YakhPRW1zSkpQTzZzMTlvb3lQc1YxTUVKdF9mb0tBQzAzR25jWFJoQ1hIcm5kRU5PU1J0TFpRdkd1ZDhZZU1SOXpmS0E2NHl1QkRsNUxoUV9YQWdSZ09ZNlB0WGd0VnFzZmxzb09TZDFlcno2REdaN0k?oc=5",
-       "source": "Seeking Alpha",
+       "title": "When is Balance Transfer Day? Experian expects £36.5m of credit card debt to be moved on 4 January",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWldfME1KeHE4U1JFMFF2ajVkT0dYcXVyeTR6aHJSSTczQ2ZnRkRLTkNXWUJZdTQwcVZpWWp6QU5tZFpGak5SX2ZOa0l2QUd2Ty1ZZEg5T2pocGxvSmJWa0htWTJaSUhtMDNCNmozenZVcVltRnl1emstdlVWbTNaUXZPbnBZMVNsckxvRFVrZ056bWZtb21PRDhuci1YUUZqcFcyb3VHbkpGakU2Tk1NdzRMSQ?oc=5",
+       "source": "Nacionale",
        "summary": "",
-       "time": "2026-12-28T22:09:39+00:00",
+       "time": "2026-12-27T14:23:17+00:00",
        "outlets": 1,
        "tag": "Experian",
        "new": false,
@@ -1428,14 +1449,14 @@
  "briefing": {
   "date": "2027-01-02",
   "bullets": [
-   "Experts warn against giving AI access to bank accounts (IOL)",
    "The FCA warns against sharing bank passwords with AI agents (Foro3D)",
-   "How does the Monzo savings challenge 2027 work? 1p a day or a flat £1.83; join by 31 January for draws (Nacionale)",
+   "Monzo Saving Challenge 2027: New Rules and £250K Prize | Jeevan Utsah News (jeevanutsahnews.in)",
    "Final hours to claim $280 payment from Equifax settlement (The Independent)",
+   "Never give AI agents your bank login, FCA tells consumers (Business Matters)",
    "Verstappen on the dream he shared with Mateschitz and why he may never drive for Ferrari (Autosport)"
   ],
   "by": "headlines",
-  "made": "2027-01-02T06:22+00:00"
+  "made": "2027-01-02T07:44+00:00"
  },
  "jokes": {
   "date": "2027-01-02",
